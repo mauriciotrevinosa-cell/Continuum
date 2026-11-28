@@ -5,7 +5,7 @@
 **Volume:** 86
 **Reading order:** 8
 **Source episode:** S13E155
-**Continuity state:** B+507, the day before the lake. Household preparations and a visit to the outer ridge make Mau and Yuka decide where they want to see each other before he goes down. Makima and Yuka talk about the unfinished offer and keep their own plans with Ori. Mau invites Makima to stay at the inner table when they leave tomorrow. No contract is signed. The terms of the fight are still to be established with Yoru at dawn.
+**Continuity state:** B+507, the day before the lake. Household preparations and a visit to the outer ridge make Mau and Yuka decide where they want to see each other before he goes down. Yuka, Makima and Mau put both agreements into effect before supper. Makima keeps her plans with Ori. With Yuka's knowledge, Mau invites Makima to stay at the inner table when he leaves tomorrow. The terms of the fight are still to be established with Yoru at dawn.
 
 *When: B+507. The day before Yoru comes to the lake.*
 
@@ -79,27 +79,67 @@ Makima has her fingertips against the window frame, where she can hear exactly w
 
 Yuka brings two cups out from the kitchen while they're still putting up the last pin. Ori takes hers and goes ahead to find Frieren.
 
-“The paper you brought yesterday,” says Yuka. “Are you keeping it for later?” ʸ
+“Did you bring the paper back today?” Yuka asks. ʸ
 
-“Yes.” ᴹᵏ
+“It's in my pocket.” ᴹᵏ
 
-“I thought about what I could say yes to. I thought about what you'd get if I did it because I didn't want you to leave.” Yuka holds the cup out to her. “I'd like to talk it through again after the lake. We can still have supper while I think.” ʸ
+“You can take your tea in with you. I'll get Mau.” ʸ
 
-Makima puts one hand round the cup. She'd planned for an hour at the table yesterday. Then she could have left with an arrangement she could hold up to anybody who asked whether she still had a place here. Today she has a cup already poured and Ori has wanted her to come and look at the map since before she went out. She can see why Yuka wanted an answer she could go on giving.
+Makima looks at the map to check that the pin is still holding. She hadn't been sure how much time Yuka would want once she had the words in front of her.
 
-“All right,” she says. After a second she adds, “I came because Ori asked me to. I was going to come if you didn't bring tea.” ᴹᵏ
+“I came because Ori asked me to,” she says. “I'd have come if you hadn't brought tea.” ᴹᵏ
 
-Yuka looks at her. “You'd have had to get your own. Mine's good.” ʸ
+“You'd have had to get your own. Mine's good.” ʸ
 
-Makima tastes it. It is very good. She follows Yuka into the kitchen before they can both spend another minute being careful about saying so.
+Makima tastes it while Yuka goes out to find Mau. It is very good.
+
+* * *
+
+When the three of them sit down, Yuka puts the paper next to the saucer so they can all read it the same way up. Her pencil marks come out past the fold. She looks at the last one for longer than she needs to.
+
+“I wanted to see how it sounded this morning when there was nobody here to back me up,” she says. “I still want what I asked for.” ʸ
+
+Makima holds the paper flat with two fingers. “I promise that while you and Mau are married, I won't deliberately do anything to separate you. If I want to make plans with him, I'll ask you over the link first. If you tell me you're uncomfortable with us going alone, I'll wait until we've worked it out together.” She lifts her hand from the paper. “I want to keep my friends. I'm asking you to let me have a place with you, too.” ᴹᵏ
+
+“You have a place with me,” says Yuka. “I'll keep making room for you as my friend. If I'm uncomfortable with something, I'll tell you. There'll be things the three of us can do. I want there to be things just you and I do, too.” She lets a little of the fold rise. “And if you were halfway through a story with him when I got up for tea, I'd like to come back and hear the end of it.” ʸ
+
+“I can do that.” Makima looks down at the place Yuka has left for her. “Do we have a contract?” ᴹᵏ
+
+“Yes.” ʸ
+
+They sign the paper. Makima waits while Yuka looks back over it once. Then she pushes it the rest of the way into Yuka's reach.
+
+Mau turns his chair toward Yuka. “Do you want me to get another page?” ᴹ
+
+She shakes her head. She'd thought she might want one while they were out. Now she wants his face where she can see it.
+
+“While we're married, I only have eyes for you,” she says. “I'll keep the things I choose to do as somebody's wife for you. When I think I'm getting too close to a line, I'll tell you. You'll get to hear it from me while there's still time for us to do something about it.” ʸ
+
+Mau is quiet long enough for Yuka to hear somebody set a saucepan on the stove. She can see him getting ready to say it in his own words.
+
+“I only have eyes for you,” he says. “While I'm your husband, I choose you that way. And if I can't work out whose feeling I've got, I'll give myself enough space to stop and I'll tell you what happened. You'll hear it from me.” He puts his hand out for hers. “That's my part of the contract. I accept yours.” ᴹ
+
+“I accept yours, too.” ʸ
+
+Yuka gives him her hand. When her thumb moves over his knuckle, he lets out the breath she'd seen him hold. Makima takes the cup with the chip in it and gets up to give them a moment.
+
+“Leave your cup,” says Yuka. “I'll give you another while there's still some hot.” ʸ
+
+Makima sits back down and pushes the cup an inch toward her.
 
 * * *
 
 Mau goes looking for Makima after supper. She is still out of doors, carrying the small cups round to the back with the handles balanced across her fingers. He takes the one that is working its way loose first. She gives him the other two after that.
 
-“Do you want to come with me tomorrow?” he asks. “I'd like to find you at the table inside when I leave.” ᴹ
+He reaches for Yuka over the link while he has both hands full. *I'd like to ask Makima to meet me at the table inside before we go to the lake.* ᴹ
 
-She had made a point of waiting for him to ask this time. She has an answer ready and doesn't need to find another one while she gives it. “I'll be there.” ᴹᵏ
+*Okay. I still want you on the ridge before you go down.* ʸ
+
+*I'll come find you.* ᴹ
+
+He shifts one handle to the other hand and looks at Makima. “Do you want to come with me tomorrow? I'd like to find you at the table inside when I leave.” ᴹ
+
+She'd been giving him time to ask. She has an answer ready and doesn't need to find another one while she gives it. “I'll be there.” ᴹᵏ
 
 He stands beside her a second longer with the cups. She can feel the point when he'd like to give them back. She's almost ready to reach for them when he puts them on the sill instead.
 

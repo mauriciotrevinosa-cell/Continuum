@@ -5,7 +5,7 @@
 **Volume:** 86
 **Reading order:** 7
 **Source episode:** S13E155
-**Continuity state:** B+506. With Yuka and Makima's agreement, Mau asks a small group from the house for their honest opinion. They disagree about what each of the three owes the others. Makima says that she is in love with Mau and that she loves Yuka too. Mau tells Yuka in front of the others about the embrace, the kiss on his forehead and the moment he recognised Makima's desire through the bond. Yuka is angry with both of them. Makima offers a contract against deliberate interference with the marriage. Yuka sets terms for plans with Makima and asks Mau for a mutual promise of fidelity. Both agree to what she asks. Yuka takes the evening before they put the agreements into effect. She makes room for Makima at supper.
+**Continuity state:** B+506. With Yuka and Makima's agreement, Mau asks a small group from the house for their honest opinion. They disagree about what each of the three owes the others. Makima says that she is in love with Mau and that she loves Yuka too. Mau tells Yuka in front of the others about the embrace, the kiss on his forehead and the desire that came through the bond. Makima explains how the emotional spillover grew during Mau's panic attacks and why neither of them expected it to go this far in both directions. Yuka is angry that they waited to tell her. Makima offers a contract against deliberate interference with the marriage. Yuka sets terms for plans with Makima and asks Mau for a mutual promise of fidelity with a binding pause to distinguish feelings carried by the link. Both agree to what she asks. Yuka takes the evening before they put the agreements into effect. She makes room for Makima at supper.
 
 *When: B+506. Two days before the lake.*
 
@@ -77,19 +77,27 @@ Yuka looks around the table. She knows who would get up if she asked. Shizue has
 
 Mau has to take his hand off the table and put it back down a little closer to himself.
 
-“Makima started to get up. I asked her to stay. I had a hand around her waist. She kissed my forehead, and all at once I could feel how much she wanted to kiss me again.” He looks at Yuka long enough to see her understand what kind of kiss he means. “For a second it felt like something I'd wanted all along. I found where it came from. She put her head down against mine. That's where it stopped.” ᴹ
+“Makima started to get up. I asked her to stay. I had a hand around her waist. She kissed my forehead, and all at once I could feel how much she wanted to kiss me again.” He looks at Yuka long enough to see her understand what kind of kiss he means. “For a second I could've sworn I'd thought of it myself. Then I felt where it came from. She put her head down against mine. That's where it stopped.” ᴹ
 
 Yuka's hand comes away from the handle of her cup. She'd been waiting for him to start talking about the date. It takes her a second to remember what she'd meant to say when they got to it.
 
 “You felt it like it was yours?” she asks. ʸ
 
-“Yes. The first instant. I went there because I wanted to see her and I did want to hold her. When it got to the part about a kiss I could feel how much of that was coming through from her. I shouldn't have needed to work out what to call it before I told you.” ᴹ
+“Yes. I knew why I asked her to stay. This came on so fast I didn't know there was a difference until it was already in my head.” ᴹ
 
-Makima sets her cup down with both hands. “I kissed his forehead. We kept holding each other. It was a kiss on his forehead and an embrace.” Her fingers leave the cup one at a time. “I did want to kiss him on the mouth. I thought about how little I'd have to move. I stopped there.” ᴹᵏ
+Makima sets her cup down with both hands. “I kissed his forehead. We kept holding each other.” Her fingers leave the cup one at a time. “I did want to kiss him on the mouth. I thought about how little I'd have to move. I stopped there.” ᴹᵏ
 
-“We said we loved each other after that,” Mau says. “I meant it. I still can't always tell you where what I feel for her ends and what she feels for me starts. I know whose husband I want to be.” ᴹ
+“We said we loved each other after that,” Mau says. “I meant it. She's my friend. When I said it back I knew what I meant, the same way I knew what I was asking for when I asked her to hold me.” ᴹ
 
-“That isn't nothing,” Yuka says. Her voice comes out sharper than she expected. “You both had time to tell me and you let me sit out on the porch with the two of you like I already knew what I was agreeing to.” ʸ
+“Has it always been like that?” Yuka asks. She looks at Makima this time. ʸ
+
+“When I made the first contract, I offered to hold what was building up inside him. I needed to be bound to his body to do it.” Makima puts a fingertip against the rim of her cup. “I'd never merged with anyone before. I knew what I was holding back. I didn't know how much else could get through.” ᴹᵏ
+
+Yuka remembers holding Mau's head still on the bed so he could hear that offer. She hadn't even thought to ask what it would feel like to either of them.
+
+“At first I felt little bits of what he felt,” Makima says. “Then there were the panic attacks. He'd be standing right in front of me and I'd feel the floor go out from under me before he said a word. It had never come through that hard. I thought that was something I was getting from him, and then on the bench I saw his hand go still. He felt me want it. I'd never seen anything of mine land in him like that.” ᴹᵏ
+
+“I'm glad you stopped,” Yuka says. She gets the words out while she still knows how she wants them to sound. The next ones come sharper. “And I'm pissed at both of you. You let me sit out on that porch and work out what I was comfortable with while the two of you already knew this could happen.” ʸ
 
 Makima looks up. “You're right. I liked that afternoon. I kept the part I thought would spoil it from you.” ᴹᵏ
 
@@ -105,9 +113,9 @@ Shizue waits until Yuka has had a sip of water. “What did you want us to help 
 
 Maki brings the teapot up to fill her own cup. She puts it back down where it was.
 
-“You were right to stop,” she says. “And you let yourself get right up to the fucking line. Both of you. You can feel her want it before she even opens her mouth. What are you going to do when it's harder to work out which part is yours?” ᴹᵃᵏ
+“You were right to stop,” she says. “I believe you when you say you went there to see your friend. I also heard you say there was a second where you could've sworn you wanted to kiss her. What are you going to do the next time it takes two seconds to tell?” ᴹᵃᵏ
 
-Mau thinks about it. He can almost feel where his hand was while he does. “I can put my hand down and ask for some room. I can tell Yuka before it gets far enough that she needs somebody else to explain it to her.” ᴹ
+Mau thinks about it. He can almost feel where his hand was while he does. “I can put my hand down and ask for some room. I can ask Makima what just came through. And I can tell Yuka what happened even if I'm still working it out.” ᴹ
 
 Maki gives him a short nod. “That's one thing you can do.” ᴹᵃᵏ
 
@@ -153,7 +161,7 @@ Shizue's chair comes forward an inch. “Did you tell Mau?” ˢʰⁱ
 
 She looks down and sets her ring hand around her glass. She'd been able to see exactly how much room Makima and Mau had on the porch. The night she'd sat on the orchard wall with Cross, she'd been able to see how much room there was for both of them there too. She'd taken that as an ordinary kindness for a long time.
 
-“I know what it's like to find somebody who's there when you can't stand to ask the person you want. Cross listened when I needed him. Then I let him tell me what I ought to do about us. I kept coming back to him to ask.” She looks at Mau. “You went looking for Makima because I gave you a real reason to need someone else. I can hear that now, and I'm still angry about how close the two of you got and about having to hear it this late.” ʸ
+“I know what it's like to be glad somebody stayed. I was glad Cross listened to me. The part I wish I'd caught was when I started asking him what you meant instead of asking you.” She looks at Mau. “After what I said, I'm glad Makima was there when you needed someone. I'm angry that by the time I heard you could feel what she wanted that clearly, I'd already been sitting there telling you both what would make me comfortable.” ʸ
 
 “I know.” Mau starts to turn his palm toward her. He gives her time to decide if she wants to use it. ᴹ
 
@@ -169,7 +177,7 @@ Mau feels something on the far side of the words, a surge so quick that he has t
 
 Yuka looks hard at Makima for a breath. Makima lets her. She keeps her hands on the same side of the table while she says the next part.
 
-“And I love you. The first time I could feel how much you mattered, I was feeling how much you mattered to him. When Ori and I go to look for you now, I know what I want to tell you when we find you. Sometimes it doesn't occur to me to check where he is first.” ᴹᵏ
+“And I love you. At first I cared about what happened to you because I could feel what it did to him. I could tell when it started with him. It would come through and then I'd have to figure out what to do with it.” Makima looks down at her cup, then back at Yuka. “The other day Ori heard you in the kitchen and I went with her because I wanted to see you. I had something I wanted to tell you. I only thought to check where Mau was when you asked if he'd eaten. I can tell where that feeling started too.” ᴹᵏ
 
 Yuka's mouth moves. She gets enough air to ask, “Were you going to tell me both of those things when you came in?” ʸ
 
@@ -197,13 +205,13 @@ Makima hands it over. Inside there's one short paragraph and enough space under 
 
 “If you two want to make plans together, tell me through the link first. Before you've decided you're going. Either of you can ask. If I'm not comfortable with you going alone, I want to be able to say that and have you wait. We can see if I want to come, if somebody else is free, or if it's something that can wait for a different day.” She gets two lines down and looks up to see whether Makima is listening. “You can still come to him when he needs you. I want you to be able to come to each other when something is wrong, and talk and joke about ordinary things. I want to be your friend. I need enough room to be your friend without spending every afternoon trying to guess.” ʸ
 
-“You can ask for that,” says Makima. She looks at the paper while Yuka puts it down between them. “I'll do it. Do you want to add anything else?” ᴹᵏ
+“You can ask for that,” says Makima. She looks at the paper while Yuka puts it down between them. “I'll do it. If I catch what I'm feeling coming through like that, I'll say whose it is as soon as I know. Do you want to add anything else?” ᴹᵏ
 
 “With you, that's what I want to ask for.” Yuka keeps her hand on the paper. She turns to Mau. “With you, I want a contract of our own. While we're married, you only have eyes for me. I give you the same thing.” ʸ
 
 Mau takes a breath but he doesn't try to fill her pause with it. Yuka lets the pause end when she is ready.
 
-“I know what it costs you to tell me what comes through from her. You can't choose what gets through. What I want you to promise is that all the things you'd do to be with someone that way are for me while I'm your wife. No dates. No going any farther because it feels good to be wanted. And if something feels like it did that day, you make room to hear your own thoughts and then you tell me. I owe you exactly that too.” ʸ
+“You can't choose what comes through. I want the contract to make you stop when it feels like something you might act on. Take a second and find out whose feeling it is. If you still can't tell, you have to give it room and let it pass. Then talk to me even if all you know is that you couldn't tell.” Yuka has to take her hand off the paper to uncurl her fingers. “I can promise to stop and ask myself what I'm doing too. I don't have a link. I still know what it feels like to hear somebody else's words in my own voice.” ʸ
 
 Mau looks at her all the way through it. “Yes. I want that with you.” His hand stays on his own knee. “Is there anything you want me to put beside it?” ᴹ
 

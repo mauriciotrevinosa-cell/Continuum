@@ -5,7 +5,7 @@
 **Volume:** 86
 **Reading order:** 8
 **Source episode:** S13E155
-**Continuity state:** B+507, the day before the lake. Household preparations and a visit to the outer ridge make Mau and Yuka decide where they want to see each other before he goes down. Yuka, Makima and Mau put both agreements into effect before supper. Makima keeps her plans with Ori. With Yuka's knowledge, Mau invites Makima to stay at the inner table when he leaves tomorrow. The terms of the fight are still to be established with Yoru at dawn.
+**Continuity state:** B+507, the day before the lake. Household preparations and a visit to the outer ridge make Mau and Yuka decide where they want to see each other before he goes down. Yuka, Makima and Mau put both agreements into effect before supper. The marital vow requires Mau to pause and distinguish his feelings from Makima's before acting on romantic impulses through the link. Makima keeps her plans with Ori. With Yuka's knowledge, Mau invites Makima to stay at the inner table when he leaves tomorrow. The terms of the fight are still to be established with Yoru at dawn.
 
 *When: B+507. The day before Yoru comes to the lake.*
 
@@ -99,7 +99,7 @@ When the three of them sit down, Yuka puts the paper next to the saucer so they 
 
 “I wanted to see how it sounded this morning when there was nobody here to back me up,” she says. “I still want what I asked for.” ʸ
 
-Makima holds the paper flat with two fingers. “I promise that while you and Mau are married, I won't deliberately do anything to separate you. If I want to make plans with him, I'll ask you over the link first. If you tell me you're uncomfortable with us going alone, I'll wait until we've worked it out together.” She lifts her hand from the paper. “I want to keep my friends. I'm asking you to let me have a place with you, too.” ᴹᵏ
+Makima holds the paper flat with two fingers. “I promise that while you and Mau are married, I won't deliberately do anything to separate you. If I want to make plans with him, I'll ask you over the link first. If you tell me you're uncomfortable with us going alone, I'll wait until we've worked it out together. If I know when something that strong is coming from me, I'll tell him.” She lifts her hand from the paper. “I want to keep my friends. I'm asking you to let me have a place with you, too.” ᴹᵏ
 
 “You have a place with me,” says Yuka. “I'll keep making room for you as my friend. If I'm uncomfortable with something, I'll tell you. There'll be things the three of us can do. I want there to be things just you and I do, too.” She lets a little of the fold rise. “And if you were halfway through a story with him when I got up for tea, I'd like to come back and hear the end of it.” ʸ
 
@@ -117,7 +117,7 @@ She shakes her head. She'd thought she might want one while they were out. Now s
 
 Mau is quiet long enough for Yuka to hear somebody set a saucepan on the stove. She can see him getting ready to say it in his own words.
 
-“I only have eyes for you,” he says. “While I'm your husband, I choose you that way. And if I can't work out whose feeling I've got, I'll give myself enough space to stop and I'll tell you what happened. You'll hear it from me.” He puts his hand out for hers. “That's my part of the contract. I accept yours.” ᴹ
+“I only have eyes for you,” he says. “While I'm your husband, I choose you that way. If I feel an impulse come through and it feels like mine, the contract makes me stop and work out where it came from. If I still can't tell, I'll step away. I'll tell you either way. You'll hear it from me.” He puts his hand out for hers. “That's my part of the contract. I accept yours.” ᴹ
 
 “I accept yours, too.” ʸ
 

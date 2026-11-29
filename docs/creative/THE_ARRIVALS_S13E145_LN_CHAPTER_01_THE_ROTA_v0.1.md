@@ -51,7 +51,7 @@ A name has a place on the roll. Most of them have a mark. Bellion can find eithe
 
 “Window post,” says Bellion. “Same one as last week.” ᴮˡ
 
-Mau checks the connection. The soldier is indeed in the chair, turned toward the window because the order was to keep the view clear. Elmesia took the back off a bigger chair so this one could sit in armour. Mau had thought, the first night, that it was enjoying the arrangement more than he was.
+Mau checks the connection. The soldier is indeed in the chair, turned toward the window because the order was to keep the view clear. Elmesia took the back off a bigger chair so this one could sit in armour. Mau had told Elmesia the new tenant would give the chair an excellent review. Elmesia had asked if he would be writing it on the soldier's behalf.
 
 “Leave it there,” he says. “She knows which one to tell if she needs me.” ᴹ
 

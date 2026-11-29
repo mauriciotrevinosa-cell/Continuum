@@ -85,7 +85,7 @@ The road is quiet. Nobody has brought anybody else behind her. Makima stands a l
 
 Yoru rests her hand on the latch without trying it. “There was a lake once, beyond the basin where you met those hungry dogs. You can see the old waterline on the rock if you're coming from the hills. Where it's dry now.” ʷᵈ
 
-Mau has seen it on two of Bellion's maps. He's never needed to go farther than the rim. He takes long enough to see that it's the same lake on both maps, the one with the dark curve at the far end. Rimuru comes up at his shoulder to see if he wants the name on their map.
+Mau has seen it on two of Bellion's maps. The stream Ori drew goes down from the far rim toward the north road. The lake is farther along, past the place where they turned back. Ciel shows him the dark curve on the far end of the older sheet. He finds the same curve on the other one. Rimuru comes up at his shoulder to see if he wants to put a name to it.
 
 Yuka asks Yoru, “Is anyone living above it?” ʸ
 
@@ -104,3 +104,11 @@ Mau thinks of the name on the map. His head is full of another place he can find
 “At dawn. One week.” Yoru takes her hand off the latch. ʷᵈ
 
 Ori says all four words over before she writes them down.
+
+“What can I tell the people who are coming with me?” Mau asks. “You said you'd give us rules too.” ᴹ
+
+Yoru looks at Ori's open notebook. “Tell them I'll speak to you before you go down. They can hear what I bring you.” ʷᵈ
+
+Mau keeps his hand off the gate. “Then we talk on the ridge first.” ᴹ
+
+Yoru gives him the short nod she used to give when she was pleased with the direction a question was going. Ori writes *talk first* below the time while she can still hear both of them.

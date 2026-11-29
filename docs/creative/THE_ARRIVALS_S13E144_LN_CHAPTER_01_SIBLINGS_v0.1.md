@@ -87,7 +87,7 @@ His voice cracks.
 
 “And then I came here,” he says, “and you were *alive*. And happy. And married. And you had his ring again. *Continuum brought it.* Maki told me. It was across your room, off the cord, the night the coin found you, and it came with you.” ᵀˢ
 
-He looks at her hand. At the ring on it.
+He looks at her hand. He's looking at Grandpa's ring, the one with the worn place on the side. Beside it, her wedding band catches the light when she turns her wrist.
 
 “And I couldn't look at you,” he says. “Every time I looked at you I saw it. On your hand. Where it should always have been. And I thought, she knows. She knows I took it. And I couldn't—I didn't know how to—” ᵀˢ
 

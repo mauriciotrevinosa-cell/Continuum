@@ -5,7 +5,7 @@
 **Volume:** 85
 **Reading order:** 4
 **Source episode:** S13E140
-**Continuity state:** B+465 ("22"). The old pear tree is ready, and so is half the orchard. The whole house picks. Kamish is asked to lower the high branches and does it very carefully; Milim is asked not to shake the trees and does; Beru carries the baskets; the witches sit under the trees and are handed pears; Dabura discovers fruit picking and takes it extremely seriously. Ori runs the operation like a war. Beatrice opens the Fort's new library door, as promised, and fills the bottom shelf with books about fruit. Makima helps with the harvest and sits with Mau and Yuka at supper. Yuka spends the afternoon on Mau's shoulders reaching the top branches, and stops halfway through to look round at the orchard, at all of them, and goes quiet in a way he notices. She doesn't say anything yet. That evening there are pears in everything.
+**Continuity state:** B+465 ("22"). The old pear tree is ready, and so is half the orchard. The whole house picks. Kamish is asked to lower the high branches and does it very carefully; Milim is asked not to shake the trees and does; Beru carries the baskets; the witches sit under the trees and are handed pears; Dabura discovers fruit picking and takes it extremely seriously. Ori runs the operation like a war. Beatrice uses the Fort cupboard as a library access point and brings books about fruit. Makima helps with the harvest and sits with Mau and Yuka at supper. Yuka spends the afternoon on Mau's shoulders reaching the top branches, and stops halfway through to look round at the orchard, at all of them, and goes quiet in a way he notices. She doesn't say anything yet. That evening there are pears in everything.
 
 *When: B+465. "22." Under it, in Ori's hand: "HARVEST (WAR)". A drawing of a pear wearing a helmet.*
 
@@ -123,7 +123,7 @@ By lunch he has filled four baskets on his own, very carefully, with tremendous 
 
 * * *
 
-Beatrice opens the Fort door at noon.
+Beatrice brings the library door to the Fort at noon.
 
 She said she would. *The Fort should have a library door. That's obvious.* She comes out of the pantry in the middle of the harvest with a stack of books under her arm and marches across the orchard to the Fort, and stands in front of the small door at the back that leads to the cupboard where Ori keeps the reserves.
 
@@ -142,6 +142,10 @@ Ori, who has come over at a run, stops and stares.
 “The shelf below,” says Beatrice. “Betty is not a monster, in fact.” ᴮᵉᵃ
 
 Ori looks. The reserves are on the shelf below.
+
+“Can we still get the reserves when you close it?” she asks. ᴼ
+
+“You'll get your cupboard back when Betty takes her door away,” says Beatrice. “If you need the library again, you can knock here. Betty knows where to bring it now, in fact.” ᴮᵉᵃ
 
 Beatrice puts her stack of books on the shelf above. All of them about fruit. How to grow it. How to pick it. How to keep it through the winter. A very old one, with pictures, about a pear that a king once traded his kingdom for.
 

@@ -63,7 +63,7 @@ Mau knows because the bell rings. The Fort bell, which is a saucepan lid and a s
 
 Three strikes. Emergency.
 
-Every member comes running. Umaru in her dressing gown. Milim, very fast. Emilia, with Puck on her shoulder. Rem, who is now officially a member, because Umaru inducted her at midnight on the roof two nights ago and the vote was unanimous. Beru, who was already there.
+Umaru comes running in her dressing gown, with Rem close enough to catch a slipper when she loses it on the step. Milim gets there fast enough to have to turn round and come back. Emilia crosses the yard with Puck on her shoulder. Chloe has brought the chalkboard out for Agott, and some of the older members call down to ask whether the vote can be heard from the porch. Beru, who was already there, carries the board over so they can see it too.
 
 And Ori, on her crate, with her sword belted on and her notebook.
 

@@ -5,7 +5,7 @@
 **Volume:** 85
 **Reading order:** 20
 **Source episode:** S13E147
-**Continuity state:** B+479–480 ("8"–"7"). DIO's second visit to Elmesia, the first since they said it. DIO takes the plant from the Guest Inn windowsill for its holiday in the sheltered corner of the palace garden. Mau brings them through the Exchange; Yuka comes for the company and the cakes. This time nobody needs a mediator. Mau and Yuka sit in the little room with the very good view, with View, who keeps the room between rota weeks and has to share his window. They watch DIO and Elmesia plant it together in the lit garden below, and argue about how deep, and laugh. DIO comes up the stair at the end with dirt on her hands and a face Mau can't see the colour of but can guess. She tells him she isn't counting the debts anymore. Then she says: still two.
+**Continuity state:** B+479–480 ("8"–"7"). DIO returns to Elmesia's garden for the first time since they said it to each other. DIO takes the plant from the Guest Inn windowsill for its holiday in the sheltered corner of the palace garden. Mau brings them through the Exchange; Yuka comes for the company and the cakes. This time nobody needs a mediator. Mau and Yuka sit in the little room with the very good view, with View keeping the window post Bellion assigned him. They watch DIO and Elmesia plant it together in the lit garden below, and argue about how deep, and laugh. DIO comes up the stair at the end with dirt on her hands and a face Mau can't see the colour of but can guess. She tells him she isn't counting the debts anymore. Then she says: still two.
 
 *When: B+479, evening, into the small hours of B+480. "8", then "7". DIO wrote both herself, in a hand that has got much neater since she started writing letters.*
 
@@ -65,23 +65,17 @@ DIO goes red again.
 
 They arrive in the little room.
 
-View is in the chair by the window. He keeps the room between the rota weeks, and tonight is one of the nights between. He looks round when they come through, which he almost never does, and then back at the window, as if checking it's still there.
+View is in the chair by the window. At the sound on the landing it turns to check who came through, then faces the window again.
 
-The room is small. There's one chair. View is in it.
+The chair is right where the two of them would have to stand to see the garden. Yuka tries one side and then the other.
 
-Mau looks at View.
+“Can you move the chair over a little and keep the window?” Mau asks. ᴹ
 
-View looks at the city.
+View stands, lifts the chair by the seat, and puts it down closer to the wall. It sits back down facing the same window.
 
-“We'll just stand,” says Mau. ᴹ
+“That's a very good six inches,” says Yuka. She leans across the sill to check how much of the garden they can see. ʸ
 
-View doesn't move.
-
-Then, slowly, with what Mau can only describe as reluctance, he shifts the chair. Not out of the way. Just to one side. Six inches. So there's room at the window for two more.
-
-“Thank you,” says Mau. ᴹ
-
-View doesn't answer. Soldiers don't answer. But Mau feels something go through him, down the line. Something very like a man who has given up six inches of the best view in the world and wants it noted.
+Mau checks whether she can see the corner from there. “If it's seven he'll have to start charging us.” ᴹ
 
 * * *
 
@@ -159,9 +153,7 @@ Yuka, on the windowsill, makes a small sound.
 
 Mau doesn't say anything. He holds on a little tighter.
 
-Beside them, View looks down at the garden. At the two small figures by the wall, hand in hand. And Mau feels something go through him, down the line, that he doesn't have a word for and View doesn't either.
-
-View moves his chair back another inch.
+By the time DIO and Elmesia get up, Mau's hand has gone stiff from holding Yuka where she's sitting. She feels him test his fingers and takes his hand properly. He keeps it even when Elmesia's lantern goes under the branches and there's nothing left for either of them to see. When they hear DIO on the stair, Yuka moves her feet so he can get up beside her. View stays at its post.
 
 * * *
 

@@ -5,11 +5,11 @@
 **Volume:** 85
 **Reading order:** 23
 **Source episode:** S13E149
-**Continuity state:** B+483 ("4"). Yuta asked Rika, as Mau told him to, two things: whether she'd let Noise make the snapshot (a save copy of her, held in a new weapon filled with all the CE Yuta has given her, that takes a killing blow in her place once and then has to be made again), and whether she'd rather live in a second ring or a blade. It took Rika five weeks to answer. Today she answers yes, on one condition: she wants to meet Noise first, properly, the way you meet someone before you let them look closely enough to copy you. Yuta brings her out in the yard, the full ten minutes now that the ring is stretched. Noise steps out as a shadow-outline to meet her after she asks for him by name. They look at each other. Rika asks what he is; Mau says Noise's words for him, since only Mau can hear him. She says she's something that stayed when it shouldn't have, too. She chooses a second ring; Yuta's katana will be raised to the same high grade alongside it. Noise reads her pattern for the snapshot. Not finished yet; a beginning. Yuta cries a little and pretends he doesn't.
+**Continuity state:** B+483 ("4"). Yuta asked Rika, as Mau told him to, two things: whether she'd let Noise make the snapshot (a save copy of her, held in a new weapon filled with all the CE Yuta has given her, that takes a killing blow in her place once and then has to be made again), and whether she'd rather live in a second ring or a blade. Rika takes about a month to answer. Today she answers yes, on one condition: she wants to meet Noise first, properly, the way you meet someone before you let them look closely enough to copy you. Yuta brings her out in the yard, the full ten minutes now that the ring is stretched. Noise steps out as a shadow-outline to meet her after she asks for him by name. They look at each other. Rika asks what he is; Rika can see Noise in the yard and Mau relays his words for her. She says she's something that stayed when it shouldn't have, too. She chooses a second ring; Yuta's katana will be raised to the same high grade alongside it. Noise reads her pattern for the snapshot. Not finished yet; a beginning. Yuta cries a little and pretends he doesn't.
 
 *When: B+483. "4." Under it, in Yuta's hand: "Rika said yes". And under that, in a hand nobody has ever seen, very large and very round, as if made by fingers too big for the pencil: "HI NOISE".*
 
-Rika takes five weeks to answer.
+Rika takes a little over a month to answer.
 
 Yuta asked her the night after the workshop. Mau knows because Yuta told him. *I asked her*, he said, at breakfast the next morning. *Both things. The copy. And ring or blade.*
 
@@ -17,11 +17,7 @@ Yuta asked her the night after the workshop. Mau knows because Yuta told him. *I
 
 *She didn't say anything*, said Yuta. *She went quiet. She does that when she's thinking. It might be a while.*
 
-It was five weeks.
-
-Mau didn't ask again. Neither did Noise. Noise, who has built her once already and has had the snapshot half drawn on the table inside since the night of the workshop, waited for five weeks and didn't once say *has she answered yet*.
-
-This morning Yuta comes to find Mau on the porch.
+Mau didn't ask again. Neither did Noise. He's had the snapshot half drawn on the table since the night of the workshop. The corner he left for her answer is still empty when Yuta comes up the porch steps.
 
 “She said yes,” he says. ʸᵗ
 
@@ -125,7 +121,7 @@ Her voice is very quiet. For Rika.
 
 Noise looks at her.
 
-Nobody outside Mau can hear Noise. So Mau says it for him, from the porch, word for word, as Noise gives it to him.
+Noise gives Mau the answer across the link. Rika stays bent toward him even when Mau speaks from the porch.
 
 “*I'm Noise*,” says Mau. ᴺ
 
@@ -133,7 +129,7 @@ Rika waits.
 
 “*He made me*,” says Mau, in Noise's words, “*to stand beside him. Inside. And I stood there. For a long time. And then I wanted to sit down. At the table. With people. That's all I know.*” ᴺ
 
-The same words Noise gave Echidna. Mau recognises them.
+Mau remembers the part about the table from the way Noise told Echidna. He gives Rika the words in the order Noise gives them to him.
 
 Rika is quiet for a long moment.
 

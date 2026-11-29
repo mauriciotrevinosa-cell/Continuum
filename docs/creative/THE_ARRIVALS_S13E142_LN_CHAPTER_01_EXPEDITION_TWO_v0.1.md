@@ -5,7 +5,7 @@
 **Volume:** 85
 **Reading order:** 8
 **Source episode:** S13E142
-**Continuity state:** B+469 ("18"). Ori has been planning expedition two since the river picnic in V83: past the ruins, past the ridge, into the country where the maps stop. Two days and a night this time, with the tent. Mau, Ori and Beru make the trip with Yuka and welcome company. Kamish scouts overhead and Lantern walks with Ori. Frieren chooses to stay for a delivery from the north; Makima walks with them and goes inside by choice at the ridge. Ori brings her own compass, which Gojo found in a dungeon and Frieren passed to her. They pack. Ori's checklist runs to three pages. They leave at dawn and reach the ruins by noon, where Ori leaves a pear on the stone that says REST HERE. WE DID.
+**Continuity state:** B+469 ("18"). Ori has been planning expedition two since the river picnic in V83: past the ruins and onto the far side of the basin, where her own map runs out. Two days and a night this time, with the tent. Mau, Ori and Beru make the trip with Yuka and welcome company. Kamish scouts overhead and Lantern walks with Ori. Frieren chooses to stay for a delivery from the north; Makima walks with them and goes inside by choice at the ridge. Ori brings her own compass, which Gojo found in a dungeon and Frieren passed to her. They pack. Ori's checklist runs to three pages. They leave at dawn and reach the ruins by noon, where Ori leaves a pear on the stone that says REST HERE. WE DID.
 
 *When: B+469. "18." Under it, in Ori's hand: "EXPEDITION TWO (DAY 1)". A drawing of a tent.*
 
@@ -165,6 +165,6 @@ Yuka has her hand over her mouth.
 
 Beru, behind Ori, has gone very still in the particular way he goes still when he's trying not to cry and failing.
 
-Ori picks up her sword again. She looks at the compass round her neck: still pointing back, south, the way they came, toward the house. She looks at her map. She looks at the ridge beyond the ruins, and the country past it, where the maps stop.
+Ori picks up her sword again. She looks at the compass round her neck: still pointing back, south, the way they came, toward the house. She opens her map against her knee. At the end of the last line she drew on the first expedition, there's a short dash with a question mark she put there after she got home. She looks up to see if she can spot the place where she'd have to start the line again.
 
 “Lunch,” she says, briskly, in her Fort voice. “Then we go on.” ᴼ

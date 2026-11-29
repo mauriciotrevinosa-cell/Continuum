@@ -5,7 +5,7 @@
 **Volume:** 85
 **Reading order:** 10
 **Source episode:** S13E143
-**Continuity state:** B+470 ("17"). Morning in the valley of everyone's pears. Ori follows the stream down to where the valley opens and sees, far off, more hills and no end; she decides that's for expedition three. Beru finds a stone with a hole worn through it by water and gives it to Ori, who gives it back, because it's his find. The way home, by the compass. At the ruins, the three pears on the REST HERE stone are gone, and there are small tracks in the dust round the stone. Ori decides something was hungry. Makima steps back out at the ridge. They come down the hill road at dusk and the whole house is on the porch. Ori reports to the Fort with her map. She shows Frieren the compass and a rock she picked out for her. Frieren asks where the compass pointed. "At you. The whole time."
+**Continuity state:** B+470 ("17"). Morning in the valley of everyone's pears. Ori follows the stream down to where the valley opens. She separates the roads already on the house maps from the creek route she could follow on a third expedition. Beru finds a stone with a hole worn through it by water and gives it to Ori, who gives it back, because it's his find. The way home, by the compass. At the ruins, the three pears on the REST HERE stone are gone, and there are small tracks in the dust round the stone. Ori decides something was hungry. Makima steps back out at the ridge. They come down the hill road at dusk and the whole house is on the porch. Ori reports to the Fort with her map. She shows Frieren the compass and a rock she picked out for her. Frieren asks where the compass pointed. "At you. The whole time."
 
 *When: B+470. "17". Ori drew the valley beside it, very small, with an arrow going off the edge of the page and the words "EXPEDITION THREE".*
 
@@ -37,19 +37,15 @@ And Ori stops too.
 
 * * *
 
-In front of her, the land just goes on.
+The stream comes out between two hills and turns so slowly that Ori can follow the curve all the way to where it disappears. Up on the far slope there's a pale thread that goes straight for a while before it dips behind a stand of trees.
 
-More hills. Long and low and folded, going away to the north and the west as far as Mau can see, fold after fold, getting paler and paler until they stop being hills and start being sky. A river somewhere in the middle of it, the stream they've been following, getting bigger, going away. No roads. No smoke. No marks. Nothing.
+“Is that a road?” she asks. ᴼ
 
-Just more.
+“The north road,” Mau says. He can see which stand of trees she's looking at. “From home we get to it on the other side. Here you could walk along the water till you got to the bend, then see where it makes sense to go up.” ᴹ
 
-Ori stands at the edge of it with her map in her hand.
+Ori sets the map on a rock and holds it open with the heel of her hand. The old road fits on one corner in two pencil strokes. She knows where to put it when she uses the basin to orient the page. The stream is bigger up ahead, and there's a spot where she'd like to go down and see just how big.
 
-She doesn't say anything for a long time.
-
-Then she unfolds the map. She looks at the valley she drew last night, with EVERYONE'S PEARS at the bottom. She looks at the edge of the page, where the valley stops.
-
-She takes out her pencil and draws an arrow. Off the edge of the paper. Pointing north.
+She draws an arrow off the edge of the page, along the stream in the direction she's looking.
 
 Under it she writes: *EXPEDITION THREE*.
 
@@ -165,7 +161,13 @@ She stops. Just for a second. Then she runs.
 
 She reports to the Fort first. That's the rule. Fort business before anything.
 
-She stands on her crate in the yard in the last of the light with her muddy knees and her map unfolded, and reports, and the Fort listens. Chloe passes the map down to where Agott can see it. Beru, who was there, listens all over again as if for the first time.
+She stands on her crate in the yard in the last of the light with her muddy knees and her map unfolded. Chloe is the first to spot where it meets the north road on the house map. She passes it down to where Agott can see the three squares Ori drew below the rim.
+
+“Can we bring the little ones down that way?” Agott asks. ᴬᵍ
+
+“If you hold hands at the first stone, where you have to step down.” Ori shows her where Yuka took her hand. “After that you can go all the way down together.” ᴼ
+
+Beru, who was there, leans in to see where she drew the stone. Ori lets him finish looking before she turns to tell the Fort about the pears.
 
 At the end, she folds up the map.
 

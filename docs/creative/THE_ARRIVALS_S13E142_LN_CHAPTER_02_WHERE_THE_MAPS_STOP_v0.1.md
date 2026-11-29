@@ -5,7 +5,7 @@
 **Volume:** 85
 **Reading order:** 9
 **Source episode:** S13E142
-**Continuity state:** B+469 afternoon into the night of B+470 ("18" → "17"). Past the ruins, down into the basin. Ori stops at the black scorch in the middle where Kamish's fire landed and asks what happened here. Mau tells her the real one, at her size. Then on, past the far rim, into country nobody in the house has walked: a long falling valley with a stream, and at the bottom of it a stand of old pear trees gone wild, heavy with small hard fruit. Ori names it on her map. They camp under the trees. Yuka keeps her word and sleeps in the tent, with Ori on one side and Mau on the other. Before sleep, Ori asks Yuka what a satellite is, because Umaru won't stop talking about them, and Yuka tells her, and Ori decides to look for one. She doesn't find one. She finds the stars, which are enough.
+**Continuity state:** B+469 afternoon into the night of B+470 ("18" → "17"). Past the ruins, down into the basin. Ori stops at the black scorch in the middle where Kamish's fire landed and asks what happened here. Mau tells her the real one, at her size. Then on, past the far rim. Mau recognises the drainage from Bellion's scout coverage of the basin. Ori wants a route she can draw herself and bring back to the Fort. She leads them down the valley and finds a stand of old pear trees gone wild, heavy with small hard fruit. Ori names it on her map. They camp under the trees. Yuka keeps her word and sleeps in the tent, with Ori on one side and Mau on the other. Before sleep, Ori asks Yuka what a satellite is, because Umaru won't stop talking about them, and Yuka tells her, and Ori decides to look for one. She doesn't find one. She finds the stars, which are enough.
 
 *When: B+469–470. "18", then "17". The notebook went in the satchel. Ori wrote both numbers by torchlight.*
 
@@ -71,29 +71,29 @@ Overhead, very high, a shape the size of a cloud tilts its wings once, as if it 
 
 * * *
 
-Past the far rim, the maps stop.
+Up on the far rim, Ori has to turn to a fresh page. She puts the pencil across the open map to stop the old part folding shut. A long valley falls away in front of them, full of colour for Yuka and grey for Mau. There's water at the bottom, and trees in a thick stand where the valley opens out.
 
-Not Ori's map. Ori's map goes wherever Ori goes. But every other map in the house, Rimuru's and Fern's and the old survey Senku copied, stops at the basin. Past it, on all of them, there's nothing. White paper.
+“Has the watch been up here?” Ori asks. ᴼ
 
-Ori climbs out over the far rim of the basin and stands at the top and looks.
+Mau knows this bend in the water. It was at the edge of one of the scout images Noise kept passing him when they were trying to see what was coming over the rim. He'd been looking straight at this stretch of rim from the scorched stone below. From up here he can see more of the slope than there was room for in the picture.
 
-A long valley. Falling away in front of them, full of colour for Yuka and grey for Mau and whatever it is for Ori, going down and down between two long hills. A stream at the bottom, catching the light. Trees along the stream, thicker as it goes down. And at the very bottom, where the valley opens out, a stand of trees older and bigger than any of the others, spreading, crowding together.
+“They watched from here the morning we came with Kamish,” he says. “They could see as far as that bend. That's the piece of water Ciel had on the table.” ᴹ
 
-Nobody has been here.
+Ori holds the page against her chest and points with the pencil. “Can you see a way to walk all the way to those fat trees from where we're standing?” ᴼ
 
-Not anyone from the house. Mau can feel it. There's no path. No mark. Just the grass and the slope and the long fall of the valley to the old trees at the bottom.
+“I can see a way to get Beru there very quickly.” ᴹ
 
-Ori takes a breath so big her whole satchel lifts.
+Beru leans forward. He straightens when Ori looks up at him.
 
-“*Nobody*,” she says. ᴼ
+“I want to know how we can go and take the Fort next time,” she says. “Some of them will want to walk.” ᴼ
 
-“Nobody,” says Mau. ᴹ
+She gets down low enough to see where the grass breaks. There's a narrow dip to their right where the hillside eases off, and two flat stones where the earth starts again underneath it. Yuka takes the first step down far enough to see whether the nearer stone shifts under her boot. It doesn't. She puts her hand up where Ori can take it.
 
-Ori looks at her compass. Still pointing back, south, over the basin, toward the house. She looks at the valley.
+Ori draws two little squares on the page. She puts the pencil away and takes Yuka's hand.
 
-She grins so wide her hat slips.
+“Come *on*,” she says. “I want to see whether there's one more.” ᴼ
 
-“Come *on*,” she says, and starts down.
+There is. By the time they reach the bottom she's got three squares, a line where the grass was wet, and a bend in the path she made them go round in both directions before she drew it.
 
 * * *
 

@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 86
-## Chapter 2 — Where It Will Be
+## Chapter 6 — Where It Will Be
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1
 **Volume:** 86
-**Reading order:** 2
+**Reading order:** 6
 **Source episode:** S13E152
-**Continuity state:** B+501. Seven days after Asa's initial notice. Yoru keeps B+508 at dawn and brings the location, a dry lakebed beyond the basin. The terms and the fight remain ahead. Mau and Yuka are living together. He can tell her that he is frightened and still cannot talk through what she said about marrying him.
+**Continuity state:** B+501. Seven days after Asa's initial notice. Asa greets Ori, then Yoru takes control of the same body and names the dry lakebed beyond the basin. The date remains B+508 at dawn. The terms and the fight remain ahead. Mau and Yuka are living together. He can tell her that he is frightened and still cannot talk through what she said about marrying him.
 
 *When: B+501. Late afternoon.*
 
@@ -67,13 +67,19 @@ Ciel tells him someone's coming up the hill just as Rimuru gets from under the c
 
 She does the second one very slowly, in case he has another thing to say.
 
-They hear Beru before they get to the gate. He has Ori's notebook in his hands, flat across his palms, waiting for her to decide how much of the conversation should go in it. Behind him, Gojo looks over the road and leaves the gate shut. Yoru stops on the far side. Asa's pack is slung over one shoulder. The strap has a new patch the colour of the thread Asa had chosen.
+They hear Beru before they get to the gate. He has Ori's notebook in his hands, flat across his palms, waiting for her to decide how much of the conversation should go in it. Behind him, Gojo looks over the road and leaves the gate shut. Asa stops on the far side with the pack over the same shoulder as last time. The strap has a new patch the colour of the thread she chose. Ori comes close enough to the gate to see it.
 
-Yoru sees where Mau is looking. “She wanted to keep the green.” ʷᵈ
+“It stayed on.” Ori points to the end that was frayed last week. ᴼ
+
+“Shuna held the other end while I sewed it,” Asa says. She touches the patch with two fingers. “I wanted to show you before she started talking.” ᴬˢ
+
+The two fingers are still on the green patch when her hand goes quite still. Then her chin comes up. Mau sees Yoru looking out of the same eyes before she moves either foot.
+
+“She wanted to keep the green,” Yoru says. ʷᵈ
 
 “It's a good green,” says Ori. ᴼ
 
-Yoru looks at the child and then at the thread, as if it has just put an argument together without her.
+Yoru looks at the child and then at the patch she's still holding, as if it has just put an argument together without her.
 
 “Can you still count seven?” she asks Mau. ʷᵈ
 

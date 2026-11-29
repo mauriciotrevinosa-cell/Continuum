@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 86
-## Chapter 4 — The Third Hook
+## Chapter 8 — The Third Hook
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1
 **Volume:** 86
-**Reading order:** 4
+**Reading order:** 8
 **Source episode:** S13E153
 **Continuity state:** B+503. The house gets the first replies from the old lake road. Makima helps Ori and Chloe sort the Fort's spare coats. Mau comes looking for Makima by choice to talk through something he wants to ask Yoru. Makima holds him as she held him in the clinic. Mau asks her to stay as she starts to get up. Makima kisses his forehead and he feels her love through the bond. They lean on each other and say they love each other again. They talk about their shared longevity, the first visible change of a form Makima found after the fusion, and ordinary plans. Mau's exact feelings remain open. He finds Yuka for the training he promised to watch.
 
@@ -95,11 +95,11 @@ Mau knocks. Makima has the door open far enough that he can see she's trying to 
 
 Makima sits down on the near end of the bench. “In front of you?” ᴹᵏ
 
-“I'd like to be able to ask Asa whether I can get her out if she needs it. I could ask before.” ᴹ
+“I'd like to know what Asa wants me to do if she needs to leave the lake. I'd be taking Yoru off the lake in the same body. I think she ought to hear the question too.” ᴹ
 
-“Yoru would want to hear what she says too. Ask her where Asa can hear you. Let her find her own answer.” Makima sets her cup under the sill. “Are you asking because you're worried Asa will agree to something she doesn't want to do?” ᴹᵏ
+“Ask if Asa can speak before anything gets started,” says Makima. “Yoru can hear what you ask. Asa ought to have a turn to give you her own answer.” She sets her cup under the sill. “Are you worried she'll agree to something she doesn't want to do?” ᴹᵏ
 
-“I'm asking because if it's Asa standing there I want to know who I'm fighting.” ᴹ
+“I'm asking because if Asa's the one looking out at me, I want to know before I raise a hand.” ᴹ
 
 Makima looks up at him. His face changes very slightly while she's looking. It's the look he gives somebody he thinks understood before he was able to finish. He has a hand on the bench between them. She can feel how much he wants to put his weight on it.
 

@@ -461,7 +461,7 @@ Dirección:
 
 ### Dirección vigente hasta el aviso de Yoru
 
-El manuscrito de este tramo se detiene antes de la pelea. Tras la extensión del B+487, Asa anuncia en B+494 que será al amanecer de B+508. Yoru cumple las dos semanas de aviso acordadas y vuelve en B+501 a señalar el lecho seco del lago más allá de la cuenca. V86 #1 y #2 cubren ambos avisos. La pelea y sus condiciones quedan fuera del manuscrito actual. El combate queda para una planificación posterior. Las ideas para Halloween de abajo quedan preparadas como preguntas de diseño.
+El manuscrito de este tramo se detiene antes de la pelea. Tras la extensión del B+487, Asa anuncia en B+494 que será al amanecer de B+508. Yoru cumple las dos semanas de aviso acordadas y vuelve en B+501 a señalar el lecho seco del lago más allá de la cuenca. V86 #3 y #6 cubren ambos avisos. Entre ellos, la casa sostiene su vida y el trabajo del vado. Asa y Yoru comparten el mismo cuerpo. En la primera visita, Asa tiene el control. En la segunda, Asa saluda y Yoru toma el control para dar el lugar. La pelea y sus condiciones quedan fuera del manuscrito actual. El combate queda para una planificación posterior. Las ideas para Halloween de abajo quedan preparadas como preguntas de diseño.
 
 La cuenca de B+435 conserva los tres movimientos. Mau puede sostenerlos gracias a Makima. Ya antes de abrir su técnica tiene que preguntarle dónde está cuando le vuelve al cuerpo un instante de la pelea con Sukuna. Yoru ve la eficacia y alcanza a ver quién estuvo a su lado. Esa intervención promete algo distinto de la pelea que anuncia después.
 

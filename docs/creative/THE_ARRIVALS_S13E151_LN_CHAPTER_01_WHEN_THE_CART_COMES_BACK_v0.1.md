@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 86
-## Chapter 1 — When the Cart Comes Back
+## Chapter 3 — When the Cart Comes Back
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1
 **Volume:** 86
-**Reading order:** 1
+**Reading order:** 3
 **Source episode:** S13E151
-**Continuity state:** B+494, seven days after *Not Yet*. Asa carries the first notice. The date is B+508 at dawn, fourteen days away. Yoru will give the location herself a week in advance. The promise made in B+487 is still in force. At the northern ford, Mau wants to help Yuka with the work and has trouble trusting the morning after. They make a small plan he can ask for himself.
+**Continuity state:** B+494, seven days after *Not Yet*. Asa is the one speaking in the body she shares with Yoru when she brings the first notice. The date is B+508 at dawn, fourteen days away. Yoru will give the location herself a week in advance. The promise made in B+487 is still in force. At the northern ford, Mau wants to help Yuka with the work and has trouble trusting the morning after. They make a small plan he can ask for himself.
 
 *When: B+494. Morning at the northern ford, then home.*
 
@@ -59,9 +59,11 @@ Mau comes over with the basket. While she dries her feet he stands close enough 
 
 * * *
 
-Asa is at the gate when they return.
+The girl at the gate has the pack Mau gave her seven days ago. When she sees him beside the cart, she moves her lips as though she's been practising something and has just worked out she can use her voice.
 
-She has the pack Mau gave her over one shoulder so she can get it off quickly. A length of green thread goes round the place where the strap is starting to fray. She has tried to mend it from both sides. When Mau puts the cart handle down, she straightens and the repair takes the weight.
+“It's me,” she says. “I asked Yoru to let me tell you this part.” ᴬˢ
+
+Asa, in front this time. She has the pack over one shoulder so she can get it off quickly. A length of green thread goes round the place where the strap is starting to fray. She has tried to mend it from both sides. When Mau puts the cart handle down, she straightens and the repair takes the weight.
 
 “Is that holding?” he asks. ᴹ
 
@@ -79,9 +81,9 @@ Ori looks at him. He can see her working out whether she'll have to bring the no
 
 Mau waits a second for the small change in her face that means someone else wants to use it. Asa stands very straight and holds her strap. He can still see the green thread.
 
-“Are you coming back with her next week?” he asks. ᴹ
+“When you come back next week, can I ask to speak to you after she's finished?” he asks. ᴹ
 
-“I want to. She likes having a question only she knows the answer to.” Asa puts the pack down. “If she changes the day again, do you want me to tell you as soon as I know?” ᴬˢ
+“You can try. Right now she's looking at your gate through my eyes and telling me how much time I've got left.” Asa puts the pack down. “If she changes the day again, do you want me to tell you as soon as I can get a word in?” ᴬˢ
 
 “Yes, please.” ᴹ
 

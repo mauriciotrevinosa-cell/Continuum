@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 86
-## Chapter 8 — A Place on the Ridge
+## Chapter 12 — A Place on the Ridge
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1
 **Volume:** 86
-**Reading order:** 8
+**Reading order:** 12
 **Source episode:** S13E155
 **Continuity state:** B+507, the day before the lake. Household preparations and a visit to the outer ridge make Mau and Yuka decide where they want to see each other before he goes down. Yuka, Makima and Mau put both agreements into effect before supper. The marital vow requires Mau to pause and distinguish his feelings from Makima's before acting on romantic impulses through the link. Makima keeps her plans with Ori. With Yuka's knowledge, Mau invites Makima to stay at the inner table when he leaves tomorrow. The terms of the fight are still to be established with Yoru at dawn.
 

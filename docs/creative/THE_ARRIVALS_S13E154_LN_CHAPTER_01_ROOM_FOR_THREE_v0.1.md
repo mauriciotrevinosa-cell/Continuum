@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 86
-## Chapter 5 — Room for Three
+## Chapter 9 — Room for Three
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1
 **Volume:** 86
-**Reading order:** 5
+**Reading order:** 9
 **Source episode:** S13E154
 **Continuity state:** B+504. Makima asks Mau to stay past the time he'd planned to leave. He asks her to see whether Yuka wants to join them. The three spend the rest of the afternoon on the porch after the bread has come out. Later Makima approaches Yuka herself and says she would like a date with Mau. Yuka says no and asks for time to think about the kinds of company she can be comfortable with.
 
@@ -116,3 +116,23 @@ Makima had expected to have another thing to say when she heard that word. She h
 Yuka looks up sharply enough that the question can surprise her too. “I wanted you there today. I want you there tomorrow. Give me some time to think about the rest, please.” ʸ
 
 Makima nods. There are three cups left on the bench. She takes the two cooler ones and lets Yuka bring the one she's already holding. Inside, she puts them side by side on the cloth Shuna left for them. She can hear where Mau is at the far end of the yard. She stays to dry the last cup anyway.
+
+* * *
+
+Mau comes in with the kindling while she's still in the kitchen. The place he's been keeping it dry has left a long bit of straw on his shoulder. She waits till he's seen her, then takes it off his sleeve.
+
+“I asked Yuka if I could take you on a date,” she says. “I told her which sort I meant. She said no to that. She wants a little time to think about the rest.” ᴹᵏ
+
+The wood shifts in his arms. He gets it into the basket in one piece and keeps hold of the handle for a moment after it's down.
+
+“Did she ask about me?” he says. ᴹ
+
+“She asked what I meant. I could tell her that much myself.” ᴹᵏ
+
+He looks over at the three cups on the cloth. He picks up the one Yuka brought in and sees a dried bit of tea where her finger didn't get the whole drop. He sets it down again.
+
+“I'd like to hear what she wants from me before I say anything else.” ᴹ
+
+Makima knows how easily she could have made him answer while he was still standing there with her. She can feel he's going to keep thinking about it on the way up. She takes the cup back and puts it in the water where she can get the handle clean.
+
+“I think she'll ask you,” she says. “She didn't have to decide the rest tonight.” ᴹᵏ

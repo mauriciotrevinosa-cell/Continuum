@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 86
-## Chapter 6 — What I Can Say Yes To
+## Chapter 10 — What I Can Say Yes To
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1
 **Volume:** 86
-**Reading order:** 6
+**Reading order:** 10
 **Source episode:** S13E154
 **Continuity state:** B+505. Yuka sees a familiar ease between Mau and Makima and hears Cross's old framing again. She talks to Mai before going to Mau herself. Mau explains how strong feelings come across the shared bond and says plainly what he wants with Yuka. They discuss a boundary around private plans. Mau asks whether they can talk to people they trust with Makima there too.
 
@@ -87,7 +87,7 @@ She hears the latch as he's carrying the empty basket back to Shuna. She has the
 
 “I was trying to talk to Mai.” She smooths the end of the cloth. She has less to do with her hands than she thought she would. “Did Makima tell you what she asked me?” ʸ
 
-“She said she asked you for a date with me. She said you were thinking about it, and that she heard you say no to the date.” He lifts his end a little so she can get hers square. “She came to tell me after supper. I wanted to hear from you before I said anything else about it.” ᴹ
+“She told me you said no to the date and wanted time to think about the rest.” He lifts his end a little so she can get hers square. “She came to tell me after supper. I wanted to hear from you before I said anything else about it.” ᴹ
 
 Yuka lets the cloth rest on the bench. She can feel a small rush of relief and hasn't worked out what it means by the time he sets his end down too.
 
@@ -142,3 +142,27 @@ She thinks about the day she told them she needed help. She'd wanted everybody w
 His hand slides off the bench into her lap. She takes it and gets the cloth rolled with her other hand. “Come help me carry all this inside first,” she says. ʸ
 
 He picks up the basket and swings it onto his arm. Before she can get the roll from the bench he has it balanced across the top. That leaves her a hand to fit through his elbow. She takes it and goes in with him.
+
+* * *
+
+Makima is still helping Ori put folded cloth in the day bags for Shoko when Mau goes to find her. Ori wants to finish the last one herself, since it has to go on the top shelf and she knows which stool can get it there. Makima holds the stool while she climbs, then waits for her to get both feet back on the floor.
+
+“Can I have a minute when you've finished?” Mau asks. ᴹ
+
+Ori looks down at the stool first. “I'm finished with that one. You can use it.” ᴼ
+
+Mau picks it up and takes it out of the way. By the time he comes back, Makima has moved far enough down the shelf to leave room for them to talk.
+
+“I told Yuka I wanted to ask some people what they think about how I've been doing this,” he says. “I need to tell her about the other afternoon as well. I'd like you to be there and have time to tell it from your side.” ᴹ
+
+Makima looks at the strap on the bag Ori just put away. Her finger is still under it even though it no longer needs holding up.
+
+“Have you told her what part you want to tell?” she asks. ᴹᵏ
+
+“I told her I keep waiting until I know which feelings are mine. She should have heard it from me before I knew how to talk about it.” After a moment he adds, “I can ask her where she wants to hear it. I'd want you there either way.” ᴹ
+
+Makima has space to answer before he steps any nearer. Ori can be heard in the kitchen asking about a mark on the bottom of one of Shoko's bags. Somewhere beside her, Yuka is trying to get to the end of a strip of cloth without catching the spoon on it.
+
+“I'll come,” says Makima. “If there's something they want to ask me, I'll answer it myself.” ᴹᵏ
+
+Mau nods. He puts one hand on the end of the shelf to check it's steady before he leaves. Makima lowers the strap so the next person coming for a bag can find it without needing the stool.

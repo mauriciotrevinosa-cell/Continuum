@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 86
-## Chapter 3 — In the Same Hand
+## Chapter 7 — In the Same Hand
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1
 **Volume:** 86
-**Reading order:** 3
+**Reading order:** 7
 **Source episode:** S13E153
 **Continuity state:** B+502, six days before the lake. Rimuru and Fern start checking the ground from Yoru's notice. Mau makes time of his own to talk to Yuka in their room. He tells her what he believed he saw when she took her wedding band off and asks whether she would have come to find him if he'd stopped asking. Yuka answers as far as she can. Afterward they go back down together and keep their promise to help Ori with the ford cart.
 

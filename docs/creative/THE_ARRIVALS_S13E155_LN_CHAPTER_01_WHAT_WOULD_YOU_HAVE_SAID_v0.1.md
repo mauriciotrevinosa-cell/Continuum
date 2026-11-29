@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 86
-## Chapter 7 — What Would You Have Said?
+## Chapter 11 — What Would You Have Said?
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1
 **Volume:** 86
-**Reading order:** 7
+**Reading order:** 11
 **Source episode:** S13E155
 **Continuity state:** B+506. With Yuka and Makima's agreement, Mau asks a small group from the house for their honest opinion. They disagree about what each of the three owes the others. Makima says that she is in love with Mau and that she loves Yuka too. Mau tells Yuka in front of the others about the embrace, the kiss on his forehead and the desire that came through the bond. Makima explains how the emotional spillover grew during Mau's panic attacks and why neither of them expected it to go this far in both directions. Yuka is angry that they waited to tell her. Makima offers a contract against deliberate interference with the marriage. Yuka sets terms for plans with Makima and asks Mau for a mutual promise of fidelity with a binding pause to distinguish feelings carried by the link. Both agree to what she asks. Yuka takes the evening before they put the agreements into effect. She makes room for Makima at supper.
 
@@ -252,3 +252,25 @@ The chair is still a little farther from the table. She carries it forward the d
 She pulls their hands another inch toward her. “I'm asking you to.” ʸ
 
 At supper, Makima comes late. She'd gone upstairs with the paper and has enough time to put it away before coming down. There's a chair with a cup in front of it in the usual place. One of Yuka's feet is on the rung to keep the chair far enough out for somebody to sit. Makima takes it. Yuka takes her foot off the rung and pushes the bread where they can both reach it.
+
+* * *
+
+Upstairs that night, Mau sets the lamp where Yuka can read without holding the paper up. She'd asked Makima for it on the way up so she could see how it looked with everybody's cups and hands out of the way. When Mau comes back from putting the cloth away, Yuka has it spread out over her knee and he's got the very end of it caught under his sleeve.
+
+“Do you want me to go and get another page?” he asks. ᴹ
+
+“No. Sit a little farther down. I need to be able to see it and see you at the same time.” ʸ
+
+He does. She reads the line about the two of them going somewhere together and leaves her finger at the end of it. It was easy to say *let me come with you* at the table. She can also imagine a day when she has no desire at all to go and sit with both of them and hear herself try to keep everyone happy.
+
+“I want to be able to stay home without that being a yes,” she says. ʸ
+
+Mau looks back up from his cuff. “Then if you want us to wait, we'll wait.” ᴹ
+
+She leaves the paper open. “I might also want to go out with her on my own again. Sometimes she says funny things when she hasn't had time to work out how she meant them. I like hearing that first.” ʸ
+
+He meets her eyes. She can see he wants to say something about how much he likes that she's thinking about it. He starts to reach over and she hooks his hand toward her by two fingers, far enough to fit it under the fold on her knee.
+
+“I'm going to leave it like this till morning,” she says. “We can put the lamp out when you want.” ʸ
+
+He lets her get comfortable first. The last thing she can see before he turns the lamp down is the two lines waiting under what she wrote. In the dark the paper shifts against her leg when he finds her hand again. She folds it once and puts it on the table where she can find it in the morning.

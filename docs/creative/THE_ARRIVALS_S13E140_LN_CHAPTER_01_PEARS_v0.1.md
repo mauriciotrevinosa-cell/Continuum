@@ -5,7 +5,7 @@
 **Volume:** 85
 **Reading order:** 4
 **Source episode:** S13E140
-**Continuity state:** B+465 ("22"). The old pear tree is ready, and so is half the orchard. The whole house picks. Kamish is asked to lower the high branches and does it very carefully; Milim is asked not to shake the trees and does; Beru carries the baskets; the witches sit under the trees and are handed pears; Dabura discovers fruit picking and takes it extremely seriously. Ori runs the operation like a war. Beatrice opens the Fort's new library door, as promised, and fills the bottom shelf with books about fruit. Yuka spends the afternoon on Mau's shoulders reaching the top branches, and stops halfway through to look round at the orchard, at all of them, and goes quiet in a way he notices. She doesn't say anything yet. That evening there are pears in everything.
+**Continuity state:** B+465 ("22"). The old pear tree is ready, and so is half the orchard. The whole house picks. Kamish is asked to lower the high branches and does it very carefully; Milim is asked not to shake the trees and does; Beru carries the baskets; the witches sit under the trees and are handed pears; Dabura discovers fruit picking and takes it extremely seriously. Ori runs the operation like a war. Beatrice opens the Fort's new library door, as promised, and fills the bottom shelf with books about fruit. Makima helps with the harvest and sits with Mau and Yuka at supper. Yuka spends the afternoon on Mau's shoulders reaching the top branches, and stops halfway through to look round at the orchard, at all of them, and goes quiet in a way he notices. She doesn't say anything yet. That evening there are pears in everything.
 
 *When: B+465. "22." Under it, in Ori's hand: "HARVEST (WAR)". A drawing of a pear wearing a helmet.*
 
@@ -37,7 +37,21 @@ Kamish, under his tree, opens one eye.
 
 “Unit Four,” says Ori. “Carrying. Beru.” ᴼ
 
-Beru stands up very straight.
+Beru stands up very straight. Makima comes past him with a basket she'd taken back to Shuna to have the handle wrapped. She sets it down beside Ori's crate.
+
+“Do you have anybody taking out the bad ones?” she asks. ᴹᵏ
+
+Ori looks down at her map. “Can you do it?” ᴼ
+
+“I can do the ones from the wall if Mau brings me the basket.” ᴹᵏ
+
+Mau holds it up from the bottom so she can test the handle. “Where do you want to set up?” ᴹ
+
+“Right here. I can tell you which branches you've missed.” She tugs hard twice and gives the basket back to him. “I already have three.” ᴹᵏ
+
+“Are you going to tell me?” ᴹ
+
+“Once you bring me the basket.” ᴹᵏ
 
 “Unit Five,” says Ori, and looks at the seven witches, sitting on a blanket at the edge of the orchard with a basket of their own and no intention of moving. “Eating.” ᴼ
 
@@ -163,9 +177,7 @@ He looks up.
 
 She isn't looking at the tree. She's looking round. At the orchard. At all of it.
 
-Kamish, holding a branch down for Ori. Ori on her crate with her whistle. Dabura, at his fourth tree, organising pears by size, with Maru beside him not telling him he's enjoying himself. Rem and Umaru under the low branches, Umaru with a pear in each hand, Rem laughing at something she's said, their shoulders touching. Gojo up a ladder that Shoko is holding at the bottom, pointedly not looking at each other. DIO on the witches' blanket, writing a letter on her knee, which Mau doesn't need to ask about. Beatrice in the Fort doorway, reading her pear book. Makima on the orchard wall, with her hands in her lap, watching all of it, and, when she catches Yuka looking, raising one hand very slightly.
-
-Yuka raises one back.
+Kamish, holding a branch down for Ori. Ori on her crate with her whistle. Dabura, at his fourth tree, organising pears by size, with Maru beside him not telling him he's enjoying himself. Rem and Umaru under the low branches, Umaru with a pear in each hand, Rem laughing at something she's said, their shoulders touching. Gojo up a ladder that Shoko is holding at the bottom, pointedly not looking at each other. DIO on the witches' blanket, writing a letter on her knee, which Mau doesn't need to ask about. Beatrice in the Fort doorway, reading her pear book. Makima at the orchard wall with Shuna, pressing the bruised pears into her palm to see which of them are still good for jam. Makima catches Yuka looking and holds up two fingers, then points to a branch just over her head. Yuka reaches up and finds them both.
 
 Then she goes on looking.
 
@@ -185,9 +197,11 @@ She picks the next pear. She hands it down.
 
 But he notices. He notices for the rest of the afternoon. That every so often her hands stop in the branches. That she looks round again. That she's thinking something, slowly, all the way through, and hasn't finished yet.
 
-He doesn't ask.
+When they come to the end of the row, she says she could get down now. He starts to bend his knees and feels both her hands tighten on his shoulders.
 
-He's learned that much. When she's ready, she'll say the plain thing.
+“Or we could do the row again,” she says. ʸ
+
+He turns round and starts back the way they came.
 
 * * *
 
@@ -207,7 +221,13 @@ Dabura looks at the core a moment longer.
 
 Nobody laughs. Nobody says anything at all. But Mau sees Maru put his hand over his mouth, very quickly, and look away.
 
-Beside Mau, Yuka is eating pear tart with her foot on his under the table, and not stealing his pickles, because there aren't any; Shuna made pear relish instead. She's quiet. Still thinking.
+Beside Mau, Yuka eats pear tart with her foot on his under the table. She has already given up on stealing his pickles. Shuna made pear relish instead, and Makima has one of the jars open on her side. Mau takes it when she holds it out to him. He's halfway through putting some on his bread when he notices Yuka leaning over to watch.
+
+“You didn't want it when I offered it to you,” Makima tells her. ᴹᵏ
+
+“I didn't want a whole spoonful.” Yuka takes one bite out of Mau's piece and hands it back to him. “I wanted that much.” ʸ
+
+Makima moves the jar closer to Mau. He puts a little more on the edge Yuka bit. She looks at him, still quiet from the afternoon, and leaves her foot where it is. He lets her take the next bite before he has any himself.
 
 After supper, she takes the notebook out of her hoodie pocket and writes something in it, under *22*, at the bottom of the page.
 

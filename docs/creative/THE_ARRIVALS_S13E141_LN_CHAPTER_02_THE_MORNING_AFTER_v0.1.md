@@ -5,7 +5,7 @@
 **Volume:** 85
 **Reading order:** 7
 **Source episode:** S13E141
-**Continuity state:** B+468 ("19"). Mau and Yuka come down late and find the kitchen in use. They spend the afternoon with Ori, Frieren, Pillow and Lantern in the common room. Ori recognises their happiness from being with them. They spent the previous night talking and leave the pause in place. Ori sees that a good morning can still be theirs.
+**Continuity state:** B+468 ("19"). Mau and Yuka come down late and find the kitchen in use. They spend the afternoon with Ori, Frieren, Pillow and Lantern in the common room. Ori recognises their happiness from being with them. They spent the previous night talking and agreed to wait before trying for a child. Ori sees that a good morning can still be theirs.
 
 *When: B+468. Late morning through the afternoon.*
 

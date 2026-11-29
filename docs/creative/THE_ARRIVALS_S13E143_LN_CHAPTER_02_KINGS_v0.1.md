@@ -5,7 +5,7 @@
 **Volume:** 85
 **Reading order:** 11
 **Source episode:** S13E143
-**Continuity state:** B+471 ("16"). The first families from the north come down to the ford. Mau, Yuka, Rimuru, Maru, Tsurugi and Dabura help them get to the house. Their needs give Dabura a reason to ask Mau to sit with him on the orchard wall in the evening. He wants to know what a king is in this world, since everyone keeps calling Mau one and Mau keeps saying he isn't. They talk about it, slowly, the way Dabura talks. Dabura says on the mountain a king was the one nobody could beat; here it seems to be the one who picks pears with everyone. Then, while they talk, Dabura's hands do something on their own: the fingers of his right hand trace a shape on the stone of the wall, over and over, eight lines from a centre. He doesn't notice. Mau does. It is the wheel. Dabura has no memory of the wheel; his body does. Seed only: the Rulers took his memory and missed his hands. Mau doesn't tell him. Ciel files it.
+**Continuity state:** B+471 ("16"). The first families from the north come down to the ford. Mau, Yuka, Rimuru, Maru, Tsurugi and Dabura help them get to the house. Makima makes room for two of them at supper. Their needs give Dabura a reason to ask Mau to sit with him on the orchard wall in the evening. He wants to know what a king is in this world, since everyone keeps calling Mau one and Mau keeps saying he isn't. They talk about it, slowly, the way Dabura talks. Dabura says on the mountain a king was the one nobody could beat; here it seems to be the one who picks pears with everyone. Then, while they talk, Dabura's hands do something on their own: the fingers of his right hand trace a shape on the stone of the wall, over and over, eight lines from a centre. He doesn't notice. Mau does. It is the wheel. Dabura has no memory of the wheel; his body does. Seed only: the Rulers took his memory and missed his hands. Mau doesn't tell him. Ciel files it.
 
 *When: B+471. "16." Dabura has drawn something beside it, in the clumsy careful hand of someone who learned to write very recently: a pear.*
 
@@ -48,6 +48,20 @@ Yuka waits with Mau until the other side clears. She's got water in one boot and
 She gets her foot back into her boot. Then she puts his hand back around hers. “Want to see if there's room for two more at supper?” ʸ
 
 He does. They walk up behind the carts at the speed of the people who got out of them.
+
+By the time they reach the kitchen, Makima has found a bench the girl can get onto by herself. She keeps one end of it raised while Mau frees the rug underneath. Yuka brings over two bowls and leaves enough room under the table for the bundle.
+
+“Can we put it there?” the woman asks. “Where I can see it?” ᵃᵗᵗ
+
+Yuka gets hold of the end closest to her. The woman takes the other. Together they set it within reach of her seat.
+
+Makima comes back with her own bowl and slips into the space Mau has left on his other side. She's cut two pieces of bread for the girl. The girl eats one, wraps the other in a corner of her napkin and slips it down beside the tools. Makima looks at the bundle and splits the piece she brought for herself.
+
+“Did you carry bread in your coat when you were little?” Mau asks her, low enough for just their end of the table. ᴹ
+
+“I started here,” Makima says. “Yuka always gets the end if I leave it on my plate.” ᴹᵏ
+
+Yuka has already got two fingers around it. She breaks it off cleanly and dips half in Mau's bowl before she gives it to him. Across from them the girl unpacks the bread and eats both pieces.
 
 * * *
 

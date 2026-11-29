@@ -89,7 +89,7 @@ Ori goes first. Not on Beru's shoulder this time. On her own feet, in her boots,
 
 Then Yuka, in the hoodie, with a bag of her own she wouldn't let Mau put in the shadow.
 
-Then Mau, last, with nothing in his hands at all, because everything is in the dark at his feet.
+Then Mau, with nothing in his hands at all, because everything is in the dark at his feet. Makima falls into step on his right with two spare cups Ori asked her to keep out. She puts one of them in his hand and makes him carry it as far as the top of the road.
 
 At the top of the hill road, where the house drops out of sight, Ori stops and turns round and waves. The whole porch waves back. Gojo waves with both arms. Umaru waves the REM SAID IT banner, which she has apparently taken down from the Fort for the purpose.
 
@@ -101,9 +101,9 @@ Makima goes inside at the ridge.
 
 She walks with them at Mau's right shoulder until they stop above the ruins. At the top of the ridge she asks Noise if he'll finish the game they left set up inside. He says yes. It gives her a moment to ask Ori if she can come back out for supper if they have somewhere to sit.
 
-“Tomorrow night,” she says. ᴹᵏ
+“Tonight, if you save me a place.” ᴹᵏ
 
-“We'll be home tomorrow night,” Mau agrees. “Ori can tell you when supper is.” ᴹ
+“We'll be out all night,” says Mau. “Ori can tell you when supper is.” ᴹ
 
 “Whenever we want it,” says Ori, which gives her some room if the walk takes longer than she expects. ᴼ
 

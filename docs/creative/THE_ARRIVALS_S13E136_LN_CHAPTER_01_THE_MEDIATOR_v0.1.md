@@ -5,7 +5,7 @@
 **Volume:** 84
 **Reading order:** 40
 **Source episode:** S13E136
-**Continuity state:** B+461 ("26"), evening. Yuka's point of view. Elmesia's garden, lit. DIO with the plant, the blue dress and Ori's lucky dragon; Elmesia waiting at the foot of the narrow stair. Mau meant to stay in the little room with the soldier; within ten minutes he's been fetched down to a bench between the two of them, because neither can get a sentence out, and he ends up as mediator. He fetches his expert. The expert, Yuka, sits on the bench, eats the cakes, laughs, and says, "You two can do it." They can't. Mau asks what they want him to help with. Each gives him one small thing they are ready to have the other hear. They get far enough to ask each other the rest. Yuka and Mau leave them room to answer. DIO tells Mau he still only owes her two; the letter lie is forgiven. Mau and Yuka take their promised dance by the pool and then sit under a tree to wait. Mau settles against Yuka, and they both fall asleep. They're woken by DIO, alarmed, because it's very late and they should have been home hours ago.
+**Continuity state:** B+461 ("26"), evening. Yuka's point of view. Elmesia's garden, lit. DIO with the plant, the blue dress and Ori's lucky dragon; Elmesia waiting at the foot of the narrow stair. Mau meant to stay in the little room with the soldier; within ten minutes he's been fetched down to a bench between the two of them, because neither can get a sentence out, and he ends up as mediator. He fetches his expert. The expert, Yuka, sits on the bench, eats the cakes, laughs, and says, "You two can do it." They can't. Both ask Mau to stay and let him say what each has been trying to tell the other. He says they love each other, to their mutual mortification and Yuka's delight. He and Yuka leave them room to say it themselves. DIO tells Mau he still only owes her two; the letter lie is forgiven. Mau and Yuka take their promised dance by the pool and then sit under a tree to wait. Mau settles against Yuka, and they both fall asleep. They're woken by DIO, alarmed, because it's very late and they should have been home hours ago.
 
 *When: B+461. Evening into night. "26." Under it, in Yuka's hand: "EXPERT". Underlined.*
 
@@ -165,45 +165,41 @@ DIO looks up.
 
 “Elmesia,” he says. ᴹ
 
-Elmesia looks up too. Yuka can see her shoulders go down a little. Both of them have come here with something they can only get as far as telling him. He caught himself in the middle of trying to put it right and stays there long enough to see what happens if he asks instead.
+Elmesia looks up too.
 
-“Do you want help with the first sentence?” he asks. ᴹ
+“I'm going to say it before the cakes run out,” he says. He looks from one end of the bench to the other. “Can I?” ᴹ
 
-“Yes,” says Elmesia. ᴱˡ
+DIO looks down at the dragon in her hands. “Yes. Wait.” She turns it around so its nose points at Elmesia. “Yes.” ᴰ
 
-DIO opens her mouth. She seems surprised by how quickly the other answer came. “Help. With the first one,” she says. ᴰ
+“You can tell her what I told you,” Elmesia says. She's holding on to the very end of the shawl. ᴱˡ
 
-“Which part?” ᴹ
+Mau faces her first. “DIO loves you. The romantic way. She wants to keep writing you letters and coming here to see you, even when there's nothing wrong with the plant.” ᴹ
 
-DIO shifts the small dragon from one hand into the other. “You can tell her why I wanted to come again.” ᴰ
+DIO's neck is turning red. Elmesia opens her mouth, and before she can get a word into it Mau turns round.
 
-“Because you wanted to see her,” he says. ᴹ
+“And Elmesia loves you,” he tells DIO. “Same way. She gets up to look for the bird when she's expecting your letter. She does it even when she knows she's early.” ᴹ
 
-“Yes.” DIO sits very still. “I wanted to see you,” she says to Elmesia. “I knew where the plant was going to sit before I left home.” ᴰ
+The ends of Elmesia's ears go red at the same time as DIO's. Yuka, who was going to finish the cake in her hand, puts the whole thing down and leans forward until her forehead hits Mau's coat.
 
-Elmesia puts a finger against the rim of the pot. She's looking at DIO now. It's an improvement until Mau looks at her again and she suddenly finds a loose thread on the shawl that needs her attention.
+“You actually said it,” DIO says. ᴰ
 
-“Will you tell her the thing about the bird?” she asks him. ᴱˡ
+“You both said yes.” ᴹ
 
-“Are you going to tell her when you started doing it?” ᴹ
+“I know what I said, Mau.” DIO turns the dragon around again with great care. “I just didn't think you'd say the whole thing like that.” ᴰ
 
-“That part I'll tell her.” ᴱˡ
+Mau looks down at the top of Yuka's head. She is shaking against him.
 
-He nods. “She gets up to look for the bird,” he says to DIO. “On the days she's expecting your letter.” ᴹ
+“I did try it with the shawl first,” he says. ᴹ
 
-DIO looks up. For a moment Elmesia can still hear the fountain without anything to compete with it.
+That gets Elmesia. The shawl comes up to cover her mouth and then goes down again, because at last she wants DIO to see her face.
 
-“Do you *really*?” DIO asks. ᴰ
+“I started getting up early in the second week,” she says to DIO. “I was still telling myself I liked the quiet before breakfast.” ᴱˡ
 
-“I started the second week,” says Elmesia. “It hasn't been getting in before breakfast. I've been getting up anyway.” ᴱˡ
+“Second week?” says DIO. She's leaned far enough forward to need a hand on the bench. ᴰ
 
-Yuka tries to leave half a cake on the plate. She picks it up again so she can laugh into something. When she turns back both of them have gone red to the ears, and Mau has managed not to notice a single part of it.
+Elmesia puts hers down beside it. “Would you like to hear what I told him myself?” ᴱˡ
 
-“Would you like us to stay?” he asks. ᴹ
-
-DIO looks at Elmesia. Then at Yuka. “I'd like the other half of that cake to stay.” ᴰ
-
-Yuka puts it straight in her hand. DIO only has a moment to turn it over before Elmesia puts her other hand out, palm up on the bench. DIO looks down at it and gives it the hand with the dragon in it. Elmesia moves closer to hold both.
+DIO puts the dragon down between her feet so she can take Elmesia's hand. “I think I can manage that.” ᴰ
 
 * * *
 
@@ -249,11 +245,11 @@ She leans against him. He rests his chin on her hair, lifts it, and stays with h
 
 He puts his arm round her.
 
-“You got them looking at each other,” she says, against his hair. ʸ
+“You told two women they were in love in less time than it took you to get them to agree about a shawl,” she says, against his hair. ʸ
 
 “I know.” ᴹ
 
-“It only took the plant, the bird, and half a cake.” ʸ
+“I'm going to be thinking about the way DIO said your name for the rest of my life.” ʸ
 
 “I know.” ᴹ
 

@@ -5,7 +5,7 @@
 **Volume:** 84
 **Reading order:** 37
 **Source episode:** S13E134
-**Continuity state:** B+458 ("29"). Early morning, the kitchen, before anyone else is up. Rem comes to Mau the way she always has: first. Before the date, before the festival, she came to him; she comes now. She wants to tell Umaru she loves her. Out loud. To her face. She has said it once, to Subaru, with Mau sitting there, but never to Umaru. She's afraid, and it's not the fear of a no. It's the old one: that saying it hands Umaru something that could be used to pull her, the way Subaru once used what she was only beginning to feel. Mau tells her Umaru isn't Subaru; Umaru drags her into things because she wants her there, not because she's owed. He doesn't plan it for her. He asks her where she'd want to say it. Rem knows at once: the Fort, on the roof, where Umaru goes to watch the stars and pretends she's looking for satellites. Tonight.
+**Continuity state:** B+458 ("29"). Early morning, the kitchen, before anyone else is up. Rem comes to Mau the way she always has: first. Before the date, before the festival, she came to him; she comes now. She wants to tell Umaru she loves her. Out loud. To her face. She has said it once, to Subaru, with Mau sitting there, but never to Umaru. She's afraid, and it's not the fear of a no. It's the old one: that saying it hands Umaru something that could be used to pull her, the way Subaru once used what she was only beginning to feel. Mau tells her Umaru isn't Subaru; Umaru drags her into things because she wants her there, not because she's owed. He suggests the Fort roof, where they already watch for satellites together. Rem picks tonight and asks him and Yuka to stay near the ladder. Umaru independently asks Mau and Taihei for advice. Mau helps both of them get to the same roof.
 
 *When: B+458. "29." Very early. The notebook is still on the kitchen table where Yuka left it last night. Rem doesn't touch it.*
 
@@ -131,31 +131,11 @@ Rem puts her hand over her mouth. She's still laughing, a little. And her eyes h
 
 “How should I do it?” she says. ᴿᵉ
 
-He almost answers.
+Mau remembers the spare blanket on the Fort roof. It was still up there the last time Ori asked him for it. He'd reached for it from the ladder and Umaru had told him very loudly from below that it was *in use*, which was how he found out she had been keeping it there for Rem.
 
-He has it ready. A whole plan. It came to him while she was talking: where, when, what she should say, how to get Umaru there without her guessing. He could lay it out on the table in front of Rem like a map, every step.
+“I'd go up to the Fort roof with her,” he says. “After supper, when you can see the sky. You already go up there to talk, don't you?” ᴹ
 
-He stops.
-
-Rem hasn't told him where she'd want to be when she says it. He's already put her somewhere in his head. He keeps the plan to himself.
-
-“Where would you want to say it?” he asks instead. ᴹ
-
-Rem blinks.
-
-“It's yours,” he says. “Not mine. I'll help with anything. But I'm not going to decide it for you. Where would *you* want to be? When you say it?” ᴹ
-
-Rem looks at him for a long moment.
-
-Then her face changes. He watches it change. Watches her stop looking for an answer from him and start looking inside, for her own.
-
-It doesn't take long. He can see it come to her. He can see her see a place.
-
-“The roof,” she says. ᴿᵉ
-
-He waits.
-
-“The Fort roof,” says Rem. “At night. Umaru goes up there. Most nights, when it's clear, after everyone's gone to bed. She takes a blanket and lies on her back and looks at the stars. She says she's looking for satellites.” ᴿᵉ
+Rem looks up at him. He sees her getting over the surprise of having a place to picture. “The Fort roof,” she says. “At night. Umaru goes up there. Most nights, when it's clear, after everyone's gone to bed. She takes a blanket and lies on her back and looks at the stars. She says she's looking for satellites.” ᴿᵉ
 
 Her mouth does something soft.
 
@@ -249,21 +229,15 @@ Mau looks at the sky.
 
 It's very clear. Not a cloud. Ciel was right this morning. It'll be clear all night.
 
-He thinks about Rem at the kitchen table before the sun. *Where would you want to say it?* *The roof.* *Tonight.* He thinks about how it isn't his to say. Either half of it.
+He thinks about Rem at the kitchen table before the sun. She'd said *tonight* as soon as she could picture herself up there with Umaru. She still could, if he could get Umaru up there with a blanket and something to do with her hands.
 
-He doesn't say either half.
+“Go up on the Fort roof tonight,” he says. “Take the good blanket. I'll tell Rem where you are when you're ready.” ᴹ
 
-“Go up on the roof tonight,” he says. ᴹ
+Umaru blinks. “You'll come and get her?” ᵁ
 
-Umaru blinks.
+“I'll see that she knows. Yuka and I can sit by the ladder while you two talk.” ᴹ
 
-“The Fort roof,” says Mau. “It'll be clear. Look at the stars. The way you always do.” ᴹ
-
-“That's not *advice*,” says Umaru. “That's just what I *do*.” ᵁ
-
-“If you want to,” says Mau. “And if you'd like me to come as far as the ladder, tell me. I can bring Yuka.” ᴹ
-
-Umaru spends a little while picking a thread off her sleeve. “I'd like her to come,” she says. “You can sit next to her and be quiet until I get up there.” ᵁ
+Umaru spends a little while picking a thread off her sleeve. “I'd like her to come,” she says. “And you have to stay too. You can sit next to her and be quiet until I get up there.” ᵁ
 
 Umaru looks at him with deep suspicion.
 

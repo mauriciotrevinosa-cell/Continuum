@@ -5,7 +5,7 @@
 **Volume:** 85
 **Reading order:** 6
 **Source episode:** S13E141
-**Continuity state:** B+467 ("20"), evening into night. Yuka says she wants a family with Mau and finds that he still expects her to decide for both of them. He tells her he wants that future. They agree to leave the pause in place and ask for things they can choose together now. Mau accepts her company that night. The full conversation about what it meant to see her remove her band remains ahead of them.
+**Continuity state:** B+467 ("20"), evening into night. Yuka says she wants a family with Mau and finds that he still expects her to decide for both of them. He tells her he wants that future. They agree to wait before trying for a child and ask for things they can choose together now. Mau accepts her company that night. The full conversation about what it meant to see her remove her band remains ahead of them.
 
 *When: B+467. "20." Under it, in Yuka's hand, one word, written very small and then gone over twice so that it's darker than everything else on the page: "mine".*
 
@@ -23,7 +23,7 @@ And after supper, when the house is going in and the lamps are being lit and the
 
 He sits.
 
-He looks at her. He doesn't ask. He's learned not to ask. He just waits, with his hand in hers, the way he's waited every night for three months.
+He looks at her. They've sat here after supper often enough that he knows which hand she wants without looking down. He gives it to her with his palm open and waits for her to tell him why she's brought him out.
 
 She puts her feet on the step below so she can turn and face him. The house has been loud all evening. Even here she can hear a chair scrape that means someone else has a reason to get up. She had thought she'd be grateful if someone came out at exactly the wrong moment and gave her a reason to wait. As soon as she looks at him she finds she wants the whole minute for herself.
 
@@ -35,7 +35,7 @@ She's already decided she's going to say it out loud anyway. Writing it down isn
 
 * * *
 
-“I've been thinking about trying again,” says Yuka. ʸ
+“I've been thinking about trying for a baby again,” says Yuka. ʸ
 
 It comes out all in one breath. She'd meant to begin further back, with the orchard and the pears and how she'd had a whole afternoon that felt like something she could expect to have again.
 
@@ -89,7 +89,7 @@ It would take her half a second to put the spoon down and put her arms round him
 
 He looks up.
 
-“I want to go upstairs with you. I want to know what you'd like before we get to the part where you'd say yes to anything I asked.” She sets the spoon down. “I still want the rest. Can we give it more time?” ʸ
+“I want to go upstairs with you. I want to know what you'd like before we get to the part where you'd say yes to anything I asked.” She sets the spoon down. “I still want a family with you. Can we give that part more time?” ʸ
 
 “Yes,” he says. It's the first thing he's said all evening without looking at her hand. A moment later he reaches for it himself. “I know what I'd like tonight.” ᴹ
 

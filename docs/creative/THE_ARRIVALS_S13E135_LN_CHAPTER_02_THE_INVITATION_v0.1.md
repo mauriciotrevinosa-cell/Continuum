@@ -233,7 +233,7 @@ Two people who love each other, who have never said it, who are both so frighten
 
 And him. In the little room. *Unless you need me.*
 
-He thinks about how it went with Rem. *Where would you want to say it?* He didn't plan it. He didn't decide it. He asked, and she knew.
+He thinks about Rem with the spare blanket folded against her ribs and Umaru already up on the roof. Both had come to find him. It had been easy enough to get them to the same place once he'd heard what each of them wanted. He has no idea what he's going to do if DIO asks him to sit in the middle of the bench.
 
 He thinks about how it went with DIO, at the table. *Help me. I don't know how it's done. You've done it.*
 

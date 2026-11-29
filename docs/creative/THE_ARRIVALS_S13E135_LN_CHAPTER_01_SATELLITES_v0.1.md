@@ -9,7 +9,11 @@
 
 *When: B+458. Night, clear. Not a cloud. Ciel was right.*
 
-Mau and Yuka sit where the ladder starts, as both of them asked. They'd watched Umaru get to the top and looked up again when Rem got there. From that far down they can see a corner of the spare blanket over the edge. Rem keeps one hand on it long enough to know she can get back down if she needs to, then pulls it the rest of the way up with her.
+Mau catches Rem just as she finishes putting the cups away after supper.
+
+“She's up there,” he tells her, and gives her the spare blanket she'd left to air on the back of her chair. ᴹ
+
+Rem carries it across the yard with him. Her feet slow down when she sees the ladder. Yuka is at the foot of it with her knees pulled in to leave her room. Mau sits down beside her, close enough that Rem can set the blanket in his lap if she needs a minute. She touches his shoulder on the way past and carries it up herself.
 
 Umaru is already on the roof when Rem comes up.
 
@@ -272,7 +276,7 @@ Mau drinks his tea.
 
 “You knew,” says Rem. “Both of us. We both came to you. And you didn't tell either of us about the other one.” ᴿᵉ
 
-“It wasn't mine to tell,” says Mau. ᴹ
+“I knew you both wanted to talk. I could get you to the same roof,” says Mau. ᴹ
 
 “You and Yuka sat at the bottom of the same ladder for both of us,” says Rem. “I wasn't brave enough to ask how that had happened until this morning.” ᴿᵉ
 

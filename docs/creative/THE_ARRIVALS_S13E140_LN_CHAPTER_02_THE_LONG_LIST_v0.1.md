@@ -5,7 +5,7 @@
 **Volume:** 85
 **Reading order:** 5
 **Source episode:** S13E140
-**Continuity state:** B+466 ("21"). Yuka's point of view. The morning workshop with Mai, while Maki makes her nineteenth pin. Yuka has been thinking since the pear harvest. She asked for a breather after the false alarm before the island, close to three months ago, and Mau never once asked her to end it; he held her, and waited, and didn't make her guess. Now she has looked round the orchard at everyone she loves, at Rem and Umaru, at DIO writing letters on her knee, at Gojo up a ladder with Shoko at the bottom, and she has understood, all the way down, that she gets to stay. And she has said out loud that she let herself want a tomorrow with him. She tells Mai she thinks she's ready. Mai, who can't bear talking about this, listens anyway, and says the only useful thing: then tell him, in your own words, not his, and not the house's. Mai reminds her she'll have her own chance to say it to Mau. Yuka helps Mai work on the riding gear before joining Maki.
+**Continuity state:** B+466 ("21"). Yuka's point of view. At breakfast Makima brings her part of the first jar of pear jam. In Mai's workshop Yuka reflects on the separate decision she and Mau made after the false alarm to wait before trying for a child. She wants to bring that future up again and hear what Mau wants. Mai listens and tells her to tell him in her own words. Yuka helps Mai work on the riding gear before joining Maki.
 
 *When: B+466. A morning in Mai's workshop, after the pear harvest.*
 
@@ -21,7 +21,7 @@ Maki's nineteenth pin comes apart in her hand.
 
 Maki makes a noise like a kettle and starts again.
 
-Yuka, on her stool in the corner of the workshop with her knees drawn up and a bowl of Shuna's pear jam on a piece of bread, watches them and doesn't say anything.
+Yuka watches from her stool in the corner, with her knees drawn up and a piece of bread in her hand. Makima found her at breakfast with the first jar of Shuna's pear jam. She'd spread some on both halves of a roll so Yuka could have the amount she'd actually asked for. Yuka ate the first half beside her in the kitchen and took the other one out to the workshop.
 
 She's started coming by on mornings when there's room at Mai's bench. She remembers asking Mai to eat with her after finding Mau's comb at Shoko's. Mai brought her work and made room for another plate. Now Yuka comes for the smell of cloth and metal and something that's always slightly burnt, and to hear Mai and Maki argue in short sharp sentences that are mostly love. Sometimes there really is something for her to hold.
 
@@ -33,7 +33,7 @@ She's been thinking since yesterday. Since the orchard. Since she sat on his sho
 
 She looked round and saw everyone.
 
-That's all it was. She can't explain it better than that. She looked round at the orchard and saw them all. Rem and Umaru with their shoulders touching. DIO on the blanket writing a letter she wasn't going to tell anyone about. Gojo up a ladder and Shoko at the bottom of it, both pretending they weren't. Dabura with his pears. Beatrice in the Fort door. Makima on the wall, lifting one hand.
+That's all it was. She can't explain it better than that. She looked round at the orchard and saw them all. Rem and Umaru with their shoulders touching. DIO on the blanket writing a letter she wasn't going to tell anyone about. Gojo up a ladder and Shoko at the bottom of it, both pretending they weren't. Dabura with his pears. Beatrice in the Fort door. Makima by the wall, holding up two fingers so Yuka knew how many pears she'd missed.
 
 And Mau underneath her. Holding her up. So she could reach.
 
@@ -49,19 +49,13 @@ She's been frightened for so long that she didn't know there was another way to 
 
 * * *
 
-She thinks about the breather.
+She thinks about the baby she thought she might be carrying before the island.
 
-She asked for it before the island. After the false alarm. After hoping, and then not, and the floor going out from under her when it turned out to be nothing. She couldn't. She just couldn't. Not that part. Not then. She needed time with her feet on the ground, being close to him without that part, without the hoping, without being afraid of hoping.
+She remembers the bathroom floor and how long she sat down there after she knew. What she'd asked of Mau later was time before they tried again. On the island she still got him to carry her to breakfast. He brought her half the menu at the pool and ate off the same plate with her. When she reached for him at the end of the day, he reached back. In all that time she never had to wonder whether being close to him came with a question he'd ask the moment she seemed happy enough.
 
-And she told him. Plainly. And he said *okay*. The good kind. And he never once asked her to end it.
+The fight since then was a different thing. She thinks of her ring lying where she left it and of the first supper afterward when she had to find a way to ask him to stay in his own chair. Some days she still catches him looking at her hand before he answers. She wants to be able to talk to him about the child they used to imagine. She wants to hear his answer, even if the answer is that he needs more time now.
 
-Not once. In close to three months. Not on the island. Not after the Rulers' gate. Not in the good weeks after, when she was all over him all day. Not in the bad weeks, when she was in Ori's bed and he was in the clinic. Not in the last three weeks, with her in his lap every evening and her face in his shoulder every night.
-
-He never once made her guess whether he was waiting. He never once made her feel she owed it to him. He just held her, every night, and let her decide when.
-
-She's never thought about that properly before.
-
-She thinks about it now, in the workshop corner, with jam on her bread, and has to put the bread down.
+A drop of jam gets down as far as her wrist. She puts the bread down before it reaches Mai's clean cloth.
 
 * * *
 
@@ -93,7 +87,7 @@ Mai still doesn't turn round.
 
 Yuka tells her.
 
-Not all of it. She doesn't know how to say all of it. She tells her about the orchard. About looking round. About getting to stay. About the breather, and how long it's been, and how he never once asked.
+Not all of it. She doesn't know how to say all of it. She tells her about the orchard. About looking round. About getting to stay. About the scare before the island, and how it felt yesterday to look round the orchard and be able to imagine bringing another child out there.
 
 Mai listens.
 
@@ -103,7 +97,7 @@ Mai can't bear talking about this. Everyone knows that. Mai would rather talk ab
 
 She listens anyway.
 
-“And I think,” says Yuka, at the end, “I think I'm ready. Again. I think I want to. I think I've wanted to for a while and I didn't notice because I was busy being frightened of other things.” ʸ
+“I want to talk to him about having a baby again,” Yuka says. “Last night I could see what it might be like. All I wanted to do after that was tell him what I'd seen.” ʸ
 
 She stops.
 
@@ -129,7 +123,7 @@ She hesitates.
 
 She looks at Yuka, finally. Straight in the eye. Just for a second.
 
-“Yours,” she says. “He's been waiting three months for your words. Not anybody else's. Give him yours.” ᴹᵃ
+“Yours,” she says. “And give him a minute if he needs one. He got pretty good at waiting for you to find the words. He might have to find a few of his own.” ᴹᵃ
 
 Then she turns round again, very fast, and picks up the file, and starts filing something so hard it squeaks.
 

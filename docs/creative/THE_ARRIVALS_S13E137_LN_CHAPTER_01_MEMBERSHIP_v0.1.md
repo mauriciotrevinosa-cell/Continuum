@@ -67,7 +67,15 @@ Every member comes running. Umaru in her dressing gown. Milim, very fast. Emilia
 
 And Ori, on her crate, with her sword belted on and her notebook.
 
-Mau watches from the porch with Yuka. Most of the house watches from the porch. Fort emergencies are rare and generally worth seeing.
+Mau watches from the porch with Yuka. Makima comes out with the tea just in time for the third strike. Mau catches one of her cups before she can set the tray down on the uneven step.
+
+“DIO says it'll take her until tomorrow to forgive you.” Makima sits on his other side. “She asked me to tell you after you finished your tea.” ᴹᵏ
+
+“She said it was still two.” ᴹ
+
+“She sounded very happy about that.” ᴹᵏ
+
+Yuka gives up trying to keep a straight face and leans against his shoulder. Makima sets a cup aside for DIO, who is coming across the yard to see what Ori has done with the flower.
 
 “The Fort,” says Ori, “has identified a candidate.” ᴼ
 

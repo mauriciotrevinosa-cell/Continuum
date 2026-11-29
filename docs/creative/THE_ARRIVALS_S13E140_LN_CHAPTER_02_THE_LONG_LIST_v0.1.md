@@ -5,160 +5,156 @@
 **Volume:** 85
 **Reading order:** 5
 **Source episode:** S13E140
-**Continuity state:** B+466 ("21"). Yuka's point of view. At breakfast Makima brings her part of the first jar of pear jam. In Mai's workshop Yuka reflects on the separate decision she and Mau made after the false alarm to wait before trying for a child. She wants to bring that future up again and hear what Mau wants. Mai listens and tells her to tell him in her own words. Yuka helps Mai work on the riding gear before joining Maki.
+**Continuity state:** B+466 ("21"). Yuka shares breakfast with Mau and Makima before going to Mai's workshop. She helps Mai mark the quick-release riding harness for Momo while Maki works on a pin. Mai makes room when Yuka asks to talk. Yuka admits she wants to talk about having a child again and that she's afraid Mau will give her the answer he thinks she wants. Mai tells her how she asked Momo to fly with her and encourages Yuka to tell Mau in her own words and give him time to answer. Yuka leaves with chalk on her cuff and uses her notebook to work out the question she wants to ask.
 
-*When: B+466. A morning in Mai's workshop, after the pear harvest.*
+*When: B+466. The morning after the pear harvest.*
 
-Maki's nineteenth pin comes apart in her hand.
+Makima has a thumb under the lid of the jam jar when Yuka comes down. Shuna put paper over the top while it was still warm, and when Makima gets the lid off the paper turns with it. She looks down at the clean underside like a person who's just been handed a trick worth remembering.
 
-“*Again*,” she says, through her teeth. ᴹᵃᵏ
+“You saved me a bite?” Yuka asks. ʸ
 
-“Again,” Mai agrees, without looking up from her own bench. “You weren't holding the head. You're always thinking about the point. Think about the head.” ᴹᵃ
+“I thought you'd take Mau's. He's gone to find out why Ori's put one of the empty baskets in the middle of the stairs.” ᴹᵏ
 
-“The head is *boring*.” ᴹᵃᵏ
+Yuka takes his chair. “Then you can have half mine.” ʸ
 
-“The head is what stops it stabbing you.” ᴹᵃ
+Makima hands her a roll and holds the jar while she digs out a spoonful. The roll is warm enough to soften it. They find a piece of pear that held together and divide it with the edge of the spoon. Yuka gets the end with the skin on it, which is the part she'd have picked anyway.
 
-Maki makes a noise like a kettle and starts again.
+Mau comes back with the empty basket under an arm. He looks down at the two of them and at the bit that has dripped onto the back of Yuka's hand.
 
-Yuka watches from her stool in the corner, with her knees drawn up and a piece of bread in her hand. Makima found her at breakfast with the first jar of Shuna's pear jam. She'd spread some on both halves of a roll so Yuka could have the amount she'd actually asked for. Yuka ate the first half beside her in the kitchen and took the other one out to the workshop.
+“Did she tell you why it was there?” Makima asks. ᴹᵏ
 
-She's started coming by on mornings when there's room at Mai's bench. She remembers asking Mai to eat with her after finding Mau's comb at Shoko's. Mai brought her work and made room for another plate. Now Yuka comes for the smell of cloth and metal and something that's always slightly burnt, and to hear Mai and Maki argue in short sharp sentences that are mostly love. Sometimes there really is something for her to hold.
+“It was meant to save me a trip upstairs.” ᴹ
 
-This morning she's thinking.
+“How many did you make?” ʸ
 
-She's been thinking since yesterday. Since the orchard. Since she sat on his shoulders with her hands in the branches and looked round.
+“Two.” ᴹ
 
-* * *
+Yuka catches his sleeve before he can go on to explain what the second trip had been for. He sets the basket by his chair, bends over to kiss her, and stays bent over when she slips a hand behind his neck. Across the table Makima cuts another roll open. When Mau straightens she puts his half beside the spoon while he wipes the jam off Yuka's hand, which is still halfway up his sleeve.
 
-She looked round and saw everyone.
+“If you see Momo, I'll be at Mai's,” Yuka says, looking at the clean palm. “I promised I'd see if I could get out of the harness with one hand.” ʸ
 
-That's all it was. She can't explain it better than that. She looked round at the orchard and saw them all. Rem and Umaru with their shoulders touching. DIO on the blanket writing a letter she wasn't going to tell anyone about. Gojo up a ladder and Shoko at the bottom of it, both pretending they weren't. Dabura with his pears. Beatrice in the Fort door. Makima by the wall, holding up two fingers so Yuka knew how many pears she'd missed.
+“While holding jam in the other?” ᴹ
 
-And Mau underneath her. Holding her up. So she could reach.
+She takes a bite of his roll. “That would make it harder, so yes.” ʸ
 
-And she understood something.
+Makima pushes the jar toward her before she goes. “You may want to take this. I don't know how long Mai is going to keep you.” ᴹᵏ
 
-It came slowly. Not like a door opening. Like a tide coming in. Like she'd been standing on a beach for a long time with her feet in the water and only just noticed it was up to her knees.
-
-She gets to stay.
-
-Not *she's allowed to*. Not *nobody's making her go*. She *gets to*. All of it. The orchard and the kitchen and the Fort and the notebook. Him. All of it, for as long as there is. Nobody is going to take it. Nobody is going to make her earn it. She doesn't have to be frightened of losing it in order to keep it.
-
-She's been frightened for so long that she didn't know there was another way to hold something.
+Yuka puts the lid back on. “Come get it from me at lunch. If you leave it with Maki there won't be any left.” ʸ
 
 * * *
 
-She thinks about the baby she thought she might be carrying before the island.
+Maki has a pin in her palm by the time Yuka gets to the workshop. Yuka can see the shape from the door. The tip is so fine that it catches the light when Maki lifts it out of the crease of her hand. Then the head goes soft and she has to shake the whole thing off her fingers before it leaves a mark.
 
-She remembers the bathroom floor and how long she sat down there after she knew. What she'd asked of Mau later was time before they tried again. On the island she still got him to carry her to breakfast. He brought her half the menu at the pool and ate off the same plate with her. When she reached for him at the end of the day, he reached back. In all that time she never had to wonder whether being close to him came with a question he'd ask the moment she seemed happy enough.
+“I made four yesterday,” Maki says. ᴹᵃᵏ
 
-The fight since then was a different thing. She thinks of her ring lying where she left it and of the first supper afterward when she had to find a way to ask him to stay in his own chair. Some days she still catches him looking at her hand before he answers. She wants to be able to talk to him about the child they used to imagine. She wants to hear his answer, even if the answer is that he needs more time now.
+“I counted.” Mai holds out a strip of folded cloth. “Make one that goes through that and leaves you something to pull on when you want it back.” ᴹᵃ
 
-A drop of jam gets down as far as her wrist. She puts the bread down before it reaches Mai's clean cloth.
+Maki takes the cloth. She bites off the little length of thread at its end and spits it onto the bench.
 
-* * *
+“Some of us pull pins out with our hands,” Mai says. ᴹᵃ
 
-“You're quiet,” says Mai. ᴹᵃ
+“Some of us don't get to teach until we've been up two hours.” ᴹᵃᵏ
 
-Yuka looks up.
+Yuka sets the jar down between them. Mai catches her by the elbow before she can sit on the edge of the workbench.
 
-Mai hasn't looked round. She's still at her bench, filing something small and complicated. But she's stopped filing.
+“Use the stool. I need the whole length.” ᴹᵃ
 
-“I'm thinking,” says Yuka. ʸ
+Yuka gets down and holds the end of the red strip she gave Mai when they came back from town. Mai has made up a seat in plain cloth, with folds marked where the strap has to clear the buckle. She pulls the red strip through the loop and asks Yuka to take it out with her left hand. Yuka gets a grip on the end, turns it sideways and finds the opening with her thumb. When she pulls, the strip comes through with enough force to slap her wrist.
 
-“I know,” says Mai. “You've been thinking since yesterday. Your face does a thing.” ᴹᵃ
+“That's going to hit Momo in the face,” Yuka says. ʸ
 
-Across the workshop, Maki looks up from her twentieth pin.
+“Momo said she'd duck.” ᴹᵃ
 
-“What thing?” she says. ᴹᵃᵏ
+“Did she say that before or after it hit her in the face?” ʸ
 
-“A thing,” says Mai. “Make your pin.” ᴹᵃ
+“Before. It hit me.” ᴹᵃ
 
-Maki looks at Yuka for a long moment with her grandmother's face. Then, to Yuka's enormous surprise, she puts the pin down, and gets up, and says, “I need air,” and goes out of the workshop door and closes it behind her.
+From the other bench Maki lets out one quick laugh. Mai points at her without looking up.
 
-Leaving the two of them alone.
+“Keep your fingers closed when you do that. You're letting the point go.” ᴹᵃ
 
-Mai still doesn't turn round.
+Maki catches it before it goes and looks back down at her hand. She keeps it that way long enough for the pin to stop moving. The head comes out lopsided this time. She tries it through the cloth anyway. It goes through and stays there. She sets it down beside the new one she's already thinking about making.
 
-“Well?” she says. ᴹᵃ
+Yuka slides a foot under the stool to bring it closer. She leans her elbow against the new chalk marks. Mai knocks the underside of the bench with her knuckles and Yuka lifts her sleeve. There are three white marks above her cuff.
 
-* * *
+“Do you have a minute?” Yuka asks. ʸ
 
-Yuka tells her.
+Mai looks from the cuff to her face. “I've got as long as the strap takes. I can find another strap.” ᴹᵃ
 
-Not all of it. She doesn't know how to say all of it. She tells her about the orchard. About looking round. About getting to stay. About the scare before the island, and how it felt yesterday to look round the orchard and be able to imagine bringing another child out there.
+Yuka looks across the room. Maki is already looking back at her.
 
-Mai listens.
+“Want the door shut?” Maki asks. ᴹᵃᵏ
 
-She puts the file down. She sits on her stool with her back to Yuka and her hands flat on the bench, and listens, and doesn't say anything, and Yuka can see from the back of her neck that she would rather be absolutely anywhere else in the world.
+“Just for a bit.” ʸ
 
-Mai can't bear talking about this. Everyone knows that. Mai would rather talk about load-bearing joins for an hour than say one word about anything to do with anybody's heart.
-
-She listens anyway.
-
-“I want to talk to him about having a baby again,” Yuka says. “Last night I could see what it might be like. All I wanted to do after that was tell him what I'd seen.” ʸ
-
-She stops.
-
-“That's all,” she says. ʸ
+Maki slips the cloth with the pin into her pocket. She takes the jam on her way out. “Then I'm taking my part now.” ᴹᵃᵏ
 
 * * *
 
-Mai is quiet for a long time.
+Mai turns the stool so Yuka can sit across from her. She puts the buckle down and pulls the strip far enough through the seat that they can both leave it where it is.
 
-Then she turns round on her stool.
+“On the tree yesterday, when I was on Mau's shoulders,” Yuka says. “I thought about him going out there with another kid on his shoulders one day. Both his hands around their ankles, same as he does with Ori. I wanted to tell him about it.” ʸ
 
-Her face is exactly the colour Yuka expected. She's looking at a point somewhere over Yuka's left shoulder. But she's turned round.
+“Did you?” ᴹᵃ
 
-“Then tell him,” she says. ᴹᵃ
+“I handed him a pear. I'd already eaten half of it.” ʸ
 
-Yuka looks at her.
+“Did he eat the other half?” ᴹᵃ
 
-“That's all,” says Mai. “That's my whole advice. I'm not going to say anything else about it. Ever. I'm going to pretend this conversation never happened. But tell him.” ᴹᵃ
+“Of course he did.” Yuka smiles before she can help it. “I'd forgotten I could think about that and be happy. The last time I let myself get that far I ended up on the bathroom floor. I asked him if we could wait to try again. He's let me have all the time I asked for.” ʸ
 
-She hesitates.
+Mai lets her sit with that for a moment. “So what's the question you need him for?” ᴹᵃ
 
-“In your own words,” she says. “Not his. You'll want to say it the way he'd say it, carefully, so it doesn't land wrong. Don't. And not the house's words either. Not Umaru's, or Maki's, or anyone's. Don't go and ask anyone else how to say it. You've already asked me, and I'm telling you not to ask anyone else.” ᴹᵃ
+“I don't know if he can see it right now.” Yuka looks down at her ring. “I could ask him if he still wants it and he'd say yes before I'd got the words out. He used to say yes like that when I asked him to come upstairs after the fight. One night I got all the way to the top and turned round and he was still at the bottom. He'd said yes. He was still trying to make his feet go.” ʸ
 
-She looks at Yuka, finally. Straight in the eye. Just for a second.
+Mai puts one hand down beside hers. Yuka can fit two fingers under it without having to pick it up.
 
-“Yours,” she says. “And give him a minute if he needs one. He got pretty good at waiting for you to find the words. He might have to find a few of his own.” ᴹᵃ
+“What'd you do?” ᴹᵃ
 
-Then she turns round again, very fast, and picks up the file, and starts filing something so hard it squeaks.
+“Went back down. We sat there.” ʸ
+
+“Did he stay?” ᴹᵃ
+
+“Until I fell asleep on him. He woke me up when he was ready to go to bed. We went up together.” ʸ
+
+Mai pulls a bit of loose thread off the front of her skirt. “Momo knew I'd been working on that buckle for her. I never told her why I needed two places on the seat. And when she asked what all the extra cloth was for, I said I could use it for her broom.” ᴹᵃ
+
+Yuka lifts her head. “You did not.” ʸ
+
+“I did. She threaded the whole thing through my belt and asked what part of a broom she was looking at.” Mai gives Yuka just enough time to picture it. “So I told her I'd made two seats because I wanted to go with her. She took her time. I got to sit there with a buckle closing on my trousers while she thought about it.” ᴹᵃ
+
+“What did she say?” ʸ
+
+“She asked which one was hers. Then she asked whether we could try it here first.” Mai reaches for the cloth with her free hand and opens the edge so Yuka can see the two sets of marks. “I can do something with that. I'd still be out here making buckles for a broom if she'd just said whatever you like.” ᴹᵃ
+
+Yuka runs a finger along the inside of the fold. In her head she's back on the stairs, with Mau at her feet and his face turned toward the window so he can keep listening while the light goes. She can ask him to sit with her somewhere he doesn't have to get up for a while.
+
+“I want him to know I still want that with him. I want to hear what he wants when he has time to think.” ʸ
+
+“Tell him that part first,” Mai says. “You were doing fine until you started trying to find a way he'd have to say yes to. Yours, Yuka. Give him yours. You'll get to hear his.” ᴹᵃ
+
+Yuka has to blink hard before she can find the end of the strip again. Mai turns it so she can get hold of it.
+
+“God, I love you,” Yuka says. ʸ
+
+“Love you too. Get your elbow off my bench again.” ᴹᵃ
+
+Yuka lifts it. Mai takes a pencil and scrapes the chalk from her cuff with the flat of it, one mark at a time, and puts it back on the cloth where it belongs. There's still white caught in the weave of Yuka's cuff. She forgets to hold still at the last one. Mai has to do it twice. They both start laughing when the pencil gets caught in a thread.
 
 * * *
 
-Yuka sits in the corner with her bread and jam. There is a dent on the bench where Mai put down the edge of a buckle and leaned on it trying to make it take a straighter turn. Yuka runs the side of her thumb along the dent and thinks about how much she'd like to hear Mau come up the steps. He'd see the jam on her hand and get her something to wipe it off before he asked what she was doing here.
+Maki comes back with a spoon in the jar and a new pin between two fingers. She presses it through the fold Mai is holding open and pulls it out by the head so they can both see it come free. Then she puts it through the other side and leaves it there for them.
 
-“Do you ever know before you ask?” Yuka says. ʸ
+“Keep that one,” she says. “You can give it back when you've got the stitch in.” ᴹᵃᵏ
 
-The file stops. It takes Mai a second to decide which of them Yuka's asking about.
+“You sure?” asks Mai. ᴹᵃ
 
-“I knew what I wanted,” she says. “I still needed to know if Momo would say yes.” ᴹᵃ
+“I can make another one now.” ᴹᵃᵏ
 
-Yuka looks at the buckle. “Did she?” ʸ
+Mai sets the cloth down with the pin in it where it won't be moved. Yuka picks up the jam and holds it up to the window. There's a spoonful caught all the way down one side of the glass.
 
-“She asked me why I'd spent a morning making two sets of gear if I meant to fly alone.” ᴹᵃ
+“She said she'd come for this at lunch,” Yuka says. ʸ
 
-Yuka can hear the bit of the answer Mai is choosing to leave out. She sets down the bread and goes to look for a cloth.
+Maki puts the spoon in Yuka's hand. “Well, it was good while she had it.” ᴹᵃᵏ
 
-“What does that one need?” she asks, coming back with it. ʸ
-
-“Hold it straight. Good. Now turn it round for me.” ᴹᵃ
-
-She does. Mai has her start with exactly the piece she thinks she'll get wrong, and stays where she can see her do it. By the time Yuka finds the jam again she's got another strip of fabric looped over her wrist so Momo can see what they changed. She wipes her hand before she touches it. She thinks she can ask Mau to come and sit with her whenever she wants to tell him. That part she'd be able to say right now.
-
-* * *
-
-Maki comes back in from her air.
-
-She looks at Yuka in the corner with the strap looped round her wrist. She looks at Mai at her bench, filing something into dust. She doesn't ask.
-
-She sits down at her own bench and picks up a fresh pin.
-
-“Think about the head,” says Mai, without looking up. ᴹᵃ
-
-Maki thinks about the head.
-
-The twentieth pin holds.
+Yuka finds Makima in the kitchen and gives her the last of it on warm bread. Later, with Mau asleep against her, she opens the notebook far enough to write a line under the one from the orchard. She starts a second and sees that she's already trying to write down what he'll say. She closes it on the one line and slips it under her pillow.

@@ -5,7 +5,7 @@
 **Volume:** 86
 **Reading order:** 1
 **Source episode:** S13E151
-**Continuity state:** The morning after Yoru's extension through B+490. Mau returns Ori's carved dragon. The new notebook takes its first entries from the house's actual plans. Makima helps Chloe and Ori try out the path on Ori's map. Yuta and Noise make space for Rika's unfinished ring work. The ford begins to take up the next few mornings.
+**Continuity state:** The morning after Yoru's extension through B+490. Mau returns Ori's carved dragon. Makima calls the household together about Yoru, recommends a single fighter on the ground and asks Mau privately how he wants her nearby. The new notebook takes its first entries from the house's actual plans. Makima helps Chloe and Ori try out the path on Ori's map. Yuta and Noise make space for Rika's unfinished ring work. The ford begins to take up the next few mornings.
 
 *When: B+488–490. The first three days after the ninety-day countdown ends.*
 
@@ -48,6 +48,104 @@ Makima comes down with the end of a loaf and a letter DIO hasn't sealed yet.
 DIO holds the paper up, where Makima can get the last four lines but not the rest. “Some of it is about her garden.” ᴰ
 
 Mau turns back to Ori. She has put her finger over the empty part on the page. He's been sitting close enough to hear DIO turn the letter over twice. He hears Makima ask whether the sprout Elmesia mentioned is on the side they can see from the steps. Yuka takes the knife off his plate and leaves him the last bit of his bread.
+
+“Can I have the table back after lunch?” Makima asks. “I'd like to talk about what happened in the yard. If somebody was out there yesterday, I'd like them to hear it.” ᴹᵏ
+
+DIO lowers the letter. “Did you hear something the rest of us missed?” ᴰ
+
+“I saw where she looked before she asked him why he'd gone to the basin. I should've said something when we came in.” ᴹᵏ
+
+Ori opens the book again. Makima pulls another chair over with one hand so Ori can sit where she can still eat.
+
+* * *
+
+The bowl in the middle of the table still has pears in it. Gojo reaches for one as Makima asks if he remembers where he was standing when Yoru came up the hill.
+
+“By the orchard wall. Shoko was behind me.” He looks at Shoko to check. “If she'd tried to come through, she would've got to me first.” ᴳ
+
+“Did you pick that spot so Mau would have time to move?” asks Makima. ᴹᵏ
+
+“So he could finish what he was saying. After that he could do whatever he wanted.” ᴳ
+
+Makima turns the pear in her hand over once and sets it down in front of her. There's a mark on the bottom where it grew up against a branch.
+
+“Think what she'd have in her hand if she could make a weapon out of you.” ᴹᵏ
+
+Gojo has his thumb under the stem of his pear. He leaves it there. “Can she?” ᴳ
+
+“If she believes you're hers, yes. A piece of fruit she buys, a thing someone gives her, a person she thinks she's won. To her those can all be possessions. What you think you agreed to can be entirely different. She'd name what she wanted to make, and she'd be holding a weapon made out of you.” She puts her hand flat beside the pear. “Then she'd turn it on him.” ᴹᵏ
+
+Across the table Jin-Woo takes his glass away from the edge where his son would normally put it. “So if I went in to pull Satoru out and lost to her?” ᴶʷ
+
+“She might count the defeat as taking you. I can't tell you which thing would convince her until I see her try it. I've seen people mistake that for a reason to gamble on what she thinks.” ᴹᵏ
+
+“And you don't know what she'd get out of having one of us,” says Gojo. ᴳ
+
+“I don't know what she'd get from your technique. I know what she'd get from him seeing you in her hand.” Makima looks at Mau. “She'd find that out too.” ᴹᵏ
+
+He'd been looking at Gojo. It takes him a moment to get his eyes across the intervening place at the table. Yuka pulls his water toward him. He drinks before she has to ask him to.
+
+Maki leans one shoulder against the back of her chair. “Does it matter how strong the person is before she touches them?” ᴹᵃᵏ
+
+“It matters how much guilt goes into making the weapon. If giving up a thing costs you, it can make something much stronger. That's separate from how strong Yoru is herself. Fear of war feeds her. The more terrible a war gets and the more people have reason to fear it, the more she has to draw on. If she can make everybody on both sides believe the next loss will be worse than the last, it makes a difference.” ᴹᵏ
+
+A cart goes by far enough away that they hear the wheels change when it gets to the hard road. Ori puts her pencil down. She turns to an empty page, the one she'd wanted to put the countdown on that morning. She makes room at the top for the date when it comes.
+
+“Is that why she looked at everyone yesterday?” asks Frieren. ᶠ
+
+“I think she really did come for him,” says Makima. She doesn't have to look at Mau to find him this time. “She saw what he did at the warehouse and at the quarry. She waited ninety days and came to ask him why he didn't enjoy himself at the basin. She could find other people who would fight her. Right now she thinks he's the only person who can give her the war she wants. She hasn't tried to make him into a weapon. She wants him on his feet, making choices.” ᴹᵏ
+
+“Until his choices get tiresome,” says Maki. ᴹᵃᵏ
+
+“Yes.” The answer comes out before Makima can decide whether looking at Mau will make it harder for him to hear it. “If she changes her mind, I want him to have a chance to find that out without going through somebody he loves to reach her.” ᴹᵏ
+
+Yuka puts her elbows on the table. “Say how you'd have us go.” ʸ
+
+“I'd have all of us hear the notice and hear her terms. Once the fighting ground is agreed, I'd send Mau onto it by himself.” Makima has wanted to tell him the first half since she sat down. The second is harder with his wife looking straight at her. “If Yoru sees Gojo come down after him, she gets a second fight and a chance to take something she can use against Mau. I'd keep everybody else somewhere they can see the approaches and call back to the house. We can choose where when we know the ground.” ᴹᵏ
+
+“I'm coming for the terms,” Yuka says. “I'm coming when she brings the date, too, if I'm here to hear it.” ʸ
+
+Mau can see where she took hold of the table. He moves his cup so she can let go if she wants to.
+
+“I want you there,” he says. ᴹ
+
+Rimuru points at the top of Ori's new page. “We can get people to the same place to hear a date. For the rest we need a place first. As soon as we get it, I'm going to ask who lives in reach and what they need to know.” ᴿ
+
+“And when she says what she wants from me,” Mau says, “I'd like to hear the whole thing before anybody tells her yes. She can say it with you there.” ᴹ
+
+Ori picks up the pencil. “Can I write that?” ᴼ
+
+“You can put it down as something I want,” he says. ᴹ
+
+Gojo splits his pear with his thumb and gives half to Shoko. “Write down that I'm coming to listen. Shoko'll want to know if I've understood my instructions.” ᴳ
+
+“I was going to ask when you planned to give me my half,” Shoko says. ˢʰ
+
+Gojo gives her the larger one, which he had been keeping.
+
+* * *
+
+Mau takes Makima's cup before she can put the others inside it. The tea has gone cold but there is still enough in it to drink. He carries it out with his own so she can sit on the back steps without having to go round by the kitchen again.
+
+“I was hoping you'd tell me to take somebody,” he says. ᴹ
+
+“I spent last night trying to think of who I could safely tell you to take.” ᴹᵏ
+
+He sets the cups one step higher than their knees. “Did you get as far as asking yourself?” ᴹ
+
+“First.” She sees his mouth lift. She'd like to leave him with that one answer, light enough to carry in when they get up. “If my body's beside you, it's something else she can reach. I can be at the table inside you. If you want someone there, you can ask me.” ᴹᵏ
+
+He takes a drink of the cold tea. There's enough wind around the steps now to get under his sleeve. He watches the steam that comes from a vent by the kitchen window. Somebody's put more water on.
+
+“Can you ask me again when we know when?” he says. “I'll have had time to think about what I want you to hear.” ᴹ
+
+Makima gets both hands around her cup. “I can wait for you to ask. I'd still want to know what you had for breakfast that day.” ᴹᵏ
+
+“You'll have to ask me early. Shuna changes what goes in the eggs if you watch her.” ᴹ
+
+They hear a knife come down on a board. Mau tilts his head toward the window and waits for it to happen again. “Onions,” he says. ᴹ
+
+Makima listens. Somebody near the stove tells Shuna she is going to make Ori pick them all out again. Mau turns to see if she heard the same thing. He stays on the step until Makima has finished her tea, even when the warm cups start coming round inside.
 
 * * *
 
@@ -101,7 +199,7 @@ Mau tells Yuta. He doesn't tell him how long Noise waited before he asked if the
 
 Mau stays with Yuta until he's got the katana wrapped again. They take the long way back, past the bench by the common-room door. Yuka is trying to fit a cushion between Shoko's ankle and the edge of the chair. When she sees Mau, she uses both hands to make him come close enough that Shoko has to lift her foot anyway.
 
-Ori brings the notebook over after supper. There isn't anything about Yoru in the first three pages. A damp mark on the corner of the middle one is where they put the plates while she wrote down the way from the stones to the kitchen. She shows Mau that tomorrow she's left a whole line for the ford.
+Ori brings the notebook over after supper. She has put *hear the whole thing first* on the page she started when Makima had the table. The place she left at the top for the date is still empty. On the next page there's a damp corner where they put the plates while she wrote down the way from the stones to the kitchen. She shows Mau that tomorrow she's left a whole line for the ford.
 
 “Do you think they'll need the cart there again?” she asks. ᴼ
 

@@ -5,7 +5,7 @@
 **Volume:** 86
 **Reading order:** 3
 **Source episode:** S13E151
-**Continuity state:** B+494, seven days after *Not Yet*. Asa is the one speaking in the body she shares with Yoru when she brings the first notice. The date is B+508 at dawn, fourteen days away. Yoru will give the location herself a week in advance. The promise made in B+487 is still in force. At the northern ford, Mau wants to help Yuka with the work and has trouble trusting the morning after. They make a small plan he can ask for himself.
+**Continuity state:** B+494, seven days after *Not Yet*. Asa is the one speaking in the body she shares with Yoru when she brings the first notice. The household gathers to hear the date, B+508 at dawn, fourteen days away. Makima starts holding back a question she wants to ask Mau. Yoru will give the location herself a week in advance. The promise made in B+487 is still in force. At the northern ford, Mau wants to help Yuka with the work and has trouble trusting the morning after. They make a small plan he can ask for himself.
 
 *When: B+494. Morning at the northern ford, then home.*
 
@@ -69,6 +69,16 @@ Asa, in front this time. She has the pack over one shoulder so she can get it of
 
 “I think so. I had to start again twice.” ᴬˢ
 
+The gate is still shut. Asa can see Ori trying to get down from the cart, and she makes to move over before she catches sight of the people coming out behind it.
+
+“Would you wait while I get everybody?” Mau asks. “They've been waiting to hear this too.” ᴹ
+
+Asa rubs the repaired strap with her thumb. “I can wait.” ᴬˢ
+
+Rimuru goes as far as the workshop door. Ori gets to the porch ahead of him and calls up to the Fort. Shoko comes out without her coat and Gojo brings it out after her. Jin-Woo walks over from the south path with Hae-In. Frieren has Himmel's hand behind her back. By the time Maki and Mai come round from the workshop, people have filled the stretch of gravel between Mau and the cart. Shuna stands at the back beside Shion, still in her apron. Nobody asks Asa to repeat herself. She hasn't had to start yet.
+
+Makima comes to the side of the cart, where she can see Asa's face and both of Mau's hands. The cart cloth is caught on a nail. She reaches for the corner and holds it out of the wind.
+
 Ori climbs off the back of the cart. She has one hand spread on Beru's shoulder so she can reach the ground without stepping on anything they've brought home.
 
 “Have you come to eat?” she asks. ᴼ
@@ -79,7 +89,11 @@ Ori looks at him. He can see her working out whether she'll have to bring the no
 
 “Fourteen days from today,” says Asa. “At dawn. Yoru's going to come back herself next week to say where it is. I thought you should be able to count all fourteen.” ᴬˢ
 
-Mau waits a second for the small change in her face that means someone else wants to use it. Asa stands very straight and holds her strap. He can still see the green thread.
+Someone behind Mau gets as far as saying “At dawn” and stops. Shoko puts her arm into the sleeve Gojo has been holding out for her. At the first visit they'd all had somewhere to stand and an hour to get there. Asa has given them an actual morning. Mau looks at the green thread on the pack. A week ago he had handed her the bag new. A week can already have done that much to it.
+
+Mau feels Yuka's hand on the handle of the cart, just beside his. He lets go of the wood and takes it. He lifts his head.
+
+He waits a second for the small change in her face that means someone else wants to use it. Asa stands very straight and holds her strap. He can still see the green thread.
 
 “When you come back next week, can I ask to speak to you after she's finished?” he asks. ᴹ
 
@@ -94,6 +108,18 @@ He thinks of looking for somebody who hasn't come to a place he picked out in ad
 “Can I just watch her do it once?” ᴬˢ
 
 “You can ask.” Yuka waits until Asa lifts the pack before she gathers up the cloth to go in with her. ʸ
+
+* * *
+
+Makima stays by the cart while everyone moves. There's a little flour on Mau's sleeve where Yuka put the basket in his hands. He has already asked Asa what he wants to ask her on the day she comes back. Makima has thought about where she'll be on that morning since he asked her to wait. There's a question she wants to ask him now. Will he come find her the night before, even if he's got as far as deciding to go on his own?
+
+He turns toward her. For a second she thinks she's put it straight into his head. She frees the cloth from the nail and looks for the hole it made.
+
+“Do you need help with it?” Mau asks. ᴹ
+
+“I've got it. Can you take the basket in?” ᴹᵏ
+
+He takes it. She finds the hole after he's gone. The cloth is so loose along that edge that she can fit a whole finger through. She takes it off and brings it to Shuna, who is showing Asa how far she'll have to unpick her first row.
 
 * * *
 

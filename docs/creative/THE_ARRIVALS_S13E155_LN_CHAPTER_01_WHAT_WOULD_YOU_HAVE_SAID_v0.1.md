@@ -233,7 +233,11 @@ She has to think about what time it's going to be in the kitchen for a second. T
 
 When the others have left, Mau is still sitting where Yuka can reach him. Makima has her cup in one hand and the fold of paper in the other. She sees him look at her and then back at his wife. She can feel a whole part of him warming toward her and a whole part coming up against something too large to explain. For once she leaves him time to decide what he wants to say in front of her.
 
-“I felt it before,” Mau says. He looks at the cup Makima's holding and then at her face. “I hear you now.” ᴹ
+“There was something before that,” Mau says. “When you gave me the rag for the cart. I thought you were going to ask me to come back.” ᴹ
+
+Makima looks down at the cup. She'd put it down very carefully that day. “I wanted you to come back. I'd been trying to keep some of it to myself since Asa gave us the date. I didn't know you could feel it.” ᴹᵏ
+
+“I didn't know what I felt until you said it just now.” He looks up at her. “I hear you now.” ᴹ
 
 She nods. She'd wanted him to hear it for a long time. There is more to that feeling than she had thought there would be. She leaves with the paper folded the same way it was when she came in.
 

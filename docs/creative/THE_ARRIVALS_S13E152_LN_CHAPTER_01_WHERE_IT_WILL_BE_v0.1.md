@@ -5,7 +5,7 @@
 **Volume:** 86
 **Reading order:** 6
 **Source episode:** S13E152
-**Continuity state:** B+501. Seven days after Asa's initial notice. Asa greets Ori, then Yoru takes control of the same body and names the dry lakebed beyond the basin. The date remains B+508 at dawn. The terms and the fight remain ahead. Mau and Yuka are living together. He can tell her that he is frightened and still cannot talk through what she said about marrying him.
+**Continuity state:** B+501. Seven days after Asa's initial notice. Asa greets Ori, then Yoru takes control of the same body before the gathered house and names the dry lakebed beyond the basin. The date remains B+508 at dawn. The terms and the fight remain ahead. Mau and Yuka are living together. He can tell her that he is frightened and still cannot talk through what she said about marrying him.
 
 *When: B+501. Late afternoon.*
 
@@ -69,6 +69,8 @@ She does the second one very slowly, in case he has another thing to say.
 
 They hear Beru before they get to the gate. He has Ori's notebook in his hands, flat across his palms, waiting for her to decide how much of the conversation should go in it. Behind him, Gojo looks over the road and leaves the gate shut. Asa stops on the far side with the pack over the same shoulder as last time. The strap has a new patch the colour of the thread she chose. Ori comes close enough to the gate to see it.
 
+The others are coming out of the house too. Rimuru sets the cart block down beside the path and takes up the bit of fence past Gojo. Maki and Yuta come round the other side. Frieren brings the witches from the terrace, and Umaru keeps one arm out so that the people behind her can see where to stop without coming out onto the road. Makima leaves a place for Shuna beside her. She had seen her pointing out a missed stitch to Asa through the kitchen window. Now Shuna is looking straight at the green patch.
+
 “It stayed on.” Ori points to the end that was frayed last week. ᴼ
 
 “Shuna held the other end while I sewed it,” Asa says. She touches the patch with two fingers. “I wanted to show you before she started talking.” ᴬˢ
@@ -107,9 +109,17 @@ Mau thinks of the name on the map. His head is full of another place he can find
 
 “The lakebed,” he says. ᴹ
 
-“At dawn. One week.” Yoru takes her hand off the latch. ʷᵈ
+“At dawn. One week,” says Yoru. ʷᵈ
 
 Ori says all four words over before she writes them down.
+
+“I thought having an address might make you all look happier,” she says. Her eye moves over the group at the gate and comes back to Mau. “How many more times do you get to tell him good night?” ʷᵈ
+
+It goes quiet far enough back that Mau can hear one of the baskets settle where he left it on the porch. The first time Yoru came up this road there hadn't been a place they could picture without her. Now they all have the same white line of rock to look at in their heads.
+
+“Seven before the lake,” says Yuka. “Have you finished telling us about that morning?” ʸ
+
+Yoru lets her have the silence after it. She does take her hand off the latch.
 
 “What can I tell the people who are coming with me?” Mau asks. “You said you'd give us rules too.” ᴹ
 

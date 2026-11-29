@@ -53,6 +53,14 @@ Mau laughs. DIO puts the paper in his hand, open at the corner with the soil. He
 
 Across the porch Yuka has got her legs between the bench and the wall where somebody left a gap exactly her size. She hooks a finger in Mau's cuff when he goes past. He gets himself wedged beside her without making her get up for him. She tucks her feet under his leg and makes the pleased little sound she makes when he's got to stay put until she lets him out. He was going to offer DIO his pencil. A second later she walks by with her own.
 
+DIO takes her reply to Makima when she comes back from the kitchen. There's a line on the back she wants Makima to read before she sends it to Elmesia. Makima reads it twice.
+
+“You put a dot on the end,” she says. ᴹᵏ
+
+“Because she can answer if she wants.” DIO follows her eyes across the porch. Yuka has made a little room for Mau to turn. He gets his arm behind her without either of them having to stand up. DIO turns the letter round. “It's still a question. I know. Come and see if it looks better someplace else.” ᴰ
+
+Makima takes her cup and follows DIO to the far end. She'd been about to ask Mau what was in his that smelled so good. He would have handed it to her and asked if she wanted to finish it. She can have a cup herself when she goes in. In the sun there is enough room for DIO to lay the whole letter flat. Makima shifts her chair so they can each get an elbow on the rail and looks for a place DIO might like to put her question.
+
 * * *
 
 By B+497 there are two carts waiting on opposite banks. The larger one belongs to a family that came down the north road after dark. They ask how long they'll have to wait where they are.

@@ -5,7 +5,7 @@
 **Volume:** 86
 **Reading order:** 12
 **Source episode:** S13E155
-**Continuity state:** B+507, the day before the lake. Household preparations and a visit to the outer ridge make Mau and Yuka decide where they want to see each other before he goes down. Yuka, Makima and Mau put both agreements into effect before supper. The marital vow requires Mau to pause and distinguish his feelings from Makima's before acting on romantic impulses through the link. Makima keeps her plans with Ori. With Yuka's knowledge, Mau invites Makima to stay at the inner table when he leaves tomorrow. The terms of the fight are still to be established with Yoru at dawn.
+**Continuity state:** B+507, the day before the lake. Household preparations and a visit to the outer ridge make Mau and Yuka decide where they want to see each other before he goes down. Yuka, Makima and Mau put both agreements into effect before supper. The marital vow requires Mau to pause and distinguish his feelings from Makima's before acting on romantic impulses through the link. Makima keeps her plans with Ori. With Yuka's knowledge, Mau invites Makima to stay at the inner table when he leaves tomorrow. The household is coming for the terms at dawn. Mau's plan, the terms of the fight and the fight itself are open for the next volume.
 
 *When: B+507. The day before Yoru comes to the lake.*
 
@@ -43,7 +43,13 @@ Yuka gets down off the cart beside him. The ground falls far enough away that sh
 
 “Yes.” ᴹ
 
-She leads him down as far as the bit where the grass turns in the wind and points them out one at a time. The first is too low to see from the lake bed. The second is on the path where Fern has just gone. The third is a shelf with a big flat stone at one end, far enough back that a person coming up the trail will have a whole ridge between them and the flat. Yuka puts her hand on the stone.
+She leads him down as far as the bit where the grass turns in the wind and points them out one at a time. The first is too low to see from the lake bed. The second is on the path where Fern has just gone. The third is a shelf with a big flat stone at one end, far enough back that a person coming up the trail will have a whole ridge between them and the flat. Yuka puts her hand on the stone. Fern calls up to ask how many people they'll need room for.
+
+“All of us who are coming to hear her,” Yuka calls down. “Is there room to stand on this side without going over the rise?” ʸ
+
+“I'll walk it with Rimuru. Leave a space where you can hear Asa if she asks to speak.” ᶠᵉ
+
+Yuka gives the shelf another look. Nobody down below will have to come through the people standing on it to reach the road. She's glad Fern has thought of Asa coming up the way they did.
 
 “Would you see me from where you're going?” ʸ
 
@@ -158,3 +164,5 @@ He takes her hand off his shirt and keeps it. “Before I put mine on?” ᴹ
 “Before you see how far you can get without making a sound.” ʸ
 
 He has time to tell her he was going to get both of them washed and put out by the end of the bed. Instead he goes up behind her to see how she's left them. They're right by his. She'd turned all four toes toward the door. He doesn't have to move a single one.
+
+**End of Volume 86.**

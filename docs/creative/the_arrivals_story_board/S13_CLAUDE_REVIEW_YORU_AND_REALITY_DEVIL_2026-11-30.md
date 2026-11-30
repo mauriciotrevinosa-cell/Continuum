@@ -6,6 +6,36 @@
 
 ---
 
+## Decisiones de Mauri (2026-11-30, respuesta a esta revisión)
+
+Estas decisiones mandan sobre cualquier propuesta de abajo que las contradiga.
+
+**Guerra del lago**
+- **Satella.** Entra a hablar con ellos y le ofrece la protección. Mau la rechaza diciendo que va a volver, y esa respuesta la satisface. La protección nunca se activa.
+- **Cómo escala Yoru.** Al principio Yoru puede no lograr literalmente nada. Pero cuanta más gente le teme a Mau y a su conflicto, más se convierte ese miedo en un arma que Yoru puede usar. Desde ahí la guerra escala.
+- **"No murió nadie."** Aplica a todos los humanos e híbridos. Yoru, Power y algunos fiends cuentan como personas, porque Mau los percibe así. Los Devils que mueren vuelven a Hell.
+- **Aki y Cosmo: opción A.** Es el momento justo antes del burnout. Para Mau es el "error" que no es un error.
+
+**Reality Devil**
+- **La historia recreada.** Casi uno a uno con la de ellos, con dos diferencias: no recuerdan la Casa ni a su gente, y Mau nunca estuvo con Yuka. Lo que sí recuerdan es a Makima queriéndolo, a él negándose, luego la convivencia, luego el contrato, y así hasta el beso.
+- **La Parte 1 de Chainsaw Man va casi uno a uno, alargada.** Hay que darle más espacio y respetar sus sucesos:
+  - Lo del Gun Devil sucede antes de la muerte de Aki.
+  - **Aki sí muere, todavía a manos de Denji.**
+  - Mau no interviene con Reze hasta el final de su arco. Reze puede moverse un poco en la línea de tiempo.
+  - La Parte 1 dura unos **4 años**. La muerte de Aki cae a la mitad; su plazo de dos años coincide.
+  - Termina con **la boda** de Mau y Makima.
+- **Después de la Parte 1.** Viven, crecen y se disfrutan. Mau la ayuda a cumplir el sueño de Makima de un mundo en orden, entre viajes y su vida juntos, mientras otros intentan matarlos. Luego regresa Denji, con Reze y con Yoru y Asa. Para él, que Makima quiera un mundo con control es malo, y por eso usa a Yoru y a Asa contra ellos.
+- **Fin del arco.** Mau usa el WCS **por primera vez en ese mundo**, y eso rompe la realidad falsa. Hasta ese momento no lo usa ahí.
+- **Intimidad.** Claude deja todo armado: escenas, ritmo y diálogo. Marca con corchetes dónde Chat agrega palabras o secciones.
+
+**Siguen abiertos:**
+- La condición de victoria de Yoru.
+- Hell (el Devil de Perderse y los ojos).
+- Dónde está Yuka durante la guerra.
+- Si Power vive por decisión de Makima, como dice el plan original.
+
+---
+
 ## 0. Lo que me parece más fuerte
 
 - **El arco funciona porque los dos son el mismo arco.** La guerra termina con Mau apagando los ojos, y el Reality Devil lo toma justo ahí. La vida con Makima empieza con Mau viendo en color. La crack vuelve con un recuerdo gris. El tren y la mano en las costillas regresan cuando recuperan las dos vidas. Las rimas están en el plan desde el principio y no hay que forzarlas.
@@ -83,7 +113,7 @@
 - **Un Devil nacido del attaché.** Cuando el mundo sabe quién es Mau, el miedo al hombre que está al lado de alguien poderoso crea un Devil nuevo, pequeño y torpe al principio. Cuanto más se habla de él, más crece. Es una consecuencia directa de la exposición, como dice el plan. Ninguno de los dos quiere matarlo, porque es su culpa que exista.
 - **Mau cocina.** Makima nunca tuvo a alguien que cocinara para ella en esta vida. Un día dice "Shuna would—" y se detiene sin saber quién es Shuna. Es la primera grieta de ella, no de Mau. Mau tampoco lo sabe, pero le duele igual.
 
-**Cuándo entiende Denji que su destino cambió:** el día que se cumple el plazo de dos años de Aki. Denji espera algo terrible sin saber qué. No pasa nada: Aki llega tarde a cenar con una bolsa de mandarinas. Denji cuenta las sillas de la mesa, Power, Aki, él y una más que no debería estar, y se da cuenta de que el attaché está detrás de todas. No le agradece nada. Solo se queda mirando la silla.
+**[Descartado: Aki sí muere a manos de Denji. Variante nueva: en la boda, Denji cuenta las sillas. Falta una, la de Aki, y sobra una que no debería estar, la de Power si vive. Esa silla es lo que el attaché cambió.]** ~~Cuándo entiende Denji que su destino cambió: el día que se cumple el plazo de dos años de Aki.~~ Denji espera algo terrible sin saber qué. No pasa nada: Aki llega tarde a cenar con una bolsa de mandarinas. Denji cuenta las sillas de la mesa, Power, Aki, él y una más que no debería estar, y se da cuenta de que el attaché está detrás de todas. No le agradece nada. Solo se queda mirando la silla.
 
 ## 6. Intimidad y colaboración
 

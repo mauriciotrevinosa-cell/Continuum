@@ -77,7 +77,11 @@ Yuka looks around the table. She knows who would get up if she asked. Shizue has
 
 Mau has to take his hand off the table and put it back down a little closer to himself.
 
-“She sat across my knees and pulled me in. She told me she loved me and I said it back. I meant it. She's my friend and I wanted to stay with her.” He looks at Yuka. She has her finger through the handle of her cup. He can see her straighten it once before he goes on. “When Makima started to get up, I asked her to stay. I had a hand around her waist. She kissed my forehead, and all at once I could feel how much she wanted to kiss me again.” He waits until he sees Yuka understand what kind of kiss he means. “For a second I could've sworn I'd thought of it myself. Then I felt where it came from. She put her head down against mine. That's where it stopped.” ᴹ
+“She sat on my lap, facing me, a leg on each side.” He looks at Yuka. “She put my head against her chest.” ᴹ
+
+Yuka can picture his face there without trying. She's done it often enough to know where to put her hand so he can go heavy against her. Her finger straightens inside the handle of her cup.
+
+“She told me she loved me and I said it back,” Mau says. “I meant it. She's my friend and I wanted to stay with her. When Makima started to get up, I asked her to stay. I had a hand around her waist. She kissed my forehead, and all at once I could feel how much she wanted to kiss me again.” He waits until he sees Yuka understand what kind of kiss he means. “For a second I could've sworn I'd thought of it myself. Then I felt where it came from. She put her head down against mine. That's where it stopped.” ᴹ
 
 Yuka's hand comes away from the handle of her cup. She'd been waiting for him to start talking about the date. It takes her a second to remember what she'd meant to say when they got to it.
 

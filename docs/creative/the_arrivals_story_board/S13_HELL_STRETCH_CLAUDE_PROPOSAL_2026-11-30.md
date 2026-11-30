@@ -54,7 +54,7 @@ La historia dicta cuántos capítulos ocupa cada uno. Calculo entre cinco y ocho
 
 Gojo entró con ganas de pelear. Arriba, Reze es una buena elección para el primer cruce. Infinity la obliga a buscar otro objetivo para sus explosiones y le da a Gojo algo que leer y responder. Si Hell corta el intercambio antes de que crezca, dejar que se reconozcan el uno al otro cuando toca proteger al grupo. Abajo, Gojo puede sostener la retirada de quienes lo necesitan y tener una pelea propia sin disputar la escena principal de Mau contra Darkness.
 
-Yuta y Rika abren y protegen una ruta mientras Mau está con Darkness. Darle a Yuta una amenaza original que sí lo obligue a cambiar de idea. Si es un primordial, la retirada puede tener una causa concreta. El grito de Rika llega cuando el trabajo de Yuta ya puso en peligro lo que la criatura defendía, y la criatura reconoce que seguir ahí le va a costar más. Rika se gana en escena lo que significa que la llamen Reina de las Maldiciones. Después pregunta “Did I do good, Yuta?” y él puede decirle que le ahorró una pelea. La gente que estaba esperando poder pasar entiende lo mismo por el paso que ella acaba de abrir.
+Yuta y Rika abren y protegen una ruta mientras Mau está con Darkness. Darle a Yuta una amenaza original que sí lo obligue a cambiar de idea. Si es un primordial, la retirada puede tener una causa concreta. El grito de Rika llega cuando el trabajo de Yuta ya puso en peligro lo que la criatura defendía, y la criatura reconoce que seguir ahí le va a costar más. Rika se gana en escena lo que significa que la llamen Reina de las Maldiciones. Después pregunta “Did I do good, Yuta?” y él puede decirle que le ahorró una pelea. La gente que estaba esperando poder pasar entiende lo mismo cuando puede llegar hasta Mau.
 
 ### 5. Salen juntos
 
@@ -63,9 +63,9 @@ Yuta y Rika abren y protegen una ruta mientras Mau está con Darkness. Darle a Y
 ### 6. La salida
 
 - No se sale por donde se entró, porque las Angosturas ya cerraron ese camino. Se sale hacia adelante.
-- **Decidido por Mauri: WCS en un punto de compresión.** Mau encuentra un lugar donde Hell y el mundo están comprimidos uno contra otro. Ahí usa el WCS para abrir el paso, y la abertura **se cierra detrás del grupo**. No queda una puerta abierta entre Hell y el lago. El kit registra que en V74 #14 Mau ya demostró un corte de plano con WCS. Aquí también necesita que Shrine se recupere del burnout y reconocer el lago del otro lado del punto de compresión. Six Eyes le muestra el punto de compresión, y los perros pueden ayudar a encontrarlo: donde el espacio se aprieta de una forma distinta a las Angosturas. **[CHAT: verificar que no choque con cómo funciona Hell en el canon.]**
-- **El costo** es la condición de Sukuna: los gestos y el tiempo que deja a Mau vulnerable. **Yoru lo cubre mientras la prepara**, porque quiere que la guerra siga arriba. La enemiga lo protege.
-- **La Casa:** la imagen del soldado vuelve en forma de **una línea abierta en el cielo sobre el lago**. Es lo primero que ve Yuka después de no ver nada.
+- **Decidido por Mauri: WCS en un punto de compresión.** Mau encuentra un lugar donde Hell y el mundo están comprimidos uno contra otro. Ahí usa el WCS para abrir el paso. La abertura **se cierra detrás de Mau**. El resto viaja dentro de él y sale por su sombra en el lago. El kit registra que en V74 #14 Mau ya demostró un corte de plano con WCS. Aquí también necesita que Shrine se recupere del burnout y reconocer el lago del otro lado del punto de compresión. Six Eyes le muestra el punto de compresión, y los perros pueden ayudar a encontrarlo: donde el espacio se aprieta de una forma distinta a las Angosturas. **[CHAT: verificar que no choque con cómo funciona Hell en el canon.]**
+- **El costo** es la condición de Sukuna: los gestos y el tiempo que deja a Mau vulnerable. **Yoru lo cubre mientras la prepara**, porque quiere que la guerra siga arriba. Gojo y Yuta ayudan a reunir a todos antes de que Mau los meta a los cuartos de visita que Noise construyó para las brujas (S13E133 *Seven Rooms*). Pasan ahí un instante como invitados. Mau puede cortar y cruzar por su cuenta en cuanto están adentro. Yoru y Asa entran y salen en el mismo cuerpo.
+- **La Casa:** la imagen del soldado vuelve en forma de **una línea abierta en el cielo sobre el lago**. Yuka ve primero la línea y luego a Mau salir solo. La línea se cierra. Un instante después él abre su sombra y empiezan a salir los demás. Darle a Yuka ese segundo de incertidumbre y luego la reacción de la Casa al irlos reconociendo.
 - No choca con el Reality Devil: allá el WCS es el primero *en ese mundo*.
 
 ## Qué le cuesta a Mau al volver al lago
@@ -79,7 +79,7 @@ Yuta y Rika abren y protegen una ruta mientras Mau está con Darkness. Darle a Y
 
 1. ~~¿Quién cae?~~ Cae el grupo que se armó después del té. Gojo y Yuta bajaron bajo el trato de Mau con Yoru, y ella trajo a Denji, Reze, Power y Aki.
 2. ¿Conservamos el Devil de Perderse? La prueba del perro de tamaño fijo y la regla del paso pueden usarse para sujetar a cualquier participante. La escena tiene que mover las decisiones del grupo.
-3. ~~¿Sale con WCS?~~ Sí, por un punto de compresión, y la abertura se cierra detrás.
+3. ~~¿Sale con WCS?~~ Sí, por el punto de compresión. Mau cruza con todos en los cuartos de las brujas y los saca por su sombra en el lago.
 4. ~~¿Se queda el perro?~~ Sí, porque es una copia. Los originales no se pierden nunca.
 5. ¿Reacciona el Monarca del Hielo a la flecha, o mejor no?
 6. ¿Nacen Devils del miedo en el mundo de la Casa? Si sí, el show puede haber creado algo pequeño en Hell: un Devil nacido del miedo a Mau. Lo dejaría para otro arco, solo como semilla.

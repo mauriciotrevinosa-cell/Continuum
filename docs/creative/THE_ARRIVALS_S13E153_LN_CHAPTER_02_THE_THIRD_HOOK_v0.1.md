@@ -5,7 +5,7 @@
 **Volume:** 86
 **Reading order:** 8
 **Source episode:** S13E153
-**Continuity state:** B+503. The house gets the first replies from the old lake road. Makima helps Ori and Chloe sort the Fort's spare coats. Mau comes looking for Makima by choice to talk through something he wants to ask Yoru. Makima holds him as she held him in the clinic. Mau asks her to stay as she starts to get up. Makima kisses his forehead and he feels her love through the bond. They lean on each other and say they love each other again. They talk about their shared longevity, the first visible change of a form Makima found after the fusion, and ordinary plans. Mau's exact feelings remain open. He finds Yuka for the training he promised to watch.
+**Continuity state:** B+503. The house gets the first replies from the old lake road. Makima helps Ori and Chloe sort the Fort's spare coats. Mau goes to Makima to work out what to ask Asa. After they settle that, he stays to talk. Makima draws him in, sits across his knees and tells him she loves him. He says it back and relaxes in her arms. He asks her to stay when she starts to get up. She kisses his forehead, and her wish to kiss him again comes through the bond as if it were his. They identify it and hold each other. They talk about their shared longevity, the first visible change of a form Makima found after the fusion, and ordinary plans. Mau's exact feelings remain open. He finds Yuka for the training he promised to watch.
 
 *When: B+503. The north wing smells of wet wool.*
 
@@ -101,51 +101,81 @@ Makima sits down on the near end of the bench. “In front of you?” ᴹᵏ
 
 “I'm asking because if Asa's the one looking out at me, I want to know before I raise a hand.” ᴹ
 
-Makima looks up at him. His face changes very slightly while she's looking. It's the look he gives somebody he thinks understood before he was able to finish. He has a hand on the bench between them. She can feel how much he wants to put his weight on it.
+“Then wait for her,” says Makima. “If Yoru answers for her, you can ask again. You don't have to take her word for what Asa wants.” ᴹᵏ
 
-She sits back until one shoulder touches the wall. It leaves enough room for him to bring a knee up along the bench. He puts his cup down, turns toward her and feels the pads of her fingers settle in the short hair above his collar. Her thumb brushes the skin behind his ear on its way down. He has his forearm across the seat to take his weight. She gets her other arm around his shoulder, and he turns into it until his cheek finds the front of her shirt.
+Mau looks into his cup. He can still see the green thread under Asa's fingers when the hand went still. “What if she says she wants out before we even start?” ᴹ
 
-The cloth is cool where it has been folded against itself. He can feel it warm as he breathes. She feels the change in him a little lower down. His shoulder is still high against her arm, ready to lift him if she moves. His knee scrapes a little farther along the wood. Then his elbow slides out from under him and the shoulder comes down, all at once. She has to close her arm the rest of the way to take him. He leaves his face exactly where it landed.
+“Ask her where she'd want to go,” Makima says. “I'd offer to bring her back here afterward, too. Give her a chance to tell you what she thinks happens when it's over.” ᴹᵏ
 
-She has been thinking about the moment when he would do that again. A dozen times she could have told him she was thinking about it. At breakfast he passed close enough to brush the back of her chair on his way to the stove. She almost asked him to come back before she heard him tell Yuka he wanted another minute. She thinks she could have managed hearing him say no. It was the chance that he'd get up and go because he'd felt how badly she wanted him to stay that kept her quiet.
+He raises his head. He'd been trying to find a way to get Asa clear of the lake. He hadn't given her much of a life past the point where he'd managed it. “A turn to speak before we start. Then what she wants me to do in there. Then where she wants to go when it's over.” He counts the questions on one hand, in the order he'd ask them. “I can do that.” ᴹ
 
-Now he moves the arm he was using to hold himself up. At first only his fingertips reach the back of her shirt, just below her shoulder blade. The cloth pulls with them. She brings her elbow forward to free it, and his palm comes flat against her back. He slides it down until it fits the curve at the side of her waist. There's a seam under his thumb. He rubs it once, absently, and feels her take a breath against the heel of his hand.
+“And if you only get time for one?” ᴹᵏ
 
-Makima feels just how far his hand has moved. She could put her own hand over it and draw him closer. She wants to. The wanting arrives so sharply on Mau's side of the bond that he lifts his cheek a fraction, then sets it back down once he knows where it came from. His thumb goes still at the seam. He keeps his palm there, warm and steady, and the next breath he takes is deep enough for her to feel his ribs open against her arm. The first time he held on like this she could feel him trying to get enough air to ask her to stay. Today he makes a small sound because she has found the spot at the base of his neck where the effort goes out of him when she holds him properly.
+“I ask for her first. Everything else needs her there.” ᴹ
 
-“I was going to ask for this anyway,” he says. He has to shift his mouth before she can hear the last of it. “I kept thinking about it while I was getting the cups.” ᴹ
+Makima nods. Mau drinks the rest of his tea. He sets the cup beside hers under the sill and looks at the strip of red cloth she brought in with her coat. He could get up now and still make it outside before Yuka and Maki got through their first turn. He stays where he is.
 
-“Why didn't you?” ᴹᵏ
+“What did you put that on?” he asks. ᴹ
 
-“I thought you'd know when I got here. I was hoping you would.” He fits his hand farther around her back. “I still check the table inside at night to see if you're there. Most of the time I know exactly where you are. I check anyway.” ᴹ
+“The hook Coco nearly took her eye out on. Ori has a name for the others. I think she should call that one something people will look at twice.” ᴹᵏ
 
-He says it as easily as he'd tell her where he left the other cup. She has spent whole days trying to decide whether she'd be allowed to feel this glad about it. Now it's going straight across to him while he's warm against her and barely moving. He can feel her ribs shift again under his hand. Some of what she feels reaches him before she can move, and some follows a moment later, when she closes her arm a little more and he feels how pleased she is that he fits there. He gives her back a small squeeze at the waist so she can feel him settle.
+“She's going to name it after you for putting the ribbon on it.” ᴹ
 
-After a little while she starts to rise. He feels the space open between her waist and his palm before he sees her foot come under her. He turns his arm enough to catch the loose sleeve instead. The cloth twists once between his fingers. She stops with her weight on one foot and looks back down at him.
+“She can have my coat back if she does. It wouldn't be fair to keep both hooks.” ᴹᵏ
 
-“Where are you going?” he asks. ᴹ
+Mau laughs. Halfway through it the muscles at the side of his neck tighten. Makima can see him work his jaw once to get the sound out anyway. She's seen him come to her this tired and still sit straight until somebody gave him a reason to do something else.
 
-“I was going to get the cups. I thought you might want to sit up.” ᴹᵏ
+She catches his hand. “Can you move over a little? Toward the wall.” ᴹᵏ
 
-“Will you stay like this? I'm good right here.” ᴹ
+He slides along the seat. She turns to face him, rests one hand on his shoulder and settles sideways across his thighs. Her left heel stays on the floor so she can shift her weight without him having to lift her. His hand comes up to her waist as she settles. He looks down at it and then up at her.
 
-His fingers have stopped pulling at her sleeve. She can get up from where she is. She puts her foot back down under the edge of the bench and lets her arm go round him again. He feels the answer before she says it.
+“Here?” he asks. ᴹ
 
-“Yes.” ᴹᵏ
+“Yes. A little closer.” She puts her palm behind his neck and draws him in. ᴹᵏ
 
-She slips two fingers into his hair and draws it back from his forehead. There's a short drag where it catches on her knuckle. Then the warmth of her mouth lands on the place she cleared, and his eyes shut. It's a light kiss. She stays close enough afterward that he can feel her next breath against the spot. Through the bond he feels exactly how much she wanted to do it, and then how much longer she wants to stay there. His fingers spread against her waist at the strength of it. It's Makima's feeling coming through. Being on the other end of it still leaves him breathless for a second.
+He comes far enough to rest his forehead against her collarbone. The end of his nose brushes her shirt when he breathes in. She can feel how carefully he's holding his weight through that one point, with the rest of him still an inch away. He'd pressed the whole side of his face to her the first time. All she'd had to do that night was make room and hold on.
 
-Her face is close enough now that she could move a little and reach his mouth. She imagines it. For a second the line she used to keep track of from the other side of a room is very hard to find with him in her arms. Then she sees Yuka standing out by the drying line a few days ago with a piece of wet sheet in both hands, calling across to ask if Makima had eaten, waiting while she finished speaking to Ori to get the answer. She hadn't even been looking for Mau. The memory of it comes with an ache Makima recognises as her own. She'd like to be able to eat with Yuka again tomorrow. The thought is there right along with the other one.
+“I love you,” Makima says. ᴹᵏ
 
-Makima rests her cheek on his hair. Mau feels the warmth of her face where she puts it. What he felt when she kissed his forehead is still there. He thinks of Yuka giving him another minute at breakfast, and of going to find her later because he wants that with her again. He loves her in the same familiar way now, with his cheek against Makima and his hand flat on her back. He lets it stay right where it is. He has been held long enough to want to give some of it back. His hand moves up from her waist to the back of her shoulder. He feels the muscle there move when she tries to straighten, and gives her a place to rest against his forearm. Makima keeps a little weight against the wall out of habit. Then he draws his knee closer so he can hold her without slipping, and she comes off the wall the last inch. Her cheek presses heavier into his hair. She puts her weight against him too. He takes it. Makima lets the hand at his neck drop to the bench. His other hand finds it little finger first. She turns her palm to his. Her fingertips are cool at first. She keeps them there until he can feel them warm against his.
+She hears how plain it sounds. For days her mind has supplied a dozen ways to see if he'd say it back, and none of them began with simply letting him hear her. Mau takes a breath against her collar. She can feel it come out again before he moves.
 
-“I love you,” she says. ᴹᵏ
+“I love you too.” He lifts his head just enough that she can hear him clearly. “I was hoping you'd ask me to stay a minute. I was already thinking about it when I brought your cup.” ᴹ
 
-This time she hears it before she's finished. She knows what she means by it. She lets the part she can say take up its own space in the room. His fingers tighten round hers.
+Makima puts her other arm around his shoulders. “Then stay. Tell me if I pull too hard.” ᴹᵏ
 
-“I love you too,” he says. He says it into her shoulder and then turns his face enough that she can hear him where he is. ᴹ
+She runs her thumb down behind his ear to the short hair at the nape, then back up where she started. She feels him swallow against the inside of her wrist. For a few breaths he keeps his fingers curled in the fabric at her waist. She tells him about Ori holding the coat up with both arms and still trying to bring the hanger along for Bocchi. He asks how she planned to get to the door without putting anything down. Makima tells him Chloe had been halfway there with the sleeve by the time Ori thought to ask. A laugh moves through his chest into the arm she has around him. His hand opens. She feels it spread warm and flat at her side.
 
-She breathes out into his hair. He feels it again in the small movement against his cheek. A shiver works its way down her arm. Her fingers close a little harder around his, then soften until he can shift his thumb along the length of hers without her having to move. She doesn't put her elbow back up. He stays where he is and waits for the next breath with her.
+He lets his head come down the rest of the way. His cheek settles against her chest and his shoulder drops into the crook of her arm. Makima had thought she remembered his weight exactly. She hadn't remembered how much of it changes from one breath to the next. When he exhales she can feel the top of his back settle against her palm. When he breathes in, his ribs press her forearm outward a little. She moves her hand higher so she can feel that happen again.
+
+Mau keeps listening after she gets to the end of the story. He can hear her breathe between the sentences as easily as he can hear the sentences themselves. A loose fold of her shirt has got caught under his cheek. He turns his head to free it and feels her thumb follow the change in the angle of his neck. He slides his hand a little way around her waist to steady her. There's a seam under the pad of his thumb. When he rubs it once, Makima takes a quick breath and her knee moves against his leg. He lifts his cheek to see if his hand is in the wrong place.
+
+“Leave it there,” she says. ᴹᵏ
+
+He lets his head back down. She'd spent days catching herself right before asking for this. She'd taken a cup to the far end of a porch and read a letter from DIO while she waited for the feeling to go quiet. Now he has put his hand right where she wanted it and gone soft in her arms without asking her to explain why it mattered.
+
+After a little while she plants both feet so she can get up and bring the cups over. Mau feels her weight shift. His hand slips off her waist and catches the end of her sleeve.
+
+“Can you stay where you were?” he asks. “A little longer?” ᴹ
+
+She stops. There's room beside him on the bench if she wants it. She lifts one heel again and settles back where she was. His grip on her sleeve loosens as soon as she does. His hand comes back to her waist on its own. She holds his face between her thumb and her fingers for a moment, lightly enough that he can turn if he wants. Then she brushes his hair back and kisses his forehead.
+
+He feels the warm place her mouth leaves and the soft drag of the last bit of hair against her fingers. Then he wants to turn his head and kiss her on the mouth.
+
+It comes so quickly that for one breath it feels like the simplest thought he's had all day. His fingers spread against her waist. The wish gets stronger when her eyes fall to his mouth, and he feels, all at once, how long she's been wanting to close that distance. He hadn't been waiting for it at all. A breath ago all he'd wanted was to hear her tell him something else about Ori.
+
+“Makima,” he says. His hand has gone still. ᴹ
+
+She sees where she's looking. That is all the farther she moves. She brings her cheek down on top of his head, with his face still turned away enough that he can get his breath. She remembers Yuka in the yard gathering the end of a wet sheet off the ground. Yuka had stopped to ask if Makima had eaten while Makima was on her way from the Fort, and stayed out there holding the whole wet thing till she'd heard her answer. Makima wants to be able to sit down and eat with her tomorrow. She can feel how much she wants both things. Her cheek stays against his hair.
+
+“That was me,” she says. ᴹᵏ
+
+“I know now.” Mau has to take another breath before he can say the rest. “For a second I didn't.” ᴹ
+
+Makima is very still until he puts his forehead back against her. He thinks about breakfast, about Yuka pulling him in until he'd forgotten what he was going to say, and how much he wants to find her out in the grass when he goes downstairs. That thought comes to him in his own time. He has a second to look at it from both sides and it feels exactly the same.
+
+Makima had been holding part of herself up off him with her arm. Mau brings his hand a little higher, to the place where her back tenses under the shoulder blade. “You can put your weight down too,” he says. ᴹ
+
+He braces his foot against the floor so she can feel the change in how he's sitting. She lets her shoulder come down, and after that her head gets a little heavier against his. There's a tremor in the arm he has behind her. She puts her hand on it and waits to see whether he's going to move it away. He hasn't finished settling either. He keeps his arm there until the tremor spends itself. When she reaches for his hand afterward she finds it little finger first. He turns his palm to take hers.
 
 * * *
 
@@ -185,19 +215,17 @@ She has thought about *after* in terms of years, generally from the middle of th
 
 “I think you'll know when we get to the dog.” ᴹᵏ
 
-He laughs. She had almost asked what else he had planned tomorrow and how much of it he'd already given away. She lets herself lie there and have his laugh, and feel that it went across to him again.
+He laughs. She had almost asked what else he had planned tomorrow and how much of it he'd already given away. She stays where she is to feel his laugh move through both of them.
 
 * * *
 
-He still has her hand when he asks what she wanted to tell him about Asa. Makima runs her thumb along the side of his finger once before she answers.
+When the light has moved off the cups again, Mau says he'll have to go and see if Maki still needs him on the grass. Makima takes her arm off the back of his neck. He puts his hand at her elbow while she sets both feet down and stands. The place she was sitting is warm enough that he feels the room on his legs as soon as she moves. He picks his cup up and puts hers on the sill where the handle is easy to take.
 
-“I'd ask whether she wants to come back to the house when it's over.” ᴹᵏ
+“Save me the bit about the dog, will you?” he asks. ᴹ
 
-He stays still. He'd been ready to ask what he could do to get Asa out of the way before something happened. He can see her face when Ori asked about the thread. She may have had a whole different idea of where she was going after the lake.
+“I don't think you'll thank me once you've read it,” she says. ᴹᵏ
 
-“I like that question,” he says. ᴹ
-
-They talk long enough to find the order he'd ask the two things in. His cup is cool by the time he finally gets up. He puts hers where she can take it with both hands and tells her not to show him the part about the dog until they've got out to the porch. Then he goes to see Yuka on the grass, carrying his own empty cup and making sure he has time to watch the whole turn she asked him to watch.
+He carries his cup down with him. Outside he can hear Maki call a turn he hasn't seen yet. He takes the footpath instead of the steps so Yuka can see him coming from where she's meant to be looking.
 
 * * *
 

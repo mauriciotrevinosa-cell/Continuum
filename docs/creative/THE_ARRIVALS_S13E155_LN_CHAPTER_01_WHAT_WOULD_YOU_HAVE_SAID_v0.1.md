@@ -77,7 +77,7 @@ Yuka looks around the table. She knows who would get up if she asked. Shizue has
 
 Mau has to take his hand off the table and put it back down a little closer to himself.
 
-“Makima started to get up. I asked her to stay. I had a hand around her waist. She kissed my forehead, and all at once I could feel how much she wanted to kiss me again.” He looks at Yuka long enough to see her understand what kind of kiss he means. “For a second I could've sworn I'd thought of it myself. Then I felt where it came from. She put her head down against mine. That's where it stopped.” ᴹ
+“She sat across my knees and pulled me in. She told me she loved me and I said it back. I meant it. She's my friend and I wanted to stay with her.” He looks at Yuka. She has her finger through the handle of her cup. He can see her straighten it once before he goes on. “When Makima started to get up, I asked her to stay. I had a hand around her waist. She kissed my forehead, and all at once I could feel how much she wanted to kiss me again.” He waits until he sees Yuka understand what kind of kiss he means. “For a second I could've sworn I'd thought of it myself. Then I felt where it came from. She put her head down against mine. That's where it stopped.” ᴹ
 
 Yuka's hand comes away from the handle of her cup. She'd been waiting for him to start talking about the date. It takes her a second to remember what she'd meant to say when they got to it.
 
@@ -85,9 +85,7 @@ Yuka's hand comes away from the handle of her cup. She'd been waiting for him to
 
 “Yes. I knew why I asked her to stay. This came on so fast I didn't know there was a difference until it was already in my head.” ᴹ
 
-Makima sets her cup down with both hands. “I kissed his forehead. We kept holding each other.” Her fingers leave the cup one at a time. “I did want to kiss him on the mouth. I thought about how little I'd have to move. I stopped there.” ᴹᵏ
-
-“We said we loved each other after that,” Mau says. “I meant it. She's my friend. When I said it back I knew what I meant, the same way I knew what I was asking for when I asked her to hold me.” ᴹ
+Makima sets her cup down with both hands. “I kissed his forehead. We kept holding each other.” Her fingers leave the cup one at a time. “I did want to kiss him on the mouth. I thought about how little I'd have to move. I stopped there and told him the feeling was mine.” ᴹᵏ
 
 “Has it always been like that?” Yuka asks. She looks at Makima this time. ʸ
 

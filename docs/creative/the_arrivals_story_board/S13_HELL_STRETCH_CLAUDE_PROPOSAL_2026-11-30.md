@@ -91,3 +91,49 @@ Yuta y Rika abren y protegen una ruta mientras Mau está con Darkness. Darle a Y
 4. ~~¿Se queda el perro?~~ Sí, porque es una copia. Los originales no se pierden nunca.
 5. ¿Reacciona el Monarca del Hielo a la flecha, o mejor no?
 6. ¿Nacen Devils del miedo en el mundo de la Casa? Si sí, el show puede haber creado algo pequeño en Hell: un Devil nacido del miedo a Mau. Lo dejaría para otro arco, solo como semilla.
+
+---
+
+## Entrega de Claude: V87 #7–#13 redactados (2026-11-30)
+
+Del #7 al #13: Hell, la vuelta al lago, Aki, Halloween, el empate y la despedida. El último capítulo termina con Makima sosteniendo a Mau, los ojos ya apagados, y Gojo y Yuta bajando a ayudarlo. Chat sigue desde ahí con la irrupción del Reality Devil.
+
+**Qué quedó plantado y dónde**
+- **#7 — La mano de Hell Devil.** Mau sigue con los ojos el hilo de la mano: sube y luego va a un lugar que no puede seguir. No va hacia Yoru, que dice *"That's not mine."* Es una conexión abierta, sin confirmar nada.
+- **#7 — Makima sobre Hell.** Dice: *"I was there once. I don't remember it. I remember that I was."* **[CHAT: verificar que encaje con el canon de Makima.]**
+- **#7 — La Casa.** La imagen se queda un respiro sobre la taza de Aki en la piedra y luego se apaga. Ori anota la hora.
+- **#7 — La regla de las Angosturas.** Se ve con el perro copia que no cabe de vuelta y con el paso atrás de Mau. Nadie la explica.
+- **#8 — Yoru y Asa.** Infinity neutral a tres pasos, con su consentimiento, con el precedente de Ori en una gate (kit). Asa: *"Let him"* y *"I never know which way is back."* Yoru decide proteger a Asa y se va con el grupo.
+- **#8 — Darkness.** Astronautas partidos con las manos juntas, la rana, los cuerpos visibles en el negro (cotejo cap. 64).
+- **#9 — Darkness contra Mau.**
+  - Primer corte: el brazo; la rueda gira y lo pega.
+  - Segundo corte: dos dedos.
+  - Tercero: el amago corta aire.
+  - Zoltraak sirve de luz y muestra *where the faces meet*.
+  - Malevolent Shrine; la flecha de Fuga que Noise forma y Mau imbuye; la frase de Ciel; Makima apunta.
+  - Darkness queda congelado, no muerto, y Shrine entra en burnout.
+- **#10 — El Devil de Perderse (POV de Yuta).** Es el pasaje mismo. La cabeza son ventanas con lámparas encendidas para quien no volvió, y el nido es una hondonada de cosas perdidas: zapatos sueltos, llaves, un mitón. El corte de Yuta abre el nido, Rika grita, y el Devil se retira con su nido. *"Did I do good, Yuta?"* Una lámpara queda girada hacia el perro copia. Es una semilla.
+- **#11 — La salida.** Punto de compresión bajo el lago colgante. Shrine vuelve, Yoru cubre a Mau durante las condiciones, todos entran a los cuartos y Satella los recibe (*"Visitors."*). WCS; la línea se cierra. Yuka manda decir *"the gate's still open"*, con eco de V87 #2.
+- **#12 — Aki y Cosmo.**
+  - El Gun en Aki despierta con el ruido de la guerra y Mau lo sostiene por contacto, de modo que su neutral se abre de ese lado.
+  - Aki dice *"Behind—"*.
+  - Unlimited Void: Cosmo queda inmovilizada y el cerebro de Mau se rompe y se reconstruye.
+  - **Mini Ciel roto. La rueda giró intentando adaptarse a la inundación.** Una idea de Red/Blue como una sola cosa se pierde.
+  - Burnout de Limitless; los golpes de Yoru llegan.
+- **#13 — El cierre.**
+  - Luz de Dabura con costo, antes y después.
+  - Empate con las manos en posición de matar. Ramiris: *"Whenever we both want."*
+  - Asa toma su tarde por decisión propia. Reze dice lo que vio; Denji sigue enojado y le agradece.
+  - Makima sale y lo sostiene; ojos apagados; Gojo y Yuta llegan.
+
+**Estado físico de Mau al entregar**
+- Ojos apagados.
+- Burnout de Limitless.
+- Shrine volvió y se usó en el WCS de salida.
+- Brazo izquierdo pegado que responde tarde; dos dedos regenerados.
+- Corte en la espalda del hombro, sangrado nasal, piernas desgarradas por la luz (el RCT trabaja).
+- Mini Ciel roto: sin filtro.
+
+**[CHAT/WORK]** Actualizar MAU_CURRENT_KIT con Mini Ciel roto otra vez (se reparó en V83 #2), el uso de la rueda contra Darkness y contra Halloween, y Aki híbrido.
+
+**No usado:** el Monarca del Hielo y el Devil nacido del miedo a Mau. Siguen como preguntas abiertas.

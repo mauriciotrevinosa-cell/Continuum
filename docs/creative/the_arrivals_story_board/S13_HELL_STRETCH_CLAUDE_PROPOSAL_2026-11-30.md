@@ -1,10 +1,18 @@
 # S13 — Hell en la guerra de Yoru: propuesta de Claude
 
-**Estado:** propuesta revisada con las decisiones de Mauri. La redacción de Hell parte de la mesa interna y de las condiciones en la cresta. La llegada de Gojo y Yuta y el final en empate son dirección vigente.
+**Estado:** Listo para redactar. V87 #1–6 ya llevan la historia hasta el final de la pausa. Claude toma Hell y el cierre en el lago. Chat revisa el bloque completo y escribe la llegada del Reality Devil y el cambio de mundo.
 **Parte de:** [La guerra de Yoru en el lago](S13_YORU_LAKE_WAR_2026-11-30.md). Ya decidido ahí: Darkness corta un brazo, la rueda lo devuelve, Malevolent Shrine, Fuga imbuida con RCT como flecha de cero absoluto (*"imbued Fuga with positive energy"*), Zoltraak, y la Casa mirando desde casa por el soldado de la cresta.
-**Leído contra:** V87 #1 *Before the Boots* y el kit (rueda, Shrine, Rime, Monarcas).
+**Lectura de entrada:** V87 #1–6 y el kit (rueda, Shrine, Rime, Monarcas).
 
 Los puntos marcados **[CHAT: verificar]** son canon o continuidad que no quiero adivinar.
+
+## Empalme con el cap. 6 y entrega
+
+Arrancar después de [Enough for Six More](../THE_ARRIVALS_S13E158_LN_CHAPTER_02_ENOUGH_FOR_SIX_MORE_v0.1.md), en V87 #7. El B+508 sigue en la mañana. El té ya se guardó. Gojo y Yuta aceptaron en persona el trato de Yoru, que se comprometió a no matarlos ni convertirlos en armas. Gojo quedó frente a Reze. Yuta ya tiene la mano libre del hilo de la manga. Aki, aún ligado al Gun Devil, pudo tomar el pan que le ofreció Power. Su taza sigue sobre una piedra seca. Mau sostiene la forma conjunta con Makima adentro. La cadena con la que contuvieron a un Devil durante el té está recogida. La rueda leyó el primer tirón de Yoru sin cerrar una adaptación. El WCS de apertura dejó partida la repisa del otro lado del lago. Lo último que dice Mau es «Yes», cuando Yoru le pregunta si comió suficiente.
+
+El Hell Devil interviene al reanudar. Darle espacio a las peleas y a cómo se cuidan y se conocen en Hell. Pueden cambiar de punto de vista si eso ayuda a contar la decisión de alguien que tenga algo en juego. La duración sale de lo que hagan juntos. Incluir cómo vive la Casa la pérdida de la señal y el regreso.
+
+Después de regresar al lago, seguir con Aki, Halloween, el empate y la despedida según el plan de la guerra. Dejar a Makima afuera sosteniendo a Mau, con los ojos ya apagados y Gojo y Yuta camino a ayudar. Chat escribe desde ahí la irrupción del Reality Devil. Si cambia algún detalle de la llegada o la salida de Hell al redactar, señalar qué deja plantado y dónde.
 
 ---
 
@@ -20,7 +28,7 @@ La historia dicta cuántos capítulos ocupa cada uno. Calculo entre cinco y ocho
 
 - Hell Devil se lleva al grupo en el momento en que la pelea va a reanudarse. No obedece un plan de Mau o Yoru. En el cap. 63 del vault, una mano enorme se manifiesta sobre el edificio y se lleva a quienes están adentro. El cap. 66 muestra un regreso por intervención separada. Usar ese antecedente como referencia para nuestro traslado desde el lago.
 - Caen Mau con Makima, Yoru con Asa, Gojo, Yuta, Denji, Reze, Power y Aki. Elegir con claridad qué parte del campo toma y dónde deja a cada cual. Gojo, Yuta y Mau tienen RCT propio. Hell también es un rescate, y quienes necesitan que los protejan tienen decisiones que tomar. Yoru se preocupa por lo que le pase a Asa. Mantener abierta la posibilidad de que alguien haya enviado a Hell Devil o lo haya aprovechado. Este tramo todavía no confirma nada de Cross, Yukki o el Reality Devil.
-- **En la Casa** (escena de Chat): la imagen del soldado se corta. Yuka pidió en V87 #1 saber cuánto le dice que se pierda la imagen. Aquí descubre que no le dice nada.
+- **En la Casa**: la imagen del soldado se corta. Yuka pidió en V87 #1 saber cuánto le dice que se pierda la imagen. Aquí descubre que no le dice nada.
 
 ### 2. El lago de abajo
 
@@ -72,7 +80,7 @@ Yuta y Rika abren y protegen una ruta mientras Mau está con Darkness. Darle a Y
 
 1. **Burnout de Shrine.** El cierre del dominio le quita Shrine y su WCS hasta que vuelva a poder usarlos. Sigue teniendo el resto del arsenal según sus condiciones y puede apoyarse en el maná aunque no tenga una CT a mano. El grupo cubre la búsqueda del punto de salida mientras Mau sigue aportando con otros recursos y recupera Shrine. El brazo puede responder tarde aunque esté pegado. El RCT cerebral de costumbre se sostiene.
 2. **La rueda aprende otra cosa arriba.** Aki ya es híbrido cuando Mau se separa y abre Unlimited Void justo cuando le llega Halloween. Cosmo queda inmovilizada dentro y Yoru observa desde afuera sin saber qué está pasando. Mau decide romperse el cerebro y reconstruirse con el RCT que ya traía activo. Pierde la información nueva, conserva lo anterior y pierde el filtro Mini Ciel. Ciel sigue presente. La rueda intenta adaptarse a la inundación. Tras Unlimited Void hay burnout de Limitless.
-3. **Empate en el lago.** Yoru cree que ganó con Cosmo. Mau apenas consigue alcanzarla con la velocidad de Dabura. Los dos quedan a un movimiento de poder matarse, se ríen y dicen «tie». Mau propone lo de Ramiris después. Makima sale para sostenerlo en el regreso y el Reality Devil interviene antes de que Gojo y Yuta alcancen a ayudar. Hell les dio el precedente de poder ayudarse cuando quieren.
+3. **Empate en el lago.** Yoru cree que ganó con Cosmo. Mau apenas consigue alcanzarla con la velocidad de Dabura. Los dos quedan a un movimiento de poder matarse, se ríen y dicen «tie». Mau propone lo de Ramiris después. Makima sale para sostenerlo en el regreso. La irrupción del Reality Devil queda para el empalme de Chat, antes de que Gojo y Yuta alcancen a ayudar. Hell les dio el precedente de poder ayudarse cuando quieren.
 4. **La Casa** estuvo ciega durante Hell. Cuando vuelve la vista, Yuka alcanza a ver el corte sobre el lago y todo lo que significa que vuelvan juntos.
 
 ## Preguntas para Mauri

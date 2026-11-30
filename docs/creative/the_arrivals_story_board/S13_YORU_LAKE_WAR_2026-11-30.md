@@ -1,6 +1,6 @@
 # S13 — La guerra de Yoru en el lago
 
-**Estado:** V87 #1–3 llevan la salida de casa, la mesa interna, la visita de Satella y [los términos en la cresta](../THE_ARRIVALS_S13E157_LN_CHAPTER_01_BEFORE_WE_GO_DOWN_v0.1.md) a escena. El soldado transmite desde la cresta a Rimuru en casa. El favor de Mau y la lectura de Noise cierran el cap. 3. El siguiente capítulo abre el show. Ya se puede asignar a Claude el tramo de Hell acordado en su propuesta.
+**Estado:** V87 #1–6 llevan a escena la mesa interna, los términos en la cresta, el show, la primera ronda y [la pausa del té](../THE_ARRIVALS_S13E158_LN_CHAPTER_02_ENOUGH_FOR_SIX_MORE_v0.1.md). Al cerrar el cap. 6, Gojo, Yuta, Reze, Denji, Power y Aki ya están en el lago y la Casa sigue viendo desde la cresta. Claude puede redactar Hell y el cierre de la pelea, hasta el empate y la despedida. Chat revisa el empalme completo y escribe la irrupción del Reality Devil y el cambio de mundo.
 
 **Paso al arco siguiente:** [El Reality Devil y la vida de Mau y Makima](S13_REALITY_DEVIL_MAU_MAKIMA_2026-11-30.md).
 

@@ -5,7 +5,7 @@
 **Volume:** 86
 **Reading order:** 12
 **Source episode:** S13E155
-**Continuity state:** B+507, the day before the lake. Household preparations and a visit to the outer ridge make Mau and Yuka decide where they want to see each other before he goes down. Yuka, Makima and Mau put both agreements into effect before supper. The marital vow requires Mau to pause and distinguish his feelings from Makima's before acting on romantic impulses through the link. Makima keeps her plans with Ori. With Yuka's knowledge, Mau invites Makima to stay at the inner table when he leaves tomorrow. The household is coming for the terms at dawn. Mau's plan, the terms of the fight and the fight itself are open for the next volume.
+**Continuity state:** B+507, the day before the lake. Household preparations and a visit to the outer ridge make Mau and Yuka decide where they want to see each other before he goes down. Yuka, Makima and Mau put both agreements into effect before supper. The marital vow requires Mau to pause and distinguish his feelings from Makima's before acting on romantic impulses through the link. Makima rides inside Mau for the trip to the ridge and comes out beside him at home to keep her plans with Ori. With Yuka's knowledge, Mau invites Makima to stay at the inner table when he leaves tomorrow. The household is coming for the terms at dawn. Mau's plan, the terms of the fight and the fight itself are open for the next volume.
 
 *When: B+507. The day before Yoru comes to the lake.*
 
@@ -28,6 +28,14 @@ Maki has brought the strips of cloth for the people on the ridge. Half of them a
 “Would you mind if I rode out with you to see the bank?” Yuka asks Mau. ʸ
 
 He'd had it in his head to ask her the same thing. He agrees before Shoko has finished showing them how to make the last lid fit. As soon as he's done it, he realises that this time he doesn't need to think up a different way to ask. When he picks up the other basket, he asks if she'd like him to leave room beside him for the ride back too. She says he's lucky she hasn't made him look for a third place to sit.
+
+Makima comes out to the cart with two of Ori's pins in her palm. Ori holds her map closed while she drops them in the pocket of her coat.
+
+“Will you help me put it up when we get home?” Ori asks. ᴼ
+
+“Yes. Keep the pins till then.” ᴹᵏ
+
+Makima goes inside Mau before Fern takes up the reins. He hears a chair go back from the inner table as he gets his foot on the step.
 
 * * *
 
@@ -73,7 +81,13 @@ He does. A little way down the path Fern calls that she's found something else t
 
 * * *
 
-Makima is at the kitchen window when they come back. She'd promised Ori that this time she'd come soon enough to have a say in how the map gets hung. There's a loose place in the frame where somebody took a pin out with a piece of wood still on it. She holds a hand over it while Ori puts a folded corner of paper under the good side.
+When the cart stops back at the house, Mau takes the end of Ori's map so it won't drag while she gets down. Makima has been inside him for the ride back. She steps out beside him in the yard just as Ori puts a hand in her coat to check for the pins.
+
+“Which side are we putting it on?” Makima asks. ᴹᵏ
+
+Ori looks up, then lifts the map for her to take. “Come and see. I want it where you can look at the road and the map without moving your feet.” ᴼ
+
+They go as far as the kitchen window while Mau takes the baskets off the cart. There's a loose place in the frame where somebody took a pin out with a piece of wood still on it. Makima holds a hand over it while Ori puts a folded corner of paper under the good side.
 
 “Are you staying for supper?” asks Ori. ᴼ
 
@@ -81,11 +95,11 @@ Makima is at the kitchen window when they come back. She'd promised Ori that thi
 
 “Good. I want to show you what Mama saw on the road.” ᴼ
 
-Makima has her fingertips against the window frame, where she can hear exactly who has come up the steps behind her. She'd thought she might spend the rest of the day listening for Mau. She wonders if Ori will see the road from this window when she comes down tomorrow. The light on the glass makes it hard to see beyond the trees. Makima holds the map steady while Ori decides by herself that it ought to go a little lower.
+Makima has her fingertips against the window frame, where she can hear exactly who has come up the steps behind her. She's glad Ori asked her to do this before the cart even left. She wonders if Ori will see the road from this window when she comes down tomorrow. The light on the glass makes it hard to see beyond the trees. Makima holds the map steady while Ori decides by herself that it ought to go a little lower.
 
 Yuka brings two cups out from the kitchen while they're still putting up the last pin. Ori takes hers and goes ahead to find Frieren.
 
-“Did you bring the paper back today?” Yuka asks. ʸ
+“Do you have the paper with you?” Yuka asks. ʸ
 
 “It's in my pocket.” ᴹᵏ
 

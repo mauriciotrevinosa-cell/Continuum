@@ -42,7 +42,7 @@ La historia dicta cuántos capítulos ocupa cada uno. Calculo entre cinco y ocho
   - **Yoru sí tiene miedo.** Vive en un cuerpo prestado, en el de Asa, y no tiene casa propia. Las Angosturas se cierran sobre ella.
 - **Qué cambia:** Mau tiene que **sacar a Yoru**, protegiendo a la enemiga, como el plan pide proteger a Yoru. Ella ve en él algo que nunca tuvo: un lugar adonde volver. Esa es la semilla de la oferta de Ramiris. Mau no le ofrece una arena. Le ofrece un sitio al que puede regresar a pelear.
 - **Asa:** aquí puede tener un turno corto. Es la que más miedo tiene de perderse. Le basta una frase.
-- **El perro que se queda.** Uno de los tres perros de tamaño fijo se queda atorado en las Angosturas y no cabe de vuelta. Noise lo deja ir o lo deja ahí, a decidir. Es una semilla pequeña: Mau ya tiene algo suyo en Hell. Conecta con la semilla lejana de construir un lugar para su gente después de morir.
+- **El perro que se queda.** Uno de los tres perros de tamaño fijo se queda atorado en las Angosturas y no cabe de vuelta. **Es una copia de Noise, no el original.** Regla de Mauri: se pueden perder copias, nunca los shikigami originales de Mau. Es una semilla pequeña: Mau ya tiene algo suyo en Hell. Conecta con la semilla lejana de construir un lugar para su gente después de morir.
 
 ### 4. Darkness
 
@@ -70,10 +70,10 @@ La historia dicta cuántos capítulos ocupa cada uno. Calculo entre cinco y ocho
 ### 6. La salida
 
 - No se sale por donde se entró, porque las Angosturas ya cerraron ese camino. Se sale hacia adelante.
-- **Mi propuesta: WCS para salir.** El kit registra que en el #14 Mau demostró un corte de plano con WCS. Cortar Hell para volver al lago es el momento impresionante del tramo.
+- **Decidido por Mauri: WCS en un punto de compresión.** Mau encuentra un lugar donde Hell y el mundo están comprimidos uno contra otro. Ahí usa el WCS para abrir el paso, y la abertura **se cierra detrás de él**. No queda una puerta abierta entre Hell y el lago. El kit registra que en el #14 Mau ya demostró un corte de plano con WCS. Six Eyes le muestra el punto de compresión, y los perros pueden ayudar a encontrarlo: donde el espacio se aprieta de una forma distinta a las Angosturas. **[CHAT: verificar que no choque con cómo funciona Hell en el canon.]**
 - **El costo** es la condición de Sukuna: los gestos y el tiempo que deja a Mau vulnerable. **Yoru lo cubre mientras la prepara**, porque quiere que la guerra siga arriba. La enemiga lo protege.
 - **La Casa:** la imagen del soldado vuelve en forma de **una línea abierta en el cielo sobre el lago**. Es lo primero que ve Yuka después de no ver nada.
-- **[A decidir con Mauri]** si este WCS choca con el plan del Reality Devil, donde Mau usa el WCS *por primera vez en ese mundo*. Yo creo que no choca, porque es otro mundo. Pero si se prefiere guardar el corte de plano, la alternativa es que Makima, o Hell Devil bajo presión, abran la salida.
+- No choca con el Reality Devil: allá el WCS es el primero *en ese mundo*.
 
 ## Qué le cuesta a Mau al volver al lago
 
@@ -87,7 +87,7 @@ La historia dicta cuántos capítulos ocupa cada uno. Calculo entre cinco y ocho
 
 1. ¿Quién cae a Hell además de Mau, Makima y Yoru? ¿Power, Reze o nadie más?
 2. ¿Te sirve el Devil de Perderse y que las Angosturas atrapen a Yoru y no a Mau?
-3. ¿Sale de Hell con WCS, o eso queda reservado?
-4. ¿Se queda el perro en Hell?
+3. ~~¿Sale con WCS?~~ Sí, por un punto de compresión, y la abertura se cierra detrás.
+4. ~~¿Se queda el perro?~~ Sí, porque es una copia. Los originales no se pierden nunca.
 5. ¿Reacciona el Monarca del Hielo a la flecha, o mejor no?
 6. ¿Nacen Devils del miedo en el mundo de la Casa? Si sí, el show puede haber creado algo pequeño en Hell: un Devil nacido del miedo a Mau. Lo dejaría para otro arco, solo como semilla.

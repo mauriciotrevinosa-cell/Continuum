@@ -645,3 +645,4 @@ Mau conserva el entorno en grises; Yuka sigue siendo la excepción en color. V35
 - **Mau ya no decide por los demás.** Las correcciones tienen que ser completas: buscar todas las menciones, no solo la escena principal.
 - **Anko sigue con Hinata** (S13E80–E87: se fue con Hinata y Luminous a la disputa de frontera; cartas en S13E87).
 - **Nada de relleno ni cuota.** Menos capítulos y bien hechos; las peleas, completas.
+- **Shikigami originales: nunca se pierden** (Mauri, 2026-11-30). Se pueden perder copias, como los perros de tamaño fijo de Noise, pero nunca los shikigami originales de Mau.

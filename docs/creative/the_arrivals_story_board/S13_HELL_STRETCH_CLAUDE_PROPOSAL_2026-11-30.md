@@ -64,9 +64,9 @@ La historia dicta cuántos capítulos ocupa cada uno. Calculo entre cinco y ocho
 
 ## Qué le cuesta a Mau al volver al lago
 
-1. **Burnout de Shrine.** El cierre del dominio le quita esa técnica hasta que vuelva a poder usarla. El punto de salida y la cobertura del grupo le dan tiempo para que el WCS sea posible. El brazo puede responder tarde aunque esté pegado. El RCT cerebral de costumbre se sostiene.
-2. **La rueda aprende otra cosa arriba.** Cuando Mau se separa de Aki, abre Unlimited Void al mismo tiempo que Cosmo le encaja Halloween. Cosmo queda inmovilizada. Mau le pide a Makima que deje que la sobrecarga le reviente la información nueva mientras el RCT le permite sobrevivir y conserva lo que ya sabía. La rueda intenta adaptarse a la inundación. Tras Unlimited Void hay burnout de Limitless.
-3. **Empate en el lago.** Yoru cree que ganó con Cosmo. Mau usa la velocidad de Dabura, los dos quedan a un movimiento de poder matarse, se ríen y dicen «tie». Mau propone lo de Ramiris después. Hell les dio el precedente de poder ayudarse cuando quieren.
+1. **Burnout de Shrine.** El cierre del dominio le quita Shrine y su WCS hasta que vuelva a poder usarlos. Sigue teniendo el resto del arsenal según sus condiciones y puede apoyarse en el maná aunque no tenga una CT a mano. El grupo cubre la búsqueda del punto de salida mientras Mau sigue aportando con otros recursos y recupera Shrine. El brazo puede responder tarde aunque esté pegado. El RCT cerebral de costumbre se sostiene.
+2. **La rueda aprende otra cosa arriba.** Aki ya es híbrido cuando Mau se separa y abre Unlimited Void justo cuando le llega Halloween. Cosmo queda inmovilizada dentro y Yoru observa desde afuera sin saber qué está pasando. Mau decide romperse el cerebro y reconstruirse con el RCT que ya traía activo. Pierde la información nueva, conserva lo anterior y pierde el filtro Mini Ciel. Ciel sigue presente. La rueda intenta adaptarse a la inundación. Tras Unlimited Void hay burnout de Limitless.
+3. **Empate en el lago.** Yoru cree que ganó con Cosmo. Mau apenas consigue alcanzarla con la velocidad de Dabura. Los dos quedan a un movimiento de poder matarse, se ríen y dicen «tie». Mau propone lo de Ramiris después. Makima sale para sostenerlo en el regreso y el Reality Devil interviene antes de que Gojo y Yuta alcancen a ayudar. Hell les dio el precedente de poder ayudarse cuando quieren.
 4. **La Casa** estuvo ciega durante Hell. Cuando vuelve la vista, Yuka alcanza a ver el corte sobre el lago y todo lo que significa que vuelvan juntos.
 
 ## Preguntas para Mauri

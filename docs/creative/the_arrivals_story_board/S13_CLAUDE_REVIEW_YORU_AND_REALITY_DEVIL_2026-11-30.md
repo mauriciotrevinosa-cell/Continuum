@@ -40,7 +40,11 @@ Estas decisiones mandan sobre cualquier propuesta de abajo que las contradiga.
 - El primordial de Hell.
 - Si Power vive por decisión de Makima, como dice el plan original.
 
-## Reparto propuesto Claude / Chat (pendiente de que Mauri lo confirme)
+## Reparto vigente tras la respuesta de Mauri
+
+Chat lleva la lectura capítulo por capítulo del vault y la continuidad de los dos arcos con Mauri. Claude puede ayudar en cualquier bloque con propuestas, revisión de mecánicas, escenas completas y pasadas cruzadas. Para la intimidad Claude puede armar el primer borrador con antes, durante y después. Chat trabaja la escena entera con la referencia de prosa, cuidando que el ritmo y las emociones sigan unidos. El reparto anterior se conserva debajo como propuesta histórica.
+
+## Reparto propuesto originalmente
 
 **Marca de hueco**, igual en todo el arco: `[CHAT: qué falta — por qué lo dejo]`. La escena queda armada alrededor: quién está, qué pasa antes y después, y el tono. Chat solo llena el hueco.
 

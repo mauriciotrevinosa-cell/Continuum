@@ -4,6 +4,8 @@ El manuscrito llega a V86 #12, la víspera del lago. Queremos revisar y desarrol
 
 [Plan de la guerra de Yoru](S13_YORU_LAKE_WAR_2026-11-30.md) · [Plan del Reality Devil](S13_REALITY_DEVIL_MAU_MAKIMA_2026-11-30.md) · [Kit y continuidad de Mau](MAU_CURRENT_KIT.md)
 
+Este es el encargo de revisión original. Las decisiones posteriores y el reparto vigente están en la [respuesta de Claude con las decisiones de Mauri](S13_CLAUDE_REVIEW_YORU_AND_REALITY_DEVIL_2026-11-30.md) y ya se incorporaron a los dos planes enlazados. Chat lleva el cotejo del vault y la continuidad con Mauri. Claude propone, revisa y coescribe bloques acordados.
+
 ## 1. La guerra de Yoru
 
 **La mesa interna.** B+508, antes de que Mau salga de casa. Cumple con despertar a Yuka. Mau y Makima ponen las ideas sobre la mesa, Ciel toma el guion y puede decirle cuándo cambiarlo, Noise trae lo que ha construido y explica qué aguanta una prueba. Solo se frenó el *force merger*. Construcción siguió, incluidas las copias de tamaño fijo de los shikigami que Noise hizo después de Rika. Makima habla de los Devils de los que tiene información. Falling le trae a Mau el recuerdo de lo que pasó. Planean también por si Yoru trae gente de otra clase. Ciel entiende que asustar a los Devils puede fortalecer la parte de Makima de la fusión. Mau dice que esta vez van a usar todo, Ciel le roba un beso a Noise y él pide un minuto. Satella pide ir dentro y ofrece proteger a Mau. Dejar que el lector vea cómo discuten y eligen. Guardar el orden exacto del espectáculo para el lago.

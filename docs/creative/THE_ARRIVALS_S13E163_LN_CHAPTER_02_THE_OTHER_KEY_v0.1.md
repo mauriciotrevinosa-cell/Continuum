@@ -267,9 +267,77 @@ She holds him where he asked, waiting till his next breath comes easily. When he
 
 He means it. She's about to tell him how to reach the latch from the bed when he tips his face up again. There is a place between one kiss and the next where she can feel how much he's trying to go at her pace. She brings her hand down from the back of his neck and fits her fingers through his. He squeezes back once, strong enough that she can feel it through her whole arm. She moves closer of her own accord. He makes room for her and draws the sheet across them with his free hand.
 
-* * *
+The sheet catches under Makima's heel. Mau lifts it high enough for her to get her foot free. For a second the cloth hangs between the lamp and his face. She can see the outline of his hand through it. Then he lets it settle and his fingers come down on the mattress beside her.
 
-Makima draws the corner of the sheet up from where it has slipped beside the bed. She gets it over his shoulder without making him move away from her. His cheek lies against her chest. She puts her lips to his hair and feels the little breath that tells her he's still awake.
+“Closer?” he asks. ᴹ
+
+She puts her hand on his upper arm and draws him toward her. The mattress sinks under his elbow. She can feel it take his weight an instant before his shoulder touches hers. Her own arm has ended up folded between them, so she draws it out slowly, down past his ribs, and puts it around his back.
+
+“Here,” she says. ᴹᵏ
+
+He puts his lips against her temple. She feels the pressure before she closes her eyes. The next kiss is lower, where a strand of hair has stuck to her cheek. He moves it with his thumb. She turns into his hand so he can kiss her properly, then slows him with two fingers against his jaw when he starts to lift his head.
+
+“You can stay for that one,” she says. ᴹᵏ
+
+Her fingers feel his smile start. He lets the next kiss last long enough that her hand goes slack against his cheek. She has to turn her face a little toward the pillow to take a breath. His lips brush the edge of her ear as she does, and she pulls his hand against her side before she's decided whether to ask him to come back.
+
+He stills. She can feel how much he likes the sudden grip all the way through the bond. It makes her tighten her fingers again just to see if she can feel it twice.
+
+“I felt that,” says Mau. ᴹ
+
+“I know.” ᴹᵏ
+
+“I mean the part where you did it again.” ᴹ
+
+Makima lifts her chin to see his face. He looks pleased enough that she lets herself laugh. Her knee moves against his under the sheet with each little breath of it. When he goes to see what made her laugh so hard, she puts the flat of her hand against his shoulder and turns him onto his back. He helps once he feels where she's taking him. The sheet goes tight over his foot and he gets it loose with a little kick.
+
+She props herself up on the elbow that was trapped between them. From here she can look at him while she moves. His hand rises from the mattress and stops an inch off her back.
+
+“You can touch me,” she says. ᴹᵏ
+
+“I know. I wanted to see what you were going to do.” ᴹ
+
+That gets her for a moment. She's spent whole afternoons with him across a room, wanting him to ask why she was still there. Now she can watch the pulse in his throat change while he waits for her to put her mouth there. She starts at the line of his jaw instead. He swallows. Her face is close enough to feel it travel under her lips.
+
+His palm settles between her shoulder blades. She lifts her head and puts her hand next to his on the bed so she can take a little more of her weight back. His hand follows hers down to the sheet. He turns it over and draws her palm across it until their fingers catch at the base. She presses them together more firmly.
+
+“Stay there a minute,” he says. ᴹ
+
+She stays. She can feel his pulse where their wrists touch. He has to take two short breaths to get enough air for the one that goes all the way down. She keeps her shoulder where it is until she feels him move his thumb.
+
+“Would you say that again?” she asks. ᴹᵏ
+
+“Stay there.” His eyes find hers. “I like having you here.” ᴹ
+
+She heard him the first time. Hearing him say it again while he's looking straight at her lets her put a little more of her weight on him. His fingers close on hers as she comes down far enough to rest her forehead against his.
+
+She could feel what was happening to him before he said it. She likes the words anyway.
+
+“Let me get my arm underneath you,” she tells him. ᴹᵏ
+
+He rolls toward her. She slides her arm behind his shoulders before she lets him settle. The pillow has bunched where he was lying, so he lifts his head while she pulls it flat for them both. He gets the edge of the sheet out from under her elbow. It drops over the side of the bed when he lets go. Neither of them reaches for it yet.
+
+“Are you comfortable?” she asks. ᴹᵏ
+
+“Almost.” ᴹ
+
+His hand fits around her waist. She waits for him to show her what would make it better. He brings his knee up a little, and she shifts back to leave him space until she feels his fingers press against her. Then she gives him the distance he asked for, close enough to kiss without either of them having to take their weight off the bed.
+
+Makima kisses him there, with her head in a hollow his shoulder has made in the pillow. He starts to reach for her face and catches the little lift of pleasure that goes through her before he gets there. She knows he's caught it because his smile pulls unevenly under her mouth.
+
+“Let me ask you for it,” she says. ᴹᵏ
+
+His hand comes to rest against the mattress. She can feel the heat of it beside her cheek. It takes her a second to work out that what she wants is for him to touch her exactly where he was going to. She lifts her face into the lamp a little.
+
+“Here, please.” ᴹᵏ
+
+He cups her cheek. His thumb moves once over the spot she'd shown him, then comes to rest while she kisses him. A low sound comes out of him against her mouth. She stops just far enough away to hear him take a breath. He says her name and closes the distance himself. She slides her palm up the back of his neck to keep him with her.
+
+When he lifts his face, her arm is tingling where she's been holding it too long. He feels her shift and raises himself so she can pull it free. She rolls onto her back, shakes her hand once and opens that arm for him again. This time he waits to see where she wants him before he comes down.
+
+She puts her hand on the back of his head. His cheek settles against her chest. When he takes a deeper breath she feels the warmth of it through the thin fabric, and keeps her palm in his hair until he lets out the rest.
+
+Makima draws the corner of the sheet up from where it has slipped beside the bed. She gets it over his shoulder without making him move. She puts her lips to his hair. He lets his eyes close and keeps tracing the edge of the sheet with his thumb.
 
 “Where's the key?” she asks softly. ᴹᵏ
 

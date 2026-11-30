@@ -28,11 +28,51 @@ Estas decisiones mandan sobre cualquier propuesta de abajo que las contradiga.
 - **Fin del arco.** Mau usa el WCS **por primera vez en ese mundo**, y eso rompe la realidad falsa. Hasta ese momento no lo usa ahí.
 - **Intimidad.** Claude deja todo armado: escenas, ritmo y diálogo. Marca con corchetes dónde Chat agrega palabras o secciones.
 
+**Segunda ronda (2026-11-30)**
+- **La Casa no va al lago.** Yoru podría convertirlos en armas. Mau propone que la Casa vea desde casa a través de una sombra en la cresta, porque no sabe qué magnitud tendrá la pelea y no quiere arriesgar herirlos. Así se responde dónde está Yuka.
+- **Darkness le corta un brazo a Mau.** Se descartan los ojos. Mau se lo vuelve a pegar con la rueda. Principio del tramo: usar contra ellos lo mismo con que lo atacan.
+- **Darkness contra Shrine.** Los dos cortan de forma parecida. Mau abre Malevolent Shrine y pone RCT en Fuga para convertirla en una flecha de cero absoluto que congela a Darkness. La idea sale en caliente, entre Ciel, Makima, Mau y Noise. Ciel dice *"imbued Fuga with positive energy"*. También se usa Zoltraak.
+- **Regla de trabajo.** Si Claude no tiene una idea, o tendría que inventar algo, mejor deja el hueco a medias y entra Chat. El primordial de Hell queda abierto bajo esta regla; el Devil de Perderse es solo una propuesta.
+- **Extensión del Reality Devil.** Mauri imagina hasta unos 500 capítulos, viviendo cada día, con espacio para peleas.
+
 **Siguen abiertos:**
 - La condición de victoria de Yoru.
-- Hell (el Devil de Perderse y los ojos).
-- Dónde está Yuka durante la guerra.
+- El primordial de Hell.
 - Si Power vive por decisión de Makima, como dice el plan original.
+
+## Reparto propuesto Claude / Chat (pendiente de que Mauri lo confirme)
+
+**Marca de hueco**, igual en todo el arco: `[CHAT: qué falta — por qué lo dejo]`. La escena queda armada alrededor: quién está, qué pasa antes y después, y el tono. Chat solo llena el hueco.
+
+**Guerra del lago (nuestro mundo)**
+- **Claude escribe:**
+  - la mesa interna;
+  - la cresta;
+  - el show;
+  - todas las peleas, incluidos Hell, Darkness contra Shrine, Aki, Cosmo, Halloween y Ramiris;
+  - las despedidas en el lago.
+  
+  Antes de cada capítulo, Claude lee el kit y la escena del manga en el vault (solo lectura).
+- **Chat escribe:**
+  - la Casa viendo por la sombra, con Yuka en casa;
+  - lo tierno de nuestro mundo antes de salir y al volver;
+  - todo hueco marcado donde Claude no tenga una idea segura.
+
+**Reality Devil**
+- **Paso 0, de Claude:** un mapa de la Parte 1 de Chainsaw Man sacado de los capítulos del vault y extendido a 4 años. Por cada suceso del manga: dónde están Mau y Makima, qué cambia y qué no. Ahí se marcan la boda, la muerte de Aki a la mitad y el lugar de Reze. Mauri lo aprueba antes de escribir prosa.
+- **Claude escribe el grueso:**
+  - la vida diaria;
+  - las citas, en secreto y después a la vista;
+  - el trabajo de attaché;
+  - las peleas;
+  - los sucesos del manga;
+  - la boda;
+  - los años del mundo en orden;
+  - el regreso de Denji con Yoru y Asa;
+  - el WCS final.
+- **Chat llena:**
+  - las escenas íntimas en los huecos marcados, ya armadas;
+  - pasadas de lo tierno donde Mauri quiera más.
 
 ---
 

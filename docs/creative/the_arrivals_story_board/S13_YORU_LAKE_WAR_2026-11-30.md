@@ -1,6 +1,6 @@
 # S13 — La guerra de Yoru en el lago
 
-**Estado:** plan para desarrollar con Mauri. Arranca después de V86 #12. La pelea sigue pendiente de escritura.
+**Estado:** arrancó en V87 #1, [Before the Boots](../THE_ARRIVALS_S13E156_LN_CHAPTER_01_BEFORE_THE_BOOTS_v0.1.md). Incluye el cambio de plan que Mau habla con Yuka y el comienzo de la mesa interna, hasta que Ciel propone el show. La siguiente escena retoma la mesa para cerrar este bloque, incluida la visita de Satella y lo que podrá ver la Casa. Los términos en la cresta siguen abiertos. Claude puede entrar con un tramo acordado después de que queden puestas en escena la mesa y las condiciones de Yoru.
 
 **Paso al arco siguiente:** [El Reality Devil y la vida de Mau y Makima](S13_REALITY_DEVIL_MAU_MAKIMA_2026-11-30.md).
 

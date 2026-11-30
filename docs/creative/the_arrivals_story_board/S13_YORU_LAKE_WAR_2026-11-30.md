@@ -1,6 +1,6 @@
 # S13 — La guerra de Yoru en el lago
 
-**Estado:** V87 #1–6 llevan a escena la mesa interna, los términos en la cresta, el show, la primera ronda y [la pausa del té](../THE_ARRIVALS_S13E158_LN_CHAPTER_02_ENOUGH_FOR_SIX_MORE_v0.1.md). Al cerrar el cap. 6, Gojo, Yuta, Reze, Denji, Power y Aki ya están en el lago y la Casa sigue viendo desde la cresta. Claude puede redactar Hell y el cierre de la pelea, hasta el empate y la despedida. Chat revisa el empalme completo y escribe la irrupción del Reality Devil y el cambio de mundo.
+**Estado:** V87 quedó en 14 capítulos. Claude escribió #7–13. Chat revisó los empalmes desde el té, restituyó las ofertas de contrato en el lago y escribió [la intervención del Reality Devil](../THE_ARRIVALS_S13E162_LN_CHAPTER_02_THE_NEXT_THING_v0.1.md). V88 arranca en Japón.
 
 **Paso al arco siguiente:** [El Reality Devil y la vida de Mau y Makima](S13_REALITY_DEVIL_MAU_MAKIMA_2026-11-30.md).
 

@@ -1,10 +1,10 @@
 # The Arrivals — Light Novel — Volume 87 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — opening through Hell, the tie and the goodbyes at the lake. #7–#13 drafted by Claude; Chat writes the Reality Devil's arrival next.
+**Status:** LN PRODUCTION DRAFT — complete draft through Hell, the tie and the Reality Devil's arrival. The story continues in Volume 88.
 **Volume:** 87
 **Season:** 13
 **Coverage:** S13E156–S13E162; B+508
-**Chapter files:** 13
+**Chapter files:** 14
 
 ## Reading order
 
@@ -23,3 +23,4 @@
 | 11 | S13E161 | A Line Over the Lake | `THE_ARRIVALS_S13E161_LN_CHAPTER_01_A_LINE_OVER_THE_LAKE_v0.1.md` |
 | 12 | S13E161 | Behind | `THE_ARRIVALS_S13E161_LN_CHAPTER_02_BEHIND_v0.1.md` |
 | 13 | S13E162 | Tie | `THE_ARRIVALS_S13E162_LN_CHAPTER_01_TIE_v0.1.md` |
+| 14 | S13E162 | The Next Thing | `THE_ARRIVALS_S13E162_LN_CHAPTER_02_THE_NEXT_THING_v0.1.md` |

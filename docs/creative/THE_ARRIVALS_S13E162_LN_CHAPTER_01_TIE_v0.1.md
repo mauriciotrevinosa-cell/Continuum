@@ -171,7 +171,7 @@ Cosmo sways on her feet. She looks at Mau sitting in the clay. She smiles at him
 
 Yoru comes back over to where he's sitting. She stops in front of him and doesn't sit down this time.
 
-Then something behind her eyes steps forward, and her shoulders change, and it's Asa.
+Yoru looks at the four of them across the clay. She unhooks the hand she has curled around her other wrist. A breath later her shoulders change, and it's Asa.
 
 She looks down at him. She looks at the blood under his nose and the clay on his knees and his arm hanging a beat behind.
 
@@ -277,7 +277,7 @@ At the bend, Asa stops. She turns round and lifts her hand.
 
 He lifts his.
 
-Then she's gone round the bend, and they're all gone, and the lake bed is quiet.
+Then she's gone round the bend. Gojo and Yuta go up to see her and the others clear the path. The lake bed is quiet when they reach the slate.
 
 * * *
 

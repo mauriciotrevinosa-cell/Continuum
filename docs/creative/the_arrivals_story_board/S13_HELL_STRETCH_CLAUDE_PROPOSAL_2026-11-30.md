@@ -1,6 +1,6 @@
 # S13 — Hell en la guerra de Yoru: propuesta de Claude
 
-**Estado:** Listo para redactar. V87 #1–6 ya llevan la historia hasta el final de la pausa. Claude toma Hell y el cierre en el lago. Chat revisa el bloque completo y escribe la llegada del Reality Devil y el cambio de mundo.
+**Estado:** Claude entregó V87 #7–13. Revisado contra #1–6. Chat corrigió la continuidad del campo, el alcance de Shrine y la vuelta al lago. [V87 #14](../THE_ARRIVALS_S13E162_LN_CHAPTER_02_THE_NEXT_THING_v0.1.md) cierra con el cambio de mundo.
 **Parte de:** [La guerra de Yoru en el lago](S13_YORU_LAKE_WAR_2026-11-30.md). Ya decidido ahí: Darkness corta un brazo, la rueda lo devuelve, Malevolent Shrine, Fuga imbuida con RCT como flecha de cero absoluto (*"imbued Fuga with positive energy"*), Zoltraak, y la Casa mirando desde casa por el soldado de la cresta.
 **Lectura de entrada:** V87 #1–6 y el kit (rueda, Shrine, Rime, Monarcas).
 
@@ -137,3 +137,5 @@ Del #7 al #13: Hell, la vuelta al lago, Aki, Halloween, el empate y la despedida
 **[CHAT/WORK]** Actualizar MAU_CURRENT_KIT con Mini Ciel roto otra vez (se reparó en V83 #2), el uso de la rueda contra Darkness y contra Halloween, y Aki híbrido.
 
 **No usado:** el Monarca del Hielo y el Devil nacido del miedo a Mau. Siguen como preguntas abiertas.
+
+La actualización de Mini Ciel, la rueda, Aki híbrido y las lesiones de Mau quedó en [el kit](MAU_CURRENT_KIT.md).

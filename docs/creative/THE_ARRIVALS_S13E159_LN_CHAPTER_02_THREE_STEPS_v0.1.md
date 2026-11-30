@@ -169,13 +169,13 @@ Aki looks at her for a long time. Then he looks at Power, who still hasn't let g
 
 “Good,” says Yoru. ʷᵈ
 
-Mau lets the neutral out of the three steps now that there's no slate pushing on it. Yoru feels it go. She looks at him sharply, then at the open ground all round, and decides she doesn't need it. She doesn't move away from him, though.
+Mau draws the neutral back to himself. They've got open ground on both sides now. Yoru feels it go. She looks at him sharply, then at the open ground all round, and decides she doesn't need it. She doesn't move away from him, though.
 
 “Where's Denji?” Power demands. ᴾᵒ
 
 *Ahead,* says Ciel. *With Reze. Yuta reached them first.* ᶜ
 
-Mau looks where the third dog went. Up the slope, the folds of ground run together like the fingers of a hand closing into a fist. They meet at one place, a single passage between two great ridges of slate, and Yuta is standing at the mouth of it with his sword out. Denji is beside him with the chainsaw idling. Reze is crouched on a boulder above them, looking into the passage.
+Mau looks up the slope past the gap where the third dog is waiting. Up the slope, the folds of ground run together like the fingers of a hand closing into a fist. They meet at one place, a single passage between two great ridges of slate, and Yuta is standing at the mouth of it with his sword out. Denji is beside him with the chainsaw idling. Reze is crouched on a boulder above them, looking into the passage.
 
 Something lives in the passage.
 

@@ -95,7 +95,7 @@ It looks at the hole in its side, at the things moving toward the hole. Then it 
 
 The passage closes on him like a hand.
 
-He gets his sword up crossways and the slate stops against it. He can hear his blade complaining. Behind him he hears Denji yell and the chainsaw rise to a scream, and Reze's light going off against the walls, and the walls not caring. The walls aren't the creature's weapon. The walls are the creature. You can't blow up a thing by blowing up its skin.
+He gets his sword up crossways and the slate stops against it. He can hear his blade complaining. Behind him he hears Denji yell and the chainsaw rise to a scream. Reze's light goes off against one wall. She opens a raw place in the slate, and the whole ridge tightens around them.
 
 *Yuta,* says Rika, inside the ring. *Yuuuta.* ʳⁱᵏᵃ
 
@@ -223,7 +223,7 @@ Reze sits down near Yuta.
 
 He thinks about it. He thinks about the hollow, and the things in it, and the lamps.
 
-“It wasn't hurting anyone,” he says. “It was just afraid of losing something.” ʸᵗ
+“It was afraid of losing what it kept in there,” he says. “It could take it with it. I wanted it to see that before somebody got crushed.” ʸᵗ
 
 Reze looks at him a long time. Then she looks away, out over the open ground.
 

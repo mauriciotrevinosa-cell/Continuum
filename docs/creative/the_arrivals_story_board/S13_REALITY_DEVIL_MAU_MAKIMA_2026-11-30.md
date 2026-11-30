@@ -1,6 +1,6 @@
 # S13 — El Reality Devil y la vida de Mau y Makima
 
-**Estado:** dirección guardada para un arco posterior. Las condiciones finas de la trampa, el tiempo exterior y el orden de capítulos quedan abiertos.
+**Estado:** Arrancó con [el corte entre el lago y el cuarto](../THE_ARRIVALS_S13E162_LN_CHAPTER_02_THE_NEXT_THING_v0.1.md) y [la mañana de Mau y Makima en Japón](../THE_ARRIVALS_S13E163_LN_CHAPTER_01_WHEN_YOU_GET_TO_LAND_v0.1.md). La noche de la llave sigue. Las condiciones finas de la trampa, el tiempo exterior y el orden del resto de capítulos quedan abiertos.
 
 **Entrada:** [La guerra de Yoru en el lago](S13_YORU_LAKE_WAR_2026-11-30.md).
 
@@ -21,6 +21,10 @@ Leer en orden los capítulos del manga del vault. Para cada uno, registrar suces
 Cortar del beso a Makima siguiendo el rastro de Chainsaw. Llega a lo que dejó el Zombie Devil y se lleva a Denji. Justo ahí Mau despierta y la llama por el vínculo con una preocupación que la desconcierta. Para ella hace un instante estaba encima de él, besándolo. Contesta que sigue ahí y le pregunta qué ve. Mientras sigue hablando con Denji, le pide a Mau mantener Infinity y evitar un poder visible mientras comprenden dónde cayó. Cruza el océano a saltos con lo que aprendió de Dabura, se pasa una vez y queda flotando con Limitless. Makima mira por sus ojos para orientarlo. Le pide que espere en su departamento mientras termina con Denji.
 
 Mau espera afuera, hablando con Noise y Ciel. Makima vuelve con comida y algo en el bolsillo que Mau podría identificar con sus ojos y decide dejarle entregar. Tienen tiempo para entrar, conocer a los perros, comer, hablar y acomodarse juntos. La llave llega cuando Makima le pide que viva ahí con ella. Mau la besa. Darle a la noche, su intimidad y la mañana siguiente su propio espacio. El acelerón de una llave y una primera noche tiene detrás los años de confianza y algo importante que quedó interrumpido en el cuarto.
+
+**Producción V88 #1.** Cotejadas las páginas 053–057 de Ch0001 del manga en el vault. Desde el coche Makima reconoce la zona y el rastro de Chainsaw. El Zombie Devil quedó abatido cuando entra. Ella recoge a Denji mientras Mau la llama. La toma de contacto conserva el peso de que lo sostenga y de que él se fije en ella. Denji pregunta por el latido que todavía siente. Mau usa saltos cortos y recupera el rumbo a partir de las señales que Makima ve por sus ojos cerca del puerto. Queda camino al departamento. Todavía faltan la llegada de Makima con comida, los perros y la llave.
+
+**Siguiente bloque para Claude.** Después de establecer la vida privada de Mau y Makima, buen primer encargo en conjunto: un turno del equipo de Aki y Denji y la convivencia que salga de ese trabajo. Darle una escena de acción que deje algo que cambie la siguiente conversación. Definir el encargo con los capítulos del vault y con el estado que deje el primer bloque de V88.
 
 ## La primera vida que construyen
 

@@ -29,7 +29,7 @@ The others have found their own places. Gojo is out on the clay with Reze again,
 
 Mau feels the war get louder.
 
-It's the shore. The things Yoru brought are still lining it, the ones that watched the god kneel and the saw take shape. They've seen what happened to the lake when the hand closed. They've seen Mau fall out of the sky and pull eight people out of his own shadow. Every one of them is afraid of him, and every one of them is afraid of the war, and all of that fear is running to the same place.
+It's the shore. The things Yoru brought are still lining it, the ones that watched the god kneel and the saw take shape. They've seen what happened to the lake when the hand closed. They've seen Mau fall out of the sky and bring seven people out through his shadow. Every one of them is afraid of him, and every one of them is afraid of the war, and all of that fear is running to the same place.
 
 He can feel it running into Yoru. Her next blade comes out wider than the last. The one after that is wider still.
 
@@ -40,6 +40,22 @@ He can feel it running into Yoru. Her next blade comes out wider than the last. 
 *Good?* ᶜ
 
 “I want her to have it all.” ᴹ
+
+Yoru turns the newest blade in his direction. The thing that had gone low in the reeds at the sight of the saw gets down off the bank. Mau sees it put one hand on dry ground, then the other. A larger Devil behind it keeps its distance and speaks first.
+
+“That saw. Leave us what it can take and I'll make you a contract.”
+
+Mau puts one foot down well away from the reach of Yoru's next swing. A second voice calls an offer from the shallows before he can answer the first. Inside, Makima leans forward so quickly her palm strikes the edge of the table.
+
+*Did you hear who said it first?* she asks. *That one would have let the whole bank die before it came down for anybody.* ᴹᵏ
+
+*I heard.* He can feel her pleasure in it. For a second he thinks she's going to give him a list of prices to name. *Let's hear them out another time. I'm still in the middle of giving her what she came for.* ᴹ
+
+Makima's hand comes off the edge of the table. *Go on, then.* ᴹᵏ
+
+Mau looks toward the shallows. “You can go up to the bank. Leave room for the people already there.” ᴹ
+
+The first Devil is halfway to standing when Yoru swings. It shies away from the water moving across its feet. Mau catches the look Yoru gives the two of them. She'd been watching what came out of his hands this whole time. Now she gets to see what comes out when people start trying to bargain with him.
 
 Then something else wakes up.
 
@@ -251,7 +267,7 @@ It's not gone. It's numb. It's the foot he's sat on too long. He can feel where 
 
 Yoru's stone hits him in the side of the head.
 
-It lands. It's the first thing she's hit him with all day that's landed. It knocks his head sideways and he tastes clay. He hears her laugh, delighted and surprised.
+It hits with the full weight she brought down with it. There should be a place, right beside his face, where it has to stop. There's nothing. It knocks his head sideways and he tastes clay. He hears her laugh, delighted and surprised.
 
 He gets his hands under him.
 

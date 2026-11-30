@@ -65,9 +65,7 @@ They're not alone for long. The small devils have found them. There's no Narrows
 
 Gojo takes the far side, because the far side is the biggest. Yuta takes the passage end. Denji and Reze take the middle together without discussing it, Denji's chainsaw going and Reze's light going off in quick, short pops that never touch him. Power stays with Aki. She's found something to hit them with. Mau doesn't ask what.
 
-He doesn't sit out. He can't cut. He can do everything else.
-
-He has mana, and he has more of it than he'll ever use. He puts Zoltraak out in thin lines across the gaps the others leave, not to kill, just to make the edges of the tide think about whether they want to be edges. He leans on the air with his own weight where the tide's thickest, and the air leans back on the small devils and sends them rolling. His left arm comes up a beat behind his right every time. He's starting to learn the beat.
+He keeps reaching for Shrine. It stays numb. Zoltraak still answers, and he can draw freely on his mana. He puts the spell out in thin lines across the gaps the others leave, not to kill, just to make the edges of the tide think about whether they want to be edges. He leans on the air with his own weight where the tide's thickest, and the air leans back on the small devils and sends them rolling. His left arm comes up a beat behind his right every time. He's starting to learn the beat.
 
 And all the while he keeps one hand flexing at his side, opening and closing, reaching for the thing that isn't answering.
 

@@ -111,11 +111,11 @@ Mau puts his hands together.
 
 * * *
 
-He has opened this before. Small, over empty ground, in a gate where nobody was watching. He opened it once against the thing whose it was, and it nearly took his mind with it. He's never opened it all the way, here, now, in the dark, with his own blood on his boots.
+He has opened this before. Small, over empty ground, in a gate where nobody was watching. He opened it once against the thing whose it was, and it nearly took his mind with it. Now Ciel gives him the distance to the last place she could see Gojo. He's got room below that point to reach every bit of Darkness he can make out. He leaves the passage and the people headed for it outside the reach of the technique.
 
-He opens it all the way.
+Then he opens it.
 
-There are no walls. There never are, with this one. That's what makes it what it is. The shrine comes up out of the black behind him, and it's the only shape in the whole of Hell that doesn't need lighting to be seen. Its roof is made of mouths. Its pillars stand on bone. The space around it isn't a room. It's everything, as far as the technique can reach, and the technique can reach a very long way.
+There are no walls. There never are, with this one. That's what makes it what it is. The shrine comes up out of the black behind him, and it's the only shape in the whole of Hell that doesn't need lighting to be seen. Its roof is made of mouths. Its pillars stand on bone. The space around it isn't a room. The cuts can reach all the way to the edge he chose.
 
 Everything in it is cut.
 

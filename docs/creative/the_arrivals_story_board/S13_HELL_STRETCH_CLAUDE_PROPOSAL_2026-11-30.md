@@ -50,6 +50,12 @@ La historia dicta cuántos capítulos ocupa cada uno. Calculo entre cinco y ocho
 - **La flecha.** Aprovechan que Darkness se está regenerando para reunir Fuga. Noise le da forma. Mau le imbuye energía maldita positiva cuando la flecha de fuego ya está formada. Ciel identifica el cambio con *“imbued Fuga with positive energy”*. Makima puede elegir dónde apuntar. La flecha se vuelve de frío y detiene a Darkness el tiempo necesario para irse. Al cerrar Malevolent Shrine llega el burnout de Shrine.
 - **Opción, a decidir:** el Monarca del Hielo que Mau tomó en V79 está débil y medio formado. Puede reaccionar al frío de la flecha, en un primer gesto propio. No es una habilidad nueva, es un reconocimiento. Si es demasiado, se quita.
 
+### Gojo, Yuta y Rika
+
+Gojo entró con ganas de pelear. Arriba, Reze es una buena elección para el primer cruce. Infinity la obliga a buscar otro objetivo para sus explosiones y le da a Gojo algo que leer y responder. Si Hell corta el intercambio antes de que crezca, dejar que se reconozcan el uno al otro cuando toca proteger al grupo. Abajo, Gojo puede sostener la retirada de quienes lo necesitan y tener una pelea propia sin disputar la escena principal de Mau contra Darkness.
+
+Yuta y Rika abren y protegen una ruta mientras Mau está con Darkness. Darle a Yuta una amenaza original que sí lo obligue a cambiar de idea. Si es un primordial, la retirada puede tener una causa concreta. El grito de Rika llega cuando el trabajo de Yuta ya puso en peligro lo que la criatura defendía, y la criatura reconoce que seguir ahí le va a costar más. Rika se gana en escena lo que significa que la llamen Reina de las Maldiciones. Después pregunta “Did I do good, Yuta?” y él puede decirle que le ahorró una pelea. La gente que estaba esperando poder pasar entiende lo mismo por el paso que ella acaba de abrir.
+
 ### 5. Salen juntos
 
 - Mau y Yoru ya tuvieron tiempo de disfrutar el duelo en el lago. En Hell se les puede escapar la risa al descubrir que se están ayudando. Se puede usar una escena desde Yoru cuando decide proteger a Asa o cubrir a Mau, y otra de alguien que observa cómo se reparten el rescate.

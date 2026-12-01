@@ -1,10 +1,10 @@
 # The Arrivals — Light Novel — Volume 88 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — the arrival in Japan through Denji and Power's encounter with the Bat Devil.
+**Status:** LN PRODUCTION DRAFT — the arrival in Japan through the defeat of the Bat Devil.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E167; the first four days of Reality in 1997
-**Chapter files:** 7
+**Coverage:** S13E163–S13E169; the first four days of Reality in 1997
+**Chapter files:** 9
 
 ## Reading order
 
@@ -17,3 +17,5 @@
 | 5 | S13E165 | Two for Patrol | `THE_ARRIVALS_S13E165_LN_CHAPTER_01_TWO_FOR_PATROL_v0.1.md` |
 | 6 | S13E166 | Say It Out Loud | `THE_ARRIVALS_S13E166_LN_CHAPTER_01_SAY_IT_OUT_LOUD_v0.1.md` |
 | 7 | S13E167 | What She Came For | `THE_ARRIVALS_S13E167_LN_CHAPTER_01_WHAT_SHE_CAME_FOR_v0.1.md` |
+| 8 | S13E168 | The Bowl by the Door | `THE_ARRIVALS_S13E168_LN_CHAPTER_01_THE_BOWL_BY_THE_DOOR_v0.1.md` |
+| 9 | S13E169 | A Way Out | `THE_ARRIVALS_S13E169_LN_CHAPTER_01_A_WAY_OUT_v0.1.md` |

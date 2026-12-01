@@ -5,11 +5,11 @@
 **Volume:** 88
 **Reading order:** 17
 **Source episode:** S13E177
-**Continuity state:** Wednesday evening and Thursday morning, days ten and eleven in Japan. Mau and Makima test a blindfold at home. Aki leads Himeno, Arai, Kobeni, Denji and Power into the cleared hotel, with Mau attached to the group. The blindfold buffers the visual load while Ciel works on the filter. They reach the eighth floor. Nobody outside the unit sees Mau use a technique.
+**Continuity state:** Wednesday evening and Thursday morning, days ten and eleven in Japan. Mau and Makima test a thicker version of his blindfold at home. Aki leads Himeno, Arai, Kobeni, Denji and Power into the cleared hotel, with Mau attached to the group. The blindfold buffers the visual load while Ciel works on the filter. They reach the eighth floor. Nobody outside the unit sees Mau use a technique.
 
 *When: Early 1997. Wednesday evening and Thursday morning, the tenth and eleventh days in Japan.*
 
-Makima covers Mau's eyes with a length of folded cloth and asks him where she put the other end.
+Makima ties the thicker blindfold Mau made that evening and asks him where she put the other end.
 
 He points to his left. She's holding it in her right hand. She waits to see how long he goes on pointing before he says he did it because he knew she would look. Then she pulls the cloth down far enough that he can look straight at her.
 

@@ -5,9 +5,27 @@
 **Volume:** 88
 **Reading order:** 4
 **Source episode:** S13E164
-**Continuity state:** Early 1997, the second morning. Mau keeps his promise to walk Makima's dogs. Makima takes Denji from the intake annex to Tokyo headquarters, introduces him to Aki and assigns them their first outing. They return with different accounts of the same fight. Makima puts Aki in charge of Denji's work and lodging. Mau meets Makima at headquarters and accepts a provisional pass as her personal attaché. The relationship and apartment remain private.
+**Continuity state:** Early 1997, the second morning. Mau keeps his promise to walk Makima's dogs. Makima takes Denji from the intake annex to Tokyo headquarters, introduces him to Aki and assigns them their first outing. They return with different accounts of the same fight. Makima puts Aki in charge of Denji's work and lodging. Mau meets Makima at headquarters and accepts a provisional pass as her personal attaché. Mau makes a blindfold to manage the broken Mini Ciel filter. The desk guard sees him use his Inventory and Makima puts the incident under seal. They establish the katana and its supposed Devil contracts as his cover. Aki and Denji meet Mau in person. The relationship and apartment remain private.
 
 *When: Early 1997. The second morning in Japan.*
+
+The first thing Mau sees through the bedroom window is a thread caught in the gutter across the street. He can see where it split. Behind it there's a bead of water working its way under a nail head. By the time he thinks to look away he has counted the pits in the nail.
+
+Tiramisu puts his chin on the mattress. Mau reaches to scratch him and stops an inch short of his ear. For a second he can see the ear twitch twice. The dog only moves it once.
+
+*That second one came in late,* Ciel says. *Mini Ciel's taking in more than she can sort. I can tell you which one's current if you give me a moment.* ᶜ
+
+Mau puts one palm over his eyes. The mattress slips a little under his knee as he leans to reach the nightstand. That's easier. He tries it with the sleeve of his shirt and has to fold it twice before he can let his fingers relax.
+
+He works a strip of black cloth with Construction on the nightstand, dense over the eyes and thin enough at the ends to tie. The first knot catches in his hair. He moves it down and tries to walk to the door before he takes it off. Halfway there he steps over Tiramisu. The dog lifts his head to see how he knew.
+
+Makima comes in while he's folding it. She has a few notes from the envelope by the door. “Here. In case you find someplace you like on the walk.” ᴹᵏ
+
+He turns one of them over. “I could buy us lunch with what I have. I couldn't tell you what this buys.” ᴹ
+
+“Let them tell you at the counter. These are yen.” She folds the notes small enough to fit in the front of his coat. “There's more in the envelope for things we need here.” ᴹᵏ
+
+Mau leaves the cloth in the other pocket. He wants to get to know their street by daylight. He makes it as far as the gate before he has to stop to let the image of the latch catch up with the sound.
 
 Tiramisu knows three ways around the hill and wants to take all of them.
 
@@ -21,6 +39,12 @@ A woman in an apron turns the sign on the inside of the door. She watches Mau tr
 
 “Are these hers?” she asks.
 
+He looks up. The metal tray in the window catches a bit of sun and he loses the first few words of what she says next.
+
+“Sorry?” ᴹ
+
+“I said you've got lovely eyes. They're the color the sea gets when it's deep.” She points to a hook outside the door where he can loop the leads. “She goes right past this, too.”
+
 “Yes.” He waits to see if she'll say whose she thinks they are.
 
 “The little one never stops for her,” she says. “She knows how far she can get before he has to follow.”
@@ -33,7 +57,7 @@ Mau looks down at him. Makima has been going out with these dogs for long enough
 
 *How many of you wanted to?* ᴹᵏ
 
-Mau counts the ones still looking at the door. He includes himself. It makes her laugh. The woman with the apron is already holding the door open with one foot. He asks whether she has anything he can take home for dinner.
+Mau counts the ones still looking at the door. He includes himself. It makes her laugh. The woman with the apron is already holding the door open with one foot. He asks whether she has anything he can take home for dinner. She puts a loaf and two pastries in the bag and shows him which of the notes to give her. He gets a handful back, mostly coins. Tiramisu tracks the bag with his head all the way from the counter to the hook.
 
 * * *
 
@@ -89,7 +113,7 @@ She hears the little smile on the far side of it. *This time there's somewhere y
 
 * * *
 
-By the time Makima goes outside, Mau has found the stone ledge that takes most of the morning sun. He's sitting on it with the paper bag from the bakery on his knee. He picks it up when he sees her. She watches him think about reaching for her at the same time. His free hand comes as far as the opening of his coat and stays there.
+By the time Makima goes outside, Mau has found the stone ledge that takes most of the morning sun. He's got the black cloth tied over his eyes. From here he can follow the sound of her coming down the steps all the way to him. He's sitting on it with the paper bag from the bakery on his knee. He picks it up when he sees her. She watches him think about reaching for her at the same time. His free hand comes as far as the opening of his coat and stays there.
 
 “You can give me the bag,” she says. ᴹᵏ
 
@@ -105,7 +129,7 @@ She brings the bag to her side. *I found out you picked one with custard after y
 
 He has to turn his face toward the street to get the smile down before he follows her up the steps.
 
-Inside, there's a long desk with a telephone at either end. A man looks up when Makima sets the bag down. Mau keeps his eyes on the man until he finishes looking at both of them. She sees the instant he decides where to stand without having to be told. There will be other rooms in this building where it makes a difference that he picks the place beside her instead of the place behind her.
+Inside, there's a long desk with a telephone at either end. A man looks up when Makima sets the bag down. Mau faces the man until he finishes looking at both of them. She sees the instant he decides where to stand without having to be told. There will be other rooms in this building where it makes a difference that he picks the place beside her instead of the place behind her.
 
 “I need a pass for someone working with me,” she says. ᴹᵏ
 
@@ -133,11 +157,51 @@ The man waits for Makima. She says that's enough. He leaves a line empty, turns 
 
 She gives it back signed. The pass is good while he's with her or on something she's assigned him. She can see the man start to ask whether that applies to the rooms where outside visitors can't go. He thinks better of it and stamps the front. She'll have to tell him how to handle it if Mau has cause to come here when she's gone. Today he leaves it at that.
 
-Mau picks up the pass. It hangs on a cord too long for him, so he puts the cord in his pocket and leaves the card where the man can see it.
+Mau picks up the pass. The cord dangles between two of his fingers. He winds it once around the card, puts the whole thing in his Inventory, and lifts his empty hand to point down the corridor.
 
-“Which way, then?” he asks. ᴹ
+“Which way, then?” ᴹ
 
-Makima takes him down the corridor beside her. She lets him hold the bakery bag again when they get to the stairs.
+The guard is still looking at his fingers.
+
+“Mau.” Makima waits for him to face her. “Take it out. Put it on where he can see it.” ᴹᵏ
+
+The cord drops to the desk before Mau catches it. He slides it over his head. There is an edge of ink on his thumb where her signature was still wet.
+
+“Your log says you issued my attaché a pass,” Makima tells the guard. “What you saw after that stays at this desk. You may tell me if anyone asks about it.” ᴹᵏ
+
+His pencil rests over the space for remarks. He puts it down beside the log.
+
+Makima takes Mau and the bakery bag upstairs. She waits until her office door clicks shut before she asks what made him do it.
+
+“I did it at home with the key. I didn't even think about it.” He pulls the cord straight where it runs under his collar. “I haven't seen anyone else with cursed energy since I got here. People can see a card disappear just fine, though. He would've had to tell someone about it if you weren't there.” ᴹ
+
+“What would they ask him?” ᴹᵏ
+
+“Whether I could do it to anything.” Mau looks toward the corridor. “Then they'd ask me to show them how much else I can do.” ᴹ
+
+“So make them ask me next time.” She sets the bakery bag down. “Show me what you'd actually take to work.” ᴹᵏ
+
+He checks the door and lifts the two daggers out first. She has to move the paper bag when he takes out the katana. He puts it across the desk in its sheath, well inside the edge, as though he's already had a dog knock it off a table.
+
+“Carry the katana,” she says. “The daggers stay put. And leave Rika where she is.” ᴹᵏ
+
+“From what I've seen here, nobody but me has cursed energy. I don't think they'd see her.” ᴹ
+
+“They'd see what she moved. They'd see cuts with no blade near them. That goes for Shrine and the rest of your techniques. Out there, if a cut shows up, make it one you put there with the sword.” ᴹᵏ
+
+Mau runs his thumb down the seam of the sheath. “What do I say if they ask why there's a sword at your desk?” ᴹ
+
+“That you have contracts with several Devils, and the katana is how you use them. If anybody needs more than that, they can come to me.” ᴹᵏ
+
+He lifts the daggers and she gets to watch them disappear a second time. Then he gets up to check the hallway before he leans the sword against the side of her desk.
+
+“Can I do one thing in here without you opening a file?” ᴹ
+
+She hears him open a lower drawer to see how much room there is. By the time she gets around the desk he's set out two warm lunch boxes from the Shop and found a clean place to stack the papers.
+
+“I was going to ask if you had time to eat,” he says. ᴹ
+
+She pulls her chair over. He leaves her the box she looked at first.
 
 * * *
 
@@ -157,7 +221,13 @@ Denji looks down at Aki, then up at her. “He told me to go home.” ᴰᵉ
 
 Aki has taken the hand out of his coat without noticing. Makima sees both of them look at it. Mau is in the doorway with the bakery bag. He puts it down on the corner of her desk where neither boy is going to run into it.
 
-“Did he hit you back?” she asks Aki. ᴹᵏ
+“Who're you?” Denji asks the man at the desk. He's still in the middle of wiping his nose. “How come you've got that over your eyes?” ᴰᵉ
+
+“Mau. The light's been giving me trouble.” He tips his chin toward a spot on Denji's shirt. “You've got some there, too.” ᴹ
+
+Denji looks down and finds the blood. Aki looks at the pass and then at the sword in its sheath.
+
+“He's my attaché,” says Makima. “You'll both see him around. Did he hit you back, Aki?” ᴹᵏ
 
 “Yes.” ᴬᵏⁱ
 
@@ -207,7 +277,7 @@ They can see Aki and Denji from the window while they cross the yard. Denji is s
 
 “Then I want to know which of them comes in to tell me first.” ᴹᵏ
 
-Mau watches until the two of them turn out of sight. He brings his new pass up where he can read it in the light from the window. A little of the ink on her name has rubbed onto the inside of his pocket.
+Mau watches until the two of them turn out of sight. He lifts the blindfold with one finger and brings his new pass up to the light. The signature has dried. He recognizes the black smear on his thumb as the end of her name.
 
 “Does he know you bought him breakfast yesterday?” he asks. ᴹ
 

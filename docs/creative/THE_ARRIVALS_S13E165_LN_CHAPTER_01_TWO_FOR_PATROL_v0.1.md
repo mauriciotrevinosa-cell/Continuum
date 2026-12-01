@@ -85,9 +85,15 @@ Aki considers that for a moment. Then he tips his head toward the corridor and w
 
 * * *
 
-The first thing Mau sees when they get to the house is a birdcage through the window.
+Even through the black cloth, the first thing Mau picks out when they get to the house is a birdcage through the window.
 
 It's upstairs. There's seed on the paper at the bottom of it and a swing in the middle that isn't moving. Aki stops at the line across the street and asks somebody on the other side whether anybody has come out. When the answer is no, he points Denji toward the steps and says he'll follow him up.
+
+At the tape someone catches sight of his sword and asks him what contract he's on.
+
+“Several. They go through this,” Mau says, touching the sheath before he follows Aki. ᴹ
+
+By the time he reaches the house, the man at the tape is telling the woman next to him that the sword is part of a contract. That version is already easier for him to repeat than the one Mau gave him.
 
 Mau makes it as far as the door before Aki looks back at him.
 

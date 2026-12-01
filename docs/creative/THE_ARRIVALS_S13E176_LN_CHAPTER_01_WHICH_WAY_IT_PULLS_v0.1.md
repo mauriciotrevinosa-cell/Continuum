@@ -95,9 +95,9 @@ Makima waits until the room is empty to set the lid back on the case. Mau has mo
 
 Mau opens the other eye. Both pictures hold still. “Can we bring it down far enough that it doesn't catch twice?” ᴹ
 
-*I can work on that. Do you have anything that'll keep you from seeing every bit of the light while I find out which part was late?* ᶜ
+*I can work on that. Can you put the cloth back on while I find out which part was late?* ᶜ
 
-Makima takes a handkerchief out of her bag. It lets light through, but Mau holds it over his eyes and turns toward the door. He makes it all the way across without putting a hand out. Halfway back he says he can tell which chair she pushed in because there is room for the air to move under it.
+Mau ties the black strip on again. He can still see two edges on the blotter when he turns his head. Makima takes a handkerchief from her bag and slips it between his eyes and the cloth. He turns toward the door with both layers in place. He makes it all the way across without putting a hand out. Halfway back he says he can tell which chair she pushed in because there is room for the air to move under it.
 
 “Something thicker, then,” she says. ᴹᵏ
 
@@ -115,6 +115,6 @@ Mau looks at the folded map. Denji has put a second pencil mark at the door he a
 
 “I'll tell Aki this afternoon. You and I can talk at home about what I need you to do once you're inside.” ᴹᵏ
 
-He gives her back the handkerchief. She leaves it in his hand. “Keep it till we find the right one,” she says. ᴹᵏ
+He unwinds the strip and gives her back the handkerchief. She leaves it in his hand. “Keep it till you've made one that works as well as both,” she says. ᴹᵏ
 
 On the way to hand in the key, she feels him thinking about where he's going to put it. A moment later she feels him stop thinking because he's noticed that she can hear him. He opens his coat to check the inside pocket and she shows him the little one above it he hasn't used yet.

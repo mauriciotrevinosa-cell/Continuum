@@ -231,7 +231,13 @@ Makima laughs into his shoulder. After it settles he can feel it along the link 
 
 “I can pick that up in the morning,” says Makima. ᴹᵏ
 
-He takes his hands away just far enough to put the key into his pocket. She sees him touch the fabric after it goes in, to be sure it's there.
+He opens his Inventory with the key in his palm. There are things in there he could leave for years without noticing. He puts the key where his hand goes first, and takes it back out once just to feel the teeth against his fingers. Makima holds out her hand.
+
+“Are you giving it back already?” ᴹᵏ
+
+He closes his fist. The key goes into the Inventory again.
+
+“No.” ᴹ
 
 * * *
 

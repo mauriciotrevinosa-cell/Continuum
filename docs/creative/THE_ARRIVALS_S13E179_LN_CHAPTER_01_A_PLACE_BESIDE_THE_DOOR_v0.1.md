@@ -49,7 +49,9 @@ The topmost face turns toward Mau. For a moment it has nothing to look at except
 
 “You. Who's there under all of that?” it asks.
 
-Mau stays where he is. He can sense its weight right up to the threshold. Then it shifts toward him and suddenly there's less weight there, though it has moved closer.
+Mau can sense its weight right up to the threshold. The carpet rises as it leans a little farther in. He leaves his hand in his lap and lets his intent settle on the face looking at him. He wants it to back away.
+
+The face looks up. Then farther up, until the skin under its chin pulls taut. There's ceiling a foot above Mau's head from where it's sitting. The Devil keeps looking as if something just stood up on the other side of it. All the weight that was on the threshold draws back at once.
 
 “I can open a door for you,” the Devil says. “Go out. Leave what you were about to do to me in here.”
 

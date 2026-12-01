@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 88
-## Chapter 2 — The Other Key
+## Chapter 3 — The Other Key
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1
 **Volume:** 88
-**Reading order:** 2
+**Reading order:** 3
 **Source episode:** S13E163
 **Continuity state:** First day and following morning in the Reality Devil's world. Mau waits at the apartment. Makima finishes getting Denji settled at Public Safety, brings dinner home and introduces Mau to the dogs. She gives him a key and asks him to live there. He accepts. They spend the night together and begin making their own routines the next morning. The apartment remains private.
 

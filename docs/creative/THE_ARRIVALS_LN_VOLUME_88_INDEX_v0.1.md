@@ -1,14 +1,17 @@
 # The Arrivals — Light Novel — Volume 88 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — the first day in Japan and the night of the key.
+**Status:** LN PRODUCTION DRAFT — the arrival in Japan through Power's assignment.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163; opens after V87 #14
-**Chapter files:** 2
+**Coverage:** S13E163–S13E165; the first three days of Reality in 1997
+**Chapter files:** 5
 
 ## Reading order
 
 | # | Episode | Title | File |
 |---|---|---|---|
 | 1 | S13E163 | When You Get to Land | `THE_ARRIVALS_S13E163_LN_CHAPTER_01_WHEN_YOU_GET_TO_LAND_v0.1.md` |
-| 2 | S13E163 | The Other Key | `THE_ARRIVALS_S13E163_LN_CHAPTER_02_THE_OTHER_KEY_v0.1.md` |
+| 2 | S13E163 | When the Food Comes | `THE_ARRIVALS_S13E163_LN_CHAPTER_03_WHEN_THE_FOOD_COMES_v0.1.md` |
+| 3 | S13E163 | The Other Key | `THE_ARRIVALS_S13E163_LN_CHAPTER_02_THE_OTHER_KEY_v0.1.md` |
+| 4 | S13E164 | The Name on the Pass | `THE_ARRIVALS_S13E164_LN_CHAPTER_01_THE_NAME_ON_THE_PASS_v0.1.md` |
+| 5 | S13E165 | Two for Patrol | `THE_ARRIVALS_S13E165_LN_CHAPTER_01_TWO_FOR_PATROL_v0.1.md` |

@@ -1,10 +1,10 @@
 # The Arrivals — Light Novel — Volume 88 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — the arrival in Japan through the unit's first sweep of the hotel.
+**Status:** LN PRODUCTION DRAFT — the arrival in Japan through the first offers from the Devil on the eighth floor.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E177; the first eleven days of Reality in 1997
-**Chapter files:** 17
+**Coverage:** S13E163–S13E179; the first eleven days of Reality in 1997
+**Chapter files:** 19
 
 ## Reading order
 
@@ -27,3 +27,5 @@
 | 15 | S13E175 | Check the Pockets | `THE_ARRIVALS_S13E175_LN_CHAPTER_01_CHECK_THE_POCKETS_v0.1.md` |
 | 16 | S13E176 | Which Way It Pulls | `THE_ARRIVALS_S13E176_LN_CHAPTER_01_WHICH_WAY_IT_PULLS_v0.1.md` |
 | 17 | S13E177 | As Far as the Eighth | `THE_ARRIVALS_S13E177_LN_CHAPTER_01_AS_FAR_AS_THE_EIGHTH_v0.1.md` |
+| 18 | S13E178 | Which Stair Did You Take? | `THE_ARRIVALS_S13E178_LN_CHAPTER_01_WHICH_STAIR_DID_YOU_TAKE_v0.1.md` |
+| 19 | S13E179 | A Place Beside the Door | `THE_ARRIVALS_S13E179_LN_CHAPTER_01_A_PLACE_BESIDE_THE_DOOR_v0.1.md` |

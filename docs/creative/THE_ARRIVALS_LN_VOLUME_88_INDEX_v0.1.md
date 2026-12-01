@@ -1,10 +1,10 @@
 # The Arrivals — Light Novel — Volume 88 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — the arrival in Japan through the unit's first dinner after the hotel.
+**Status:** LN PRODUCTION DRAFT — the arrival in Japan through preparations for the train to Kyoto.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E188; February 24 to March 11, 1997, the first sixteen days of Reality
-**Chapter files:** 28
+**Coverage:** S13E163–S13E191; February 24 to March 13, 1997, the first eighteen days of Reality
+**Chapter files:** 31
 
 ## Reading order
 
@@ -38,3 +38,6 @@
 | 26 | S13E186 | The Whole Windshield | `THE_ARRIVALS_S13E186_LN_CHAPTER_01_THE_WHOLE_WINDSHIELD_v0.1.md` |
 | 27 | S13E187 | One Stop | `THE_ARRIVALS_S13E187_LN_CHAPTER_01_ONE_STOP_v0.1.md` |
 | 28 | S13E188 | While There's Still Room | `THE_ARRIVALS_S13E188_LN_CHAPTER_01_WHILE_THERES_STILL_ROOM_v0.1.md` |
+| 29 | S13E189 | Your Half of It | `THE_ARRIVALS_S13E189_LN_CHAPTER_01_YOUR_HALF_OF_IT_v0.1.md` |
+| 30 | S13E190 | A Clean Shirt | `THE_ARRIVALS_S13E190_LN_CHAPTER_01_A_CLEAN_SHIRT_v0.1.md` |
+| 31 | S13E191 | Seats Together | `THE_ARRIVALS_S13E191_LN_CHAPTER_01_SEATS_TOGETHER_v0.1.md` |

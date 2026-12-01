@@ -1,10 +1,10 @@
 # The Arrivals — Light Novel — Volume 88 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — the arrival in Japan through the escape from the eighth floor and the return home.
+**Status:** LN PRODUCTION DRAFT — the arrival in Japan through Mau and Makima's Saturday after the hotel.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E182; the first eleven days of Reality in 1997
-**Chapter files:** 22
+**Coverage:** S13E163–S13E185; February 24 to March 8, 1997, the first thirteen days of Reality
+**Chapter files:** 25
 
 ## Reading order
 
@@ -32,3 +32,6 @@
 | 20 | S13E180 | Shut the Door | `THE_ARRIVALS_S13E180_LN_CHAPTER_01_SHUT_THE_DOOR_v0.1.md` |
 | 21 | S13E181 | The Next Second | `THE_ARRIVALS_S13E181_LN_CHAPTER_01_THE_NEXT_SECOND_v0.1.md` |
 | 22 | S13E182 | Still Thursday | `THE_ARRIVALS_S13E182_LN_CHAPTER_01_STILL_THURSDAY_v0.1.md` |
+| 23 | S13E183 | Before He Calls | `THE_ARRIVALS_S13E183_LN_CHAPTER_01_BEFORE_HE_CALLS_v0.1.md` |
+| 24 | S13E184 | The Car with the Number One | `THE_ARRIVALS_S13E184_LN_CHAPTER_01_THE_CAR_WITH_THE_NUMBER_ONE_v0.1.md` |
+| 25 | S13E185 | Make Room | `THE_ARRIVALS_S13E185_LN_CHAPTER_01_MAKE_ROOM_v0.1.md` |

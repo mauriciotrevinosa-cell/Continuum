@@ -1,10 +1,10 @@
 # The Arrivals — Light Novel — Volume 88 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — the arrival in Japan through Mau and Makima's first Sunday matinee.
+**Status:** LN PRODUCTION DRAFT — the arrival in Japan through the unit's first sweep of the hotel.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E174; the first week of Reality in 1997 and the next Monday morning
-**Chapter files:** 14
+**Coverage:** S13E163–S13E177; the first eleven days of Reality in 1997
+**Chapter files:** 17
 
 ## Reading order
 
@@ -24,3 +24,6 @@
 | 12 | S13E172 | Room for the Cat | `THE_ARRIVALS_S13E172_LN_CHAPTER_01_ROOM_FOR_THE_CAT_v0.1.md` |
 | 13 | S13E173 | Something You'd Keep | `THE_ARRIVALS_S13E173_LN_CHAPTER_01_SOMETHING_YOUD_KEEP_v0.1.md` |
 | 14 | S13E174 | All Those Names | `THE_ARRIVALS_S13E174_LN_CHAPTER_01_ALL_THOSE_NAMES_v0.1.md` |
+| 15 | S13E175 | Check the Pockets | `THE_ARRIVALS_S13E175_LN_CHAPTER_01_CHECK_THE_POCKETS_v0.1.md` |
+| 16 | S13E176 | Which Way It Pulls | `THE_ARRIVALS_S13E176_LN_CHAPTER_01_WHICH_WAY_IT_PULLS_v0.1.md` |
+| 17 | S13E177 | As Far as the Eighth | `THE_ARRIVALS_S13E177_LN_CHAPTER_01_AS_FAR_AS_THE_EIGHTH_v0.1.md` |

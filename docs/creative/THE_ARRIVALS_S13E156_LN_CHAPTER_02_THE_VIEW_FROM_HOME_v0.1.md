@@ -121,9 +121,9 @@ The view goes down. There is dry grass in the near part of it. She waits until s
 
 Ori works out which pencil mark is the stone. She puts her finger on it so Gojo can get a look before she moves. He comes down to her height with one hand behind the back of her chair.
 
-When the soldier looks down, the picture goes dark behind a fold of its own coat. Yuka keeps her eyes where the grass was. The view comes back when the soldier straightens.
+When the soldier dips its head, a tuft of dry grass fills the picture. Yuka can see one blade of it close enough to make out the split down the middle. The view of the bank comes back when the soldier straightens.
 
-“That was the coat,” Mau tells her. “If I can find out what got in the way, I'll tell you.” ᴹ
+“That was the grass,” Mau tells her. “If something else gets in the way, I'll tell you.” ᴹ
 
 She puts her hand down on the edge of Ori's map. It takes a moment to unfold the ends of her fingers. “Okay. I know what that one means.” ʸ
 

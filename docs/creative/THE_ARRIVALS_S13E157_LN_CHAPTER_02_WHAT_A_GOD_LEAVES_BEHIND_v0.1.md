@@ -43,7 +43,7 @@ Something strikes the underside of his shadow.
 
 Up in the big room, Ori has her pencil above the place where her map shows the bank. Yuka leans forward until her knee meets one of the legs of the low table. She can see the black under Mau's boot get thicker along the edge. She waits for him to step back. He holds his place.
 
-A stone hand comes out with the fingers spread. The other comes up on the opposite side of Mau's heel. Both find purchase on the black and pull. The shadow stretches so slowly that the ground seems to come apart around it. It hasn't moved away from his feet. A piece of old reed just outside it remains upright.
+A hand rises out of the black with its fingers spread. The knuckles have the blunt edges of the carving Mau remembers. When they bend, the darkness clinging to them stretches into the first folds of a wrist. The other hand rises on the opposite side of Mau's heel. Both find purchase on the black and pull. The shadow stretches so slowly that the ground seems to come apart around it. It hasn't moved away from his feet. A piece of old reed just outside it remains upright.
 
 Makima's eyes are closed. The thing opening above her head is thin and wet and dark where it folds over itself. Light shows through the middle. It settles level over her hair, a ring of brain tissue with the surface creased all the way around. Her knuckles come to rest against one another below her chin. By the time the smiling face breaks the surface, she is already praying.
 
@@ -51,13 +51,13 @@ The statue keeps the smile as its shoulders rise. The clay under its hands recei
 
 Mau says, “Kneel.” ᴹ
 
-The god lowers one knee into the lake bed. The sound comes back off the ridge. The heel of its stone hand lifts from the clay as it bows its head toward him.
+The god lowers one knee into the lake bed. The sound comes back off the ridge. The heel of its hand lifts from the clay. A thin strand of shadow trails after it as the god bows its head toward him.
 
 At home, Ori's pencil rolls into the fold in the map. Nobody puts it back.
 
 * * *
 
-Yoru takes a step and goes far enough around to see how much of the statue is still in the shadow. Mau gives her time. She puts her hand out as if she might touch the stone, then brings the hand back to herself.
+Yoru takes a step and goes far enough around to see how much of the statue is still in the shadow. Mau gives her time. She reaches toward the dark gathered at the wrist, then brings her hand back to herself.
 
 “When something's yours,” says Mau, “you can make a weapon out of it, can't you?” ᴹ
 

@@ -31,6 +31,12 @@ She gets the second shoe off and comes straight over to him. The lid has got hot
 
 He looks at her from close enough that she can see him start to forget the pan again. She puts a finger against his shirt and points the other one down. He swears quietly and gets back to it.
 
+He takes a trivet from his Inventory and puts it on the table before he brings the pan over. There's an old black ring in the wood. Makima turns it until the ring fits the bottom of the pan. By the time she looks up he's opened the Shop and bought two custard cups, which he sets down next to her bowl.
+
+“Those are for after,” he says. ᴹ
+
+She moves one to his side of the table. “This time you can have the whole thing.” ᴹᵏ
+
 Dinner is rice and vegetables and the food he bought that morning and can still only describe by pointing at it. She's had worse at places where she was expected to be happy with everything. She takes seconds before he takes his own. The dogs move to the edge of the room where they can see who sits down again first.
 
 “Did you like it there?” she asks him. ᴹᵏ

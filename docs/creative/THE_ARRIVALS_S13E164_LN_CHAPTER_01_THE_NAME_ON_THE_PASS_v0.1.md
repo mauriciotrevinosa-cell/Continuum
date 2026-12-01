@@ -173,7 +173,7 @@ His pencil rests over the space for remarks. He puts it down beside the log.
 
 Makima takes Mau and the bakery bag upstairs. She waits until her office door clicks shut before she asks what made him do it.
 
-“I did it at home with the key. I didn't even think about it.” He pulls the cord straight where it runs under his collar. “I haven't seen anyone else with cursed energy since I got here. People can see a card disappear just fine, though. He would've had to tell someone about it if you weren't there.” ᴹ
+“I did it at home with the key. I didn't even think about it.” He pulls the cord straight where it runs under his collar. “People here can't see cursed energy. The guard could see the card. Of course he saw it disappear. He would've had to tell someone about it if you weren't there.” ᴹ
 
 “What would they ask him?” ᴹᵏ
 
@@ -185,9 +185,13 @@ He checks the door and lifts the two daggers out first. She has to move the pape
 
 “Carry the katana,” she says. “The daggers stay put. And leave Rika where she is.” ᴹᵏ
 
-“From what I've seen here, nobody but me has cursed energy. I don't think they'd see her.” ᴹ
+“Nobody here has cursed energy except me. I could bring Rika right up to that desk and he wouldn't see her. He wouldn't see Mahoraga or the wheel either. I could open a domain around him and he wouldn't see it take shape.” ᴹ
 
-“They'd see what she moved. They'd see cuts with no blade near them. That goes for Shrine and the rest of your techniques. Out there, if a cut shows up, make it one you put there with the sword.” ᴹᵏ
+“What would he feel if you brought Rika that close?” ᴹᵏ
+
+“That there's something standing behind him. He might feel it before she got that close.” ᴹ
+
+Makima puts one finger on the sheath. “And if she picked up his desk, he'd see it come off the floor. Same with Shrine. They can't see the cut coming. They'll see what it did. So on assignment, let them see the sword do the cutting.” ᴹᵏ
 
 Mau runs his thumb down the seam of the sheath. “What do I say if they ask why there's a sword at your desk?” ᴹ
 

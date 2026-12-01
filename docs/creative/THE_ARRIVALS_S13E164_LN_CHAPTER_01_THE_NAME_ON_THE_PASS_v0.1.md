@@ -183,7 +183,7 @@ Makima takes Mau and the bakery bag upstairs. She waits until her office door cl
 
 He checks the door and lifts the two daggers out first. She has to move the paper bag when he takes out the katana. He puts it across the desk in its sheath, well inside the edge, as though he's already had a dog knock it off a table.
 
-“Carry the katana,” she says. “The daggers stay put. And leave Rika where she is.” ᴹᵏ
+“Carry the katana,” she says. “The daggers stay put. And when I send you out with people, try the sword before you call Rika.” ᴹᵏ
 
 “Nobody here has cursed energy except me. I could bring Rika right up to that desk and he wouldn't see her. He wouldn't see Mahoraga or the wheel either. I could open a domain around him and he wouldn't see it take shape.” ᴹ
 
@@ -191,13 +191,43 @@ He checks the door and lifts the two daggers out first. She has to move the pape
 
 “That there's something standing behind him. He might feel it before she got that close.” ᴹ
 
-Makima puts one finger on the sheath. “And if she picked up his desk, he'd see it come off the floor. Same with Shrine. They can't see the cut coming. They'll see what it did. So on assignment, let them see the sword do the cutting.” ᴹᵏ
+Makima puts one finger on the sheath. “And if she picked up his desk, he'd see it come off the floor. Same with Shrine. They can't see the cut coming. They'll see what it did.” ᴹᵏ
+
+“I've had Infinity on since I got here. The guard would've felt it if he'd tried to take my wrist.” ᴹ
+
+“Keep it on. Use what you need to, and think about what somebody standing next to you would have to explain afterward. If there's going to be a cut for them to see, I'd like you to give them a sword to point to.” ᴹᵏ
 
 Mau runs his thumb down the seam of the sheath. “What do I say if they ask why there's a sword at your desk?” ᴹ
 
 “That you have contracts with several Devils, and the katana is how you use them. If anybody needs more than that, they can come to me.” ᴹᵏ
 
-He lifts the daggers and she gets to watch them disappear a second time. Then he gets up to check the hallway before he leans the sword against the side of her desk.
+“My king,” says Beru from under the edge of his shadow. “If the ones they cannot see may go with you, may I come too?” ᴮᵉ
+
+Mau looks down. Beru is waiting just below the surface. Igris is behind him with his hand already on the hilt of his sword. Bellion has moved up close enough to hear the answer. He leaves it to Beru to ask for the three of them.
+
+“Keep your shadows with you,” Makima tells Mau. “Keep them out of sight while I work out how to introduce them. A Devil that comes when you call makes sense here. Someone will still want to know what it costs you to call it.” ᴹᵏ
+
+“Nothing,” says Beru. ᴮᵉ
+
+“And what do you call him?” she asks.
+
+“My king.” ᴮᵉ
+
+She gives Mau a look. There's just enough room in the office for it to land before he starts to smile.
+
+“If I put both those answers in the same report, they'll ask what country you rule before they ask what kind of Devil he is,” she says. ᴹᵏ
+
+“Could you put something other than ‘nothing’?” Mau asks. ᴹ
+
+“I'd have to give them an answer you can all live with. Let me think for a day before you make me write it.” ᴹᵏ
+
+Beru sinks a little farther into the shadow. “May we at least remain close, my king?” ᴮᵉ
+
+“Of course,” Mau says. ᴹ
+
+Igris takes his hand off the hilt. Bellion is the first to give Beru room to come back.
+
+Mau lifts the daggers and she gets to watch them disappear a second time. Then he gets up to check the hallway before he leans the sword against the side of her desk.
 
 “Can I do one thing in here without you opening a file?” ᴹ
 

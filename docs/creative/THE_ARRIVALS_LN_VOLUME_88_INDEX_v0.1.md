@@ -1,10 +1,10 @@
 # The Arrivals — Light Novel — Volume 88 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — the arrival in Japan through the defeat of the Bat Devil.
+**Status:** LN PRODUCTION DRAFT — the arrival in Japan through Power and Meowy moving in and Makima's first briefing on the Gun Devil.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E169; the first four days of Reality in 1997
-**Chapter files:** 9
+**Coverage:** S13E163–S13E173; the first six days of Reality in 1997
+**Chapter files:** 13
 
 ## Reading order
 
@@ -19,3 +19,7 @@
 | 7 | S13E167 | What She Came For | `THE_ARRIVALS_S13E167_LN_CHAPTER_01_WHAT_SHE_CAME_FOR_v0.1.md` |
 | 8 | S13E168 | The Bowl by the Door | `THE_ARRIVALS_S13E168_LN_CHAPTER_01_THE_BOWL_BY_THE_DOOR_v0.1.md` |
 | 9 | S13E169 | A Way Out | `THE_ARRIVALS_S13E169_LN_CHAPTER_01_A_WAY_OUT_v0.1.md` |
+| 10 | S13E170 | Put Him Down Here | `THE_ARRIVALS_S13E170_LN_CHAPTER_01_PUT_HIM_DOWN_HERE_v0.1.md` |
+| 11 | S13E171 | A Clear Line | `THE_ARRIVALS_S13E171_LN_CHAPTER_01_A_CLEAR_LINE_v0.1.md` |
+| 12 | S13E172 | Room for the Cat | `THE_ARRIVALS_S13E172_LN_CHAPTER_01_ROOM_FOR_THE_CAT_v0.1.md` |
+| 13 | S13E173 | Something You'd Keep | `THE_ARRIVALS_S13E173_LN_CHAPTER_01_SOMETHING_YOUD_KEEP_v0.1.md` |

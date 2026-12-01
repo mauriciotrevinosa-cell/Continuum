@@ -1,10 +1,10 @@
 # The Arrivals — Light Novel — Volume 88 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — the arrival in Japan through Power and Meowy moving in and Makima's first briefing on the Gun Devil.
+**Status:** LN PRODUCTION DRAFT — the arrival in Japan through Mau and Makima's first Sunday matinee.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E173; the first six days of Reality in 1997
-**Chapter files:** 13
+**Coverage:** S13E163–S13E174; the first week of Reality in 1997 and the next Monday morning
+**Chapter files:** 14
 
 ## Reading order
 
@@ -23,3 +23,4 @@
 | 11 | S13E171 | A Clear Line | `THE_ARRIVALS_S13E171_LN_CHAPTER_01_A_CLEAR_LINE_v0.1.md` |
 | 12 | S13E172 | Room for the Cat | `THE_ARRIVALS_S13E172_LN_CHAPTER_01_ROOM_FOR_THE_CAT_v0.1.md` |
 | 13 | S13E173 | Something You'd Keep | `THE_ARRIVALS_S13E173_LN_CHAPTER_01_SOMETHING_YOUD_KEEP_v0.1.md` |
+| 14 | S13E174 | All Those Names | `THE_ARRIVALS_S13E174_LN_CHAPTER_01_ALL_THOSE_NAMES_v0.1.md` |

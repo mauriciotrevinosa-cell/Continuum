@@ -1,0 +1,92 @@
+# The Arrivals — Light Novel — Volume 88
+## Chapter 35 — The Other Side of the Door
+
+**Status:** LN PRODUCTION DRAFT — S13 v0.1
+**Volume:** 88
+**Reading order:** 35
+**Source episode:** S13E195
+**Continuity state:** Friday, March 14, day nineteen, Tokyo. Himeno pays the full cost of her contract with Ghost. Snake takes Ghost. Kobeni retrieves Denji while Arai is wounded shielding her. Mau reaches Aki through the hidden anchor, helps keep Arai alive while Makima calls for help. The woman with Snake and the blade hybrid get away.
+
+*When: Friday morning, March 14, 1997. Tokyo.*
+
+Aki sees one sleeve go flat.
+
+Himeno still has the other hand against the table leg. She looks at him until he can feel how much effort it's taking her to keep her head up. He gets his own hand off the chair. The distance between them does something he doesn't understand. He can see the clean place under the table where her knee had been and she's still looking at him from the other side of it.
+
+Ghost fills the room. The hand Aki knows is the one that comes down across the man with the blade. There are others where the front door was, reaching around one another to reach the man before he can get back up. One finds Denji. Aki sees it take him by the back of his shirt and put him where the fallen table won't reach. Then it curls under his collar and pulls his cord.
+
+Denji takes a breath that doesn't sound like enough to start anything. Ghost keeps him out of reach until he gets the next one.
+
+Himeno's sleeve slides off the table. The cloth at her shoulder comes down so slowly that Aki has time to think he could put his own hand under it. He's still trying to reach when the thing in the doorway opens its mouth.
+
+For a moment Ghost's hands have somewhere else to go. They pull in close enough for him to see one of them waiting in midair with its palm up. Then Snake takes it with the rest. The room feels small again. The chair is still where Aki put it, and all of Himeno's things are on the floor a little way from his hand.
+
+* * *
+
+Kobeni hears the sound from a block away. Arai is carrying the office copy of a form she was going to have somebody sign on the way back. He puts it into her hand so quickly that she thinks at first he's asking her to put it in her pocket for him.
+
+He reaches for her when she stops walking.
+
+“Down,” Arai says. ᴬʳᵃⁱ
+
+She gets a view of the street at an angle. Arai has put his shoulder across the space where her head was. He stays there through the next noise. Some of the weight of him drops into her arms. His feet keep trying to get a place against the ground, even when she has both hands under him and needs him to let her take him.
+
+“Arai,” she says. ᴷᵒ
+
+His eyes move once. He says her name like he got it ready before he fell. Then he makes a small effort with the shoulder that's lying against her. She gets him as far as the wall. He puts a hand on it to stay there.
+
+Kobeni can see the end of Denji's shirt as it comes through the door of the noodle shop. There are two people moving him without stopping to see whether his feet come with them. She watches them lift him high enough to get him into a vehicle. She can see where he's still holding the little bit of chain from his chest even after he's too tired to pull again.
+
+Arai gets hold of the hem of her coat. She crouches low enough to see what he wants.
+
+“I'll be here,” he says. ᴬʳᵃⁱ
+
+She puts his hand flat against the wall again before she leaves.
+
+The woman in the hood sees Kobeni at the other end of the street. The next time she sees her is close enough to step back. Kobeni is already past her, on the other side of the open door. A hand comes out from inside to stop her. She goes low with it and takes hold of Denji with both arms. He makes a noise at the change of angle. She keeps pulling until his shoes hit the pavement.
+
+There is a hiss above them. Kobeni comes back up with Denji against one side and looks as far as the wall where she left Arai. The man with the blade is blocking it. Behind him the woman in the hood gets as far as starting a name. She stops and looks back at the shop.
+
+Mau comes up in the shadow at Aki's knee.
+
+* * *
+
+The first thing Mau can see through the cloth is the soldier's hand keeping a broken piece of the counter away from Aki. He leaves it where it is and gets far enough out of the dark to see where the street begins.
+
+The man in the doorway shifts toward Kobeni. Mau feels where he's about to put his foot and closes his hand on the space. The tile starts to crack under the man. He turns and swings at Mau instead. The blade makes a little sound when it stops just short of the cloth over Mau's eyes.
+
+Behind him, Denji tries to stand without Kobeni. His good foot goes out. Kobeni sits down hard to keep him with her. There is blood running down Arai's wrist on the far side of the same space. Mau can hear him breathe. He can also hear just how long it takes him to do it again.
+
+The woman in the hood moves first. A pale shape passes between them. By the time Mau can see around it, both she and the other man are past the corner. He feels the pressure under the man's heel give. He could go after it. Behind him, the next breath from Arai doesn't come when it should.
+
+He goes to Arai.
+
+Kobeni has got Denji up against the wall next to him. She puts a hand out like she's going to tell Mau where he can step. Her fingers stop near his sleeve. He reaches the place she wanted him to reach and gets a knee down beside Arai.
+
+“Is he breathing?” she asks. ᴷᵒ
+
+“Yes. Stay where he can hear you.” ᴹ
+
+Mau holds Arai still while she says his name and waits for him to hear it. He can see enough through the cloth to know where the bleeding is coming from. He puts a clean folded towel from the Shop into her hand and shows her where to hold it. Then he puts his own hand over hers. She doesn't have to guess how much weight to keep there.
+
+*I'm in Tokyo. I've got Aki, Denji and two more in the street,* he tells Makima. ᴹ
+
+*I have a line. Give me the address,* she says. ᴹᵏ
+
+Arai's eyes move. Kobeni keeps talking while Mau reads the number off the building behind them. He repeats it when Makima asks to hear the last two digits again.
+
+Aki makes it as far as the edge of the doorway with the soldier beside him. He has one hand on the frame and is holding Himeno's jacket against his side with the other.
+
+“Was that thing with me yours?” Aki asks. ᴬᵏⁱ
+
+“Yes,” Mau says. ᴹ
+
+Aki looks down at his own hand. He had put the jacket somewhere the blood couldn't reach when he picked it up. He's got it too close to his side now. One of her cigarettes comes out of a pocket and drops at his feet. He tries to lean toward it and has to stand still again.
+
+“Was she there when you got here?” he asks. ᴬᵏⁱ
+
+Mau leaves his hand long enough to see that Kobeni can keep hers in place. He picks the cigarette up by the end that never touched the ground. He stands close enough to put it in Aki's palm without Aki having to step into the street.
+
+“I came up by your knee. She was already gone.” ᴹ
+
+Aki's fingers close around his. For a second neither of them is sure which of them has the cigarette. Mau waits until Aki takes it and lets go.

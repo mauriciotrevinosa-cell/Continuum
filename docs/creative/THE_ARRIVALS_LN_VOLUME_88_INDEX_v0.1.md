@@ -1,10 +1,10 @@
 # The Arrivals — Light Novel — Volume 88 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — the arrival in Japan through preparations for the train to Kyoto.
+**Status:** LN PRODUCTION DRAFT — the arrival in Japan through the morning of the Kyoto train.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E191; February 24 to March 13, 1997, the first eighteen days of Reality
-**Chapter files:** 31
+**Coverage:** S13E163–S13E195; February 24 to March 14, 1997, the first nineteen days of Reality
+**Chapter files:** 35
 
 ## Reading order
 
@@ -41,3 +41,7 @@
 | 29 | S13E189 | Your Half of It | `THE_ARRIVALS_S13E189_LN_CHAPTER_01_YOUR_HALF_OF_IT_v0.1.md` |
 | 30 | S13E190 | A Clean Shirt | `THE_ARRIVALS_S13E190_LN_CHAPTER_01_A_CLEAN_SHIRT_v0.1.md` |
 | 31 | S13E191 | Seats Together | `THE_ARRIVALS_S13E191_LN_CHAPTER_01_SEATS_TOGETHER_v0.1.md` |
+| 32 | S13E192 | The Side That Moves | `THE_ARRIVALS_S13E192_LN_CHAPTER_01_THE_SIDE_THAT_MOVES_v0.1.md` |
+| 33 | S13E193 | An Evening Off | `THE_ARRIVALS_S13E193_LN_CHAPTER_01_AN_EVENING_OFF_v0.1.md` |
+| 34 | S13E194 | Say Something | `THE_ARRIVALS_S13E194_LN_CHAPTER_01_SAY_SOMETHING_v0.1.md` |
+| 35 | S13E195 | The Other Side of the Door | `THE_ARRIVALS_S13E195_LN_CHAPTER_01_THE_OTHER_SIDE_OF_THE_DOOR_v0.1.md` |

@@ -1,0 +1,204 @@
+# The Arrivals — Light Novel — Volume 89
+## Chapter 8 — Beru Walks the Dogs
+
+**Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
+**Volume:** 89
+**Reading order:** 8
+**Source episode:** S13E214
+**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, in vignettes. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Intimacy implied on Wednesday and Sunday.
+
+*When: Monday, April 7, 1997. Public Safety headquarters.*
+
+The commendation is two lines long and signed by somebody on the top floor whom Kobeni has never met.
+
+She stands in front of Kishibe's desk while he reads it out. She's gone a colour that Mau, watching from the corridor through the open door, has only ever seen on a boiled octopus. Kishibe reads it in the same flat voice he uses for everything, including breaking people's necks.
+
+“*For the apprehension of a hostile contractor under circumstances of extreme personal danger,*” says Kishibe. He puts the paper down. “Well done. Don't do it again. You were supposed to stay with the cars.” ᴷⁱ
+
+“Yes, sir,” says Kobeni, to the floor. ᴷᵒ
+
+“Get out.” ᴷⁱ
+
+She gets out. She walks straight past Mau in the corridor without seeing him, holding the commendation in both hands as if it might bite her, and goes back to her desk and sits down and puts her face in her hands.
+
+When she lifts it again, there's a box on her desk.
+
+It's a box of the good sweets. The ones from the shop by the station with the queue outside it every morning, wrapped in paper with a ribbon. There's no note.
+
+Kobeni looks at the box. Then she looks round the office. Then she looks down the corridor, at the door of the Special Division chief's office, which is closing.
+
+She doesn't open the box. She puts it in her drawer, very carefully, the way you'd put away a letter.
+
+* * *
+
+*Wednesday, April 9. Six in the morning. The street outside home.*
+
+“Are you sure?” says Mau. ᴹ
+
+“The file's upstairs,” says Makima. She's in her dressing gown, with a cup of coffee, standing at the window. “Contracted Devil, bound to the heart he carries. Answers only to him. Harmless unless commanded. Signed and stamped.” She sips the coffee. “If anybody asks, it's in the file.” ᴹᵏ
+
+“Nobody's going to read the file before they see him.” ᴹ
+
+“No.” She looks at him over the cup. “That's half the fun.” ᴹᵏ
+
+Mau looks down at his shadow, spread across the floor in the early light.
+
+“Beru,” he says. ᴹ
+
+Beru comes up out of it in one smooth movement, like a man standing up out of a bath. He's very tall. He has to bend his head under the ceiling. His carapace is black and glossy, his face is the face of an ant the size of a man, mandibles folded, and his long clawed hands are folded in front of him in an attitude of enormous respect.
+
+“My king,” says Beru. ᴮᵉ
+
+“Can you walk the dogs?” ᴹ
+
+Beru looks at the dogs.
+
+The dogs look at Beru.
+
+There's a long moment in which nobody, man or Devil or dog, is quite sure what's going to happen. Then the old dog, who hasn't got up for anything in three days, heaves itself off its cushion, crosses the room, and sits down on Beru's foot.
+
+Beru looks down at it with an expression of profound emotion.
+
+“It would be my honour, my king,” he says. ᴮᵉ
+
+* * *
+
+The street is just waking up.
+
+The newspaper boy is on his bicycle. The woman from the bakery round the corner is putting out her tray. The old man in the cardigan from the next balcony is on his front step with a watering can, giving his pots their morning drink.
+
+Beru comes out of the front door with eight leads in one hand.
+
+He walks very carefully. He's been told to walk like a man, and he's doing his best, which means he's walking like something very large and very old pretending, with tremendous dignity, to be a man. The dogs trot round his feet. Tiramisu is in front, setting the pace, tail up, enormously pleased with himself, as if he's arranged the whole thing.
+
+The newspaper boy rides into a lamppost.
+
+The woman from the bakery drops her tray. Thirty rolls go across the pavement. The pigeons arrive.
+
+The old man in the cardigan doesn't drop his watering can. He goes on watering. He watches Beru come down the steps, and across the pavement, and turn left toward the park, with the dogs, and he keeps watering the same pot until it overflows and the water runs off the step and onto his slippers.
+
+Beru stops. He's seen the rolls on the pavement. He looks at them, and at the woman from the bakery, standing in her doorway with her hands over her mouth.
+
+He hands the leads to the old dog to hold, which the old dog does, solemnly, in its teeth.
+
+Then he crouches down, all the great black length of him, and picks up every one of the thirty rolls, one at a time, with his claws, very gently, and puts them back on the tray, and holds the tray out to her.
+
+“Forgive me,” says Beru. “I startled you.” ᴮᵉ
+
+The woman from the bakery takes the tray. She doesn't say anything. She can't.
+
+Beru bows to her, deeply, from the waist. Then he takes the leads back from the old dog and goes on to the park.
+
+* * *
+
+Makima is on the step when the patrolman arrives.
+
+It takes him twenty minutes. Somebody called it in. He comes round the corner on foot with his hand on his holster and his face very pale, and stops when he sees her: a woman in a dressing gown with a cup of coffee, standing on the step of a perfectly ordinary block of flats.
+
+“Ma'am,” he says. “We had a report. A—” He stops. He doesn't know how to say it. “A Devil. With dogs.” ᵖᵗ
+
+“Yes,” says Makima. ᴹᵏ
+
+The patrolman blinks.
+
+Makima reaches into the pocket of her dressing gown and takes out her Public Safety identification and holds it up. The patrolman reads it. His eyes go very wide.
+
+“He's a contracted Devil,” says Makima. “Registered. He belongs to my attaché. He's walking the dogs.” ᴹᵏ
+
+The patrolman opens his mouth.
+
+“It's in the file,” says Makima pleasantly. “If you'd like to read it, I can have a copy sent to your station.” ᴹᵏ
+
+The patrolman closes his mouth.
+
+He looks down the street toward the park. Very faintly, in the distance, there's the sound of eight dogs barking at something that might be a duck.
+
+“He picked up the rolls,” says the old man in the cardigan, from his step, without looking up from his pots. “All of them. One at a time.” ᴼᵐ
+
+The patrolman looks at the old man. Then at Makima. Then at the park.
+
+“Right,” he says, faintly. “Right. Thank you, ma'am.” ᵖᵗ
+
+He goes away. He doesn't run. But he walks very fast.
+
+Makima finishes her coffee on the step. Upstairs, at the window, Mau is laughing so hard he has to sit down on the floor.
+
+**You enjoyed that,** he says. ᴹ
+
+**I enjoyed that very much,** says Makima. ᴹᵏ
+
+* * *
+
+Beru comes back an hour later with all eight dogs, exhausted and happy, and a duck feather stuck to his carapace. He reports to Mau, on one knee, in the kitchen, that the park is very beautiful, that the old dog walked the whole way, that Tiramisu attempted to eat a pigeon and was prevented, and that a small child at the gate asked if he was a monster and he told her no, he was a gardener.
+
+“A gardener,” says Mau. ᴹ
+
+“It seemed kinder, my king.” ᴮᵉ
+
+Makima, at the table, puts her face in her hands.
+
+That night, Mau can feel her laughing about it in her sleep.
+
+* * *
+
+*Sunday, April 13. A golf course outside the city.*
+
+“You're holding it wrong,” says Makima. ᴹᵏ
+
+“There's a right way?” ᴹ
+
+“There's a right way.” ᴹᵏ
+
+It's a nine-hole course in the hills, the kind that people go to on Sundays to be bad at golf in private. They've hired clubs. They've hired a little cart, which Mau has already driven into a bush. The man in the clubhouse, who sold them the balls, looked at Mau's dark glasses and at the way he held the club like a sword and said, very politely, that the first hole was a par four.
+
+Mau's first drive goes forty yards straight up and comes down behind him.
+
+His second goes into the trees.
+
+His third, he hits so hard that the ball goes over the green, over the fence, over the road, and into a field on the other side, where a cow looks up.
+
+He turns round. He's grinning.
+
+“This is wonderful,” he says. ᴹ
+
+“You're terrible,” says Makima. ᴹᵏ
+
+“I'm *terrible*.” He's delighted. “I'm terrible at something. I don't think I've ever been terrible at anything.” ᴹ
+
+She looks at him. He means it. He's standing on the tee in his glasses with a hired club and his ball in a cow field, and he's happier than she's seen him since the cherry blossoms.
+
+She tees up her own ball. She swings. It goes straight down the middle of the fairway, a long, clean, perfect shot, and lands two yards from the flag.
+
+Mau stares at it.
+
+“You've done this before,” he says. ᴹ
+
+“Once or twice.” ᴹᵏ
+
+“You never told me.” ᴹ
+
+“You never asked.” She hands him her club. “Here. I'll show you how to hold it.” ᴹᵏ
+
+She stands behind him. She puts her arms round him and her hands over his on the grip and moves his fingers, one at a time, into the right places. She's close enough that he can feel her breathe against the back of his neck. He doesn't hear a word she says about grip.
+
+**You're not listening,** she says. ᴹᵏ
+
+**I'm listening.** ᴹ
+
+**What did I just say?** ᴹᵏ
+
+**Something about my hands.** ᴹ
+
+She laughs into his shoulder.
+
+He hits the next one into the pond. He doesn't care at all.
+
+* * *
+
+*Home. Night.*
+
+The Argentine Grand Prix is on the tape. Villeneuve wins it in the Williams. Mau has decided that he likes Villeneuve, because Villeneuve looks like he doesn't care what anybody thinks, and Makima has decided that she likes Schumacher, because Schumacher looks like he cares what everybody thinks and has decided to beat them anyway.
+
+They argue about it on the sofa. They argue about it in the bath. They're still arguing about it, very quietly, in the dark, a long time later.
+
+Then they aren't.

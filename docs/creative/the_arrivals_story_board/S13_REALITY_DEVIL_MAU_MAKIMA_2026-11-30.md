@@ -138,6 +138,29 @@ Apenas van unos veinte días. Hay que estirar la liga y darle un respiro. Pero s
 - De ahí, el arco de los asesinos internacionales, más grande que en el manga.
 - **Hell y Darkness.** Si van a Hell, Darkness quizá reconoce a Mau o le tiene miedo por la pelea de la realidad verdadera, y Mau no entiende por qué. Propuesta de Claude: sería una de las primeras grietas del mundo falso, un recuerdo que se filtra de afuera. Pensarlo cuando llegue el arco.
 
+### Celos, intimidad y sombras (Mauri, 2026-12-02)
+- **Los celos de Makima son reales.** Los disimula, pero existen, y Mau los siente.
+- **La intimidad desde ahora.** La única escena descriptiva fue la primera noche. De aquí en adelante solo se da a entender: despiertan juntos, con o sin ropa; tal vez lo hacen al despertar; se sobreentiende. Cuidar la continuidad de la ropa: si se quedaron sin ropa, no se saca nada de un bolsillo. Si Mau saca algo, es del Inventory, o primero se viste.
+- **Las sombras y el Black Heart como cubierta.** La versión que se da es que el contrato de Mau fue obtener el corazón de un Devil. Por eso sus sombras le dicen rey: huelen el corazón. Esto explica las sombras y el "My king" sin revelar Arise.
+
+### Calendario propuesto de Claude (por aprobar)
+Fechas de 1997. El día 19 es el viernes 14 de marzo.
+| Días | Fechas | Bloque |
+|---|---|---|
+| 19–20 | 14–15 mar | Reencuentro: Mau no la suelta. Primer *I love you* después del tren. Informe en caliente y lo que vio la gente. Esa noche, el ataque de pánico y la conversación de la primera vez. Despiertan juntos (intimidad implícita). |
+| 20–21 | 15–16 mar | La rueda y Ciel: "solo traerías un cadáver". Funeral de Himeno. Alguien le pregunta a Mau por qué no la salvó. |
+| 21–23 | 16–18 mar | Aki y el contrato con el Future Devil **[cotejar orden en el vault]**. Las anclas: Mau las pone. |
+| 22–26 | 17–21 mar | Junta con los jefes: quién es el attaché. Primeros rumores. La cubierta del corazón de Devil. Mau empieza a elegir quién lo ve. |
+| 24–40 | 19 mar–4 abr | Kishibe entrena a Denji y a Power, con el resentimiento de Denji contra Mau. En paralelo, Makima y Mau con los yakuza: Mau ve cómo controla. Kishibe oye hablar de la venda. |
+| 35–40 | 30 mar–4 abr | Kobeni los sigue. Celos de Makima. Kobeni cuenta lo del hotel y recibe su ancla. |
+| 41–47 | 5–11 abr | La revancha: Denji y Aki contra el Katana Man. Mau acompaña a Makima. Makima controla al Katana Man **[cotejar]**. |
+| abr–jun | — | Respiro largo: convivencia, golf, citas, misiones resumidas. Se topan a Kobeni en una cita. Más *I love you*. Rumores crecientes. |
+| jun–jul | — | Planean ir al norte y Denji exige ir. Chainsaw Man sale en las noticias sin Mau. Entran los asesinos internacionales. |
+| después | — | Denji explota con Mau, la relación se vuelve pública, y entra Reze, a ritmo lento. |
+| ~feb 1999 | — | Gun Devil y muerte de Aki, a la mitad de la Parte 1. |
+
+**Intimidad implícita:** la mañana del día 20; después de la revancha (cierre de tensión); y de vez en cuando en el respiro largo, siempre de paso.
+
 ### 8. Reze, después
 - Reze va después del arco de los asesinos y después de que Denji explote por completo con Mau. Ahí la gente se entera de que Mau y Makima son algo.
 - Denji odia a Mau porque, en su cabeza, le quitó a su mujer.

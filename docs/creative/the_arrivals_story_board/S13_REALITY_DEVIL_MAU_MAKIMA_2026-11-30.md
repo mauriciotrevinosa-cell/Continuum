@@ -164,7 +164,7 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 |---|---|---|
 | 26–27 | 21–22 mar | Makima lleva a Mau con los yakuza. Él ve cómo controla y lo acepta como mal necesario. |
 | 28 | dom 23 mar | **El pique de Denji.** Le da un ultimátum a Makima: si no hace algo por él, se va. Mau se emputa y Denji le dice que es un celoso de mierda. Denji típico. |
-| 29–33 | 24–28 mar | El entrenamiento de Kishibe en viñetas, Denji muriendo una y otra vez con la cara de Mau en la cabeza. Mau aprende a volverse invisible a las cámaras. **Ciel y Noise reparan Mini Ciel; los lentes oscuros reemplazan la venda.** |
+| 29–33 | 24–28 mar | El entrenamiento de Kishibe en viñetas, Denji muriendo una y otra vez con la cara de Mau en la cabeza. Mau aprende a volverse invisible a las cámaras. **Ciel y Noise reparan el doble de Mini Ciel (ya no filtra); los lentes oscuros reemplazan la venda.** |
 | 35 | dom 30 mar | Brasil en la tele, en casa con los perros. |
 | 35–40 | 30 mar–4 abr | Kobeni los sigue. Celos reales de Makima. Kobeni cuenta lo del hotel y recibe su ancla. |
 | 41–47 | 5–11 abr | **La revancha:** Denji y Aki contra el Katana Man mientras Mau acompaña a Makima, que controla al Katana Man **[cotejar]**. Después, intimidad implícita. |
@@ -234,7 +234,7 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 - **Que nada se pierda.** A Denji ya le caga Mau, y se queja de que le cortó el brazo. Cuando hablan de Mau, pesa: cada quien pone sobre la mesa lo que ha visto (el hotel, el tren, el hoyo, Ghost, la rueda).
 - **Sombras.** Mau le da Bellion y Kamish a Makima y se queda con Igris y Beru, porque Beru se niega a separarse de él. Una noche se escapan y se van un rato en Kamish.
 
-- **Mini Ciel y la venda (Mauri, 2026-12-02; decisión de Claude).** Mini Ciel lleva casi un mes rota y ya toca arreglarla. Ciel y Noise la reparan hacia los días 31–33 (26–28 de marzo), después de la semana de los ataques de pánico. Con la reparación se acaba la "foto vieja" encimada; puede volver solo un eco ocasional cuando Mau está agotado. Recordar qué hace la venda: no lo deja ciego, solo le quita la resolución extrema (ya no cuenta átomos), y aun así le llega mucha información. Con Mini Ciel reparada, la venda se cambia por **lentes muy oscuros, redondos, estilo Gojo**, de una óptica de 1997 o del Shop.
+- **Mini Ciel y la venda (Mauri, 2026-12-02; decisión de Claude).** Mini Ciel lleva casi un mes rota y ya toca arreglarla. Aclaración de Mauri: "rota" significa que, en vez de filtrar, Mini Ciel está duplicando: la imagen doble, la "foto vieja" encimada. Ciel y Noise la reparan hacia los días 31–33 (26–28 de marzo), después de la semana de los ataques de pánico. La reparación quita el doble: se acaba la foto vieja encimada, salvo un eco ocasional cuando Mau está agotado. Pero Mini Ciel ya no puede filtrar; le sigue llegando demasiada información. Por eso los lentes se vuelven más importantes. Recordar qué hacen la venda y los lentes: no lo dejan ciego, solo le quitan la resolución extrema (ya no cuenta átomos), y aun así le llega mucha información. Con el doble arreglado, la venda se cambia por **lentes muy oscuros, redondos, estilo Gojo**, de una óptica de 1997 o del Shop. Los usa casi siempre.
 - **Ciel y Noise, más cercanos.** Se nota cuando salen. Para la gala, Noise anda de smoking y Ciel de vestido, dentro de Mau. Cuando Mau y Makima se meten al cuartito a hablar del plan, se los encuentran ya listos para la gala.
 
 ### Estructura

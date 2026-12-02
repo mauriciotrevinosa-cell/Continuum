@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 19
 **Source episode:** S13E179
-**Continuity state:** Day eleven on the repeating eighth floor. The Devil offers Mau a way out for himself. He turns it down and tells the unit why he's there. Kobeni stays close to him by choice. Mau takes food out of the Shop, and Denji finds he can't touch him. The Devil then asks the unit for Denji's heart. The floor is still closed when Aki refuses.
+**Continuity state:** Day eleven on the repeating eighth floor. The Devil offers Mau a way out for himself. He turns it down and tells the unit why he's there. Kobeni stays close to him by choice. Aki asks him for help with supplies. Mau steps out of the room for a moment and comes back with rations, water, a first-aid kit and cigarettes for Himeno from the Shop. Denji finds he can't touch him. The Devil then asks the unit for Denji's heart. Kobeni and Arai ask Mau to deal with the Devil himself. He tells them his only job is to make sure nobody dies, that Aki leads, and that he's the guarantee if they can't. The floor is still closed when Aki refuses.
 
 *When: Early 1997. Thursday, the eleventh day in Japan. On the eighth floor, all the clocks still say 8:18.*
 
@@ -75,13 +75,61 @@ Kobeni tries sitting down, gets up, and pulls the chair a little nearer to him b
 
 Mau waits. He can feel Makima at the other end, near enough that before they went up he would have asked if she found anything worth reading at the desk. Whatever part of her wanted to say something was still there, and he can hold the feeling for longer now. The words never come.
 
-He opens the Shop where the back of the chair hides his hand from the others. He picks two buns that come in a paper packet, the kind that will still give off heat with the top folded down. A smell of sweet rice and toasted sesame reaches him before he gets the packet into his lap.
+Aki comes away from the door. He stands by the table and counts what Arai has laid out beside the sink without touching any of it. Three crackers, one of them open. Two glasses from the bathroom. Power's towel.
 
-Denji's head turns. “Are you eating?” ᴰᵉ
+“We ate at seven,” he says. He isn't saying it to anyone in particular. Then he turns to Mau. “Makima sent you up with us for a reason. If you've got anything that helps us sit this out, now would be the time.” ᴬᵏⁱ
 
-Mau gets one bun loose. “I was planning to.” He takes a bite while the steam is still coming out of the middle. ᴹ
+Mau has been waiting for someone to ask. It's Aki's room. He'd wanted it to be Aki who asked.
 
-Denji gets up from the blanket. He looks at the bag on the floor and then at the part of Mau's coat that would have had to hold the packet. There doesn't seem to be anything weighing down either pocket. He gets his hand up toward Mau's shoulder, as though he might be able to tell what's going on by taking hold of the coat.
+“Give me a second,” he says. ᴹ
+
+He gets up. Kobeni's hand comes off the back of his chair. He goes to the door.
+
+“Not out there,” says Aki. ᴬᵏⁱ
+
+“Just to the frame.” ᴹ
+
+He opens it far enough to step through and pulls it to behind him. The hall is empty for as far as the carpet runs, though he can hear it isn't. He doesn't need it empty. He needs a door between his hands and the room.
+
+He opens the Shop.
+
+He's done this at the stove and at Makima's desk, one lunch box at a time. Now he goes down the listings the way he'd go down a list for a long trip. Rice balls, plain and filled, three days' worth for seven people. Buns in paper that keep their heat. Water in bottles. Chocolate. Dried fruit. A first-aid kit with real bandages, not hotel towels. Two blankets. Then, because he's seen her put the same unlit cigarette on three different ledges since they came up, two packs of cigarettes and a lighter.
+
+*Matches too,* says Noise. *In case the lighter's a bad one.* ᴺ
+
+He takes matches. He puts all of it in two cloth bags the Shop sells for carrying shopping, and he knocks on the door before he opens it so nobody throws anything at him.
+
+Arai has a hand halfway to the sword. He stops when he sees what Mau's carrying.
+
+Mau sets the bags on the table and starts taking things out. He puts them in rows the way Makima puts files, so everybody can see what there is without having to ask. Water at one end. Food in the middle. The first-aid kit by itself, where Power can reach it.
+
+“This is today,” he says. “There's more for tomorrow if there's a tomorrow in here.” ᴹ
+
+Nobody moves for a moment.
+
+“There's nothing out there,” Arai says. “There's carpet. I've been down it four times.” ᴬʳᵃⁱ
+
+“Ask me after we're out,” says Mau. “Not in front of the walls.” ᴹ
+
+Arai looks at the walls. He doesn't ask again.
+
+Power has already got the chocolate. Mau takes it out of her hand, breaks it into seven pieces, and gives one back to her. She looks at the piece and then at him with real betrayal. He gives her a second one. She decides to be satisfied.
+
+He holds the cigarettes out to Himeno last.
+
+She looks at the packs. She looks at the lighter sitting on top of them. Then she takes the one unlit cigarette off the windowsill, the one she's been saving all morning, and puts it behind her ear instead.
+
+“Now that,” she says, “is backup.” ᴴⁱ
+
+“There's matches if the lighter's bad.” ᴹ
+
+“You thought about the matches.” She shakes one cigarette out of the pack and doesn't light it yet. Her shoulders have come down an inch. “I take back the blindfold thing.” ᴴⁱ
+
+Kobeni is looking at the first-aid kit as if it's a door somebody's opened. Mau sees her breathe out for what may be the first time since the stairs.
+
+He sits back down beside her. He takes one of the buns in paper for himself and unfolds the top. A smell of sweet rice and toasted sesame comes up with the steam.
+
+Denji gets up from the blanket. He looks at the empty cloth bags on the table and then at the part of Mau's coat that would have had to hold all of it. There doesn't seem to be anything weighing down either pocket. He gets his hand up toward Mau's shoulder, as though he might be able to tell what's going on by taking hold of the coat.
 
 His fingers almost meet cloth. He looks down them. They are moving as far forward as he can get them, and there is still the same little line of light between his first knuckle and the cloth. He brings his elbow farther in. The line doesn't get any smaller.
 
@@ -119,6 +167,44 @@ Kobeni's hands close around the packet. Mau moves the bag out of the way of her 
 
 “You know what it means when I make an offer,” the Devil says. “Get him here and we both do what we said.”
 
-Aki puts his hand back on the table. He hasn't taken his eyes off the handle. “I'm not making that contract.” ᴬᵏⁱ
+Nobody says anything. Then Kobeni turns on the chair. She's still holding the packet.
+
+“You,” she says to Mau. Her voice is too high and she can hear it. “It backed off from you. Before. It wanted *you* to leave. Can't you just—” She stops. “Can't you kill it?” ᴷᵒ
+
+Arai has turned too. “If you can, why are we sitting here eating?” ᴬʳᵃⁱ
+
+Mau puts his bun down on its paper.
+
+“That's not what I'm here for,” he says. ᴹ
+
+“Then what are you here for?” Arai asks. ᴬʳᵃⁱ
+
+“So that nobody in this room dies.” He says it to Arai, then to Kobeni, so each of them has heard it once to their face. “That's my whole job up here. Not the Devil. Not the fragment. You.” He turns his head toward the door. “Aki's leading this. It's his mission. You do it his way. If you can't, I'm the guarantee. Not before.” ᴹ
+
+Kobeni stares at him.
+
+“That's insane,” she says. ᴷᵒ
+
+“Probably.” ᴹ
+
+“That's—you're just going to sit there and *watch* us—” ᴷᵒ
+
+“I'm going to sit here and make sure you get to finish.” ᴹ
+
+She opens her mouth. Nothing comes out of it. She shuts it again. Then, very slowly, something in her shoulders lets go, the way they let go when she put her feet flat on the carpet. She looks down at the packet in her hands.
+
+“So nobody dies,” Arai says. He says it the way you'd repeat an address to make sure you have it right. ᴬʳᵃⁱ
+
+“Nobody dies,” says Mau. ᴹ
+
+Himeno has the unlit cigarette between two fingers. She's looking at Mau with an expression he can't quite read through the cloth. Then she looks at Aki.
+
+“Your call, boss,” she says. ᴴⁱ
+
+Aki puts his hand back on the table. He hasn't taken his eyes off the handle. He doesn't need to look at Denji to know where he is.
+
+“I'm not making that contract.” ᴬᵏⁱ
+
+Denji lets go of the edge of the blanket.
 
 At the washbasin, one of the cracker wrappers starts to slide without anybody touching it. The open one goes first. The others go after it. There is an ordinary little series of sounds as they come off the rim and fall on the side of the room that used to be uphill.

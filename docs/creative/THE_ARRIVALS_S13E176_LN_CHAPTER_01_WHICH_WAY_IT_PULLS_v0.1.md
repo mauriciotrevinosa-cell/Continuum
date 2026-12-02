@@ -71,6 +71,18 @@ Denji looks at the glass again. “Are you asking me to eat it?” ᴰᵉ
 
 Mau reaches for the edge of the table. His fingertips miss it by a little. Makima makes room for him to put his hand down on the second try, then covers the tray with the spare cloth.
 
+Himeno has seen it. She takes the cigarette out from behind her ear and turns it over once without lighting it.
+
+“You all right there?” she asks him. ᴴⁱ
+
+“The light in here,” says Mau. ᴹ
+
+“He hasn't even got the rag on,” Denji says. “He missed the *table*.” ᴰᵉ
+
+“It's a very low table,” says Mau. ᴹ
+
+Himeno snorts. Aki doesn't. He looks at Mau's hand flat on the wood, then at the cloth over the tray, and Makima can see him put both of those somewhere he'll be able to find them again.
+
 *Tell me which one you're looking at,* she says. ᴹᵏ
 
 *Both. It's coming through again after I turn my head.* ᴹ

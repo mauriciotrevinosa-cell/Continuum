@@ -55,9 +55,9 @@ Mau puts a packet in the middle of the low table. It has plain rice balls in it 
 
 Arai lets the dresser down. He looks at the water and then around the room, as if he might have missed another door.
 
-“Were there more when we checked the cupboard?” he asks. ᴬʳᵃⁱ
+“How much more have you got?” he asks. ᴬʳᵃⁱ
 
-“There are more for later,” Mau says. “Take what you can eat now.” ᴹ
+“Enough for later,” Mau says. “Take what you can eat now.” ᴹ
 
 Denji starts to look at Mau's hands again. This time he puts his own on the edge of the table. “Can I have the one with the seaweed?” ᴰᵉ
 
@@ -65,7 +65,17 @@ Mau slides the packet toward him. “If you can get it before she does.” ᴹ
 
 Power has put one finger on the wrapper. Denji gets two fingers under it. The whole table moves before either of them can pull.
 
-Arai grabs the leg closest to him. It comes up fast enough to catch him in the chest. Himeno gets Kobeni's sleeve and pulls her back against the headboard. Denji loses the food. He drops to one knee and sees the key slide toward the door. From where he's kneeling it looks as though it's going uphill.
+Arai grabs the leg closest to him. It comes up hard enough to break ribs.
+
+It stops a hand's width from his chest.
+
+The whole table hangs there, tilted, with the water bottles sliding to one end of it and stopping too. Arai is still holding the leg. He looks at the leg. He looks at the table, which is not touching anything at all.
+
+“Ghost?” he says. ᴬʳᵃⁱ
+
+“Not me,” says Himeno. She's got Kobeni's sleeve and is pulling her back against the headboard. ᴴⁱ
+
+Mau hasn't moved his hands from his knees. The weight he's leaning on the table is his own, laid against it the way he'd lay a palm on a door. He lets it down slowly, where it can't hit anyone. Denji loses the food. He drops to one knee and sees the key slide toward the door. From where he's kneeling it looks as though it's going uphill.
 
 The door bursts inward. A strip of wallpaper comes in with it. Something under the strip pushes through, catches the end of Denji's shirt and starts to pull. He gets a foot against the sill. The floor keeps turning. He is hanging from it with his whole weight before he can get the second foot up.
 
@@ -99,7 +109,17 @@ There's a strip of clean wall opposite it, between two lengths of wallpaper curl
 
 “Come this way if you need to move him,” Mau says. ᴹ
 
-He waits on the threshold while Himeno looks behind him for what made the sound. Power keeps one hand on Aki. Under it the torn fabric is still wet, but it isn't getting wetter as fast as it was. Denji bends until he can see Aki's face. He is awake and looking straight at the door.
+He waits on the threshold while Himeno looks behind him for what made the sound.
+
+“What did you do?” she asks. ᴴⁱ
+
+“Shut the door,” says Mau. ᴹ
+
+“The door was the problem.” ᴴⁱ
+
+“Not any more.” ᴹ
+
+She looks at the curled wallpaper. She looks at the screw lying in the washbasin. She doesn't ask a second time, but she keeps looking at him while she gets her arm back under Aki. Power keeps one hand on Aki. Under it the torn fabric is still wet, but it isn't getting wetter as fast as it was. Denji bends until he can see Aki's face. He is awake and looking straight at the door.
 
 “What the hell did you step in front of me for?” Denji asks. ᴰᵉ
 

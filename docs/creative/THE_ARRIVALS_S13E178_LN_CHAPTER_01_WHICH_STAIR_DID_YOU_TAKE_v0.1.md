@@ -75,6 +75,20 @@ He waits for another flash behind his eye. The two images stay together this tim
 
 *The landing doesn't turn,* Noise says. *You do.* ᴺ
 
+“It isn't the stairs,” Mau says. “The stairs are fine. We're the ones getting turned around.” ᴹ
+
+Aki looks back at him. So does Arai.
+
+“You can tell that through the cloth?” Aki asks. ᴬᵏⁱ
+
+“Some of it.” ᴹ
+
+“Can you tell which way is out?” ᴬᵏⁱ
+
+Mau looks at the stairwell for a long moment. “Not yet.” ᴹ
+
+Aki holds his eyes on the blindfold a second longer than he needs to. Then he nods once, as if that's an answer he can work with.
+
 Arai is still looking both ways when Aki takes the key back from Himeno. Aki asks for a pencil. He puts a short mark through the number eight on the stair sign. They take the other staircase down together. When they come through the door, his mark is right where he left it. One end of it is a little darker where the point caught.
 
 * * *

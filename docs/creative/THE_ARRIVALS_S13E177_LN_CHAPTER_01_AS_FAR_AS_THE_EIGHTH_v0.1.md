@@ -27,7 +27,25 @@ He follows her out of the room without letting go of her hand. By the kitchen he
 
 Makima gets Mau to sit at the table. She has left the map there, rolled in the middle so it will fit into Aki's file tomorrow. Mau can see enough under the cloth to find the corner that's turned up.
 
-“I've told Aki he's lead,” she says. “He'll decide who's next through each door. If I need you to make a different call, you'll know from me.” ᴹᵏ
+“I've told Aki he's lead,” she says. “He'll decide who's next through each door. You're going so it stays his. Don't step in unless you have to. Let them do the work they're paid for.” ᴹᵏ
+
+“And if I have to?” ᴹ
+
+“Then nobody on that team dies.” She puts one finger on the hotel's outline. “Not Aki, not Himeno, not the two new ones. Not Power. Not Denji.” ᴹᵏ
+
+“Nobody,” says Mau. ᴹ
+
+“Nobody. Whatever that takes, we'll explain it afterward.” ᴹᵏ
+
+He nods. She can feel him take it the way he takes the things he means to keep.
+
+“And you come back down those stairs the way you went up,” Makima says. She says it pleasantly, the way she gives every order in the building. Only he can feel what's under it. “That one isn't for the team. That one's mine.” ᴹᵏ
+
+“Yes, ma'am,” says Mau. ᴹ
+
+She narrows her eyes at him. He grins at her through the cloth.
+
+“If I need you to make a different call inside, you'll know from me,” she says. ᴹᵏ
 
 Mau runs his thumb along the edge of the paper. “What if I can't hear you?” ᴹ
 
@@ -88,6 +106,16 @@ The outer door opens again. Mau walks in while Makima is putting the last key in
 Mau takes one step to the side at almost exactly the same time as the lobby door swings back through the place where he'd been standing. He lets it come all the way to rest before he walks around Denji to Aki.
 
 “You're at the back,” Aki tells him. “If a door closes, I want you to know who's on either side before you open it again.” ᴬᵏⁱ
+
+Arai has been looking at the sword. “Who's he?” ᴬʳᵃⁱ
+
+“Makima's attaché,” says Aki. “He's coming up with us as backup.” ᴬᵏⁱ
+
+Himeno looks at the black cloth, then at the door that just missed him. “Backup with a blindfold.” ᴴⁱ
+
+“I'll try not to walk into you,” says Mau. ᴹ
+
+She laughs. It comes out louder than the lobby wants. Kobeni looks at Mau for the first time, then at the floor again, then, very quickly, back at him.
 
 Mau nods. Makima puts the envelope where Aki can pick it up. Mau faces her for just a moment. One fold of the cloth is exactly where she left it this morning when they stood at the mirror in the hall. She can feel that he wants her to fix the other side. He waits until she puts the wish into a thought of her own.
 

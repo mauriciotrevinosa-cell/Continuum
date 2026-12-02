@@ -53,6 +53,8 @@ Once Denji is inside, Himeno leans back out of the ambulance and calls Makima ov
 
 Makima holds the fragment case against the side of her coat where nobody outside is looking at her hands. “Let me know where you get a table.” ᴹᵏ
 
+On the step of the ambulance she stops and finds Mau with her eyes across the lobby. She lifts the pack of cigarettes so he can see it, taps it twice against her palm, and puts it in her pocket.
+
 The door closes. Mau is waiting on the other side of the lobby beside the manager's wall clock. She comes back to him with two blanks from the report pad. He reaches for them before she gets all the way across.
 
 “Is one of those mine?” he asks. ᴹ

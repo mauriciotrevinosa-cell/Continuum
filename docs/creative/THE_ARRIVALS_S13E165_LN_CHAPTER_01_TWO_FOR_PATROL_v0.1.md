@@ -211,6 +211,28 @@ Power comes far enough in for both of her horns to clear the door. She looks at 
 
 “After you've heard where you're going.” ᴹᵏ
 
+Power points at Mau without taking her eyes off Makima. “Who's that one? He's got a pass and a rag over his face. Is he being punished?” ᴾᵒ
+
+Denji turns to hear the answer too. He's been wanting to ask since the first morning and hasn't found the right moment to do it without sounding like he minds.
+
+“This is Mau,” Makima says. “He's my attaché. He works directly under me. When I can't be somewhere, he goes for me. When he's with you on a job, you listen to him the way you'd listen to me.” ᴹᵏ
+
+“Like your right hand,” says Denji. ᴰᵉ
+
+“Like my right hand.” ᴹᵏ
+
+Denji looks at Mau's hands, both of them, as if to find out which one she meant. Power looks at the sword by the desk.
+
+“Can he fight?” ᴾᵒ
+
+“He can do his job,” Makima says. “So can you. That's why you're both here.” ᴹᵏ
+
+*Your right hand?* Mau asks her. ᴹ
+
+*Do you mind?* ᴹᵏ
+
+*No. I'd like them to put it on the pass.* ᴹ
+
 Power pulls out the chair Aki left by the desk. She sits with all the satisfaction of somebody who's already getting farther than she was downstairs. Denji stays next to the schedule. He has raised his hand to show he has a question and apparently forgotten to say what it is.
 
 Makima gives him time to find it. Mau has come over from the window to pick up his pencil. He stops beside her and sets the point down on the paper so it can't mark the desk.

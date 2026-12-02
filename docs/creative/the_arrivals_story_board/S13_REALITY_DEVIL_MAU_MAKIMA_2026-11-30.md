@@ -156,8 +156,8 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 | 20 | sáb 15 mar | Despiertan sin ropa; lo demás se entiende. Baño juntos, implícito. (La rueda ya se usó el día 19, V88 #36: Ghost devolvió el cuerpo sin Himeno. El cuerpo queda bajo custodia de Seguridad Pública; es el que Makima puede revivir más adelante.) Por la noche, los perros los sacan a la fuerza. |
 | 21 | dom 16 mar | Funeral de Himeno. Alguien (¿Aki? ¿Arai?) le pregunta a Mau por qué no la salvó; él contesta que a ellos también los atacaron. Denji lo oye. |
 | 22 | lun 17 mar | Junta con los jefes: quién es el attaché. Makima da la cubierta del corazón de Devil. Primeros rumores en los pasillos. |
-| 23 | mar 18 mar | Aki y el Future Devil **[cotejar]**. Mau pone las anclas, una por una, sin decirle a nadie. |
-| 24–25 | 19–20 mar | Llega Kishibe. Primer día de entrenamiento de Denji y Power. Kishibe ve a Mau de lejos y no le gusta lo que no puede leer. |
+| 23 | mar 18 mar | Kishibe arranca el entrenamiento (cap. 30) y le lanza un cuchillo a Mau. Aki en el hospital: Curse le deja dos años (cap. 29). Mau pone las anclas. (Escrito: V88 #43.) |
+| 24–27 | 19–22 mar | Mau y los papeles: el Devil de Shinagawa y "you can go now, Denji" (escrito: V88 #44). Aki sale del hospital y hace el contrato con el Future Devil después de que arranca el entrenamiento (caps. 31–32, cotejado en el vault). |
 
 **Semanas 2 a 4**
 | Día | Fecha | Qué pasa |

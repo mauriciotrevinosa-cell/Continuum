@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E228; Sunday, March 30 to Friday, May 16, 1997 (days 35–82 in Japan), every day covered
-**Chapter files:** 26
+**Coverage:** S13E208–S13E229; Sunday, March 30 to Monday, May 19, 1997 (days 35–85 in Japan), every day covered
+**Chapter files:** 27
 
 ## Reading order
 
@@ -36,3 +36,4 @@
 | 24 | S13E226 | Monaco in the Rain | `THE_ARRIVALS_S13E226_LN_CHAPTER_01_MONACO_IN_THE_RAIN_v0.1.md` |
 | 25 | S13E227 | Black Tie | `THE_ARRIVALS_S13E227_LN_CHAPTER_01_BLACK_TIE_v0.1.md` |
 | 26 | S13E228 | The Gala | `THE_ARRIVALS_S13E228_LN_CHAPTER_01_THE_GALA_v0.1.md` |
+| 27 | S13E229 | Lot Fourteen | `THE_ARRIVALS_S13E229_LN_CHAPTER_01_LOT_FOURTEEN_v0.1.md` |

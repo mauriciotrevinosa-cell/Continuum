@@ -77,7 +77,23 @@ It goes wrong in small ways, the way these things do.
 
 The first small way is the auction.
 
-Mau isn't paying attention to it. He's paying attention to everything else: the Russian by the window, the American by the stage, the line of the ceiling where it meets the wall, the floor above them. He's standing at the back with Makima, with a glass of something he hasn't drunk, and when the man on the stage holds up the photograph of the beach in Hawaii and says *do I hear five hundred thousand*, Mau lifts his hand to push his glasses up his nose.
+Before the holiday, there's a necklace.
+
+It's lot fourteen. An old one, from a family in Kyoto that's selling things off: a thin chain of very fine gold, and hanging from it a single stone, not large, cut into a teardrop, the deep clear red of a pomegranate seed held up to the light. The man on the stage holds it up and the chandeliers catch it and for a second it throws a small red spark across the front of the stage.
+
+Makima looks at it.
+
+Not for long. A second. Two. Then she looks away, at the quartet, as if she hadn't been looking at all.
+
+Mau felt it. Down the link: a small, quick, surprised *oh*. The kind of thing you feel in a shop window when you see something you didn't know you wanted, and then remind yourself that you're not the kind of person who wants things like that.
+
+She doesn't bid. It goes to a woman by the bar for a great deal of money.
+
+Mau watches it go. Through the glasses, from the back of the room, he looks at it all the way to the woman's table. Every link of the chain. Every facet of the stone. The way the light goes into it and comes out. He looks at it the way he looked at the tide pool.
+
+Then he turns his attention back to the room.
+
+Mau isn't paying attention to the auction after that. He's paying attention to everything else: the Russian by the window, the American by the stage, the line of the ceiling where it meets the wall, the floor above them. He's standing at the back with Makima, with a glass of something he hasn't drunk, and when the man on the stage holds up the photograph of the beach in Hawaii and says *do I hear five hundred thousand*, Mau lifts his hand to push his glasses up his nose.
 
 “Five hundred thousand, the gentleman at the back,” says the man on the stage. ᵃᵘᶜ
 
@@ -173,7 +189,9 @@ The case is empty.
 
 Mau feels the man find it empty. He feels the shout go up, three floors above, and the guards come running, and somebody start turning the room upside down looking for three pieces of dark dry flesh that were in a locked steel case ten minutes ago and aren't now.
 
-They're in his Inventory. They've been there since half past ten. He never went near the case. He never went upstairs. He was standing by the window looking at a chandelier, and at half past ten a single ordinary soldier went out of his shadow, along the dark under the skirting boards, up through the shadow of a service lift, and into the shadow under the table in the private room, where a steel case was sitting with nobody watching it yet. The soldier opened it the way soldiers do, from underneath, and came home the same way, and put what it was carrying into Mau's hand behind his back while he was admiring the chandelier.
+They're in his Inventory. They've been there since half past ten. He never went near the case. He never went upstairs. He was standing by the window looking at a chandelier, and at half past ten Beru went out of his shadow. Not all of him; only as much as fits in a shadow. Along the dark under the skirting boards, up through the shadow of a service lift, into the shadow under the table in the private room, where a steel case was sitting with nobody watching it yet. Beru opened it from underneath, very politely, the way he'd pick up thirty rolls from a pavement, and came home the same way, and put what he was carrying into Mau's hand behind his back while Mau was admiring the chandelier.
+
+**My king,** said Beru, from the floor of his shadow. **Good hunting.**
 
 **Done,** says Ciel. ᶜ
 

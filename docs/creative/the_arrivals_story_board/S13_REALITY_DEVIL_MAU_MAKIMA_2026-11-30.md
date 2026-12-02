@@ -93,6 +93,55 @@ Darles tiempo en el después del ataque antes de abrir el siguiente conflicto. E
 - **Lo que hablan Mau y Makima en privado.** Darles una conversación seria después de la reacción de los jefes. Vienen de ocultar tanto lo que Mau puede hacer como la vida que tienen juntos. Pueden reconocerlo como su compañero en el trabajo y seguir eligiendo cuándo y ante quién hablar de la relación. Que ambos tengan voz sobre qué enseñan a los superiores, qué puede salir a la prensa y qué sigue siendo suyo. Dejar espacio para vivir esa decisión en días corrientes. El tren abre el secreto dentro de Seguridad Pública. La grabación pública de Chainsaw Man y la revelación posterior de Mau conservan sus propios momentos.
 - **Volver con Beru, Igris y Bellion.** Retomar en escena la promesa de pensar cómo sacarlos de la sombra. Sigue abierta la opción de presentar a algunos como Devils contratados cuando Makima y Mau tengan una versión creíble. Hace falta resolver por qué los convocan, qué figura como precio y qué hace Beru cuando delante de alguien le nace decir «mi rey». Entre ellos las sombras siguen estando ahí por lealtad. Dejar que Mau y Makima lo hablen e ir mostrando lo que cambia cuando decidan probar la versión con alguien.
 
+## El alto después del tren y lo que sigue (Mauri, 2026-12-02)
+
+Llevamos apenas un mes de los cuatro años de la Parte 1. La muerte de Aki cae cerca de los dos años, así que hay que inventar muchos arcos. Se pueden combinar elementos de JJK, que se parece mucho en estructura, siempre manteniendo la esencia de Chainsaw Man. Esta sección no sigue el manga en línea recta: corren varias tramas a la vez y se van montando.
+
+### 1. El aftermath inmediato (lo siguiente que se escribe)
+- **El reencuentro.** Mau regresa con Makima, o se encuentran, y no la suelta.
+- **"I love you".** Solo se lo han dicho una vez. A partir de aquí da mucho material: Mau se sale de una conversación para decírselo por el vínculo y ella pierde la concentración, o un *I love you* al azar mientras Makima habla con alguien, o al revés.
+- **El informe.** Makima le pide que lo escriba mientras está fresco, y que le cuente bien qué vio la gente.
+- **Fiel al manga en lo esencial.** Aki hace el contrato con el Future Devil y está el funeral. Alguien le pregunta a Mau por qué no pudo salvar a Himeno. Él contesta que a ellos también los atacaron y que por eso tardó.
+- **Intentar recuperar a Himeno.** Mau busca la forma, sin romper reglas que no hayamos roto ya. Si no se puede, se queda muerta. Propuesta de Claude: lo intenta con la rueda, que "recupera lo irrecuperable", y la rueda gira y no devuelve nada. Himeno no era de Mau para perderla; es el primer límite claro de la rueda. **[Verificar con Mauri y en el manga del vault qué pasa con Ghost después de que Snake se lo traga y Mau borra a Snake.]**
+
+### 2. Tres tramas del respiro
+- **Mau y Makima.** Mau sigue viendo la imagen de Makima muerta y tiene ataques de pánico; es normal. Ella lo siente por el vínculo y entiende por qué. De ahí sale la conversación bonita: que fue la primera vez de los dos. Makima le dice la verdad y Mau le contesta que ya lo sabía. Antes de Mau, Makima nunca tuvo un igual.
+- **Las anclas.** Sucede: Mau pone anclas en la gente que le importa.
+- **El Katana Man.** Mau acompaña a Makima en lugar de pelear contra el Katana Man. Esa pelea es de Denji y Aki; no se mueve, pero algo sí cambia. Makima le muestra todo: cómo controla (o mata) a los yakuza y cómo termina controlando al Katana Man **[cotejar en el vault]**. Este Mau no recuerda la Casa, que fue la que le dio esa empatía, y ya vio lo que pasa cuando no puede controlar la situación. Ve que alguien que hizo daño ahora ayuda. Eso le da peso a Makima, que siempre fue juzgada o temida por esto. Mau, que hasta cierto punto lo veía mal, ahora lo ve como un mal necesario.
+
+### 3. Kishibe
+- Kishibe entrena a Denji y a Power. Tiene sentido: Denji quiere poder vencer a lo que sea, y ya vio de cerca el nivel de Mau.
+- Kishibe no quiere a Makima, y ahora tiene noticias de alguien con venda que hizo desaparecer cosas sin que se sintiera un Devil. De aquí arrancan las sospechas sobre quién es Makima y quién es él para ella, que llevan al arco final y al equipo anti-Makima. Mauri: en el manga el ritmo corre, nada pesa y la gente sabe cosas porque sí; los cuatro años sirven para armarlo bien.
+
+### 4. Lo que se dice de Mau
+- La relación sigue escondida hasta que explote lo de Denji. Mauri apoya que la mantengan así.
+- El resto empieza a hablar a sus espaldas: qué chingados es Mau, cuánto deberían preocuparse, si se le puede detener. El gobierno y la gente corren rumores.
+- Mau empieza a volverse invisible: elige quién lo ve (Limitless + Sky, ya en el plan). Eso aumenta las sospechas.
+
+### 5. Convivencia y Kobeni
+- Reuniones y misiones sin tanto detalle. Mucha convivencia de Mau y Makima: más planes, intentar golf, etc.
+- Alguien los sigue. Mau, todavía medio paranoico, se da cuenta de que es Kobeni.
+- Kobeni no es interés romántico de Mau. Al principio puede darle celos a Makima que lo busque. Luego Makima entiende que Kobeni lo ve como un hermano protector, y Mau la ayuda con sus ataques de ansiedad.
+- En plena cita se topan con Kobeni sola. No la invitan, pero tampoco la corren: le piden que no le cuente a nadie y que, si quiere preguntarles algo, acuda a ellos. Kobeni acepta.
+
+### 6. Denji
+- Denji es defectuoso, sin modales ni etiqueta; se rige por sus necesidades y emociones. Por eso cuando Makima le dice que no, no lo entiende.
+- Ahora le cae el peso de que su pasado le costó a Himeno, al menos en su cabeza. Resiente a Mau: dice que sí pudo llegar a tiempo, y lo presiona para que reaccione.
+- Rencor creciente hacia Mau (sobre todo del lado de Denji), con espacio para su relación con Power.
+
+### 7. El viaje al norte, Chainsaw en las noticias y los asesinos
+- Mau y Makima planean ir al norte. Denji los oye y exige ir.
+- Después de un rato sale Chainsaw Man en las noticias. Mau no aparece porque se hizo invisible a las cámaras. Denji: Mau estaba ahí, ¿por qué no sale?
+- De ahí, el arco de los asesinos internacionales, más grande que en el manga.
+- **Hell y Darkness.** Si van a Hell, Darkness quizá reconoce a Mau o le tiene miedo por la pelea de la realidad verdadera, y Mau no entiende por qué. Propuesta de Claude: sería una de las primeras grietas del mundo falso, un recuerdo que se filtra de afuera. Pensarlo cuando llegue el arco.
+
+### 8. Reze, después
+- Reze va después del arco de los asesinos y después de que Denji explote por completo con Mau. Ahí la gente se entera de que Mau y Makima son algo.
+- Denji odia a Mau porque, en su cabeza, le quitó a su mujer.
+- En ese momento conoce a Reze. Le cuenta que le gusta una mujer del trabajo que anda con otro. El romance con Reze arranca a un ritmo que no es de una semana.
+- Denji puede andar con Reze y seguir amando a Makima. Tal vez Reze lo sabe y le duele.
+- Queda por decidir cuánto dura todo lo de antes de Reze.
+
 ## La primera vida que construyen
 
 **Calendario de la Parte 1.** La llegada de Mau y Makima cae el lunes 24 de febrero de 1997. La primera cita de cine fue el domingo 2 de marzo y el hotel el jueves 6 de marzo. El viernes 7 es el día doce y el domingo 9 es el día catorce. Pasan aproximadamente cuatro años desde su llegada a Japón hasta la boda. El Gun Devil y el desenlace de Aki caen cerca de los dos años, a mitad de esta Parte 1. Los años previos le dan tiempo a Aki de construir una vida con Denji, Power y Reze. Los siguientes dejan ver qué hacen con su pérdida y cómo cambian Mau y Makima en el trabajo y en casa. Se comprometen en 2000, cerca del año tres y medio. La pelea con Denji aplaza la boda, que cierra esta parte cerca de 2001. Usar referencias de tiempo claras al pasar meses o temporadas. Los 130 capítulos fueron un ejemplo inicial. La extensión sale de las escenas que piden estos cuatro años.

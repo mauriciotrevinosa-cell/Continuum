@@ -213,7 +213,9 @@ She lies there, looking at him. He can feel her try to stay angry. He can feel i
 
 “I won't.” ᴹ
 
-He will. They both know he will. But she lets him put his arm round her anyway.
+She lets him put his arm round her. She's laughing into the pillow by then, very quietly, the way she does when she doesn't want the dogs to know.
+
+He doesn't do it again. The next night he comes out of the bath and hangs the towel on the rail without thinking about it, and she sees him do it from the bed, and doesn't say a word, and he can feel her be pleased about it for the whole rest of the evening.
 
 * * *
 

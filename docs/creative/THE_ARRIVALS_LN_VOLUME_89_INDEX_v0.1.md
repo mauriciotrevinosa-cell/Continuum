@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E215; Sunday, March 30 to Thursday, April 17, 1997 (days 35–53 in Japan), every day covered
-**Chapter files:** 13
+**Coverage:** S13E208–S13E218; Sunday, March 30 to Monday, April 21, 1997 (days 35–57 in Japan), every day covered
+**Chapter files:** 16
 
 ## Reading order
 
@@ -23,3 +23,6 @@
 | 11 | S13E214 | Beru Walks the Dogs | `THE_ARRIVALS_S13E214_LN_CHAPTER_01_BERU_WALKS_THE_DOGS_v0.1.md` |
 | 12 | S13E214 | Three Ordinary Days | `THE_ARRIVALS_S13E214_LN_CHAPTER_02_THREE_ORDINARY_DAYS_v0.1.md` |
 | 13 | S13E215 | After School | `THE_ARRIVALS_S13E215_LN_CHAPTER_01_AFTER_SCHOOL_v0.1.md` |
+| 14 | S13E216 | What Did You Do | `THE_ARRIVALS_S13E216_LN_CHAPTER_01_WHAT_DID_YOU_DO_v0.1.md` |
+| 15 | S13E217 | A Place for the Bench | `THE_ARRIVALS_S13E217_LN_CHAPTER_01_A_PLACE_FOR_THE_BENCH_v0.1.md` |
+| 16 | S13E218 | Badly, But Said | `THE_ARRIVALS_S13E218_LN_CHAPTER_01_BADLY_BUT_SAID_v0.1.md` |

@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E218; Sunday, March 30 to Monday, April 21, 1997 (days 35–57 in Japan), every day covered
-**Chapter files:** 16
+**Coverage:** S13E208–S13E220; Sunday, March 30 to Sunday, April 27, 1997 (days 35–63 in Japan), every day covered
+**Chapter files:** 18
 
 ## Reading order
 
@@ -26,3 +26,5 @@
 | 14 | S13E216 | What Did You Do | `THE_ARRIVALS_S13E216_LN_CHAPTER_01_WHAT_DID_YOU_DO_v0.1.md` |
 | 15 | S13E217 | A Place for the Bench | `THE_ARRIVALS_S13E217_LN_CHAPTER_01_A_PLACE_FOR_THE_BENCH_v0.1.md` |
 | 16 | S13E218 | Badly, But Said | `THE_ARRIVALS_S13E218_LN_CHAPTER_01_BADLY_BUT_SAID_v0.1.md` |
+| 17 | S13E219 | A Plaque and a Question | `THE_ARRIVALS_S13E219_LN_CHAPTER_01_A_PLAQUE_AND_A_QUESTION_v0.1.md` |
+| 18 | S13E220 | San Marino | `THE_ARRIVALS_S13E220_LN_CHAPTER_01_SAN_MARINO_v0.1.md` |

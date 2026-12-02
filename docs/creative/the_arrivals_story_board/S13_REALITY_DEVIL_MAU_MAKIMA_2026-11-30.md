@@ -247,6 +247,8 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 - **Que se note lo físico (Mauri).** Mau muy feliz y Makima se le sube encima, de frente; ella cocinando con la camisa de él y nada abajo; él la toma de la cintura por detrás y no la suelta; "podemos pedir, o el Shop"; ella se deja cargar. Todo implícito después.
 - **Regla: ningún día sin capítulo o viñeta.** Antes de seguir, revisar con las líneas *When:* que no haya huecos de fecha.
 
+- **Escrito hasta el 27 de abril (V89 #18).** Sembrado: la banca de Himeno con placa, pagada por la División (fines de mayo); Kishibe le pregunta a Makima qué es Mau ("te ha dicho menos de lo que sabe"); en Saitama nace la historia del hombre de lentes redondos que te atrapa si caes, y hay niños saltando de muros (semilla del Devil del rumor, mayo); el viejo de la unidad de Himeno anota algo tras el "we"; Golden Week: la bahía de Izu donde Makima estuvo sola una vez; Kobeni ya les dice "nii-san" y visita la casa.
+
 ### Estructura
 - Cada capítulo del manga da al menos un capítulo nuestro.
 - Además van los capítulos de lo que agregamos y los capítulos extra que no existen en el manga, porque el foco es Mau y Makima en vez de Denji. Se sigue a otros solo cuando hace falta.

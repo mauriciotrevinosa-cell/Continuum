@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — the arrival in Japan through the morning of the Kyoto train.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E205; February 24 to March 14, 1997, the first nineteen days of Reality
-**Chapter files:** 48
+**Coverage:** S13E163–S13E207; February 24 to March 14, 1997, the first nineteen days of Reality
+**Chapter files:** 50
 
 ## Reading order
 
@@ -58,3 +58,5 @@
 | 46 | S13E203 | I Owe You a Date | `THE_ARRIVALS_S13E203_LN_CHAPTER_02_I_OWE_YOU_A_DATE_v0.1.md` |
 | 47 | S13E204 | Six Shadows | `THE_ARRIVALS_S13E204_LN_CHAPTER_01_SIX_SHADOWS_v0.1.md` |
 | 48 | S13E205 | Ultimatum | `THE_ARRIVALS_S13E205_LN_CHAPTER_01_ULTIMATUM_v0.1.md` |
+| 49 | S13E206 | Operation Super-Smart | `THE_ARRIVALS_S13E206_LN_CHAPTER_01_OPERATION_SUPER_SMART_v0.1.md` |
+| 50 | S13E207 | Round Dark Glasses | `THE_ARRIVALS_S13E207_LN_CHAPTER_01_ROUND_DARK_GLASSES_v0.1.md` |

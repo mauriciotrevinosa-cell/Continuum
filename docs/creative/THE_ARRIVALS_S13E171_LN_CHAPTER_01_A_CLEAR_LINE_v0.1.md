@@ -103,7 +103,7 @@ The man had been at the other end of the road. He couldn't see anybody's face fr
 
 He lets her take his name down. By then Aki has gone over to talk to the hunter with the cat cage. Power refuses to get in the second ambulance until she knows where the man is taking it. Aki stands there until somebody on the other end of a call gives him the name of a veterinary hospital. Power makes him tell her which street it's on. She lets him shut the door after she has heard it twice.
 
-Mau comes up with the watchman's tally, which he has copied so the watchman can take the original when he goes. He gives it to her without asking how much she heard. His cuff leaves a little damp mark on the back of the paper. It's colder out here than it was when they stood beside the window in the shop.
+Mau comes up with the watchman's tally, which he has copied so the watchman can take the original when he goes. He gives it to her without asking how much she heard. It's colder out here than it was when they stood beside the window in the shop.
 
 **They were supposed to come back by sundown,** he says. ᴹ
 

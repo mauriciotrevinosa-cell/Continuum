@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 44
 **Source episode:** S13E202
-**Continuity state:** Wednesday, March 19, day twenty-four. Mau spends the morning on reports at Makima's side and is bored by ten. She sends him after a Devil in the old Shinagawa sewers that has killed two technicians and a hunter. He kills it alone, unseen, and comes back by mid-afternoon with mud on his boots and a smile. Denji, with a day off from Kishibe for healing, is in Makima's office trying to talk to her. Mau sits down, finishes his reports, hers and the Division's pending ones in a few minutes, squares them on her desk and says: "Well, since we're done, you can go now, Denji." Denji goes, furious. Evening: the "I love you" game over the link; dinner; they go to bed early.
+**Continuity state:** Wednesday, March 19, day twenty-four. Mau spends the morning on reports at Makima's side and is bored by ten. She sends him after a Devil in the old Shinagawa sewers that has killed two technicians and a hunter. He kills it alone, unseen, and comes back by mid-afternoon from the sewers without a speck on him, and with a smile. Denji, with a day off from Kishibe for healing, is in Makima's office trying to talk to her. Mau sits down, finishes his reports, hers and the Division's pending ones in a few minutes, squares them on her desk and says: "Well, since we're done, you can go now, Denji." Denji goes, furious. Evening: the "I love you" game over the link; dinner; they go to bed early.
 
 *When: Wednesday morning, March 19, 1997. Makima's office.*
 
@@ -83,7 +83,7 @@ He doesn't use the sword. Nobody's here to see it.
 
 *Makima's office. Mid-afternoon.*
 
-He comes up the stairs at a quarter past three with mud on his boots and the cloth back over his eyes and a look on his face that she can feel from two floors away.
+He comes up the stairs at a quarter past three with the cloth back over his eyes and a look on his face that she can feel from two floors away. He's been in the Shinagawa sewers since late morning, wading along ledges of black muck, and there isn't a mark on him. Not on his boots. Not on his cuffs. Nothing down there was allowed to touch him.
 
 Makima has felt the whole thing. She felt him walk down the tunnel, unhurried. She felt the moment the thing in the cistern saw him properly. She felt what he did next, and how long it took, which was not long. And she felt him come up the ladder afterwards into the daylight and stand there for a moment, behind the warehouse that smelled of fish, simply happy.
 
@@ -131,7 +131,7 @@ He looks at Denji for the first time.
 
 Denji stares at him.
 
-He looks at the stack of finished forms. He looks at Makima, who is reading the top one and hasn't looked up. He looks at Mau, standing by her desk with mud on his boots and his hands in his pockets, not smiling, not doing anything. Just waiting for him to leave.
+He looks at the stack of finished forms. He looks at Makima, who is reading the top one and hasn't looked up. He looks at Mau, standing by her desk with his hands in his pockets and his boots clean, as if he'd spent the day on a carpet instead of in a sewer, not smiling, not doing anything. Just waiting for him to leave.
 
 Denji gets up. He puts his unfilled form on the edge of the desk. He goes to the door.
 

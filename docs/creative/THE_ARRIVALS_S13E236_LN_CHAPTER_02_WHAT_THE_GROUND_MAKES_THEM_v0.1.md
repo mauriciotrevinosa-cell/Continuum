@@ -5,55 +5,133 @@
 **Volume:** 89
 **Reading order:** 35
 **Source episode:** S13E236
-**Continuity state:** Wednesday, June 4, day one hundred and one. At three o'clock Kobeni brings the tea and asks, for "her sister," what flowers Makima likes. Makima knows exactly who's asking and answers anyway: nobody has ever given her any; but the hydrangeas by the bins at the back car park, which nobody looks at, because they change colour with the soil. "They're whatever the ground makes them. Tell your sister that." In the stairwell Kobeni passes the answer to Mau, and Himeno catches them with the notebook. She laughs until she has to sit on the stairs, and then takes over. Dinner for two is a terrible idea. Only three people in the world know about them; give Makima all three. Himeno has a place: a bar with four stools in Golden Gai, the place she meant for Aki before the train. Aki picked somewhere better on Saturday, so the bar is spare. Friday at eight. Kobeni will take Mau to the flower stall by her station. At five, Makima stops by the bins at the back car park and looks at the hydrangeas for a whole minute. In the evening she asks him if he likes flowers. He says he likes the ones nobody looks at.
+**Continuity state:** Wednesday, June 4, day one hundred and one. At three o'clock Kobeni brings the tea, sits down without being asked, and asks in the worst way anybody could. It's a "survey" about flowers, "for her sister," about a hypothetical tall man; she writes "not roses (confirmed)" in her notebook in front of Makima, and finally says "Nii-san will—" and claps her hand over her mouth. Anybody else in the building would have died first. Kobeni has seen the Makima with the sofa and the dogs, and this is plainly an errand for that one. Makima, enjoying it enormously behind a magistrate's face, knows exactly who's asking and answers anyway: nobody has ever given her any; but the hydrangeas by the bins at the back car park, which nobody looks at, because they change colour with the soil. "They're whatever the ground makes them. Tell your sister that." In the stairwell Kobeni passes the answer to Mau, and Himeno catches them with the notebook. She laughs until she has to sit on the stairs, and then takes over. Dinner for two is a terrible idea. Only three people in the world know about them; give Makima all three. Himeno has a place: a bar with four stools in Golden Gai, the place she meant for Aki before the train. Aki picked somewhere better on Saturday, so the bar is spare. Friday at eight. Kobeni will take Mau to the flower stall by her station. At five, Makima stops by the bins at the back car park and looks at the hydrangeas for a whole minute. In the evening she asks him if he likes flowers. He says he likes the ones nobody looks at.
 
 *When: Wednesday, June 4, 1997. Public Safety headquarters.*
 
 At three o'clock Kobeni comes in with the tea.
 
-She's been building up to it all day. Mau knows, because he's been watching her through the floors since nine. She sat at her desk this morning and opened her notebook and looked at the question mark at the bottom of the list, and closed the notebook, and opened it again. At eleven she went to the toilets and stood in front of the mirror for five minutes, moving her lips. At lunch she didn't eat.
-
-At three o'clock she comes up the stairs with the tray and her face set like somebody walking into the hotel.
+She's been building up to it all day. Mau knows, because he's been watching her through the floors since nine. She sat at her desk this morning and opened her notebook and looked at the question mark at the bottom of the list, and closed the notebook, and opened it again. At eleven she went to the toilets and stood in front of the mirror for five minutes, moving her lips. At lunch she didn't eat. Yesterday she lost her nerve at the desk and walked out again with the question still in her mouth. Today, he can see from her face on the stairs, she's decided she would rather die.
 
 She puts the tea down on the desk.
 
 She doesn't go.
 
-Makima looks up.
+She sits down.
 
-“Ma'am,” says Kobeni. ᴷᵒ
+Nobody sits down in Makima's office without being asked. Ministers don't. Kobeni puts the tray down and pulls the visitor's chair out and sits on the very front edge of it, with her knees together and her hands clasped on top of them, as if this were a perfectly ordinary thing to do.
 
-“Yes, Kobeni.” ᴹᵏ
-
-“May I ask you something? It's not about work.” ᴷᵒ
-
-Makima puts her pen down.
+Makima looks at her over the top of the report.
 
 Mau, at the window, goes absolutely rigid. He can't help it. Every muscle in his back locks at once, and all of it goes straight down the link to the desk, and he feels Makima feel it, and he feels her understand, instantly and completely, exactly what's about to happen and who's behind it.
 
-She doesn't look at him.
+She puts her pen down.
 
-“Of course,” says Makima. ᴹᵏ
+“Kobeni,” she says. ᴹᵏ
+
+“Ma'am,” says Kobeni. “I'm doing a survey.” ᴷᵒ
 
 * * *
 
-“It's my sister,” says Kobeni. ᴷᵒ
+There's a short silence.
 
-Her voice is perfectly steady. Mau, at the window, is enormously proud of her.
+“A survey,” says Makima. ᴹᵏ
 
-“Somebody wants to give her flowers. And he doesn't know what she likes. And I said I'd ask—” She stops. She starts again. “I said I'd ask people. What they'd like. If somebody gave them flowers. So he'd have some ideas.” She swallows. “So I'm asking you, ma'am. If you don't mind. What flowers do you like?” ᴷᵒ
+“Yes, ma'am. About flowers. For women. In the Division.” Kobeni's voice is very high and very fast, and she's looking at a point on the desk about six inches to the left of Makima's hand. “Which flowers they like. I'm asking all the women.” ᴷᵒ
 
-There's a silence in the office.
+“Which women have you asked?” ᴹᵏ
 
-Makima looks at Kobeni for a long time. Kobeni stands there and is looked at, with her hands clasped in front of her and her face going slowly pink from the neck up, and doesn't run.
+Kobeni opens her mouth.
+
+“You're the first, ma'am,” she says. ᴷᵒ
+
+“I see.” ᴹᵏ
+
+“It's for my sister,” says Kobeni. ᴷᵒ
+
+“The survey is for your sister.” ᴹᵏ
+
+“Yes, ma'am. She's doing it. The survey. I'm helping her.” Kobeni's eyes go, for a fraction of a second, past Makima's shoulder to the window, where the attaché is standing with his back to the room and his hands behind him, absolutely still. Then they come back to the desk. Then they go to the window again. ᴷᵒ
+
+**She keeps looking at you,** says Makima, down the link, without the least change in her face. ᴹᵏ
+
+**I know.** ᴹ
+
+**Every four seconds.** ᴹᵏ
+
+**I know.** ᴹ
+
+**Are you just going to stand there?** ᴹᵏ
+
+**I can't move,** says Mau, with perfect honesty. **If I move I'll laugh, and if I laugh she'll die.** ᴹ
+
+Down the link, from the desk, comes something he's felt from her only a handful of times. It's enormous and it's delighted, and she's holding it flat under a face like a magistrate's with every ounce of strength she owns.
+
+* * *
+
+Anybody else in the building would have died before asking Makima about flowers.
+
+Every officer on every floor would have walked into the river first. They don't know she has a sofa. They don't know she has an old jumper with a hole in the elbow, or bare feet, or eight dogs who sleep on her. They've never seen her flat on her back in her own hall, laughing, with three dogs on her chest. They've never seen her face when a man in round glasses comes into a room.
+
+Kobeni has.
+
+She's still frightened of Makima. A little. Everybody is. But she sat on the floor of that flat with a plate of cake on her knees and watched Makima take the best strawberry off Mau's plate without looking. She followed the two of them through Ueno and saw them hold hands. And she knows, sitting on the edge of the visitor's chair with her hands clasped white, that the woman she's asking isn't the one the building is frightened of.
+
+It's the other one. The one with the sofa.
+
+That doesn't make her any better at it.
+
+* * *
+
+“Hypothetically,” says Kobeni. ᴷᵒ
+
+“Hypothetically,” says Makima. ᴹᵏ
+
+“If a man.” Kobeni swallows. “A tall man. Who worked very near a—near a person. Not near *you*, ma'am. Near a person. Any person. And if he wanted to give that person flowers, because he never had, and he should have, and he didn't *know*, and now he *knows*—” She stops. She's gone red from the collar up, slowly, like a thermometer. “What would that person like? What would *you*—” ᴷᵒ
+
+She stops again.
+
+“My sister,” she says. “What would my sister like. That's the question. Ma'am.” ᴷᵒ
+
+Makima looks at her for a long time.
+
+“You're asking me,” she says, “what your sister would like.” ᴹᵏ
+
+“Yes, ma'am.” ᴷᵒ
+
+“I've never met your sister.” ᴹᵏ
+
+“No, ma'am.” ᴷᵒ
+
+The silence goes on. Out in the corridor somebody wheels a trolley past. At the window the attaché has put one hand flat on the glass, as if to hold himself up.
+
+Kobeni breaks.
+
+“*Please*, ma'am,” she says, all in a rush, “please just tell me what flowers you like. Please. It's very important and I can't tell you why and I'm very sorry. Not roses. Everybody gets roses. Unless you like roses. You don't have to like roses. Do you like roses?” ᴷᵒ
+
+“No,” says Makima. ᴹᵏ
+
+“*Thank* you,” says Kobeni, with enormous relief. She takes her notebook out of her pocket, unbuttons it, and writes *not roses (confirmed)* at the bottom of the list, right there at the desk, where Makima can read it upside down. ᴷᵒ
+
+Makima reads it upside down.
+
+Mau, at the window, puts his forehead against the glass.
+
+* * *
 
 “Nobody's ever given me any,” says Makima. ᴹᵏ
 
 She says it quite simply. Not sadly. The way you'd say *it rained on Tuesday*.
 
-Kobeni's face does something complicated.
+Kobeni's pencil stops.
 
-“Oh,” she says. “I'm—ma'am, I'm sorry, I—” ᴷᵒ
+She looks up from the notebook. Her face does something complicated. The fluster goes out of it all at once, and what's left underneath is the face she had on the roof yesterday, with the rice ball, when she said *it was a bit for me*.
+
+“Never?” she says. Not a squeak. Quite quietly. ᴷᵒ
+
+“Never.” ᴹᵏ
+
+“Oh,” says Kobeni. “Ma'am, I'm—I'm sorry, I—” ᴷᵒ
 
 “Don't be.” Makima picks up the tea. She holds it in both hands and looks into it. “But if somebody did.” ᴹᵏ
 
@@ -71,13 +149,25 @@ She drinks some of the tea.
 
 “They're whatever the ground makes them,” she says. ᴹᵏ
 
-She puts the cup down. And then, for one moment, so brief that Kobeni doesn't see it and Mau nearly doesn't either, her eyes go past Kobeni's shoulder to the window, where he's standing with his back to the room.
+Kobeni writes it down. Every word. Her pencil is shaking.
+
+“Hydrangeas,” she says, under her breath, writing. “By the bins. Nii-san will—” ᴷᵒ
+
+She stops.
+
+She claps her hand over her mouth.
+
+She looks at Makima over the top of her hand in pure horror. Makima looks back at her with no expression at all.
+
+Makima puts the cup down. And then, for one moment, very deliberately, so that Kobeni sees it, her eyes go past Kobeni's shoulder to the window, where the attaché is standing with his forehead against the glass.
+
+Then they come back to Kobeni.
 
 “Tell your sister that,” says Makima. ᴹᵏ
 
 * * *
 
-Kobeni gets out of the office somehow.
+Kobeni gets out of the office somehow. She walks into the doorframe on the way, says *sorry* to it, and goes.
 
 Mau doesn't move from the window. He doesn't dare. He stands there and looks at the street and feels Makima, behind him, pick up her pen and go back to the report about the sewer in Nerima, and turn a page, and read it, actually read it this time, all the way down.
 

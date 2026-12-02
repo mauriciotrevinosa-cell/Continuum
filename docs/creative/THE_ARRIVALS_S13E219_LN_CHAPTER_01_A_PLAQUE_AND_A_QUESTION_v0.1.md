@@ -151,7 +151,7 @@ There's nobody there. Nobody to see. Nobody to explain things to afterward.
 
 He doesn't use the sword.
 
-When he comes up out of the underpass twenty minutes later, soaked to the knees, with his coat torn and his glasses in his pocket and his eyes wide open, he's lit up. He can feel it in himself, like a lamp turned all the way up. He's laughing. He doesn't know why. He just did something very hard and very fast and very well, and the world is too bright and too much and he doesn't care.
+When he comes up out of the underpass twenty minutes later, there isn't a drop of water on him. The Devil came up out of that flood the whole length of it and none of the water it threw was allowed to touch him. His glasses are in his pocket and his eyes are wide open, and he's lit up. He can feel it in himself, like a lamp turned all the way up. He's laughing. He doesn't know why. He just did something very hard and very fast and very well, and the world is too bright and too much and he doesn't care.
 
 Makima is waiting by the car in the empty car park.
 

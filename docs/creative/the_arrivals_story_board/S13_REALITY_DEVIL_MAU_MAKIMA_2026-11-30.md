@@ -146,7 +146,7 @@ Apenas van unos veinte días. Hay que estirar la liga y darle un respiro. Pero s
 ### Calendario propuesto de Claude, v2 (por aprobar)
 Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un día y otros juntan varios días en viñetas con fecha. **No hay saltos de semanas.** Las fechas son de 1997; el día 19 es el viernes 14 de marzo. Las carreras de F1 de 1997 dan ritmo al año y una cita fija cada dos semanas: Brasil 30 mar, Argentina 13 abr, San Marino 27 abr, Mónaco 11 may, España 25 may, Canadá 15 jun, Francia 29 jun, Gran Bretaña 13 jul, Alemania 27 jul, Hungría 10 ago, Bélgica 24 ago, Italia 7 sep, Austria 21 sep, Luxemburgo 28 sep, **Japón en Suzuka 12 oct** (van en persona, como se acordó) y Jerez 26 oct.
 
-**Regla de los perros.** Makima tiene unos ocho perros. Tiramisu es el favorito de Mau, pero los demás no desaparecen: paseos, peleas por el sofá, quién duerme dónde. **[Mauri: ¿les ponemos nombre?]**
+**Regla de los perros.** Makima tiene unos ocho perros. Tiramisu es el favorito de Mau, pero los demás no desaparecen: paseos, peleas por el sofá, quién duerme dónde. Nombres: solo los ya establecidos (ver ideas de marzo–julio).
 
 **Semana 1 después del tren**
 | Día | Fecha | Qué pasa |
@@ -176,11 +176,29 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 - **Mónaco (11 may) y España (25 may).** Fines de semana de ellos.
 - **Junio.** Ejercicio conjunto Tokio–Kioto, adaptado del Kyoto Goodwill Event de JJK. A Mau le prohíben participar, y aun así se nota que está ahí. Kishibe cruza datos.
 - **Canadá (15 jun) y Francia (29 jun).** Planean ir al norte y Denji los oye y exige ir.
-- **Julio.** Chainsaw Man sale en las noticias sin Mau, y entran los asesinos internacionales.
+- **Julio.** Chainsaw Man sale en las noticias sin Mau; empiezan los rumores internacionales. El arco de los asesinos arranca en agosto.
 - **Octubre.** Suzuka en persona.
 - **Después.** Denji explota, la relación se vuelve pública y entra Reze.
 
 **Libertad de arcos.** Se pueden adaptar arcos de otros mangas en estos periodos. Dos reglas: Mau nunca se vuelve mueble, y los cambios tienen peso.
+
+### Ideas de Mauri para marzo–julio (2026-12-02)
+- **Mau no está nerfeado.** Lo estamos conteniendo; no perdió nada. Cuando suelta algo, el mundo lo nota.
+- **No todos los días son pelea.** Ejemplo: Mau se queda un día ayudando con informes y se aburre. Lo mandan contra un Devil peligroso, regresa y encuentra a Denji en la oficina con Makima. Ahí sí se pone a hacer los papeles: los suyos, los de Makima y los de todos, en un parpadeo. "Bueno, como ya acabamos, te puedes ir, Denji."
+- **El entrenamiento con Kishibe se vuelve personal.** Cada vez que Denji intenta algo, Mau es mejor. Mau trae la experiencia de miles de años del Final Trial, entrenó con los mejores y lo aman una diosa, una reina y una Devil. Denji apenas lleva un mes con poderes.
+- **Misión estilo James Bond.** Makima y Mau se meten a una gala y consiguen lo que quieren sin pelear. La gente intenta robárselo, pero todos se cagan cuando se acercan. Inspiración: otras franquicias, eventos y trabajos de espías.
+- **Makima consiente a Mau.** Algo que no tiene por qué ser un carrazo. Denji y Aki se quejan: "¿por qué lo consientes tanto?". Makima: "Misión que le doy, misión que cumple". Y les da un punto de comparación: si encuentran al Gun Devil, hay muy buena chance de que Mau lo mate sin problemas.
+- **Beru sale y convive.** Un día la gente se caga al ver a Beru paseando a los perros, y Makima tiene que explicarlo con la cubierta del corazón de Devil.
+- **La cita a Francia.** Mau la lleva al GP de Francia (Magny-Cours, 29 de junio).
+- **Por qué Chainsaw importa.** Después del Katana Man, Makima le explica a Mau por qué Chainsaw es tan importante. Mau recuerda que ella se lo contó, pero no termina de conectar: Makima le habló de un monstruo. Ahora le explica la diferencia.
+- **Las relaciones evolucionan, aunque sea fuera de cámara.** Que se note que Denji y Power se llevan mejor, igual que con Aki. Angel ya forma parte del grupo.
+- **Reze, opciones.** Presentarla escondida durante el arco de los asesinos (Denji pide protección para ella), o que esté ahí sin intervenir, o que salga en la misión de la escuela.
+- **Denji tiene que explotar.** Hasta quiere pelear contra Mau por Makima, y Mau solo se ríe.
+- **Himeno, idea de Mauri.** Makima puede revivir y controlar cadáveres **[cotejar canon]**. Ve que Mau se culpa de más y, para evitar que haga una pendejada, revive a Himeno. Si puede dejarla libre, la deja libre. Si no puede, porque sin su control muere, la deja "libre", pero es una marioneta de Makima. Más adelante, en vez de que Aki se deje controlar por Makima, ella usa a Himeno para convencerlo, y de una forma retorcida quedan juntos.
+  - Propuesta de Claude para que encaje con lo de Ghost: no queda cuerpo, pero la rueda sí podría traer el cadáver (Ciel: "solo traerías un cadáver"). Mau lo descarta el día 20. Semanas después, Makima le pide que lo haga, y ella pone lo que falta. Es la rueda de Mau más el Control de Makima.
+  - Que nunca quede del todo claro cuánto de Himeno es Himeno.
+- **El arco de los asesinos internacionales arranca en agosto**, no en julio, y se planea bien aparte.
+- **Los perros.** Solo se usan los nombres ya establecidos (Tiramisu y los que tengan nombre en el manga **[cotejar en el vault]**). No se inventan nombres nuevos.
 
 ### 8. Reze, después
 - Reze va después del arco de los asesinos y después de que Denji explote por completo con Mau. Ahí la gente se entera de que Mau y Makima son algo.

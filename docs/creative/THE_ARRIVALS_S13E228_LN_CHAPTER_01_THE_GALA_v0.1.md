@@ -179,29 +179,7 @@ Then the American finishes his drink and leaves. Before the private auction. Wit
 
 * * *
 
-The private auction starts at eleven.
-
-Mau isn't there. He doesn't go upstairs. He stays in the ballroom with Makima, by the windows, with his untouched glass, watching the quartet pack up.
-
-Upstairs, on the third floor, in a private dining room with two guards on the door and one inside, a man in a good suit opens a steel case on a table to show three buyers, two now, what they're bidding on.
-
-The case is empty.
-
-Mau feels the man find it empty. He feels the shout go up, three floors above, and the guards come running, and somebody start turning the room upside down looking for three pieces of dark dry flesh that were in a locked steel case ten minutes ago and aren't now.
-
-They're in his Inventory. They've been there since half past ten. He never went near the case. He never went upstairs. He was standing by the window looking at a chandelier, and at half past ten Beru went out of his shadow. Not all of him; only as much as fits in a shadow. Along the dark under the skirting boards, up through the shadow of a service lift, into the shadow under the table in the private room, where a steel case was sitting with nobody watching it yet. Beru opened it from underneath, very politely, the way he'd pick up thirty rolls from a pavement, and came home the same way, and put what he was carrying into Mau's hand behind his back while Mau was admiring the chandelier.
-
-**My king,** said Beru, from the floor of his shadow. **Good hunting.**
-
-**Done,** says Ciel. ᶜ
-
-**Done,** says Noise, and adjusts his bow tie. ᴺ
-
-* * *
-
-They dance once, before they leave.
-
-It isn't planned. The quartet has packed up but somebody has put a record on, something slow, and three or four couples are dancing in the middle of the floor under the chandeliers while the rest of the room argues about the shouting upstairs.
+At twenty-five past ten the quartet packs up, and somebody puts a record on. Something slow. Three or four couples go out onto the middle of the floor under the chandeliers.
 
 Makima puts her glass down.
 
@@ -209,19 +187,109 @@ Makima puts her glass down.
 
 It's an order. He's starting to know all her orders by now.
 
-He can't dance. He's never danced. He takes her hand and puts his other hand on her back, the way the couples round them are doing, and steps on her foot almost immediately.
+**Now,** says Ciel, inside, at the table with the plan. **The private room's empty. The guards are on the door, not in it. You've got ten minutes.** ᶜ
 
-She doesn't say anything. She just moves his hand a little higher on her back and starts again.
+Mau takes Makima's hand. He puts his other hand on her back, the way the couples round them are doing.
 
-He steps on her foot again.
+“Beru,” he says, very quietly, into her hair. ᴹ
 
-**You're terrible at this too,** she says. ᴹᵏ
+* * *
 
-**I'm terrible at a lot of things here.** ᴹ
+Beru goes out of his shadow.
 
-**I know.** She's smiling. He can feel her smiling. **I like it.** ᴹᵏ
+Not all of him. Only as much as fits in a shadow. He goes the way water goes when it finds a crack: flat, black, quick, along the dark strip under the skirting board at the edge of the ballroom, behind the chairs, past the shoes of a waiter who doesn't look down.
 
-They go round twice, badly, under the chandeliers. People look. The head of the Special Division, dancing. With the man in the round glasses, who keeps stepping on her feet. The whole room is looking, and neither of them cares at all.
+Mau can feel him go. He always can, with his shadows; it's like feeling your own hand in the dark. And because Mau can feel him, Makima, through the link, with her hand in Mau's and her other hand on his shoulder, can feel him too.
+
+So they both hear it when Beru starts humming.
+
+It's very quiet. It's coming up from the floor of Mau's shadow, the way Beru's voice always does, low and solemn. But it's a tune. A very particular tune, all short notes and long ones, *dun dun, dun-dun, dun dun, dun-dun*, the kind of tune that goes with a man in a black polo neck lowering himself on a wire into a room full of lasers.
+
+Mau steps on Makima's foot.
+
+**What,** says Makima, **is that.** ᴹᵏ
+
+**I don't know.** ᴹ
+
+*Dun dun, dun-dun,* hums Beru, going up the shadow of a service lift shaft, three floors, without a sound. *Da-da-daaa.*
+
+**Is he—** ᴹᵏ
+
+**I think he's been watching television,** says Mau. **With the dogs. While we were in Izu. At night.** ᴹ
+
+Makima's shoulders start to shake.
+
+She keeps dancing. Her face stays perfectly composed: the head of the Special Division, in a dark dress, dancing slowly under the chandeliers with her attaché. Nobody in the room can see anything at all. But Mau can feel her laughing, all the way down, helplessly, silently, and he steps on her foot again.
+
+* * *
+
+On the third floor, Beru comes out of the shadow of the service lift into a corridor.
+
+There's a potted palm at the end of it, by the door of the private dining room. Two guards are standing on either side of the door with their hands folded, talking about baseball.
+
+Beru goes behind the palm.
+
+He doesn't need to. He's a shadow. Nobody can see him in the dark under the skirting board. But he goes behind the palm anyway, the whole flat black length of him, and peeps out round the pot at the two guards, the way he has clearly seen somebody do on television, and Mau, two floors down, with his eyes shut behind the glasses so he can see what Beru sees, has to bite the inside of his cheek.
+
+*Dun dun,* hums Beru, from behind the palm. *Dun-dun.*
+
+**He's behind a plant,** says Mau. ᴹ
+
+**Why is he behind a plant?** says Makima, into his shoulder. ᴹᵏ
+
+**I don't know. He doesn't need to be behind a plant.** ᴹ
+
+**He thinks he needs to be behind a plant.** She's shaking so hard now that the woman dancing next to them looks round, concerned. **Mau, he's *hiding*.** ᴹᵏ
+
+One of the guards looks at the palm. The palm is a palm. The guard looks away again and goes on about baseball.
+
+Beru waits until they're both looking at each other. Then he goes under the door.
+
+* * *
+
+The private dining room is dark. There's a long table, and chairs, and on the table, in the light from the window, a steel case with three locks on it.
+
+Beru comes up under the table. He stays flat. He looks at the case from underneath.
+
+*Daaa,* he hums, very softly, very dramatically. *Da-da-daaa.*
+
+He opens it from underneath. Very politely. The way he'd pick up thirty rolls from a pavement. The locks don't open. They don't need to. The case is a box, and a box has a bottom, and the bottom has a shadow, and Beru is in the shadow.
+
+Three pieces of dark dry flesh, each in a little glass jar, go down into the dark.
+
+The case closes. All three locks are still locked. It's exactly as it was, except empty.
+
+Beru goes back the way he came. Under the door. Behind the palm, for a moment, out of what Mau can only assume is professional habit. Down the service lift. Along the skirting board. Past the waiter's shoes.
+
+Into Mau's shadow, on the dance floor, under the chandeliers.
+
+Mau feels something cold and smooth pressed into his hand, behind Makima's back, three small jars. He puts them in his Inventory without breaking step. That's the only step he gets right all evening.
+
+**My king,** says Beru, from the floor of his shadow, a little out of breath. **Good hunting.** ᴮᵉ
+
+**Thank you, Beru.** ᴹ
+
+**It was my honour, my king.** A pause. **Did you hear the music?** ᴮᵉ
+
+**We heard the music.** ᴹ
+
+**It is very good music, my king. It is from a programme about a team of agents who do impossible things. The old dog likes it very much.** ᴮᵉ
+
+Makima has to put her forehead against Mau's shoulder. She's not dancing any more. She's just standing there in the middle of the floor, leaning on him, shaking.
+
+**Done,** says Ciel, inside, sounding as if she's trying very hard not to laugh either. ᶜ
+
+**Done,** says Noise, and adjusts his bow tie. ᴺ
+
+* * *
+
+They go round twice more, badly, under the chandeliers. He steps on her feet nine more times. People look. The head of the Special Division, dancing, with her face against her attaché's shoulder, apparently overcome. With the man in the round glasses, who keeps stepping on her feet. The whole room is looking, and neither of them cares at all.
+
+At eleven, three floors up, a man in a good suit opens a steel case on a table to show two buyers what they're bidding on.
+
+The case is empty.
+
+Mau feels the shout go up through the ceiling. He feels the guards come running, and somebody start turning the room upside down, and a great deal of very expensive yelling in three languages.
 
 They leave before the dessert.
 

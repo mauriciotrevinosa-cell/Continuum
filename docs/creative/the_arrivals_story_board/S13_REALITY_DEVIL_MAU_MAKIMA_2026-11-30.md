@@ -221,6 +221,14 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 - **Fuegos artificiales del río Sumida (26 jul).** Cierre del respiro antes de los asesinos, en agosto.
 - **Una noche kaiju (inspirada en Kaiju No. 8).** Un Devil enorme en la bahía de Tokio. Denji hace algo muy público con la motosierra, y de ahí la noticia de Chainsaw Man sin Mau, en julio.
 
+### Reglas de escritura del tramo (Mauri, 2026-12-02)
+- El número de capítulos es flexible; el de Mauri fue solo un estimado.
+- No perder la relación: poco a poco se vuelven más uno, hasta que ni distinguen ni quieren distinguir quién siente qué.
+- Se pueden usar franquicias reales (películas, música, deportes, TV), pero de la época. Nada posterior a la fecha de la escena: por ejemplo, nada de películas que no hubieran salido en 1997.
+
+- **Hilo de trabajo (Mauri, 2026-12-02).** En el trabajo hay *I love you* y provocaciones por el vínculo. La gente nota algo y cuestiona quién es Mau, y empieza a sentir que son el uno para el otro. Denji y los demás se preguntan por qué Makima lo trata tan bien. Arranca el lunes, día 22, en la junta con los jefes.
+- **Intimidad.** Implícita, casi todos los días o día de por medio.
+
 ### Estructura
 - Cada capítulo del manga da al menos un capítulo nuestro.
 - Además van los capítulos de lo que agregamos y los capítulos extra que no existen en el manga, porque el foco es Mau y Makima en vez de Denji. Se sigue a otros solo cuando hace falta.

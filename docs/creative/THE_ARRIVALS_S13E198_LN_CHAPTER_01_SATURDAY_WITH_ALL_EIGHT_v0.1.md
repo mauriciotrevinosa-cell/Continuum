@@ -1,0 +1,142 @@
+# The Arrivals — Light Novel — Volume 88
+## Chapter 39 — Saturday, With All Eight
+
+**Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
+**Volume:** 88
+**Reading order:** 39
+**Source episode:** S13E198
+**Continuity state:** Saturday, March 15, day twenty, at home. They wake up together with nothing on; the morning goes the way their mornings go. They shower together (implied). Mau still checks the link, though less often. All eight dogs drag them out to the park, where the old man from the next balcony sees them holding hands and tells them it's about time. Aki calls about the funeral tomorrow; Himeno's body will be there. Makima lets Mau stay close and tells him it can last as long as it needs to. Evening: a film on television and an early night.
+
+*When: Saturday morning, March 15, 1997. Home.*
+
+He wakes up because something is breathing on his face.
+
+It isn't Makima. Makima is behind him, warm all along his back, with one arm thrown over his ribs and her face somewhere between his shoulder blades. The thing breathing on his face is Tiramisu, who has got the door open again and is standing with his front paws on the edge of the mattress and his nose an inch from Mau's.
+
+“No,” says Mau. ᴹ
+
+Tiramisu doesn't move.
+
+Behind him Makima makes a sound that isn't a word. Her arm tightens over his ribs. He can feel her skin against his all the way down. Neither of them got as far as anything to sleep in last night. Neither of them is in any hurry to fix that now.
+
+He checks. He doesn't mean to. He reaches down the link the way he's been doing since the train, and finds her there, half asleep and very warm and slightly irritated with the dog.
+
+**You're doing it again,** she says, without opening her eyes. ᴹᵏ
+
+**Sorry.** ᴹ
+
+**Less than yesterday.** Her hand moves on his chest. **Turn round.** ᴹᵏ
+
+He turns round. Tiramisu, recognising that he has lost, gets down off the bed with great dignity and goes to lie in the doorway, facing away from them, to make his feelings clear.
+
+The rest of the morning goes the way their mornings go.
+
+* * *
+
+*Later that morning.*
+
+The shower is too small for two people. They establish this thoroughly. Makima gets soap in her eye and blames him for it. He points out that he was nowhere near her eye. She points out that this is exactly why it's his fault. By the time they get out, the bathroom mirror is completely fogged and the hall floor is wet and the grey dog has come to investigate the noise and is standing in the doorway with its head on one side.
+
+Makima wraps herself in a towel and goes to find something to wear. Mau stands in the fogged-up bathroom for a moment longer.
+
+There's no picture in the mirror. Nothing old. Just fog.
+
+He finds he's grateful for it.
+
+* * *
+
+*The park, around noon.*
+
+Eight dogs is a lot of dogs.
+
+They've never taken all of them at once before. Usually they split it: the big ones in the morning, the small ones at night, the old one whenever it decides to come. Today nobody wants to be left behind, and neither do they, so they take all eight. Mau has four leads in one hand and two in the other. Makima has the grey one and the old one, who walks at exactly the speed it wants and no faster.
+
+The park is half empty. The cherry trees along the path have the first hard little buds on them, not open yet. Mau looks at them every time they pass one.
+
+“Two weeks,” Makima says. “Maybe three.” ᴹᵏ
+
+“Until what?” ᴹ
+
+“Until they open. People sit under them with food and drink too much. You'll hate it.” ᴹᵏ
+
+“Can we go?” ᴹ
+
+“You'll hate it.” ᴹᵏ
+
+“I want to see you hate it next to me.” ᴹ
+
+She laughs. One of the small dogs takes the opportunity to go round a tree the wrong way and the whole tangle of leads goes with it. It takes them both a while to undo, with a lot of stepping over and under, and when it's finally undone Mau has somehow ended up holding her hand instead of a lead.
+
+He doesn't let go of it. She doesn't make him.
+
+On the way out of the park they pass the old man from the next balcony, in his cardigan, on a bench with a newspaper. He looks at the eight dogs. He looks at the joined hands. He looks at Mau, whose washing he watched dry in a square of clear sky on a grey Tuesday.
+
+“About time,” the old man says, and goes back to his newspaper.
+
+Makima doesn't say anything until they're out of earshot.
+
+**He's been watching us since you moved in,** she says. ᴹᵏ
+
+**He saw the sky.** ᴹ
+
+**He thinks you're lucky.** ᴹᵏ
+
+Mau looks at her hand in his. **I am.** ᴹ
+
+* * *
+
+*Afternoon. Home.*
+
+Aki calls at three.
+
+Makima takes it in the kitchen. Mau stays on the sofa with the dogs, but he can hear both sides through her, the way he hears everything she hears when he isn't trying not to. Aki's voice is very level. Too level. The voice of somebody holding something very heavy very carefully so as not to drop it.
+
+The funeral is tomorrow. Morning. Public Safety's own place, the small hall they use for their own. Himeno's body will be there. Aki says it twice, *her body will be there*, as if he's still checking that it's true.
+
+“Tell him I'll be there,” Mau says from the sofa. ᴹ
+
+Makima tells him. There's a pause on the line.
+
+“He doesn't have to,” Aki says. ᴬᵏⁱ
+
+“He wants to,” says Makima. ᴹᵏ
+
+Another pause. Then Aki says thank you, very formally, and hangs up.
+
+Makima comes back and sits down next to him. The dogs rearrange themselves to make room. She doesn't say anything for a while.
+
+“You're still very close,” she says eventually. ᴹᵏ
+
+He knows what she means. He's been within arm's reach of her since the train. Not because he's decided to be. Because he can't seem to be anywhere else.
+
+“I know,” he says. ᴹ
+
+“I don't mind.” ᴹᵏ
+
+“I know you don't.” He can feel the ache in it, the one from last night. “It hurts you.” ᴹ
+
+“It hurts me that you're afraid.” She takes his hand again. “Stay as close as you need to. For as long as you need to. I'm only telling you so you know I can see it.” ᴹᵏ
+
+He doesn't answer. He puts his head on her shoulder instead, and she lets him, and Tiramisu climbs up into the gap that's left and goes to sleep across both their laps.
+
+* * *
+
+*Evening.*
+
+There's a film on the television at nine. It's *Roman Holiday*, black and white, a princess and a newspaperman and a scooter in Rome. Makima says she's seen it. Mau hasn't. She watches him watch it instead of watching it herself.
+
+At the end, when the princess walks away down the long line of reporters, he goes very quiet.
+
+“She goes back,” he says. ᴹ
+
+“She has to.” ᴹᵏ
+
+“He doesn't follow her.” ᴹ
+
+“He can't.” ᴹᵏ
+
+He thinks about that. She feels him think about it. She feels him decide, somewhere down the link, that he doesn't like that ending at all, and that if it were him he'd have followed her anyway, all the way back to wherever princesses go, and stood outside it until somebody let him in.
+
+She doesn't say anything. She just turns the television off, and takes his hand, and they go to bed early.
+
+Tomorrow is the funeral.

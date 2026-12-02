@@ -63,7 +63,11 @@ The door closes. Mau is waiting on the other side of the lobby beside the manage
 
 “You're getting very good at that.” ᴹ
 
-Her hand comes up halfway to the cloth across his eyes. There's one fold turned out on the side he tied himself. He stands still while she tucks it down. The manager is showing Arai how to get a number from the phone. Makima finishes and takes her hand away.
+Her hand comes up halfway to the cloth across his eyes. There's one fold turned out on the side he tied himself. He stands still while she tucks it down. Her fingers go right to the cloth and stay there. Nothing stops them a hair short.
+
+Across the lobby, Kobeni has stopped halfway up from her seat. She saw Denji's hand on the eighth floor, reaching for that shoulder and never getting there. She saw his second try at the paper packet come up empty. She looks at Makima's fingers in his hair and sits back down without deciding to.
+
+The manager is showing Arai how to get a number from the phone. Makima finishes and takes her hand away.
 
 “I said I'd do it when you came down,” she says. ᴹᵏ
 

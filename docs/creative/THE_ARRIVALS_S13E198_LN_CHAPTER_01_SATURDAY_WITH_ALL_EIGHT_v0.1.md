@@ -49,7 +49,7 @@ He finds he's grateful for it.
 
 Eight dogs is a lot of dogs.
 
-They've never taken all of them at once before. Usually they split it: the big ones in the morning, the small ones at night, the old one whenever it decides to come. Today nobody wants to be left behind, and neither do they, so they take all eight. Mau has four leads in one hand and two in the other. Makima has the grey one and the old one, who walks at exactly the speed it wants and no faster.
+They don't usually take all of them at once. Usually they split it: the big ones in the morning, the small ones at night, the old one whenever it decides to come. Today nobody wants to be left behind, and neither do they, so they take all eight. Mau has four leads in one hand and two in the other. Makima has the grey one and the old one, who walks at exactly the speed it wants and no faster.
 
 The park is half empty. The cherry trees along the path have the first hard little buds on them, not open yet. Mau looks at them every time they pass one.
 

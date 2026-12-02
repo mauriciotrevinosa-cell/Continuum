@@ -37,7 +37,7 @@ She looks at him.
 
 The shadow moves.
 
-He comes up out of it the way the god came up out of the lake: hands first, then the rest. He's tall, taller than the ceiling would like, and he folds himself down to fit, and kneels on the living-room rug among the dogs with his great dark wings folded close. The grey dog gets up and leaves the room. The old one doesn't bother.
+He comes up out of it hands first, then the rest. He's tall, taller than the ceiling would like, armoured in something darker than the shadow he came from, and he folds himself down to fit and kneels on the living-room rug among the dogs. The grey dog gets up and leaves the room. The old one doesn't bother.
 
 Bellion bows his head to Mau.
 
@@ -107,15 +107,15 @@ He's enormous. He's the biggest thing either of them has ever stood on. His back
 
 Nobody sees him.
 
-Mau has his hand up the whole time. Not the blindfold hand. The other one. Every line of sight that points this way, from every window and every street and every car, he takes and bends, very gently, so that it goes round them. Anybody who looks up sees the sky. Sees a few stars. Sees nothing at all.
+Mau has his hand up the whole time. Not the blindfold hand. The other one. He's leaning on Limitless and the sky together, the way he's been practising on the balcony when she isn't looking, so that every line of sight that points this way, from every window and every street and every car, bends round them very gently. Anybody who looks up sees the sky. Sees a few stars. Sees nothing at all.
 
-It takes attention. A lot of it. Makima can feel how much through the link. He doesn't mind. He's smiling.
+He's never tried it on this many eyes at once. It's rough. It takes attention, a lot of it, and Makima can feel how much through the link. He'll have to make it finer before he can do it in front of a camera. He doesn't mind. He's smiling.
 
 Kamish climbs.
 
 The city falls away under them. The streets turn into lines of light, and the lines turn into a net, and the net spreads out in every direction farther than either of them has ever seen it, all the way to the dark edge of the bay. The air is cold and enormous. Makima's hair goes everywhere. She doesn't try to hold it down.
 
-She sits in front of him with his arms round her, the way you'd sit in front of somebody on a motorbike, and leans back against his chest.
+He takes a blanket out of the Inventory before they're above the rooftops and puts it round her shoulders; she's in her house coat and it's March. She sits in front of him with his arms round her, the way you'd sit in front of somebody on a motorbike, and leans back against his chest.
 
 **Better than the bus,** she says. ᴹᵏ
 

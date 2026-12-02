@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — the arrival in Japan through the morning of the Kyoto train.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E195; February 24 to March 14, 1997, the first nineteen days of Reality
-**Chapter files:** 35
+**Coverage:** S13E163–S13E196; February 24 to March 14, 1997, the first nineteen days of Reality
+**Chapter files:** 36
 
 ## Reading order
 
@@ -45,3 +45,4 @@
 | 33 | S13E193 | An Evening Off | `THE_ARRIVALS_S13E193_LN_CHAPTER_01_AN_EVENING_OFF_v0.1.md` |
 | 34 | S13E194 | Say Something | `THE_ARRIVALS_S13E194_LN_CHAPTER_01_SAY_SOMETHING_v0.1.md` |
 | 35 | S13E195 | The Other Side of the Door | `THE_ARRIVALS_S13E195_LN_CHAPTER_01_THE_OTHER_SIDE_OF_THE_DOOR_v0.1.md` |
+| 36 | S13E196 | What the Wheel Brings Back | `THE_ARRIVALS_S13E196_LN_CHAPTER_01_WHAT_THE_WHEEL_BRINGS_BACK_v0.1.md` |

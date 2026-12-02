@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 35
 **Source episode:** S13E195
-**Continuity state:** Friday, March 14, day nineteen, Tokyo. Himeno pays the full cost of her contract with Ghost. Snake takes Ghost. Kobeni retrieves Denji while Arai is wounded shielding her. Mau reaches Aki through the hidden anchor with Makima's blood still on his hand. He finds only Himeno's things, takes the blindfold off and fires a full Purple out of the door, killing Snake as it swallows Ghost and cutting a straight line through the street; the woman in the hood loses her contract. He lets the two attackers go when Arai stops breathing, heals Arai with RCT after asking Kobeni to close her eyes, while Makima calls for help. The woman with Snake and the blade hybrid get away.
+**Continuity state:** Friday, March 14, day nineteen, Tokyo. Himeno pays the full cost of her contract with Ghost. Snake takes Ghost. Kobeni retrieves Denji while Arai is wounded shielding her. Mau reaches Aki through the hidden anchor with Makima's blood still on his hand. He finds only Himeno's things, takes the blindfold off and fires a full Purple out of the door with a flick of one finger (invisible to everyone else; they see only the flick and the hole, which stops short of the bystanders because he stops it), killing Snake as it swallows Ghost and cutting a straight line through the street; the woman in the hood loses her contract. He lets the two attackers go when Arai stops breathing, heals Arai with RCT after asking Kobeni to close her eyes, while Makima calls for help. The woman with Snake and the blade hybrid get away.
 
 *When: Friday morning, March 14, 1997. Tokyo.*
 
@@ -73,15 +73,27 @@ Mau doesn't look at the blade. He pulls the cloth off his eyes.
 
 The snake sees him. Whatever is behind its eyes understands, all at once, what has just come up out of the floor. It starts to pull back into the hood.
 
-Mau brings his two hands together.
+Mau lifts one hand.
 
-He isn't thinking about holding back. He isn't thinking about what Makima said about giving people a sword to point to. He's thinking about a coat with nobody in it. The two things he carries meet between his fingers, the one that pulls and the one that pushes, and he doesn't make it small.
+He isn't thinking about holding back. He isn't thinking about what Makima said about giving people a sword to point to. He's thinking about a coat with nobody in it. The two things he carries meet at the tip of his finger, the one that pulls and the one that pushes, and he doesn't make it small.
 
-The Purple goes out of the noodle shop door.
+Nobody else in the room can see it. Nobody in this world has the eyes for it. What Kobeni sees, from the floor by the wall, is the man with the blindfold off and his eyes burning, lifting his hand toward the doorway and flicking one finger, the way you'd flick a crumb off a table.
 
-It takes the snake's head off at the neck and keeps going. It takes the corner of the building opposite, three floors of it, and a parked van, and a lamppost, and the street sign, and a long straight bite out of the road that runs all the way to the next junction before it opens into the sky and is gone. Where it passed, the street just stops being there. The edges of it are smooth.
+Then the doorway isn't there.
 
-He aimed it along the one line where his eyes told him nobody was standing. He's sure of that afterward. He wasn't sure of anything while he did it.
+The snake's head is gone at the neck. The doorframe is gone. The corner of the building across the street is gone, three floors of it, and the van that was parked under it, and the lamppost, and the street sign. A long straight bite comes out of the road, smooth at the edges as if somebody had pressed a hot spoon through butter, running away down the middle of the street toward the next junction.
+
+And then it stops.
+
+It stops halfway there, in the middle of the road, with nothing in front of it to stop it. The edge of the bite is as clean at the end as it is everywhere else. Past it the road just carries on: a bicycle on its side, a vending machine with its light still on, a man in an apron standing in the door of a shop with his mouth open. Every one of them is still there. The hole simply ends a few steps short of them, as if whatever made it had been told *that's enough* and had listened.
+
+Mau closes his hand. He's the one who told it.
+
+He aimed it along the one line where his eyes told him nobody was standing, and he stopped it before the line ran out. He's sure of both of those afterward. He wasn't sure of anything while he did it.
+
+Nobody moves. Out on the pavement Denji is sitting against the wall with Kobeni's arm still across him, and his mouth is open. Inside, behind the broken counter where the soldier is still holding the wreckage off him, Aki is looking at the place where the doorframe was a breath ago. He can see daylight through three floors of the building opposite.
+
+Kobeni doesn't look at the street. She looks at the hole's end, the clean stop in the middle of the road, and then at Mau's hand, closed now, hanging at his side as if it hadn't done anything at all. She understands something before she has words for it. He could have let it go. It would have kept going.
 
 The woman in the hood screams. It isn't fear. It's the sound of a contract tearing. She goes down on her knees in the road, clutching at the empty place where something was tied to her a second ago. The man with the blade drags her up by the arm.
 

@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 31
 **Source episode:** S13E191
-**Continuity state:** Thursday, March 13, day eighteen. Makima arranges a meeting in Kyoto and asks Mau to accompany her as her attaché. Aki remains in Tokyo with the unit. Mau and Makima prepare for the early train on Friday. The train has not left.
+**Continuity state:** Thursday, March 13, day eighteen. Makima arranges a meeting in Kyoto and asks Mau to accompany her as her attaché. At midday Denji asks Makima for a down payment on his wish, ignores two refusals and reaches for her chest; Mau comes in for lunch, sees only the hand and takes Denji's arm off at the elbow with Shrine, hand on the sheathed katana. "That was rude." Makima was handling it, tells him so, and enjoys his jealousy. Denji takes his arm to the infirmary and leaves resenting the attaché. Nobody else sees it. Aki remains in Tokyo with the unit. Mau and Makima prepare for the early train on Friday. The train has not left.
 
 *When: Thursday, March 13, 1997. The eighteenth day in Japan.*
 
@@ -48,6 +48,100 @@ Mau hands her the signed sheet. “What time?” ᴹ
 “Early enough that you'll want something to eat from home.” ᴹᵏ
 
 He gives her the look she remembers from when he first saw someone tear a cinema ticket in half. She puts the paper inside her folder before she smiles.
+
+**Lunch first,** he says. **I'll come get you when the technician lets me go.** ᴹ
+
+**Don't let him keep you. I'm hungry.** ᴹᵏ
+
+* * *
+
+*Midday. Makima's office.*
+
+Denji comes in without knocking. He's been practising that. He has the cola candy's empty stick in his breast pocket where it shows.
+
+“Himeno says I should ask you for things,” he says. ᴰᵉ
+
+Makima looks up from the Kyoto sheet. “What do you want?” ᴹᵏ
+
+He's thought about this. She can see that he's thought about it a great deal, mostly on the bus. He comes around the side of the desk, closer than the chair would put him.
+
+“When I kill the Gun Devil you said I get a wish,” he says. “What if I get a little of it now. Like a down payment.” ᴰᵉ
+
+“No,” says Makima. ᴹᵏ
+
+She says it pleasantly. She says it the way she tells the dispatcher no. Denji hears the word and doesn't hear the rest of it.
+
+“Just a little.” ᴰᵉ
+
+“I said no, Denji. Go back to your desk.” ᴹᵏ
+
+He's close enough now that she would have to stand up to put the desk between them. She's deciding whether he's worth standing up for. His hand comes up, not toward her hand this time, but toward her chest, and she has already shifted her weight to catch his wrist and put it somewhere he will remember for a week.
+
+The door opens.
+
+Mau sees the hand. That's all he sees. He doesn't hear the *no*. He doesn't hear the second *no*. He came up the stairs thinking about what they'd eat, and the first thing in the room is a boy's hand going where it has been told twice not to go.
+
+Denji's arm comes off at the elbow.
+
+There is no sound to it. There's no blade. Mau is in the doorway with his left hand resting on the hilt of the katana, which has not left its sheath. Denji's forearm drops onto the Kyoto sheet and lies there with the fingers still open.
+
+Denji looks at it.
+
+“That was rude,” says Mau. ᴹ
+
+He says it exactly the way he'd tell Tiramisu to get off the bed. Makima has to look down at the desk. The laugh gets as far as the back of her throat before she catches it and holds it there.
+
+**I was handling it,** she tells him. ᴹᵏ
+
+**I didn't hear.** He's still looking at Denji. **I saw his hand.** ᴹ
+
+**I know what you saw.** She lets him feel that she isn't angry, and then lets him feel the other thing too, the warm thing she can't quite put away. **I'd have broken his wrist. You took the whole arm.** ᴹᵏ
+
+**I can put it back.** ᴹ
+
+**Don't. He'll grow it. Let him think about why.** ᴹᵏ
+
+Denji has finally found his voice. He's holding the stump against his shirt and the blood is coming through his fingers. He isn't screaming. He's too surprised to scream.
+
+“You didn't even *draw* it,” he says. ᴰᵉ
+
+Mau looks down at the sword as if he's only just remembered it's there.
+
+“Didn't need to,” he says. ᴹ
+
+Makima stands. She picks the forearm up off her desk by the sleeve and holds it out to Denji, who takes it with his good hand because he doesn't know what else to do.
+
+“Take that to the infirmary,” she says. “Ask them for blood. You'll have it back by tonight.” ᴹᵏ
+
+Denji looks at the arm. He looks at her. Then he looks at Mau, standing in her doorway as if it's his, with his hand on a sword that never moved.
+
+“Why's he get to come in without knocking?” he says. ᴰᵉ
+
+Nobody answers him.
+
+He goes. He has to turn sideways to get past Mau in the doorway. He does it without touching him, though Mau thinks afterward that he couldn't have if he'd tried.
+
+When the door shuts, Makima sits back down. The Kyoto sheet has a smear of blood across the second paragraph. She looks at it, then at Mau.
+
+“You'll have to write this one,” she says. ᴹᵏ
+
+“I'll say he tripped into the sword.” ᴹ
+
+“It never came out of the sheath.” ᴹᵏ
+
+“He tripped very hard.” ᴹ
+
+She laughs. It gets out this time. She puts her hand over her mouth and laughs into it with her shoulders shaking, in her own office, with the door shut and blood on the paper, and through the link he can feel how much she likes that he did it.
+
+**You were jealous,** she says. ᴹᵏ
+
+**I didn't hear him.** ᴹ
+
+**You were jealous before you heard anything.** ᴹᵏ
+
+Mau doesn't answer that. He takes a clean sheet from the stack and puts it over the bloody one.
+
+“Lunch,” he says. “You said you were hungry.” ᴹ
 
 * * *
 

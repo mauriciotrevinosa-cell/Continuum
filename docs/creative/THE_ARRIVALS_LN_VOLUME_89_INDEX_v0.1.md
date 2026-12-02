@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E238; Sunday, March 30 to Saturday, June 7, 1997 (days 35–104 in Japan), every day covered
-**Chapter files:** 38
+**Coverage:** S13E208–S13E241; Sunday, March 30 to the small hours of Monday, June 16, 1997 (days 35–113 in Japan), every day covered
+**Chapter files:** 43
 
 ## Reading order
 
@@ -48,3 +48,8 @@
 | 36 | S13E237 | Everybody's on His Side | `THE_ARRIVALS_S13E237_LN_CHAPTER_01_EVERYBODYS_ON_HIS_SIDE_v0.1.md` |
 | 37 | S13E238 | Four Stools | `THE_ARRIVALS_S13E238_LN_CHAPTER_01_FOUR_STOOLS_v0.1.md` |
 | 38 | S13E238 | A Good Vase | `THE_ARRIVALS_S13E238_LN_CHAPTER_02_A_GOOD_VASE_v0.1.md` |
+| 39 | S13E239 | Newlyweds Wanted | `THE_ARRIVALS_S13E239_LN_CHAPTER_01_NEWLYWEDS_WANTED_v0.1.md` |
+| 40 | S13E239 | For the Cover | `THE_ARRIVALS_S13E239_LN_CHAPTER_02_FOR_THE_COVER_v0.1.md` |
+| 41 | S13E240 | Mr. and Mrs. Tanaka | `THE_ARRIVALS_S13E240_LN_CHAPTER_01_MR_AND_MRS_TANAKA_v0.1.md` |
+| 42 | S13E240 | The Third Night | `THE_ARRIVALS_S13E240_LN_CHAPTER_02_THE_THIRD_NIGHT_v0.1.md` |
+| 43 | S13E241 | Yellow Curtains | `THE_ARRIVALS_S13E241_LN_CHAPTER_01_YELLOW_CURTAINS_v0.1.md` |

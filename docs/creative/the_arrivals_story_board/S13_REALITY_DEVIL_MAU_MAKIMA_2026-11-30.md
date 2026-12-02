@@ -137,6 +137,7 @@ Apenas van unos veinte días. Hay que estirar la liga y darle un respiro. Pero s
 - Mau y Makima planean ir al norte. Denji los oye y exige ir.
 - Después de un rato sale Chainsaw Man en las noticias. Mau no aparece porque se hizo invisible a las cámaras. Denji: Mau estaba ahí, ¿por qué no sale?
 - De ahí, el arco de los asesinos internacionales, más grande que en el manga.
+- **Primera grieta escrita (V88 #45).** El Future Devil no puede ver el futuro de Mau: "es como si no fuera de aquí; un hombre real parado en el dibujo de un cuarto". Aki lo oye. Mau no lo explica; la próxima escena en casa se lo cuenta a Makima.
 - **Hell y Darkness.** Si van a Hell, Darkness quizá reconoce a Mau o le tiene miedo por la pelea de la realidad verdadera, y Mau no entiende por qué. Propuesta de Claude: sería una de las primeras grietas del mundo falso, un recuerdo que se filtra de afuera. Pensarlo cuando llegue el arco.
 
 ### Celos, intimidad y sombras (Mauri, 2026-12-02)

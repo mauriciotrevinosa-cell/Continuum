@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — the arrival in Japan through the morning of the Kyoto train.
 **Volume:** 88
 **Season:** 13
-**Coverage:** S13E163–S13E202; February 24 to March 14, 1997, the first nineteen days of Reality
-**Chapter files:** 44
+**Coverage:** S13E163–S13E203; February 24 to March 14, 1997, the first nineteen days of Reality
+**Chapter files:** 45
 
 ## Reading order
 
@@ -54,3 +54,4 @@
 | 42 | S13E200 | Mission I Give Him | `THE_ARRIVALS_S13E200_LN_CHAPTER_01_MISSION_I_GIVE_HIM_v0.1.md` |
 | 43 | S13E201 | The Drunk and the Blindfold | `THE_ARRIVALS_S13E201_LN_CHAPTER_01_THE_DRUNK_AND_THE_BLINDFOLD_v0.1.md` |
 | 44 | S13E202 | You Can Go Now, Denji | `THE_ARRIVALS_S13E202_LN_CHAPTER_01_YOU_CAN_GO_NOW_DENJI_v0.1.md` |
+| 45 | S13E203 | Room 102 | `THE_ARRIVALS_S13E203_LN_CHAPTER_01_ROOM_102_v0.1.md` |

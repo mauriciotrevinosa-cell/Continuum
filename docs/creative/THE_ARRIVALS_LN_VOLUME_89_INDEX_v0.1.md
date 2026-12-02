@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E231; Sunday, March 30 to Saturday, May 24, 1997 (days 35–90 in Japan), every day covered
-**Chapter files:** 29
+**Coverage:** S13E208–S13E234; Sunday, March 30 to Saturday, May 31, 1997 (days 35–97 in Japan), every day covered
+**Chapter files:** 32
 
 ## Reading order
 
@@ -39,3 +39,6 @@
 | 27 | S13E229 | Lot Fourteen | `THE_ARRIVALS_S13E229_LN_CHAPTER_01_LOT_FOURTEEN_v0.1.md` |
 | 28 | S13E230 | What the American Saw | `THE_ARRIVALS_S13E230_LN_CHAPTER_01_WHAT_THE_AMERICAN_SAW_v0.1.md` |
 | 29 | S13E231 | What an Outside Is For | `THE_ARRIVALS_S13E231_LN_CHAPTER_01_WHAT_AN_OUTSIDE_IS_FOR_v0.1.md` |
+| 30 | S13E232 | The Lights Back On | `THE_ARRIVALS_S13E232_LN_CHAPTER_01_THE_LIGHTS_BACK_ON_v0.1.md` |
+| 31 | S13E233 | A Guest on the Sofa | `THE_ARRIVALS_S13E233_LN_CHAPTER_01_A_GUEST_ON_THE_SOFA_v0.1.md` |
+| 32 | S13E234 | The Bench | `THE_ARRIVALS_S13E234_LN_CHAPTER_01_THE_BENCH_v0.1.md` |

@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E226; Sunday, March 30 to Sunday, May 11, 1997 (days 35–77 in Japan), every day covered
-**Chapter files:** 24
+**Coverage:** S13E208–S13E228; Sunday, March 30 to Friday, May 16, 1997 (days 35–82 in Japan), every day covered
+**Chapter files:** 26
 
 ## Reading order
 
@@ -34,3 +34,5 @@
 | 22 | S13E224 | Sand in the Shoes | `THE_ARRIVALS_S13E224_LN_CHAPTER_01_SAND_IN_THE_SHOES_v0.1.md` |
 | 23 | S13E225 | The Man Under the Footbridge | `THE_ARRIVALS_S13E225_LN_CHAPTER_01_THE_MAN_UNDER_THE_FOOTBRIDGE_v0.1.md` |
 | 24 | S13E226 | Monaco in the Rain | `THE_ARRIVALS_S13E226_LN_CHAPTER_01_MONACO_IN_THE_RAIN_v0.1.md` |
+| 25 | S13E227 | Black Tie | `THE_ARRIVALS_S13E227_LN_CHAPTER_01_BLACK_TIE_v0.1.md` |
+| 26 | S13E228 | The Gala | `THE_ARRIVALS_S13E228_LN_CHAPTER_01_THE_GALA_v0.1.md` |

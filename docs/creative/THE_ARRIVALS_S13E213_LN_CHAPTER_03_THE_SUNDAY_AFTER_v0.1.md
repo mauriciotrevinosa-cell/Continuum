@@ -59,7 +59,7 @@ He can't stop. He's lying back against the headboard with his eyes shut behind t
 
 Makima watches him.
 
-She puts the cup down on the bedside table. Then she moves, without a word, and climbs into his lap facing him, a knee on each side of his hips, the way she did once on a bench in a room he can't remember any more, and puts her hands on either side of his face.
+She puts the cup down on the bedside table. Then she moves, without a word, and climbs into his lap facing him, a knee on each side of his hips, the way she did on the bench, the last thing either of them remembers clearly from before, and puts her hands on either side of his face.
 
 He stops laughing. He opens his eyes.
 

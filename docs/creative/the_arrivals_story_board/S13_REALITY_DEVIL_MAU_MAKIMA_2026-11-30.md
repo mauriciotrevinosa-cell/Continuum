@@ -152,7 +152,7 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 | Día | Fecha | Qué pasa |
 |---|---|---|
 | 19 | vie 14 mar | Tarde: Mau no la suelta. Primer *I love you* después del tren. Informe en caliente: qué vio la gente en el vagón y en la calle. Noche: el ataque de pánico, la plática de la primera vez ("ya lo sabía") y "antes de ti no tenía un igual". Se van juntos a la cama; corte. |
-| 20 | sáb 15 mar | Despiertan sin ropa; lo demás se entiende. Baño juntos, implícito. Mau intenta con la rueda y Ciel le dice "solo traerías un cadáver". Por la noche, los perros los sacan a la fuerza. |
+| 20 | sáb 15 mar | Despiertan sin ropa; lo demás se entiende. Baño juntos, implícito. (La rueda ya se usó el día 19, V88 #36: Ghost devolvió el cuerpo sin Himeno. El cuerpo queda bajo custodia de Seguridad Pública; es el que Makima puede revivir más adelante.) Por la noche, los perros los sacan a la fuerza. |
 | 21 | dom 16 mar | Funeral de Himeno. Alguien (¿Aki? ¿Arai?) le pregunta a Mau por qué no la salvó; él contesta que a ellos también los atacaron. Denji lo oye. |
 | 22 | lun 17 mar | Junta con los jefes: quién es el attaché. Makima da la cubierta del corazón de Devil. Primeros rumores en los pasillos. |
 | 23 | mar 18 mar | Aki y el Future Devil **[cotejar]**. Mau pone las anclas, una por una, sin decirle a nadie. |
@@ -195,7 +195,7 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 - **Reze, opciones.** Presentarla escondida durante el arco de los asesinos (Denji pide protección para ella), o que esté ahí sin intervenir, o que salga en la misión de la escuela.
 - **Denji tiene que explotar.** Hasta quiere pelear contra Mau por Makima, y Mau solo se ríe.
 - **Himeno, idea de Mauri.** Makima puede revivir y controlar cadáveres **[cotejar canon]**. Ve que Mau se culpa de más y, para evitar que haga una pendejada, revive a Himeno. Si puede dejarla libre, la deja libre. Si no puede, porque sin su control muere, la deja "libre", pero es una marioneta de Makima. Más adelante, en vez de que Aki se deje controlar por Makima, ella usa a Himeno para convencerlo, y de una forma retorcida quedan juntos.
-  - Propuesta de Claude para que encaje con lo de Ghost: no queda cuerpo, pero la rueda sí podría traer el cadáver (Ciel: "solo traerías un cadáver"). Mau lo descarta el día 20. Semanas después, Makima le pide que lo haga, y ella pone lo que falta. Es la rueda de Mau más el Control de Makima.
+  - Propuesta de Claude para que encaje con lo de Ghost: no queda cuerpo, pero la rueda sí podría traer el cadáver (Ciel: "solo traerías un cadáver"). Ya escrito (V88 #36): Mau lo hace en la calle el día 19 y Ghost devuelve el cuerpo vacío. Semanas después, Makima pone lo que falta. Es la rueda de Mau más el Control de Makima.
   - Que nunca quede del todo claro cuánto de Himeno es Himeno.
 - **El arco de los asesinos internacionales arranca en agosto**, no en julio, y se planea bien aparte.
 - **Los perros.** Solo se usan los nombres ya establecidos (Tiramisu y los que tengan nombre en el manga **[cotejar en el vault]**). No se inventan nombres nuevos.

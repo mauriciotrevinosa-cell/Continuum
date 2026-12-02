@@ -122,6 +122,7 @@ Llevamos apenas un mes de los cuatro años de la Parte 1. La muerte de Aki cae c
 - Reuniones y misiones sin tanto detalle. Mucha convivencia de Mau y Makima: más planes, intentar golf, etc.
 - Alguien los sigue. Mau, todavía medio paranoico, se da cuenta de que es Kobeni.
 - Kobeni no es interés romántico de Mau. Al principio Makima siente celos de que lo busque, y Mau los siente por el vínculo ("chinga, qué pedo"), aunque ella los disimule. Mau le dice a Makima que le pregunte a Kobeni cuáles son sus intenciones con él. Kobeni explica: en el hotel creyó que iba a morir, oyó al Devil ofrecerle a Mau una salida, y él se quedó, dijo que nadie iba a morir y lo cumplió. Pide que Mau esté cerca en las misiones. Mau le deja un ancla y le dice que grite solo si de verdad lo necesita. Kobeni lo ve como un hermano protector, y Mau la ayuda con sus ataques de ansiedad.
+- **Cómo los detectan (Mauri, 2026-12-02).** Mau detecta que los siguen, sabe quién es y se lo dice a Makima. Makima: puede ser una de sus criaturas. Mau le dice que es Kobeni. Le piden que se lo guarde. Los dos le explican que es la primera relación de ambos y no quieren que la gente se meta, pero si quiere saber o preguntar algo, que se lo digan a ellos. Kobeni acepta.
 - En plena cita se topan con Kobeni sola. No la invitan, pero tampoco la corren: le piden que no le cuente a nadie y que, si quiere preguntarles algo, acuda a ellos. Kobeni acepta.
 
 ### 6. Denji

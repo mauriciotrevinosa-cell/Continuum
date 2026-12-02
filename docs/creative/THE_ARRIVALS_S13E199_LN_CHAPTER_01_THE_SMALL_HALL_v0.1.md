@@ -101,11 +101,11 @@ They talk about it outside. Of course they do. Makima doesn't hear all of it, bu
 
 The officers from the second unit, by the gate:
 
-“Forty people on that train.” “And he said *bang*. That's all. Just said it.” “My cousin's on the ward office. That hole on the street—round. Perfectly round. Through three floors.” “No Devil I've ever heard of does that.” “He's got contracts. Through the sword.” “He didn't take the sword out. You heard the kid.” “Then what—”
+“Forty people on that train.” “And he said *bang*. That's all. Just said it.” “My cousin's on the ward office. That hole on the street—round. Perfectly round. Through three floors.” “No Devil I've ever heard of does that.” “He's got contracts. Through the sword.” “He didn't take the sword out. You heard the kid.” “Then what—” “And the chief. Have you seen how she is with him? She doesn't keep him a step behind like the rest of us. He's always right next to her.” “He's her attaché.” “That's what I'm saying.”
 
 Arai, to Kobeni, by the bench where she's sitting:
 
-“In the hotel he stopped a table in the air. With his hands on his knees.” “I know.” “And the door, when he shut it. Something went off. I felt it in my teeth.” “I know.” “And I saw the scar this morning, Kobeni. Where it was. It's like it happened a month ago. The doctor didn't believe me.” “I know.”
+“In the hotel he stopped a table in the air. With his hands on his knees.” “I know.” “And the door, when he shut it. Something went off. I felt it in my teeth.” “I know.” “And I saw the scar this morning, Kobeni. Where it was. It's like it happened a month ago. The doctor didn't believe me.” “I know.” “And in the lobby, after. She fixed that cloth on his face. Just reached up and did it. Denji couldn't get a finger on him and she just—” “I know.” “She's the only one who can touch him.” Kobeni doesn't say *I know* to that one.
 
 Kobeni doesn't say anything else. She's looking at Mau, on the path behind Makima. She saw the hole stop before it reached the man in the apron. She saw his eyes when he took the cloth off. She saw Makima's fingers go straight into his hair, when nobody else's hand could get within a breath of him.
 

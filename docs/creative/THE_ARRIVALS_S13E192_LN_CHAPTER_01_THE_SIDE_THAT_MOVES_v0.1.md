@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 32
 **Source episode:** S13E192
-**Continuity state:** Friday, March 14, day nineteen. Mau and Makima board for Kyoto. With Mini Ciel damaged, Mau's Six Eyes keep delivering detail after he has shifted his attention. The blindfold is still useful. He takes it down briefly while they eat and the first shot leaves Makima's exterior body unresponsive.
+**Continuity state:** Friday, March 14, day nineteen. Mau and Makima board for Kyoto. With Mini Ciel damaged, Mau's Six Eyes keep delivering detail after he has shifted his attention. The blindfold is still useful. He takes it down briefly while they eat and gunfire from the seats behind hits Makima in the head and throat; her exterior body stops breathing.
 
 *When: Friday morning, March 14, 1997. The nineteenth day in Japan.*
 
@@ -79,9 +79,13 @@ He raises the cloth.
 
 Makima is saying something about the paper, and he's close enough to feel in the link that it amuses her. He'll know what she meant when he's got the cloth in place. He gets one corner up as far as his temple. Then the noise strikes.
 
-The tin comes up off her knee. The lid stays open. At first Mau still has the picture of her hand gripping it from underneath. He can see a little grain of rice caught against the side of her wrist. A breath later he can see the sleeve in the same place and the hand going down without the tin.
+Gunshots. A lot of them, close, from the seats behind. The window beside her goes white with cracks around a hole the size of a fingertip. Another hole. Another.
 
-He gets his arm across her. His fingertips meet the glass. She's fallen lower than he was reaching for. There's a terrible amount of information in the part of the window he can see over her shoulder. He can count what's on his own hand when he gets it down between her coat and the seat. He can see where she should be taking a breath.
+Makima's head snaps sideways against the glass.
+
+The tin comes up off her knee. The lid stays open. At first Mau still has the picture of her hand gripping it from underneath, the little grain of rice against the side of her wrist. A breath later the hand is going down without the tin. Blood is on the window. It's on the paper on her knee. It's running out of her hair and down the side of her neck into her collar, and there's so much of it, and it's so fast.
+
+He gets his arm across her. His fingertips meet the glass. She's fallen lower than he was reaching for. His hand comes away wet and red. There's a hole above her ear and another in her throat, and his eyes, which can't stop seeing anything, won't stop showing him either one. He can count every drop on his own fingers. He can see exactly where she should be taking a breath. She isn't.
 
 **Makima.** ᴹ
 

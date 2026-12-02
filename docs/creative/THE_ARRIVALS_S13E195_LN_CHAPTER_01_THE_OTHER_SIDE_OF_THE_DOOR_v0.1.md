@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 35
 **Source episode:** S13E195
-**Continuity state:** Friday, March 14, day nineteen, Tokyo. Himeno pays the full cost of her contract with Ghost. Snake takes Ghost. Kobeni retrieves Denji while Arai is wounded shielding her. Mau reaches Aki through the hidden anchor, heals Arai with RCT after asking Kobeni to close her eyes, while Makima calls for help. The woman with Snake and the blade hybrid get away.
+**Continuity state:** Friday, March 14, day nineteen, Tokyo. Himeno pays the full cost of her contract with Ghost. Snake takes Ghost. Kobeni retrieves Denji while Arai is wounded shielding her. Mau reaches Aki through the hidden anchor with Makima's blood still on his hand. He finds only Himeno's things, takes the blindfold off and fires a full Purple out of the door, killing Snake as it swallows Ghost and cutting a straight line through the street; the woman in the hood loses her contract. He lets the two attackers go when Arai stops breathing, heals Arai with RCT after asking Kobeni to close her eyes, while Makima calls for help. The woman with Snake and the blade hybrid get away.
 
 *When: Friday morning, March 14, 1997. Tokyo.*
 
@@ -57,11 +57,37 @@ Mau comes up in the shadow at Aki's knee.
 
 The first thing Mau can see through the cloth is the soldier's hand keeping a broken piece of the counter away from Aki. He leaves it where it is and gets far enough out of the dark to see where the street begins.
 
+He still has her blood on his hand. It's drying in the creases of his fingers. Ten minutes ago he was holding her and she wasn't breathing, and he is not all the way back from that, and the floor of the noodle shop knows it. It cracks outward from his feet in a ring. Every bowl left on the counter jumps.
+
+On the floor by the table there is a coat with one sleeve flat. A pair of shoes. An eyepatch. A pack of cigarettes, half spilled.
+
+Nobody is in them.
+
+He knows what was in this room. He can still feel the shape of it in the air, a huge cold presence with too many hands, and he can feel it going. Something is swallowing it. Out in the doorway there's a snake as thick as the doorframe, its head turned back toward the woman in the hood, its throat moving.
+
+Ghost. Himeno's Ghost. Going down a Devil's throat.
+
 The man in the doorway shifts toward Kobeni. Mau feels where he's about to put his foot and closes his hand on the space. The tile starts to crack under the man. He turns and swings at Mau instead. The blade makes a little sound when it stops just short of the cloth over Mau's eyes.
+
+Mau doesn't look at the blade. He pulls the cloth off his eyes.
+
+The snake sees him. Whatever is behind its eyes understands, all at once, what has just come up out of the floor. It starts to pull back into the hood.
+
+Mau brings his two hands together.
+
+He isn't thinking about holding back. He isn't thinking about what Makima said about giving people a sword to point to. He's thinking about a coat with nobody in it. The two things he carries meet between his fingers, the one that pulls and the one that pushes, and he doesn't make it small.
+
+The Purple goes out of the noodle shop door.
+
+It takes the snake's head off at the neck and keeps going. It takes the corner of the building opposite, three floors of it, and a parked van, and a lamppost, and the street sign, and a long straight bite out of the road that runs all the way to the next junction before it opens into the sky and is gone. Where it passed, the street just stops being there. The edges of it are smooth.
+
+He aimed it along the one line where his eyes told him nobody was standing. He's sure of that afterward. He wasn't sure of anything while he did it.
+
+The woman in the hood screams. It isn't fear. It's the sound of a contract tearing. She goes down on her knees in the road, clutching at the empty place where something was tied to her a second ago. The man with the blade drags her up by the arm.
 
 Behind him, Denji tries to stand without Kobeni. His good foot goes out. Kobeni sits down hard to keep him with her. There is blood running down Arai's wrist on the far side of the same space. Mau can hear him breathe. He can also hear just how long it takes him to do it again.
 
-The woman in the hood moves first. A pale shape passes between them. By the time Mau can see around it, both she and the other man are past the corner. He feels the pressure under the man's heel give. He could go after it. Behind him, the next breath from Arai doesn't come when it should.
+The man with the blade moves first, hauling her with him. Dust from the broken building rolls across the street between them. By the time Mau can see through it, both of them are past what's left of the corner. He feels the pressure under the man's heel give. He could go after it. Behind him, the next breath from Arai doesn't come when it should.
 
 He goes to Arai.
 
@@ -71,7 +97,7 @@ Kobeni has got Denji up against the wall next to him. She puts a hand out like s
 
 “Yes. Stay where he can hear you.” ᴹ
 
-Mau holds Arai still while she says his name and waits for him to hear it. He can see enough through the cloth to know where the bleeding is coming from. It's coming from too many places, and too fast.
+Mau holds Arai still while she says his name and waits for him to hear it. The cloth is gone and he can see everything, every torn vessel, exactly where the bleeding is coming from. It's coming from too many places, and too fast.
 
 “I can close this,” Mau says. “Not with you watching.” ᴹ
 

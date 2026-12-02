@@ -5,13 +5,19 @@
 **Volume:** 88
 **Reading order:** 34
 **Source episode:** S13E194
-**Continuity state:** Friday, March 14, day nineteen, on the train. Mau eliminates the people who attacked in their carriage. The damaged visual filter still misorders some of what he sees. Noise rebuilds Makima's exterior body through the fusion. The emergency notice from Aki's anchor arrives during the interval. Makima helps Mau get his breathing back and directs him to Tokyo.
+**Continuity state:** Friday, March 14, day nineteen, on the train. Mau's grief cracks every window and bursts the lights in the carriage; he kills the four attackers with Bang in full view of the passengers. The damaged visual filter still misorders some of what he sees. Noise rebuilds Makima's exterior body through the fusion. The emergency notice from Aki's anchor arrives during the interval. Makima helps Mau get his breathing back and directs him to Tokyo.
 
 *When: Friday morning, March 14, 1997. The train to Kyoto.*
 
 Mau calls Makima a second time. He doesn't move his hand from the place where he last felt one of her ribs move. There is a thin strip of cold under the coat. There's another picture laying the coat flat across the place where her arm should still be. He knows the second one's old. It's the one his eyes keep finding first.
 
-A piece of the table comes up beside his elbow. He doesn't see who moved it. He feels the pressure behind him and takes the weight of it on his own Infinity. Something small stops short of the place where it would have reached his neck.
+A piece of the table comes up beside his elbow. He doesn't see who moved it. He feels the pressure behind him and takes the weight of it on his own Infinity. Something small stops short of the place where it would have reached his neck. Then another. Then a whole row of them, bullets hanging in the air behind his head like a string of beads.
+
+He doesn't feel them. He feels her not breathing.
+
+Something comes out of him that he doesn't decide on. The carriage feels it before he does. Every window on both sides crazes white at once. The lights in the ceiling burst one after another down the length of the car, and glass rains into the aisle. The luggage racks bend. The floor drops an inch under the seats and the whole train lurches on the rails, and somewhere up ahead somebody screams because the car they're in has started to shake like the ground under it is coming apart.
+
+The bullets fall out of the air all at once and roll down the floor.
 
 **The aisle,** Ciel says. ᶜ
 
@@ -21,13 +27,17 @@ He keeps his left hand against Makima. He brings his right one up.
 
 “Bang.” ᴹ
 
-He gets an answer from the carriage that has nothing to do with her. One of the people in the aisle hits the back of a seat, and the seat moves twice in his vision. He closes one eye. There's only one man on the floor when he opens it again. He turns enough to find the remaining three.
+The first man's chest opens. He goes back over the seat behind him and takes the headrest with him, and the passengers crouched in that row see all of it from a foot away. The seat moves twice in Mau's vision. He closes one eye. There's only one man on the floor when he opens it again, and blood all the way up the window behind where he was standing. He turns enough to find the remaining three.
 
-The one nearest the door has seen what happened. The thing he was holding goes to the carpet. Mau has room to leave him where he is. He can feel the man start to go backward an inch at a time.
+“Bang.” ᴹ
+
+The second. The third doesn't get his gun up. A woman on the floor of the aisle has her hands over her ears and her eyes wide open, and she is looking at the man with the blindfold and the red hand, standing in the broken light with the windows white all around him.
+
+The one nearest the door has seen what happened. The thing he was holding goes to the carpet. He puts up his hands. Mau has room to leave him where he is. He can feel the man start to go backward an inch at a time.
 
 There is still no voice on the other end.
 
-Mau closes that little amount of space too. By the time he puts his hand down, none of the four is breathing. The door at the far end draws a bit of air across the carriage floor. It lifts the end of her report. He sets the tin against the paper with the heel of his shoe to keep it there.
+Mau closes that little amount of space too. By the time he puts his hand down, none of the four is breathing, and every passenger left in that car has seen exactly who did it. The door at the far end draws a bit of air across the carriage floor. It lifts the end of her report. He sets the tin against the paper with the heel of his shoe to keep it there.
 
 **Makima.** ᴹ
 

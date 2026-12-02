@@ -1,0 +1,150 @@
+# The Arrivals — Light Novel — Volume 88
+## Chapter 41 — Wings Over the City
+
+**Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
+**Volume:** 88
+**Reading order:** 41
+**Source episode:** S13E199
+**Continuity state:** Sunday night, March 16, day twenty-one, at home and then above Tokyo. Mau gives two of his shadows to Makima, Bellion and Kamish, so that somebody of his answers to her whenever he can't get there. He keeps Igris and Beru; Beru refuses outright to be anywhere but with his king. Makima accepts them as hers. Close to midnight they slip out and fly over the city on Kamish, with Mau bending every line of sight off them. They make love when they get home.
+
+*When: Sunday night, March 16, 1997. Home, then over Tokyo.*
+
+He's quiet all through dinner.
+
+Not the bottom-of-the-water quiet from the hall. Something else. Makima can feel him turning a thing over and over, the way he turns a stone in his pocket. She waits. She feeds the dogs. She lets him wash up, because he likes washing up when he's thinking, and stands drying beside him.
+
+He puts the last bowl in the rack and dries his hands.
+
+“I want to give you something,” he says. ᴹ
+
+* * *
+
+*The living room.*
+
+He sits down on the floor with his back to the sofa, the way they sat on Friday night, and holds out his hand to her. She sits down beside him.
+
+His shadow is spread across the floor in the lamplight. It's long and dark and a little deeper than shadows ought to be. The dogs know it. They step round it. Tiramisu, who steps round nothing, once put his nose into it and came back out very fast and never did it again.
+
+“On the train,” Mau says, “I couldn't get to anybody. I was holding you and I couldn't move.” ᴹ
+
+“I know.” ᴹᵏ
+
+“If it happens again—if I'm somewhere and you're somewhere else—I want somebody of mine to be with you. Somebody who answers to you. Not to me. To you.” ᴹ
+
+She looks at him.
+
+“Bellion,” says Mau. ᴹ
+
+The shadow moves.
+
+He comes up out of it the way the god came up out of the lake: hands first, then the rest. He's tall, taller than the ceiling would like, and he folds himself down to fit, and kneels on the living-room rug among the dogs with his great dark wings folded close. The grey dog gets up and leaves the room. The old one doesn't bother.
+
+Bellion bows his head to Mau.
+
+“My king.” ᴮᵉˡ
+
+“Not to me,” Mau says. “To her.” ᴹ
+
+Bellion turns his head and looks at Makima. It's a long look. She has been looked at by a great many things that thought they were strong. She knows what it feels like when one of them is deciding whether she's worth kneeling to.
+
+She looks back.
+
+Bellion lowers his head to her, all the way down, until his brow is almost on the rug.
+
+“My queen,” he says. ᴮᵉˡ
+
+Makima doesn't say anything for a moment. She feels something come up the link from Mau that's very like pride and very like nerves.
+
+“And Kamish,” says Mau. “He won't fit in here. But he's yours too. If you need to be somewhere fast, or high, or away. He'll come when you call.” ᴹ
+
+From somewhere very deep in the shadow on the floor comes a sound like a mountain clearing its throat. It goes through the floorboards. Every dog in the flat looks up.
+
+“He says yes,” Mau translates. ᴹ
+
+“I gathered,” says Makima. ᴹᵏ
+
+She looks at Bellion. She looks at the deep place in the shadow where the dragon's voice came from. She knows what Mau is giving her. Not two soldiers. Two pieces of the thing he is. Two pieces he's choosing not to keep.
+
+“You're keeping the others?” she asks. ᴹᵏ
+
+“Igris.” Mau glances down at his shadow. “And Beru. I asked Beru if he'd go with you too.” ᴹ
+
+The shadow at his feet goes very dark and very still, all at once, as if it's offended.
+
+Beru doesn't come out. He just speaks from under it, low and absolutely flat.
+
+“No.” ᴮᵉ
+
+“I asked nicely,” Mau says. ᴹ
+
+“No, my king.” ᴮᵉ
+
+“He'd be good with you,” Mau tells Makima. “He's fast. He's—” ᴹ
+
+“My king,” says Beru, from the dark, “I will guard your queen with my life, from beside you. I will not guard her from anywhere else. Do not ask me again.” ᴮᵉ
+
+There's a pause.
+
+Makima puts her hand over her mouth. Mau feels her laugh before it comes out, and then it comes out, and she has to lean against his shoulder to get through it.
+
+“Well,” she says, when she can. “That's settled.” ᴹᵏ
+
+* * *
+
+*Near midnight.*
+
+She's the one who suggests it. Mau can feel the idea arrive in her before she says it, and he can feel her decide to say it anyway, even though it's ridiculous, even though they've just come back from a funeral and it's nearly midnight and there are a hundred reasons not to.
+
+“Can he fly at night?” she asks. ᴹᵏ
+
+* * *
+
+*Above Tokyo.*
+
+Kamish comes up out of the shadow of their building like a wave coming up out of the sea.
+
+He's enormous. He's the biggest thing either of them has ever stood on. His back is broad enough to walk across, and his scales are warm under their hands, and when he opens his wings they cover the whole street.
+
+Nobody sees him.
+
+Mau has his hand up the whole time. Not the blindfold hand. The other one. Every line of sight that points this way, from every window and every street and every car, he takes and bends, very gently, so that it goes round them. Anybody who looks up sees the sky. Sees a few stars. Sees nothing at all.
+
+It takes attention. A lot of it. Makima can feel how much through the link. He doesn't mind. He's smiling.
+
+Kamish climbs.
+
+The city falls away under them. The streets turn into lines of light, and the lines turn into a net, and the net spreads out in every direction farther than either of them has ever seen it, all the way to the dark edge of the bay. The air is cold and enormous. Makima's hair goes everywhere. She doesn't try to hold it down.
+
+She sits in front of him with his arms round her, the way you'd sit in front of somebody on a motorbike, and leans back against his chest.
+
+**Better than the bus,** she says. ᴹᵏ
+
+**Much better than the bus.** ᴹ
+
+Kamish banks, slow and wide, over the water. The lights of the city swing round them like a wheel.
+
+Mau doesn't say anything for a long time. Neither does she. She can feel what he's feeling, and she can feel that he can feel hers, and somewhere above the bay, in the cold, with the dragon's wings creaking on either side of them, she stops being able to tell the difference.
+
+The thing at the bottom of the deep water is still there. She can feel it. He's still carrying the word *late*. He'll carry it for a long time.
+
+But up here, for now, it's very small.
+
+**I love you,** she says. ᴹᵏ
+
+**I know.** He tightens his arms. **I love you.** ᴹ
+
+Below them, Tokyo goes on, all its windows lit, not one of them looking up.
+
+* * *
+
+*Home. Late.*
+
+They come down into the shadow of their own building a little after one. Kamish sinks back into the dark the way he came up, and the street is just a street again.
+
+The dogs are asleep. Tiramisu opens one eye when they come in and closes it again in a way that clearly means *you went somewhere without me*.
+
+They don't go to sleep straight away.
+
+They make love that night, slowly, with the window open a crack and the cold coming in, and afterwards she falls asleep with her head on his chest. He lies awake a while longer, listening to her breathe. He doesn't check the link once.
+
+He doesn't need to. He can hear her.

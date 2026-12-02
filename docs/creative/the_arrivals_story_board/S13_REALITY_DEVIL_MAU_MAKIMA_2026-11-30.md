@@ -229,6 +229,10 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 - **Hilo de trabajo (Mauri, 2026-12-02).** En el trabajo hay *I love you* y provocaciones por el vínculo. La gente nota algo y cuestiona quién es Mau, y empieza a sentir que son el uno para el otro. Denji y los demás se preguntan por qué Makima lo trata tan bien. Arranca el lunes, día 22, en la junta con los jefes.
 - **Intimidad.** Implícita, casi todos los días o día de por medio.
 
+- **"They made love".** Se vale una línea así. Para Mau es algo romántico e íntimo. El contraste es Denji, que lo ve como placer: cuando se entere de que andan, les puede preguntar si ya cogieron, y eso es justo lo que lo vuelve asqueroso y lo que enoja a Mau.
+- **Que nada se pierda.** A Denji ya le caga Mau, y se queja de que le cortó el brazo. Cuando hablan de Mau, pesa: cada quien pone sobre la mesa lo que ha visto (el hotel, el tren, el hoyo, Ghost, la rueda).
+- **Sombras.** Mau le da Bellion y Kamish a Makima y se queda con Igris y Beru, porque Beru se niega a separarse de él. Una noche se escapan y se van un rato en Kamish.
+
 ### Estructura
 - Cada capítulo del manga da al menos un capítulo nuestro.
 - Además van los capítulos de lo que agregamos y los capítulos extra que no existen en el manga, porque el foco es Mau y Makima en vez de Denji. Se sigue a otros solo cuando hace falta.

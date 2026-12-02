@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E220; Sunday, March 30 to Sunday, April 27, 1997 (days 35–63 in Japan), every day covered
-**Chapter files:** 18
+**Coverage:** S13E208–S13E223; Sunday, March 30 to Monday, May 5, 1997 (days 35–71 in Japan), every day covered
+**Chapter files:** 21
 
 ## Reading order
 
@@ -28,3 +28,6 @@
 | 16 | S13E218 | Badly, But Said | `THE_ARRIVALS_S13E218_LN_CHAPTER_01_BADLY_BUT_SAID_v0.1.md` |
 | 17 | S13E219 | A Plaque and a Question | `THE_ARRIVALS_S13E219_LN_CHAPTER_01_A_PLAQUE_AND_A_QUESTION_v0.1.md` |
 | 18 | S13E220 | San Marino | `THE_ARRIVALS_S13E220_LN_CHAPTER_01_SAN_MARINO_v0.1.md` |
+| 19 | S13E221 | The Sea Wall | `THE_ARRIVALS_S13E221_LN_CHAPTER_01_THE_SEA_WALL_v0.1.md` |
+| 20 | S13E222 | Days Without Anything | `THE_ARRIVALS_S13E222_LN_CHAPTER_01_DAYS_WITHOUT_ANYTHING_v0.1.md` |
+| 21 | S13E223 | The Crane on the Shelf | `THE_ARRIVALS_S13E223_LN_CHAPTER_01_THE_CRANE_ON_THE_SHELF_v0.1.md` |

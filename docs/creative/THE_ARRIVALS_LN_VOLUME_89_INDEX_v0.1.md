@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E234; Sunday, March 30 to Saturday, May 31, 1997 (days 35–97 in Japan), every day covered
-**Chapter files:** 32
+**Coverage:** S13E208–S13E235; Sunday, March 30 to Monday, June 2, 1997 (days 35–99 in Japan), every day covered
+**Chapter files:** 33
 
 ## Reading order
 
@@ -42,3 +42,4 @@
 | 30 | S13E232 | The Lights Back On | `THE_ARRIVALS_S13E232_LN_CHAPTER_01_THE_LIGHTS_BACK_ON_v0.1.md` |
 | 31 | S13E233 | A Guest on the Sofa | `THE_ARRIVALS_S13E233_LN_CHAPTER_01_A_GUEST_ON_THE_SOFA_v0.1.md` |
 | 32 | S13E234 | The Bench | `THE_ARRIVALS_S13E234_LN_CHAPTER_01_THE_BENCH_v0.1.md` |
+| 33 | S13E235 | The Dead Come to Work | `THE_ARRIVALS_S13E235_LN_CHAPTER_01_THE_DEAD_COME_TO_WORK_v0.1.md` |

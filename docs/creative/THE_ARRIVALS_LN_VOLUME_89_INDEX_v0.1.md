@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E223; Sunday, March 30 to Monday, May 5, 1997 (days 35–71 in Japan), every day covered
-**Chapter files:** 21
+**Coverage:** S13E208–S13E226; Sunday, March 30 to Sunday, May 11, 1997 (days 35–77 in Japan), every day covered
+**Chapter files:** 24
 
 ## Reading order
 
@@ -31,3 +31,6 @@
 | 19 | S13E221 | The Sea Wall | `THE_ARRIVALS_S13E221_LN_CHAPTER_01_THE_SEA_WALL_v0.1.md` |
 | 20 | S13E222 | Days Without Anything | `THE_ARRIVALS_S13E222_LN_CHAPTER_01_DAYS_WITHOUT_ANYTHING_v0.1.md` |
 | 21 | S13E223 | The Crane on the Shelf | `THE_ARRIVALS_S13E223_LN_CHAPTER_01_THE_CRANE_ON_THE_SHELF_v0.1.md` |
+| 22 | S13E224 | Sand in the Shoes | `THE_ARRIVALS_S13E224_LN_CHAPTER_01_SAND_IN_THE_SHOES_v0.1.md` |
+| 23 | S13E225 | The Man Under the Footbridge | `THE_ARRIVALS_S13E225_LN_CHAPTER_01_THE_MAN_UNDER_THE_FOOTBRIDGE_v0.1.md` |
+| 24 | S13E226 | Monaco in the Rain | `THE_ARRIVALS_S13E226_LN_CHAPTER_01_MONACO_IN_THE_RAIN_v0.1.md` |

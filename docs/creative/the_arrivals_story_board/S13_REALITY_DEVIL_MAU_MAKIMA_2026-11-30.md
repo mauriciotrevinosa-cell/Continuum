@@ -249,6 +249,8 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 
 - **Escrito hasta el 27 de abril (V89 #18).** Sembrado: la banca de Himeno con placa, pagada por la División (fines de mayo); Kishibe le pregunta a Makima qué es Mau ("te ha dicho menos de lo que sabe"); en Saitama nace la historia del hombre de lentes redondos que te atrapa si caes, y hay niños saltando de muros (semilla del Devil del rumor, mayo); el viejo de la unidad de Himeno anota algo tras el "we"; Golden Week: la bahía de Izu donde Makima estuvo sola una vez; Kobeni ya les dice "nii-san" y visita la casa.
 
+- **Escrito hasta el 11 de mayo (V89 #24).** Golden Week en la bahía de Izu (la señora: "your husband", "newlyweds"; la promesa de volver cada año). Vuelta: el rumor se esparció y una niña se fracturó el cráneo; nace el **Devil del rumor** ("el hombre de lentes redondos", hecho de la historia): atrapa a una niña bajo un puente; Makima le quita la mitad que deja caer ("solo atrapa, nunca suelta") y queda bajo su Control en Saitama; le saluda a Mau. Kobeni le regala a Makima peinetas de su madre. **Semilla de melancolía:** Mau piensa "no quiero que esto se acabe" y "quiero recordar esto"; le cuenta a Makima que contó 9,106 estrellas sobre la bahía.
+
 ### Estructura
 - Cada capítulo del manga da al menos un capítulo nuestro.
 - Además van los capítulos de lo que agregamos y los capítulos extra que no existen en el manga, porque el foco es Mau y Makima en vez de Denji. Se sigue a otros solo cuando hace falta.

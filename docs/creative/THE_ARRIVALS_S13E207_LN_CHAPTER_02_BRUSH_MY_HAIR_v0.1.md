@@ -5,9 +5,49 @@
 **Volume:** 88
 **Reading order:** 51
 **Source episode:** S13E207
-**Continuity state:** Saturday, March 29, day thirty-four. The first whole day with the round glasses at home. Makima lets herself be looked after, the only way she knows: as orders. "Brush my hair." "Bring me the blanket." "Sit there." Mau knows it isn't control; she couldn't control him if she tried, and she doesn't try. It's just how she asks. He likes it. They argue about the dogs on the bed and lose to Tiramisu. Rain all afternoon; a film; I love you said without looking up from a book. Intimacy implied in the evening.
+**Continuity state:** Saturday, March 29, day thirty-four. The first whole day with the round glasses at home. She makes breakfast in his shirt and nothing else; he holds her waist from behind and won't let go, offers to order or use the Shop, turns off the gas and carries her back to bed (implied). Makima lets herself be looked after, the only way she knows: as orders. "Brush my hair." "Bring me the blanket." "Sit there." Mau knows it isn't control; she couldn't control him if she tried, and she doesn't try. It's just how she asks. He likes it. They argue about the dogs on the bed and lose to Tiramisu. Rain all afternoon; a film; I love you said without looking up from a book. Intimacy implied in the evening.
 
 *When: Saturday, March 29, 1997. Home, all day.*
+
+She's making breakfast in his shirt.
+
+Nothing else. Just his shirt, the white one from Thursday, with the sleeves rolled twice and the hem halfway down her thighs, standing at the stove with her back to the room and her hair still tangled from the pillow, poking at the rice.
+
+Mau stands in the bedroom doorway in his glasses and looks at her for a while.
+
+Then he goes and stands behind her and puts his arms round her waist.
+
+She doesn't turn round. She leans back into him a little and goes on poking at the rice.
+
+“It's nearly done,” she says. ᴹᵏ
+
+He doesn't let go.
+
+“The fish needs turning,” she says. ᴹᵏ
+
+He doesn't let go.
+
+“Mau.” ᴹᵏ
+
+“We could order,” he says, into her hair. “Or I could get something from the Shop. Anything you want. It'd be here in a second.” ᴹ
+
+She stops poking the rice.
+
+“And this?” she says, of the pan. ᴹᵏ
+
+He reaches past her and turns off the gas.
+
+She looks at the pan. She looks at his arms round her. He can feel her decide, and he can feel how much she likes deciding it.
+
+“Fine,” she says. ᴹᵏ
+
+He picks her up. She lets him. She puts her arms round his neck and doesn't say a word all the way back to the bedroom, and Tiramisu, who had been waiting by the stove with great hope for the fish, watches them go with an expression of utter betrayal.
+
+Breakfast is from the Shop. It's very late.
+
+* * *
+
+*Mid-morning.*
 
 “Brush my hair,” says Makima. ᴹᵏ
 

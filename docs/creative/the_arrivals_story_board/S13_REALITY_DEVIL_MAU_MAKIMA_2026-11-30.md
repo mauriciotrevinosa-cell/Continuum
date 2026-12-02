@@ -243,6 +243,8 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 - **Ciel y Noise, más cercanos.** Se nota cuando salen. Para la gala, Noise anda de smoking y Ciel de vestido, dentro de Mau. Cuando Mau y Makima se meten al cuartito a hablar del plan, se los encuentran ya listos para la gala.
 
 - **Makima se deja consentir a su manera (Mauri, 2026-12-02).** Con Mau, Makima es más relajada, pero sigue siendo Makima: pide que la consientan dando órdenes ("Brush my hair", "Make me coffee", "Sit there", "Hold me"). No es para controlarlo (no podría, y no lo intenta); es la única forma que tiene de pedir. Mau lo sabe y le gusta que sea así solo con él. También discuten por tonterías (pescado, toallas mojadas), y por el vínculo el enojo de uno le llega al otro como propio, a veces antes de que se diga. Ella también lo consiente sin admitirlo (el reloj: "no es un regalo").
+- **Peleas tontas, no reales (Mauri, 2026-12-02).** Los enojos son de juego (pescado, toallas): exagerados, divertidos, nunca un pleito de verdad.
+- **Que se note lo físico (Mauri).** Mau muy feliz y Makima se le sube encima, de frente; ella cocinando con la camisa de él y nada abajo; él la toma de la cintura por detrás y no la suelta; "podemos pedir, o el Shop"; ella se deja cargar. Todo implícito después.
 - **Regla: ningún día sin capítulo o viñeta.** Antes de seguir, revisar con las líneas *When:* que no haya huecos de fecha.
 
 ### Estructura

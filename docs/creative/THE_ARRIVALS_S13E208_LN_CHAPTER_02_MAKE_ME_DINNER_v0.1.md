@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 2
 **Source episode:** S13E208
-**Continuity state:** Monday 31 March and Tuesday 1 April, days thirty-six and thirty-seven. Monday: the glasses at work. A clerk calls him "the man in the round glasses" to his face; Denji comes up from Kishibe's lot with both arms broken and asks if he's blind now; Kobeni says good morning to him for the first time. Tuesday: Makima has a very bad day upstairs. She comes home and orders dinner, the bath, and him on the sofa. He buys the wrong fish, and they have their first real argument, small and stupid, and each feels the other's side of it before it's finished. They make it up. I love you in the middle of drying the dishes.
+**Continuity state:** Monday 31 March and Tuesday 1 April, days thirty-six and thirty-seven. Monday: the glasses at work. A clerk calls him "the man in the round glasses" to his face; Denji comes up from Kishibe's lot with both arms broken and asks if he's blind now; Kobeni says good morning to him for the first time. Tuesday: Makima has a very bad day upstairs. She comes home and orders dinner, the bath, and him on the sofa. He buys the wrong fish, and they have their first argument, completely stupid and mostly for fun; she's enjoying being outraged about mackerel after a day of being pleasant upstairs. I love you in the middle of drying the dishes.
 
 *When: Monday, March 31, 1997. Public Safety headquarters.*
 
@@ -127,45 +127,31 @@ He doesn't remember that. He tries to. He remembers her saying something on the 
 
 “It's a little bit the dog's fault.” ᴹ
 
-She sits up.
+She sits up, very slowly, and looks at him with enormous dignity.
 
-It's such a small thing. It's fish. He knows it's fish. She knows it's fish. But she's had three hours on the top floor being pleasant to men who wanted to take him away from her, and he's spent the whole day feeling her be pleasant, and they're both very tired, and it's fish.
+“You're blaming the *dog*,” she says. ᴹᵏ
 
-“I asked you for one thing,” she says. ᴹᵏ
+“I'm blaming the door. The dog was in it.” ᴹ
 
-“You asked me for four things tonight and I did all of them.” ᴹ
+“Tiramisu,” says Makima, without looking away from Mau. “Did you hear that?” ᴹᵏ
 
-“I asked you for one thing *this morning*.” ᴹᵏ
+Tiramisu, on the rug, lifts his head and looks at them both with an expression of wounded innocence.
 
-“And I got you a different fish. It's still a fish.” ᴹ
+“He's on my side,” says Makima. ᴹᵏ
 
-“It's *mackerel*.” ᴹᵏ
+“He's on the side of whoever's holding the fish.” ᴹ
 
-He opens his mouth to say something else.
+“Then he's on mine. Because I *didn't get* the fish I wanted.” ᴹᵏ
 
-And then he feels it.
+“You got *a* fish.” ᴹ
 
-It comes up the link from her, under the words, under the fish. It isn't about the fish. It's about the top floor. It's about a man with clean glasses saying *for his own protection* for the second time this month, and her smiling at him, and wanting very badly to put him down from the inside like a cup, and not doing it, because Mau wouldn't like it.
+“I got *the wrong* fish.” ᴹᵏ
 
-And she feels his side at the same time. He can feel her feel it. Not the fish either. A whole day of feeling her be cold and pleasant and miserable three floors above him, and not being able to go up and do anything about it, because she'd told him not to.
+He can feel her down the link. She isn't angry at all. She's enjoying herself enormously. After three hours of being pleasant on the top floor, she's found something completely stupid to be outraged about, and she's going to be outraged about it as thoroughly as she can, and she wants him to argue back.
 
-They both stop.
+So he argues back. He makes a long and serious case for mackerel. He cites its oils. He cites its price. He cites the fact that she ate all of it. She counters that she ate all of it under protest. He asks what form the protest took. She says it took the form of eating it very disapprovingly.
 
-They look at each other across the sofa.
-
-“This isn't about fish,” Makima says. ᴹᵏ
-
-“No.” ᴹ
-
-“They want you moved.” ᴹᵏ
-
-“I know. I felt it.” ᴹ
-
-“I said no.” ᴹᵏ
-
-“I know. I felt that too.” ᴹ
-
-She looks at him for a long moment. Then she lies back down with her head in his lap, harder than she needs to.
+By the end of it she's lying back down with her head in his lap again, and her shoulders are shaking.
 
 “Buy sea bream tomorrow,” she says. ᴹᵏ
 
@@ -175,7 +161,7 @@ She looks at him for a long moment. Then she lies back down with her head in his
 
 “I'll put the dog in the bathroom first.” ᴹ
 
-She laughs. It surprises both of them. It comes out of her all at once, into his knee, and he feels the whole bad day go out of her with it.
+She laughs properly then, into his knee, and he feels the whole bad day go out of her with it.
 
 * * *
 

@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 10
 **Source episode:** S13E213
-**Continuity state:** Sunday, April 6, day forty-two, the day after the raid. A slow day. Makima wakes him by ordering coffee, then doesn't let him get up to make it. They lie in. She teases him about Denji's tournament, which he watched from the street. He tells her the thing that's been bothering him: he felt nothing when Sawatari died, and nothing when she turned the Katana Man round, and he isn't sure whether that's the old him gone or the old him never having been there. She says it's neither: it's him choosing. The dogs, the park, the first leaves on the cherry trees after the blossom. Aki calls about a bench he wants to put somewhere; Mau says yes before he's finished asking.
+**Continuity state:** Sunday, April 6, day forty-two, the day after the raid. A slow day. Makima wakes him by ordering coffee, then doesn't let him get up to make it. When he can't stop laughing about the birds, she climbs into his lap facing him and tells him to stay that happy. They lie in. She teases him about Denji's tournament, which he watched from the street. He tells her the thing that's been bothering him: he felt nothing when Sawatari died, and nothing when she turned the Katana Man round, and he isn't sure whether that's the old him gone or the old him never having been there. She says it's neither: it's him choosing. The dogs, the park, the first leaves on the cherry trees after the blossom. Aki calls about a bench he wants to put somewhere; Mau says yes before he's finished asking.
 
 *When: Sunday, April 6, 1997. Home.*
 
@@ -52,6 +52,26 @@ She's sitting up in bed with the coffee at last, which he made at ten, and she h
 “That's worse.” ᴹᵏ
 
 He takes her cup off her, takes a mouthful, gives it back. She lets him. She'd have taken somebody else's hand off for it.
+
+“The *birds*,” he says, and starts laughing again. “The whole flock. All at once. Off the wire.” ᴹ
+
+He can't stop. He's lying back against the headboard with his eyes shut behind the glasses, laughing the way he hasn't laughed since before the train, all the way down, helplessly, about a flock of birds.
+
+Makima watches him.
+
+She puts the cup down on the bedside table. Then she moves, without a word, and climbs into his lap facing him, a knee on each side of his hips, the way she did once on a bench in a room he can't remember any more, and puts her hands on either side of his face.
+
+He stops laughing. He opens his eyes.
+
+She doesn't say anything. She just looks at him, very close, with her thumbs on his cheekbones, the way you'd look at something you'd nearly lost and got back.
+
+“You're happy,” she says. ᴹᵏ
+
+“I'm happy.” ᴹ
+
+“Good.” She leans her forehead against his. “Stay like that.” ᴹᵏ
+
+It's an order. He stays like that.
 
 * * *
 

@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 11
 **Source episode:** S13E214
-**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: the wet towel; her anger arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Intimacy implied on Wednesday and Sunday.
+**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: the wet towel; her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Intimacy implied on Wednesday and Sunday.
 
 *When: Monday, April 7, 1997. Public Safety headquarters.*
 
@@ -173,11 +173,11 @@ He doesn't mean to. He comes out of the bath and the phone goes and it's Aki abo
 
 Makima finds it at eleven, with her knee.
 
-She doesn't say anything. She picks it up and takes it to the bathroom and hangs it on the rail. She comes back and gets into bed and lies down with her back to him, perfectly straight, perfectly composed, radiating a cold fury so intense that the old dog, asleep at the foot of the bed, gets up and goes to sleep in the hall instead.
+She doesn't say anything. She picks it up between two fingers, holds it out at arm's length like a dead fish, carries it to the bathroom and hangs it on the rail. She comes back and gets into bed and lies down with her back to him, perfectly straight, radiating such theatrical offence that the old dog, asleep at the foot of the bed, gets up and goes to sleep in the hall instead.
 
-Mau feels it hit him before she's even lain down.
+Mau feels it arrive before she's even lain down.
 
-It's so strong that for a moment he can't tell it's hers. It just arrives in him, sudden and cold and personal, *who leaves a wet towel on a bed*, and he's halfway to being furious with himself before he realises it isn't his anger at all. It's hers. It's come down the link so fast and so complete that it feels like his own.
+It's so complete that for a moment he can't tell it's hers. It just turns up in him, *who leaves a wet towel on a bed, honestly*, and he's halfway to being indignant with himself before he realises it isn't his at all. It's hers. And under it, he can feel her very nearly laughing.
 
 He lies there with it for a second.
 

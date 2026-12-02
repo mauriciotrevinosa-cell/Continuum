@@ -4,7 +4,7 @@
 **Volume:** 89
 **Season:** 13
 **Coverage:** S13E208–; from Sunday, March 30, 1997 (day thirty-five in Japan)
-**Chapter files:** 8
+**Chapter files:** 9
 
 ## Reading order
 
@@ -18,3 +18,4 @@
 | 6 | S13E213 | Easy Revenge | `THE_ARRIVALS_S13E213_LN_CHAPTER_01_EASY_REVENGE_v0.1.md` |
 | 7 | S13E213 | Why Chainsaw | `THE_ARRIVALS_S13E213_LN_CHAPTER_02_WHY_CHAINSAW_v0.1.md` |
 | 8 | S13E214 | Beru Walks the Dogs | `THE_ARRIVALS_S13E214_LN_CHAPTER_01_BERU_WALKS_THE_DOGS_v0.1.md` |
+| 9 | S13E215 | After School | `THE_ARRIVALS_S13E215_LN_CHAPTER_01_AFTER_SCHOOL_v0.1.md` |

@@ -1,0 +1,152 @@
+# The Arrivals — Light Novel — Volume 89
+## Chapter 10 — The Sunday After
+
+**Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
+**Volume:** 89
+**Reading order:** 10
+**Source episode:** S13E213
+**Continuity state:** Sunday, April 6, day forty-two, the day after the raid. A slow day. Makima wakes him by ordering coffee, then doesn't let him get up to make it. They lie in. She teases him about Denji's tournament, which he watched from the street. He tells her the thing that's been bothering him: he felt nothing when Sawatari died, and nothing when she turned the Katana Man round, and he isn't sure whether that's the old him gone or the old him never having been there. She says it's neither: it's him choosing. The dogs, the park, the first leaves on the cherry trees after the blossom. Aki calls about a bench he wants to put somewhere; Mau says yes before he's finished asking.
+
+*When: Sunday, April 6, 1997. Home.*
+
+“Coffee,” says Makima. ᴹᵏ
+
+She says it into his shoulder, with her eyes shut, at eight in the morning.
+
+He starts to get up.
+
+Her arm tightens over his chest.
+
+“I said coffee,” he says. ᴹ
+
+“I know what I said.” ᴹᵏ
+
+“I can't make coffee lying here.” ᴹ
+
+“Then don't.” She doesn't open her eyes. “I'll have it later.” ᴹᵏ
+
+He lies back down. She settles against him with a small satisfied sound, and goes back to sleep, and he lies there with her arm over his chest and her breath on his shoulder and laughs very quietly at the ceiling, for no reason except that she ordered coffee and then refused to let him make it, and he knows exactly why, and so does she.
+
+* * *
+
+*Late morning.*
+
+“A *tournament*,” says Makima. ᴹᵏ
+
+She's sitting up in bed with the coffee at last, which he made at ten, and she has the expression of somebody who has been waiting all morning to bring this up.
+
+“I didn't organise it,” says Mau. ᴹ
+
+“You watched it.” ᴹᵏ
+
+“From a street a long way off.” ᴹ
+
+“You *watched* it.” She sips her coffee. “I felt you watch it. You were laughing.” ᴹᵏ
+
+“Aki kicked him so hard a flock of birds took off on the other side of the river.” ᴹ
+
+“I know. I heard it from the car.” She's trying not to smile. “*A requiem from us to you*. Who taught them that?” ᴹᵏ
+
+“Nobody taught them that. They made it up.” ᴹ
+
+“That's worse.” ᴹᵏ
+
+He takes her cup off her, takes a mouthful, gives it back. She lets him. She'd have taken somebody else's hand off for it.
+
+* * *
+
+*Afternoon. The park.*
+
+The blossom is mostly gone. The paths are pale with it, a carpet of petals going brown at the edges, and the trees have started to put out leaves instead. The dogs think this is the best thing that has ever happened. They run through the drifts of petals and roll in them and come out the other side looking like they've been in a pillow fight.
+
+Mau and Makima walk behind them. They aren't holding hands. There are people about. But their sleeves touch, and every so often her fingers brush the back of his hand, and he knows she's doing it on purpose.
+
+He's been carrying something since yesterday. She knows. She's let him carry it. Halfway round the pond, he puts it down.
+
+“When Sawatari died,” he says, “I didn't feel anything.” ᴹ
+
+Makima doesn't say anything. She waits.
+
+“I took her door away. With the snake. And then she was on a stair with nowhere to go, and then she was dead. And I felt—” He thinks about it honestly. “Nothing. I waited to. Nothing came.” ᴹ
+
+“And the Katana Man,” Makima says. ᴹᵏ
+
+“And when you turned him round. I felt that. I felt you do it.” He watches Tiramisu dig in a drift of petals. “It was the most frightening thing I've ever seen anybody do to anybody. And I said *he'll be useful*, and I meant it, and I didn't feel bad.” ᴹ
+
+They walk a little further.
+
+“I keep thinking,” says Mau, “there was a me who'd have felt bad. I can feel the shape of him. Like a coat I used to wear. He'd have looked at that and thought it was wrong.” ᴹ
+
+“And you're afraid he's gone,” says Makima. ᴹᵏ
+
+“I'm afraid he was never there. That I made him up.” ᴹ
+
+She stops walking.
+
+The dogs keep going a little way, and then notice they've lost their humans, and come back, and sit down in a ring round them in the petals, looking up.
+
+“He was there,” Makima says. ᴹᵏ
+
+He looks at her.
+
+“The one who'd have felt bad. He's there.” She puts her hand flat on his chest, where she puts it when he can't breathe, except he can breathe. “He's in there. I can feel him. He's the one who wouldn't let Arai die on the pavement. He's the one who brought Himeno back so Aki could see her face. He didn't go anywhere.” ᴹᵏ
+
+“Then why don't I feel bad?” ᴹ
+
+“Because you chose.” ᴹᵏ
+
+He's quiet.
+
+“You looked at what happens when nobody's holding the leash,” Makima says. “You saw a coat with nobody in it. And you decided. You didn't stop being the man who'd have felt bad. You just decided which thing was worse.” She takes her hand off his chest. “That's not the same as not feeling anything. That's the opposite.” ᴹᵏ
+
+He looks at her for a long time.
+
+Tiramisu, bored with the whole thing, puts his front paws on Mau's knee and barks once.
+
+“He wants to go on,” says Makima. ᴹᵏ
+
+“So do I,” says Mau. ᴹ
+
+They go on.
+
+* * *
+
+*Evening.*
+
+Aki calls at seven.
+
+He doesn't sound like himself. He sounds like somebody who's had a drink, which is unusual for Aki, and like somebody who's made a decision, which isn't. Makima puts him on the speaker of the phone, because Mau is sitting right there and she can't see any reason not to.
+
+“I want to put a bench somewhere,” says Aki. ᴬᵏⁱ
+
+Makima looks at Mau.
+
+“A bench,” says Aki. “With her name on it. Somewhere she'd have liked. I don't know where yet. I wanted to ask if—” He stops. “It's stupid. I don't know why I'm asking.” ᴬᵏⁱ
+
+“Yes,” says Mau. ᴹ
+
+There's a pause.
+
+“I didn't finish,” says Aki. ᴬᵏⁱ
+
+“You were going to ask if we'd help,” says Mau. “Yes.” ᴹ
+
+Another pause, longer.
+
+“Okay,” says Aki. His voice does something. “Okay. Thanks.” ᴬᵏⁱ
+
+He hangs up.
+
+Makima looks at the phone for a while. Then she looks at Mau.
+
+“You didn't even let him ask,” she says. ᴹᵏ
+
+“He'd have taken ten minutes.” ᴹ
+
+**I love you,** she says. ᴹᵏ
+
+She doesn't say why. She doesn't have to. He can feel it.
+
+**I love you,** he says. ᴹ
+
+She leans her head on his shoulder. On the floor, the dogs are asleep in a heap, with petals still caught in their fur.

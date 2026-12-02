@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 5 — Train, Head, Chainsaw
+## Chapter 7 — Train, Head, Chainsaw
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 5
+**Reading order:** 7
 **Source episode:** S13E212
 **Continuity state:** Saturday, April 5, day forty-one, continued. Denji and Power fight up through the zombie floors; Denji goes up alone for the Katana Man (manga ch. 36–37). The Katana Man's heart was replaced by the Katana Devil, by Sawatari. They go off the roof and onto a passing train. Denji loses an arm and most of his blood, and he uses what Kishibe beat into him: think before you move. He hooks the chain across the carriage and makes the Katana Man's own fastest cut run him through it. The Katana Man splits down the middle and stays alive, the way hybrids do. Denji, standing over him, thinks the whole time about the attaché, who would have done this without taking his hands out of his pockets.
 

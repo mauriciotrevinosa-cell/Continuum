@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 6 — Easy Revenge
+## Chapter 8 — Easy Revenge
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 6
+**Reading order:** 8
 **Source episode:** S13E213
 **Continuity state:** Saturday, April 5, day forty-one, afternoon (manga ch. 38, adapted). The Katana Man is put back together and kept on the tracks for the police. Denji announces a tournament: whoever gets the loudest scream out of him by kicking him in the balls wins. Aki, holding Himeno's *Easy revenge!* cigarette, says it won't make her happy, then joins in: "It's a requiem from us to you." Then the second change. Sawatari, in custody, dies by her contract with the Gun Devil. Makima doesn't let the Katana Man go to an ordinary cell. In front of Mau she puts him under her Control, collared and owned by the State. Mau watches somebody who did harm being turned into something that will help, and feels nothing he can't live with.
 

@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 9 — After School
+## Chapter 13 — After School
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 9
+**Reading order:** 13
 **Source episode:** S13E215
 **Continuity state:** Thursday, April 17, day fifty-three. An original mission. A high school's occult club in Saitama opened an old box from the storeroom; inside was a Gun Devil fragment, and something that lived in the school's oldest ghost story ate it. Makima puts Kobeni and Arai in charge, with Mau as the guarantee and nothing more. Students trapped after hours. Kobeni leads the evacuation and finds she knows what to do. Arai holds a stairwell. The Devil grows with the fragment. Mau steps in once, only once: a girl goes over the roof rail and he catches her in the air without touching her; the whole roof sees it. Kobeni finishes the Devil with the speed she's ashamed of. Fragment recovered. On the way back Arai asks Mau why he didn't just end it himself. "Because she could."
 

@@ -4,7 +4,7 @@
 **Volume:** 88
 **Season:** 13
 **Coverage:** S13E163–S13E207; February 24 to March 14, 1997, the first nineteen days of Reality
-**Chapter files:** 50
+**Chapter files:** 51
 
 ## Reading order
 
@@ -60,3 +60,4 @@
 | 48 | S13E205 | Ultimatum | `THE_ARRIVALS_S13E205_LN_CHAPTER_01_ULTIMATUM_v0.1.md` |
 | 49 | S13E206 | Operation Super-Smart | `THE_ARRIVALS_S13E206_LN_CHAPTER_01_OPERATION_SUPER_SMART_v0.1.md` |
 | 50 | S13E207 | Round Dark Glasses | `THE_ARRIVALS_S13E207_LN_CHAPTER_01_ROUND_DARK_GLASSES_v0.1.md` |
+| 51 | S13E207 | Brush My Hair | `THE_ARRIVALS_S13E207_LN_CHAPTER_02_BRUSH_MY_HAIR_v0.1.md` |

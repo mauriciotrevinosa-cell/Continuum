@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 3 — The Pricey Tea
+## Chapter 5 — The Pricey Tea
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 3
+**Reading order:** 5
 **Source episode:** S13E210
 **Continuity state:** Friday, April 4, day forty. Makima takes Mau to the yakuza (manga ch. 33). The boss serves the expensive tea and says he never ordered the hit. Makima wants the names of everyone with a Gun Devil contract, his syndicate's and the others'. He talks about necessary evil. She puts a paper bag on the table: the eyes of their families. When a young man lunges at her, his nose bleeds and he drops. "Public Safety has someone who can put these eyes back the way they were." In this world that someone is Mau, standing behind her chair. "The truly necessary evils are always kept collared and controlled by the State." Mau watches all of it and, for the first time, sees it as necessary. On the drive back he tells her so. She tells him nobody has ever looked at that part of her and stayed. The raid is set for tomorrow.
 

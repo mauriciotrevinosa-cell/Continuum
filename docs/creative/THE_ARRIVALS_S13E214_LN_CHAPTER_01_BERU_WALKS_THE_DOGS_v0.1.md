@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 8 — Beru Walks the Dogs
+## Chapter 11 — Beru Walks the Dogs
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 8
+**Reading order:** 11
 **Source episode:** S13E214
-**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, in vignettes. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Intimacy implied on Wednesday and Sunday.
+**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: the wet towel; her anger arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Intimacy implied on Wednesday and Sunday.
 
 *When: Monday, April 7, 1997. Public Safety headquarters.*
 
@@ -28,6 +28,30 @@ It's a box of the good sweets. The ones from the shop by the station with the qu
 Kobeni looks at the box. Then she looks round the office. Then she looks down the corridor, at the door of the Special Division chief's office, which is closing.
 
 She doesn't open the box. She puts it in her drawer, very carefully, the way you'd put away a letter.
+
+* * *
+
+*Tuesday, April 8. Makima's office.*
+
+She's on the phone to Kyoto when he says it.
+
+It's a long call. Kyoto wants to know about the raid, and the Katana Man, and why he's in a cell under Tokyo instead of in a police station, and Makima is telling them, slowly and pleasantly, a great many things that are true and none of the things that matter.
+
+**I love you,** says Mau, from the window. ᴹ
+
+She doesn't stop talking. Her voice doesn't change by a hair. She finishes her sentence about jurisdiction and starts the next one about paperwork.
+
+**Bring me lunch,** she says, down the link, while she's doing it. **The good one. From the place with the blue curtain.** ᴹᵏ
+
+**That's not an answer.** ᴹ
+
+**That's exactly an answer.** ᴹᵏ
+
+He goes and gets lunch from the place with the blue curtain. When he comes back she's still on the phone. He puts the box on her desk. She opens it without looking, takes the piece of grilled eel off the top with her chopsticks, and eats it while saying *of course, we'll send the full report by Friday* into the receiver.
+
+A clerk at the door, waiting with a file, watches the head of the Special Division eat her attaché's lunch, and smile, very slightly, at nothing, in the middle of a call with Kyoto.
+
+He goes away and comes back later.
 
 * * *
 
@@ -138,6 +162,112 @@ Beru comes back an hour later with all eight dogs, exhausted and happy, and a du
 Makima, at the table, puts her face in her hands.
 
 That night, Mau can feel her laughing about it in her sleep.
+
+* * *
+
+*Thursday, April 10. Home.*
+
+He leaves a wet towel on the bed.
+
+He doesn't mean to. He comes out of the bath and the phone goes and it's Aki about the bench, and he puts the towel down to answer it, and he puts it down on the bed, and then he forgets it's there.
+
+Makima finds it at eleven, with her knee.
+
+She doesn't say anything. She picks it up and takes it to the bathroom and hangs it on the rail. She comes back and gets into bed and lies down with her back to him, perfectly straight, perfectly composed, radiating a cold fury so intense that the old dog, asleep at the foot of the bed, gets up and goes to sleep in the hall instead.
+
+Mau feels it hit him before she's even lain down.
+
+It's so strong that for a moment he can't tell it's hers. It just arrives in him, sudden and cold and personal, *who leaves a wet towel on a bed*, and he's halfway to being furious with himself before he realises it isn't his anger at all. It's hers. It's come down the link so fast and so complete that it feels like his own.
+
+He lies there with it for a second.
+
+Then he says, “I'm sorry about the towel.” ᴹ
+
+She doesn't turn round.
+
+“I hadn't said anything,” she says. ᴹᵏ
+
+“You didn't have to.” ᴹ
+
+There's a long pause. He can feel her realise what's happened. That she was angry and he felt it as his own, and apologised for it before she'd opened her mouth.
+
+She turns round.
+
+“That's very annoying,” she says. ᴹᵏ
+
+“I know.” ᴹ
+
+“I wanted to be angry with you for at least ten more minutes.” ᴹᵏ
+
+“You can still be angry with me.” ᴹ
+
+“I can't. You've already said sorry.” She looks at him in the dark. “It's not fair. I can't even have an argument with you properly.” ᴹᵏ
+
+“We had one about fish.” ᴹ
+
+“That was different. That was about something else.” ᴹᵏ
+
+She lies there, looking at him. He can feel her try to stay angry. He can feel it not work.
+
+“Don't do it again,” she says. ᴹᵏ
+
+“I won't.” ᴹ
+
+He will. They both know he will. But she lets him put his arm round her anyway.
+
+* * *
+
+*Friday, April 11. Home. Evening.*
+
+There's a small box on his side of the bed when he gets in.
+
+It's wrapped in brown paper with a string round it. There's no note. He looks at it, and then at Makima, who is in the kitchen with her back to him, doing something to a pan that doesn't need doing.
+
+He opens it.
+
+It's a watch. Plain, steel, with a white face and black hands and a leather strap. Nothing special. The kind of watch anybody might wear.
+
+“You never know what time it is,” Makima says, without turning round. ᴹᵏ
+
+“I always know what time it is.” ᴹ
+
+“You never *say*. You look at the light and you know and you don't say. It's very irritating.” ᴹᵏ
+
+He puts the watch on. It fits.
+
+“Thank you,” he says. ᴹ
+
+“It's not a present,” says Makima, to the pan. “It's so you'll be on time.” ᴹᵏ
+
+He goes and stands behind her. He puts his chin on her shoulder and looks at what she's doing to the pan, which is nothing.
+
+**It's a present,** he says. ᴹ
+
+**It's not.** ᴹᵏ
+
+**You're spoiling me.** ᴹ
+
+She goes very still.
+
+He can feel it. Nobody's ever said that to her. Nobody's ever been near enough. She's ordered people about for a long time and she's never once in all that time given anybody anything just because she wanted them to have it, and she's only just found out, standing at the stove with her face going warm, that she's been doing it for a month.
+
+**Be quiet,** she says. ᴹᵏ
+
+He's quiet. He keeps his chin on her shoulder. The watch ticks against his wrist.
+
+* * *
+
+*Saturday, April 12. Home. Rain.*
+
+It rains all day again. They don't go out.
+
+They lie on the floor with the dogs and argue about which of the drivers in the Formula One magazine Mau bought is the most handsome. Makima says Hill. Mau says Villeneuve. Tiramisu, consulted, licks the picture of Schumacher, and they agree that this settles nothing.
+
+At four in the afternoon she falls asleep with her head on his stomach. He doesn't move for two hours.
+
+At six she wakes up and says, without opening her eyes, “Dinner.” ᴹᵏ
+
+He makes dinner.
 
 * * *
 

@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 4 — Full Team
+## Chapter 6 — Full Team
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 4
+**Reading order:** 6
 **Source episode:** S13E211
 **Continuity state:** Saturday, April 5, day forty-one. The raid on the building where Sawatari and the Katana Man are holed up (manga ch. 34–35, adapted). Every Special Division agent is sent; Division 7 and the police hold the exits. The building is full of zombies. Aki goes in with Angel. Because Mau killed Snake, Sawatari has no way out and no Ghost to spit up; her plan was built on both. She has men with guns and the zombies, and nothing else. Aki uses the Future Devil's half-second to get through. Kobeni, who was told to wait outside, goes in after Arai's radio goes quiet, finds Sawatari alone on the stairs, and takes her at knifepoint. The anchor in Kobeni's shadow never calls; she doesn't scream; she doesn't need to. Mau and Makima are outside, at the cars. Denji has gone up after the Katana Man.
 

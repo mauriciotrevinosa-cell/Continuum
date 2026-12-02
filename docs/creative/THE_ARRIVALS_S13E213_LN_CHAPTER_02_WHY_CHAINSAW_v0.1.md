@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 7 — Why Chainsaw
+## Chapter 9 — Why Chainsaw
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 7
+**Reading order:** 9
 **Source episode:** S13E213
 **Continuity state:** Saturday night, April 5, day forty-one. Aki throws a party at his flat for surviving the raid; Denji falls asleep in the middle of it and dreams the dream he always forgets, a door and Pochita's voice saying his name (manga ch. 38). At home, Makima finally tells Mau why Chainsaw matters to her. He remembers that she once told him about a monster; he hadn't put the pieces together. She explains the difference: not the boy, the Devil inside him, the one that erases whatever it eats from the world, and the one Devil she has ever admired. Mau tells her what he thinks. She asks if he minds. He doesn't. They go to bed; the rest is theirs.
 

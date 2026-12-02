@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 2 — Under the Blossoms
+## Chapter 3 — Under the Blossoms
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 2
+**Reading order:** 3
 **Source episode:** S13E209
 **Continuity state:** Wednesday, April 2, day thirty-eight. Special Division 4 is rebuilt under Kishibe with fiends and Devils (manga ch. 34). Makima pairs Aki with the Angel Devil, whose touch shortens a person's life. Angel, lazy and wary, finds out that he can't touch the attaché either; nothing reaches him. "Finally, somebody I can't hurt." Aki takes Himeno's cigarettes out of his drawer for the first time and finds one with *Easy revenge!* written on it in her hand. He doesn't light it. Evening: the blossoms are full; Mau and Makima go to see them in the dark with all eight dogs.
 

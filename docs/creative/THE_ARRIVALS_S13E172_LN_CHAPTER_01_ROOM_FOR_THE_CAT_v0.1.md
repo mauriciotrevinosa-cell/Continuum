@@ -133,6 +133,18 @@ Mau looks at the cup Power left. He empties it at the sink and turns it over on 
 
 Makima takes the folder to the door. Mau catches up with her far enough down the hall that she can't take his hand. He walks at her pace until the stairs.
 
+They haven't stopped talking since breakfast. Not out loud. Out loud he has asked her twice where the stapler goes and she has asked him once to hold a door. Underneath, the whole morning has been one long conversation: what the man from the transport office was doing with his eyebrows, whether Power will remember to feed the cat, what they're having for dinner, whether he can get Tiramisu to stop sleeping on her side of the bed, and then a long silence that wasn't empty, in which she read a report and he watched her read it and both of them were perfectly content.
+
+**He was doing it again,** Mau says now, about the eyebrows. ᴹ
+
+**I saw.** ᴹᵏ
+
+**You didn't look up.** ᴹ
+
+**I didn't have to. You were looking.** ᴹᵏ
+
+A clerk coming the other way with an armful of files sees the attaché's mouth twitch at nothing and Makima's stay perfectly level. He looks back over his shoulder once they've passed, as if one of them might have said something he missed.
+
 * * *
 
 *That evening. Aki's apartment.*

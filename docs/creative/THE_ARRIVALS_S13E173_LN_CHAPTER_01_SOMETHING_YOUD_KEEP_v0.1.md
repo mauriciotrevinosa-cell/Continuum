@@ -73,6 +73,20 @@ Mau turns his head. She has left her coat over the back of one of the chairs aga
 
 Mau lets his head come down against hers. He spends a little while there. She likes the exact place where his chin sits. Only one dog puts in the effort to get around their feet.
 
+The wish to stay like this comes from somewhere between them. She feels it arrive and so does he. Neither of them moves to claim it.
+
+**That was yours,** he says. ᴹ
+
+**I thought it was yours.** ᴹᵏ
+
+**I'll take it, then.** ᴹ
+
+**You can't just take it.** ᴹᵏ
+
+**You gave me the hook.** ᴹ
+
+She laughs, and he feels it go through his chin.
+
 “How long do you think he'll wait?” Mau asks. ᴹ
 
 “About as long as you've asked for.” ᴹᵏ

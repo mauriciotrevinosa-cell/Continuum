@@ -141,6 +141,18 @@ He lifts the lid off his bowl. “You got the piece with the skin.” ᴹ
 
 “I wanted that piece.” ᴹ
 
+“I know that too.” ᴹᵏ
+
+She doesn't tell him she can't say why she picked it. She was standing at the counter with the money in her hand, and somewhere across the city somebody wanted the skin, and she pointed. Whether it was her wanting it or him has stopped having an answer. It stopped years ago, sometime after he quit telling her no.
+
+“You used to leave me the skin,” Mau says. ᴹ
+
+“That was when you were still refusing me. I was bribing you.” ᴹᵏ
+
+“It worked.” ᴹ
+
+“It took a very long time to work.” ᴹᵏ
+
 She holds it between her chopsticks above the container. He looks at the fish, then at her face, and brings his bowl over. She gives him half. He divides the squash with greater care than the situation calls for and sets the larger piece on her rice.
 
 “Did you pay for that much squash?” he asks. ᴹ

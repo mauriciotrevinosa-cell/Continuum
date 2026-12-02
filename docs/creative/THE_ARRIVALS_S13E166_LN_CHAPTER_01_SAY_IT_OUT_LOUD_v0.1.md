@@ -183,4 +183,16 @@ Mau opens the cupboard for two cups. A dog has lodged itself on either side of h
 
 “Tell me when you're coming home,” he says. ᴹ
 
-She stays where she is until the kettle starts to boil.
+Something settles in her, warm and heavy, the way the dogs settle on a cushion when the room has gone quiet. She goes looking for where it started and finds it running both ways along the link at once.
+
+**Is that you or me?** she asks. ᴹᵏ
+
+**Does it matter?** ᴹ
+
+**It used to matter to me a great deal.** She leans her weight back against him. **I used to want to know who started everything.** ᴹᵏ
+
+**And now?** ᴹ
+
+**Now I'd like to know who's going to get the cups down.** ᴹᵏ
+
+He laughs into her hair and gets the cups down. She stays where she is until the kettle starts to boil.

@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 35
 **Source episode:** S13E195
-**Continuity state:** Friday, March 14, day nineteen, Tokyo. Himeno pays the full cost of her contract with Ghost. Snake takes Ghost. Kobeni retrieves Denji while Arai is wounded shielding her. Mau reaches Aki through the hidden anchor, helps keep Arai alive while Makima calls for help. The woman with Snake and the blade hybrid get away.
+**Continuity state:** Friday, March 14, day nineteen, Tokyo. Himeno pays the full cost of her contract with Ghost. Snake takes Ghost. Kobeni retrieves Denji while Arai is wounded shielding her. Mau reaches Aki through the hidden anchor, heals Arai with RCT after asking Kobeni to close her eyes, while Makima calls for help. The woman with Snake and the blade hybrid get away.
 
 *When: Friday morning, March 14, 1997. Tokyo.*
 
@@ -71,7 +71,25 @@ Kobeni has got Denji up against the wall next to him. She puts a hand out like s
 
 “Yes. Stay where he can hear you.” ᴹ
 
-Mau holds Arai still while she says his name and waits for him to hear it. He can see enough through the cloth to know where the bleeding is coming from. He puts a clean folded towel from the Shop into her hand and shows her where to hold it. Then he puts his own hand over hers. She doesn't have to guess how much weight to keep there.
+Mau holds Arai still while she says his name and waits for him to hear it. He can see enough through the cloth to know where the bleeding is coming from. It's coming from too many places, and too fast.
+
+“I can close this,” Mau says. “Not with you watching.” ᴹ
+
+Kobeni looks at him. Her hands are red to the wrist.
+
+“If you want me to save him, close your eyes,” he says. “Or go and stand with Denji and don't turn round. Pick one.” ᴹ
+
+She doesn't ask why. She closes her eyes. She keeps one hand on Arai's arm and goes on saying his name, softer now, so he'll know she hasn't gone anywhere.
+
+Mau puts his palm over the worst of it and lets the energy turn outward.
+
+He's done it before, for somebody else's blood, a long time ago in a place he can't picture. The wound under his hand remembers how to be skin. It goes slowly, from the inside out, the torn edges finding each other and holding. Arai's next breath comes when it should. The one after that comes deeper. Under Kobeni's fingers his arm stops shaking.
+
+“You can look,” says Mau. ᴹ
+
+Kobeni opens her eyes. There's a tear in Arai's shirt with a great deal of blood around it and nothing underneath but a pink seam, like something weeks old. Arai is looking at her. He's breathing like a man who's only very tired.
+
+She looks at the seam. She looks at Mau. She doesn't say anything. She puts the clean folded towel he hands her over the seam anyway, as if somebody will need to see a towel there, and keeps her hand on it.
 
 **I'm in Tokyo. I've got Aki, Denji and two more in the street,** he tells Makima. ᴹ
 

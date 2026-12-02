@@ -51,6 +51,38 @@ Himeno puts her chopsticks down. Denji waits for her to ask how he got into that
 
 “I want to talk to her sometime without getting handed a form at the end of it.” He thinks about that. “I'd probably take the form if she gave me one.” ᴰᵉ
 
+He stirs his noodles. He's thinking about something else now, and Himeno waits for it.
+
+“That blindfold guy gets to be with her all day,” he says. “All day. He walks in her office like it's his. He doesn't even knock.” ᴰᵉ
+
+“He's her attaché.” ᴴⁱ
+
+“What's that even mean?” ᴰᵉ
+
+“It means he works for her and nobody else.” Himeno pulls a noodle out of her bowl and looks at it. “And that if you ask what he can do, you get told he's got contracts with several Devils and he uses them through that sword. That's the whole answer. I've asked.” ᴴⁱ
+
+“Which Devils?” ᴰᵉ
+
+“Several.” ᴴⁱ
+
+“That's not an answer.” ᴰᵉ
+
+“No.” She eats the noodle. “Up at the hotel I watched him stop a table in the air with his hands on his knees. Then something went off behind a door he was holding shut. I didn't see a Devil. I didn't see anything. Kobeni says she saw his eyes when he took the rag off.” ᴴⁱ
+
+Denji stops stirring. “What about them?” ᴰᵉ
+
+“She says they lit up.” Himeno shrugs. “I asked Aki if he's a fiend. With eyes like that you'd wonder.” ᴴⁱ
+
+“Is he?” ᴰᵉ
+
+“Aki said no. He said a fiend's got one thing about it that's wrong, and you can see what it is. Horns. Teeth.” She points her chopsticks at the window, in the direction of headquarters. “That one hasn't got one thing. He's got too many.” ᴴⁱ
+
+Denji thinks about the line of light between his knuckle and Mau's coat that never got any smaller. He thinks about Makima's office door, which Mau never knocks on.
+
+“I don't like him,” he says. ᴰᵉ
+
+“You don't have to like him.” Himeno grins. “You've just got to stop staring at him in meetings. He can tell. Blindfold and all.” ᴴⁱ
+
 Himeno grins. She can see why he tried to keep his voice down for the first part. “I can find out when she's got a minute, if you like.” ᴴⁱ
 
 Denji sits farther in under the table. “What do you want me to do?” ᴰᵉ

@@ -200,6 +200,33 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 - **El arco de los asesinos internacionales arranca en agosto**, no en julio, y se planea bien aparte.
 - **Los perros.** Solo se usan los nombres ya establecidos (Tiramisu y los que tengan nombre en el manga **[cotejar en el vault]**). No se inventan nombres nuevos.
 
+### Más de Mauri sobre el tramo (2026-12-02, segunda parte)
+- **Cuando regresa Himeno.** La división mejora. Aki y Kobeni se sienten mejor con Mau: habían tomado distancia por miedo y le echaban la culpa ("se tardó", "prometió que nadie moría"), y se sienten mal por ello. Himeno le está muy agradecida a Mau. Por fin Aki y ella tienen su cita. Angel se vuelve parte de ellos tres y les toma cariño a los dos, como en el manga con Aki.
+- **Las primeras semanas después del tren.** Mau no se aleja de Makima. A ella no le molesta, pero le duele, porque sabe que lo hace en parte por miedo; eso hace más sensato lo de Himeno. Más adelante Makima le dice que todavía anda muy pegado a ella. Él no contesta.
+- **La intimidad es por cercanía, no por querer una familia.** En la conversación de la primera vez, Makima le dice que no sabe si es capaz de tener hijos. Mau le contesta que la única persona que quiere es ella; no necesita un hijo. Es un paralelo con la otra vida, para el lector.
+- **Casi todos los días terminan juntos en la cama**: cuando están felices, cuando se molestan, uno toma la iniciativa, el otro lo hace en la mañana. Siempre implícito.
+- **Coqueteo en las juntas.** Se coquetean por el vínculo. Alguien propone algo y Makima dice en la junta que no le gusta. Mau, por el vínculo: "En la mañana me estabas rogando que te lo hiciera". Makima tiene que aguantarse la risa, le dice que es un pendejo, y la gente nota que algo pasó.
+
+### Arcos y episodios propuestos por Claude para el tramo marzo–julio (por aprobar)
+- **Hanami (principios de abril).** Primera cita bajo los cerezos, con todos los perros.
+- **El golpe (estilo Ocean's Eleven).** Recuperar un fragmento de Gun de la bóveda de un coleccionista privado, con equipo armado por Makima: Mau, Kobeni, Arai y, si ya volvió, Himeno. Nadie sale herido, y todo sale demasiado limpio para ser normal.
+- **Golden Week (29 abr–5 may).** Vacaciones cortas; quizá el primer viaje fuera de Tokio.
+- **Matrimonio falso (estilo Spy x Family).** Para una misión, Mau y Makima tienen que hacerse pasar por recién casados en un barrio. Es una relación real fingiendo ser falsa, y siembra la boda.
+- **El chico del Devil (adaptación del arco de Junpei en JJK).** Un adolescente solo hace un contrato con un Devil que lo usa. Denji se identifica con él, y pone a prueba la nueva idea de Mau de que el control es un mal necesario.
+- **La escuela (inspirada en el arranque de JJK).** El fragmento de Gun en una escuela. Opción para que salga Reze.
+- **El Devil del rumor.** Nace del miedo al hombre de la venda.
+- **La subasta y la gala Bond.** Pueden ser el mismo arco.
+- **El ejercicio Tokio–Kioto (Goodwill Event de JJK).**
+- **Tanabata (7 jul).**
+- **Fuegos artificiales del río Sumida (26 jul).** Cierre del respiro antes de los asesinos, en agosto.
+- **Una noche kaiju (inspirada en Kaiju No. 8).** Un Devil enorme en la bahía de Tokio. Denji hace algo muy público con la motosierra, y de ahí la noticia de Chainsaw Man sin Mau, en julio.
+
+### Estructura
+- Cada capítulo del manga da al menos un capítulo nuestro.
+- Además van los capítulos de lo que agregamos y los capítulos extra que no existen en el manga, porque el foco es Mau y Makima en vez de Denji. Se sigue a otros solo cuando hace falta.
+- Con Mau y Makima no hay saltos: cada día o cada par de días tiene capítulo o viñeta fechada, con las líneas de ubicación en cada salto de escena.
+- Estimado del 14 de marzo al 31 de julio: unos 3 volúmenes, de 90 a 110 capítulos. La historia dicta.
+
 ### 8. Reze, después
 - Reze va después del arco de los asesinos y después de que Denji explote por completo con Mau. Ahí la gente se entera de que Mau y Makima son algo.
 - Denji odia a Mau porque, en su cabeza, le quitó a su mujer.

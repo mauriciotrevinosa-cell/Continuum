@@ -37,6 +37,8 @@ Mau gives her back the box. She puts it down beside the radio cassette that stil
 
 * * *
 
+*The cinema.*
+
 The woman at the cinema takes Mau's tickets and tells him she has a spare copy of the poster from last week. It's under the counter. She won't give it to him until he's out of the film because she knows what people do to a poster when they've got nowhere to put their coat.
 
 “See if you've got one of today's too,” Makima says. “I'll carry that one.” ᴹᵏ
@@ -49,15 +51,17 @@ He has picked seats closer to the screen. She sits in the one he gives her and t
 
 At first, she spends as much time looking at Mau as the film. He leans out of the seat at the first bad thing that happens on the bus. When the sound comes in too quickly from the side, he presses his thumb against hers, once, keeping his arm still. She moves enough to put her shoulder directly against him.
 
-*Is the picture all right?* she asks. ᴹᵏ
+**Is the picture all right?** she asks. ᴹᵏ
 
-*The picture's fine. I'm trying to see how she's looking in all three mirrors.* ᴹ
+**The picture's fine. I'm trying to see how she's looking in all three mirrors.** ᴹ
 
 Makima turns back to the screen. Annie is driving now. She's worked out who is getting up behind her without taking her eyes off the road for longer than a breath. Makima sees her check again. On the other side of her, Mau has a piece of popcorn in his hand that he forgets to eat.
 
 A few scenes later, Makima takes it from him. She gets it in her mouth without missing what happens in the next mirror.
 
 * * *
+
+*After the film.*
 
 The posters come out of the lobby in one brown roll. Mau carries it under one arm. Makima takes it from him before they get to the steps because he'd been about to lower it to the railing while he did his buttons.
 

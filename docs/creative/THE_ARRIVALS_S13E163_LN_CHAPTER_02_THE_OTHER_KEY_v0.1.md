@@ -13,11 +13,11 @@ By the time Mau finds the green tile, the cat has overtaken him.
 
 It goes through a gap in the low wall and comes out on the back of a parked car. It has very white feet. He had assumed it would be going somewhere more important, given how long it had stood in the middle of the road thinking about whether to cross. It sits down on the car and looks at him.
 
-*Is that the same one?* Ciel asks. ᶜ
+**Is that the same one?** Ciel asks. ᶜ
 
-*You can look if you want.* ᴹ
+**You can look if you want.** ᴹ
 
-*I was looking at the bell.* ᶜ
+**I was looking at the bell.** ᶜ
 
 The green tile is the only one with a crack running all the way across. He's about to touch the button next to it when the door opens from the other side. A woman backs out pulling a shopping trolley on two wheels. The bottom of it catches on the little square of metal under the door.
 
@@ -37,23 +37,23 @@ On the next landing, he can hear claws on the floor. One set makes a round of th
 
 There's a single bark, very close to the floor.
 
-*I found your door,* he tells Makima. *It spoke.* ᴹ
+**I found your door,** he tells Makima. **It spoke.** ᴹ
 
-*Which one answered?* ᴹᵏ
+**Which one answered?** ᴹᵏ
 
-*The one with its nose underneath.* ᴹ
+**The one with its nose underneath.** ᴹ
 
-*That could be anybody. Do you have somewhere to sit?* ᴹᵏ
+**That could be anybody. Do you have somewhere to sit?** ᴹᵏ
 
 He looks down the landing. There's a step the right height at the top of the stairs, a little to the side so a person with a bag could walk around him.
 
-*Yes. Is he all right?* ᴹ
+**Yes. Is he all right?** ᴹ
 
 It takes a second for her to answer. He can feel attention moving between him and someone close enough for her to touch.
 
-*He's eating. I have to stay until they've given me a room number for him.* ᴹᵏ
+**He's eating. I have to stay until they've given me a room number for him.** ᴹᵏ
 
-*I'll be here.* ᴹ
+**I'll be here.** ᴹ
 
 He goes over to the top step. On his way past the door he hears the claws again, slower now. Something turns on the other side of it and settles.
 
@@ -61,19 +61,21 @@ Noise finds him a towel. He dries his face first. His trousers have a white line
 
 From the top of the stairs the street is a slice no wider than his leg. He watches the light change in it. Someone goes by carrying a vase in both arms. A little later someone comes the other way with flowers wrapped in paper, close enough in time that he considers telling her where the vase went.
 
-*Do you remember whether anybody knew we were leaving?* he asks. ᴹ
+**Do you remember whether anybody knew we were leaving?** he asks. ᴹ
 
-Ciel takes her time. *I remember the room. There was a place where the light hit the sill. I can't tell you what we would have walked past on the way out.* ᶜ
+Ciel takes her time. **I remember the room. There was a place where the light hit the sill. I can't tell you what we would have walked past on the way out.** ᶜ
 
 He knows the place she means. Makima stood there when she had hold of both cups. He tries to put a hand on the door in that room in his head and finds the side of her sleeve instead.
 
-*That'll be there later if I want to look again, won't it?* he asks Noise. ᴹ
+**That'll be there later if I want to look again, won't it?** he asks Noise. ᴹ
 
-*I'll keep it.* ᴺ
+**I'll keep it.** ᴺ
 
 Mau folds the towel dry side up and puts it on his knee. After a while the dog at the door falls asleep loudly enough to hear through the wood.
 
 * * *
+
+*Evening. Makima comes home.*
 
 Makima knows he's on the landing before she turns in at the wall. She can feel the effort he makes to stand on a foot that has gone to sleep. By the time she gets upstairs he has both boots under him. His hand is on the banister and he has the good sense to keep it there.
 
@@ -126,6 +128,8 @@ Mau looks up. The dog shifts its weight just far enough to free his foot.
 “I'd like to,” he says. ᴹ
 
 * * *
+
+*The same evening. Dinner.*
 
 After they've taken the dogs around the yard, they eat at the low table. Makima leaves her work folder on the floor against the wall, and Tiramisu spends most of the first helping trying to fit between Mau and his knees.
 
@@ -185,6 +189,8 @@ Mau chews the last bit of fish with the skin on it. He has a serious face by the
 
 * * *
 
+*Later that night. The kitchen.*
+
 By the time the bowls are clean, the light from the building across the road is all that's coming in the kitchen window.
 
 He washes, she dries. He doesn't know how she wants the bowls put away, and she keeps having to tell him where everything goes. The third time she opens a cupboard that he could have opened himself, she unfolds the dish towel and puts it over her shoulder so both her hands are free.
@@ -240,6 +246,8 @@ He closes his fist. The key goes into the Inventory again.
 “No.” ᴹ
 
 * * *
+
+*The bedroom.*
 
 In the bedroom he sits on the edge of the bed to take off the socks he's been trying to dry all day. One is still damp at the heel. He drops it onto the other one and looks up to find Makima watching him from the door.
 
@@ -423,6 +431,8 @@ She feels his laugh in her ribs before she hears it. He moves his hand a little 
 
 * * *
 
+*The next morning. Day two.*
+
 Tiramisu waits until Mau puts his first foot on the floor. Then he makes the sound of a much larger dog being asked to wait an hour for breakfast.
 
 Mau feels Makima laugh into his back. In the night they turned around. She's got her forehead against the ridge between his shoulders and one arm hooked under his. She brings him back for a second before she lets the arm unhook.
@@ -453,10 +463,10 @@ A little later, she stands at the door in her work coat and checks whether her h
 
 He reaches back for the key. She can see the little square where it was hanging, less worn than the other hooks.
 
-*What do you want for dinner?* he asks her. ᴹ
+**What do you want for dinner?** he asks her. ᴹ
 
 She steps out. Anyone coming down the stairs would see her standing still in her coat with the folder against her hip.
 
-*What are you making?* she asks. ᴹᵏ
+**What are you making?** she asks. ᴹᵏ
 
 The door closes. She hears him turn the key from inside.

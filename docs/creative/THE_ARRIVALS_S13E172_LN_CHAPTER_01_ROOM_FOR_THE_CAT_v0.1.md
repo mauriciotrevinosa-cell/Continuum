@@ -67,6 +67,8 @@ Denji tips his head down to hide how much of the next bite he takes. Aki leaves 
 
 * * *
 
+*Headquarters. Makima's office.*
+
 Makima sets a clean cup down on the empty side of her desk. Power puts both hands around it without taking a drink. She keeps asking what the man at the veterinary hospital said in between telling Makima what she did on the bus. Makima lets her finish one version before she tells her the cat has kept water down.
 
 “Did you see what you were getting Denji into when you left the station?” she asks. ᴹᵏ
@@ -119,19 +121,21 @@ Aki keeps his hand at his side, where the end of the new bandage is showing. “
 
 He takes the sheet for the cage and goes.
 
-Mau waits until Makima fits the papers into the folder. *Would you have made her leave the cat?* ᴹ
+Mau waits until Makima fits the papers into the folder. **Would you have made her leave the cat?** ᴹ
 
-*I'd have had to find somewhere to put her first. Then she'd have found a way out to get him. I'd be right back where I was yesterday when she left Nerima.* ᴹᵏ
+**I'd have had to find somewhere to put her first. Then she'd have found a way out to get him. I'd be right back where I was yesterday when she left Nerima.** ᴹᵏ
 
 Mau looks at the cup Power left. He empties it at the sink and turns it over on the cloth there.
 
-*You wrote the address big enough for her to read from across the desk,* Makima says. ᴹᵏ
+**You wrote the address big enough for her to read from across the desk,** Makima says. ᴹᵏ
 
-*She kept asking him to read it again on the phone. I thought she'd want to see it for herself.* ᴹ
+**She kept asking him to read it again on the phone. I thought she'd want to see it for herself.** ᴹ
 
 Makima takes the folder to the door. Mau catches up with her far enough down the hall that she can't take his hand. He walks at her pace until the stairs.
 
 * * *
+
+*That evening. Aki's apartment.*
 
 Meowy stays in the cage with the door open while Aki and Denji move a low table away from the wall. Power oversees this from the hall with a towel over one arm. She asks what is behind the wall because there is a noise there. Aki tells her it's the pipes and shows her where she can put the cat so he'll be warm.
 

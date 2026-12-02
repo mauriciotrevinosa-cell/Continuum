@@ -61,6 +61,8 @@ He lowers the cloth in time to catch her expression. She looks right back. He sp
 
 * * *
 
+*Thursday morning. The hotel service drive.*
+
 On Thursday morning, Aki stands in the service drive of the hotel with a fragment suspended on a line. The end of it has moved barely an inch toward the building. Denji gives it a long time to do more than that.
 
 “Is it like that in every direction?” he asks. ᴰᵉ
@@ -119,11 +121,25 @@ She laughs. It comes out louder than the lobby wants. Kobeni looks at Mau for th
 
 Mau nods. Makima puts the envelope where Aki can pick it up. Mau faces her for just a moment. One fold of the cloth is exactly where she left it this morning when they stood at the mirror in the hall. She can feel that he wants her to fix the other side. He waits until she puts the wish into a thought of her own.
 
-*I'll do it when you come down,* she tells him. ᴹᵏ
+**I'll do it when you come down,** she tells him. ᴹᵏ
 
 He smiles at the place where her voice would come from if she had said it out loud. Then he follows Aki through the lobby.
 
+Himeno falls in beside him at the stairs. She's looking back over her shoulder at Makima, who is reading a key tag and has not looked up.
+
+“What'd she say?” Himeno asks. ᴴⁱ
+
+“Nothing,” says Mau. ᴹ
+
+“You smiled like she said something.” ᴴⁱ
+
+“She has that effect.” ᴹ
+
+Himeno looks at him for the length of a step, then grins around her unlit cigarette. “Huh,” she says, and doesn't say anything else, and goes up the stairs ahead of him. ᴴⁱ
+
 * * *
+
+*The service stairs. Mau at the back.*
 
 The service stairs smell as though the doors have been shut for most of the winter. Mau can hear Aki stop at each landing to take the fragment out. At the fifth the pull has changed. By the seventh he opens the case only far enough to see it move. He puts a hand against the rail for the rest of them to stop.
 

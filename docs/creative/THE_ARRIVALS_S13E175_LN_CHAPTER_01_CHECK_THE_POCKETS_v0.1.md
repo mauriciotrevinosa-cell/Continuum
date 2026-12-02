@@ -49,6 +49,22 @@ He sits and checks how much space there is to say what he remembers. One of the 
 
 * * *
 
+*Tuesday morning. Home.*
+
+On Tuesday morning the sky over the building is low and the color of dishwater. Mau stands on the balcony with a basket of wet shirts and looks up at it for a while. Then he puts his hand flat against the air, the way he'd smooth a sheet, and pushes.
+
+The cloud over their roof thins and slides aside. A square of clear blue opens up over the building, and only over the building. Sun comes down onto the balcony rail.
+
+On the next balcony along, an old man in a cardigan has come out to look at his pots. He looks up at the blue square. He looks at the grey everywhere else. He looks at Mau, who is pegging a shirt to the line.
+
+“Lucky,” the old man says.
+
+“Very,” says Mau. ᴹ
+
+By the time Makima comes out with her coffee the square has closed again. He tells her about it anyway.
+
+“Not every Tuesday,” she says, “or the whole street will move onto our balcony.” ᴹᵏ
+
 On Tuesday morning Mau finds one damp shirt, two dry ones and neither of the tickets from Sunday. The tickets turn up in the pocket of the coat Makima is about to put on. She holds them up for him. The print is still clear.
 
 “I thought you had those,” he says. ᴹ

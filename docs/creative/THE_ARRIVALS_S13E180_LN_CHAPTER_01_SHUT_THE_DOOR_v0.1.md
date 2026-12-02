@@ -93,11 +93,21 @@ Mau can still hear the floor straining beneath their weight. The carpet on the f
 
 She gets there on her hands and one knee. He waits until she can lift the other foot out of the doorway. It gives him enough room to stand in it.
 
-“Cover your eyes. Keep them covered until I open the door.” ᴹ
+He pulls the cloth down off his eyes.
+
+The room comes in all at once. Every thread of the carpet standing up on the slope. Every bead of sweat on Arai's neck. The skin crowding the doorway, each fold of it, each mouth, all of it at the same time. He lets it come.
+
+Kobeni is looking up at him from the mattress. Her mouth opens.
+
+He knows what she's seeing. He's seen it in the glass of Makima's front door at night. In this world his eyes are blue, and when he opens them all the way they don't stay still. They brighten. The rings in them turn and settle, turn and settle, as if they're reading something written very small.
+
+“Your eyes,” Kobeni says. ᴷᵒ
+
+“Cover yours,” he says. “Keep them covered until I open the door.” ᴹ
 
 He pulls the door into the jamb from the hall side. It hangs an inch off the latch. The pressure behind him is enough to make the floor creak as he sets his heel down. He keeps Red gathered in his other hand until the last strip of light from the room disappears.
 
-*Leave a little room on the left,* Ciel says. *That's still the guest room on the other side.* ᶜ
+**Leave a little room on the left,** Ciel says. **That's still the guest room on the other side.** ᶜ
 
 Mau feels the pressure come to the heel of his hand. He aims into the weight that's pinning the door and opens his fingers.
 

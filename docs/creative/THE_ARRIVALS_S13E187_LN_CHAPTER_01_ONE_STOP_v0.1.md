@@ -47,6 +47,8 @@ Himeno looks at her, with one thumb still caught in the fold of the bag. She ask
 
 * * *
 
+*Evening. Home.*
+
 When Mau comes in, the tape has already rewound. Makima is sitting on the floor by the television with her skirt folded up under her knees. He puts dinner on the low table. The fried tofu pockets are still warm enough to make each other wet where they touch. He's laid them in rows so she can choose the one with the sesame seeds on it before the one without.
 
 “Did you see who won?” he asks. ᴹ

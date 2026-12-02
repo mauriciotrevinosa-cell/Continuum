@@ -69,6 +69,8 @@ He takes another mouthful and tries to make it look as though he expected her to
 
 * * *
 
+*Headquarters. Makima.*
+
 Makima has nearly finished her side of the hotel file when Denji comes up with his signed page. He is wearing the shirt Himeno gave him. He puts the bag with the old one in it on the empty corner of the desk so he can flatten the page with both hands.
 
 “Did you need a place to leave that?” Makima asks. ᴹᵏ
@@ -86,6 +88,8 @@ Denji fits two fingers around the stick without lifting it. “Were you watching
 He nods. That is better than what he'd thought. He thinks of one of the questions he tried on Himeno, puts the candy in his pocket and leaves before he can forget how it ought to start.
 
 * * *
+
+*That evening. Home.*
 
 When Makima gets home, the soup bowl is on the drainer. Mau is on the sofa with the blanket around his knees and the cassette player on the floor. He presses play as soon as she hangs up her coat.
 

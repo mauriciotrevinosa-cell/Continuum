@@ -13,7 +13,7 @@ The first thing Mau sees through the bedroom window is a thread caught in the gu
 
 Tiramisu puts his chin on the mattress. Mau reaches to scratch him and stops an inch short of his ear. For a second he can see the ear twitch twice. The dog only moves it once.
 
-*That second one came in late,* Ciel says. *Mini Ciel's taking in more than she can sort. I can tell you which one's current if you give me a moment.* ᶜ
+**That second one came in late,** Ciel says. **Mini Ciel's taking in more than she can sort. I can tell you which one's current if you give me a moment.** ᶜ
 
 Mau puts one palm over his eyes. The mattress slips a little under his knee as he leans to reach the nightstand. That's easier. He tries it with the sleeve of his shirt and has to fold it twice before he can let his fingers relax.
 
@@ -51,15 +51,17 @@ He looks up. The metal tray in the window catches a bit of sun and he loses the 
 
 Mau looks down at him. Makima has been going out with these dogs for long enough for somebody to know the difference between how she walks and how he does. Yesterday he'd had to ask her where the apartment was. Both things make sense to him for about as long as it takes Tiramisu to put his foot down.
 
-*Did you try taking the hill road?* Makima asks. ᴹᵏ
+**Did you try taking the hill road?** Makima asks. ᴹᵏ
 
-*We've stopped at a bakery.* ᴹ
+**We've stopped at a bakery.** ᴹ
 
-*How many of you wanted to?* ᴹᵏ
+**How many of you wanted to?** ᴹᵏ
 
 Mau counts the ones still looking at the door. He includes himself. It makes her laugh. The woman with the apron is already holding the door open with one foot. He asks whether she has anything he can take home for dinner. She puts a loaf and two pastries in the bag and shows him which of the notes to give her. He gets a handful back, mostly coins. Tiramisu tracks the bag with his head all the way from the counter to the hook.
 
 * * *
+
+*The same morning. Makima, at headquarters.*
 
 Makima gets to headquarters with Denji dressed in a borrowed shirt that fits in the shoulders and nowhere else.
 
@@ -91,27 +93,29 @@ After Aki takes him out, she opens the folder he brought. He has found a clean h
 
 Then she puts it down and reaches for Mau.
 
-*Did you get what you wanted?* she asks. ᴹᵏ
+**Did you get what you wanted?** she asks. ᴹᵏ
 
-*One of us got flour on his nose. I got two things I can't pronounce.* ᴹ
+**One of us got flour on his nose. I got two things I can't pronounce.** ᴹ
 
-*That'll be dinner, then.* ᴹᵏ
+**That'll be dinner, then.** ᴹᵏ
 
-*Part of dinner. I'm getting better at the stove.* ᴹ
+**Part of dinner. I'm getting better at the stove.** ᴹ
 
 She turns the pencil until the sharp end is pointing away from her. She would like to have more time to hear what he did on the walk. In the other room, a clerk drops a stack of envelopes into the tray for the next meeting.
 
-*I'd like you to come here today,* she says. *After you've taken them home.* ᴹᵏ
+**I'd like you to come here today,** she says. **After you've taken them home.** ᴹᵏ
 
-He answers quickly enough for her to tell he'd been thinking about asking. *If I come, how much am I allowed to look at?* ᴹ
+He answers quickly enough for her to tell he'd been thinking about asking. **If I come, how much am I allowed to look at?** ᴹ
 
-*The outside's got a lot of steps. Start there. I'll come get you.* ᴹᵏ
+**The outside's got a lot of steps. Start there. I'll come get you.** ᴹᵏ
 
-*Do I have to stand on the steps till you come out?* ᴹ
+**Do I have to stand on the steps till you come out?** ᴹ
 
-She hears the little smile on the far side of it. *This time there's somewhere you can sit.* ᴹᵏ
+She hears the little smile on the far side of it. **This time there's somewhere you can sit.** ᴹᵏ
 
 * * *
+
+*Midday. The headquarters steps.*
 
 By the time Makima goes outside, Mau has found the stone ledge that takes most of the morning sun. He's got the black cloth tied over his eyes. From here he can follow the sound of her coming down the steps all the way to him. He's sitting on it with the paper bag from the bakery on his knee. He picks it up when he sees her. She watches him think about reaching for her at the same time. His free hand comes as far as the opening of his coat and stays there.
 
@@ -125,7 +129,7 @@ He does. Their fingers meet under it, briefly. She arranges the folded top so it
 
 “You don't know that. I didn't tell you what I got.” ᴹ
 
-She brings the bag to her side. *I found out you picked one with custard after you'd already bought it. You're going to be furious when I take the bigger piece.* ᴹᵏ
+She brings the bag to her side. **I found out you picked one with custard after you'd already bought it. You're going to be furious when I take the bigger piece.** ᴹᵏ
 
 He has to turn his face toward the street to get the smile down before he follows her up the steps.
 
@@ -137,13 +141,13 @@ Inside, there's a long desk with a telephone at either end. A man looks up when 
 
 Makima looks at Mau. They haven't had this conversation in an office yet. He takes a half step closer to see the card the man's drawn out of the drawer.
 
-*Mau, I'd like you to work with me. Here. As my attaché.* ᴹᵏ
+**Mau, I'd like you to work with me. Here. As my attaché.** ᴹᵏ
 
-He looks down at the pass for the length of a breath. *I'd like that. Would I have to do all the things you do with that folder?* ᴹ
+He looks down at the pass for the length of a breath. **I'd like that. Would I have to do all the things you do with that folder?** ᴹ
 
-*Only the things I ask you to do with it.* ᴹᵏ
+**Only the things I ask you to do with it.** ᴹᵏ
 
-*That sounds like there's still going to be a folder.* ᴹ
+**That sounds like there's still going to be a folder.** ᴹ
 
 The man at the desk is looking from one to the other. Makima keeps her hands on the bag where he can see them.
 
@@ -239,6 +243,8 @@ She pulls her chair over. He leaves her the box she looked at first.
 
 * * *
 
+*Afternoon. Makima's office.*
+
 Aki and Denji come back looking as if they'd both started to say the same thing and discovered it was a lie.
 
 Denji's got blood drying under his nose. Aki is walking with great care. He stops when Makima can see him and tucks his hand into the side of his coat as if the problem were his coat.
@@ -301,6 +307,8 @@ Mau has watched her give that answer without making her hear a thing while she g
 
 * * *
 
+*A little later. Makima's office window.*
+
 They can see Aki and Denji from the window while they cross the yard. Denji is still holding the cloth. Now and then he looks sideways to check he hasn't got ahead of Aki. He keeps having to slow down.
 
 “That's who you wanted him to come back with?” Mau asks. ᴹ
@@ -333,6 +341,6 @@ He looks down at the two pieces. Then he gets hold of her wrist and steals a bit
 
 Mau lets go. Makima wipes her thumb on the paper and asks the man outside what she can do for him.
 
-*You didn't tell me you were getting better at stealing from me too,* she says while he's finding the first page in his folder. ᴹᵏ
+**You didn't tell me you were getting better at stealing from me too,** she says while he's finding the first page in his folder. ᴹᵏ
 
-Mau puts the pass away. *I was going to tell you at dinner.* ᴹ
+Mau puts the pass away. **I was going to tell you at dinner.** ᴹ

@@ -51,6 +51,8 @@ From the other end of the apartment Aki asks if they've seen the spare pencil. P
 
 * * *
 
+*The same evening. Home.*
+
 Mau puts both hooks on the wall and steps back to see which one is crooked. The brown one's tail curls closer to the body of the dog it belongs to. There's enough of a difference that if he hangs them side by side, he's going to think he's got one of them wrong every time he comes through the door.
 
 Makima brings one of the leashes from the kitchen. She puts it on the brown hook. Tiramisu comes from the other room at the sound of the clasp striking the wall.
@@ -88,6 +90,8 @@ Mau still has his cup out to one side. “Did you want to take yours off?” ᴹ
 He sets the cup down. It takes her a little longer to leave than she planned.
 
 * * *
+
+*The next day. Headquarters.*
 
 At the office Denji has done the best part of a page in the time it takes Makima to return a call from the yard. His right hand works well enough now to get ink where he's going to rest the heel of it on the next line. She turns the desk blotter around for him and shows him where the transport office needs a second stamp.
 
@@ -155,19 +159,31 @@ Denji puts the sheet down and picks up the stamp. This time he makes the whole m
 
 * * *
 
+*After work. The stairwell.*
+
 Mau is at the next landing when Makima leaves the office. He has brought his coat and the scrap of paper on which he's written down two showtimes. The door has just shut behind her. He looks up to see if she's ready.
 
-*He's seen the first report?* Mau asks. ᴹ
+**He's seen the first report?** Mau asks. ᴹ
 
-*He needed a little time to read it. He asked if we'd let him choose what he gets when it's over.* ᴹᵏ
+**He needed a little time to read it. He asked if we'd let him choose what he gets when it's over.** ᴹᵏ
 
 Mau holds the paper out to her. He's written down the times for the matinee and the one after it. She takes it and checks how much time they'll have between walking the dogs and the first showing.
 
-*What are you going to do if he asks for something that isn't yours?* he asks. ᴹ
+**What are you going to do if he asks for something that isn't yours?** he asks. ᴹ
 
-She leaves enough space for someone to come down the stairs past them. Mau moves down a step. When the person has gone they can see each other straight across again.
+She leaves enough space for someone to come down the stairs past them. It's Denji, with his signed form in one hand. Mau moves down a step to let him by.
 
-*Tell him. The sooner he asks, the sooner he'll know.* ᴹᵏ
+Denji slows. He looks at the two of them standing on the landing, her with a slip of paper and a pen, him with his hand on the banister. Nobody's talking. Makima is smiling at something, though. Not at Denji. Not at the paper. At Mau, who hasn't said anything at all.
+
+“You two are weird,” Denji says. ᴰᵉ
+
+“Goodnight, Denji,” says Makima. ᴹᵏ
+
+He goes on down. At the turn of the stairs he looks back up once. She's still smiling. Mau still hasn't said anything. Denji takes the rest of the stairs faster than he needs to.
+
+When he's gone they can see each other straight across again.
+
+**Tell him. The sooner he asks, the sooner he'll know.** ᴹᵏ
 
 Mau puts his hand on the banister. “I can buy us the later ones if you need the morning.” ᴹ
 

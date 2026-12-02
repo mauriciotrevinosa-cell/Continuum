@@ -51,6 +51,8 @@ He gives her the look she remembers from when he first saw someone tear a cinema
 
 * * *
 
+*Evening. Home.*
+
 In the evening, Mau has one coat out on the chair and another laid across the foot of the bed. He walks around both of them to get to the place where Makima has left two tickets under the lamp. She sees him look for a stamp on them before he reads the writing.
 
 “You don't have to go to the window for anything else,” she says. “Those are the seats.” ᴹᵏ

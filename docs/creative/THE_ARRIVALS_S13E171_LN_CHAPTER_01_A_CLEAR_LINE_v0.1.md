@@ -29,6 +29,8 @@ There are two shapes coming up behind her. One of them gets low before it reache
 
 * * *
 
+*The works yard. Aki and his unit.*
+
 Aki shuts the service gate with his heel. The watchman has left the padlock dangling from the inside. It strikes the post once and he puts his palm against it so nobody will hear a second time.
 
 Himeno has come through behind him. She gets as far as his elbow before he lifts a hand. There is a Devil between the first line of pipes and the road. Two people are on the ground. The white thing halfway between them is turning itself around.
@@ -79,6 +81,8 @@ Denji closes his eyes and puts his head in the dirt. It takes two people to get 
 
 * * *
 
+*The service lane. Makima and Mau.*
+
 By the time Makima can see the works yard, only one lane is open. The watchman is by the service entrance with Mau. He has a paper cup and a waistcoat somebody has lent him. One corner of the roll call sheet is folded back at the name of the driver who shut the gate. He points to the main road when Makima asks who that man is. He wants her to know there were two people who got him as far as the guardrail, and that the first one was in the yard with the Devil. Mau has stopped writing so the man can show her where he was standing.
 
 Makima watches the stretcher that has just come out. Aki is walking beside it. She sees that somebody has wrapped his wrist. The blanket over Denji catches once on the canvas strap. Aki puts his hand on it to free it and lets the attendants take him the rest of the way.
@@ -101,9 +105,9 @@ He lets her take his name down. By then Aki has gone over to talk to the hunter 
 
 Mau comes up with the watchman's tally, which he has copied so the watchman can take the original when he goes. He gives it to her without asking how much she heard. His cuff leaves a little damp mark on the back of the paper. It's colder out here than it was when they stood beside the window in the shop.
 
-*They were supposed to come back by sundown,* he says. ᴹ
+**They were supposed to come back by sundown,** he says. ᴹ
 
-*I'll ask her how they got there when she can stay awake through the answer.* ᴹᵏ
+**I'll ask her how they got there when she can stay awake through the answer.** ᴹᵏ
 
 At the head of the service lane the two vehicles turn in different directions. The hunter with the cage gets in the one with a single white light on the front. Power cranes her head high enough to watch that light until her own door window fills with the side of a building.
 

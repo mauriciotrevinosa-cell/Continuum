@@ -31,15 +31,17 @@ He takes the seat next to the wall and puts his coat over his knees. She keeps h
 
 * * *
 
+*Halfway through the film.*
+
 About halfway through *Charade*, Mau shifts his hand out of his lap to count on his fingers. Makima notices the movement because she's been holding the last two of them.
 
-*How many are you up to?* she asks. ᴹᵏ
+**How many are you up to?** she asks. ᴹᵏ
 
-*Three. Do we count the one she heard from somebody else?* ᴹ
+**Three. Do we count the one she heard from somebody else?** ᴹ
 
-*Are you interested in what his name is or when she decides to believe him?* ᴹᵏ
+**Are you interested in what his name is or when she decides to believe him?** ᴹᵏ
 
-*Right now I'm interested in whether he'll do it again.* ᴹ
+**Right now I'm interested in whether he'll do it again.** ᴹ
 
 Makima has seen it before. She knows what happens when they put the next two people in the same room. Still, when the door on the screen opens, she looks sideways to see what Mau makes of it. His hand closes on hers a little early. He's started to watch the people who have stopped talking. She remembers looking at just the mouths the first time and being surprised at who was still standing at the end of a scene.
 
@@ -75,6 +77,8 @@ Makima laughs loud enough to hear it come back off the window beside them. The m
 
 * * *
 
+*Evening. Home.*
+
 Mau sets one of the torn tickets on the low table while Makima carries the dinner bowls to the sink. The paper is bent where he stood against the rail in the lobby. He flattens it with his palm. The other ticket is still in his pocket. He gets up from the cushion to look in the coat he left by the door.
 
 By the time he comes back, Makima has taken his spot. She has also moved the ticket three inches across the table.
@@ -100,6 +104,8 @@ His hand moves when she does. The strip of skin at her wrist where her sleeve ha
 He takes her hand as soon as she stands. At the bedroom door he turns her back toward him and kisses her there once more, slowly enough to make her put her free hand on his shoulder. She walks him backward the rest of the way in. The tickets stay on the table.
 
 * * *
+
+*Monday morning.*
 
 In the morning Makima is wearing Mau's shirt. One cuff hangs as far as the edge of her plate. She folds it twice, moves the plate closer and gives Mau enough time to pull out his chair.
 

@@ -41,7 +41,7 @@ Makima opens her bag and takes out a dark piece of plastic with a little stub on
 
 “You can call me on this,” she says. ᴹᵏ
 
-*I can call you now.* ᴹ
+**I can call you now.** ᴹ
 
 “Yes,” she says, and gets up to close the door. “When you answer me out loud in a hall full of people, I'd like you to have something to hold to your ear.” ᴹᵏ
 
@@ -53,7 +53,7 @@ She goes to the little room across the hall to use the second line. He can hear 
 
 He puts it to his ear.
 
-*You have to answer it first.* ᴹᵏ
+**You have to answer it first.** ᴹᵏ
 
 He pulls it away from his head and pushes the button she showed him. Then there's air. Rough air with a little whistle in it. He can hear her breathe before she speaks.
 
@@ -74,6 +74,8 @@ Mau looks at the empty chair beside him. “Come back.” ᴹ
 She puts the desk phone down inside the other room. His screen still says the call has lasted twenty-one seconds when she comes around the chair and kisses the corner of his mouth. He doesn't remember which button he was supposed to use to hang up. She lets him look for it while she fixes his collar with her other hand.
 
 * * *
+
+*Nerima Station. Denji and Power.*
 
 Denji has lost sight of the map. Power folded it in half against a roof vent to prove she knew where north was, and when she straightened up she had one less thing in her hands. He knows where the station is because the sign sticks up far enough to see above the line of shops. He can still tell Makima where they are if it comes to that.
 
@@ -99,19 +101,21 @@ His radio is in two pieces on the ground.
 
 * * *
 
+*Meanwhile. Mau, at dispatch.*
+
 At dispatch, Mau has put his copy of the address under a little stack of forms so it won't slide off while the woman behind the counter talks to a resident. She speaks with her wrist against her cheek, patiently repeating which building she means. Through the wall there's somebody arguing about the charge for a tow truck.
 
-*In your pocket, please,* Makima says. ᴹᵏ
+**In your pocket, please,** Makima says. ᴹᵏ
 
 Mau turns his head toward the corridor. There are three people who can see him without getting up from their chairs. He takes the phone out.
 
-*There's a private hunter on his way here from Nerima. He was already there when Power came down. Can you find which call he answered?* ᴹᵏ
+**There's a private hunter on his way here from Nerima. He was already there when Power came down. Can you find which call he answered?** ᴹᵏ
 
 “Yes, I saw the big one,” Mau says. The woman behind the counter puts her receiver down and glances at him. He holds his own phone where she can see it. “I thought it might be too wide for the stove.” ᴹ
 
-*What did you see that was too wide for the stove?* ᴹᵏ
+**What did you see that was too wide for the stove?** ᴹᵏ
 
-*I was hoping you'd know.* He tips the phone away from his mouth. “Were you here when Nerima called?” ᴹ
+**I was hoping you'd know.** He tips the phone away from his mouth. “Were you here when Nerima called?” ᴹ
 
 The woman reaches across with two fingers and pulls a sheet from under a tin ashtray. She turns it to show him where she marked the name. There's a backup team listed under it, still on the way when the call went dead. Mau asks her for a copy. By the time he puts the phone away, Makima has the name of the man she needs to talk to and has decided they could use a kettle with a lid that fits.
 
@@ -158,6 +162,8 @@ Denji starts to flatten the map. “Are you still sending us out together?” �
 Power slouches back in the chair. She has a little bit of street grit on the side of her face that Denji keeps looking at instead of telling her about. When Makima gives the map back, she lets him take it.
 
 * * *
+
+*That night. Home.*
 
 The kettle that belongs to Makima's stove pours fine if Mau holds the lid down with a folded cloth. He has it upside down on the drainer after dinner to see if the rim's bent. It looks as if somebody dropped it and put the lid back on facing the other way.
 

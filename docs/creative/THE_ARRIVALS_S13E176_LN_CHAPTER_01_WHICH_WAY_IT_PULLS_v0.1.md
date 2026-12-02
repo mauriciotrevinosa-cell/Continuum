@@ -45,6 +45,8 @@ In the kitchen, Power closes the cupboard too hard. Meowy turns straight around 
 
 * * *
 
+*Wednesday. Headquarters.*
+
 On Wednesday Makima brings Denji to a room where nobody has a permanent seat. The key is too long to leave in the lock if she wants the door to open all the way. She takes it out and sets it down next to a shallow tray on the table. Aki is already there with Himeno. Mau has brought the chair closest to the wall closer to the table so everyone can see.
 
 Makima opens a case. Inside it are two small glass containers with cloth wound around their bases so they can't strike each other. She unwraps the smaller one and puts a container at either end of the tray. Denji bends his head as far as she will let him over the table.
@@ -83,11 +85,11 @@ Himeno has seen it. She takes the cigarette out from behind her ear and turns it
 
 Himeno snorts. Aki doesn't. He looks at Mau's hand flat on the wood, then at the cloth over the tray, and Makima can see him put both of those somewhere he'll be able to find them again.
 
-*Tell me which one you're looking at,* she says. ᴹᵏ
+**Tell me which one you're looking at,** she says. ᴹᵏ
 
-*Both. It's coming through again after I turn my head.* ᴹ
+**Both. It's coming through again after I turn my head.** ᴹ
 
-*Close your eyes. I'll move the tray.* ᴹᵏ
+**Close your eyes. I'll move the tray.** ᴹᵏ
 
 He closes them. She can feel the second picture end on his side of the link. When she unwraps the cloth from the corner of the tray, he has got his hand steady on the table again. She moves on to the map before she asks him to look up.
 
@@ -101,13 +103,15 @@ Denji picks a point on the map with his finger and asks whether the tiny mark to
 
 * * *
 
+*Later. The same room, emptied.*
+
 Makima waits until the room is empty to set the lid back on the case. Mau has moved away from the edge of the table. He has one eye shut and is looking at the late light on the wall with the other.
 
-*It was Mini Ciel's filter,* Ciel says. *I was getting the amount of information I'd expect from two positions. He only moved once.* ᶜ
+**It was Mini Ciel's filter,** Ciel says. **I was getting the amount of information I'd expect from two positions. He only moved once.** ᶜ
 
 Mau opens the other eye. Both pictures hold still. “Can we bring it down far enough that it doesn't catch twice?” ᴹ
 
-*I can work on that. Can you put the cloth back on while I find out which part was late?* ᶜ
+**I can work on that. Can you put the cloth back on while I find out which part was late?** ᶜ
 
 Mau ties the black strip on again. He can still see two edges on the blotter when he turns his head. Makima takes a handkerchief from her bag and slips it between his eyes and the cloth. He turns toward the door with both layers in place. He makes it all the way across without putting a hand out. Halfway back he says he can tell which chair she pushed in because there is room for the air to move under it.
 
@@ -117,9 +121,9 @@ He takes the cloth down. “Is the fragment on the other side of the table now?�
 
 “Yes. That's where I put it when you closed your eyes.” ᴹᵏ
 
-*I want to see it again when Ciel's done,* Noise says. ᴺ
+**I want to see it again when Ciel's done,** Noise says. ᴺ
 
-Mau folds the cloth around his finger. *So do I.* ᴹ
+Mau folds the cloth around his finger. **So do I.** ᴹ
 
 Makima does up the case and puts it next to the key. “Come with me tomorrow. I want you available if Aki runs into something he can't get people away from.” ᴹᵏ
 

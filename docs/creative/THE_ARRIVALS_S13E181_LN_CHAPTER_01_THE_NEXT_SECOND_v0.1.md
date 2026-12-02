@@ -27,6 +27,8 @@ The teeth at his forehead go round again. Denji gets both arms back before it ca
 
 * * *
 
+*The guest room. The others.*
+
 The strip of hall they can stand in is marked off by the guest-room door on one end and Arai's belt on the other. Arai has looped it through a bracket to give himself something to take hold of as he goes back and forth. Arai brings Aki a cup of water whenever Himeno asks, so Aki knows he's still there even when he's past the part of the doorway Aki can see.
 
 Power has used up the clean side of the cloth beneath her hand. She tells Aki to tell her before he tries to lift his shoulder. He asks how long she can keep it like that.
@@ -56,6 +58,8 @@ For a second she can't see him at all behind what's left of the saw. Then he ste
 Denji looks past her at the bed. He can see Aki's hand holding the top of a bottle somebody has taken the cap off. Aki lifts it a little. That will do for now. Denji puts a hand against the wall to go back the way he came.
 
 * * *
+
+*Later. After Kobeni's third sleep.*
 
 The shadow cast by the window fan never moves. Kobeni has had a third sleep and there's still a break in the light along the same place on the carpet when she wakes up. She changed places with Arai after the second. He'd been staring at one point on the ceiling so steadily he'd missed the cup in her hand twice.
 
@@ -93,8 +97,8 @@ At the other end of the hall Denji has come down on both knees. Something small 
 
 Mau looks toward the stairwell. He has heard the same little stroke in the latch every time somebody moved through it since they came up. This time it goes all the way to the end.
 
-*Mau,* says Makima. ᴹᵏ
+**Mau,** says Makima. ᴹᵏ
 
-He puts his hand against the frame. He hears the shape of her say it, the little catch of breath she took before she tried. *We can get down now,* he tells her. ᴹ
+He puts his hand against the frame. He hears the shape of her say it, the little catch of breath she took before she tried. **We can get down now,** he tells her. ᴹ
 
 Aki looks at the stairs once before he lets Arai take his weight again. There's a number he hasn't seen all day through the glass below them. Denji comes along the wall a few steps behind. He has one hand to his throat where the last of the saw has gone in. They wait for him to catch up before they go down.

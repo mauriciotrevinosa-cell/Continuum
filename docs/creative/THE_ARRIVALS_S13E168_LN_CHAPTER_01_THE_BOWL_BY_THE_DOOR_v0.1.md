@@ -43,6 +43,8 @@ There are chips from the rafter in her hair. The hand around her shoulder brushe
 
 * * *
 
+*The same moment. Denji.*
+
 Denji can remember how much he wanted a drink on the bus. It occurs to him somewhere between the first and second attempts to get his hand around a board on the floor. He could have finished the can before they even got on. Power kept telling him to wait because if he dropped it she didn't want to listen to it rolling under the seats.
 
 There was a time he went back to the shed and Pochita wasn't in it. He looked under the place where they kept the wood twice, even though the space was too low for Pochita to turn around in it. On his second trip around the road he found a hole in a fence somebody had put up by the far ditch. It was just big enough. He spent the rest of that afternoon dragging himself through it every time he thought he heard something on the other side.

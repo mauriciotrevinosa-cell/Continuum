@@ -47,7 +47,7 @@ Aki looks like he's about to smile. He has to lower his shoulders when he starts
 
 Mau puts a hand beside the bag as though he's waiting for Aki to find the number. One soldier steps from his shadow into the dark under the bed. It takes another step when Aki moves his hand. The little place where it disappears is there and then gone from the sheet.
 
-*If there's danger, tell me,* Mau says. *Stay out of the way until then.* ᴹ
+**If there's danger, tell me,** Mau says. **Stay out of the way until then.** ᴹ
 
 Aki gives him a card with a number across the back. The writing is small. Mau can read it from where he's standing. He takes the card anyway.
 
@@ -61,6 +61,8 @@ Aki hasn't looked down once.
 
 * * *
 
+*Makima.*
+
 Makima is waiting for the lift with a receipt from downstairs folded around her keys. She puts both in her pocket before it comes.
 
 “Did he sign the rest?” she asks. ᴹᵏ
@@ -69,17 +71,17 @@ Makima is waiting for the lift with a receipt from downstairs folded around her 
 
 The doors close. Only Makima has pressed a button. Mau stands at the other side of the row of numbers until the lift starts to move.
 
-*You left something with him,* she says. ᴹᵏ
+**You left something with him,** she says. ᴹᵏ
 
-Mau looks at the little light above the door. *An anchor.* ᴹ
+Mau looks at the little light above the door. **An anchor.** ᴹ
 
-*Did he ask you to?* ᴹᵏ
+**Did he ask you to?** ᴹᵏ
 
-*He gave me a number. I put the anchor in before he found it.* ᴹ
+**He gave me a number. I put the anchor in before he found it.** ᴹ
 
-Makima checks which floor is lighting up. They have time for another question. *When it calls, what are you going to do?* ᴹᵏ
+Makima checks which floor is lighting up. They have time for another question. **When it calls, what are you going to do?** ᴹᵏ
 
-*See if I can get there. I could get to him before somebody gets to a phone.* ᴹ
+**See if I can get there. I could get to him before somebody gets to a phone.** ᴹ
 
 The light changes. She lets her knuckles meet his, briefly, on the side of the lift the doors will hide when they open.
 

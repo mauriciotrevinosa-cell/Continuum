@@ -25,13 +25,15 @@ Kobeni puts the paper in her coat. She starts to smile before she's quite sure w
 
 * * *
 
+*That evening. The restaurant.*
+
 At the restaurant Himeno has pulled a second bench close enough to use as a shelf for the coats. The first plate has come out already. Power has her hand on one edge of it. Arai is asking her to take her hand off long enough for the person across from her to put a spoon down.
 
 Denji moves over to give Kobeni the place at the end. Makima gets Mau to hang her coat on the peg because he's still standing. He does both coats and comes back for the menu. He hands it to Makima with just enough of the corner turned up that she can read the first two lines over his fingers.
 
-*Do they have the thing with the ginger?* he asks. ᴹ
+**Do they have the thing with the ginger?** he asks. ᴹ
 
-*They have something with plenty of ginger on it. Let me try it when it comes and I'll tell you if it's the same one.* ᴹᵏ
+**They have something with plenty of ginger on it. Let me try it when it comes and I'll tell you if it's the same one.** ᴹᵏ
 
 Makima gives him the whole menu. Denji is looking at the place where he has set it down, as if he thought he saw somebody point to one of the lines. He leans far enough over to read for himself and gets a little steam across his face when the server puts down another plate.
 
@@ -71,11 +73,11 @@ Himeno looks over at him and sees how far he has got with the chicken. She leave
 
 Makima checks the level in Mau's glass. He hasn't spent as much time taking little sips from it as she thought he would. She considers it until he turns close enough to look straight at her.
 
-*Are you getting any of that?* she asks. ᴹᵏ
+**Are you getting any of that?** she asks. ᴹᵏ
 
-*I was getting the taste before I picked mine up. I thought you'd put ginger in yours or something.* ᴹ
+**I was getting the taste before I picked mine up. I thought you'd put ginger in yours or something.** ᴹ
 
-*That was the food.* ᴹᵏ
+**That was the food.** ᴹᵏ
 
 He has decided he wants to find out which part of it they'll notice first if they keep up with Himeno. He raises his glass where she can see it. Makima asks the server to bring two more when there are hands free. Himeno laughs and asks for three.
 
@@ -91,7 +93,27 @@ By the time Himeno has to look for the corner of the table to put her elbow on i
 
 “You can have a kiss on the cheek if you want one. Then you can tell everybody I made more effort than they did.” ᴴⁱ
 
-Denji glances at Makima, who's putting Kobeni's water back where she can reach it. Mau moves his glass to make a space. Makima has done it without stopping what she was saying about who gets the last of the fish. Denji looks back at Himeno. For a moment he is sitting as straight as Aki.
+Denji glances at Makima, who's putting Kobeni's water back where she can reach it. Mau moves his glass to make a space.
+
+Power has been watching him do it. She's heard the story about Denji's hand and the shoulder from the hotel at least four times now, and she's decided the right way to find out is a scientific one. She picks up her own glass and flicks the water at him.
+
+It doesn't arrive.
+
+It stops a finger's width from his shirt, every drop at once, hanging in the air in a little spray. Then it falls straight down onto the table in front of him.
+
+Himeno stops talking in the middle of a word. Arai puts his chopsticks down. Kobeni closes her eyes as if that will make her not have seen it.
+
+Mau takes his napkin and dabs the table.
+
+“That's going to get on the chicken,” he says mildly. ᴹ
+
+Power looks at her empty glass. Then she looks at Denji with enormous satisfaction. “*Told* you.” ᴾᵒ
+
+“I told *you*,” says Denji. ᴰᵉ
+
+Under the table, Denji sees Makima's shoe touch Mau's ankle once. Neither of them looks at the other. Makima's mouth does something complicated and then goes perfectly still, and Mau goes on dabbing the table as if he hasn't felt a thing.
+
+Denji looks at his chicken for a while after that. Makima has done it without stopping what she was saying about who gets the last of the fish. Denji looks back at Himeno. For a moment he is sitting as straight as Aki.
 
 “The cheek,” he says. ᴰᵉ
 
@@ -112,6 +134,8 @@ Arai thinks about it for longer than Denji expects. “I'd tell Power once and l
 Denji laughs. It comes out abruptly enough that he almost drops the clean end of the cloth in the sink. Arai gets his hand under it in time.
 
 * * *
+
+*Outside, after dinner.*
 
 Makima gets two cars called. Aki offers to take Denji and Power home, and Arai asks if he can come along far enough to help Aki up his own stairs. Aki tells him he can carry the coat, which is the most he'll say in front of the entire table. Kobeni answers when Himeno asks who is bringing her home. She says they can share the second car if Himeno sits near a window. Himeno keeps apologizing to Denji until he tells her to stop turning around in case it happens again.
 

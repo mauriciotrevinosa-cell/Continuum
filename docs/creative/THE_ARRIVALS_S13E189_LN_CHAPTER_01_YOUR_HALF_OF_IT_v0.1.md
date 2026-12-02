@@ -53,6 +53,8 @@ Makima laughs and touches the place beside his eyebrow where she can feel his he
 
 * * *
 
+*Later that morning.*
+
 Makima brings him soup before she goes. She puts it down first, then goes back to the kitchen for the spoon neither of them can see from the bed. The soup smells of leek. Mau gets a hand under himself and sits up halfway. Tiramisu sits up all the way.
 
 “One bowl,” she says to him. ᴹᵏ

@@ -25,9 +25,9 @@ Denji looks down at the blanket. His fingers find the same corner he had trouble
 
 The driver takes the turn. For the next few minutes the road is wide enough that Makima can see the lights across both sides through the window. She tries to hold on to the part of Mau's view where he'd been standing by the crates. There had been more room on that side of the water than he was used to giving himself. She could hear it in how long he took to tell her he had his feet down. Now she can feel him looking at something else.
 
-*Did the cat move?* she asks. ᴹᵏ
+**Did the cat move?** she asks. ᴹᵏ
 
-*It let me go first.* ᴹ
+**It let me go first.** ᴹ
 
 His answer comes with a little doubt. He has the idea that the cat might have let him go first expressly so it could see where he was going. She wants to ask him where he is now. The boy beside her is sitting up carefully, as if he's worked out how to be in the sun without taking the blanket off.
 
@@ -43,6 +43,8 @@ There's a breath in which she'd be able to tell him any number of things and he 
 
 * * *
 
+*Later that morning. A roadside restaurant.*
+
 The restaurant has a long counter and a heater that somebody turns on with a kick to its side. The driver goes back to the car for a spare coat. He brings it in with a bit of dust on one sleeve. Denji puts it on without asking whether it's his. It reaches below the blanket when he sits.
 
 The woman at the counter takes down a breakfast card from a clip and lays it in front of him. Denji stares at it long enough for Makima to put the sugar bowl where his elbow wants to rest. He moves his elbow three inches to the left. The price for a bowl of udon is written bigger than the price for an extra egg. Makima has a look at both. When Denji finally points at the udon, she orders two and tells the woman to give him the egg.
@@ -53,11 +55,11 @@ The woman at the counter takes down a breakfast card from a clip and lays it in 
 
 He goes over to pick. Makima looks away for long enough to give him a chance to ask the woman what's in them on his own. She hears him choose one he hadn't pointed at. He comes back with a paper bag folded down at the top.
 
-*How are you doing?* Mau asks. ᴹ
+**How are you doing?** Mau asks. ᴹ
 
-She puts her hand around the warm cup in front of her. *He ordered something for himself.* ᴹᵏ
+She puts her hand around the warm cup in front of her. **He ordered something for himself.** ᴹᵏ
 
-*That's good.* ᴹ
+**That's good.** ᴹ
 
 Mau sounds cold. It takes her a second to realize that some of what she can feel is his relief at finding a building with a wall between him and the wind. She asks whether he needs her to keep looking. He says he can do this part.
 
@@ -85,25 +87,27 @@ He waits a little longer. She pulls his breakfast closer and covers the cup with
 
 * * *
 
+*Outside, in the service lane.*
+
 By the time Makima reaches the edge of the service lane, she can hear Denji trying to talk to somebody who won't let him finish.
 
 The father told her there was a ditch beyond the trees. There is. It goes down sharply enough to keep her from seeing the bottom without going much closer. She follows the edge as far as a place where the branches open and stops. Denji is down at the bottom with both hands out. There is a little girl a few steps from him. Something white and soft has wound itself around her wrist. She has the look of a child who thinks she's already done the one thing she was supposed to do to make an adult come.
 
 Denji kneels when he speaks to her. Makima can't hear every word from where she is. He tells the girl that he used to know a Devil himself. He doesn't say it like a person trying to talk somebody into something. For a second she thinks he wants there to be one good thing he can say that the Devil will hear, too.
 
-*Makima?* ᴹ
+**Makima?** ᴹ
 
 Mau has felt her stop moving. She can tell by how quickly he says her name.
 
-*There's a Devil out here. I'm watching him deal with it.* ᴹᵏ
+**There's a Devil out here. I'm watching him deal with it.** ᴹᵏ
 
-*The boy?* ᴹ
+**The boy?** ᴹ
 
-*Yes.* She leans sideways an inch so she can see the child's other hand. *I can reach him from here if I have to.* ᴹᵏ
+**Yes.** She leans sideways an inch so she can see the child's other hand. **I can reach him from here if I have to.** ᴹᵏ
 
-*Do you want me to stay where I am?* ᴹ
+**Do you want me to stay where I am?** ᴹ
 
-*Yes. I told you I'd come to you.* ᴹᵏ
+**Yes. I told you I'd come to you.** ᴹᵏ
 
 There's a pause she can feel him give her. In the ditch, Denji stretches out his fingers to the girl. She takes a step toward him. He smiles as if her taking that step is going to settle the whole thing.
 
@@ -139,6 +143,8 @@ Denji starts out of the ditch. He makes it to the first stretch of loose dirt an
 
 * * *
 
+*Back at the counter.*
+
 He eats the first few noodles with his coat still on. The woman from the counter has brought a second bowl and put some warm broth into his. He gets the spoon halfway up and sees Makima watching him. After a moment he drinks it anyway.
 
 “Was that what you wanted me to do?” he asks. ᴰᵉ
@@ -167,6 +173,8 @@ He puts it into the coat pocket anyway. Makima waits for him to finish the soup 
 
 * * *
 
+*Later. The Public Safety intake annex.*
+
 At the annex, the intake clerk asks Makima whether to hold the room through tomorrow morning.
 
 “Yes. I want him where we can get to him if he needs something tonight,” she says. “And let him eat before anybody asks him to turn into anything.” ᴹᵏ
@@ -191,18 +199,18 @@ She does. Then she leaves him to follow the clerk.
 
 Out in the corridor, there's a telephone on a shelf beside the glass door. The man coming out ahead of her stops to lift the receiver. She has to wait for him to work out how much of the wire he needs before she can get past. While he's asking for a number, she lets her hand rest against the wall.
 
-*I've got another thing to finish here,* she tells Mau. ᴹᵏ
+**I've got another thing to finish here,** she tells Mau. ᴹᵏ
 
-*He's okay?* ᴹ
+**He's okay?** ᴹ
 
-*Out of the ditch, fed and somewhere warm.* ᴹᵏ
+**Out of the ditch, fed and somewhere warm.** ᴹᵏ
 
 There's quiet, the kind she can tell is his because he spends a second in it before he speaks.
 
-*What are you going to get for us?* he asks. ᴹ
+**What are you going to get for us?** he asks. ᴹ
 
 She has not told him there would be food for two. It makes her smile that he's assumed it. Yesterday she'd have made him explain how he knew. Today she can ask him what he likes to eat when he's hungry and nobody's coming through the door.
 
-*I know a place on the way home,* she says. ᴹᵏ
+**I know a place on the way home,** she says. ᴹᵏ
 
 The man on the telephone turns his face farther toward the shelf. He has his whole body placed around a conversation he doesn't want the people in the hall to hear. Makima watches him get the person on the other end to repeat something. Then she goes past him to check when she can leave.

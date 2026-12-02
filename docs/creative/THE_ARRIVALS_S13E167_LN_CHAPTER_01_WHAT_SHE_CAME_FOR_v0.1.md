@@ -53,6 +53,8 @@ The man with the watch folds the receipt the wrong way up. He asks her to bring 
 
 * * *
 
+*A station. Denji and Power.*
+
 Power waits until the station attendant goes into the other room to take a call. Denji is feeding coins into a vending machine. One of the coins keeps falling into the little return slot. He gives it a last try after she tells him that the Devil with her cat is still alive.
 
 “Is he yours?” Denji asks. “Like if you called him, he'd come?” ᴰᵉ
@@ -84,6 +86,8 @@ Denji glances down at the map in his pocket. He could ask for a pencil and put t
 She carries his can all the way to the bus stop. It's still half full when she hands it back.
 
 * * *
+
+*Makima, with Aki in the car.*
 
 Aki has the car at the curb when Makima comes down. There's a switch by the rear door she has to push twice before it closes. He waits for the second click to pull away.
 
@@ -119,7 +123,7 @@ Makima takes out her phone and calls Mau. Mau picks up before the second ring ha
 
 “Why?” ᴹ
 
-*We're going past the shop with the kettles. I'd like some help choosing what to get instead.* ᴹᵏ
+**We're going past the shop with the kettles. I'd like some help choosing what to get instead.** ᴹᵏ
 
 Mau thinks about it hard enough for her to feel the effort. “Big or small?” ᴹ
 
@@ -129,7 +133,7 @@ There's a rough patch of road. Aki takes it slow. He can hear everything she is 
 
 “We need another hook for the leashes,” Mau says, eventually. ᴹ
 
-*Yes. I want the one shaped like a dog's tail.* ᴹᵏ
+**Yes. I want the one shaped like a dog's tail.** ᴹᵏ
 
 He breathes into the phone and she feels his laugh a fraction before she hears it. “Before you buy it, find out if one dog can pull the whole thing off.” ᴹ
 
@@ -140,6 +144,8 @@ He breathes into the phone and she feels his laugh a fraction before she hears i
 The line goes quiet. Makima stays looking out the window for a little while before she asks Aki to let her out two streets short of headquarters.
 
 * * *
+
+*The house where the cat is. Denji and Power.*
 
 The bus is gone by the time Denji asks when Power last saw the cat. It takes them a few minutes to follow the road to the house. She can smell wet boards underneath the dust on the porch, and almost before she's close enough to put a foot on it, she can smell the cat. She starts walking faster. Denji keeps just behind her.
 

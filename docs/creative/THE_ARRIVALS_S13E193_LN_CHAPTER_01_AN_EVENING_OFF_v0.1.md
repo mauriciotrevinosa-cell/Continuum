@@ -49,6 +49,8 @@ The shape it spits up has a blade where its head should be.
 
 * * *
 
+*Tokyo. Aki's unit.*
+
 The call has already gone from Aki's shadow. Under the broken table the soldier puts an arm between Himeno and the loose edge of it to keep it from dropping onto her. She thinks for a second that one of the people in the kitchen has crawled far enough out to get to her. She tries to say she needs them to go the other way. Whoever it is doesn't answer. She gets one hand on the floor to push up and feels the arm take more of the weight.
 
 Aki takes his sword out of its sheath. Himeno can see it from where the table lets her see. The shape of it through the dust tells her where the point is even before it comes clear. She remembers how hard she pressed two fingers against that sheath upstairs at the hotel, as if the weight of her hand could take away what reaching for it would cost him.

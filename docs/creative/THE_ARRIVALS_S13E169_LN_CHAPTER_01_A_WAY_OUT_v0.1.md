@@ -45,6 +45,8 @@ The man looks behind himself at the road. Then he reaches back for the gate and 
 
 * * *
 
+*Meanwhile. Mau and Makima, out on their own.*
+
 The hook is on a piece of gray card with two screws taped to the back. Makima has got one finger beneath the curl in the dog's tail. Mau lifts the card like a picture and looks at the hole at the top.
 
 “Which dog did you have in mind?” he asks. ᴹ
@@ -65,7 +67,7 @@ The first caller is about a smashed carport, outside town. The second is about a
 
 Mau is looking at the shopkeeper's pad. He asks to borrow it. When Makima has the dispatcher go through the crossings again, Mau draws a shorter road with an open square beside it. He has spent all afternoon asking which addresses share the service lane. He puts a mark on the side from which a crew can get close without blocking the road.
 
-*They can use this way in,* he says. *There's a watchman's telephone at the service entrance if somebody needs a second line.* ᴹ
+**They can use this way in,** he says. **There's a watchman's telephone at the service entrance if somebody needs a second line.** ᴹ
 
 Makima asks for Aki. The dispatcher says he is already in the building, waiting for Denji and Power to come back with their report.
 
@@ -75,17 +77,19 @@ Outside, the doors of the bus release a row of people onto the pavement. One of 
 
 Mau sets a note on the counter. The shopkeeper has lost the place where he was counting. He looks up at Mau and looks back down when Mau points to the right coin. Makima pulls her coat shut with one hand. The other is still holding the phone.
 
-*Do you want me with you?* he asks. ᴹ
+**Do you want me with you?** he asks. ᴹ
 
-*I want you to find the watchman. He's the one who'll know where everyone on the grounds was supposed to be.* ᴹᵏ
+**I want you to find the watchman. He's the one who'll know where everyone on the grounds was supposed to be.** ᴹᵏ
 
 Mau puts the names of the nearest streets in the corner of the drawing. He tears the sheet off cleanly and slides it into the same pocket as his pass. The hooks are still on the counter. The man sees where Makima is looking and reaches for a bag.
 
-*Both,* she says. ᴹᵏ
+**Both,** she says. ᴹᵏ
 
 Mau waits for the bag even after she goes to meet the car that dispatch has sent. When he comes out with it, she has the back door open. She takes it from him and puts it low in the footwell, where it won't move.
 
 * * *
+
+*The works yard gate. Denji.*
 
 The car blocks half the way to the gate. Denji can see what it cost the driver to shut the gate. The weight has pulled the chain to its limit. The little beam of light through the fence has narrowed to a line. There is somebody in boots on the outside, shouting into the yard for anybody inside to come toward the gate.
 

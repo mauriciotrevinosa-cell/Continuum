@@ -69,11 +69,11 @@ Himeno takes it back. The paper has acquired a bend in the middle where Kobeni h
 
 Aki takes the wedge out of the door and opens it. Through the glass of the stairwell window, Mau can see enough light to make out the reflection of the green exit sign. He shifts his head. The reflection moves like it's on the far side of the window. If he closes his right eye and looks a second time, there is a faint green square in the real hallway exactly as far away.
 
-*That's the only square I can see,* Ciel says. *I can follow the input from left to right. It goes back to the first one.* ᶜ
+**That's the only square I can see,** Ciel says. **I can follow the input from left to right. It goes back to the first one.** ᶜ
 
 He waits for another flash behind his eye. The two images stay together this time. He puts his hand on the frame. There is no cold coming off the glass where he expects to feel it.
 
-*The landing doesn't turn,* Noise says. *You do.* ᴺ
+**The landing doesn't turn,** Noise says. **You do.** ᴺ
 
 “It isn't the stairs,” Mau says. “The stairs are fine. We're the ones getting turned around.” ᴹ
 
@@ -93,11 +93,13 @@ Arai is still looking both ways when Aki takes the key back from Himeno. Aki ask
 
 * * *
 
+*Meanwhile. Makima, in the lobby.*
+
 The desk manager has gone outside. He comes back just far enough to tell Makima there has been no answer from one of the lines upstairs. He leaves a card with the numbers written in order. Five, six and seven have little circles around them, because those are the ones he could hear ring.
 
 Makima takes out the room map. The window at the end of the reception desk has a narrow ledge outside it where somebody has put a plastic cup of water for a plant. The cup moves every time a delivery van goes past. She hasn't heard anything on the service stairs since the unit went up.
 
-*Mau?* ᴹᵏ
+**Mau?** ᴹᵏ
 
 It feels as if he's just turned his head to listen. She waits for the shape of an answer. She gets as far as knowing he's listening a little harder. Nothing comes through from him.
 
@@ -105,11 +107,13 @@ At her elbow the clerk has left his wastebasket half a foot out of the alcove un
 
 She puts the phone down and listens again. She can still feel where the other end of the link ought to be. She's stood on sidewalks farther away from him than this and heard him laugh at something she never had to say aloud.
 
-*Aki's desk is keeping an outside log. If I get one word, I'll know where to start,* she tells him. ᴹᵏ
+**Aki's desk is keeping an outside log. If I get one word, I'll know where to start,** she tells him. ᴹᵏ
 
 This time she waits long enough that the second hand on the wall clock goes past the crease in the map three times. The phone rings. Somebody has gone through to the street and found the rear entry locked from the inside. She takes the gray set of duplicate keys down from the hook.
 
 * * *
+
+*The eighth floor. The biggest guest room.*
 
 In the biggest guest room, Denji tries the phone while Arai pulls open the window. The phone comes up with no sound. The curtains blow into Arai's hands, though it turns out they're being moved by a fan in the next room. The open window looks out over a dresser just like the one on their side. Arai can see the end of the same length of coax on both floors of carpet. He shuts the window and keeps his hand flat on it for a second.
 

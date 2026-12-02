@@ -23,6 +23,8 @@ For a moment Ghost's hands have somewhere else to go. They pull in close enough 
 
 * * *
 
+*A block away. Kobeni and Arai.*
+
 Kobeni hears the sound from a block away. Arai is carrying the office copy of a form she was going to have somebody sign on the way back. He puts it into her hand so quickly that she thinks at first he's asking her to put it in her pocket for him.
 
 He reaches for her when she stops walking.
@@ -51,6 +53,8 @@ Mau comes up in the shadow at Aki's knee.
 
 * * *
 
+*Mau, out of Aki's shadow.*
+
 The first thing Mau can see through the cloth is the soldier's hand keeping a broken piece of the counter away from Aki. He leaves it where it is and gets far enough out of the dark to see where the street begins.
 
 The man in the doorway shifts toward Kobeni. Mau feels where he's about to put his foot and closes his hand on the space. The tile starts to crack under the man. He turns and swings at Mau instead. The blade makes a little sound when it stops just short of the cloth over Mau's eyes.
@@ -69,9 +73,9 @@ Kobeni has got Denji up against the wall next to him. She puts a hand out like s
 
 Mau holds Arai still while she says his name and waits for him to hear it. He can see enough through the cloth to know where the bleeding is coming from. He puts a clean folded towel from the Shop into her hand and shows her where to hold it. Then he puts his own hand over hers. She doesn't have to guess how much weight to keep there.
 
-*I'm in Tokyo. I've got Aki, Denji and two more in the street,* he tells Makima. ᴹ
+**I'm in Tokyo. I've got Aki, Denji and two more in the street,** he tells Makima. ᴹ
 
-*I have a line. Give me the address,* she says. ᴹᵏ
+**I have a line. Give me the address,** she says. ᴹᵏ
 
 Arai's eyes move. Kobeni keeps talking while Mau reads the number off the building behind them. He repeats it when Makima asks to hear the last two digits again.
 
@@ -82,6 +86,8 @@ Aki makes it as far as the edge of the doorway with the soldier beside him. He h
 “Yes,” Mau says. ᴹ
 
 Aki looks down at his own hand. He had put the jacket somewhere the blood couldn't reach when he picked it up. He's got it too close to his side now. One of her cigarettes comes out of a pocket and drops at his feet. He tries to lean toward it and has to stand still again.
+
+Mau knows the pack it came from. He bought it on a floor where every clock said 8:18.
 
 “Was she there when you got here?” he asks. ᴬᵏⁱ
 

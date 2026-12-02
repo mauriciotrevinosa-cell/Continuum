@@ -23,13 +23,15 @@ Mau closes the door behind them. At the next landing he crouches to put the enve
 
 * * *
 
+*The station.*
+
 At the station Makima buys two lunches and Mau finds them a place beside a pillar where they can wait. He's got the cloth over his eyes. When another train passes, the vibration in the platform tells him where its doors will be long before the light under the bottom of the cloth gets there.
 
 There's another picture of the platform under the one in front of him. He knows it by the position of a woman with a rolled newspaper. She's already gone past him in the first picture. In the other one she's still putting a hand to her bag. He can see the grain of the paper as if he'd asked to have it brought closer. He uses the clock above the platform to choose which woman he has to leave room for.
 
-*You can let the second one pass,* Ciel says. *I'll tell you if it happens again.* ᶜ
+**You can let the second one pass,** Ciel says. **I'll tell you if it happens again.** ᶜ
 
-*It already did. The newspaper has gone around the corner twice.* ᴹ
+**It already did. The newspaper has gone around the corner twice.** ᴹ
 
 Ciel gives him a moment to get his eyes on something without a person on it. He chooses the white patch on Makima's cuff where the laundry starch stays stiffest. She lets him bring it into focus before she gives him the heavier lunch.
 
@@ -49,6 +51,8 @@ He checks the pocket on the inside of his coat. The pass is in it. There's also 
 
 * * *
 
+*On the train.*
+
 They get through the first turn of the journey before opening the lunches. Makima has the paper from the fragment tray on one knee. Mau puts the tin from home under it to keep it from sliding. She sees him recognize the smell when he opens it and gives him the chopsticks he forgot to take out of the bag.
 
 “How long are you keeping that on?” she asks, touching the outer edge of the cloth with a fingertip. ᴹᵏ
@@ -67,7 +71,7 @@ The tin is still under her paper. He picks the hinge on the lid. He takes the bl
 
 For a moment the light that comes in is worth it. There is one puddle in a piece of ground beside the line. That bit of sky runs yellow through it, with the reflected length of a farmhouse roof quivering at the edge. He follows it almost to the next window before he realizes the train has taken him far enough past for it to be gone. The rest of the ground keeps going. The puddle comes with him anyway.
 
-*That's the old picture,* Ciel says. *The puddle's gone.* ᶜ
+**That's the old picture,** Ciel says. **The puddle's gone.** ᶜ
 
 He lets his eyes go back inside. One row of seat covers snaps into place. A second row sits across it with the gap above the headrest an inch lower. In one of them a white cuff has moved. There's a pinprick of fresh light at its edge. The light folds into the reflection where handrail and window come together. He sees three versions of the same little angle. He can't tell which one happened first. Mini Ciel used to throw away the ones that had already finished. Now he can follow each of them an exact distance and come to the wrong conclusion without anything in the picture ever being blurry.
 
@@ -79,6 +83,6 @@ The tin comes up off her knee. The lid stays open. At first Mau still has the pi
 
 He gets his arm across her. His fingertips meet the glass. She's fallen lower than he was reaching for. There's a terrible amount of information in the part of the window he can see over her shoulder. He can count what's on his own hand when he gets it down between her coat and the seat. He can see where she should be taking a breath.
 
-*Makima.* ᴹ
+**Makima.** ᴹ
 
 A piece of paper lifts under the air from the carriage door. It makes the same sound it did when she turned it over to write on the back. He waits through that sound. Nothing comes back through the link.

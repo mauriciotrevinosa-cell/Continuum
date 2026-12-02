@@ -39,9 +39,9 @@ Makima follows her eyes. There are people past the front glass. The manager has 
 
 Denji raises his head. For a moment it looks like he'll follow under his own weight. Himeno brings the second attendant over. Denji gets up into the blanket this time. He takes three steps and stops.
 
-*Denji is going with Aki. Himeno's got him from here,* Makima tells Mau. ᴹᵏ
+**Denji is going with Aki. Himeno's got him from here,** Makima tells Mau. ᴹᵏ
 
-She sees Mau stop trying to listen past the side entrance. Through the link he sounds close enough to be standing next to her. *Has anybody asked where Power keeps her cat?* ᴹ
+She sees Mau stop trying to listen past the side entrance. Through the link he sounds close enough to be standing next to her. **Has anybody asked where Power keeps her cat?** ᴹ
 
 Himeno takes Denji toward the side door while Makima has the driver send ahead to the hospital. Power gets as far as the ramp with Aki before she comes back to ask what she's supposed to do with Meowy until he's home. She has three ideas about where he might be in the apartment. All of them are cupboards.
 
@@ -81,7 +81,7 @@ She takes the forms out of his hand and puts them down by the door. “How long 
 
 “Three nights, maybe. Everybody slept when they could.” He gets one of his shoes off and leaves the other one on. “Ciel can tell you how many times I tried to call.” ᴹ
 
-*I counted until the phone stopped being helpful,* Ciel says. ᶜ
+**I counted until the phone stopped being helpful,** Ciel says. ᶜ
 
 Makima gets down beside him. Tiramisu comes far enough forward to put his paw between the toes of the shoe that is still on and the floor. They both look at where he put it. When Mau bends to take the shoe off, the dog hangs on for the length of the movement and then picks a place nearer to both of them.
 

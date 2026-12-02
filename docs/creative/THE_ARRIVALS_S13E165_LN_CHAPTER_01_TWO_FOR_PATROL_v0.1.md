@@ -57,17 +57,19 @@ Makima looks down. She has a little left in her bowl. She takes a slower bite, a
 
 * * *
 
+*Day three. Headquarters.*
+
 The next day, Aki takes a call about a fiend in a house at the end of a residential street.
 
 Mau hears about the street before he hears about the fiend. He's at Makima's desk, trying to copy one of the addresses off a sheet she's turned the right way around for him. The papers they've given her make it sound as if everybody in the house is the same person, or at least has the same reason to be there. She can see him lay both sheets out to find where somebody has actually written a name.
 
-*I want you to go with Aki today,* she says. ᴹᵏ
+**I want you to go with Aki today,** she says. ᴹᵏ
 
-He looks up from the paper. *Do they need help?* ᴹ
+He looks up from the paper. **Do they need help?** ᴹ
 
-*They need to work out how to do it together. I'd like you to see what happens when somebody asks Denji to do something he doesn't want to.* ᴹᵏ
+**They need to work out how to do it together. I'd like you to see what happens when somebody asks Denji to do something he doesn't want to.** ᴹᵏ
 
-He keeps the pencil down until she's finished. *I can do that.* ᴹ
+He keeps the pencil down until she's finished. **I can do that.** ᴹ
 
 Aki comes to the door with Denji a step behind him. Denji has got his collar right this morning. There's a faint purple mark at one of his cuffs that looks as if it came off a spoon.
 
@@ -84,6 +86,8 @@ Aki looks straight at Makima. She closes the thin folder on the desk.
 Aki considers that for a moment. Then he tips his head toward the corridor and waits for Mau to come round the desk.
 
 * * *
+
+*The house with the fiend. Aki, Denji and Mau.*
 
 Even through the black cloth, the first thing Mau picks out when they get to the house is a birdcage through the window.
 
@@ -139,6 +143,8 @@ Before they go, Mau looks up at the window. The cage is still there. The swing h
 
 * * *
 
+*Later. Makima's office.*
+
 Makima gets Aki's account first. He gives it to her in the order in which things happened, down to the moment Denji chose how to finish. He has left a space to say what he thinks it means. He stays at her desk instead of filling it in.
 
 “You wanted to see him turn,” she says. ᴹᵏ
@@ -161,21 +167,29 @@ Aki looks at her quietly. He takes the paper before he goes and straightens it a
 
 Mau is waiting by the window when she reaches for him. He has been watching rain begin across one of the roofs farther down the hill. She can see where his attention comes back by the way his shoulders move.
 
-*Did Aki ask you to do anything?* ᴹᵏ
+**Did Aki ask you to do anything?** ᴹᵏ
 
-*He asked me to wait.* ᴹ
+**He asked me to wait.** ᴹ
 
-*Did you?* ᴹᵏ
+**Did you?** ᴹᵏ
 
-*Yes. I thought he was going to ask me to come up when it got quiet. It was over when he came down.* ᴹ
+**Yes. I thought he was going to ask me to come up when it got quiet. It was over when he came down.** ᴹ
 
-Makima looks at the chair Aki left pulled out. *Would you take him with you again?* ᴹᵏ
+Makima looks at the chair Aki left pulled out. **Would you take him with you again?** ᴹᵏ
 
-*Which one?* ᴹ
+**Which one?** ᴹ
 
 She laughs. It gets out before she can think about who'll hear it. Mau goes back to looking at the rain. From the door he would look as if he was waiting for her to give him something more interesting to do.
 
+Aki is at the door. He's come back for the pen he left on her blotter. He stops with his hand on the frame and looks at the room: Makima at her desk with her hand over her mouth, the attaché at the window with his back to her. Neither of them has said a word since he came up the corridor. He'd have heard.
+
+“Your pen,” Makima says, and holds it out. ᴹᵏ
+
+Aki takes it. He looks at the window once more on his way out. Mau is still watching the rain.
+
 * * *
+
+*The same afternoon. Makima's office.*
 
 Denji comes back by himself in time to ask how many days he's supposed to wear the same shirt.
 
@@ -227,20 +241,20 @@ Denji looks at Mau's hands, both of them, as if to find out which one she meant.
 
 “He can do his job,” Makima says. “So can you. That's why you're both here.” ᴹᵏ
 
-*Your right hand?* Mau asks her. ᴹ
+**Your right hand?** Mau asks her. ᴹ
 
-*Do you mind?* ᴹᵏ
+**Do you mind?** ᴹᵏ
 
-*No. I'd like them to put it on the pass.* ᴹ
+**No. I'd like them to put it on the pass.** ᴹ
 
 Power pulls out the chair Aki left by the desk. She sits with all the satisfaction of somebody who's already getting farther than she was downstairs. Denji stays next to the schedule. He has raised his hand to show he has a question and apparently forgotten to say what it is.
 
 Makima gives him time to find it. Mau has come over from the window to pick up his pencil. He stops beside her and sets the point down on the paper so it can't mark the desk.
 
-*I think I've got the address right now,* he tells her. ᴹ
+**I think I've got the address right now,** he tells her. ᴹ
 
 She looks. He has copied all of it, including the apartment number the dispatcher did in smaller figures underneath.
 
-*We can check it when they go,* she says. ᴹᵏ
+**We can check it when they go,** she says. ᴹᵏ
 
 Power has managed to put both elbows on the desk while asking Denji whether he has any idea how long it took her to find him. He tells her he's only just got here. Makima lowers her eyes to the schedule to give them a little longer to finish the argument themselves.

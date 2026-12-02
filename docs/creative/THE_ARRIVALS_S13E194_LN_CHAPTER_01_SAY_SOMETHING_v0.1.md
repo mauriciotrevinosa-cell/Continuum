@@ -13,7 +13,7 @@ Mau calls Makima a second time. He doesn't move his hand from the place where he
 
 A piece of the table comes up beside his elbow. He doesn't see who moved it. He feels the pressure behind him and takes the weight of it on his own Infinity. Something small stops short of the place where it would have reached his neck.
 
-*The aisle,* Ciel says. ᶜ
+**The aisle,** Ciel says. ᶜ
 
 He finds the aisle. Three people are still on their feet. A fourth is moving between the seats to get back to them. A passenger on the floor tries to push a bag away from the place where her knees have come down. Mau gets the bag out from under them. It's after he's done it that he realizes he used Authority without turning his head.
 
@@ -29,11 +29,11 @@ There is still no voice on the other end.
 
 Mau closes that little amount of space too. By the time he puts his hand down, none of the four is breathing. The door at the far end draws a bit of air across the carriage floor. It lifts the end of her report. He sets the tin against the paper with the heel of his shoe to keep it there.
 
-*Makima.* ᴹ
+**Makima.** ᴹ
 
 Somebody behind the seats asks whether the train is going to stop. Mau doesn't know what to say to them. He reaches under Makima's coat again and gets his hand into the same place. He tries watching the underside of his fingers. Every time he looks long enough, he can see the coating on the threads of her shirt. He closes his eyes because none of it can tell him where she is.
 
-*Working,* says Noise. ᴺ
+**Working,** says Noise. ᴺ
 
 There is something for him to wait for now. He can keep still long enough for Noise to finish it. He takes his hand out from where it's caught under her and moves it across the coat to leave Noise the room.
 
@@ -41,13 +41,13 @@ There is something for him to wait for now. He can keep still long enough for No
 
 It takes Ciel two tries to tell him about Aki. The first time Mau hears the name and thinks she's got a place for Makima. He opens his eyes. There's a second picture of the empty seat underneath the one where he's got the weight of her against his arm. He shuts them again.
 
-*The soldier called. Aki's in trouble,* Ciel says. *I can hold the anchor if you need to wait.* ᶜ
+**The soldier called. Aki's in trouble,** Ciel says. **I can hold the anchor if you need to wait.** ᶜ
 
 He can feel that there is a place to go. It would take him away from the spot where he's sitting. He keeps his arm where it is. The report under the tin has come far enough around to show him one corner of his name. His mouth moves. He wants to tell Ciel to keep the point ready and can't tell if he has said it until she tells him she's got it.
 
 Noise has found enough of the shape of Makima to give part of the weight back. Mau feels it in his elbow. Her sleeve is warm in one small place and the rest of it catches up, slowly enough that he has to wait through the time it takes. He puts his hand where she can reach it if she wants it. She has still got her face turned toward the window. He can see the little change in her shoulder when she gets air the first time.
 
-*Mau,* she says. ᴹᵏ
+**Mau,** she says. ᴹᵏ
 
 He waits. The sound arrives all the way through.
 
@@ -67,15 +67,15 @@ He stays. The third breath comes through the link as well as under his hand. Tha
 
 Makima lifts her head. A woman has got as far as the first empty row. She is trying to look past Makima's seat to see whether she has a clear way to the door. Makima tells her which end to go to and asks if she can get somebody from the train to come back with her. The woman moves when she has a sentence she can repeat. Mau watches her get all the way out of the aisle before he turns his head.
 
-*Aki's anchor called,* he tells Makima. ᴹ
+**Aki's anchor called,** he tells Makima. ᴹ
 
-*When?* ᴹᵏ
+**When?** ᴹᵏ
 
-*While you were coming back.* ᴹ
+**While you were coming back.** ᴹ
 
-Her hand rises a little with his as she breathes. *Can you find it?* ᴹᵏ
+Her hand rises a little with his as she breathes. **Can you find it?** ᴹᵏ
 
-*Ciel's holding the point.* ᴹ
+**Ciel's holding the point.** ᴹ
 
 Makima sets her feet flat. Mau takes his hand away and watches her weight stay where she put it. She pushes his blindfold into it and closes his fingers on the fold she tied for him earlier.
 
@@ -83,6 +83,6 @@ Makima sets her feet flat. Mau takes his hand away and watches her weight stay w
 
 He looks at her again, because the place next to her knee is also where her arm fell. Makima puts her hand there on purpose.
 
-*I'm here.* ᴹᵏ
+**I'm here.** ᴹᵏ
 
 Mau ties the cloth. The double row of seats drops to one when he looks for it. He lets Ciel bring Aki's anchor up through the noise of the train, and the little space between his feet and the floor goes dark.

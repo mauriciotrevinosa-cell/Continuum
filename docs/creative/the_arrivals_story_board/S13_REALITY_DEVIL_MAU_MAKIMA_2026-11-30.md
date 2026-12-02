@@ -99,10 +99,10 @@ Llevamos apenas un mes de los cuatro años de la Parte 1. La muerte de Aki cae c
 
 ### 1. El aftermath inmediato (lo siguiente que se escribe)
 - **El reencuentro.** Mau regresa con Makima, o se encuentran, y no la suelta.
-- **"I love you".** Solo se lo han dicho una vez. A partir de aquí da mucho material: Mau se sale de una conversación para decírselo por el vínculo y ella pierde la concentración, o un *I love you* al azar mientras Makima habla con alguien, o al revés.
+- **"I love you".** Solo se lo han dicho una vez. No se reescribe lo anterior: no les hacía falta decirlo, porque cada uno siente lo del otro por el vínculo. Después del tren empiezan a decirlo porque pueden, muchas veces y por el vínculo: Mau se sale de una conversación para decírselo y ella pierde la concentración, o un *I love you* al azar mientras Makima habla con alguien, o al revés.
 - **El informe.** Makima le pide que lo escriba mientras está fresco, y que le cuente bien qué vio la gente.
 - **Fiel al manga en lo esencial.** Aki hace el contrato con el Future Devil y está el funeral. Alguien le pregunta a Mau por qué no pudo salvar a Himeno. Él contesta que a ellos también los atacaron y que por eso tardó.
-- **Intentar recuperar a Himeno.** Mau busca la forma, sin romper reglas que no hayamos roto ya. Si no se puede, se queda muerta. Propuesta de Claude: lo intenta con la rueda, que "recupera lo irrecuperable", y la rueda gira y no devuelve nada. Himeno no era de Mau para perderla; es el primer límite claro de la rueda. **[Verificar con Mauri y en el manga del vault qué pasa con Ghost después de que Snake se lo traga y Mau borra a Snake.]**
+- **Intentar recuperar a Himeno.** Mau busca la forma, sin romper reglas que no hayamos roto ya. Si no se puede, se queda muerta. Decidido por Mauri: la rueda, por definición, se adapta a cualquier fenómeno, así que Mau lo intenta. El problema es que Himeno ya está muerta. Ciel le dice que, si lo hace, solo va a traer un cadáver. **[Verificar con Mauri y en el manga del vault qué pasa con Ghost después de que Snake se lo traga y Mau borra a Snake.]**
 
 ### 2. Tres tramas del respiro
 - **Mau y Makima.** Mau sigue viendo la imagen de Makima muerta y tiene ataques de pánico; es normal. Ella lo siente por el vínculo y entiende por qué. De ahí sale la conversación bonita: que fue la primera vez de los dos. Makima le dice la verdad y Mau le contesta que ya lo sabía. Antes de Mau, Makima nunca tuvo un igual.
@@ -121,13 +121,16 @@ Llevamos apenas un mes de los cuatro años de la Parte 1. La muerte de Aki cae c
 ### 5. Convivencia y Kobeni
 - Reuniones y misiones sin tanto detalle. Mucha convivencia de Mau y Makima: más planes, intentar golf, etc.
 - Alguien los sigue. Mau, todavía medio paranoico, se da cuenta de que es Kobeni.
-- Kobeni no es interés romántico de Mau. Al principio puede darle celos a Makima que lo busque. Luego Makima entiende que Kobeni lo ve como un hermano protector, y Mau la ayuda con sus ataques de ansiedad.
+- Kobeni no es interés romántico de Mau. Al principio Makima siente celos de que lo busque, y Mau los siente por el vínculo ("chinga, qué pedo"), aunque ella los disimule. Mau le dice a Makima que le pregunte a Kobeni cuáles son sus intenciones con él. Kobeni explica: en el hotel creyó que iba a morir, oyó al Devil ofrecerle a Mau una salida, y él se quedó, dijo que nadie iba a morir y lo cumplió. Pide que Mau esté cerca en las misiones. Mau le deja un ancla y le dice que grite solo si de verdad lo necesita. Kobeni lo ve como un hermano protector, y Mau la ayuda con sus ataques de ansiedad.
 - En plena cita se topan con Kobeni sola. No la invitan, pero tampoco la corren: le piden que no le cuente a nadie y que, si quiere preguntarles algo, acuda a ellos. Kobeni acepta.
 
 ### 6. Denji
 - Denji es defectuoso, sin modales ni etiqueta; se rige por sus necesidades y emociones. Por eso cuando Makima le dice que no, no lo entiende.
 - Ahora le cae el peso de que su pasado le costó a Himeno, al menos en su cabeza. Resiente a Mau: dice que sí pudo llegar a tiempo, y lo presiona para que reaccione.
 - Rencor creciente hacia Mau (sobre todo del lado de Denji), con espacio para su relación con Power.
+
+### Ritmo
+Apenas van unos veinte días. Hay que estirar la liga y darle un respiro. Pero si Chainsaw Man empieza a hacer muchas cosas en público, en cuanto se vuelva global entra el arco de los asesinos internacionales. Mau sigue siendo un secreto.
 
 ### 7. El viaje al norte, Chainsaw en las noticias y los asesinos
 - Mau y Makima planean ir al norte. Denji los oye y exige ir.

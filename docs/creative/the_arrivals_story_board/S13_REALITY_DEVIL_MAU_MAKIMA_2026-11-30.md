@@ -143,7 +143,7 @@ Apenas van unos veinte días. Hay que estirar la liga y darle un respiro. Pero s
 - **La intimidad desde ahora.** La única escena descriptiva fue la primera noche. Se llevan hasta la cama, corte, y se retoma al día siguiente. Se vale decir que despiertan sin ropa o que se bañan juntos, sin describirlo. De aquí en adelante solo se da a entender: despiertan juntos, con o sin ropa; tal vez lo hacen al despertar; se sobreentiende. Cuidar la continuidad de la ropa: si se quedaron sin ropa, no se saca nada de un bolsillo. Si Mau saca algo, es del Inventory, o primero se viste.
 - **Las sombras y el Black Heart como cubierta.** La versión que se da es que el contrato de Mau fue obtener el corazón de un Devil. Por eso sus sombras le dicen rey: huelen el corazón. Esto explica las sombras y el "My king" sin revelar Arise.
 
-### Calendario propuesto de Claude, v2 (por aprobar)
+### Calendario propuesto de Claude, v2 (aprobado; cada capítulo del manga se adapta a los cambios que llevamos)
 Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un día y otros juntan varios días en viñetas con fecha. **No hay saltos de semanas.** Las fechas son de 1997; el día 19 es el viernes 14 de marzo. Las carreras de F1 de 1997 dan ritmo al año y una cita fija cada dos semanas: Brasil 30 mar, Argentina 13 abr, San Marino 27 abr, Mónaco 11 may, España 25 may, Canadá 15 jun, Francia 29 jun, Gran Bretaña 13 jul, Alemania 27 jul, Hungría 10 ago, Bélgica 24 ago, Italia 7 sep, Austria 21 sep, Luxemburgo 28 sep, **Japón en Suzuka 12 oct** (van en persona, como se acordó) y Jerez 26 oct.
 
 **Regla de los perros.** Makima tiene unos ocho perros. Tiramisu es el favorito de Mau, pero los demás no desaparecen: paseos, peleas por el sofá, quién duerme dónde. Nombres: solo los ya establecidos (ver ideas de marzo–julio).
@@ -207,7 +207,7 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 - **Casi todos los días terminan juntos en la cama**: cuando están felices, cuando se molestan, uno toma la iniciativa, el otro lo hace en la mañana. Siempre implícito.
 - **Coqueteo en las juntas.** Se coquetean por el vínculo. Alguien propone algo y Makima dice en la junta que no le gusta. Mau, por el vínculo: "En la mañana me estabas rogando que te lo hiciera". Makima tiene que aguantarse la risa, le dice que es un pendejo, y la gente nota que algo pasó.
 
-### Arcos y episodios propuestos por Claude para el tramo marzo–julio (por aprobar)
+### Arcos y episodios propuestos por Claude para el tramo marzo–julio (aprobados por Mauri, 2026-12-02)
 - **Hanami (principios de abril).** Primera cita bajo los cerezos, con todos los perros.
 - **El golpe (estilo Ocean's Eleven).** Recuperar un fragmento de Gun de la bóveda de un coleccionista privado, con equipo armado por Makima: Mau, Kobeni, Arai y, si ya volvió, Himeno. Nadie sale herido, y todo sale demasiado limpio para ser normal.
 - **Golden Week (29 abr–5 may).** Vacaciones cortas; quizá el primer viaje fuera de Tokio.

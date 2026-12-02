@@ -81,6 +81,20 @@ Makima checks the level in Mau's glass. He hasn't spent as much time taking litt
 
 He has decided he wants to find out which part of it they'll notice first if they keep up with Himeno. He raises his glass where she can see it. Makima asks the server to bring two more when there are hands free. Himeno laughs and asks for three.
 
+For a moment, with the glasses coming and the noise of the table all around them, Makima forgets where she is. Mau's plate has the last piece of the ginger dish on it. She reaches across with her chopsticks and takes it, the way she does at home every time he's slow. Mau doesn't look up. He just moves his plate an inch closer to her so she can reach.
+
+Then both of them remember.
+
+It's half a second. Makima's chopsticks stop in the air. Mau's hand stops on the edge of his plate. Neither of them looks at the other.
+
+Himeno is looking at both of them.
+
+Makima eats the piece of pork. She turns to Kobeni and asks whether the train home runs late on Tuesdays. Mau takes his hand off the plate and picks up his glass. Their faces are exactly as polite as they were all evening.
+
+Himeno looks at the plate. She looks at Makima, who is listening to Kobeni with perfect attention. She looks at the glass in her own hand and turns it a little, as if the answer might be written on the bottom.
+
+“I've had more than I thought,” she says to nobody. ᴴⁱ
+
 Kobeni passes an empty dish down to Aki. He puts it aside where nobody will have to reach over him to take it. When she sees he's got enough room to move his arm, she asks him for a bit of the fish. Aki puts some on her plate and pushes the rest toward Power before Power can put her own spoon in it.
 
 * * *

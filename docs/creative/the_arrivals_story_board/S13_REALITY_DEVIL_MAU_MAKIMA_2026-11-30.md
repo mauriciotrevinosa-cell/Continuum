@@ -251,6 +251,10 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 
 - **Escrito hasta el 11 de mayo (V89 #24).** Golden Week en la bahía de Izu (la señora: "your husband", "newlyweds"; la promesa de volver cada año). Vuelta: el rumor se esparció y una niña se fracturó el cráneo; nace el **Devil del rumor** ("el hombre de lentes redondos", hecho de la historia): atrapa a una niña bajo un puente; Makima le quita la mitad que deja caer ("solo atrapa, nunca suelta") y queda bajo su Control en Saitama; le saluda a Mau. Kobeni le regala a Makima peinetas de su madre. **Semilla de melancolía:** Mau piensa "no quiero que esto se acabe" y "quiero recordar esto"; le cuenta a Makima que contó 9,106 estrellas sobre la bahía.
 
+- **Duración de la vida falsa (Mauri, 2026-12-02).** Regresan a la vida real cuando ya llevan unos 10 años en Reality. Por eso los detalles de cada día importan: son lo que Mau se lleva.
+- **"Nunca me pediste ser tu novia" (Mauri, idea para principios de junio, después de que vuelva Himeno).** Llevan unos dos meses juntos. Makima oye a alguien contar que le pidieron ser su novia y se indigna muchísimo con Mau. Mau: no sabía que tenía que hacerlo. Le arma algo bonito y le pide ayuda a Kobeni. Himeno los descubre y se mete, y la cena para dos se vuelve un barecito de cuatro. Detalle clave: Himeno le había prometido a Denji ayudarlo con Makima (V88 #30). Ahora ayuda a Mau, y Denji se da cuenta de que ella ya no lo está ayudando a él.
+- **Cómo vuelve Himeno (decisión de Claude, para fines de mayo).** Makima la revive con el cuerpo que trajo la rueda. Vuelve con su personalidad y sus recuerdos, pero su vida depende del Control de Makima: es libre en el día a día y ata su existencia a Makima. Nunca queda del todo claro cuánto de ella es ella. Escena propuesta: Himeno se sienta en su propia banca conmemorativa.
+
 ### Estructura
 - Cada capítulo del manga da al menos un capítulo nuestro.
 - Además van los capítulos de lo que agregamos y los capítulos extra que no existen en el manga, porque el foco es Mau y Makima en vez de Denji. Se sigue a otros solo cuando hace falta.

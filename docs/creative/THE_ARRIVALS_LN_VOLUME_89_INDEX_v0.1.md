@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E235; Sunday, March 30 to Monday, June 2, 1997 (days 35–99 in Japan), every day covered
-**Chapter files:** 33
+**Coverage:** S13E208–S13E238; Sunday, March 30 to Saturday, June 7, 1997 (days 35–104 in Japan), every day covered
+**Chapter files:** 38
 
 ## Reading order
 
@@ -43,3 +43,8 @@
 | 31 | S13E233 | A Guest on the Sofa | `THE_ARRIVALS_S13E233_LN_CHAPTER_01_A_GUEST_ON_THE_SOFA_v0.1.md` |
 | 32 | S13E234 | The Bench | `THE_ARRIVALS_S13E234_LN_CHAPTER_01_THE_BENCH_v0.1.md` |
 | 33 | S13E235 | The Dead Come to Work | `THE_ARRIVALS_S13E235_LN_CHAPTER_01_THE_DEAD_COME_TO_WORK_v0.1.md` |
+| 34 | S13E236 | Good Morning, Attaché | `THE_ARRIVALS_S13E236_LN_CHAPTER_01_GOOD_MORNING_ATTACHE_v0.1.md` |
+| 35 | S13E236 | What the Ground Makes Them | `THE_ARRIVALS_S13E236_LN_CHAPTER_02_WHAT_THE_GROUND_MAKES_THEM_v0.1.md` |
+| 36 | S13E237 | Everybody's on His Side | `THE_ARRIVALS_S13E237_LN_CHAPTER_01_EVERYBODYS_ON_HIS_SIDE_v0.1.md` |
+| 37 | S13E238 | Four Stools | `THE_ARRIVALS_S13E238_LN_CHAPTER_01_FOUR_STOOLS_v0.1.md` |
+| 38 | S13E238 | A Good Vase | `THE_ARRIVALS_S13E238_LN_CHAPTER_02_A_GOOD_VASE_v0.1.md` |

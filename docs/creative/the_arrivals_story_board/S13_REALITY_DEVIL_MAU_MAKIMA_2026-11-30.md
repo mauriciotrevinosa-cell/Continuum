@@ -168,13 +168,15 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 | 29 | lun 24 mar | El ultimátum de Denji: una cita o renuncia; "jealous piece of shit"; la ventana cruje; Makima le pone la mano en el brazo (escrito: V88 #48). |
 | 29–33 | 24–28 mar | El entrenamiento de Kishibe en viñetas, Denji muriendo una y otra vez con la cara de Mau en la cabeza. Mau aprende a volverse invisible a las cámaras. **Ciel y Noise reparan el doble de Mini Ciel (ya no filtra); los lentes oscuros reemplazan la venda.** |
 | 35 | dom 30 mar | Brasil en la tele, en casa con los perros. |
-| 35–40 | 30 mar–4 abr | Kobeni los sigue. Celos reales de Makima. Kobeni cuenta lo del hotel y recibe su ancla. |
+| 35 | dom 30 mar | Kobeni los sigue en Ueno; celos reales de Makima; Kobeni cuenta lo del hotel, sabe de su ancla y promete guardar el secreto (escrito: V89 #1; esto cubre también el "no le cuentes a nadie" que estaba para San Marino). |
+| 38 | mié 2 abr | Nueva División Especial 4 bajo Kishibe (cap. 34). Angel, compañero de Aki, no puede tocar a Mau: "por fin alguien a quien no puedo lastimar". Aki encuentra el cigarro de Himeno con *Easy revenge!* (en el manga se lo da Ghost; aquí Ghost ya murió). Hanami de noche con los ocho perros (escrito: V89 #2). |
+| *Cotejo caps. 34–35* | | Redada: Aki con Angel entre zombies; Sawatari escupe a Ghost desde Snake y Aki lo mata gracias al cigarro. **En nuestra versión Snake y Ghost ya murieron:** Sawatari llega sin Snake, la redada cambia, y el cigarro ya está con Aki. Kobeni atrapa a Sawatari con un cuchillo ("¿por qué sigues en Seguridad Pública?" "Porque pronto dan los bonos"). |
 | 41–47 | 5–11 abr | **La revancha:** Denji y Aki contra el Katana Man mientras Mau acompaña a Makima, que controla al Katana Man **[cotejar]**. Después, intimidad implícita. |
 | 49 | dom 13 abr | Argentina. Primera vez en el campo de golf (Mau es pésimo). |
 
 **De mediados de abril a julio, semana por semana (con arcos propios para llenar)**
 - **Semanas de abril.** Misión en una escuela con un fragmento de Gun, inspirada en el arranque de JJK: Kobeni y Arai al frente, Mau como garantía.
-- **San Marino (27 abr).** Cita con Kobeni encontrada por casualidad: "no le cuentes a nadie".
+- **San Marino (27 abr).** (El "no le cuentes a nadie" ya pasó en V89 #1.) Fin de semana de ellos; puede salir Kobeni ya como hermanita.
 - **Mayo.** Nace un Devil pequeño del rumor del hombre de la venda; ellos lo crearon, y ninguno quiere matarlo. Subasta yakuza de fragmentos de Gun: Mau y Makima se infiltran, misión de traje.
 - **Mónaco (11 may) y España (25 may).** Fines de semana de ellos.
 - **Junio.** Ejercicio conjunto Tokio–Kioto, adaptado del Kyoto Goodwill Event de JJK. A Mau le prohíben participar, y aun así se nota que está ahí. Kishibe cruza datos.

@@ -140,26 +140,47 @@ Apenas van unos veinte días. Hay que estirar la liga y darle un respiro. Pero s
 
 ### Celos, intimidad y sombras (Mauri, 2026-12-02)
 - **Los celos de Makima son reales.** Los disimula, pero existen, y Mau los siente.
-- **La intimidad desde ahora.** La única escena descriptiva fue la primera noche. De aquí en adelante solo se da a entender: despiertan juntos, con o sin ropa; tal vez lo hacen al despertar; se sobreentiende. Cuidar la continuidad de la ropa: si se quedaron sin ropa, no se saca nada de un bolsillo. Si Mau saca algo, es del Inventory, o primero se viste.
+- **La intimidad desde ahora.** La única escena descriptiva fue la primera noche. Se llevan hasta la cama, corte, y se retoma al día siguiente. Se vale decir que despiertan sin ropa o que se bañan juntos, sin describirlo. De aquí en adelante solo se da a entender: despiertan juntos, con o sin ropa; tal vez lo hacen al despertar; se sobreentiende. Cuidar la continuidad de la ropa: si se quedaron sin ropa, no se saca nada de un bolsillo. Si Mau saca algo, es del Inventory, o primero se viste.
 - **Las sombras y el Black Heart como cubierta.** La versión que se da es que el contrato de Mau fue obtener el corazón de un Devil. Por eso sus sombras le dicen rey: huelen el corazón. Esto explica las sombras y el "My king" sin revelar Arise.
 
-### Calendario propuesto de Claude (por aprobar)
-Fechas de 1997. El día 19 es el viernes 14 de marzo.
-| Días | Fechas | Bloque |
-|---|---|---|
-| 19–20 | 14–15 mar | Reencuentro: Mau no la suelta. Primer *I love you* después del tren. Informe en caliente y lo que vio la gente. Esa noche, el ataque de pánico y la conversación de la primera vez. Despiertan juntos (intimidad implícita). |
-| 20–21 | 15–16 mar | La rueda y Ciel: "solo traerías un cadáver". Funeral de Himeno. Alguien le pregunta a Mau por qué no la salvó. |
-| 21–23 | 16–18 mar | Aki y el contrato con el Future Devil **[cotejar orden en el vault]**. Las anclas: Mau las pone. |
-| 22–26 | 17–21 mar | Junta con los jefes: quién es el attaché. Primeros rumores. La cubierta del corazón de Devil. Mau empieza a elegir quién lo ve. |
-| 24–40 | 19 mar–4 abr | Kishibe entrena a Denji y a Power, con el resentimiento de Denji contra Mau. En paralelo, Makima y Mau con los yakuza: Mau ve cómo controla. Kishibe oye hablar de la venda. |
-| 35–40 | 30 mar–4 abr | Kobeni los sigue. Celos de Makima. Kobeni cuenta lo del hotel y recibe su ancla. |
-| 41–47 | 5–11 abr | La revancha: Denji y Aki contra el Katana Man. Mau acompaña a Makima. Makima controla al Katana Man **[cotejar]**. |
-| abr–jun | — | Respiro largo: convivencia, golf, citas, misiones resumidas. Se topan a Kobeni en una cita. Más *I love you*. Rumores crecientes. |
-| jun–jul | — | Planean ir al norte y Denji exige ir. Chainsaw Man sale en las noticias sin Mau. Entran los asesinos internacionales. |
-| después | — | Denji explota con Mau, la relación se vuelve pública, y entra Reze, a ritmo lento. |
-| ~feb 1999 | — | Gun Devil y muerte de Aki, a la mitad de la Parte 1. |
+### Calendario propuesto de Claude, v2 (por aprobar)
+Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un día y otros juntan varios días en viñetas con fecha. **No hay saltos de semanas.** Las fechas son de 1997; el día 19 es el viernes 14 de marzo. Las carreras de F1 de 1997 dan ritmo al año y una cita fija cada dos semanas: Brasil 30 mar, Argentina 13 abr, San Marino 27 abr, Mónaco 11 may, España 25 may, Canadá 15 jun, Francia 29 jun, Gran Bretaña 13 jul, Alemania 27 jul, Hungría 10 ago, Bélgica 24 ago, Italia 7 sep, Austria 21 sep, Luxemburgo 28 sep, **Japón en Suzuka 12 oct** (van en persona, como se acordó) y Jerez 26 oct.
 
-**Intimidad implícita:** la mañana del día 20; después de la revancha (cierre de tensión); y de vez en cuando en el respiro largo, siempre de paso.
+**Regla de los perros.** Makima tiene unos ocho perros. Tiramisu es el favorito de Mau, pero los demás no desaparecen: paseos, peleas por el sofá, quién duerme dónde. **[Mauri: ¿les ponemos nombre?]**
+
+**Semana 1 después del tren**
+| Día | Fecha | Qué pasa |
+|---|---|---|
+| 19 | vie 14 mar | Tarde: Mau no la suelta. Primer *I love you* después del tren. Informe en caliente: qué vio la gente en el vagón y en la calle. Noche: el ataque de pánico, la plática de la primera vez ("ya lo sabía") y "antes de ti no tenía un igual". Se van juntos a la cama; corte. |
+| 20 | sáb 15 mar | Despiertan sin ropa; lo demás se entiende. Baño juntos, implícito. Mau intenta con la rueda y Ciel le dice "solo traerías un cadáver". Por la noche, los perros los sacan a la fuerza. |
+| 21 | dom 16 mar | Funeral de Himeno. Alguien (¿Aki? ¿Arai?) le pregunta a Mau por qué no la salvó; él contesta que a ellos también los atacaron. Denji lo oye. |
+| 22 | lun 17 mar | Junta con los jefes: quién es el attaché. Makima da la cubierta del corazón de Devil. Primeros rumores en los pasillos. |
+| 23 | mar 18 mar | Aki y el Future Devil **[cotejar]**. Mau pone las anclas, una por una, sin decirle a nadie. |
+| 24–25 | 19–20 mar | Llega Kishibe. Primer día de entrenamiento de Denji y Power. Kishibe ve a Mau de lejos y no le gusta lo que no puede leer. |
+
+**Semanas 2 a 4**
+| Día | Fecha | Qué pasa |
+|---|---|---|
+| 26–27 | 21–22 mar | Makima lleva a Mau con los yakuza. Él ve cómo controla y lo acepta como mal necesario. |
+| 28 | dom 23 mar | **El pique de Denji.** Le da un ultimátum a Makima: si no hace algo por él, se va. Mau se emputa y Denji le dice que es un celoso de mierda. Denji típico. |
+| 29–33 | 24–28 mar | El entrenamiento de Kishibe en viñetas, Denji muriendo una y otra vez con la cara de Mau en la cabeza. Mau aprende a volverse invisible a las cámaras. |
+| 35 | dom 30 mar | Brasil en la tele, en casa con los perros. |
+| 35–40 | 30 mar–4 abr | Kobeni los sigue. Celos reales de Makima. Kobeni cuenta lo del hotel y recibe su ancla. |
+| 41–47 | 5–11 abr | **La revancha:** Denji y Aki contra el Katana Man mientras Mau acompaña a Makima, que controla al Katana Man **[cotejar]**. Después, intimidad implícita. |
+| 49 | dom 13 abr | Argentina. Primera vez en el campo de golf (Mau es pésimo). |
+
+**De mediados de abril a julio, semana por semana (con arcos propios para llenar)**
+- **Semanas de abril.** Misión en una escuela con un fragmento de Gun, inspirada en el arranque de JJK: Kobeni y Arai al frente, Mau como garantía.
+- **San Marino (27 abr).** Cita con Kobeni encontrada por casualidad: "no le cuentes a nadie".
+- **Mayo.** Nace un Devil pequeño del rumor del hombre de la venda; ellos lo crearon, y ninguno quiere matarlo. Subasta yakuza de fragmentos de Gun: Mau y Makima se infiltran, misión de traje.
+- **Mónaco (11 may) y España (25 may).** Fines de semana de ellos.
+- **Junio.** Ejercicio conjunto Tokio–Kioto, adaptado del Kyoto Goodwill Event de JJK. A Mau le prohíben participar, y aun así se nota que está ahí. Kishibe cruza datos.
+- **Canadá (15 jun) y Francia (29 jun).** Planean ir al norte y Denji los oye y exige ir.
+- **Julio.** Chainsaw Man sale en las noticias sin Mau, y entran los asesinos internacionales.
+- **Octubre.** Suzuka en persona.
+- **Después.** Denji explota, la relación se vuelve pública y entra Reze.
+
+**Libertad de arcos.** Se pueden adaptar arcos de otros mangas en estos periodos. Dos reglas: Mau nunca se vuelve mueble, y los cambios tienen peso.
 
 ### 8. Reze, después
 - Reze va después del arco de los asesinos y después de que Denji explote por completo con Mau. Ahí la gente se entera de que Mau y Makima son algo.

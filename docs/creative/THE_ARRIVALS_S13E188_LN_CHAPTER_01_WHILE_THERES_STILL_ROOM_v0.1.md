@@ -111,9 +111,9 @@ Power looks at her empty glass. Then she looks at Denji with enormous satisfacti
 
 “I told *you*,” says Denji. ᴰᵉ
 
-Under the table, Denji sees Makima's shoe touch Mau's ankle once. Neither of them looks at the other. Makima's mouth does something complicated and then goes perfectly still, and Mau goes on dabbing the table as if he hasn't felt a thing.
+Under the table, where nobody can see, Makima's shoe touches Mau's ankle once. Her face stays exactly as it was. Mau goes on dabbing the table as if he hasn't felt a thing.
 
-Denji looks at his chicken for a while after that. Makima has done it without stopping what she was saying about who gets the last of the fish. Denji looks back at Himeno. For a moment he is sitting as straight as Aki.
+Denji looks at the wet spot in front of Mau for a while after that. Makima has done it without stopping what she was saying about who gets the last of the fish. Denji looks back at Himeno. For a moment he is sitting as straight as Aki.
 
 “The cheek,” he says. ᴰᵉ
 

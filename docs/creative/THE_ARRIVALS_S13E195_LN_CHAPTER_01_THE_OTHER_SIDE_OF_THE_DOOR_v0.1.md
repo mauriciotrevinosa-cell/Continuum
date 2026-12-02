@@ -77,7 +77,7 @@ Mau holds Arai still while she says his name and waits for him to hear it. He ca
 
 Kobeni looks at him. Her hands are red to the wrist.
 
-“If you want me to save him, close your eyes,” he says. “Or go and stand with Denji and don't turn round. Pick one.” ᴹ
+“You don't have the clearance for what I'm about to do. If you want me to save him, close your eyes,” he says. “Or go and stand with Denji and don't turn round. Pick one.” ᴹ
 
 She doesn't ask why. She closes her eyes. She keeps one hand on Arai's arm and goes on saying his name, softer now, so he'll know she hasn't gone anywhere.
 

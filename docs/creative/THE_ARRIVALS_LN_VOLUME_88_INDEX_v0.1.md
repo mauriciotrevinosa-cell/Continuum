@@ -1,6 +1,6 @@
 # The Arrivals — Light Novel — Volume 88 Index v0.1
 
-**Status:** LN PRODUCTION DRAFT — the arrival in Japan through the morning of the Kyoto train.
+**Status:** LN PRODUCTION DRAFT — the arrival in Japan through the train, Himeno's funeral and the end of March (#36 on drafted by Claude). Continues in Volume 89.
 **Volume:** 88
 **Season:** 13
 **Coverage:** S13E163–S13E207; February 24 to March 14, 1997, the first nineteen days of Reality

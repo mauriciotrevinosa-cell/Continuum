@@ -121,7 +121,7 @@ Llevamos apenas un mes de los cuatro años de la Parte 1. La muerte de Aki cae c
 ### 5. Convivencia y Kobeni
 - Reuniones y misiones sin tanto detalle. Mucha convivencia de Mau y Makima: más planes, intentar golf, etc.
 - Alguien los sigue. Mau, todavía medio paranoico, se da cuenta de que es Kobeni.
-- Kobeni no es interés romántico de Mau. Al principio Makima siente celos de que lo busque, y Mau los siente por el vínculo ("chinga, qué pedo"), aunque ella los disimule. Mau le dice a Makima que le pregunte a Kobeni cuáles son sus intenciones con él. Kobeni explica: en el hotel creyó que iba a morir, oyó al Devil ofrecerle a Mau una salida, y él se quedó, dijo que nadie iba a morir y lo cumplió. Pide que Mau esté cerca en las misiones. Mau le deja un ancla y le dice que grite solo si de verdad lo necesita. Kobeni lo ve como un hermano protector, y Mau la ayuda con sus ataques de ansiedad.
+- Kobeni no es interés romántico de Mau. Al principio Makima siente celos de que lo busque, y Mau los siente por el vínculo ("chinga, qué pedo"), aunque ella los disimule. Mau le dice a Makima que le pregunte a Kobeni cuáles son sus intenciones con él. Kobeni explica: en el hotel creyó que iba a morir, oyó al Devil ofrecerle a Mau una salida, y él se quedó, dijo que nadie iba a morir y lo cumplió. Pide que Mau esté cerca en las misiones. Mau le confiesa que ya tiene un ancla desde el domingo 23 (ella la sintió) y le dice que grite solo si de verdad lo necesita. Kobeni lo ve como un hermano protector, y Mau la ayuda con sus ataques de ansiedad.
 - **Cómo los detectan (Mauri, 2026-12-02).** Mau detecta que los siguen, sabe quién es y se lo dice a Makima. Makima: puede ser una de sus criaturas. Mau le dice que es Kobeni. Le piden que se lo guarde. Los dos le explican que es la primera relación de ambos y no quieren que la gente se meta, pero si quiere saber o preguntar algo, que se lo digan a ellos. Kobeni acepta.
 - En plena cita se topan con Kobeni sola. No la invitan, pero tampoco la corren: le piden que no le cuente a nadie y que, si quiere preguntarles algo, acuda a ellos. Kobeni acepta.
 
@@ -163,8 +163,9 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 **Semanas 2 a 4**
 | Día | Fecha | Qué pasa |
 |---|---|---|
-| 26–27 | 21–22 mar | Makima lleva a Mau con los yakuza. Él ve cómo controla y lo acepta como mal necesario. |
-| 28 | dom 23 mar | **El pique de Denji.** Le da un ultimátum a Makima: si no hace algo por él, se va. Mau se emputa y Denji le dice que es un celoso de mierda. Denji típico. |
+| 40 aprox. | ~4 abr | **Los yakuza (cap. 33, cotejado):** Makima lleva a Mau. Ella pone sobre la mesa una bolsa con los ojos de las familias de los yakuza ("Public Safety tiene a alguien que puede devolverlos": aquí ese alguien es Mau, con RCT). "Los males verdaderamente necesarios siempre están con collar y bajo el control del Estado." Mau lo ve como mal necesario. Justo antes de la redada (caps. 34–38: Kishibe es capitán de la División Especial 4 con fiends; Sawatari ya no tiene a Snake). |
+| 28 | dom 23 mar | Las seis anclas: Power, Denji, Arai, Kobeni (que lo siente y lo ve), el cajón de Himeno y la de Aki (escrito: V88 #47). |
+| 29 | lun 24 mar | El ultimátum de Denji: una cita o renuncia; "jealous piece of shit"; la ventana cruje; Makima le pone la mano en el brazo (escrito: V88 #48). |
 | 29–33 | 24–28 mar | El entrenamiento de Kishibe en viñetas, Denji muriendo una y otra vez con la cara de Mau en la cabeza. Mau aprende a volverse invisible a las cámaras. **Ciel y Noise reparan el doble de Mini Ciel (ya no filtra); los lentes oscuros reemplazan la venda.** |
 | 35 | dom 30 mar | Brasil en la tele, en casa con los perros. |
 | 35–40 | 30 mar–4 abr | Kobeni los sigue. Celos reales de Makima. Kobeni cuenta lo del hotel y recibe su ancla. |

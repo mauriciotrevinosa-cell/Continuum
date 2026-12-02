@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E229; Sunday, March 30 to Monday, May 19, 1997 (days 35–85 in Japan), every day covered
-**Chapter files:** 27
+**Coverage:** S13E208–S13E231; Sunday, March 30 to Saturday, May 24, 1997 (days 35–90 in Japan), every day covered
+**Chapter files:** 29
 
 ## Reading order
 
@@ -37,3 +37,5 @@
 | 25 | S13E227 | Black Tie | `THE_ARRIVALS_S13E227_LN_CHAPTER_01_BLACK_TIE_v0.1.md` |
 | 26 | S13E228 | The Gala | `THE_ARRIVALS_S13E228_LN_CHAPTER_01_THE_GALA_v0.1.md` |
 | 27 | S13E229 | Lot Fourteen | `THE_ARRIVALS_S13E229_LN_CHAPTER_01_LOT_FOURTEEN_v0.1.md` |
+| 28 | S13E230 | What the American Saw | `THE_ARRIVALS_S13E230_LN_CHAPTER_01_WHAT_THE_AMERICAN_SAW_v0.1.md` |
+| 29 | S13E231 | What an Outside Is For | `THE_ARRIVALS_S13E231_LN_CHAPTER_01_WHAT_AN_OUTSIDE_IS_FOR_v0.1.md` |

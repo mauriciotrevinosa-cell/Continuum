@@ -117,9 +117,11 @@ Tiramisu, who has been waiting five days to sleep on Mau's pillow, is shut in th
 
 *Sunday, May 4.*
 
-There's a shelf in the living room by the television.
+The flat is two floors of an old Western-style building, the second and the third, stone outside, with arched windows and a balcony with a stone rail and a clock on the roof that stopped long before either of them came. Inside, the living room walls are shelves from the floor to the ceiling, every one of them full: books, and videotapes, hundreds of them, films she watched alone on the white sofa for years, night after night, with the dogs on the glass-topped table and the floor and her. Up the wooden stairs at the end of the hall there's a third floor, a long room under the arched windows, that she never knew what to put in, and never did.
 
-It didn't have anything on it when he came. It was just a shelf. Now it has two cinema tickets on it, torn, from *Charade*, propped against the wall. It has two video tapes, one labelled *Melbourne* and one labelled *Brazil*, with a little square drawn in pen beside each title. It has the race calendar he brought home from the lunch counter. It has a cassette with four minutes of piano on it and a dog grumbling at the beginning.
+In the wall of shelves, at eye level, beside the television, there was one shelf with nothing on it when he came.
+
+He doesn't know why it was empty. He's never asked. It was just a shelf. Now it has two cinema tickets on it, torn, from *Charade*, propped against the wall. It has two video tapes, one labelled *Melbourne* and one labelled *Brazil*, with a little square drawn in pen beside each title. It has the race calendar he brought home from the lunch counter. It has a cassette with four minutes of piano on it and a dog grumbling at the beginning.
 
 On Sunday afternoon Makima takes the twelfth paper crane out of her bag, the good one, the one she gave him, and puts it on the shelf beside the tickets.
 

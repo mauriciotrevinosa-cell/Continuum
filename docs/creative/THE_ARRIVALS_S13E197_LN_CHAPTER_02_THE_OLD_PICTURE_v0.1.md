@@ -119,15 +119,19 @@ He takes her hand. The grey dog grumbles at being moved.
 
 It's a long time later, and the dogs are asleep, when she says it.
 
-“That night with the key,” Makima says. “Was it your first time?” ᴹᵏ
+“On the train,” Makima says. “Against the window. Before it went dark. Do you want to know what I thought?” ᴹᵏ
 
-He doesn't need to think about it.
+He doesn't, very much. He waits anyway.
 
-“Yes,” says Mau. ᴹ
+“Nineteen days.” She's looking at the grey dog's back, going up and down. “That's all. Not the Gun Devil. Not the report. Not who'd sign for my body. I thought: I've had him nineteen days.” She's quiet for a moment. “And I thought about the first night. The key. And I thought, I never told him.” ᴹᵏ
 
-“Mine too.” ᴹᵏ
+“Told me what?” ᴹ
 
-She says it simply, and then she waits, and he can feel her waiting to see what he'll do with it. He can feel how much she's been wanting to say it, and how much she's been not saying it, every night since.
+She turns her head and looks at him.
+
+“That it was my first time,” says Makima. “With anybody. Ever.” ᴹᵏ
+
+She says it simply, and then she waits, and he can feel her waiting to see what he'll do with it. He can feel how much she's been wanting to say it, and how much she's been not saying it, every night since; and how close she came, on the train, to never saying it at all.
 
 “I knew,” he says. ᴹ
 
@@ -145,7 +149,15 @@ Makima is very still.
 
 “Not like that.” ᴹ
 
-She looks at him for a long time. Then she looks back at the dogs.
+She looks at him for a long time.
+
+“And you?” she says. ᴹᵏ
+
+“Mine too,” says Mau. ᴹ
+
+“I knew,” says Makima, and for the first time since the train, something in her face lets go and very nearly smiles. ᴹᵏ
+
+Then she looks back at the dogs.
 
 “Before you,” she says, “there wasn't anybody I could—” She stops. Starts again. “Everybody I've ever known has been something I could hold. Or something that was trying to hold me. Something I could put in a drawer. Something that would put me in one.” ᴹᵏ
 

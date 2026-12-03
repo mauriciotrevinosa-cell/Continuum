@@ -119,7 +119,7 @@ Beru bows to her, deeply, from the waist. Then he takes the leads back from the 
 
 Makima is on the step when the patrolman arrives.
 
-It takes him twenty minutes. Somebody called it in. He comes round the corner on foot with his hand on his holster and his face very pale, and stops when he sees her: a woman in a dressing gown with a cup of coffee, standing on the step of a perfectly ordinary block of flats.
+It takes him twenty minutes. Somebody called it in. He comes round the corner on foot with his hand on his holster and his face very pale, and stops when he sees her: a woman in a dressing gown with a cup of coffee, standing on the step of an old stone building with arched windows and a clock on its roof, the kind of building there are hardly any of left in Tokyo.
 
 “Ma'am,” he says. “We had a report. A—” He stops. He doesn't know how to say it. “A Devil. With dogs.” ᵖᵗ
 

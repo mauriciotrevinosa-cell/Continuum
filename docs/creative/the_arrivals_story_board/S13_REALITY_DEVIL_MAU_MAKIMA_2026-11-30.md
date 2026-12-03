@@ -476,7 +476,7 @@ Base: hilos #63–#68 y lo sembrado del 6 al 25 de julio (#29, #81, #87, #90–#
 11. **El Unlimited Void (#66).** Propuesta: esa misma noche, cuando el bando ya se vació. Ciel deja un momento su muñequito y entra a calibrar ("la cita se pausa"). Venda para Himeno y lentes para Kobeni.
 12. **Denji.** Camina a casa con Power sin decir nada y se queda viendo el techo. Al día siguiente: drenaje de Power, Beam, el coraje, la donación, la flor y la cabina (#17–#19).
 
-**Por confirmar con Mauri:** (a) ¿Reze le dice su nombre en Sumida (prometió "next time") o lo guarda para la cabina? (b) El 27 es domingo: ¿el coraje en domingo de guardia o el lunes 28? (c) ¿El Void esa noche o al día siguiente? (d) ¿Quién más reacciona en voz alta al beso?
+**Decidido (Mauri):** (a) Reze guarda su nombre para la cabina; en Sumida se lo vuelve a esquivar. **Por confirmar:** (b) El 27 es domingo: ¿el coraje en domingo de guardia o el lunes 28? (c) ¿El Void esa noche o al día siguiente? (d) ¿Quién más reacciona en voz alta al beso?
 
 ## Decisiones que siguen abiertas
 

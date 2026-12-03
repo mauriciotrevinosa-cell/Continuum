@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E273; Sunday, March 30 to Saturday, July 26, 1997 (days 35–153 in Japan), every day covered
-**Chapter files:** 83
+**Coverage:** S13E208–S13E276; Sunday, March 30 to Tuesday, July 29, 1997 (days 35–156 in Japan), every day covered
+**Chapter files:** 89
 
 ## Reading order
 
@@ -93,3 +93,9 @@
 | 81 | S13E273 | One in a Million | `THE_ARRIVALS_S13E273_LN_CHAPTER_02_ONE_IN_A_MILLION_v0.1.md` |
 | 82 | S13E273 | For Somebody | `THE_ARRIVALS_S13E273_LN_CHAPTER_03_FOR_SOMEBODY_v0.1.md` |
 | 83 | S13E273 | What He Sees | `THE_ARRIVALS_S13E273_LN_CHAPTER_04_WHAT_HE_SEES_v0.1.md` |
+| 84 | S13E274 | Nineteen | `THE_ARRIVALS_S13E274_LN_CHAPTER_01_NINETEEN_v0.1.md` |
+| 85 | S13E274 | The Notebook | `THE_ARRIVALS_S13E274_LN_CHAPTER_02_THE_NOTEBOOK_v0.1.md` |
+| 86 | S13E275 | Lord | `THE_ARRIVALS_S13E275_LN_CHAPTER_01_LORD_v0.1.md` |
+| 87 | S13E275 | A Flower in the Rain | `THE_ARRIVALS_S13E275_LN_CHAPTER_02_A_FLOWER_IN_THE_RAIN_v0.1.md` |
+| 88 | S13E275 | Don't Take It Off | `THE_ARRIVALS_S13E275_LN_CHAPTER_03_DONT_TAKE_IT_OFF_v0.1.md` |
+| 89 | S13E276 | Say It Again | `THE_ARRIVALS_S13E276_LN_CHAPTER_01_SAY_IT_AGAIN_v0.1.md` |

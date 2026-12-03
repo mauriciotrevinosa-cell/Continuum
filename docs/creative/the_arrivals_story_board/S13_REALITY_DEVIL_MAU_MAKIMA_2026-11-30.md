@@ -475,9 +475,11 @@ Base: hilos #63–#68 y lo sembrado del 6 al 25 de julio (#29, #81, #87, #90–#
 9b. **Kobeni y Arai (Mauri, #94).** Ninguno se ha dado cuenta. Mau o Makima pregunta cuánto llevan; Himeno intenta callarlos, tarde; los dos a la vez: "just friends, very good friends". Kobeni, muerta de vergüenza: Mau es un traidor (de chiste); Mau se hace el herido ("it was a joke"). Kobeni, valiente por una vez, le pide salir a comer y platicar bien; Makima invitada; Himeno con cara de perrito abandonado, también; queda un plan de grupo. Sin beso; lo de ellos sigue abierto.
 10. **Las sombras (#66).** Kobeni pregunta. Mau: "So we'd have the day off, they've been covering everything." Makima: el clearance. "¿Un ejército?" "No, son los contratos." Denji: "Your contracts don't have drawbacks."
 11. **El Unlimited Void (#66).** Propuesta: esa misma noche, cuando el bando ya se vació. Ciel deja un momento su muñequito y entra a calibrar ("la cita se pausa"). Venda para Himeno y lentes para Kobeni.
-12. **Denji.** Camina a casa con Power sin decir nada y se queda viendo el techo. Al día siguiente: drenaje de Power, Beam, el coraje, la donación, la flor y la cabina (#17–#19).
+12. **Denji.** Camina a casa con Power sin decir nada y se queda viendo el techo.
+13. **Domingo 27 (Mauri): capítulo de Denji.** Revive el beso, ensaya qué decir y se convence de que es culpa de Mau (que la tiene con él, quizá por miedo). Termina listo para hablar.
+14. **Lunes 28 (Mauri): el coraje.** Denji interrumpe la explicación del drenaje de Power y de Beam. Beam saluda por fin como se debe a Lord Chainsaw. Mau se burla del "Lord" y se ríe en voz alta, y Denji detona. Después: patrulla con Beam, donación, flor, cabina ("My name's Reze") y el café (#17–#19).
 
-**Decidido (Mauri):** (a) Reze guarda su nombre para la cabina; en Sumida se lo vuelve a esquivar. **Por confirmar:** (b) El 27 es domingo: ¿el coraje en domingo de guardia o el lunes 28? (c) ¿El Void esa noche o al día siguiente? (d) ¿Quién más reacciona en voz alta al beso?
+**Decidido (Mauri):** (a) Reze guarda su nombre para la cabina; en Sumida se lo vuelve a esquivar. (b) El coraje va el lunes 28; el domingo es de Denji solo. **Por confirmar:** (c) ¿El Void esa noche o al día siguiente? (d) ¿Quién más reacciona en voz alta al beso?
 
 ## Decisiones que siguen abiertas
 

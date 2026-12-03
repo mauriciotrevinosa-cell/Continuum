@@ -306,7 +306,9 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
     - **Decidido (Mauri).** Mau y Makima se dan cuenta de lo que es Reze: él por sus ojos, ella por ser Makima. Le dan su espacio y actúan como si no supieran.
     - Makima le explica a Mau por qué no hay que intervenir: si Reze hubiera querido, habría matado a Denji en un segundo, y en cambio decidió conocerlo. Y le dice algo como "así a lo mejor ya no te pones tan celoso".
     - Solo si se lo piden le echan un ojo. A Beam le dicen que no intervenga y que no le diga a Denji quién es Reze.
-    - Momento clave: cuando Reze conoce a Mau.
+    - **Momento clave: cuando Reze conoce a Mau.** Ella entra al café sabiendo que la chica que finge ser es una mentira que nadie ve. Se topa con un hombre de lentes redondos que la mira como si la leyera, y él solo le sonríe y le pide un café (propuesta de Claude).
+      - Reze es de las mejores del mundo peleando, y por primera vez siente el miedo de verdad, el que describe Kishibe en V88 #49: ese hombre podría matarlos a todos sin despeinarse y decide no hacerlo.
+      - Y cuando descubre que la única persona a la que él le hace caso es Makima, el miedo crece todavía más. (Mauri, 2026-12-02)
   - **El viaje sale a la luz (Mauri sí quiere el esquí en agosto, en el hemisferio sur).**
     - Con el arco de Reze ya empezado, Denji apenas la conoció y, después del coraje, medio sigue intentando con Makima, explicándole por qué él es mejor que Mau. También le puede contar a Makima de Reze.
     - Entonces llega Mau con una duda sobre el viaje que tienen planeado. Están Power, Aki, Himeno y Kobeni, y a Mau se le olvida no decirlo en voz alta.

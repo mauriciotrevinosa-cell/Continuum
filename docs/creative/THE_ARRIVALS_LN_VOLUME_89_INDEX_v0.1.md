@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E269; Sunday, March 30 to Monday, July 21, 1997 (days 35–148 in Japan), every day covered
-**Chapter files:** 76
+**Coverage:** S13E208–S13E272; Sunday, March 30 to Friday, July 25, 1997 (days 35–152 in Japan), every day covered
+**Chapter files:** 79
 
 ## Reading order
 
@@ -86,3 +86,6 @@
 | 74 | S13E267 | Two Rooms, One Door | `THE_ARRIVALS_S13E267_LN_CHAPTER_01_TWO_ROOMS_ONE_DOOR_v0.1.md` |
 | 75 | S13E268 | The Meeting Bridge | `THE_ARRIVALS_S13E268_LN_CHAPTER_01_THE_MEETING_BRIDGE_v0.1.md` |
 | 76 | S13E269 | Book One Room | `THE_ARRIVALS_S13E269_LN_CHAPTER_01_BOOK_ONE_ROOM_v0.1.md` |
+| 77 | S13E270 | Practice | `THE_ARRIVALS_S13E270_LN_CHAPTER_01_PRACTICE_v0.1.md` |
+| 78 | S13E271 | With Their Own Eyes | `THE_ARRIVALS_S13E271_LN_CHAPTER_01_WITH_THEIR_OWN_EYES_v0.1.md` |
+| 79 | S13E272 | Off Duty | `THE_ARRIVALS_S13E272_LN_CHAPTER_01_OFF_DUTY_v0.1.md` |

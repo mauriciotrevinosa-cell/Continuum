@@ -11,6 +11,7 @@ Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y 
    - **Al día siguiente:** la mañana (durmieron juntos, ella lo manda por el desayuno mientras se baña, conviven, se pican) y las bromas por el link en el trabajo ("this morning you were begging").
    - **Besos y cercanía** siempre además de los "I love you", nunca en su lugar: en casa y donde nadie los ve.
 2b. **La pareja va creciendo (Mauri, 2026-12-03):** Makima cada vez más encimosa y posesiva ("mine", celos, no lo suelta), con intimidad y besos en todo. Mau la consiente a más no poder: sorpresas, regalos, la carga, el desayuno, los recuerdos. Que no se pierda nada de lo ya hablado.
+2c. **Desde Sumida (Mauri, 2026-12-03):** ya no necesitan esconderlo. Besos, caricias y cercanía también frente a la división y en la calle, de la mano en voz alta. Makima sigue siendo Makima (mide, no se desborda en público), pero ya no se guarda la sonrisa. Después del lunes 28 se vuelve más empalagosa y posesiva frente a la gente.
 3. **Órdenes de Makima:** son juego y su forma de pedir. Ya dice "please" y "may I". No volver a explicarlo como si apenas se conocieran.
 4. **Infinity (JJK):** nada toca a Mau sin que él lo elija, ni lluvia, ni lodo, ni polvo, ni las hormigas que pisa. Nunca regresa sucio ni mojado por accidente.
 5. **Quién sabe:**

@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E272; Sunday, March 30 to Friday, July 25, 1997 (days 35–152 in Japan), every day covered
-**Chapter files:** 79
+**Coverage:** S13E208–S13E273; Sunday, March 30 to Saturday, July 26, 1997 (days 35–153 in Japan), every day covered
+**Chapter files:** 83
 
 ## Reading order
 
@@ -89,3 +89,7 @@
 | 77 | S13E270 | Practice | `THE_ARRIVALS_S13E270_LN_CHAPTER_01_PRACTICE_v0.1.md` |
 | 78 | S13E271 | With Their Own Eyes | `THE_ARRIVALS_S13E271_LN_CHAPTER_01_WITH_THEIR_OWN_EYES_v0.1.md` |
 | 79 | S13E272 | Off Duty | `THE_ARRIVALS_S13E272_LN_CHAPTER_01_OFF_DUTY_v0.1.md` |
+| 80 | S13E273 | The First Time | `THE_ARRIVALS_S13E273_LN_CHAPTER_01_THE_FIRST_TIME_v0.1.md` |
+| 81 | S13E273 | One in a Million | `THE_ARRIVALS_S13E273_LN_CHAPTER_02_ONE_IN_A_MILLION_v0.1.md` |
+| 82 | S13E273 | For Somebody | `THE_ARRIVALS_S13E273_LN_CHAPTER_03_FOR_SOMEBODY_v0.1.md` |
+| 83 | S13E273 | What He Sees | `THE_ARRIVALS_S13E273_LN_CHAPTER_04_WHAT_HE_SEES_v0.1.md` |

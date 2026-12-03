@@ -41,7 +41,25 @@ She looks at the pan. She looks at his arms round her. He can feel her decide, a
 
 “Fine,” she says. ᴹᵏ
 
-He picks her up. She lets him. She puts her arms round his neck and doesn't say a word all the way back to the bedroom, and Tiramisu, who had been waiting by the stove with great hope for the fish, watches them go with an expression of utter betrayal.
+He picks her up.
+
+One arm under her knees, one behind her back, the way you'd lift somebody out of water. She lets him. She puts her arms round his neck and her face against his jaw, and the shirt rides up her thighs, and she doesn't pull it down. Tiramisu, who had been waiting by the stove with great hope for the fish, watches them go with an expression of utter betrayal.
+
+She kisses him in the hall. She can't wait for the bedroom. She turns his face with one hand and kisses him while he's still walking, slowly, with her fingers in the hair at the back of his neck, and he walks into the doorframe with his shoulder and doesn't care, and she laughs into his mouth.
+
+He puts her down on the bed. The sheets are still warm from an hour ago.
+
+She doesn't let go of his neck. She pulls him down with her, onto her, and wraps her legs round him, and looks up at him through her hair with the face nobody else gets to see.
+
+“You turned off my rice,” she says. ᴹᵏ
+
+“I turned off your rice.” ᴹ
+
+“Then you'd better make it worth it.” ᴹᵏ
+
+His shirt is the only thing she's wearing. He undoes it from the top, one button and then the next, kissing the skin under each one as it opens, her throat, her collarbone, between her breasts, lower, and she stops making jokes about rice somewhere around the fourth button and arches up off the sheet, and pulls at his own shirt with both hands until he takes it off.
+
+The fifth button he doesn't bother with.
 
 Breakfast is from the Shop. It's very late.
 

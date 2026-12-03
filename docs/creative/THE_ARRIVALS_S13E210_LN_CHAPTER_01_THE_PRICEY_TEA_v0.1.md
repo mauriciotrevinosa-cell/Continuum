@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 5
 **Source episode:** S13E210
-**Continuity state:** Friday, April 4, day forty. Makima takes Mau to the yakuza (manga ch. 33). The boss serves the expensive tea and says he never ordered the hit. Makima wants the names of everyone with a Gun Devil contract, his syndicate's and the others'. He talks about necessary evil. She puts a paper bag on the table: the eyes of their families. When a young man lunges at her, his nose bleeds and he drops. "Public Safety has someone who can put these eyes back the way they were." In this world that someone is Mau, standing behind her chair. "The truly necessary evils are always kept collared and controlled by the State." Mau watches all of it and, for the first time, sees it as necessary. On the drive back he tells her so. She tells him nobody has ever looked at that part of her and stayed. The raid is set for tomorrow.
+**Continuity state:** Friday, April 4, day forty. Makima takes Mau to the yakuza (manga ch. 33). The boss serves the expensive tea and says he never ordered the hit. Makima wants the names of everyone with a Gun Devil contract, his syndicate's and the others'. He talks about necessary evil. She puts a paper bag on the table: the eyes of their families. When a young man lunges at her, his nose bleeds and he drops. "Public Safety has someone who can put these eyes back the way they were." In this world that someone is Mau, standing behind her chair. "The truly necessary evils are always kept collared and controlled by the State." Mau watches all of it and, for the first time, sees it as necessary. On the drive back he tells her so. She tells him nobody has ever looked at that part of her and stayed. The raid is set for tomorrow. That night she undresses first, with the lamp on, and lets him look at all of her.
 
 *When: Friday afternoon, April 4, 1997. A house on a hill outside Tokyo.*
 
@@ -217,7 +217,11 @@ She sits there with his hand holding hers on the gearstick and the hazards ticki
 
 “I know.” ᴹ
 
-“Good.” She takes her hand back, and puts the car in gear, and turns off the hazards, and pulls out into the traffic. “Then I'm buying dinner. Somewhere expensive. With a view.” ᴹᵏ
+“Good.” ᴹᵏ
+
+She leans across the gearstick, on the hard shoulder of the motorway with the hazards going and the lorries rocking the car as they pass, and kisses him. Hard. With both hands on his face. As if she's making sure of something.
+
+Then she takes her hands back, and puts the car in gear, and turns off the hazards, and pulls out into the traffic. “Then I'm buying dinner. Somewhere expensive. With a view.” ᴹᵏ
 
 “We just had a view.” ᴹ
 
@@ -226,3 +230,29 @@ She sits there with his hand holding hers on the gearstick and the hazards ticki
 He laughs. She feels it go through the car. And on the back seat, in its paper bag, folded neatly at the top, sits the thing she's never once in her life been able to show anybody without them leaving.
 
 He hasn't left.
+
+* * *
+
+*Home. Night.*
+
+The restaurant has a view of the bay from the forty-second floor. She doesn't look at it once. She looks at him.
+
+At home, in the bedroom, she turns the lamp on.
+
+She doesn't usually. Most nights it's the streetlight round the curtain, or nothing. Tonight she turns the lamp on, the one by the bed with the yellow shade, and stands in front of him in the middle of the room in its light, and takes her own clothes off.
+
+All of them. Slowly. Not the way she does it when she's teasing him, watching his face. She doesn't watch his face. She just takes them off, one thing and then the next, her jacket and her tie and her shirt and the rest, and folds each one and puts it on the chair, the way she folded the top of the paper bag, and then she stands there with nothing on in the lamplight with her arms at her sides, and lets him look.
+
+He understands what it is. She's done this once today already. She put the worst thing she has on a table and let him look at it.
+
+This is the other thing. The thing nobody else gets to see either.
+
+He looks. He takes his time. She lets him.
+
+“Well?” she says, at last, very quietly. ᴹᵏ
+
+He gets up off the bed and crosses the room and puts his arms round her.
+
+“Still here,” says Mau. ᴹ
+
+She lets out a breath she seems to have been holding since the house on the hill, and starts, with hands that aren't quite steady, on his shirt.

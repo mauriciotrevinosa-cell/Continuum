@@ -208,3 +208,19 @@ Kobeni nods. She smiles at the window. It's the first time Mau has ever seen her
 **She did well,** he tells Makima, down the link. ᴹ
 
 **I know,** says Makima. **I felt you being proud of her from here.** ᴹᵏ
+
+* * *
+
+*Home. Near midnight.*
+
+She's waited up. She's asleep on the sofa in his shirt with a file open on her stomach and Tiramisu across her feet and the lamp still on.
+
+He takes the file off her and puts it on the table. He picks her up. She half wakes in his arms in the hall, the way she does, and puts her arms round his neck because they're there.
+
+“Kobeni,” she says, into his collar, not quite awake. ᴹᵏ
+
+“She did it herself.” ᴹ
+
+“I know.” She kisses his neck, sleepily, and then his jaw, and then finds his mouth and kisses that, slowly, with her eyes still shut, all the way down the hall. “You let her.” ᴹᵏ
+
+He puts her into bed. She doesn't let go of his collar, so he has to get in after her, and she's asleep again before he's got the light off, with her face in his neck and her hand in his shirt.

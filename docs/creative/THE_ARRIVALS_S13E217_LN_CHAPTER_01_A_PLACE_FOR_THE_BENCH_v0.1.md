@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 15
 **Source episode:** S13E217
-**Continuity state:** Saturday 19 and Sunday 20 April, days fifty-five and fifty-six. Saturday at home: he hangs the towel on the rail; she notices and says nothing; he can feel her pleased about it all evening. A film; she falls asleep on him; he carries her to bed. Sunday: Aki has asked them to help him find a place for Himeno's bench. Mau and Makima forget to arrive separately and come round the corner of the park together with a dog each. Makima says they met at the station. Mau says he lives near her. They say it at the same moment. Aki looks at them both and decides not to have heard. They find the place: under a cherry tree by the river, where you can see the smoke go up from the bench and nobody would tell you to put it out.
+**Continuity state:** Saturday 19 and Sunday 20 April, days fifty-five and fifty-six. Saturday at home: he hangs the towel on the rail; she notices and says nothing; he can feel her pleased about it all evening. A film; she falls asleep on him; he carries her to bed. Sunday: Aki has asked them to help him find a place for Himeno's bench. Mau and Makima forget to arrive separately and come round the corner of the park together with a dog each. Makima says they met at the station. Mau says he lives near her. They say it at the same moment. Aki looks at them both and decides not to have heard; at the station he starts to ask where Mau really lives and stops himself: he doesn't want to know yet. They find the place: under a cherry tree by the river, where you can see the smoke go up from the bench and nobody would tell you to put it out. At home, inside the door: "You don't live near me. You live here."
 
 *When: Saturday, April 19, 1997. Home.*
 
@@ -137,11 +137,13 @@ Aki nods. He looks at the two of them again. At the dogs, with their leads still
 
 He turns to go. Then he turns back.
 
-“You don't live near her,” he says to Mau. ᴬᵏⁱ
+“Where do you actually—” he says to Mau, and stops. ᴬᵏⁱ
 
-Mau opens his mouth.
+Mau waits.
 
-“It's fine,” says Aki. “I didn't hear it.” ᴬᵏⁱ
+Aki looks at him for a moment longer. At the glasses. At the grey dog's lead and Tiramisu's, crossed, between the two of them.
+
+“No,” says Aki. “Don't. I don't want to know yet.” ᴬᵏⁱ
 
 He goes through the barrier and up the stairs to his platform, and doesn't look back.
 
@@ -152,3 +154,19 @@ Makima stands at the bottom of the stairs with the grey dog's lead in her hand a
 **So do I,** says Mau. ᴹ
 
 They take the long way home. Once the station is out of sight, she takes his hand, and doesn't let go until their own front door.
+
+She doesn't let go of it then either. She lets the dogs off their leads in the hall and kicks her shoes off and leads him by the hand past the other six, who come to meet them, and stops in the middle of the living room, and turns round.
+
+“*I live near her*,” she says. ᴹᵏ
+
+“You said you met me at the station.” ᴹ
+
+“That was better than *I live near her*.” ᴹᵏ
+
+“It was worse. We said them at the same time.” ᴹ
+
+She looks up at him. Then she puts her hands flat on his chest, and walks him backwards, slowly, step by step, until the backs of his knees hit the sofa and he sits down, and she follows him down onto it, onto his lap, and takes his glasses off.
+
+“You don't live near me,” says Makima, very close. “You live here.” ᴹᵏ
+
+She kisses him. She doesn't stop for a long time. When she does, it's only to pull her jumper over her head, and drop it on the floor, where the grey dog lies down on it, because it smells of the park and of her.

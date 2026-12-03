@@ -5,9 +5,25 @@
 **Volume:** 89
 **Reading order:** 3
 **Source episode:** S13E209
-**Continuity state:** Wednesday, April 2, day thirty-eight. Special Division 4 is rebuilt under Kishibe with fiends and Devils (manga ch. 34). Makima pairs Aki with the Angel Devil, whose touch shortens a person's life. Angel, lazy and wary, finds out that he can't touch the attaché either; nothing reaches him. "Finally, somebody I can't hurt." Aki takes Himeno's cigarettes out of his drawer for the first time and finds one with *Easy revenge!* written on it in her hand. He doesn't light it. Evening: the blossoms are full; Mau and Makima go to see them in the dark with all eight dogs.
+**Continuity state:** Wednesday, April 2, day thirty-eight. Special Division 4 is rebuilt under Kishibe with fiends and Devils (manga ch. 34). Makima pairs Aki with the Angel Devil, whose touch shortens a person's life. Angel, lazy and wary, finds out that he can't touch the attaché either; nothing reaches him. "Finally, somebody I can't hurt." Aki takes Himeno's cigarettes out of his drawer for the first time and finds one with *Easy revenge!* written on it in her hand. He doesn't light it. Evening: the blossoms are full; Mau and Makima go to see them in the dark with all eight dogs. When the last lantern goes out she kisses him under the tree, and at home the petals fall out of her hair onto the bedroom floor.
 
-*When: Wednesday morning, April 2, 1997. Public Safety headquarters.*
+*When: Wednesday morning, April 2, 1997. Home, then Public Safety headquarters.*
+
+She wakes him by putting her cold feet on his shins.
+
+It's deliberate. He knows it's deliberate, because he can feel her down the link being extremely pleased with herself about it, and because when he opens his eyes she's lying there facing him with nothing on and the blanket up to her chin and a perfectly innocent face.
+
+“Sea bream,” she says. ᴹᵏ
+
+“I remember.” ᴹ
+
+“I'm checking.” ᴹᵏ
+
+He reaches for her under the blanket, and she shrieks, quietly, because her feet are still cold and now so are his hands, and Tiramisu barks at the door, and the alarm goes off, and neither of them pays the slightest attention to any of it for a while.
+
+* * *
+
+*Public Safety headquarters.*
 
 The new Special Division 4 meets for the first time in a room that's too small for it.
 
@@ -175,4 +191,20 @@ A petal lands in her hair. He picks it out. Another lands on his knee. Tiramisu,
 
 The petals keep coming down. The lanterns go out one by one along the path, on some timer somewhere, until there's only the light from the city and the light from the pond. They stay until the last one goes out.
 
+When it does, in the dark, she turns to him on the blanket, and lifts Tiramisu's head off her knee, and climbs into his lap, facing him, with her knees either side of him on the blanket and petals in her hair, and kisses him. Slowly. For a long time. With the whole tree turning over their heads and nobody left in the park to see but eight dogs, who have seen it before.
+
 Then they stay a little longer.
+
+* * *
+
+*Home. Late.*
+
+There are petals in her hair when they get in. In her coat collar. One stuck to her cheek, which he takes off with his thumb in the hall.
+
+He takes the rest of them out in the bedroom, one at a time, standing behind her, while she stands very still with her eyes closed. Then he takes her coat off. Then the rest. With every thing he takes off, more petals come out of it, out of her collar, out of her sleeves, out of the fold of her skirt, and drift down onto the bedroom floor, white in the light from the street.
+
+By the time she turns round, there's a small drift of cherry blossom round her feet, and nothing else on her at all.
+
+“You brought the tree home,” says Mau. ᴹ
+
+“Some of it,” says Makima, and pulls his shirt over his head. ᴹᵏ

@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 16
 **Source episode:** S13E218
-**Continuity state:** Monday, April 21, day fifty-seven. Denji comes up to Makima's office to apologise for reaching, as Aki told him to. He does it badly, with Mau at the window, and it still counts. Makima accepts it and tells him so. Denji still can't look at Mau; but on the way out he stops, and says "Aki says you're not my enemy," and leaves before Mau can answer. Later, in a meeting with the second unit, Makima slips: "we watched it last night", about the San Marino preview on television. She sells it as a work review of the Division's footage. Mau, at the window, nearly laughs. The man from Himeno's old unit writes something down.
+**Continuity state:** Monday, April 21, day fifty-seven. Denji comes up to Makima's office to apologise for reaching, as Aki told him to. He does it badly, with Mau at the window, and it still counts. Makima accepts it and tells him so. Denji still can't look at Mau; but on the way out he stops, and says "Aki says you're not my enemy," and leaves before Mau can answer. Later, in a meeting with the second unit, Makima slips: "we watched it last night", about the San Marino preview on television. She sells it as a work review of the Division's footage. Mau, at the window, nearly laughs. The man from Himeno's old unit writes something down. At home she says it again, out loud, in the hall: "We." He kisses her against the wall.
 
 *When: Monday morning, April 21, 1997. Makima's office.*
 
@@ -187,4 +187,10 @@ She takes her hand away from her face.
 
 “We,” says Makima, out loud, in their own hall, with nobody to hear it but eight dogs. ᴹᵏ
 
-It's an order, of a kind. He doesn't know what it's ordering. He does it anyway.
+He kisses her.
+
+He doesn't mean to do it so hard. He puts her back against the wall by the coat hooks, by the two coats, and kisses her with both hands in her hair, and she makes a sound against his mouth that's half a laugh and half something else, and gets her hands inside his jacket.
+
+“Again,” he says. ᴹ
+
+“*We*,” says Makima, against his mouth, and then she's pushing the jacket off his shoulders, and then she's pulling him down the hall by his tie, and saying it all the way, *we, we*, as if she's only just learned the word and can't stop. ᴹᵏ

@@ -25,7 +25,7 @@ Her arm tightens over his chest.
 
 “Then don't.” She doesn't open her eyes. “I'll have it later.” ᴹᵏ
 
-He lies back down. She settles against him with a small satisfied sound, and goes back to sleep, and he lies there with her arm over his chest and her breath on his shoulder and laughs very quietly at the ceiling, for no reason except that she ordered coffee and then refused to let him make it, and he knows exactly why, and so does she.
+He lies back down. Neither of them has a stitch on; the shirt she was wearing last night is somewhere on the floor on his side, and the blanket is mostly on her. She settles against him, skin to skin all down his side, with a small satisfied sound, and goes back to sleep, and he lies there with her arm over his chest and her breath on his shoulder and laughs very quietly at the ceiling, for no reason except that she ordered coffee and then refused to let him make it, and he knows exactly why, and so does she.
 
 * * *
 
@@ -72,6 +72,8 @@ She doesn't say anything. She just looks at him, very close, with her thumbs on 
 “Good.” She leans her forehead against his. “Stay like that.” ᴹᵏ
 
 It's an order. He stays like that.
+
+She kisses him. Then again, slower, with her thumbs still on his cheekbones, and the coffee goes cold on the bedside table for the second time that morning, and neither of them minds.
 
 * * *
 

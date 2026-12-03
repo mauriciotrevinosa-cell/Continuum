@@ -167,4 +167,10 @@ He thinks about it honestly. He feels around for jealousy, the way he felt it in
 
 Her hand finds his in the dark.
 
+She doesn't hold it. She takes it, and lifts it, and puts it on the top button of the shirt she's wearing, his shirt, the one she took off the chair after her bath.
+
+He undoes it. Then the next one. In the dark, slowly, by feel, while she lies very still under his hand and breathes, and he can feel down the link the exact moment she stops thinking about Hell and monsters and the thing in a boy's chest, and thinks about nothing at all except his fingers on the next button.
+
+When the last one's undone she pushes the shirt off her own shoulders and reaches for him.
+
 The rest of the night is theirs.

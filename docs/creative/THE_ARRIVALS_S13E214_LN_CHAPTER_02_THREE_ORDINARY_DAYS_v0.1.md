@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 12
 **Source episode:** S13E214
-**Continuity state:** Monday 14 to Wednesday 16 April, days fifty to fifty-two. Monday: Kishibe passes Mau on the stairs, looks at the watch and the glasses, and says, "Getting comfortable." Tuesday: Power tries the round glasses on Denji in the canteen; Denji says he still can't see what the big deal is; Kobeni brings Mau a cup of tea without being asked and sits with him for the length of it. Makima orders him home early; intimacy implied. Wednesday: the Saitama school file arrives. Makima reads it and decides Kobeni will lead. Mau asks if she's sure. She says she's sure of Kobeni and sure of him.
+**Continuity state:** Monday 14 to Wednesday 16 April, days fifty to fifty-two. Monday: Kishibe passes Mau on the stairs, looks at the watch and the glasses, and says, "Getting comfortable." Tuesday: Power tries the round glasses on Denji in the canteen; Denji says he still can't see what the big deal is; Kobeni brings Mau a cup of tea without being asked and sits with him for the length of it. Makima orders him home early, and gets there ten minutes after him: she left early too. She kisses him against the inside of the front door and undoes his tie on the way down the hall. Wednesday: the Saitama school file arrives. Makima reads it and decides Kobeni will lead. Mau asks if she's sure. She says she's sure of Kobeni and sure of him.
 
 *When: Monday, April 14, 1997. The stairs at headquarters.*
 
@@ -110,6 +110,16 @@ There's a pause. He can feel her look for the cold sharp thing from Ueno. He can
 **Good,** she says, sounding faintly surprised at herself. **Come home early. That's an order.** ᴹᵏ
 
 He goes home early.
+
+He's in the flat at a quarter past four, with the dogs going round his legs, wondering what she wants him home for, when he hears her key in the lock.
+
+She's left early too. She hasn't told anybody. She's still got her bag on her shoulder and her coat buttoned and the face she wears on the top floor, and she comes in and shuts the door behind her and drops the bag on the floor and takes hold of his tie.
+
+“That's what I wanted you home early for,” she says, and backs him up against the inside of the front door, and kisses him. ᴹᵏ
+
+The dogs, who know this routine by now, go and lie down in the kitchen.
+
+She undoes his tie on the way down the hall. He undoes her coat. By the time they get to the bedroom door her jacket's on the hall floor and his shirt is half off one shoulder and she's laughing against his mouth, low, the laugh nobody at headquarters has ever heard, and kicks the door shut behind them with her heel.
 
 * * *
 

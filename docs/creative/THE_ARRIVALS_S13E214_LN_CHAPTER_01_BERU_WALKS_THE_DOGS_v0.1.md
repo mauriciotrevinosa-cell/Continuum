@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 11
 **Source episode:** S13E214
-**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: the wet towel; her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Intimacy implied on Wednesday and Sunday.
+**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: the wet towel; her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Nights together on Wednesday (the gardener), Friday (she takes the watch off him with the glasses), Saturday and Sunday (the bath).
 
 *When: Monday, April 7, 1997. Public Safety headquarters.*
 
@@ -161,7 +161,9 @@ Beru comes back an hour later with all eight dogs, exhausted and happy, and a du
 
 Makima, at the table, puts her face in her hands.
 
-That night, Mau can feel her laughing about it in her sleep.
+That night in bed she's still laughing about it. She lies on top of him with her chin on his chest and says *a gardener* every few minutes, and shakes, and he says *it seemed kinder*, in Beru's voice, and she has to hide her face in his neck. Somewhere in the middle of it she stops laughing and kisses his neck instead, and then his jaw, and then she sits up on him in the dark and pulls her nightdress off over her head.
+
+Afterwards, asleep, he can feel her still laughing about it in her dreams.
 
 * * *
 
@@ -257,6 +259,14 @@ He can feel it. Nobody's ever said that to her. Nobody's ever been near enough. 
 
 He's quiet. He keeps his chin on her shoulder. The watch ticks against his wrist.
 
+That night, in bed, she takes the glasses off him, by the arms, the way she always does now. Then she takes his wrist and undoes the strap of the watch and takes that off too, and puts them side by side on the table by the bed.
+
+“Now you don't know what time it is,” she says. ᴹᵏ
+
+“I always know what time it is.” ᴹ
+
+“Not tonight,” says Makima, and turns off the lamp. ᴹᵏ
+
 * * *
 
 *Saturday, April 12. Home. Rain.*
@@ -270,6 +280,10 @@ At four in the afternoon she falls asleep with her head on his stomach. He doesn
 At six she wakes up and says, without opening her eyes, “Dinner.” ᴹᵏ
 
 He makes dinner.
+
+At nine she puts her book down and says, in exactly the same voice, “Bed.” ᴹᵏ
+
+It isn't about sleeping. He can tell from the voice, and from the way she's already standing up and holding out her hand, and from the way she starts on his buttons in the hall before they've got anywhere near the bed.
 
 * * *
 
@@ -325,12 +339,18 @@ She laughs into his shoulder.
 
 He hits the next one into the pond. He doesn't care at all.
 
+On the ninth green, with nobody behind them and the clubhouse out of sight over the hill, he finally sinks a putt. It's his eleventh shot on the hole. He turns round with his arms up as if he's won something, and she drops her club on the grass and comes across the green and kisses him, properly, with both hands in his hair, for sinking a putt in eleven.
+
+“That's for the cow,” she says. ᴹᵏ
+
 * * *
 
 *Home. Night.*
 
 The Argentine Grand Prix is on the tape. Villeneuve wins it in the Williams. Mau has decided that he likes Villeneuve, because Villeneuve looks like he doesn't care what anybody thinks, and Makima has decided that she likes Schumacher, because Schumacher looks like he cares what everybody thinks and has decided to beat them anyway.
 
-They argue about it on the sofa. They argue about it in the bath. They're still arguing about it, very quietly, in the dark, a long time later.
+They argue about it on the sofa. They argue about it in the bath, where she lies back against his chest in the hot water with her knees up and her head on his shoulder and tells him, very reasonably, that Villeneuve's hair is a disgrace. He tells her Schumacher's chin could open tins. She turns round in the water to argue it to his face, and the water slops over the side, and Tiramisu, lying on the bath mat, gets up offended and leaves, and they don't notice, because by then she's kneeling astride him in the bath with her wet hair falling round both of them and isn't arguing about anything.
+
+They're still arguing about it, very quietly, in the dark, a long time later.
 
 Then they aren't.

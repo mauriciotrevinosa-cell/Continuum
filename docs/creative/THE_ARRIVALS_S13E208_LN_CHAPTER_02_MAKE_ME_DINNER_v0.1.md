@@ -5,9 +5,25 @@
 **Volume:** 89
 **Reading order:** 2
 **Source episode:** S13E208
-**Continuity state:** Monday 31 March and Tuesday 1 April, days thirty-six and thirty-seven. Monday: the glasses at work. A clerk calls him "the man in the round glasses" to his face; Denji comes up from Kishibe's lot with both arms broken and asks if he's blind now; Kobeni says good morning to him for the first time. Tuesday: Makima has a very bad day upstairs. She comes home and orders dinner, the bath, and him on the sofa. He buys the wrong fish, and they have their first argument, completely stupid and mostly for fun; she's enjoying being outraged about mackerel after a day of being pleasant upstairs. I love you in the middle of drying the dishes.
+**Continuity state:** Monday 31 March and Tuesday 1 April, days thirty-six and thirty-seven. Monday: she puts the glasses on him herself in the hall before work, the way she takes them off at night. The glasses at work. A clerk calls him "the man in the round glasses" to his face; Denji comes up from Kishibe's lot with both arms broken and asks if he's blind now; Kobeni says good morning to him for the first time. Tuesday: Makima has a very bad day upstairs. She comes home and orders dinner, the bath, and him on the sofa; then, in the doorway of the steaming bathroom, she asks him to get in with her, and says please. He buys the wrong fish, and they have their first argument, completely stupid and mostly for fun; she's enjoying being outraged about mackerel after a day of being pleasant upstairs. I love you in the middle of drying the dishes.
 
-*When: Monday, March 31, 1997. Public Safety headquarters.*
+*When: Monday, March 31, 1997. Home, then Public Safety headquarters.*
+
+In the hall, at a quarter past eight, with her coat on and her bag over her shoulder and the dogs milling round their legs, she takes the round glasses out of his breast pocket before he can.
+
+She unfolds them. She puts them on him, by the arms, carefully, the way she takes them off at night, and settles them on his nose with one finger.
+
+“There,” she says. ᴹᵏ
+
+“You take them off,” he says. “I put them on.” ᴹ
+
+“I changed my mind.” She looks at him through them, at the two dark circles where his eyes are. “I do both.” ᴹᵏ
+
+She kisses him, in the hall, quickly, with her hand flat on his chest. Then she opens the door, and by the time they're at the bottom of the stairs she's the head of the Special Division again, and he's her attaché, a correct distance behind.
+
+* * *
+
+*Public Safety headquarters.*
 
 The man in the round glasses, they call him.
 
@@ -97,7 +113,19 @@ He looks at her. She's standing in the middle of the room with her hands at her 
 
 He runs the bath. He puts dinner on the table. He sits on the sofa and doesn't go anywhere.
 
-She eats dinner. She has the bath. She comes and lies on the sofa with her head in his lap and her eyes closed and doesn't say anything at all, and he puts his hand in her hair and leaves it there, and doesn't go anywhere.
+She eats dinner. He runs the bath while she's eating, and when it's full and the bathroom is white with steam she comes and stands in the doorway of it, in her stockinged feet, and looks at the water, and then at him, kneeling by the tub testing the temperature with his hand.
+
+She doesn't say *get in*. Not in that voice.
+
+“Will you get in with me?” she says. ᴹᵏ
+
+He looks up.
+
+“Please,” says Makima, quite quietly. ᴹᵏ
+
+It's the other voice. The one she keeps for him. After a whole day of the first one, it sounds smaller than usual, and more tired, and he gets up off his knees without a word and starts on the buttons of her blouse, and she stands there and lets him, with her eyes shut, and leans her forehead on his shoulder halfway down.
+
+Afterwards, with her hair wet and his shirt on and nothing else, she comes and lies on the sofa with her head in his lap and her eyes closed and doesn't say anything at all, and he puts his hand in her hair and leaves it there, and doesn't go anywhere.
 
 That part goes fine.
 
@@ -180,3 +208,13 @@ He's holding a bowl under the tap. He doesn't stop.
 **I know.** ᴹ
 
 She puts the plate in the cupboard. She doesn't take her hand off his back for the rest of the washing up.
+
+When the last bowl's in the rack she turns him round by the shoulders, with the tea towel still over hers, and puts her arms round his neck.
+
+“Sea bream,” she says. ᴹᵏ
+
+“Tomorrow.” ᴹ
+
+“And tonight?” ᴹᵏ
+
+“Tonight you got the wrong fish,” says Mau, “and you were very brave about it,” and picks her up, and she laughs into his neck all the way down the hall.

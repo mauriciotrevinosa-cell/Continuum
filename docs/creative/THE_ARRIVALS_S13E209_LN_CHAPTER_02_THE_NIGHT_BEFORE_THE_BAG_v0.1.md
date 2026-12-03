@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 4
 **Source episode:** S13E209
-**Continuity state:** Thursday, April 3, day thirty-nine. The day before the yakuza. Makima spends the afternoon in the cold store in the basement and comes up with a paper bag. Mau feels its weight and doesn't ask. At home she's quiet; she tells him tomorrow he'll see something about her that people don't stay for. He says he'll stand behind her chair. She orders him to hold her, and he does, all night, and she sleeps badly and then well.
+**Continuity state:** Thursday, April 3, day thirty-nine. The day before the yakuza. Makima spends the afternoon in the cold store in the basement and comes up with a paper bag. Mau feels its weight and doesn't ask. At home she's quiet; she tells him tomorrow he'll see something about her that people don't stay for. He says he'll stand behind her chair. She asks him to hold her, in the small voice, and he does, all night, and she sleeps badly and then well.
 
 *When: Thursday, April 3, 1997. Public Safety headquarters, then home.*
 
@@ -55,7 +55,7 @@ She looks at the book in her lap.
 
 He's quiet for a long time.
 
-He thinks about what he knows of her. A woman who bought a starving boy breakfast and put a saucer over his cup so the steam would have somewhere to go. A woman who breathes with him on the kitchen floor with his hand on her ribs. A woman who signs a body over to her own name twice, so nobody can move it without asking her. A woman who orders him to brush her hair because she doesn't know how else to say *touch me*.
+He thinks about what he knows of her. A woman who bought a starving boy breakfast and put a saucer over his cup so the steam would have somewhere to go. A woman who breathes with him on the kitchen floor with his hand on her ribs. A woman who signs a body over to her own name twice, so nobody can move it without asking her. A woman who plays the chief on her own sofa on Saturdays and then, in the bath, in the other voice, says *please*.
 
 He knows she's other things too. He's felt them. The young man in the long room, going down like a cup. He hasn't seen that yet, but he's felt the shape of it under everything, the way you feel the cold under a frozen pond.
 
@@ -77,7 +77,9 @@ She looks at it for a long time.
 
 “Hold me,” she says. ᴹᵏ
 
-It's an order. It's the same voice. It means exactly what it always means.
+Not in the office voice. Not even in the Saturday one. In the smallest voice he's heard from her yet, the one that sounds as if it's been kept in a drawer.
+
+He puts the book on the floor and holds her.
 
 * * *
 
@@ -99,8 +101,8 @@ She looks up at Mau.
 
 “No.” ᴹ
 
-She looks at him for a moment longer. Then she lets go of his shirt, very slowly, one finger at a time.
+She looks at him for a moment longer. Then she lets go of his shirt, very slowly, one finger at a time, and puts her hand on his face instead, and kisses him. Not long. Just enough to say it.
 
-“Make me coffee,” she says. ᴹᵏ
+“Make me coffee,” she says, against his mouth, in the Saturday voice, on a Friday, because she needs the joke this morning more than she needs the coffee. ᴹᵏ
 
 He gets up and makes her coffee.

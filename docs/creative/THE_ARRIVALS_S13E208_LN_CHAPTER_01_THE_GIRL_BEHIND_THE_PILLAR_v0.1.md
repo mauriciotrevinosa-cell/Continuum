@@ -5,9 +5,27 @@
 **Volume:** 89
 **Reading order:** 1
 **Source episode:** S13E208
-**Continuity state:** Sunday, March 30, day thirty-five. Mau and Makima spend the day out in Ueno: the park, the first early blossoms, a teahouse. From the station on, Mau knows they're being followed. Makima thinks it may be one of her creatures. It's Kobeni. Makima's jealousy is real and he feels it through the link. He tells her to ask Kobeni what she wants with him. Kobeni, caught behind a pillar, explains: at the hotel she thought she was going to die, heard the Devil offer him a way out, and he stayed, said nobody would die, and kept his word. Last Sunday she felt something go into her shadow and saw him across the street. She asks him to be near her on missions. He tells her the anchor is already there; she should scream only if she really needs him. They ask her to keep what she's seen to herself: it's the first relationship for both of them, and they don't want anyone meddling; if she wants to ask anything, she should ask them. She agrees. Makima understands Kobeni sees him as an older brother. Brazil Grand Prix on tape at night.
+**Continuity state:** Sunday, March 30, day thirty-five. They wake with nothing on and nearly don't go out. Mau and Makima spend the day out in Ueno: the park, the first early blossoms, a teahouse. From the station on, Mau knows they're being followed. Makima thinks it may be one of her creatures. It's Kobeni. Makima's jealousy is real and he feels it through the link. He tells her to ask Kobeni what she wants with him. Kobeni, caught behind a pillar, explains: at the hotel she thought she was going to die, heard the Devil offer him a way out, and he stayed, said nobody would die, and kept his word. Last Sunday she felt something go into her shadow and saw him across the street. She asks him to be near her on missions. He tells her the anchor is already there; she should scream only if she really needs him. They ask her to keep what she's seen to herself: it's the first relationship for both of them, and they don't want anyone meddling; if she wants to ask anything, she should ask them. She agrees. Makima understands Kobeni sees him as an older brother. Brazil Grand Prix on tape at night; Villeneuve wins, and she says his Canadian has earned him a prize.
 
-*When: Sunday, March 30, 1997. Ueno.*
+*When: Sunday, March 30, 1997. Home, then Ueno.*
+
+They nearly don't go.
+
+She wakes first, for once, and he wakes to her watching him, lying on her front with her chin on his chest and nothing on and the blanket somewhere round their knees, the way it ended up last night. His glasses are on the table where she put them. The world is sharp and she's the sharpest thing in it.
+
+“The blossoms,” she says. “You wanted to see the blossoms.” ᴹᵏ
+
+“I did.” ᴹ
+
+“They're early in Ueno. A few of them. The rest of Tokyo won't be out for a week.” ᴹᵏ
+
+“Then we should go.” ᴹ
+
+“We should,” Makima agrees, and doesn't move, and kisses the middle of his chest, and then a bit higher, and it's eleven before either of them finds their clothes.
+
+* * *
+
+*Ueno.*
 
 He knows from the station.
 
@@ -15,7 +33,9 @@ It isn't hard. Ueno station on a Sunday morning is a river of people, all of the
 
 Mau doesn't look round. He doesn't need to. The glasses take the edge off the world, but they don't take it away.
 
-**We're being followed,** he says. ᴹ
+In the park, under the first tree that has any blossom on it at all, she stops, and pulls his head down by the collar, and kisses him, quickly, on the mouth, with the pale early flowers over them and a hundred people going past who aren't looking. It's the kind of thing she'd never do within a mile of headquarters. Ueno is a long way from headquarters.
+
+**We're being followed,** he says, when she lets go. ᴹ
 
 Makima doesn't look round either. She's holding his hand. They've come out into the park, into the wide avenue under the cherry trees, and she's looking up at the branches.
 
@@ -256,3 +276,19 @@ On the screen a Williams goes past a Ferrari on the inside, and Tiramisu barks a
 **That's why.** ᴹ
 
 Makima thinks about that. Then she leans against him and watches the rest of the race without saying anything, and he can feel her thinking about it all the way to the chequered flag.
+
+It's Villeneuve. The blue and white car, his car, the one he decided on in the first ten minutes of the first race he ever saw, comes round the last corner in front and takes the flag, and Mau, who has no idea why this matters to him and has stopped asking, sits up and makes a noise.
+
+Makima looks at him.
+
+“Your Canadian won,” she says. ᴹᵏ
+
+“He did.” ᴹ
+
+She turns the television off with the remote. In the sudden quiet she gets up off the sofa, and turns round, and stands in front of him in his shirt with the remote still in her hand.
+
+“Then you've earned a prize,” says Makima. ᴹᵏ
+
+She drops the remote on the cushion. She takes his glasses off, by the arms, and folds them. She puts one knee on the sofa beside him, and then the other, and settles in his lap, and starts, very slowly, from the top, on the buttons of the shirt she's wearing, watching his face the whole time, the way she watched it in the teahouse when she decided to say *the first time for both of us* out loud to somebody else.
+
+He doesn't look at anything else for the rest of the night.

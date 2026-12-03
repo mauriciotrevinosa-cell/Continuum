@@ -498,6 +498,14 @@ Base: hilos #63–#68 y lo sembrado del 6 al 25 de julio (#29, #81, #87, #90–#
 - **Confirmado (Mauri):** el "Close your eyes" al curar la mano, y Beam como testigo que alimenta el rumor de los Devils (#23).
 - **Notas de Claude.** Beam vio a Mau romperle el brazo a Lord Chainsaw sin moverse: eso alimenta el rumor de los Devils que comparan a Mau con Pochita (#23). La plática de Makima y Mau después de la junta puede ser donde ella dice en voz alta lo de Pochita ("he never looked at me"). Curar la mano: aplica la regla del RCT en otros (2026-12-01). Los presentes cierran los ojos o salen; es la regla del clearance de Makima. Mau puede decir "Close your eyes" a todos, Denji incluido, y la oficina entera obedece en medio del coraje.
 
+**La plática con los jefes (Mauri, 2026-12-03). Sexto piso, después del coraje (propuesta: miércoles 30 de julio).**
+- **Para qué.** Cimentar aún más el tramo de en medio hacia Mau: de aquí a Aki, todo gira en cómo detenerlo.
+- **Qué les llegó y qué intentan (base de Claude).** El beso de Sumida, el brazo de Chainsaw man en la oficina de Makima (Beam ya lo cuenta), los americanos preguntando por el de lentes, y un expediente que no existe antes del 24 de febrero. Quieren separarlos: pasar a Mau a la División Uno o a enlace con los americanos, o presionar a uno a través del otro.
+- **Cómo va.** Mau escucha con toda la calma del mundo. Makima dice que no. Kishibe los defiende por alguna razón; Mau le va a deber algo. Mau explica tranquilo: la única persona a la que le hace caso es Makima, porque es su attaché. Si otra división lo quiere, puede pedir sus servicios, y queda a discreción de Makima si va o no. Su trabajo no es hacer el de ellos: él es una garantía de que la gente con la que trabaja no muera. Ahí se detiene.
+- **La amenaza.** Alguien dice: "¿Y si no estamos de acuerdo?" Mau: "Van a intentar detenerme." Parpadean, y Mau ya está al lado de uno de ellos. Muy calmado, le dice que si intentan hacerle algo a Makima no los va a matar a ellos, eso sería muy fácil: sus familias pagarían el precio, porque ellos le quieren quitar a su familia, y entonces es lo justo. Parpadean y Mau está en la puerta: "This wasn't fun." Se va.
+- **Después.** Makima lo encuentra flotando con Sky al sol, platicando con Kobeni, Himeno y Aki de su siguiente misión.
+- **Notas de Claude.** Es la cima del endurecimiento de Mau (#27, #50, la tesis del control): amenaza familias con la misma calma con que pide un café. Que Makima no lo haya dicho y él sí invierte los papeles en el sexto piso. Kishibe, al defenderlos, gana un favor que cobrará; deja abierto de qué lado queda.
+
 **Decidido (Mauri):** (a) Reze guarda su nombre para la cabina; en Sumida se lo vuelve a esquivar. (b) El coraje va el lunes 28; el domingo es de Denji solo. **Por confirmar:** (c) ¿El Void esa noche o al día siguiente? (d) ¿Quién más reacciona en voz alta al beso?
 
 ## Decisiones que siguen abiertas

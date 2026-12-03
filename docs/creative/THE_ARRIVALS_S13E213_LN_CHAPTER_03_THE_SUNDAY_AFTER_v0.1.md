@@ -77,7 +77,7 @@ She kisses him. Then again, slower, with her thumbs still on his cheekbones. The
 
 He puts his hands on her hips. She's in nothing but the blanket she's pulled round her shoulders, and when he moves his hands up under it she lets it slide off her shoulders and down onto his legs, and leans in, all of her, warm against him from his chest to his knees, and he stops thinking about birds at all.
 
-They make love sitting up against the headboard, her in his lap, slowly, foreheads together, with him still half laughing about the birds and then not laughing at all.
+They make love sitting up against the headboard, her in his lap, slowly, foreheads together, with him still half laughing about the birds and then not laughing at all. Afterwards she stays in his lap with her forehead against his and asks him to tell her about the birds again, and laughs all over again when he does.
 
 The coffee goes cold on the bedside table for the second time that morning, and neither of them minds.
 

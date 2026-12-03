@@ -101,7 +101,7 @@ She looks up.
 
 She looks at him a moment longer. Then she goes back to her paperwork, and he can feel something in her settle, very quietly, like a bird folding its wings.
 
-That night she tells him more. Not all of it. More than Kishibe will ever get. She tells it in bed with her head on his chest, and when she's finished she lifts her head and looks at him for a long time, waiting, the way she waited in the car on the motorway. He kisses her. She makes love to him as if she's paying back something she owes, and he tells her she doesn't owe him anything, and she says *I know*, and doesn't stop.
+That night she tells him more. Not all of it. More than Kishibe will ever get. She tells it in bed with her head on his chest, and when she's finished she lifts her head and looks at him for a long time, waiting, the way she waited in the car on the motorway. He kisses her. She makes love to him as if she's paying back something she owes, and he tells her she doesn't owe him anything, and she says *I know*, and doesn't stop. Afterwards she sleeps with her face in his neck, and for once doesn't dream about anybody turning away.
 
 * * *
 
@@ -195,4 +195,4 @@ He doesn't put the glasses back on.
 
 She kisses him. She pulls his tie loose with one hand while she does it, and drops it somewhere in the footwell, and starts on his collar, and he finds the buttons of her coat, all six of them, and then the ones under it, and she laughs against his mouth because his hands are faster than they've ever been, still lit up from the underpass, and hers can't keep up.
 
-The car park is empty. The windows fog up. They make love in the back of the car with his coat round her shoulders, cramped and laughing, and her knee hits the door handle twice, and they don't drive home for quite a while.
+The car park is empty. The windows fog up. They make love in the back of the car with his coat round her shoulders, cramped and laughing, and her knee hits the door handle twice, and they don't drive home for quite a while. When they do, she's in his coat with not much under it, and the man in the booth at the barrier very carefully doesn't look.

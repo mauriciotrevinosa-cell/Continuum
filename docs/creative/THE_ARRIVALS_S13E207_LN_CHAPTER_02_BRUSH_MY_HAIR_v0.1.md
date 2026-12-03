@@ -61,7 +61,7 @@ His shirt is the only thing she's wearing. He undoes it from the top, one button
 
 The fifth button he doesn't bother with.
 
-They make love in the warm sheets with the smell of burnt rice coming down the hall, and once she tells him *slower*, and once she tells him *don't you dare stop*, and he does exactly what he's told both times.
+They make love in the warm sheets with the smell of burnt rice coming down the hall, and once she tells him *slower*, and once she tells him *don't you dare stop*, and he does exactly what he's told both times. Afterwards she lies on her front across the bed with her chin on her hands and says, *rice*, and he goes to find the Shop.
 
 Breakfast is from the Shop. It's very late.
 
@@ -209,6 +209,6 @@ She's sitting on the edge of the bed. She reaches up and takes his glasses off, 
 
 That one isn't an order at all. He can hear the difference. He kisses her.
 
-She makes love to him sitting on the edge of the bed, in his lap, with her arms round his neck and her mouth by his ear, telling him what she wants in the small voice, the one that isn't an order at all.
+She makes love to him sitting on the edge of the bed, in his lap, with her arms round his neck and her mouth by his ear, telling him what she wants in the small voice, the one that isn't an order at all. Afterwards she stays in his lap with her arms round his neck and says *thank you* in that voice, and then, in the Saturday one, *now make tea*.
 
 Tiramisu, for once, is not allowed to settle anything.

@@ -49,7 +49,7 @@ She kisses him. Her hair comes down round both their faces like a curtain and sh
 
 Tiramisu leaves the doorway in protest.
 
-They make love in the grey light, slowly, with her hair all over the pillow and her hands in his, and she tells him when she wants him closer, and laughs when the old bed creaks, and doesn't stop. The rest of the morning goes the way their mornings go: slowly, with the blanket on the floor.
+They make love in the grey light, slowly, with her hair all over the pillow and her hands in his, and she tells him when she wants him closer, and laughs when the old bed creaks, and doesn't stop. Afterwards they lie there tangled, getting their breath back, and she says into his neck, *less than yesterday*, about the checking, and he laughs. The rest of the morning goes the way their mornings go: slowly, with the blanket on the floor.
 
 * * *
 

@@ -277,7 +277,7 @@ She feels it land. She puts the cup down on the table.
 
 “Then I'll practise,” she says, and kisses him, and starts on his buttons with her other hand. ᴹᵏ
 
-They make love on the sofa with the chipped cup on the table beside them, and for the rest of the night she doesn't try to hold anything up but him.
+They make love on the sofa with the chipped cup on the table beside them, and for the rest of the night she doesn't try to hold anything up but him. Afterwards, lazily, from the sofa, she holds the cup out at arm's length one more time and lets go, and it drops on the rug, and she laughs into his shoulder and doesn't care.
 
 * * *
 

@@ -273,7 +273,7 @@ In the dark, without the glasses and without the watch, he can only tell the tim
 
 He pushes the nightdress up. She lifts her arms. It goes somewhere over the end of the bed, onto a dog, who sighs.
 
-They make love in the dark without any idea of the time, and she finds she likes that more than she expected to.
+They make love in the dark without any idea of the time, and she finds she likes that more than she expected to. Afterwards she asks him what time it is, and he has to admit he doesn't know, and she's delighted.
 
 He doesn't know what time it is for the rest of the night.
 

@@ -355,4 +355,4 @@ She steps out of it. She turns round. She starts on his bow tie, the one the tai
 
 “No,” says Makima, and pushes the jacket off his shoulders. “I didn't.” ᴹᵏ
 
-They make love with the dark dress on the floor and the comb on the dresser and the lights of the city coming in round the curtain, and her sore feet forgotten.
+They make love with the dark dress on the floor and the comb on the dresser and the lights of the city coming in round the curtain, and her sore feet forgotten. Afterwards she lies across him in the dark with her sore feet on his shins and tells him it was eleven times, she counted, and he says sorry, and she says she isn't.

@@ -117,7 +117,7 @@ He takes his time. Her face first, the one face, with nothing under it. Then the
 
 Then he puts his mouth where he's looking. Her shoulder. Her collarbone. The place under her breast where his hand went on the train, where her ribs move when she breathes. She breathes in, sharply, and her fingers go into his hair, and she pulls him up to her mouth and kisses him like somebody who's been waiting since the train for him to stop being afraid of her face.
 
-They make love in the grey light with the blanket on the floor and his eyes open the whole time, on her, only her, one of her.
+They make love in the grey light with the blanket on the floor and his eyes open the whole time, on her, only her, one of her. Afterwards she lies with her chin on his chest and lets him go on looking, and doesn't hurry him.
 
 They're forty minutes late for work, and neither of them apologises to anybody.
 
@@ -237,4 +237,4 @@ The world comes in, sharp. She's the sharpest thing in it.
 
 “Good,” says Makima, and starts on the buttons of his shirt. ᴹᵏ
 
-They make love with the world too sharp round them and her the one clear thing in it, and he tells her so, and she says *I know* against his mouth, and doesn't let him close his eyes.
+They make love with the world too sharp round them and her the one clear thing in it, and he tells her so, and she says *I know* against his mouth, and doesn't let him close his eyes. Afterwards she puts the glasses back on him herself, gently, by the arms, and then takes them off again, just because she can.

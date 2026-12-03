@@ -103,7 +103,7 @@ It doesn't come down the link the way it usually does, quick and plain like a no
 
 **I love you,** he says. ᴹ
 
-She puts her arms round his neck and pulls him down onto the bed, onto the tray, and the tea goes everywhere, and neither of them cares at all. She pulls his old shirt off over his head. Hers was never on. By the time the tea has soaked into the sheets she's wearing nothing in the world but a thin gold chain and a red stone in the hollow of her throat, and he doesn't let her take it off. They make love like that, slowly, with the stone warm between them.
+She puts her arms round his neck and pulls him down onto the bed, onto the tray, and the tea goes everywhere, and neither of them cares at all. She pulls his old shirt off over his head. Hers was never on. By the time the tea has soaked into the sheets she's wearing nothing in the world but a thin gold chain and a red stone in the hollow of her throat, and he doesn't let her take it off. They make love like that, slowly, with the stone warm between them. Afterwards they lie in the wet sheets and laugh about the tea, and she won't let him change them yet.
 
 * * *
 
@@ -113,7 +113,7 @@ She wears it all weekend.
 
 She wears it under her shirt, where nobody can see. When they walk the dogs on Sunday morning she wears it under her coat, with the collar done up, and every so often he sees her put her hand up to her collar and press, very lightly, to feel that it's still there.
 
-She wears it in the bath. She wears it to bed, and nothing else, and on Sunday afternoon when they make love with the rain on the window it's the only thing she has on, and it lies warm in the hollow of her throat the whole time, catching the grey light.
+She wears it in the bath. She wears it to bed, and nothing else, and on Sunday afternoon when they make love with the rain on the window it's the only thing she has on, and it lies warm in the hollow of her throat the whole time, catching the grey light. Afterwards she lies on her back turning the stone in her fingers, and doesn't say anything, and doesn't need to.
 
 On Sunday night, lying in the dark with her head on his chest, she has it in her fingers, turning it over and over, the stone and the chain.
 

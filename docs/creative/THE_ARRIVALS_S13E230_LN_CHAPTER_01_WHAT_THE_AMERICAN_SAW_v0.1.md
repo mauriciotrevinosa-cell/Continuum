@@ -93,7 +93,7 @@ She kisses him. In her own office, in her own chair, under the photograph of the
 
 “I know I started it.” She gets up. She does her buttons up wrong. She picks up her coat. “Home. Now. Drive fast.” ᴹᵏ
 
-He drives fast. She has his tie off before they're out of the car park, and his shirt half undone at the first red light, and the lift up to the flat takes much too long. They make love in the hall, against the inside of the front door, before her coat is all the way off, and the dogs, who have learned, stay in the kitchen.
+He drives fast. She has his tie off before they're out of the car park, and his shirt half undone at the first red light, and the lift up to the flat takes much too long. They make love in the hall, against the inside of the front door, before her coat is all the way off, and the dogs, who have learned, stay in the kitchen. Afterwards she sits on the floor of the hall with her back against the door and his shirt on inside out, laughing, and says the American can have Mau's name over her dead body.
 
 * * *
 

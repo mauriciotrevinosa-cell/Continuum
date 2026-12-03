@@ -25,7 +25,7 @@ She reaches over him and slaps the alarm quiet without looking. Then she stays t
 
 “Sea bream,” she says, against his neck, very quietly, not meaning fish at all. ᴹᵏ
 
-He rolls her over. She pulls him down by the back of the neck. Tiramisu, at the door, gives up barking. Nobody pays the slightest attention to anything else for a while. They make love with her cold feet slowly getting warm against his legs and the alarm clock lying face down on the floor where she knocked it.
+He rolls her over. She pulls him down by the back of the neck. Tiramisu, at the door, gives up barking. Nobody pays the slightest attention to anything else for a while. They make love with her cold feet slowly getting warm against his legs and the alarm clock lying face down on the floor where she knocked it. Afterwards they're late, and she blames the sea bream all the way to the station.
 
 * * *
 

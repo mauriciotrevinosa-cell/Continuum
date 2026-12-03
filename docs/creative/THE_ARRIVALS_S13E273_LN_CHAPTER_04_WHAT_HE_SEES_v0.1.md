@@ -77,7 +77,7 @@ She's leaning forward over the cat, with her eyes very wide. She's already forgo
 
 “No,” says Mau. “Contracts.” ᴹ
 
-It's the cover. The one Makima gave him in February, in the flat, with the katana on the table. *You channel several Devil contracts through the sword. That's what you tell them.* He's said it to Division Two and Division Three and the captain with the moustache. He says it now, on the mat, to the girl with horns, in exactly the same voice.
+It's the cover. The one Makima gave him in February, in her office, with the katana across her desk. *You channel several Devil contracts through the sword. That's what you tell them.* He's said it to Division Two and Division Three and the captain with the moustache. He says it now, on the mat, to the girl with horns, in exactly the same voice.
 
 “Contracts,” says Power, deeply disappointed. ᴾᵒ
 

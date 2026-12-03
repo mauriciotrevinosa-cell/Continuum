@@ -175,8 +175,14 @@ She lies down on her side facing him and pulls the blanket up over both their he
 
 **Anywhere.** ᴹ
 
-She finds the hem of his shirt under the blanket, and pulls it up, and he lifts his arms and lets her have it.
+She finds his hand under the blanket. He thinks she's going to put it back against her ribs. She brings it to her mouth instead and kisses the two fingertips he's been checking on her with all day.
 
-Under the blanket, in the small warm dark, she makes love to him slowly, as if she wants to keep him from thinking about anything at all, and it works. Afterwards she stays wrapped round him with her face in his neck until she's asleep.
+“Come closer,” he says. ᴹ
+
+“I'm already here.” He hears the smile in it. ᴹᵏ
+
+“Closer than that.” ᴹ
+
+The blanket slides to their waists and they leave it there. Afterwards, when she reaches for it with one cold foot, he pulls it up over her shoulder. She catches his hand before he can take it back and tucks it under her chin. The next time she opens her eyes he's asleep.
 
 Tomorrow is the funeral.

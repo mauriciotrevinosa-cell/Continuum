@@ -31,7 +31,7 @@ The first man's chest opens. He goes back over the seat behind him and takes the
 
 “Bang.” ᴹ
 
-The second. The third doesn't get his gun up. A woman on the floor of the aisle has her hands over her ears and her eyes wide open, and she is looking at the man with the blindfold and the red hand, standing in the broken light with the windows white all around him.
+The second. The third doesn't get his gun up. A woman on the floor of the aisle has her hands over her ears and her eyes wide open, and she is looking at the man in the aisle, his eyes uncovered, one hand red. The black cloth he’d been trying to put on is bunched at his collar.
 
 The one nearest the door has seen what happened. The thing he was holding goes to the carpet. He puts up his hands. Mau has room to leave him where he is. He can feel the man start to go backward an inch at a time.
 
@@ -87,7 +87,7 @@ Her hand rises a little with his as she breathes. **Can you find it?** ᴹᵏ
 
 **Ciel's holding the point.** ᴹ
 
-Makima sets her feet flat. Mau takes his hand away and watches her weight stay where she put it. She pushes his blindfold into it and closes his fingers on the fold she tied for him earlier.
+Makima sets her feet flat. Mau takes his hand away and watches her weight stay where she put it. She draws the cloth out of his collar and closes his fingers on the fold she tied for him earlier.
 
 “Go,” she says. “I can talk to you from here.” ᴹᵏ
 

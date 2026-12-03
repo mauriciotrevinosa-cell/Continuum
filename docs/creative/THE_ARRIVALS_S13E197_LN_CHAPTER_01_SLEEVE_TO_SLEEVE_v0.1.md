@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 37
 **Source episode:** S13E197
-**Continuity state:** Friday, March 14, day nineteen, afternoon into evening. Makima came back to Tokyo when the Kyoto meeting was abandoned. Mau stays at her side through the street, the hospital and headquarters and won't let more than a sleeve's width between them. She doesn't mind it, and it hurts her, because she can feel it's fear. In the middle of a call with her superiors he tells her he loves her over the link, the first time since the bench, and she loses her sentence. In her office she has him write the report while it's fresh and asks exactly what each witness could have seen: on the train, a blindfolded man saying "Bang" and four men dying; in Tokyo, a flick of one finger and a hole that stops short. They decide what the report says.
+**Continuity state:** Friday, March 14, day nineteen, afternoon into evening. Makima came back to Tokyo when the Kyoto meeting was abandoned. Mau stays at her side through the street, the hospital and headquarters and won't let more than a sleeve's width between them. She doesn't mind it, and it hurts her, because she can feel it's fear. In the middle of a call with her superiors he tells her he loves her over the link, the first time since the bench, and she loses her sentence. In her office she has him write the report while it's fresh and asks exactly what each witness could have seen: on the train, a man with his blindfold lowered saying "Bang" and four men dying; in Tokyo, a flick of one finger and a hole that stops short. They decide what the report says.
 
 *When: Friday afternoon, March 14, 1997. Tokyo.*
 
@@ -111,7 +111,7 @@ She reads it. Then she reads it again, slower.
 
 He thinks about it. She can feel him go back. Not to the carriage, where she was lying against the window. Around it. To the faces.
 
-“On the train,” he says, “about forty people. Most of them on the floor. The ones who looked up saw a man in a blindfold standing in the aisle. He'd taken it off by then. Some of them will say his eyes were glowing. He said *bang* four times and four men died. Nobody saw him touch them. Nobody saw a weapon. The windows broke and the lights went out and the car shook. A lot of them will think that was a bomb.” ᴹ
+“On the train,” he says, “about forty people. Most of them on the floor. The ones who looked up saw a man standing in the aisle with a black cloth at his collar. His eyes were uncovered. Some of them will say they were glowing. He said *bang* four times and four men died. Nobody saw him touch them. Nobody saw a weapon. The windows broke and the lights went out and the car shook. A lot of them will think that was a bomb.” ᴹ
 
 Makima writes *forty* on her blotter and underlines it.
 

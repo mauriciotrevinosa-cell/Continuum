@@ -229,4 +229,10 @@ When the last bowl's in the rack she turns him round by the shoulders, with the 
 
 “And tonight?” ᴹᵏ
 
-“Tonight you got the wrong fish,” says Mau, “and you were very brave about it,” and picks her up, and she laughs into his neck all the way down the hall. He makes love to her for being brave about the mackerel, and afterwards she tells him she's going to get the wrong fish on purpose next week.
+“Tonight you got the wrong fish,” says Mau, “and you were very brave about it.” ᴹ
+
+She gives him a little shove with the tea towel. He catches the other end and pulls it just far enough to bring her back to him. Her kiss tastes faintly of the pickled ginger she said she didn't want. He has a remark ready about that, too. She takes his hand and leads him down the hall before he can make it.
+
+Much later, when he's almost asleep, she puts her cold feet between his ankles. “I'm going to ask for the wrong fish on purpose next week.” ᴹᵏ
+
+“Tell me while you've still got both shoes on,” he says, and hooks an ankle round hers so she can't take her feet away. ᴹ

@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E261; Sunday, March 30 to Saturday, July 12, 1997 (days 35–139 in Japan), every day covered
-**Chapter files:** 67
+**Coverage:** S13E208–S13E266; Sunday, March 30 to Friday, July 18, 1997 (days 35–145 in Japan), every day covered
+**Chapter files:** 73
 
 ## Reading order
 
@@ -77,3 +77,9 @@
 | 65 | S13E259 | Somebody Heard Paris | `THE_ARRIVALS_S13E259_LN_CHAPTER_01_SOMEBODY_HEARD_PARIS_v0.1.md` |
 | 66 | S13E260 | Yes by Mistake | `THE_ARRIVALS_S13E260_LN_CHAPTER_01_YES_BY_MISTAKE_v0.1.md` |
 | 67 | S13E261 | The Day Before | `THE_ARRIVALS_S13E261_LN_CHAPTER_01_THE_DAY_BEFORE_v0.1.md` |
+| 68 | S13E262 | Three in a Row | `THE_ARRIVALS_S13E262_LN_CHAPTER_01_THREE_IN_A_ROW_v0.1.md` |
+| 69 | S13E262 | The Dogs Love Me | `THE_ARRIVALS_S13E262_LN_CHAPTER_02_THE_DOGS_LOVE_ME_v0.1.md` |
+| 70 | S13E263 | Whose Dog | `THE_ARRIVALS_S13E263_LN_CHAPTER_01_WHOSE_DOG_v0.1.md` |
+| 71 | S13E264 | The Bridge | `THE_ARRIVALS_S13E264_LN_CHAPTER_01_THE_BRIDGE_v0.1.md` |
+| 72 | S13E265 | Hydrangeas on White | `THE_ARRIVALS_S13E265_LN_CHAPTER_01_HYDRANGEAS_ON_WHITE_v0.1.md` |
+| 73 | S13E266 | Too Much Meat | `THE_ARRIVALS_S13E266_LN_CHAPTER_01_TOO_MUCH_MEAT_v0.1.md` |

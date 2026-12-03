@@ -479,6 +479,16 @@ Base: hilos #63–#68 y lo sembrado del 6 al 25 de julio (#29, #81, #87, #90–#
 13. **Domingo 27 (Mauri): capítulo de Denji.** Revive el beso, ensaya qué decir y se convence de que es culpa de Mau (que la tiene con él, quizá por miedo). Termina listo para hablar.
 14. **Lunes 28 (Mauri): el coraje.** Denji interrumpe la explicación del drenaje de Power y de Beam. Beam saluda por fin como se debe a Lord Chainsaw. Mau se burla del "Lord" y se ríe en voz alta, y Denji detona. Después: patrulla con Beam, donación, flor, cabina ("My name's Reze") y el café (#17–#19).
 
+**El coraje del lunes 28: propuesta de Claude (por confirmar).**
+- **Dónde.** La junta de la mañana en la oficina de Makima: todos en la pared, Mau en su mesita y Power a punto de irse al drenaje. Makima explica lo de Power y presenta a Beam.
+- **La chispa.** Beam saluda a Lord Chainsaw a gritos. Lleva meses sin acercarse porque le da miedo el de lentes, y aun así lo saluda. Mau se ríe en voz alta, de verdad, por primera vez delante de ellos, más suelto desde Sumida. Es una risa que Denji nunca le había oído.
+- **La escalada.** Denji primero dice "shut up" bajito, luego fuerte. Suelta su teoría del domingo: "Everybody's scared of you. The Devils are scared of you. What have you got on her?" Makima lo llama, "Denji-kun", y Denji le contesta "Don't." Es la primera vez que la desafía.
+- **El golpe.** Denji le tira un puñetazo a Mau y el puño se queda a una pulgada (Infinity): "See? Nothing touches him!" El segundo, Mau lo deja entrar a propósito. Por el vínculo, Makima se enciende (el Control a punto de salir) y Mau la frena: **Don't. He gets one.**
+- **"¿Desde cuándo?"** Makima nunca miente: "Since before I met you." El primer beso fue antes del callejón. Denji ata cabos en voz alta: el desayuno, el cine, el "yes", la mano, los ocho perros a las diez ("It was HIM at ten").
+- **"¿Algo fue de verdad?"** Makima: "The film was." Ella sí lloró. Opcional: "I said yes, and I keep what I say", sin revelar que fue por error.
+- **La salida.** Denji pide espacio, sale a patrullar con Beam y le mienta la madre a Mau todo el camino. Beam le da la razón en todo, muerto de miedo. Después vienen la donación (la flor, "I do have a heart"), la lluvia, la cabina ("My name's Reze") y el café.
+- **Abierto.** ¿Mau deja entrar el golpe? ¿Makima dice "The film was"? ¿Dice algo del "yes"?
+
 **Decidido (Mauri):** (a) Reze guarda su nombre para la cabina; en Sumida se lo vuelve a esquivar. (b) El coraje va el lunes 28; el domingo es de Denji solo. **Por confirmar:** (c) ¿El Void esa noche o al día siguiente? (d) ¿Quién más reacciona en voz alta al beso?
 
 ## Decisiones que siguen abiertas

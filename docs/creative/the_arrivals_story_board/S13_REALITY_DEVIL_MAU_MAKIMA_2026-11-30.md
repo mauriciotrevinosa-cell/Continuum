@@ -285,6 +285,19 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
     - Cap. 39: Power bebió demasiada sangre y se la tienen que drenar (si no, se vuelve más temible), así que Denji queda con un compañero temporal (Beam en el manga).
     - Cap. 40: Denji dona para los niños afectados por Devils ("puedo dar a la caridad porque tengo corazón") y le dan una flor. Llueve, se mete a la cabina telefónica, entra Reze llorando, él le da la flor sacándola de la boca como truco, ella trabaja en un café y lo invita.
     - Cuando Reze conoce a Makima la encuentra muy parecida a la del manga, pero con una diferencia que se nota: está feliz y enamoradísima de Mau.
+  - **Cómo se entera Denji y por qué "tengo corazón" (Mauri, 2026-12-02, segunda parte).**
+    - En el manga el "I have a heart" sale de su cita con Makima. Aquí sale de enterarse de que la mujer que ama anda con otro, y ese otro es justo la persona que odia.
+    - Su explosión tiene que ser válida a sus ojos. Pregunta desde cuándo son algo, y ellos le dicen la verdad: su primer beso fue antes de conocerlo a él.
+    - Se emperra, dice que necesita espacio un rato y sale a patrullar con Beam (a Power le están drenando la sangre), mentándole la madre a Mau todo el camino.
+    - De ahí la donación, la flor, la lluvia, la cabina y Reze.
+    - Denji sigue amando a Makima y ahora también a Reze. Eso se va moldeando.
+  - **El arco de Reze dura alrededor de año y medio, no una semana.** Su final pasa después de lo de Aki.
+  - **El viaje sale a la luz (Mauri sí quiere el esquí en agosto, en el hemisferio sur).**
+    - Con el arco de Reze ya empezado, Denji apenas la conoció y, después del coraje, medio sigue intentando con Makima, explicándole por qué él es mejor que Mau. También le puede contar a Makima de Reze.
+    - Entonces llega Mau con una duda sobre el viaje que tienen planeado. Están Power, Aki, Himeno y Kobeni, y a Mau se le olvida no decirlo en voz alta.
+    - Toda la división pega el grito. Himeno se agarra de Kobeni: que ellas se merecen ir, y por ende Aki también. Denji y Power pegan el grito del siglo.
+    - Ahí oyen las noticias, y entran los internacionales.
+  - **Esto cambia el orden.** El arranque de Reze queda antes de los internacionales, no después; corrige la línea 8 ("Reze va después del arco de los asesinos").
   - **Pendiente.** En el cap. 39 Makima lleva a Denji a una maratón de cine y la única película que vale la pena hace llorar a los dos. Hay que decidir qué hacemos con esa cita aquí.
   - **Pendiente.** Cuándo es el viaje de esquí: invierno en Japón, o agosto en el hemisferio sur, que choca con la llegada de los internacionales y se aplaza.
 - **Himeno y la muerte de Aki (Mauri, 2026-12-02; propuestas de Claude, sin decidir).** Que haya muerto y no se sepa si es ella va a pesar cuando le toque a Aki (cerca de los dos años). Ideas: (1) Himeno, cuya vida corre por el Control de Makima, sabe mejor que nadie lo que cuesta "traer de vuelta" a alguien; puede ser la que le pida a Makima que *no* lo haga con Aki, o la que se lo pida desesperada. (2) Cuando Denji arme el equipo anti-Makima, Himeno queda en medio: si Makima cae o la suelta, Himeno se apaga. Su lealtad no es libre, y ella lo sabe. (3) La duda de si es ella puede volverse contra Aki al final: lo último que oye podría ser de alguien que no está seguro de quién es.
@@ -296,7 +309,7 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
 - Estimado del 14 de marzo al 31 de julio: unos 3 volúmenes, de 90 a 110 capítulos. La historia dicta.
 
 ### 8. Reze, después
-- Reze va después del arco de los asesinos y después de que Denji explote por completo con Mau. Ahí la gente se entera de que Mau y Makima son algo.
+- ~~Reze va después del arco de los asesinos~~ (cambiado 2026-12-02: el arranque de Reze va antes de los internacionales y el arco dura ~año y medio; ver "Del tercer piso a Reze"). Reze va después de que Denji explote por completo con Mau. Ahí la gente se entera de que Mau y Makima son algo.
 - Denji odia a Mau porque, en su cabeza, le quitó a su mujer.
 - En ese momento conoce a Reze. Le cuenta que le gusta una mujer del trabajo que anda con otro. El romance con Reze arranca a un ritmo que no es de una semana.
 - Denji puede andar con Reze y seguir amando a Makima. Tal vez Reze lo sabe y le duele.

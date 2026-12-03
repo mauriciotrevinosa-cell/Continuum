@@ -413,7 +413,11 @@ She doesn't let him sleep till three.
 
 Not with words. With everything else. She takes his shirt off in the hall, and his glasses, and the rest of him in the bedroom, one thing at a time, without hurrying, the way the old woman measured him, as if she's taking his measurements herself, for something. She pushes him down on the bed and gets on top of him and looks at him in the dark with the rings in her eyes, and doesn't say anything, and doesn't need to.
 
-They make love, and then lie there, and then she starts again.
+At first there isn't room between them for anything she might say. She takes his hand and draws it around her back, then holds it there so she can lean her weight into it. He keeps it steady. Later, when she settles against him and he reaches for the water, she takes it from him, has a long drink, and gives him the rest. She waits while he puts the glass down. Her hair falls forward when she leans over him again.
+
+“You still awake?” she asks. ᴹᵏ
+
+He answers by putting his hand back where she wanted it. She lifts her eyes to his and smiles, all at once and without any of the care she usually takes about it. There goes whatever he was about to say.
 
 Somewhere around one o'clock, with her hair all over his chest and her hand on the tag, she says, very quietly, into the dark, to nobody, to the ceiling, to the clock in the other room that stopped at ten past four:
 

@@ -331,9 +331,13 @@ She lies very still against him in the dark.
 
 Then she puts her face in his neck and laughs until she shakes, completely silently, for a long time; and he lies there holding her and laughing with her, without a sound, and through the wall Mrs. Okada's radio plays an old enka song about a harbour, quite loudly, all the way to the end.
 
-They make love after that very quietly, and very slowly, holding on to each other very hard.
+When the singer comes round to the refrain again, Makima takes Mau's fingers off the edge of the futon and puts them on her waist. She's still smiling. He feels it against his mouth, even after he kisses her slowly enough that both of them forget to listen for the woman next door.
 
-Afterwards she sleeps facing him, with both her hands in his.
+He rolls far enough to let her get comfortable and the mattress gives a long, dry squeak. They go completely still. The radio goes on playing. Makima closes her eyes, bites the inside of her cheek, and buries another laugh against his collarbone.
+
+* * *
+
+Later the song is over. She finds his left hand under the blanket, then his right. The rings click very softly when she fits their fingers together. Still facing him, she falls asleep holding both of his hands.
 
 Nothing comes.
 

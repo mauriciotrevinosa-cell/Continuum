@@ -355,4 +355,16 @@ She steps out of it. She turns round. She starts on his bow tie, the one the tai
 
 “No,” says Makima, and pushes the jacket off his shoulders. “I didn't.” ᴹᵏ
 
-They make love with the dark dress on the floor and the comb on the dresser and the lights of the city coming in round the curtain, and her sore feet forgotten. Afterwards she lies across him in the dark with her sore feet on his shins and tells him it was eleven times, she counted, and he says sorry, and she says she isn't.
+He goes to kiss her and she catches both his hands. She settles them at her waist, exactly where they ought to have gone on the dance floor, and makes him take one step with her in the dark.
+
+“Bare feet,” he says. “This is dangerous for you.” ᴹ
+
+She takes another step. It's small enough that he can follow it by the warmth of her hands on his shoulders. “You've stopped looking at your feet.” ᴹᵏ
+
+He looks at her. “I found something better to look at.” ᴹ
+
+He gets the rest of the step right. She kisses him for it and backs him the short distance to the bed herself. When he nearly sits on the bow tie she takes it out from under him and throws it past the dress, toward the door.
+
+Later she puts her feet on his shins. He gets a thumb into the sore place under her arch and she makes such a pleased sound that he does it again. From there he can see the comb still on the dresser, its teeth turned out where he left them.
+
+“Eleven times,” she says, and his hand goes still. She wiggles her toes till he starts again. “I'm counting this one as an apology.” ᴹᵏ

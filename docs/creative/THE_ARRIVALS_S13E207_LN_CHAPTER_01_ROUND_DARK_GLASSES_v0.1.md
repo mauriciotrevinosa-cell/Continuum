@@ -237,4 +237,12 @@ The world comes in, sharp. She's the sharpest thing in it.
 
 “Good,” says Makima, and starts on the buttons of his shirt. ᴹᵏ
 
-They make love with the world too sharp round them and her the one clear thing in it, and he tells her so, and she says *I know* against his mouth, and doesn't let him close his eyes. Afterwards she puts the glasses back on him herself, gently, by the arms, and then takes them off again, just because she can.
+The room reaches him by degrees. A pin left in the hem of the curtain. Two blue threads showing through the sheet where the mending was done. Makima waits at the second button with the back of her hand against his chest. He watches the small crease that forms beside her mouth when she feels his heart speed up.
+
+“Can you see me all right?” she asks. ᴹᵏ
+
+He brings her hand up to his face and kisses the knuckle of her first finger, then the next. “You, yes.” ᴹ
+
+She lets him draw her nearer. The more of her he can see, the less he wants to look for anything else. He tells her that against her mouth, and she says *I know* so softly that he hears the part she means through the link before he hears the words.
+
+Later, she puts the glasses back on his face by the arms. One side's a little high. She goes to set it straight and he tilts his head the other way, so she has to come halfway across his chest to get to it. She takes them off again, with both hands this time. He can see exactly when she decides to kiss him before she does.

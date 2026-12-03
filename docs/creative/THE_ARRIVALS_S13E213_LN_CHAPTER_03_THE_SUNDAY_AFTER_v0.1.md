@@ -73,13 +73,27 @@ She doesn't say anything. She just looks at him, very close, with her thumbs on 
 
 It's an order. He stays like that.
 
-She kisses him. Then again, slower, with her thumbs still on his cheekbones. Then his eyes, one and then the other, because he laughed until they watered. Then his mouth again.
+She kisses him just under each lens, where the laughter left his cheeks wet. When she comes back to his mouth, he slips a hand under the blanket to keep it from sliding down her back. She moves closer and it slides anyway.
 
-He puts his hands on her hips. She's in nothing but the blanket she's pulled round her shoulders, and when he moves his hands up under it she lets it slide off her shoulders and down onto his legs, and leans in, all of her, warm against him from his chest to his knees, and he stops thinking about birds at all.
+“Somebody's happy,” she says. ᴹᵏ
 
-They make love sitting up against the headboard, her in his lap, slowly, foreheads together, with him still half laughing about the birds and then not laughing at all. Afterwards she stays in his lap with her forehead against his and asks him to tell her about the birds again, and laughs all over again when he does.
+“I just told you I was.” His voice is so straight that she nearly believes he missed it. Then she feels the laugh start in his chest. ᴹ
 
-The coffee goes cold on the bedside table for the second time that morning, and neither of them minds.
+She tries to get him back for it by kissing the place under his ear. He lets his head fall all the way to one side for her. The frames knock against the headboard. Makima reaches up to take them off and he's suddenly got the whole room again, down to the thin brown ring drying on the inside of her cup. She sets the glasses down and waits until his eyes come back to her on their own.
+
+“Tell me where you want me,” she says. ᴹᵏ
+
+“Right here.” He draws her in by the waist, and when the back of his head knocks the wood this time they both laugh. She reaches around him for a pillow. Somewhere in the business of getting it behind him, the coffee gets forgotten again. ᴹ
+
+* * *
+
+Afterwards she stays right where he asked her to. He can feel her breathing settle against his chest. When he tips his head to see if she's asleep, he finds her looking at him.
+
+“Tell me about the birds again,” she says. ᴹᵏ
+
+He tells it from the other side of the river this time. A whole wire full of birds just trying to have a normal afternoon. One looks down at the others, he tells her, to check if that noise was really what it thought it was. She laughs before he gets to the part where they fly. He feels it in the hand he's left at the small of her back.
+
+Later he reaches round her for his coffee. The cup is cold. He gives it to her first anyway and she takes a sip, makes a face, and passes it back without getting off him.
 
 * * *
 

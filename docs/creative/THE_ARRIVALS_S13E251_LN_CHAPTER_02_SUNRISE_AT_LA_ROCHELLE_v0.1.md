@@ -299,9 +299,13 @@ She tilts her head.
 
 She kisses him. Slowly. Then she pulls his jumper over his head and drops it on the floor by the window, and he finds the buttons of her blouse, and she lets him, with her hands on his shoulders and her eyes on his, and the blouse goes on top of the jumper, and the rest of it after, and the tower watches through the open doors.
 
-They make love with the balcony doors open on the warm Paris night and the gold light coming in across the bed, and she says it again in the middle of it, *mine*, the first way, the one she meant, against his ear, and holds on to him so hard there'll be marks on his back in the morning, if he lets there be. He lets there be.
+She walks him backward until he finds the bed with his heel. To get underneath the sloping ceiling she has to duck. He does it an instant too late and bumps his head. She puts a hand on the place it hit and looks at him for a moment, as if she's going to ask if he's all right. Then she kisses him there. He catches her wrist before she can let go and kisses the middle of her palm.
 
-Afterwards she lies on him with her chin on his chest, looking at the window.
+“Say the first one again.” ᴹ
+
+She says it against his ear when he's close enough to hear it without the link. Her fingers curl into his back. He feels her give him a second to move away, and takes it to move nearer instead.
+
+Later she lies on him with her chin on his chest. He can see the open doors over her shoulder. She traces the half-moons her fingers left near his shoulder with the very tips of her nails, careful this time, and feels him smile without either of them having to move.
 
 “Tomorrow,” she says. ᴹᵏ
 

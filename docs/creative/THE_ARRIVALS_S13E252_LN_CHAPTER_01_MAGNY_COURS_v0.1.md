@@ -337,11 +337,13 @@ He goes to her. He takes the cap off, carefully, by the peak, and her hair comes
 
 Then he takes the rest off. Slowly. The coat. The jumper. The blouse. Everything except the red socks, the best socks in France, which she keeps on, deliberately, and looks at him while she does it, daring him to say anything about it.
 
-He doesn't say anything about it.
+He doesn't say anything about it. He takes her by the ankle when she puts one foot up beside him on the bed and puts his mouth just above the top of the sock. She laughs and nearly pulls away. He lets her foot go. A second later she puts it back, toes against his knee this time, and holds out both hands for him.
 
-They make love in the room under the roof with the balcony doors open and the tower lit gold in the window, and she's still laughing at the beginning, about the socks, about the cap, about the man with the moustache and his war, and then she isn't, and she holds on to him and says his name the way she says *mine*, and he lets there be marks.
+“Come up here,” she says. There's still a little laughter in it. ᴹᵏ
 
-Afterwards she lies on him with her chin on his chest and looks at the red cap on the table.
+He does. The night air out of the balcony doors is cold on the side of his back nearest the window. Her hands are warm. She drags her nails lightly once along his shoulder and then stops, waiting for him to say whether he's let her through. He takes her hand and puts it back where it was.
+
+By the time the room goes quiet again, she's drawn the cover up over both of them with her feet. One of the socks has twisted halfway round. She refuses to fix it till she's warm, so he tucks that foot between his calves. She lies with her chin on his chest and looks past him at the red cap on the table.
 
 “I'm going to wear that to work,” she says. ᴹᵏ
 

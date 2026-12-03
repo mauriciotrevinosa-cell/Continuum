@@ -267,15 +267,15 @@ She keeps her hand there.
 
 Then she moves closer. And her mouth is on his jaw, where her hand was. And then on his mouth. Slowly. Not the way it was on Saturday, at the top of the slope, or on Sunday on the rug in the last of the light. Something more careful than either. As if she's checking.
 
-She undoes his shirt. She takes her time. She doesn't take her eyes off his face.
+She undoes one button on his shirt and stops. He waits for her to go on. One of her fingers is still hooked under the thread.
 
-He lets her. He takes hers. Slowly. In the dark.
+“Closer?” she asks. ᴹᵏ
 
-They make love slowly, the whole long length of it, with the window open and the city going on outside, and she holds his face in both her hands the whole time, the way she did in June when she said *mine* like a door locking. Only it isn't like that. She isn't holding his face so he can't look away. She's holding it the way you'd hold something you were afraid you'd been about to drop.
+He sees how hard it is for her to give him just that one word and wait. He takes her hand and brings it the rest of the way to his chest. Her palm goes flat there. When he kisses her again she lets out the breath she's been holding, all at once, against his mouth.
 
-She doesn't let go of it until the end.
+It's quiet with the window open. Somewhere down on the street a car goes by, and the light climbs the wall behind them and goes away. She has both hands on his face again. One thumb finds his jaw and rests there. He turns into it on purpose, so she can feel the difference between holding him in place and him leaning the weight of his head into her hand.
 
-Afterwards she lies on him with her ear on his heart.
+Later, when their breathing has slowed, her hand comes off his jaw. She settles lower until her ear is over his heart. He puts one hand between her shoulder blades, under the loose fall of her hair, and feels her finally let him take her weight.
 
 “It's there,” she says, very quietly. ᴹᵏ
 

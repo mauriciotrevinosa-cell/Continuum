@@ -171,8 +171,16 @@ She doesn't hold it. She takes it, and lifts it, and puts it on the top button o
 
 He undoes it. Then the next one. In the dark, slowly, by feel, while she lies very still under his hand and breathes, and he can feel down the link the exact moment she stops thinking about Hell and monsters and the thing in a boy's chest, and thinks about nothing at all except his fingers on the next button.
 
-When the last one's undone she pushes the shirt off her own shoulders and reaches for him.
+When the last one's undone she pushes the shirt off her own shoulders and reaches for him. He can feel that she wants him closer, but where she's got hold of his hand she keeps opening and closing her fingers, as if she can't quite decide what to ask.
 
-They make love in the dark, unhurried, and once she says his name, quietly, the way you'd say a thing to make sure it's still true. Afterwards she lies awake on his chest for a long time, not thinking about Hell at all.
+She puts his hand against her side, under her arm. Her skin is still warm from the bath. He moves his thumb once over the place where she's put it and feels her breath catch. She reaches down and draws his knee between hers. The next time he hears her say his name, there isn't any question in it.
 
-The rest of the night is theirs.
+* * *
+
+Later, he's on his back with her cheek against his chest. She's tracing the same line on his ribs with one finger, all the way out and then back. He keeps thinking she's gone to sleep and then the finger comes round again.
+
+“I almost asked if you'd leave the lamp on,” she says. ᴹᵏ
+
+“Do you want it on now?” ᴹ
+
+“No.” She finds his face by feel, lays her palm against his cheek, and pulls herself a little higher so she can kiss him without turning either of them toward the light. “I know where you are.” ᴹᵏ

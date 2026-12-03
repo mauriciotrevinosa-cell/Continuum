@@ -207,8 +207,36 @@ She's sitting on the edge of the bed. She reaches up and takes his glasses off, 
 
 “Kiss me,” she says. ᴹᵏ
 
-That one isn't an order at all. He can hear the difference. He kisses her.
+That one isn't an order at all. He hears the difference before she finishes the word. He bends to kiss her and gets as far as her upper lip before the angle hurts his back. She feels him start to straighten and, laughing under her breath, lets him go long enough to sit beside her.
 
-She makes love to him sitting on the edge of the bed, in his lap, with her arms round his neck and her mouth by his ear, telling him what she wants in the small voice, the one that isn't an order at all. Afterwards she stays in his lap with her arms round his neck and says *thank you* in that voice, and then, in the Saturday one, *now make tea*.
+“You could have told me to sit.” ᴹ
 
-Tiramisu, for once, is not allowed to settle anything.
+“I told you that this morning. You sat all the way over there.” ᴹᵏ
+
+“You pointed all the way over there.” ᴹ
+
+She looks at the small distance between them now. Then she puts a knee on the mattress beyond his and settles into his lap as if she's correcting his work. He has his hands on either side of her waist. When he leans in again her hair slips forward between their mouths. He tries to catch it with his fingers and gets some of it caught in the button at her collar.
+
+“I'm very good at this with a brush,” he says. ᴹ
+
+“You're very good at it now.” ᴹᵏ
+
+She undoes the button. When he gets the last strand free she covers his hand with hers and brings it back under the open collar, against her breast. His fingers are cold. She draws a quick breath and keeps them there. He looks up at her, and the expression on her face when he moves his thumb makes him forget the joke he'd been about to make.
+
+**There,** she says, very quietly down the link. **A little longer.** ᴹᵏ
+
+He lets her set the pace. When she bends to kiss him again, he reaches back to move her watch out of the way. She catches him doing it and puts the glasses next to it herself, farther from the edge this time. After that neither of them checks where anything is.
+
+* * *
+
+Tiramisu scratches once at the door. Mau starts to rise on instinct, and Makima's arms tighten around his neck. Her hair is down his back now. He can feel the ends moving every time she breathes.
+
+“Thank you,” she says, in the little voice. She stays where she is for a while before she adds, in her Saturday one, “Now make tea.” ᴹᵏ
+
+He's halfway to asking which kind when he realises that each time he tries to get a foot under him she's putting a little more of her weight on his legs.
+
+He sits back. “Terrible service here.” ᴹ
+
+“The worst,” she says, and puts her cheek on his shoulder. ᴹᵏ
+
+Tiramisu gives up before either of them does.

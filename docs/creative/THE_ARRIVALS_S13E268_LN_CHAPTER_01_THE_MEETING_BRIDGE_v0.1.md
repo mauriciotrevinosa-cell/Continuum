@@ -387,10 +387,14 @@ He thinks about it.
 
 She takes his hand and puts it on the belt of her robe.
 
-He undoes it. Slowly. In the dark. And then the rest, and his, and she pulls him down to her, and they make love on the futon by the open window, very quietly, in the guest house at the end of the bay full of islands, with the paper door a hand's width open and the other futon empty on the other side of it for the second night running, and somewhere in the middle of it she says, into his mouth, so softly that the paper walls don't hear it and Himeno doesn't and nobody does but him:
+He pulls on the wrong end. The knot tightens. She covers his hand with hers and shows him which end she left long, then lets go so he can do it. The cotton comes loose quietly. There's a strip of warmth at her waist where the belt was, and when he puts his fingers there she closes her eyes for a little while.
 
-“For somebody.” ᴹᵏ
+The paper door is still a hand's width open. He looks toward it. She cups the back of his neck and brings him down far enough to hear her breathe, then draws the edge of the quilt up over his shoulder. Whenever either of them moves, they can hear the water below them fill the space they leave in the room.
+
+“For somebody,” she says, so softly that the paper walls don't hear it and Himeno doesn't and nobody does but him. ᴹᵏ
 
 He doesn't know if she means herself, or him, or something he hasn't worked out yet.
+
+Later he finds the loose belt under his knee. She takes it from him and lays it on the boards beside the futon. When she lies back down she feels for his hand in the dark and turns it palm up so she can put hers into it.
 
 He holds on.

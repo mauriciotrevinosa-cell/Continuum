@@ -309,6 +309,10 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
     - **Momento clave: cuando Reze conoce a Mau.** Ella entra al café sabiendo que la chica que finge ser es una mentira que nadie ve. Se topa con un hombre de lentes redondos que la mira como si la leyera, y él solo le sonríe y le pide un café (propuesta de Claude).
       - Reze es de las mejores del mundo peleando, y por primera vez siente el miedo de verdad, el que describe Kishibe en V88 #49: ese hombre podría matarlos a todos sin despeinarse y decide no hacerlo.
       - Y cuando descubre que la única persona a la que él le hace caso es Makima, el miedo crece todavía más. (Mauri, 2026-12-02)
+  - **Los Devils empiezan a compararlo con Pochita (Mauri, 2026-12-02).** Hasta los Devils que le temen al Chainsaw Devil empiezan a hablar del hombre de lentes redondos como de algo parecido. Canon cotejado en el vault:
+    - Cap. 84, "Hero of Hell": "Cry for help and he will come". Los Devils que piden ayuda terminan despedazados junto con los que los perseguían. Algunos lo odian, otros huyen y otros lo adoran. Y lo que más temen: los Devils que se come desaparecen de la existencia, con todo y su nombre.
+    - Caps. 81–83: la forma verdadera sale cuando Denji está quebrado (Power muerta, la puerta que abre, "ya no quiero pensar"). Ya baleada, Makima dice "Save me, Chainsaw Man".
+    - Base para la comparación: Mau tiene la sierra negra que borra lo que corta (V89 #9 la siembra; él "sabe exactamente lo que hace"). Que la comparación crezca como rumor entre Devils, sin que nadie la confirme.
   - **El viaje sale a la luz (Mauri sí quiere el esquí en agosto, en el hemisferio sur).**
     - Con el arco de Reze ya empezado, Denji apenas la conoció y, después del coraje, medio sigue intentando con Makima, explicándole por qué él es mejor que Mau. También le puede contar a Makima de Reze.
     - Entonces llega Mau con una duda sobre el viaje que tienen planeado. Están Power, Aki, Himeno y Kobeni, y a Mau se le olvida no decirlo en voz alta.

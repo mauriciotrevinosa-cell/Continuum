@@ -77,7 +77,7 @@ He gets in behind her. She leans back against his chest in the hot water and pul
 
 **Thirty-one.** ᴹ
 
-She turns her head and kisses his jaw, and then, slowly, the corner of his mouth, and then she turns round in the water to face him, and he isn't tired any more.
+She turns her head and kisses his jaw, and then, slowly, the corner of his mouth, and then she turns round in the water to face him, and he isn't tired any more. They make love in the bath, slowly, her hands on his face the whole time, and afterwards she says *thirty-one* again, as if it's something she's proud of him for.
 
 * * *
 

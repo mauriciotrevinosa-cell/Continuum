@@ -49,13 +49,13 @@ She kisses him. Her hair comes down round both their faces like a curtain and sh
 
 Tiramisu leaves the doorway in protest.
 
-The rest of the morning goes the way their mornings go: slowly, with the blanket on the floor.
+They make love in the grey light, slowly, with her hair all over the pillow and her hands in his, and she tells him when she wants him closer, and laughs when the old bed creaks, and doesn't stop. The rest of the morning goes the way their mornings go: slowly, with the blanket on the floor.
 
 * * *
 
 *Later that morning.*
 
-The shower is too small for two people. They establish this thoroughly. She backs him against the tiles with the water coming down on both of them and kisses him with her wet hair stuck to his chest, and he lifts her, and the shower is too small for that too, and they establish that as well. Makima gets soap in her eye and blames him for it. He points out that he was nowhere near her eye. She points out that this is exactly why it's his fault. By the time they get out, the bathroom mirror is completely fogged and the hall floor is wet and the grey dog has come to investigate the noise and is standing in the doorway with its head on one side.
+The shower is too small for two people. They establish this thoroughly. She backs him against the tiles with the water coming down on both of them and kisses him with her wet hair stuck to his chest, and he lifts her, and the shower is too small for that too, and they establish that as well. They make love there anyway, against the tiles, until the hot water runs out and neither of them notices it's gone cold, and they come out shivering and laughing. Makima gets soap in her eye and blames him for it. He points out that he was nowhere near her eye. She points out that this is exactly why it's his fault. By the time they get out, the bathroom mirror is completely fogged and the hall floor is wet and the grey dog has come to investigate the noise and is standing in the doorway with its head on one side.
 
 Makima wraps herself in a towel and goes to find something to wear. Mau stands in the fogged-up bathroom for a moment longer.
 
@@ -176,5 +176,7 @@ She lies down on her side facing him and pulls the blanket up over both their he
 **Anywhere.** ᴹ
 
 She finds the hem of his shirt under the blanket, and pulls it up, and he lifts his arms and lets her have it.
+
+Under the blanket, in the small warm dark, she makes love to him slowly, as if she wants to keep him from thinking about anything at all, and it works. Afterwards she stays wrapped round him with her face in his neck until she's asleep.
 
 Tomorrow is the funeral.

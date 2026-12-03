@@ -195,6 +195,8 @@ In the bedroom she stops. She doesn't let him do anything. She sits him on the e
 
 He reaches for her. She comes. She pushes him back onto the bed and follows him down and kisses him, with her hair falling round them both, and starts on his shirt, and says it again against his mouth, *happy birthday*, the way she said *we* in the hall in April, as if it's a word she's only just learned and can't stop saying.
 
+She makes love to him for his birthday in the last of the gold light, and takes her time about it, and tells him what she wants and asks what he wants and gives it to him, and afterwards lies on his chest and says *the eighth of June*, very quietly, as if she's putting it on the shelf.
+
 The dogs don't get their dinner until nine.
 
 * * *

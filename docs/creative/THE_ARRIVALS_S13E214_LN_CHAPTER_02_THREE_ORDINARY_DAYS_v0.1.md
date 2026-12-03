@@ -121,6 +121,8 @@ The dogs, who know this routine by now, go and lie down in the kitchen.
 
 She undoes his tie on the way down the hall. He undoes her coat. By the time they get to the bedroom door her jacket's on the hall floor and his shirt is half off one shoulder and she's laughing against his mouth, low, the laugh nobody at headquarters has ever heard, and kicks the door shut behind them with her heel.
 
+They make love at half past four in the afternoon with the sun still on the curtains, which she has never done in her life, and she tells him so afterwards, pleased with herself, as if it's a crime they got away with.
+
 * * *
 
 *Wednesday, April 16. Makima's office.*

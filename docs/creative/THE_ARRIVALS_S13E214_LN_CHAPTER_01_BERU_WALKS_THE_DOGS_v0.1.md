@@ -161,7 +161,7 @@ Beru comes back an hour later with all eight dogs, exhausted and happy, and a du
 
 Makima, at the table, puts her face in her hands.
 
-That night in bed she's still laughing about it. She lies on top of him with her chin on his chest and says *a gardener* every few minutes, and shakes, and he says *it seemed kinder*, in Beru's voice, and she has to hide her face in his neck. Somewhere in the middle of it she stops laughing and kisses his neck instead, and then his jaw, and then she sits up on him in the dark and pulls her nightdress off over her head.
+That night in bed she's still laughing about it. She lies on top of him with her chin on his chest and says *a gardener* every few minutes, and shakes, and he says *it seemed kinder*, in Beru's voice, and she has to hide her face in his neck. Somewhere in the middle of it she stops laughing and kisses his neck instead, and then his jaw, and then she sits up on him in the dark and pulls her nightdress off over her head. She makes love to him like that, sitting up, laughing at first and then not, and whispers *a gardener* once more at the very end, which nearly undoes them both.
 
 Afterwards, asleep, he can feel her still laughing about it in her dreams.
 
@@ -271,6 +271,8 @@ In the dark, without the glasses and without the watch, he can only tell the tim
 
 He pushes the nightdress up. She lifts her arms. It goes somewhere over the end of the bed, onto a dog, who sighs.
 
+They make love in the dark without any idea of the time, and she finds she likes that more than she expected to.
+
 He doesn't know what time it is for the rest of the night.
 
 * * *
@@ -294,6 +296,8 @@ It isn't about sleeping. He can tell from the voice, and from the way she's alre
 She gets three undone before the bedroom door. He gets her jumper off over her head in the doorway and it catches on her hair and she's laughing inside it, blind, with her arms up, while he works it free. When her face comes out she's still laughing. She kisses him with the laugh still in her mouth and walks him backwards to the bed by his open shirt, and pushes, and he sits down, and she stands between his knees in the rainlight from the window and reaches behind her for the zip of her skirt.
 
 “Bed,” she says again, softer. ᴹᵏ
+
+They make love with the rain on the window and the skirt on the floor and the dogs shut out, and afterwards she says *again*, and they do.
 
 * * *
 
@@ -359,7 +363,7 @@ On the ninth green, with nobody behind them and the clubhouse out of sight over 
 
 The Argentine Grand Prix is on the tape. Villeneuve wins it in the Williams. Mau has decided that he likes Villeneuve, because Villeneuve looks like he doesn't care what anybody thinks, and Makima has decided that she likes Schumacher, because Schumacher looks like he cares what everybody thinks and has decided to beat them anyway.
 
-They argue about it on the sofa. They argue about it in the bath, where she lies back against his chest in the hot water with her knees up and her head on his shoulder and tells him, very reasonably, that Villeneuve's hair is a disgrace. He tells her Schumacher's chin could open tins. She turns round in the water to argue it to his face, and the water slops over the side, and Tiramisu, lying on the bath mat, gets up offended and leaves, and they don't notice, because by then she's kneeling astride him in the bath with her wet hair falling round both of them and isn't arguing about anything.
+They argue about it on the sofa. They argue about it in the bath, where she lies back against his chest in the hot water with her knees up and her head on his shoulder and tells him, very reasonably, that Villeneuve's hair is a disgrace. He tells her Schumacher's chin could open tins. She turns round in the water to argue it to his face, and the water slops over the side, and Tiramisu, lying on the bath mat, gets up offended and leaves, and they don't notice, because by then she's kneeling astride him in the bath with her wet hair falling round both of them and isn't arguing about anything. They make love in the bath with the water going over the side onto the mat.
 
 They're still arguing about it, very quietly, in the dark, a long time later.
 

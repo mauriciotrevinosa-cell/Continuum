@@ -265,4 +265,6 @@ He gets up.
 
 He gets up with her still on him, all at once, his hands under her thighs, and she makes a sound of pure surprise and locks her ankles behind his back and her arms round his neck and laughs, out loud, into his hair, as he carries her down the hall. The dogs scatter. He shoulders the bedroom door open. He puts her down on the bed and she pulls him down after her by his shirt, and the shirt doesn't survive the next part, two of its buttons go skittering away under the wardrobe, and she says “*Mau*,” in a voice nobody at Public Safety has ever heard, and he finds the zip of her skirt.
 
+He makes love to her as if he's still jealous, and she lets him, and tells him so, *you're still jealous*, breathless, laughing, with her nails in his back, and then stops telling him anything at all. Afterwards she lies on his chest and says *Denji*, once, just to feel him tense, and laughs into his skin when he does.
+
 Tiramisu finds the buttons in the morning.

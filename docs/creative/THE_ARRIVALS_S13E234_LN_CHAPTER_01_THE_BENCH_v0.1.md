@@ -191,7 +191,7 @@ Then she opens the door, and pulls him in by the hands, and shuts it behind them
 
 “The sofa's empty,” says Makima. “The whole flat's empty. For the first time since Tuesday.” The coat comes off. She drops it on the floor of the hall, which she never does. “I'd like it to be ours again for a while.” ᴹᵏ
 
-It isn't an order. He can hear that it isn't. He crosses the hall and takes the rest of it off her himself.
+It isn't an order. He can hear that it isn't. He crosses the hall and takes the rest of it off her himself. They make love in their own bed in the middle of the afternoon with the window open, and she isn't quiet about it, on purpose, because there's no guest on the sofa.
 
 * * *
 

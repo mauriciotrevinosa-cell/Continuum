@@ -253,7 +253,7 @@ She takes his left hand, and turns it over, and puts the ring on his finger, slo
 
 They sit at the kitchen table with their hands together on the wood, between the file and the hydrangeas, two plain gold rings side by side.
 
-Later, neither of them takes them off for bed. Nobody says *we should take them off*; nobody says anything. In the dark she lies on her side facing him with her left hand on his chest, and he can feel the ring there, a small cool circle against his skin, warming. She kisses him. He finds the buttons of her nightdress. The ring catches once in his hair, and she laughs, and doesn't take it off for that either.
+Later, neither of them takes them off for bed. Nobody says *we should take them off*; nobody says anything. In the dark she lies on her side facing him with her left hand on his chest, and he can feel the ring there, a small cool circle against his skin, warming. She kisses him. He finds the buttons of her nightdress. The ring catches once in his hair, and she laughs, and doesn't take it off for that either. They make love with the rings on, for the cover, and neither of them says *for the cover* once.
 
 Nobody says anything.
 

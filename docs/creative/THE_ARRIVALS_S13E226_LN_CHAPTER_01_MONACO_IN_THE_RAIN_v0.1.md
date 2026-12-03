@@ -41,7 +41,7 @@ She catches his wrist.
 
 “Later,” she says. ᴹᵏ
 
-She pulls. He comes back down onto the bed, onto her, and she pulls the shirt off over her own head, his shirt, without letting go of his wrist, and drops it on the dogs.
+She pulls. He comes back down onto the bed, onto her, and she pulls the shirt off over her own head, his shirt, without letting go of his wrist, and drops it on the dogs. They make love in the tangled sheets with the breakfast tray on the floor and the dogs finishing what's left on it.
 
 * * *
 

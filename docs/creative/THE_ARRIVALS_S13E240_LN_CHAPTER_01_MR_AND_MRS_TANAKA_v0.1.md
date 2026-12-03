@@ -331,7 +331,7 @@ She lies very still against him in the dark.
 
 Then she puts her face in his neck and laughs until she shakes, completely silently, for a long time; and he lies there holding her and laughing with her, without a sound, and through the wall Mrs. Okada's radio plays an old enka song about a harbour, quite loudly, all the way to the end.
 
-They're very quiet after that. They're very quiet, and very slow, and they hold on to each other very hard.
+They make love after that very quietly, and very slowly, holding on to each other very hard.
 
 Afterwards she sleeps facing him, with both her hands in his.
 

@@ -153,7 +153,7 @@ She dries her hands on the towel without turning round. She leans back against h
 
 “Tomorrow.” ᴹ
 
-She turns round in his arms. She pulls the jumper off over her head herself and drops it on the draining board, and takes hold of his belt, and the pot stays in the sink until morning.
+She turns round in his arms. She pulls the jumper off over her head herself and drops it on the draining board, and takes hold of his belt, and the pot stays in the sink until morning. He makes love to her on the kitchen floor, on her jumper, because they don't get as far as the hall, and for an hour he doesn't think about Saitama at all.
 
 * * *
 

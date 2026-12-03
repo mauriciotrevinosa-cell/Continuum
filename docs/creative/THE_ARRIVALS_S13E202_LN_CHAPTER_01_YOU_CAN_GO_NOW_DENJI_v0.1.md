@@ -207,7 +207,7 @@ Her blouse comes off from under his shirt, somehow, without the shirt coming off
 
 He crosses the kitchen. He lifts her onto the counter beside the sink, among the wet bowls, and she wraps her legs round his waist and her arms round his neck and kisses him with her wet hands in his hair, and he undoes the one button.
 
-They don't finish the washing up.
+They don't finish the washing up. He makes love to her there, on the counter, with her heels locked behind him and her wet hands in his hair, and a bowl rolls off into the sink, and she laughs at the bowl and then doesn't laugh at anything for a while.
 
 They go to bed early. They don't go to sleep early. The last thing he hears before he stops hearing anything but her is Tiramisu, in the hall, settling down on the sock with a long satisfied sigh.
 
@@ -234,6 +234,8 @@ He turns his head and kisses her hair. Then her forehead. She tips her face up w
 “Holiday,” she says, against his mouth, as if that explains everything. ᴹᵏ
 
 It does.
+
+They make love under the blanket in the slow way you can on a holiday, with nothing to get up for, stopping to kiss, starting again, and she laughs once when Tiramisu pushes his nose under the edge of the blanket to see what's going on.
 
 They get up at eleven. Not before.
 

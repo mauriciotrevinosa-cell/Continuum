@@ -169,4 +169,4 @@ She looks up at him. Then she puts her hands flat on his chest, and walks him ba
 
 “You don't live near me,” says Makima, very close. “You live here.” ᴹᵏ
 
-She kisses him. She doesn't stop for a long time. When she does, it's only to pull her jumper over her head, and drop it on the floor, where the grey dog lies down on it, because it smells of the park and of her.
+She kisses him. She doesn't stop for a long time. When she does, it's only to pull her jumper over her head, and drop it on the floor, where the grey dog lies down on it, because it smells of the park and of her. She makes love to him there on the sofa, saying it again against his mouth, *you live here*, until he believes it.

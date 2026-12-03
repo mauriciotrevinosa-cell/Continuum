@@ -193,4 +193,4 @@ He doesn't put the glasses back on.
 
 She kisses him. She pulls his tie loose with one hand while she does it, and drops it somewhere in the footwell, and starts on his collar, and he finds the buttons of her coat, all six of them, and then the ones under it, and she laughs against his mouth because his hands are faster than they've ever been, still lit up from the underpass, and hers can't keep up.
 
-The car park is empty. The windows fog up. They don't drive home for quite a while.
+The car park is empty. The windows fog up. They make love in the back of the car with his coat round her shoulders, cramped and laughing, and her knee hits the door handle twice, and they don't drive home for quite a while.

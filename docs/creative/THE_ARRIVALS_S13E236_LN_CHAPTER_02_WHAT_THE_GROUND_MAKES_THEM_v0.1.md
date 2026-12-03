@@ -493,4 +493,6 @@ She lifts her head out of his shoulder. She looks at him from very close, with h
 
 She kisses him again. Her hands find the buttons of his shirt. His find hers.
 
+They make love on the sofa with the hairbrush on the floor, and she's still telling him he's in trouble when it's over.
+
 Outside, finally, it starts to rain.

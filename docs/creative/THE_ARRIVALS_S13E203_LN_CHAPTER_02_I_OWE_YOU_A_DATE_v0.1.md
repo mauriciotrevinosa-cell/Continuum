@@ -139,4 +139,6 @@ He lies there and listens to her heart. It's going faster than it should. Then, 
 
 After a while she starts to stroke his hair. After a longer while he turns his face and kisses the skin under his cheek, and then the skin beside it, and she stops stroking, and takes a breath, and doesn't let it out for a long time.
 
+She pulls him up over her, and they make love slowly, holding on, with her hand on his heart the whole time as if she's still checking, and he lets her check.
+
 The room can be whatever it likes.

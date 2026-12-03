@@ -25,7 +25,7 @@ She reaches over him and slaps the alarm quiet without looking. Then she stays t
 
 “Sea bream,” she says, against his neck, very quietly, not meaning fish at all. ᴹᵏ
 
-He rolls her over. She pulls him down by the back of the neck. Tiramisu, at the door, gives up barking. Nobody pays the slightest attention to anything else for a while.
+He rolls her over. She pulls him down by the back of the neck. Tiramisu, at the door, gives up barking. Nobody pays the slightest attention to anything else for a while. They make love with her cold feet slowly getting warm against his legs and the alarm clock lying face down on the floor where she knocked it.
 
 * * *
 
@@ -214,3 +214,5 @@ By the time she turns round, there's a small drift of cherry blossom round her f
 “You brought the tree home,” says Mau. ᴹ
 
 “Some of it,” says Makima, and pulls his shirt over his head. ᴹᵏ
+
+They make love with the petals on the floor round the bed and the window open on the April night, and in the morning there's still one in her hair.

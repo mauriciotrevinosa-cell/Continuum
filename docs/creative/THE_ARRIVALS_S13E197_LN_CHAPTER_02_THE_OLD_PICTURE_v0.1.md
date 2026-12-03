@@ -231,4 +231,6 @@ Her blouse goes on the floor beside his shirt.
 
 She takes his hand again, the one she's been holding all night, and sits down on the edge of the bed, and draws him down after her by it.
 
-And for the rest of the night, neither of them checks on anything at all.
+They make love for the first time since the train with the lamp off and her hand flat on his chest the whole time, over his heart, as if she's counting it. Once, halfway, she stops and holds his face in both hands and just looks at him, and he lets her. Then she says *closer*, very quietly, and he comes closer.
+
+Afterwards she falls asleep on him, still holding on. And for the rest of the night, neither of them checks on anything at all.

@@ -242,3 +242,5 @@ She kisses him. She keeps her arms round his neck while she does it, and shifts,
 Mau's hands find her waist. Then the hem of her shirt. He pulls it free of her skirt, slowly, and she lets go of his hair long enough to lift her arms.
 
 She doesn't let him say anything else after that.
+
+She makes love to him there on the sofa, astride him, with her hands in his hair, slowly at first and then not, and when the old dog gets up and leaves the room neither of them notices. Afterwards she stays in his lap with her forehead against his and says, very quietly, *don't stand still for a knife*, once more, as if he might have forgotten since.

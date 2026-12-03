@@ -277,6 +277,8 @@ She feels it land. She puts the cup down on the table.
 
 “Then I'll practise,” she says, and kisses him, and starts on his buttons with her other hand. ᴹᵏ
 
+They make love on the sofa with the chipped cup on the table beside them, and for the rest of the night she doesn't try to hold anything up but him.
+
 * * *
 
 *Evening. Aki's flat. Denji.*

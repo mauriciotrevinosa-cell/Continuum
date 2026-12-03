@@ -256,3 +256,9 @@ He gets up off the bed and crosses the room and puts his arms round her.
 “Still here,” says Mau. ᴹ
 
 She lets out a breath she seems to have been holding since the house on the hill, and starts, with hands that aren't quite steady, on his shirt.
+
+They make love with the lamp on. She doesn't turn it off. Afterwards she lies with her head on his chest and her hand over his heart and says nothing for a long time, and then: *you looked*.
+
+*I looked.*
+
+*And you stayed.*

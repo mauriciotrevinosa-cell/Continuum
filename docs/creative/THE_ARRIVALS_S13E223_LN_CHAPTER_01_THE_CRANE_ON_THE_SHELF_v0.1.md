@@ -109,7 +109,7 @@ Makima lies in the middle of it on her back with her arms out, in his shirt, and
 
 “Test it how?” ᴹ
 
-She doesn't answer. She just looks at him, and starts undoing the shirt from the bottom button up, slowly, without taking her eyes off his, and by about the third button he stops asking.
+She doesn't answer. She just looks at him, and starts undoing the shirt from the bottom button up, slowly, without taking her eyes off his, and by about the third button he stops asking. They test the bed. Thoroughly. She declares it acceptable at about midnight.
 
 Tiramisu, who has been waiting five days to sleep on Mau's pillow, is shut in the hall, and says so, at length.
 

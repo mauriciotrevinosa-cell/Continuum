@@ -43,7 +43,7 @@ He kisses her back, just as slowly. He puts his hand on the back of her head, in
 
 She pulls his shirt up. He lets go of her long enough to get it off. Then she's back against him, skin to skin, with her face in his neck, breathing.
 
-He takes her there.
+He makes love to her slowly, for a long time, until there isn't any Tuesday at all, only this.
 
 * * *
 

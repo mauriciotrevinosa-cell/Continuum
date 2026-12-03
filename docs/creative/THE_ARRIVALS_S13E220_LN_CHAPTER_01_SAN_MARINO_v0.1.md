@@ -15,7 +15,7 @@ It isn't a decision. Neither of them says *let's stay in bed*. Neither of them h
 
 He turns over. She's lying on her back with her eyes shut and her face perfectly innocent and her foot still moving. He kisses the corner of her mouth. Her eyes stay shut. He kisses her throat, and the hollow at the base of it, and her shoulder, and she's still pretending to be asleep, badly, with her breath going short, until he gets to her breast and she gives up and opens her eyes and says “*Mau*,” and pulls him up by the hair to kiss him properly.
 
-They stop not admitting it. By eleven Tiramisu has given up waiting and gone to lie in the hall in protest.
+They stop not admitting it. They make love until nearly noon, more or less, with the sun coming round the edge of the curtain and the dog sulking in the hall. By eleven Tiramisu has given up waiting and gone to lie in the hall in protest.
 
 At noon she says, into his shoulder, “I want to see the sea.” ᴹᵏ
 

@@ -339,7 +339,7 @@ She's sitting on the edge of the bed in the dark, waiting, with her hands in her
 
 “I know.” ᴹ
 
-“Stop saying *I know*.” She pushes the shirt off his shoulders. He finds the hem of the shirt she's wearing, his, and she lifts her arms without being asked, still glaring at him, and he pulls it over her head, and she's still glaring at him when he kisses her, for about two seconds.
+“Stop saying *I know*.” She pushes the shirt off his shoulders. He finds the hem of the shirt she's wearing, his, and she lifts her arms without being asked, still glaring at him, and he pulls it over her head, and she's still glaring at him when he kisses her, for about two seconds. Then she stops glaring. They make love angry, and then not angry at all, and she's still telling him he's in trouble, breathless, at the end of it.
 
 * * *
 

@@ -29,6 +29,8 @@ She wakes first, for once, and he wakes to her watching him, lying on her front 
 
 She reaches the corner of his jaw. He turns his head and catches her mouth, and rolls them both over, and she laughs, and puts her arms round his neck, and pulls the blanket the rest of the way off the bed with her foot.
 
+They make love with the blossoms forgotten, slowly, in the morning light, and she laughs when his glasses, knocked off the table, land on Tiramisu.
+
 It's eleven before either of them finds their clothes.
 
 * * *
@@ -298,5 +300,7 @@ She turns the television off with the remote. In the sudden quiet she gets up of
 “Then you've earned a prize,” says Makima. ᴹᵏ
 
 She drops the remote on the cushion. She takes his glasses off, by the arms, and folds them. She puts one knee on the sofa beside him, and then the other, and settles in his lap, and starts, very slowly, from the top, on the buttons of the shirt she's wearing, watching his face the whole time, the way she watched it in the teahouse when she decided to say *the first time for both of us* out loud to somebody else.
+
+She makes love to him there on the sofa, with the race over and the television off and her eyes on his the whole time, and afterwards she says *your Canadian* into his neck, and laughs.
 
 He doesn't look at anything else for the rest of the night.

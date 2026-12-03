@@ -103,7 +103,7 @@ It doesn't come down the link the way it usually does, quick and plain like a no
 
 **I love you,** he says. ᴹ
 
-She puts her arms round his neck and pulls him down onto the bed, onto the tray, and the tea goes everywhere, and neither of them cares at all. She pulls his old shirt off over his head. Hers was never on. By the time the tea has soaked into the sheets she's wearing nothing in the world but a thin gold chain and a red stone in the hollow of her throat, and he doesn't let her take it off.
+She puts her arms round his neck and pulls him down onto the bed, onto the tray, and the tea goes everywhere, and neither of them cares at all. She pulls his old shirt off over his head. Hers was never on. By the time the tea has soaked into the sheets she's wearing nothing in the world but a thin gold chain and a red stone in the hollow of her throat, and he doesn't let her take it off. They make love like that, slowly, with the stone warm between them.
 
 * * *
 

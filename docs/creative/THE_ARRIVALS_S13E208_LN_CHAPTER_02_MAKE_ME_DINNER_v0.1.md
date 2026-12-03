@@ -125,6 +125,8 @@ He looks up.
 
 It's the other voice. The one she keeps for him. After a whole day of the first one, it sounds smaller than usual, and more tired, and he gets up off his knees without a word and starts on the buttons of her blouse, and she stands there and lets him, with her eyes shut, and leans her forehead on his shoulder halfway down.
 
+They make love in the bath, slowly, quietly, with her eyes closed and her arms round his neck, and the bad day goes out of her into the water a little at a time.
+
 Afterwards, with her hair wet and his shirt on and nothing else, she comes and lies on the sofa with her head in his lap and her eyes closed and doesn't say anything at all, and he puts his hand in her hair and leaves it there, and doesn't go anywhere.
 
 That part goes fine.
@@ -217,4 +219,4 @@ When the last bowl's in the rack she turns him round by the shoulders, with the 
 
 “And tonight?” ᴹᵏ
 
-“Tonight you got the wrong fish,” says Mau, “and you were very brave about it,” and picks her up, and she laughs into his neck all the way down the hall.
+“Tonight you got the wrong fish,” says Mau, “and you were very brave about it,” and picks her up, and she laughs into his neck all the way down the hall. He makes love to her for being brave about the mackerel, and afterwards she tells him she's going to get the wrong fish on purpose next week.

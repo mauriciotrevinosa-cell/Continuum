@@ -173,4 +173,6 @@ He undoes it. Then the next one. In the dark, slowly, by feel, while she lies ve
 
 When the last one's undone she pushes the shirt off her own shoulders and reaches for him.
 
+They make love in the dark, unhurried, and once she says his name, quietly, the way you'd say a thing to make sure it's still true.
+
 The rest of the night is theirs.

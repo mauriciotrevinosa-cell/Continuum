@@ -103,7 +103,7 @@ She goes. Makima closes the door behind her very calmly and stands with her hand
 
 “I know she's joking.” Makima turns round. She's smiling, the small one, at the corner of her mouth. “The sofa's ours again.” ᴹᵏ
 
-She doesn't take him to the bedroom. She takes him to the sofa, on purpose, and sits him down in the place where Himeno slept for three nights, and climbs into his lap, and takes his glasses off, and pulls her jumper over her head, and the grey dog, whose blanket it is, gets up and leaves in disgust.
+She doesn't take him to the bedroom. She takes him to the sofa, on purpose, and sits him down in the place where Himeno slept for three nights, and climbs into his lap, and takes his glasses off, and pulls her jumper over her head, and the grey dog, whose blanket it is, gets up and leaves in disgust. They make love on the sofa, slowly, and afterwards she says *two stops* into his shoulder, and laughs.
 
 * * *
 

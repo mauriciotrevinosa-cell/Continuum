@@ -200,3 +200,5 @@ She comes back to the doorway when it's full. She's taken her stockings off. She
 “It's a bath,” says Makima, as if that settles it, and it does. ᴹᵏ
 
 The bathroom's full of steam. She stands him in the middle of it and undoes his shirt, and he undoes the zip at the back of her skirt, and they get in each other's way, and she laughs at him, low, in the steam, with her forehead against his chest. The shirt goes over the towel rail. Her blouse goes on top of it. Tiramisu puts his nose round the door to see what's happening, and Makima closes it on him with her foot, gently, without looking, and turns back to Mau with her hands already on his belt.
+
+They make love in the bath, in too much steam and not quite enough room, with her knees either side of him and the tap dripping, and afterwards she lies back against his chest until the water's cold, and doesn't say *don't say things like that* again, because he doesn't.

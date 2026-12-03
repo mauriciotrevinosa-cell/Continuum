@@ -201,7 +201,7 @@ In bed, in their own bed, enormous after four nights on a single futon, she lies
 
 “The dogs don't turn up the radio.” ᴹ
 
-“No,” says Makima, and rolls over onto him, and pulls the shirt she's wearing off over her head, and for the first time since Tuesday she doesn't bother being quiet at all.
+“No,” says Makima, and rolls over onto him, and pulls the shirt she's wearing off over her head, and for the first time since Tuesday she doesn't bother being quiet at all. They make love in their own bed with no radio and no Mrs. Okada, and afterwards she laughs about it and says the dogs can turn up the radio if they like.
 
 * * *
 

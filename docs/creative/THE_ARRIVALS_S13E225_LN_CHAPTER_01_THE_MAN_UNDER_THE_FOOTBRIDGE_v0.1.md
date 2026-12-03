@@ -239,4 +239,4 @@ She doesn't fold it. She holds it for a moment, a square of blue paper, looking 
 
 “Later,” she says, about the crane, and pulls his head down, and kisses him. ᴹᵏ
 
-She stands up into it. The chair scrapes back. He lifts her onto the edge of the kitchen table, among the cranes, and two of them fall on the floor and the grey dog sniffs at them, and Makima doesn't notice, because she's pulling his shirt out of his trousers with both hands and has stopped thinking about Saitama altogether, and so, at last, has he.
+She stands up into it. The chair scrapes back. He lifts her onto the edge of the kitchen table, among the cranes, and two of them fall on the floor and the grey dog sniffs at them, and Makima doesn't notice, because she's pulling his shirt out of his trousers with both hands and has stopped thinking about Saitama altogether, and so, at last, has he. They make love there, on the kitchen table, among the paper cranes, and afterwards she finds one flattened under her shoulder and unfolds it and laughs.

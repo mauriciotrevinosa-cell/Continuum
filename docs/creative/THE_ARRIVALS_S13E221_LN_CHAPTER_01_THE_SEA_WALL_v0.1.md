@@ -244,3 +244,5 @@ Not the office voice. Not the Saturday one. A voice he's never heard from her be
 He comes here.
 
 He kneels on the futon in front of her and puts his hands inside the open yukata, on her waist, on her bare skin, and she shivers, though the room isn't cold, and pulls the cotton off her own shoulders, and lets it fall behind her onto the mat.
+
+They make love on the futon with the window open and the sea breathing under it, slowly, and once she says *husband*, very quietly, against his ear, and he feels her decide to keep it.

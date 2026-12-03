@@ -19,6 +19,8 @@ When she wakes she doesn't say anything. She lifts her head and looks at him, at
 
 He kisses her back. She comes up onto her elbows over him on the futon, with the quilt sliding down her back and the sea-light moving on her shoulders, and her hair falls round both their faces and shuts out the room. Her skin smells of salt and of the old woman's soap. He runs his hands down her back under the quilt until there's no quilt left on her at all, and she shivers in the cool morning air from the open window and presses closer, down onto him, to get warm.
 
+They make love in the sea-light while the tide goes out, unhurried, the way you can when nobody in the world knows where you are.
+
 They don't go down to breakfast until the old woman has called up the stairs twice.
 
 * * *
@@ -163,7 +165,7 @@ That night he puts it on the windowsill of the room at the top, where it can loo
 
 She laughs. She holds the quilt open.
 
-He gets in, and she pulls it closed over both of them, and wraps herself round him, all of her, bare and warm, with her face in his neck, and the rain goes on and on against the window, and the crane on the sill looks at the dark sea, and doesn't see anything else.
+He gets in, and she pulls it closed over both of them, and wraps herself round him, all of her, bare and warm, with her face in his neck, and the rain goes on and on against the window, and the crane on the sill looks at the dark sea, and doesn't see anything else. They make love under the quilt with the rain on the window, so quietly the old woman downstairs couldn't have heard, and fall asleep with their hands still joined.
 
 * * *
 
@@ -217,4 +219,4 @@ She says it very quietly, the way you'd say something you weren't sure you were 
 
 He takes her hand. They stand there at the edge of the water until the tide turns, and then they go back up the beach, and along the wall, and up to the room at the top that looks at the sea.
 
-She unties his yukata with fingers still cold from the water. He unties hers. Neither of them hurries. The crane is on the windowsill. The sea goes in and out below it. Nobody in the whole world knows where they are except an old woman who's asleep and a stone fox who's watching the water, and she pulls him down onto the futon by the front of the cotton, and says, against his mouth, very quietly, “Me too,” again, as if once wasn't enough.
+She unties his yukata with fingers still cold from the water. He unties hers. Neither of them hurries. The crane is on the windowsill. The sea goes in and out below it. Nobody in the whole world knows where they are except an old woman who's asleep and a stone fox who's watching the water, and she pulls him down onto the futon by the front of the cotton, and says, against his mouth, very quietly, “Me too,” again, as if once wasn't enough. They make love on the last night at the bay with the cold coming in off the sea, and afterwards she lies awake a long time listening to it, so she'll remember.

@@ -354,3 +354,5 @@ She steps out of it. She turns round. She starts on his bow tie, the one the tai
 “You didn't say that.” ᴹ
 
 “No,” says Makima, and pushes the jacket off his shoulders. “I didn't.” ᴹᵏ
+
+They make love with the dark dress on the floor and the comb on the dresser and the lights of the city coming in round the curtain, and her sore feet forgotten.

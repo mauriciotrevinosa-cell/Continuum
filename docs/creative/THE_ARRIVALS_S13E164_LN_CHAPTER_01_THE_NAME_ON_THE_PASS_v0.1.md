@@ -9,9 +9,9 @@
 
 *When: Early 1997. The second morning in Japan.*
 
-The first thing Mau sees through the bedroom window is a thread caught in the gutter across the street. He can see where it split. Behind it there's a bead of water working its way under a nail head. By the time he thinks to look away he has counted the pits in the nail.
+The first thing Mau sees through the bedroom window is a thread caught in the gutter across the street. Where it split he can see the atoms that make up each strand, how they're arranged and which ones sit crooked where it tore. A bead of water is working its way under the nail that caught it. Along the wet edge of the metal, electric charge shifts from one place to the next. Before he can follow that, a change in temperature on the back of his hand draws his attention to the whole room behind him.
 
-Tiramisu puts his chin on the mattress. Mau reaches to scratch him and stops an inch short of his ear. For a second he can see the ear twitch twice. The dog only moves it once.
+Tiramisu puts his chin on the mattress. Mau feels the weight arrive through the bed and sees the little rush of charge that gets to the muscle behind the dog's ear. He reaches to scratch him and stops an inch short. For a second the ear twitches twice. The dog only moves it once.
 
 **That second one came in late,** Ciel says. **Mini Ciel's taking in more than she can sort. I can tell you which one's current if you give me a moment.** ᶜ
 

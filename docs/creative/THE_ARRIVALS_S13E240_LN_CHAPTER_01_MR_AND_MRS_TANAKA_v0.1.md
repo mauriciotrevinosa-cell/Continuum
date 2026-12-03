@@ -337,7 +337,7 @@ He rolls far enough to let her get comfortable and the mattress gives a long, dr
 
 * * *
 
-Later the song is over. She finds his left hand under the blanket, then his right. The rings click very softly when she fits their fingers together. Still facing him, she falls asleep holding both of his hands.
+They make love to the rest of the song. After the radio goes quiet, she finds his left hand under the blanket, then his right. The rings click very softly when she fits their fingers together. Still facing him, she falls asleep holding both of his hands.
 
 Nothing comes.
 

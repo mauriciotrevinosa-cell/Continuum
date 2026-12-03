@@ -73,7 +73,7 @@ He goes down through a maintenance hatch behind a warehouse that smells of fish.
 
 He takes the cloth off his eyes.
 
-It's dark down here. That doesn't matter. His eyes don't need light; they need something to look at, and there's plenty. Every brick. Every crack in every brick. The current in the water, every eddy of it. The rats, forty-one of them, in the side tunnels. And further along, a long way further, where the tunnel opens into something bigger, a shape.
+It's dark down here. He can pick out the salt in the old mortar and see how its atoms sit wherever the water has dried. His body catches the cold from the side passages and puts each draft where it belongs. Forty-one rats. He has their positions before the closest one moves. Further along, where the tunnel opens into something bigger, he sees a charge move through the muscle of a jaw under water. Nothing at the surface has moved yet. Along the brick at his feet he can feel the weight of the thing holding itself in place.
 
 It's large. It's lying in the water with only part of it showing. It's very still. It's been waiting.
 

@@ -237,12 +237,14 @@ The world comes in, sharp. She's the sharpest thing in it.
 
 “Good,” says Makima, and starts on the buttons of his shirt. ᴹᵏ
 
-The room reaches him by degrees. A pin left in the hem of the curtain. Two blue threads showing through the sheet where the mending was done. Makima waits at the second button with the back of her hand against his chest. He watches the small crease that forms beside her mouth when she feels his heart speed up.
+The room reaches him by degrees. There's a pin left in the hem of the curtain. He can read the arrangement of the metal atoms all the way to its bent point. Two blue threads show through the sheet where the mending was done. Each is made of strands he can take apart with his eyes as readily as he could with his fingers, much further down than fingers could go. Makima waits at the second button with the back of her hand against his chest. He can see the little electrical change that makes her thumb start to move and feel her skin warm against him before she even finishes lifting the button. Then his heart speeds up and she smiles, because she's noticed that much for herself.
 
 “Can you see me all right?” she asks. ᴹᵏ
 
 He brings her hand up to his face and kisses the knuckle of her first finger, then the next. “You, yes.” ᴹ
 
 She lets him draw her nearer. The more of her he can see, the less he wants to look for anything else. He tells her that against her mouth, and she says *I know* so softly that he hears the part she means through the link before he hears the words.
+
+They make love with the glasses on the table. The rest of the room stays just as clear. For a while he only has any use for her.
 
 Later, she puts the glasses back on his face by the arms. One side's a little high. She goes to set it straight and he tilts his head the other way, so she has to come halfway across his chest to get to it. She takes them off again, with both hands this time. He can see exactly when she decides to kiss him before she does.

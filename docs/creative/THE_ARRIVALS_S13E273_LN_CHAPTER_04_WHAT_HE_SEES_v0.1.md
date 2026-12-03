@@ -259,7 +259,7 @@ Not the bank. Not the river. Not the bridge, or the lamps, or the smoke. What th
 
 And the people.
 
-A million people on both banks of the Sumida. Every one. Their hearts. All of them, beating, a million hearts at once, not in time with each other, a roar of them. Their blood. Their breath. The bones in their hands holding rolled-up mats. Their thoughts, not the words of them but the *shape* of them, the electricity, a million small storms in a million skulls.
+A million people on both banks of the Sumida. Every one. Their hearts. All of them, beating, a million hearts at once, out of time with each other. Who's standing and who's about to get up. Heat leaving bare skin through the weave of a yukata. They can feel the pressure change under a heel up on the slope and see the charge reach that same person's calf before the foot moves. A million sets of nerves lighting and going quiet, each going about its own business. Behind their teeth they can tell how the atoms sit in a filling. Out on the bank somebody shifts a bag to the other shoulder, and the whole enormous picture changes with the weight.
 
 All of it. At once. With no edge on it. Nothing held back. Nothing sorted.
 

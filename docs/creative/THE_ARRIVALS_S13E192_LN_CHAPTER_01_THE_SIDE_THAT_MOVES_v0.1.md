@@ -73,7 +73,7 @@ For a moment the light that comes in is worth it. There is one puddle in a piece
 
 **That's the old picture,** Ciel says. **The puddle's gone.** ᶜ
 
-He lets his eyes go back inside. One row of seat covers snaps into place. A second row sits across it with the gap above the headrest an inch lower. In one of them a white cuff has moved. There's a pinprick of fresh light at its edge. The light folds into the reflection where handrail and window come together. He sees three versions of the same little angle. He can't tell which one happened first. Mini Ciel used to throw away the ones that had already finished. Now he can follow each of them an exact distance and come to the wrong conclusion without anything in the picture ever being blurry.
+He lets his eyes go back inside. One row of seat covers snaps into place. A second row sits across it with the gap above the headrest an inch lower. He can read how the atoms lie in the white cuff behind them. He feels the seat give under somebody's shifting weight. In the staggered pictures, a pulse of charge runs down the wrist inside the cuff at three different times. There's a pinprick of light at the edge of the cuff. In the window, it catches where the reflection of the handrail joins the glass. All three versions of that little angle have the same depth. He can follow the hand in any of them, right down to the muscle tightening round a finger. He can't tell which one is still happening. Mini Ciel used to throw away the other two.
 
 He raises the cloth.
 

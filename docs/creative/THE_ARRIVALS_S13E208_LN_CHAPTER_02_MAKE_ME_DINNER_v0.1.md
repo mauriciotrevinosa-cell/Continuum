@@ -247,6 +247,6 @@ She holds his gaze for a second. He feels her pleasure coming back through the l
 
 When she steps away he bends to pick up the towel. She catches him by the wrist. “Leave it,” she says, and takes him with her. ᴹᵏ
 
-Much later, when he's almost asleep, she puts her cold feet between his ankles. “I'm going to ask for the wrong fish on purpose next week.” ᴹᵏ
+They make love. Much later, when he's almost asleep, she puts her cold feet between his ankles. “I'm going to ask for the wrong fish on purpose next week.” ᴹᵏ
 
 “Tell me while you've still got both shoes on,” he says, and hooks an ankle round hers so she can't take her feet away. ᴹ

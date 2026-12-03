@@ -341,7 +341,7 @@ He doesn't say anything about it. He takes her by the ankle when she puts one fo
 
 “Come up here,” she says. There's still a little laughter in it. ᴹᵏ
 
-He does. The night air out of the balcony doors is cold on the side of his back nearest the window. Her hands are warm. She drags her nails lightly once along his shoulder and then stops, waiting for him to say whether he's let her through. He takes her hand and puts it back where it was.
+He does. The night air out of the balcony doors is cold on the side of his back nearest the window. Her hands are warm. She drags her nails lightly once along his shoulder and then stops, waiting for him to say whether he's let her through. He takes her hand and puts it back where it was. They make love with her feet warm inside the red socks and his shoulders bare to the cool air.
 
 By the time the room goes quiet again, she's drawn the cover up over both of them with her feet. One of the socks has twisted halfway round. She refuses to fix it till she's warm, so he tucks that foot between his calves. She lies with her chin on his chest and looks past him at the red cap on the table.
 

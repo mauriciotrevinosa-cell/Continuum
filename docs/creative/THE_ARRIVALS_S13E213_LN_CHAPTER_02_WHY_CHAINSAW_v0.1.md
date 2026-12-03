@@ -173,7 +173,7 @@ He undoes it. Then the next one. In the dark, slowly, by feel, while she lies ve
 
 When the last one's undone she pushes the shirt off her own shoulders and reaches for him. He can feel that she wants him closer, but where she's got hold of his hand she keeps opening and closing her fingers, as if she can't quite decide what to ask.
 
-She puts his hand against her side, under her arm. Her skin is still warm from the bath. He moves his thumb once over the place where she's put it and feels her breath catch. She reaches down and draws his knee between hers. The next time he hears her say his name, there isn't any question in it.
+She puts his hand against her side, under her arm. Her skin is still warm from the bath. He moves his thumb once over the place where she's put it and feels her breath catch. She reaches down and draws his knee between hers. They make love in the dark. The next time he hears her say his name, there isn't any question in it.
 
 * * *
 

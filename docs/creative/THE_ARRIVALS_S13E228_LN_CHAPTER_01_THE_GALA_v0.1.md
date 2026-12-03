@@ -363,7 +363,7 @@ She takes another step. It's small enough that he can follow it by the warmth of
 
 He looks at her. “I found something better to look at.” ᴹ
 
-He gets the rest of the step right. She kisses him for it and backs him the short distance to the bed herself. When he nearly sits on the bow tie she takes it out from under him and throws it past the dress, toward the door.
+He gets the rest of the step right. She kisses him for it and backs him the short distance to the bed herself. When he nearly sits on the bow tie she takes it out from under him and throws it past the dress, toward the door. They make love with the comb still on the dresser.
 
 Later she puts her feet on his shins. He gets a thumb into the sore place under her arch and she makes such a pleased sound that he does it again. From there he can see the comb still on the dresser, its teeth turned out where he left them.
 

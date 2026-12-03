@@ -303,7 +303,7 @@ She walks him backward until he finds the bed with his heel. To get underneath t
 
 “Say the first one again.” ᴹ
 
-She says it against his ear when he's close enough to hear it without the link. Her fingers curl into his back. He feels her give him a second to move away, and takes it to move nearer instead.
+She says it against his ear when he's close enough to hear it without the link. Her fingers curl into his back. He feels her give him a second to move away, and takes it to move nearer instead. They make love with the last of the gold light reaching the bed from the balcony.
 
 Later she lies on him with her chin on his chest. He can see the open doors over her shoulder. She traces the half-moons her fingers left near his shoulder with the very tips of her nails, careful this time, and feels him smile without either of them having to move.
 

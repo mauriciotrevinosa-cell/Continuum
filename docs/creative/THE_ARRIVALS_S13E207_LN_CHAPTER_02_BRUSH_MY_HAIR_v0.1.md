@@ -207,7 +207,7 @@ She's sitting on the edge of the bed. She reaches up and takes his glasses off, 
 
 “Kiss me,” she says. ᴹᵏ
 
-That one isn't an order at all. He hears the difference before she finishes the word. He bends to kiss her and gets as far as her upper lip before the angle hurts his back. She feels him start to straighten and, laughing under her breath, lets him go long enough to sit beside her.
+That one isn't an order at all. He hears the difference before she finishes the word. He bends to kiss her and gets as far as her upper lip before she puts a finger to his mouth. She pats the mattress beside her. When he sits, she kisses him herself.
 
 “You could have told me to sit.” ᴹ
 
@@ -225,7 +225,7 @@ She undoes the button. When he gets the last strand free she covers his hand wit
 
 **There,** she says, very quietly down the link. **A little longer.** ᴹᵏ
 
-He lets her set the pace. When she bends to kiss him again, he reaches back to move her watch out of the way. She catches him doing it and puts the glasses next to it herself, farther from the edge this time. After that neither of them checks where anything is.
+He lets her set the pace. When she bends to kiss him again, he reaches back to move her watch out of the way. She catches him doing it and puts the glasses next to it herself, farther from the edge this time. They make love with the watch and the glasses safely out of reach. Neither of them checks where anything is after that.
 
 * * *
 

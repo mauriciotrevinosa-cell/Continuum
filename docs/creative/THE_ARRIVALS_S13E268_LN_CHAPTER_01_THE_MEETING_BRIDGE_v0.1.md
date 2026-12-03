@@ -389,7 +389,7 @@ She takes his hand and puts it on the belt of her robe.
 
 He pulls on the wrong end. The knot tightens. She covers his hand with hers and shows him which end she left long, then lets go so he can do it. The cotton comes loose quietly. There's a strip of warmth at her waist where the belt was, and when he puts his fingers there she closes her eyes for a little while.
 
-The paper door is still a hand's width open. He looks toward it. She cups the back of his neck and brings him down far enough to hear her breathe, then draws the edge of the quilt up over his shoulder. Whenever either of them moves, they can hear the water below them fill the space they leave in the room.
+The paper door is still a hand's width open. He looks toward it. She cups the back of his neck and brings him down far enough to hear her breathe, then draws the edge of the quilt up over his shoulder. They make love quietly enough that whenever either of them stops moving they can hear the water below the window.
 
 “For somebody,” she says, so softly that the paper walls don't hear it and Himeno doesn't and nobody does but him. ᴹᵏ
 

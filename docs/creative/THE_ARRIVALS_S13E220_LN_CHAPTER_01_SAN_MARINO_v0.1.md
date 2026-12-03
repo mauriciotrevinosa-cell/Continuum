@@ -189,7 +189,7 @@ He puts one hand on the back of her thigh to help her get her knee past the cush
 
 He has to take a breath before he can answer. “You're going to miss the podium.” ᴹ
 
-She finds the remote without taking her eyes off him and turns the sound down. He takes it from her hand before she can put it anywhere either of them will have to remember later.
+She finds the remote without taking her eyes off him and turns the sound down. He takes it from her hand and puts it beside his leg. They make love on the sofa while the winners climb onto the podium.
 
 * * *
 

@@ -85,6 +85,8 @@ She tries to get him back for it by kissing the place under his ear. He lets his
 
 “Right here.” He draws her in by the waist, and when the back of his head knocks the wood this time they both laugh. She reaches around him for a pillow. Somewhere in the business of getting it behind him, the coffee gets forgotten again. ᴹ
 
+They make love against the headboard, with the pillow at an angle and her mouth still trying to smile against his.
+
 * * *
 
 Afterwards she stays right where he asked her to. He can feel her breathing settle against his chest. When he tips his head to see if she's asleep, he finds her looking at him.

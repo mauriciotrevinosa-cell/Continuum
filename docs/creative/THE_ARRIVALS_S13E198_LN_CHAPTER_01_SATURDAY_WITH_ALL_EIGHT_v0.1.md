@@ -183,6 +183,6 @@ She finds his hand under the blanket. He thinks she's going to put it back again
 
 “Closer than that.” ᴹ
 
-The blanket slides to their waists and they leave it there. Afterwards, when she reaches for it with one cold foot, he pulls it up over her shoulder. She catches his hand before he can take it back and tucks it under her chin. The next time she opens her eyes he's asleep.
+The blanket slides to their waists and they make love with it tangled round their legs. Afterwards, when she reaches for it with one cold foot, he pulls it up over her shoulder. She catches his hand before he can take it back and tucks it under her chin. The next time she opens her eyes he's asleep.
 
 Tomorrow is the funeral.

@@ -273,7 +273,7 @@ She undoes one button on his shirt and stops. He waits for her to go on. One of 
 
 He sees how hard it is for her to give him just that one word and wait. He takes her hand and brings it the rest of the way to his chest. Her palm goes flat there. When he kisses her again she lets out the breath she's been holding, all at once, against his mouth.
 
-It's quiet with the window open. Somewhere down on the street a car goes by, and the light climbs the wall behind them and goes away. She has both hands on his face again. One thumb finds his jaw and rests there. He turns into it on purpose, so she can feel the difference between holding him in place and him leaning the weight of his head into her hand.
+It's quiet with the window open. Somewhere down on the street a car goes by, and the light climbs the wall behind them and goes away. She has both hands on his face again. One thumb finds his jaw and rests there. He turns into it on purpose, so she can feel the difference between holding him in place and him leaning the weight of his head into her hand. They make love with her thumb resting there, on the part of his jaw she'd been afraid to touch.
 
 Later, when their breathing has slowed, her hand comes off his jaw. She settles lower until her ear is over his heart. He puts one hand between her shoulder blades, under the loose fall of her hair, and feels her finally let him take her weight.
 

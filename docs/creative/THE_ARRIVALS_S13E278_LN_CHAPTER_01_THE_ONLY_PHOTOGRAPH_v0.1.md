@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 91
 **Source episode:** S13E278
-**Continuity state:** Thursday 31 July, day one hundred and fifty-eight, the last day of July. Power comes back from being drained with smaller horns and a terrible temper and eats three people's breakfasts in the canteen. At a quarter to nine Denji is alone in Makima's office, waiting, and while Mau is down at the urn he tells her, very seriously, why he'd be better: he can't fly and things don't bounce off him, but he'd never make her frightened; and also there's a girl, she works at a café, she's called Reze, she says he's a child. Makima listens to all of it, and asks about Reze, and is kind. Mau comes in with the tea and, with Aki, Himeno, Kobeni and a newly drained Power coming through the door behind him, asks Makima the thing he's been wondering since last night, out loud, without thinking: does Power need a passport for New Zealand? Silence. Then the Division goes off like the second show at Sumida. Himeno grabs Kobeni: they deserve it, they *deserve* it, and so does Aki. Denji and Power scream the scream of the century. "It isn't booked yet," says Makima, far too late. Then Kishibe comes in without knocking, with a stack of newspapers, three of them foreign. The bridge is on the front of two. The third has a page of photographs: Special Division 4, the division where nobody dies, in Kyoto, at Tsukiji, at the foot of the bridge, on the bank at Sumida. Everybody's in them. Somebody notices who isn't. "Why aren't you in any of these?" Kobeni already knows; she watched him do it. Makima: "Classified." Mau: "If people saw me, they'd be afraid of me. And then there'd be another Devil." That settles it for nearly everybody. Denji takes a notebook with a dog on the cover out of his shirt and writes it down, in front of all of them, and Mau lets him. Kishibe says, at the door, that the Americans weren't the only ones asking, and the room goes cold, and Makima says the snow will have to wait, and gives an order, a real one, the kind that's her job: until they know what's coming, nobody goes anywhere without telling her, and if she calls and they're not in the building, they come back at once. In the evening the prints are ready. The photograph of everybody on the blue mat: and in the back row, for the only time in any photograph that exists of him anywhere, Mau. The nineteen of Sunday. And the last frame, the twenty-fourth: her own face, close, looking down at him with her hand over his eyes, the face she has never let any camera see. "So you'd have one," she says, "where I'm looking at you." They put the photograph of everybody on the shelf beside the vase and the rings. They make love with the window open on the last night of July.
+**Continuity state:** Thursday 31 July, day one hundred and fifty-eight, the last day of July. Power comes back from being drained with smaller horns and a terrible temper and eats three people's breakfasts in the canteen. At a quarter to nine Denji is alone in Makima's office, waiting, and while Mau is down at the urn he tells her, very seriously, why he'd be better: he can't fly and things don't bounce off him, but he'd never make her frightened; and also there's a girl, she works at a café, she's called Reze, she says he's a child. Makima listens to all of it, and asks about Reze, and is kind. Mau comes in with the tea and, with Aki, Himeno, Kobeni and a newly drained Power coming through the door behind him, asks Makima the thing he's been wondering since last night, out loud, without thinking: does Power need a passport for New Zealand? Silence. Then the Division goes off like the second show at Sumida. Himeno grabs Kobeni: they deserve it, they *deserve* it, and so does Aki. Denji and Power scream the scream of the century. "It isn't booked yet," says Makima, far too late. Then Kishibe comes in without knocking, with a stack of newspapers, three of them foreign. The bridge is on the front of two. The third has a page of photographs: Special Division 4, the division where nobody dies, in Kyoto, at Tsukiji, at the foot of the bridge, on the bank at Sumida. Everybody's in them. Somebody notices who isn't. "Why aren't you in any of these?" Kobeni already knows; she watched him do it. Makima: "Classified." Mau: "If people saw me, they'd be afraid of me. And then there'd be another Devil." That settles it for nearly everybody. Denji takes a notebook with a dog on the cover out of his shirt and writes it down, in front of all of them, and Mau lets him. Kishibe says, at the door, that the Americans weren't the only ones asking, and the room goes cold, and Makima says the snow will have to wait, and gives an order, a real one, the kind that's her job: until they know what's coming, nobody goes anywhere without telling her, and if she calls and they're not in the building, they come back at once. In the evening the prints are ready. The photograph of everybody on the blue mat: and in the back row, for the only time in any photograph that exists of him anywhere, Mau. The nineteen of Sunday. And the last frame, the twenty-fourth: her own face, close, looking down at him with her hand over his eyes, the face she has never let any camera see. "So you'd have one," she says, "where I'm looking at you." They put the photograph of everybody on the shelf beside the vase and the rings. After dinner she brings out a guidebook to New Zealand she bought at lunch and sells him the whole trip: the snow, a fjord in the rain, a glacier, boiling mud and hot springs, whales, penguins, and a lake with one of the darkest skies in the world and a river of stars nobody has to wait a year to cross. Some of it's for everybody. "The rest is for after." "After what?" She doesn't look at the rings. The guidebook goes on the shelf beside them. They make love with the window open on the last night of July.
 
 *When: Thursday, July 31, 1997. Public Safety headquarters; the photo shop; home.*
 
@@ -656,6 +656,84 @@ She thinks about it.
 She reaches up and takes the chain of the tag out of his collar. She looks at it. At the small steel bone. MAU, and IF FOUND RETURN TO MAKIMA. Then she looks at the photograph in his hand. Too big. It'd never fit.
 
 “Somewhere you'll see it,” she says. ᴹᵏ
+
+* * *
+
+*Thursday night. The sofa.*
+
+After dinner she gets something out of her bag.
+
+He felt her buy it. At lunch, at the big bookshop in Shinjuku, while he was at the urn and she said she had to go out for twenty minutes and didn't say why. He didn't look. He felt her standing in front of a shelf for a long time, deciding, the way he stood in front of a shelf in June deciding on a thin book with a soft cover and a bay full of islands on the front.
+
+She puts it on the glass-topped table in front of him.
+
+A guidebook. Thin. A soft cover. And on the front, a photograph of a lake so blue it looks painted, with mountains standing up behind it, white all the way down to the water.
+
+*New Zealand.*
+
+He looks at it. He looks at her.
+
+“It's waiting,” says Makima. “Not cancelled. You said. I said. Waiting.” She sits down beside him with her legs folded under her. “Waiting is allowed to have a book.” ᴹᵏ
+
+* * *
+
+She sells it to him.
+
+There's no other word for it. She opens the guidebook on her knee and goes through it page by page, the way she goes through a report she's already decided to approve, and she sells him every single page.
+
+“The snow,” she says. “Here. Queenstown. There are mountains, and you go up them in a little car on a wire. Everybody falls over. It says so. It says *beginners are welcome*.” She turns a page. “Power will not be welcome.” ᴹᵏ
+
+“Power's never welcome.” ᴹ
+
+“Power will be *tolerated*,” says Makima. “Here.” Another page. “A fjord. The sea comes into the mountains, a long way, between cliffs, and there are waterfalls coming down the cliffs straight into it, hundreds, when it rains. And it rains all the time. And you go along it on a boat.” She looks at him sideways. “You'd keep the rain off me.” ᴹᵏ
+
+“I'd keep it off everybody.” ᴹ
+
+“Off *me*,” says Makima. ᴹᵏ
+
+She turns the page.
+
+A glacier, a river of ice coming down out of the mountains into a forest, green and white at once. A town where the ground smokes and the mud boils in pools and there are hot springs you can sit in at night. A coast where whales come so close you can see them from the road. Penguins. Small ones. She makes him look at the penguins for a long time.
+
+And then she stops.
+
+At a page near the end. A lake, high up, in the middle of the island, very still, with a small stone church on the shore. And above it, the sky at night, full of stars, more stars than he's ever seen in any sky in this world, so many it looks as if somebody spilled them.
+
+“Here,” says Makima. ᴹᵏ
+
+She doesn't sell this one. She just looks at it.
+
+“It says it's one of the darkest places in the world,” she says. “No lights for miles. So you can see all of them. The whole river of stars, from one side to the other.” She's quiet. “Like the weaver and the herdsman. Only nobody's on the other side of it. Nobody's waiting a year.” ᴹᵏ
+
+He looks at the page.
+
+“That one,” she says, “isn't for everybody.” ᴹᵏ
+
+* * *
+
+He waits.
+
+She closes the guidebook and puts her hand flat on the cover, on the blue lake and the white mountains.
+
+“Some of it's for all of us,” says Makima. “The snow. The falling over. Power and the penguins. Himeno screaming in the little car on the wire. That's for family.” ᴹᵏ
+
+“And the rest?” ᴹ
+
+She looks at the guidebook under her hand.
+
+“The rest is for after,” she says. ᴹᵏ
+
+“After what?” ᴹ
+
+She doesn't answer.
+
+She doesn't look at him. She doesn't look at the shelf either, where the rings are, side by side, beside the bottle from Volnay that's for when it isn't for the cover. She doesn't need to. He feels her not look. He feels exactly where she isn't looking, the way you feel the shape of a key in somebody's pocket.
+
+“After,” says Makima. ᴹᵏ
+
+And she puts the guidebook on the shelf. Beside the photograph of everybody. Beside the vase and the rings and the bottle.
+
+Where they'll both see it.
 
 * * *
 

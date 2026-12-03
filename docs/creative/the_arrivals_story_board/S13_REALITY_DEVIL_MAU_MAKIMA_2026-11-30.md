@@ -319,8 +319,12 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
     - Pochita, que se sentía el rey del Infierno, el temido, ve que por más que intenta no puede hacer nada, y que Mau ni siquiera le pone la mitad de la atención, porque está ocupado en que nadie muera: cero bajas.
     - Makima está viendo cómo vencen al que idolatra. A ella la prende verlo, sin rodeos; esa noche se nota.
     - Consecuencia de largo plazo: a Pochita le queda el ego dolido. Los Devils le siguen temiendo, porque todavía puede borrarlos, pero ya no lo consideran el más cabrón. Eso hace que pese más cuando Denji se rebele contra ellos y les arruine la fecha de la boda.
-    - Para el arco final, que se armará con calma: se mantiene la idea de Mauri de que es Makima la que lo derrota, y que decide no quedarse con él. Esta pelea es la semilla y el presagio más fuerte de eso.
-    - Pendiente: cuándo cae. Para que salga Pochita, en el canon hace falta que Denji esté quebrado o fuera de combate. Propuesta de Claude: en pleno arco de Reze, después de los internacionales, con Denji herido o roto cuando el Devil grita.
+    - Para el arco final, que se armará con calma: se mantiene la idea de Mauri de que es Makima la que lo derrota, y que decide no quedarse con él. No es que elija a otro: decide soltar su pasado y solo estar con el que ama. Esta pelea es la semilla y el presagio más fuerte de eso.
+    - **Cuándo cae (Mauri).** No por Reze. Va después del Infierno, cuando Mau recupera al grupo de Hell (así se oculta que fue Makima; ver "El rescate de Hell").
+      - Denji sale del Infierno hecho pedazos. Un Devil chico, o incluso un híbrido, ve al de los lentes, se queda petrificado y solo alcanza a gritar "help". Eso activa a Pochita.
+      - A Mau hasta le entretiene: desde que llegó no ha tenido contra quién pelear.
+      - Puede quedar después de la pelea contra Santa Claus.
+    - **Los arcos no van en línea.** Primero la intro de Reze, poco después los internacionales con Reze en curso, más lo que se meta en medio. El arco de los internacionales se estira: en vez de unos tres días, se ve su potencial, los rumores y todo lo que va saliendo.
   - **El viaje sale a la luz (Mauri sí quiere el esquí en agosto, en el hemisferio sur).**
     - Con el arco de Reze ya empezado, Denji apenas la conoció y, después del coraje, medio sigue intentando con Makima, explicándole por qué él es mejor que Mau. También le puede contar a Makima de Reze.
     - Entonces llega Mau con una duda sobre el viaje que tienen planeado. Están Power, Aki, Himeno y Kobeni, y a Mau se le olvida no decirlo en voz alta.

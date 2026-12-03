@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E250; Sunday, March 30 to Thursday, June 26, 1997 (days 35–123 in Japan), every day covered
-**Chapter files:** 53
+**Coverage:** S13E208–S13E253; Sunday, March 30 to the morning of Tuesday, July 1, 1997 (days 35–128 in Japan), every day covered
+**Chapter files:** 58
 
 ## Reading order
 
@@ -63,3 +63,8 @@
 | 51 | S13E248 | That Drooling Idiot | `THE_ARRIVALS_S13E248_LN_CHAPTER_01_THAT_DROOLING_IDIOT_v0.1.md` |
 | 52 | S13E249 | Something to Offer | `THE_ARRIVALS_S13E249_LN_CHAPTER_01_SOMETHING_TO_OFFER_v0.1.md` |
 | 53 | S13E250 | A Person on Paper | `THE_ARRIVALS_S13E250_LN_CHAPTER_01_A_PERSON_ON_PAPER_v0.1.md` |
+| 54 | S13E251 | Chasing the Sun | `THE_ARRIVALS_S13E251_LN_CHAPTER_01_CHASING_THE_SUN_v0.1.md` |
+| 55 | S13E251 | Sunrise at La Rochelle | `THE_ARRIVALS_S13E251_LN_CHAPTER_02_SUNRISE_AT_LA_ROCHELLE_v0.1.md` |
+| 56 | S13E252 | Magny-Cours | `THE_ARRIVALS_S13E252_LN_CHAPTER_01_MAGNY_COURS_v0.1.md` |
+| 57 | S13E252 | If You're Awake | `THE_ARRIVALS_S13E252_LN_CHAPTER_02_IF_YOURE_AWAKE_v0.1.md` |
+| 58 | S13E253 | A Bottle for Later | `THE_ARRIVALS_S13E253_LN_CHAPTER_01_A_BOTTLE_FOR_LATER_v0.1.md` |

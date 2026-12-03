@@ -10,6 +10,7 @@ Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y 
    - **Forma de la escena:** foreplay con la ropa saliendo (uno se desviste o ayuda al otro), luego una línea de *they made love*, y se retoma justo al acabar o un poco después.
    - **Al día siguiente:** la mañana (durmieron juntos, ella lo manda por el desayuno mientras se baña, conviven, se pican) y las bromas por el link en el trabajo ("this morning you were begging").
    - **Besos y cercanía** siempre además de los "I love you", nunca en su lugar: en casa y donde nadie los ve.
+2b. **La pareja va creciendo (Mauri, 2026-12-03):** Makima cada vez más encimosa y posesiva ("mine", celos, no lo suelta), con intimidad y besos en todo. Mau la consiente a más no poder: sorpresas, regalos, la carga, el desayuno, los recuerdos. Que no se pierda nada de lo ya hablado.
 3. **Órdenes de Makima:** son juego y su forma de pedir. Ya dice "please" y "may I". No volver a explicarlo como si apenas se conocieran.
 4. **Infinity (JJK):** nada toca a Mau sin que él lo elija, ni lluvia, ni lodo, ni polvo, ni las hormigas que pisa. Nunca regresa sucio ni mojado por accidente.
 5. **Quién sabe:**
@@ -32,12 +33,9 @@ Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y 
 | 1 | El expediente de Kishibe: Mau no existe antes del 24 de feb; sospecha de Mau y Makima | escalando: el 26 jun sabe del pasaporte y del registro creado el lunes; en un posavasos: "08.06. Tanaka. Who's Mrs." | Se cruza con los internacionales; confrontación después |
 | 2 | El americano pidió el nombre de Mau por la embajada | semilla | Agosto: internacionales |
 | 3 | Rumores en el trabajo (andén de Shinjuku, el "we" de la junta, la libreta del ex compañero de Himeno) | abierto | Sumida, 26 jul |
-| 44 | Viaje a Francia en dragón: Makima en Kamish, Mau en Kaisel, "y echamos carrera"; salen al oscurecer del viernes 27 | decidido el 24 jun | 27–30 jun |
 | 6 | Makima aprende Sky a propósito; luego escoge otra técnica | abierto: el 20 jun casi lo logra en el tercer piso, cuando espera en vez de ordenar | primer éxito a propósito en julio |
 | 7 | El tercer piso: lo platican y luego lo vuelven cuarto de fin de semana | platicado el 20 jun (cama, cobija azul, lámpara baja, tapete; "después del verano") | remodelación después de los internacionales |
 | 8 | El viaje al norte (Matsushima), fin de semana de Marine Day, 19–21 jul: viaje de la división | anunciado el 20 jun en la cantina; posada de 11 cuartos con baño al mar, dos cuartos y usan uno | 19–21 jul |
-| 9 | Mau lleva a Makima al GP de Francia (Magny-Cours, 29 jun). Problema: Mau no tiene pasaporte. Ella siente que él planea algo y no pregunta (20 jun) | pendiente | 27–30 jun |
-| 10 | Denji aprende F1: Aki deja ver Francia "if you're awake" | sembrado el 19 jun | 29–30 jun |
 | 11 | Ejercicio Tokio–Kioto (Mau vetado; capítulos en paralelo) | pendiente | finales de junio o principios de julio |
 | 12 | Arco del chico del Devil (Junpei), desde los dos rastros | pendiente | julio |
 | 13 | Tanabata, 7 jul: los deseos de todos. Cumpleaños de Makima (propuesta Tanabata, Mauri no ha confirmado) | pendiente | 7 jul |
@@ -56,26 +54,33 @@ Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y 
 | 26 | Hermanos Power–Denji (el pudín del 19 jun); el trauma de Power más adelante | sembrado | sigue |
 | 27 | Mau se endurece hacia el razonamiento de Makima; ella se suaviza | sigue | sigue |
 | 28 | Anillos en la repisa "till it isn't for the cover" | sembrado | propuesta en 2000 |
-| 29 | La cámara del cumple: 24 fotos (usadas: 2, la de ella en la cama y la de ella con los perros) | abierto | foto de la división en Sumida |
+| 29 | La cámara del cumple: quedan 20 fotos (usadas: ella en la cama, ella con los perros, él dormido con la torre, ella con la gorra roja) | abierto | foto de la división en Sumida |
 | 30 | Devil de la historia de Saitama que atrapa niños | sembrado | revisita opcional |
 | 31 | Siete fragmentos de Gun que apuntan al oeste | canon | arco del Gun Devil |
 | 32 | Los dos años de Aki (Curse) | canon | "Aki 47" |
 | 33 | La admiración de Makima por Chainsaw, y su final: suelta su pasado y se queda con el que ama | sembrado | arco final |
 | 34 | Chiste de "November" de Kobeni y Arai (calcetines) | corriendo | — |
-| 38 | Aki invita a Himeno a ver Francia el 29 ("if you're awake"); van Denji y Power | sembrado el 22 jun | 29–30 jun |
-| 39 | Aki vio a Himeno llevarse la mano a la nuca cuando Makima se rió a 30 km; le va a preguntar | sembrado el 22 jun | cuando él pregunte (julio o más adelante) |
+| 39 | Aki vio a Himeno llevarse la mano a la nuca; el 29 jun le pregunta y ella: "Ask me in a year." Él: "Okay." Se toman de la mano | respondido a medias el 29 jun | dentro de un año, o cuando ella decida |
 | 40 | Makima: "Your girlfriend. Voy a decírselo a alguien que se va a sorprender mucho." (no puede ser Denji antes de Sumida) | sembrado el 21 jun | julio |
 | 41 | El maestro del kissaten ("Both of you"; le metió castella en el bolsillo); regresar algún sábado | sembrado el 21 jun | cuando toque |
 | 42 | Himeno: le pesa lo fácil que fue no decirle nada a Denji; ella sabe de dónde le viene | sembrado el 22 jun; el 24 jun: "We're going to have to be better at this." / Aki: "Until Denji." | Sumida / el coraje de Denji |
 | 47 | Denji negó el chisme en la cantina: "¿Makima con ese baboso?"; además cree que la chica de Mau es "una que le gustan los coches" | 24 jun | le pega en Sumida (26 jul) |
 | 48 | La libreta del ex compañero de Himeno: "What is he." Los Devils ofrecen contratos a Mau como si fuera uno de ellos, o más grande | 25 jun | sigue; se junta con la comparación con Pochita (#23) |
-| 49 | "And Mrs.—": Makima casi dice el nombre en la cama; los anillos en la repisa | 26 jun | propuesta en 2000 (#28) |
+| 49 | "And Mrs.—" (26 jun); "pour votre mari" en la panadería (30 jun) y ella no la corrige; la botella de Volnay "for when it isn't for the cover", en la repisa junto a los anillos; una caja del 97 llega a Tokio en 1999 a nombre de Tanaka | sembrado | propuesta en 2000 (#28) |
+| 51 | La postal de la torre a Kobeni: ocho perros, unos lentes redondos y una gorra roja, sin firma. Le llega el lunes 7 jul | sembrado el 30 jun | 7 jul |
+| 52 | Kishibe al volver: "How was the weather?" (sabe del pasaporte) | pendiente | 1 jul |
+| 53 | Mau dejó que el polvo de Borgoña lo tocara, por ella; la primera vez en este mundo | 30 jun | momento cerrado; se puede recordar |
+| 54 | Denji y Mau gritaron lo mismo a la misma hora ("He didn't let him through"); Himeno lo notó | 29 jun | le pega en Sumida |
 | 50 | Mau se da cuenta de que está de acuerdo con el razonamiento frío de Makima sobre Denji ("I'd rather he was angry in July") y no le gusta lo fácil que fue | 24 jun | parte de #27 |
 
 ## Cerrados
 
 | # | Hilo | Cerrado en |
 |---|---|---|
+| 9 | El viaje a Francia: el cuarto con la torre (reservado en abril), La Rochelle, Magny-Cours, Volnay | V89 #54–#58 |
+| 10 | Denji y la F1: escoge a Villeneuve "porque su papá murió" | V89 #57 |
+| 38 | Aki y Himeno ven Francia juntos | V89 #57 |
+| 44 | El vuelo en dragón (Kamish y Kaisel) | V89 #54, #58 |
 | 5 | Himeno los cacha: "I want one too" / "He's mine" / "Who said I wanted it from him?" | V89 #50 |
 | 43 | El chisme presiona a Kobeni y a Himeno; Aki interrumpe; Denji lo niega; Makima celosa de sí misma | V89 #51 |
 | 45 | Misión con la División 2: los Devils le ofrecen contratos; "I've got a job" | V89 #52 |

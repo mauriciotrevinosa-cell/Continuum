@@ -291,7 +291,17 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
     - Se emperra, dice que necesita espacio un rato y sale a patrullar con Beam (a Power le están drenando la sangre), mentándole la madre a Mau todo el camino.
     - De ahí la donación, la flor, la lluvia, la cabina y Reze.
     - Denji sigue amando a Makima y ahora también a Reze. Eso se va moldeando.
-  - **El arco de Reze dura alrededor de año y medio, no una semana.** Su final pasa después de lo de Aki.
+  - **El arco de Reze dura alrededor de año y medio, no una semana.** Su final pasa después de lo de Aki: su transformación en el Gun Fiend, a la que en Reddit le dicen "Aki 47" (manga caps. 75–79).
+  - **Denji los cacha en Sumida (26 de julio).**
+    - Mau y Makima salen por su lado; la Special Division sale por lo suyo.
+    - Denji invita a Makima y ella le dice que ya tiene un compromiso esa noche.
+    - En el festival Denji los ve agarrados de la mano haciendo todo lo de un festival, y luego los ve besándose.
+    - De ahí la pregunta de desde cuándo, el "primer beso antes de conocerte", el coraje, Beam y Reze a fines de julio. El grito del viaje y las noticias quedan a principios de agosto.
+    - Como Sumida ya no es foto de grupo, la foto de familia con la cámara del cumple se mueve a Tanabata (7 de julio), propuesta de Claude.
+  - **Reze antes de los internacionales (propuesta de Claude, en respuesta a la duda de Mauri).**
+    - En público sigue actuando como una chica del café que no pelea.
+    - Los internacionales son su competencia: vienen por el mismo corazón que ella y amenazan su tapadera. Puede cuidar a Denji a escondidas (un asesino que no llega, alguien que desaparece) sin que él lo sepa nunca.
+    - Pendiente de Mauri: si Mau ve lo que es Reze desde el primer día (sus ojos ven el corazón que no es corazón, como con Denji) y si se lo calla o se lo dice a Makima. En el manga Makima lo sabía y lo dejó correr.
   - **El viaje sale a la luz (Mauri sí quiere el esquí en agosto, en el hemisferio sur).**
     - Con el arco de Reze ya empezado, Denji apenas la conoció y, después del coraje, medio sigue intentando con Makima, explicándole por qué él es mejor que Mau. También le puede contar a Makima de Reze.
     - Entonces llega Mau con una duda sobre el viaje que tienen planeado. Están Power, Aki, Himeno y Kobeni, y a Mau se le olvida no decirlo en voz alta.

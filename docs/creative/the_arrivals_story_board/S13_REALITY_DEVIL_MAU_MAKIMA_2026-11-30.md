@@ -296,8 +296,9 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
     - Mau y Makima salen por su lado; la Special Division sale por lo suyo.
     - Denji invita a Makima y ella le dice que ya tiene un compromiso esa noche.
     - En el festival Denji los ve agarrados de la mano haciendo todo lo de un festival, y luego los ve besándose.
-    - De ahí la pregunta de desde cuándo, el "primer beso antes de conocerte", el coraje, Beam y Reze a fines de julio. El grito del viaje y las noticias quedan a principios de agosto.
-    - Como Sumida ya no es foto de grupo, la foto de familia con la cámara del cumple se mueve a Tanabata (7 de julio), propuesta de Claude.
+    - En su cita, Mau y Makima se topan un rato con el resto y se quedan platicando: qué han hecho, qué han ganado en los puestos, qué han comido. Después se separan otra vez.
+    - Esa noche Denji no dice nada; se va a casa traumado. El coraje le sale al día siguiente, en el trabajo: ahí pregunta desde cuándo, oye lo del "primer beso antes de conocerte", explota, pide espacio y sale a patrullar con Beam. Luego viene Reze a fines de julio. El grito del viaje y las noticias quedan a principios de agosto. (Mauri, 2026-12-02)
+    - La foto de familia con la cámara del cumple se toma en Sumida, en ese rato en que todos coinciden. Es la última antes de que Denji los vea besarse (propuesta de Claude). Tanabata puede tener la suya.
   - **Reze antes de los internacionales (propuesta de Claude, en respuesta a la duda de Mauri).**
     - En público sigue actuando como una chica del café que no pelea.
     - Los internacionales son su competencia: vienen por el mismo corazón que ella y amenazan su tapadera. Puede cuidar a Denji a escondidas (un asesino que no llega, alguien que desaparece) sin que él lo sepa nunca.

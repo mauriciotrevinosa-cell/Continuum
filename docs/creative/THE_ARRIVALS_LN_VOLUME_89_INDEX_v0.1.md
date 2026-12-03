@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E243; Sunday, March 30 to Thursday, June 19, 1997 (days 35–116 in Japan), every day covered
-**Chapter files:** 45
+**Coverage:** S13E208–S13E246; Sunday, March 30 to Sunday, June 22, 1997 (days 35–119 in Japan), every day covered
+**Chapter files:** 49
 
 ## Reading order
 
@@ -55,3 +55,7 @@
 | 43 | S13E241 | Yellow Curtains | `THE_ARRIVALS_S13E241_LN_CHAPTER_01_YELLOW_CURTAINS_v0.1.md` |
 | 44 | S13E242 | Something to Hold | `THE_ARRIVALS_S13E242_LN_CHAPTER_01_SOMETHING_TO_HOLD_v0.1.md` |
 | 45 | S13E243 | The Redhead | `THE_ARRIVALS_S13E243_LN_CHAPTER_01_THE_REDHEAD_v0.1.md` |
+| 46 | S13E244 | The Room Under the Clock | `THE_ARRIVALS_S13E244_LN_CHAPTER_01_THE_ROOM_UNDER_THE_CLOCK_v0.1.md` |
+| 47 | S13E245 | Under the Tracks | `THE_ARRIVALS_S13E245_LN_CHAPTER_01_UNDER_THE_TRACKS_v0.1.md` |
+| 48 | S13E246 | The Sweeping Rota | `THE_ARRIVALS_S13E246_LN_CHAPTER_01_THE_SWEEPING_ROTA_v0.1.md` |
+| 49 | S13E246 | The Children | `THE_ARRIVALS_S13E246_LN_CHAPTER_02_THE_CHILDREN_v0.1.md` |

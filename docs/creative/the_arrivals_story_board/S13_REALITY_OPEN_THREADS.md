@@ -1,0 +1,83 @@
+# Reality (S13): reglas por capítulo e hilos abiertos
+
+Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y que se lleve una lista de hilos abiertos, con cuándo se planea cerrar cada uno, tachándolos al completarlos. Este archivo es esa lista. Se actualiza en cada lote.
+
+## Reglas: repasar antes de cada capítulo
+
+1. **Un capítulo o viñeta por día, sin huecos.** La línea *When:* abre cada capítulo, con el día y lo que corre en paralelo.
+2. **Intimidad.**
+   - Casi cada otro día, con rachas de días seguidos y días dobles. Besos, manos, abrazos o Makima encimosa no cuentan solos.
+   - **Forma de la escena:** foreplay con la ropa saliendo (uno se desviste o ayuda al otro), luego una línea de *they made love*, y se retoma justo al acabar o un poco después.
+   - **Al día siguiente:** la mañana (durmieron juntos, ella lo manda por el desayuno mientras se baña, conviven, se pican) y las bromas por el link en el trabajo ("this morning you were begging").
+   - **Besos y cercanía** siempre además de los "I love you", nunca en su lugar: en casa y donde nadie los ve.
+3. **Órdenes de Makima:** son juego y su forma de pedir. Ya dice "please" y "may I". No volver a explicarlo como si apenas se conocieran.
+4. **Infinity (JJK):** nada toca a Mau sin que él lo elija, ni lluvia, ni lodo, ni polvo, ni las hormigas que pisa. Nunca regresa sucio ni mojado por accidente.
+5. **Quién sabe:**
+   - Kobeni, Himeno y Aki (este desde que Himeno se lo contó) saben.
+   - Los demás solo tienen rumores. Kishibe sospecha e investiga, pero no sabe.
+   - Denji los cacha en Sumida (26 de julio).
+6. **Consecuencias que persisten:** la ventana se quedó estrellada, el expediente de Kishibe sigue abierto, los rumores corren.
+7. **Mau está contenido, no nerfeado.** No hay que inventar canon: se coteja en el vault y, si no se puede, se acota.
+8. **Época 1997.** Se usan solo los perros ya nombrados (Tiramisu, "the old dog", el gris); son ocho en total.
+9. **El depto es el canon del cap. 80:** segundo y tercer piso de un edificio viejo de piedra, con paredes de libreros y sin elevador. El tercer piso es el cuarto largo y vacío.
+10. **Mau no ve colores en la Casa, pero en Reality sí.** Solo Mau ve la energía maldita. El link transmite sentimientos y habla deliberada, no pensamientos.
+11. **Calidad antes que velocidad.** Nada de relleno; la historia manda. Las ideas de Mauri se expanden; no son guion.
+12. **Reportes sin spoilers.** EPUB solo cuando Mauri lo pida. El recuadro del final va en español.
+
+## Hilos abiertos
+
+| # | Hilo | Estado | Cierre planeado |
+|---|---|---|---|
+| 1 | El expediente de Kishibe: Mau no existe antes del 24 de feb; sospecha de Mau y Makima | abierto, escalando | Se cruza con los internacionales; confrontación después |
+| 2 | El americano pidió el nombre de Mau por la embajada | semilla | Agosto: internacionales |
+| 3 | Rumores en el trabajo (andén de Shinjuku, el "we" de la junta, la libreta del ex compañero de Himeno) | abierto | Sumida, 26 jul |
+| 5 | Himeno los cacha: "yo también quiero uno" / "es mío" / "¿quién dijo que lo quería de él?" | pendiente | semana del 23 al 27 jun |
+| 6 | Makima aprende Sky a propósito; luego escoge otra técnica | abierto: el 20 jun casi lo logra en el tercer piso, cuando espera en vez de ordenar | primer éxito a propósito en julio |
+| 7 | El tercer piso: lo platican y luego lo vuelven cuarto de fin de semana | platicado el 20 jun (cama, cobija azul, lámpara baja, tapete; "después del verano") | remodelación después de los internacionales |
+| 8 | El viaje al norte (Matsushima), fin de semana de Marine Day, 19–21 jul: viaje de la división | anunciado el 20 jun en la cantina; posada de 11 cuartos con baño al mar, dos cuartos y usan uno | 19–21 jul |
+| 9 | Mau lleva a Makima al GP de Francia (Magny-Cours, 29 jun). Problema: Mau no tiene pasaporte. Ella siente que él planea algo y no pregunta (20 jun) | pendiente | 27–30 jun |
+| 10 | Denji aprende F1: Aki deja ver Francia "if you're awake" | sembrado el 19 jun | 29–30 jun |
+| 11 | Ejercicio Tokio–Kioto (Mau vetado; capítulos en paralelo) | pendiente | finales de junio o principios de julio |
+| 12 | Arco del chico del Devil (Junpei), desde los dos rastros | pendiente | julio |
+| 13 | Tanabata, 7 jul: los deseos de todos. Cumpleaños de Makima (propuesta Tanabata, Mauri no ha confirmado) | pendiente | 7 jul |
+| 14 | Noche kaiju: Denji en la bahía y Chainsaw Man en las noticias sin Mau (Mau desvía cámaras) | pendiente | julio |
+| 15 | Otras divisiones piden a Mau ("donde estuvo él, cero muertos") | semilla | julio |
+| 16 | Sumida, 26 jul: foto de la Special Division con la cámara; Denji los ve besarse | pendiente | 26 jul |
+| 17 | El coraje de Denji al día siguiente: "¿desde cuándo?", "primer beso antes de conocerte", pide espacio y patrulla con Beam | pendiente | 27 jul |
+| 18 | A Power le drenan la sangre; Beam como compañero temporal | pendiente | fines de jul |
+| 19 | Arranque de Reze (donación, flor, cabina, café). Mau y Makima saben lo que es y la dejan; Beam no dice nada | pendiente | fines de jul |
+| 20 | El grito del viaje de esquí (hemisferio sur, agosto) delante de la división, y luego las noticias | pendiente | principios de ago |
+| 21 | Internacionales (arco estirado, rumores) | pendiente | ago en adelante |
+| 22 | Reze conoce a Mau: el miedo de verdad; Mau solo le hace caso a Makima | pendiente | ago |
+| 23 | Los Devils comparan a Mau con Pochita (rumor) | pendiente | ago en adelante |
+| 24 | Mau contra Pochita, después del Infierno y de Santa Claus; ego herido | pendiente | otoño |
+| 25 | Ambigüedad de Himeno (cuánto es ella y cuánto Makima); la playa con Aki | sembrado (la escalera de incendios, 19 jun) | sigue; la playa, más adelante |
+| 26 | Hermanos Power–Denji (el pudín del 19 jun); el trauma de Power más adelante | sembrado | sigue |
+| 27 | Mau se endurece hacia el razonamiento de Makima; ella se suaviza | sigue | sigue |
+| 28 | Anillos en la repisa "till it isn't for the cover" | sembrado | propuesta en 2000 |
+| 29 | La cámara del cumple: 24 fotos (usadas: 2, la de ella en la cama y la de ella con los perros) | abierto | foto de la división en Sumida |
+| 30 | Devil de la historia de Saitama que atrapa niños | sembrado | revisita opcional |
+| 31 | Siete fragmentos de Gun que apuntan al oeste | canon | arco del Gun Devil |
+| 32 | Los dos años de Aki (Curse) | canon | "Aki 47" |
+| 33 | La admiración de Makima por Chainsaw, y su final: suelta su pasado y se queda con el que ama | sembrado | arco final |
+| 34 | Chiste de "November" de Kobeni y Arai (calcetines) | corriendo | — |
+| 38 | Aki invita a Himeno a ver Francia el 29 ("if you're awake"); van Denji y Power | sembrado el 22 jun | 29–30 jun |
+| 39 | Aki vio a Himeno llevarse la mano a la nuca cuando Makima se rió a 30 km; le va a preguntar | sembrado el 22 jun | cuando él pregunte (julio o más adelante) |
+| 40 | Makima: "Your girlfriend. Voy a decírselo a alguien que se va a sorprender mucho." (no puede ser Denji antes de Sumida) | sembrado el 21 jun | julio |
+| 41 | El maestro del kissaten ("Both of you"; le metió castella en el bolsillo); regresar algún sábado | sembrado el 21 jun | cuando toque |
+| 42 | Himeno: le pesa lo fácil que fue no decirle nada a Denji; ella sabe de dónde le viene | sembrado el 22 jun | Sumida / el coraje de Denji |
+
+## Cerrados
+
+| # | Hilo | Cerrado en |
+|---|---|---|
+| 4 | Kobeni los cacha besándose ("November"; la nota "Lock it. —K.") | V89 #46 |
+| 35 | La rota de la escalera en Tama | V89 #48 |
+| 36 | La cena de Himeno en casa de Aki | V89 #49 |
+| 37 | El kissaten bajo las vías; "my boyfriend" a un extraño | V89 #47 |
+| — | Cumpleaños de Mau (8 jun, la cámara) | V89 #39 |
+| — | Himeno vuelve; la banca | V89 #30–#33 |
+| — | Mau le pide ser su novia | V89 #37 |
+| — | Tama: matrimonio falso, el Devil del extraño | V89 #39–#43 |
+| — | Primer Sky de Makima (accidental, el florero) | V89 #44 |
+| — | "How's it going with the redhead?" | V89 #45 |

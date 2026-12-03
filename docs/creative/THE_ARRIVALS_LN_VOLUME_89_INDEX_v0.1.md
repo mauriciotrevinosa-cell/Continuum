@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E266; Sunday, March 30 to Friday, July 18, 1997 (days 35–145 in Japan), every day covered
-**Chapter files:** 73
+**Coverage:** S13E208–S13E269; Sunday, March 30 to Monday, July 21, 1997 (days 35–148 in Japan), every day covered
+**Chapter files:** 76
 
 ## Reading order
 
@@ -83,3 +83,6 @@
 | 71 | S13E264 | The Bridge | `THE_ARRIVALS_S13E264_LN_CHAPTER_01_THE_BRIDGE_v0.1.md` |
 | 72 | S13E265 | Hydrangeas on White | `THE_ARRIVALS_S13E265_LN_CHAPTER_01_HYDRANGEAS_ON_WHITE_v0.1.md` |
 | 73 | S13E266 | Too Much Meat | `THE_ARRIVALS_S13E266_LN_CHAPTER_01_TOO_MUCH_MEAT_v0.1.md` |
+| 74 | S13E267 | Two Rooms, One Door | `THE_ARRIVALS_S13E267_LN_CHAPTER_01_TWO_ROOMS_ONE_DOOR_v0.1.md` |
+| 75 | S13E268 | The Meeting Bridge | `THE_ARRIVALS_S13E268_LN_CHAPTER_01_THE_MEETING_BRIDGE_v0.1.md` |
+| 76 | S13E269 | Book One Room | `THE_ARRIVALS_S13E269_LN_CHAPTER_01_BOOK_ONE_ROOM_v0.1.md` |

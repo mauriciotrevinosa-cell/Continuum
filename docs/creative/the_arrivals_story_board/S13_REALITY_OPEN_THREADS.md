@@ -40,7 +40,6 @@ Mauri quiere armar juntos el coraje de Denji y su conexión con Reze. Hay que es
 | 3 | Rumores en el trabajo (andén de Shinjuku, el "we" de la junta, la libreta del ex compañero de Himeno) | abierto | Sumida, 26 jul |
 | 6 | Makima y Sky: ya funciona a propósito "for somebody" (cuando sostiene algo por alguien más; 4–5 jul). Falta: que escoja otra técnica en sus propios términos; que lo use oculto en público | avanzado | otra técnica: después del verano |
 | 7 | El tercer piso: lo platican y luego lo vuelven cuarto de fin de semana | platicado el 20 jun (cama, cobija azul, lámpara baja, tapete; "después del verano") | remodelación después de los internacionales |
-| 8 | El viaje al norte (Matsushima), fin de semana de Marine Day, 19–21 jul: viaje de la división | anunciado el 20 jun en la cantina; posada de 11 cuartos con baño al mar, dos cuartos y usan uno | 19–21 jul |
 | 12 | Arco del chico del Devil (Junpei), desde los dos rastros | pendiente | julio |
 | 15 | Otras divisiones piden a Mau ("donde estuvo él, cero muertos") | primera vez el 25 jun (División 2, Itabashi) | más en julio |
 | 16 | Sumida, 26 jul: la foto de la Special Division con la cámara del cumple; Denji invita a Reze a salir en ella; Mau besa a Makima frente a todos (#65) | pendiente | 26 jul |
@@ -93,12 +92,19 @@ Mauri quiere armar juntos el coraje de Denji y su conexión con Reze. Hay que es
 | 81 | El estante de Mau: Makima "I don't want to be covered", Ciel "everything I've ever seen, I've seen through him" / Noise "So have I", Makima "now it's lonely" (azotea), "I want them to know who held the bus". Todo es gente que quiere ser vista. Mau aún no sabe qué hacer con eso | 9–16 jul | Sumida: el beso (#65), los muñequitos (#68) |
 | 82 | Los yukatas de Asakusa: el de ella blanco con hortensias azules y una rosa cerca del dobladillo (lo escogió él); el de él índigo con raya gris fina y obi gris (lo escogió ella). Listos el martes 22. La señora: "For your husband?" Makima: "Yes", en voz alta a una extraña por primera vez; en la noche dice "husband" dos veces | 17 jul (V89 #72) | recoger el 22 jul; Sumida; liga con #49 y #28 |
 | 83 | Reze en la cena: Mau la leyó (algo doblado con un seguro, el seguro en la gargantilla) y se metió casi toda la presencia bajo la piel; ella sintió "un peso, como un acantilado en la oscuridad" y no lo ubicó en él. Vio los anillos de Makima ("if you see the rings, you've already been seen"). Kobeni sintió frío; Mau le dijo que no con la cabeza. Power: "she smells like just before" (un cerillo). El nombre: "I'll tell him next time." El soldado en la sombra de Denji se acerca | 18 jul (V89 #73) | Sumida (#64); la cabina (#19) |
+| 84 | Las cicatrices de Mau: Denji las vio en el baño de Matsushima (la larga del hombro a la cadera, dos redondas en el pecho, dedos, la costura de la espalda). "I don't remember most of them... woke up in February with all of them." Denji: "You should find out who it was and kill them." Makima: "I know it was before me" | 19 jul (V89 #74) | Denji lo mira un cuarto de pulgada distinto; sigue sin querer a Mau |
+| 85 | Makima le dijo a Power en el baño que tiene ocho perros; Power se lo gritó a Denji, que se quedó tranquilo ("somewhere at ten" = los perros). La postal de Kobeni tiene ocho perros | 19–20 jul | consecuencia: alguien junta los ocho perros |
+| 86 | Kobeni y Arai: los puentes con huecos del templo; él le tendió la mano y no se soltaron; en el tren ella se durmió en su hombro y él no se movió dos horas. Himeno: "November" | 20–21 jul | sigue (#34) |
+| 87 | El puente de los encuentros (Fukuura): cruzaron de la mano sin que nadie los viera; Mau ofreció soltar las líneas para los extraños; Makima: "Not strangers... When it's for somebody." En la noche: "For somebody." Mau ya sabe *quién*, no *qué* | 20 jul (V89 #75) | Sumida (#65) |
+| 88 | Denji le contó a Mau (a él, sin saber por qué) que conoció a una chica: "She'll find you." "Because she wants to." "You're weird." "I still don't like you." | 20 jul | Reze (#19) |
+| 89 | La señora de Matsushima: "Next time, book one room. It's less washing." Makima: "Yes" (segunda vez en una semana a una extraña). "I'm tired of four minutes." | 21 jul (V89 #76) | Sumida; regresar a Matsushima |
 | 50 | Mau se da cuenta de que está de acuerdo con el razonamiento frío de Makima sobre Denji ("I'd rather he was angry in July") y no le gusta lo fácil que fue | 24 jun | parte de #27 |
 
 ## Cerrados
 
 | # | Hilo | Cerrado en |
 |---|---|---|
+| 8 | El viaje a Matsushima (dos cuartos, usan uno) | V89 #74–#76 |
 | 63 | Reze antes de Sumida: la máquina de refrescos, la acera, Mau la sube a cenar ("too much meat") | V89 #73 |
 | 58 | La cena de la división (Denji pensaba que era cita) | V89 #73 |
 | 14 | Noche kaiju: el Rainbow Bridge, Denji en la torre, Mau sostiene el autobús sin que nadie lo vea; "some kind of chainsaw man" | V89 #71 |

@@ -371,6 +371,6 @@ She's quiet for a while. Then she turns over, toward him, and puts her cold feet
 
 **I know.** ᴹ
 
-She kisses him.
+She kisses him. Then she sits up in the dark and pulls his shirt, the one she's wearing, off over her head, and drops it over the side of the bed, and lies back down on him with nothing on at all.
 
-She's angry with him for some time after that, very thoroughly, and with great attention to detail; and afterwards she falls asleep with her face against his neck and one hand fisted in his shirt, which she's wearing, and he lies awake listening to the rain on the balcony and thinking about a boy in a car park saying *I don't want anything else*, and about tomorrow, and about the paper in his coat pocket that says *HYDRANGEAS* in Kobeni's careful hand.
+She's angry with him for some time after that, very thoroughly, and with great attention to detail; and afterwards she falls asleep with her face against his neck and one hand fisted in his shirt, which she's put back on at some point in the night without either of them noticing, and he lies awake listening to the rain on the balcony and thinking about a boy in a car park saying *I don't want anything else*, and about tomorrow, and about the paper in his coat pocket that says *HYDRANGEAS* in Kobeni's careful hand.

@@ -485,4 +485,12 @@ At a hundred she turns round on the sofa, without a word, and puts her face in h
 
 **I know,** says Mau. ᴹ
 
+She lifts her head out of his shoulder. She looks at him from very close, with her hair brushed smooth and her eyes too bright, and kisses him, hard, as if she's annoyed with him for making her feel all of that at once.
+
+**That doesn't mean you're not in trouble,** she says, against his mouth. ᴹᵏ
+
+**I know.** ᴹ
+
+She kisses him again. Her hands find the buttons of his shirt. His find hers.
+
 Outside, finally, it starts to rain.

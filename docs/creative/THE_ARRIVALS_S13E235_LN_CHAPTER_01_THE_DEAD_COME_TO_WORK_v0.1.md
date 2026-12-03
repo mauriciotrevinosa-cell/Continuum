@@ -91,6 +91,20 @@ Himeno looks at the two of them, one at the table and one at the counter, and sh
 
 “You deserve each other,” she says, and it doesn't sound like an insult at all. ᴴⁱ
 
+At six she takes her toothbrush and goes to the business hotel by the station where Makima has booked her a room until the Division can find her a flat. She stops in the doorway and looks back at the two of them.
+
+“Try to keep it down,” says Himeno. “I'm only two stops away.” ᴴⁱ
+
+She goes. Makima closes the door behind her very calmly and stands with her hand on it.
+
+“Two stops,” she says. ᴹᵏ
+
+“She's joking.” ᴹ
+
+“I know she's joking.” Makima turns round. She's smiling, the small one, at the corner of her mouth. “The sofa's ours again.” ᴹᵏ
+
+She doesn't take him to the bedroom. She takes him to the sofa, on purpose, and sits him down in the place where Himeno slept for three nights, and climbs into his lap, and takes his glasses off, and pulls her jumper over her head, and the grey dog, whose blanket it is, gets up and leaves in disgust.
+
 * * *
 
 *Monday, June 2. Public Safety headquarters.*

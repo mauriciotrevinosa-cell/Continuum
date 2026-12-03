@@ -191,6 +191,18 @@ Neither of them says anything else about it.
 
 They don't need to.
 
+In bed, in their own bed, enormous after four nights on a single futon, she lies on her back in the dark and listens.
+
+“No radio,” she says. ᴹᵏ
+
+“No Mrs. Okada.” ᴹ
+
+“No walls.” She turns her head on the pillow. “Well. Walls. Thick ones. With the dogs on the other side.” ᴹᵏ
+
+“The dogs don't turn up the radio.” ᴹ
+
+“No,” says Makima, and rolls over onto him, and pulls the shirt she's wearing off over her head, and for the first time since Tuesday she doesn't bother being quiet at all.
+
 * * *
 
 *Sunday, June 15.*

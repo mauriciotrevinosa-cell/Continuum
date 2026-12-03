@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E241; Sunday, March 30 to the small hours of Monday, June 16, 1997 (days 35–113 in Japan), every day covered
-**Chapter files:** 43
+**Coverage:** S13E208–S13E243; Sunday, March 30 to Thursday, June 19, 1997 (days 35–116 in Japan), every day covered
+**Chapter files:** 45
 
 ## Reading order
 
@@ -53,3 +53,5 @@
 | 41 | S13E240 | Mr. and Mrs. Tanaka | `THE_ARRIVALS_S13E240_LN_CHAPTER_01_MR_AND_MRS_TANAKA_v0.1.md` |
 | 42 | S13E240 | The Third Night | `THE_ARRIVALS_S13E240_LN_CHAPTER_02_THE_THIRD_NIGHT_v0.1.md` |
 | 43 | S13E241 | Yellow Curtains | `THE_ARRIVALS_S13E241_LN_CHAPTER_01_YELLOW_CURTAINS_v0.1.md` |
+| 44 | S13E242 | Something to Hold | `THE_ARRIVALS_S13E242_LN_CHAPTER_01_SOMETHING_TO_HOLD_v0.1.md` |
+| 45 | S13E243 | The Redhead | `THE_ARRIVALS_S13E243_LN_CHAPTER_01_THE_REDHEAD_v0.1.md` |

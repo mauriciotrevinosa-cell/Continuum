@@ -41,6 +41,10 @@ She doesn't say anything.
 
 But she leans back against him, all her weight, the way she does when she's decided not to hold anything up for a while, and her hand comes up and holds his wrist, and stays there.
 
+Then she tips her head right back against his chest, so that she's looking up at him upside down, and pulls his face down by the wrist, and kisses him that way, upside down, at the kitchen table, in front of eight dogs and a curry pan full of flowers.
+
+**Good morning, boyfriend,** she says. ᴹᵏ
+
 * * *
 
 *Nine o'clock.*

@@ -329,6 +329,18 @@ He stands in the kitchen for a moment, looking at the two coats.
 
 Then he follows her.
 
+She's sitting on the edge of the bed in the dark, waiting, with her hands in her lap. When he comes in she stands up and takes his glasses off, by the arms, and folds them and puts them by her watch, the way she always does, without saying anything.
+
+“I'm still angry,” she says. ᴹᵏ
+
+“I know.” ᴹ
+
+“A hundred days, and you never asked.” She starts on the buttons of his shirt. Not slowly. “Not once.” ᴹᵏ
+
+“I know.” ᴹ
+
+“Stop saying *I know*.” She pushes the shirt off his shoulders. He finds the hem of the shirt she's wearing, his, and she lifts her arms without being asked, still glaring at him, and he pulls it over her head, and she's still glaring at him when he kisses her, for about two seconds.
+
 * * *
 
 *Later.*

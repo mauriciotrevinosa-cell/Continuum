@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 37
 **Source episode:** S13E238
-**Continuity state:** Friday, June 6, day one hundred and three. At lunch Makima goes to Ginza alone and asks Mau not to look; he doesn't. At five Kobeni takes him to the flower stall by her station. The old woman with the buckets does it properly, in paper and string; Kobeni insists on paying for the one pink stem. The bouquet goes into the Inventory, and Kobeni decides not to ask. Mau meets Aki at Shinjuku station: Aki had guessed in April ("you never knocked on her door"), and is glad he's nervous. The bar in Golden Gai: up a staircase like a ladder, four stools, an old woman and a record player. Himeno brings Makima at eight, in a dress that isn't work. It's deep blue, almost violet at the edges. A drink, an hour, Himeno's story of the bar, Aki going red. Then Mau takes the glasses off, takes the hydrangeas out of nowhere, and asks her out loud in front of the only three people in the world who know. She says "Again." He asks again. She says yes. The old woman pours five glasses. Makima carries her own flowers home through Shinjuku at midnight, riding on his back. At home she puts them in the big saucepan, because she doesn't own a vase.
+**Continuity state:** Friday, June 6, day one hundred and three. At lunch Makima goes to Ginza alone and asks Mau not to look; he doesn't. At five Kobeni takes him to the flower stall by her station. The old woman with the buckets does it properly, in paper and string; Kobeni insists on paying for the one pink stem. The bouquet goes into the Inventory, and Kobeni decides not to ask. Mau meets Aki at Shinjuku station: Aki had wondered since April ("you never knock on her door") and didn't want to know until Himeno told him, and is glad he's nervous. The bar in Golden Gai: up a staircase like a ladder, four stools, an old woman and a record player. Himeno brings Makima at eight, in a dress that isn't work. It's deep blue, almost violet at the edges. A drink, an hour, Himeno's story of the bar, Aki going red. Then Mau takes the glasses off, takes the hydrangeas out of nowhere, and asks her out loud in front of the only three people in the world who know. She says "Again." He asks again. She says yes. The old woman pours five glasses. Makima carries her own flowers home through Shinjuku at midnight, riding on his back. At home she puts them in the big saucepan, because she doesn't own a vase.
 
 *When: Friday, June 6, 1997. Public Safety headquarters, then Shinjuku.*
 
@@ -153,11 +153,11 @@ They walk. Golden Gai is ten minutes. Neither of them says anything for the firs
 
 “Himeno said.” ᴹ
 
-“I'd guessed. In April.” ᴬᵏⁱ
+“I'd wondered. Since April.” ᴬᵏⁱ He looks straight ahead down the street. “I didn't want to know. Not till somebody told me.” ᴬᵏⁱ
 
 Mau looks at him.
 
-“When?” ᴹ
+“What made you wonder?” ᴹ
 
 Aki thinks about it.
 
@@ -496,6 +496,16 @@ It's beautiful.
 She looks at the flowers a moment longer.
 
 Then she turns round in the blue dress and holds out her hand, and he takes it, and she leads him to bed.
+
+In the bedroom she stands with her back to him, the way she stood at the mirror after the gala, and waits.
+
+He finds the zip. It's a different zip from the gala one, smaller, on a dress she chose herself, alone, in Ginza, without letting him look. He undoes it slowly, all the way down, and she shivers under his knuckles, and he puts his mouth on the back of her neck, under the chain, where the clasp is.
+
+“Your girlfriend,” she says, without turning round. Out loud. Trying it. ᴹᵏ
+
+“My girlfriend,” says Mau. ᴹ
+
+The blue dress goes over the back of the chair.
 
 They make love slowly, that night, for a long time, with the window open and the rain-smell coming in and the dress over the back of the chair; and afterwards she lies with her head on his chest and the necklace between them and says, down the link, very quietly, just before she falls asleep:
 

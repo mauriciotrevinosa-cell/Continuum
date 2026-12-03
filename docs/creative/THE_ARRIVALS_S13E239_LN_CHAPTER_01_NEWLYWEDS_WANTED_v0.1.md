@@ -5,11 +5,101 @@
 **Volume:** 89
 **Reading order:** 39
 **Source episode:** S13E239
-**Continuity state:** Sunday 8 and Monday 9 June, days one hundred and five and one hundred and six. Sunday: all eight dogs to the river; Himeno and Aki are on the bench, and Aki doesn't tell her to put the cigarette out; nobody stops. Monday: a file on Makima's desk. In a new block in Tama New Town, three couples who had just moved in have each woken, on their third night, beside somebody they didn't know. Nobody was hurt. The recognition comes back slowly, over weeks, and not all of it. The Division has sent two pairs of hunters from another unit in as pretend newlyweds; nothing came. Kishibe, in the briefing: "It can tell." Makima sends Arai and Kobeni for one night anyway, to be sure. Kobeni nearly dies. Denji won't look at Himeno. At home Makima says that if they fail, she and Mau will go. He asks if she's afraid of it. She says no. He can feel that it isn't quite true.
+**Continuity state:** Sunday 8 and Monday 9 June, days one hundred and five and one hundred and six. Sunday is Mau's birthday. He didn't know he had one. The attaché file upstairs needed a date of birth in February and Makima wrote one: the eighth of June. She picked it, and she has been waiting for it. Her present is a small silver camera, because she has felt him think *I want to remember this* for weeks. He asks when hers is; she hasn't got one. He says he'll pick it, and tell her when it comes. All eight dogs to the river; Himeno and Aki are on the bench, and Aki doesn't tell her to put the cigarette out; nobody stops. Monday: a file on Makima's desk. In a new block in Tama New Town, three couples who had just moved in have each woken, on their third night, beside somebody they didn't know. Nobody was hurt. The recognition comes back slowly, over weeks, and not all of it. The Division has sent two pairs of hunters from another unit in as pretend newlyweds; nothing came. Kishibe, in the briefing: "It can tell." Makima sends Arai and Kobeni for one night anyway, to be sure. Kobeni nearly dies. Denji won't look at Himeno. At home Makima says that if they fail, she and Mau will go. He asks if she's afraid of it. She says no. He can feel that it isn't quite true.
 
-*When: Sunday, June 8, 1997. The river.*
+*When: Sunday, June 8, 1997. Home, then the river.*
 
-They take all eight dogs to the river on Sunday morning.
+She wakes him by putting something on his chest.
+
+It isn't her hand. It's small and square and wrapped in paper, and it weighs about as much as a bird. He opens his eyes. She's lying on her side next to him with nothing on and her chin on her fist, watching him, with the face she uses when she's done something and is waiting to see if anybody's noticed.
+
+“Happy birthday,” says Makima. ᴹᵏ
+
+He looks at her.
+
+“I haven't got a birthday,” he says. ᴹ
+
+“You have now.” ᴹᵏ
+
+“Since when?” ᴹ
+
+“Since February.” She reaches out and straightens the paper on his chest with one finger. “Personnel wanted a date of birth for your file. The one upstairs, the two pages. They wouldn't take it without one. You were in the corridor with the dogs' leads. So I wrote one.” ᴹᵏ
+
+“You made it up.” ᴹ
+
+“I picked it,” says Makima. “Somebody had to.” ᴹᵏ
+
+He lies there with the parcel on his chest and something happening in him that he can't name. He doesn't know why it should go so deep. Somebody picked a day. That's all. Somebody looked at an empty line on a form and decided he should have a day, and wrote it in, and then waited three and a half months for it to come round, without telling him, because she counts everything.
+
+He can feel she's been waiting. He can feel it down the link now that she's let him: a small bright patient thing, carried since February.
+
+“Why the eighth of June?” he asks. ᴹ
+
+She thinks about it.
+
+“I wanted it to be a long way off,” she says. “So I'd have to keep you that long.” ᴹᵏ
+
+* * *
+
+It's a camera.
+
+A small silver one, the kind with a lid that slides across the lens and a little window you look through, and a roll of film already in it, twenty-four pictures, none of them taken.
+
+He turns it over in his hands.
+
+“You keep thinking it,” says Makima. ᴹᵏ
+
+He looks at her.
+
+“*I want to remember this.*” She says it quietly, in his own words, the way they come to her down the link. “You think it at breakfast. You thought it on the sea wall. You thought it in the inner room when Noise was wearing his bow tie. You think it and then you don't know why you're thinking it.” She touches the camera. “So. You don't have to keep it all in your head.” ᴹᵏ
+
+He doesn't say anything for a long time. He can't.
+
+Then he slides the lid back, and lifts the camera, and points it at her, lying there in the bed in the morning light with her hair all over the pillow and her chin on her fist and the necklace in the hollow of her throat.
+
+“Not me,” says Makima. ᴹᵏ
+
+He takes it anyway. The shutter makes a small neat sound.
+
+“That one's for me,” he says. “Nobody else.” ᴹ
+
+She looks at him over the camera for a long moment. Then she takes it out of his hands, very gently, and puts it on the bedside table by her watch, and takes his face in her hands instead.
+
+“Twenty-three left,” she says, and kisses him. ᴹᵏ
+
+* * *
+
+*Late morning.*
+
+“When's yours?” he asks, at the kitchen table, with the camera beside his plate. ᴹ
+
+She's pouring tea. She doesn't stop.
+
+“I haven't got one,” says Makima. ᴹᵏ
+
+“Not in any file?” ᴹ
+
+“Nobody's ever asked me for one.” She puts the pot down. “What would I need one for?” ᴹᵏ
+
+He thinks about it.
+
+“Then I'll pick it,” he says. ᴹ
+
+She looks up.
+
+“Somebody has to,” says Mau. ᴹ
+
+She doesn't say anything. But he feels it go through her, down the link, that small startled bird again, the one from Izu, let out of a box.
+
+“When?” she asks. ᴹᵏ
+
+“I'll tell you when it comes.” ᴹ
+
+* * *
+
+*The river.*
+
+They take all eight dogs to the river.
 
 It's the first fine day all week. The rain's gone through and left everything washed, the grass very green and the river high and brown, and the path along the bank is full of people who've been shut inside for five days. Children on bicycles. Old men with fishing rods. A girl with a kite that won't go up.
 
@@ -51,6 +141,26 @@ They walk on.
 
 **I could see that from the bridge,** says Makima, and down the link she's so pleased about it that Tiramisu, who can't possibly feel it, turns round on his lead to look at her. ᴹᵏ
 
+Further on, where the path goes down to the water and there's nobody about, he takes the camera out of his pocket.
+
+She sees him do it.
+
+“Not me,” she says again. ᴹᵏ
+
+“The dogs, then,” says Mau. ᴹ
+
+She can't argue with the dogs. She crouches down on the bank to get them in a row, all eight, which takes ten minutes, and in the end the old dog lies down and Tiramisu turns his back and the two small ones are a blur, and Makima is in the middle of them on her heels in the grass, laughing at them, with her hair blowing, with her hand out to stop the grey one leaving.
+
+He takes it.
+
+“That's the dogs,” he says. ᴹ
+
+“That's me with the dogs,” says Makima. ᴹᵏ
+
+“The dogs were in it.” ᴹ
+
+She stands up and takes the camera off him and puts it in her own pocket and doesn't give it back until they're home, and he lets her, because she's smiling the whole way.
+
 * * *
 
 *Sunday evening.*
@@ -66,6 +176,18 @@ She checks them before dinner. She checks them after. She stands in the kitchen 
 “Four.” She turns the vase a quarter turn, so the pink one in the middle faces the window. “I count everything.” ᴹᵏ
 
 He comes up behind her and puts his arms round her waist and his chin on her shoulder, and they stand like that for a while looking at the flowers, and the dogs, who know a long standing-still when they see one, give up on dinner and lie down.
+
+“It's still your birthday,” she says. ᴹᵏ
+
+“Is it?” ᴹ
+
+“Until midnight.” She turns round in his arms. “There's one more present.” ᴹᵏ
+
+“You gave me a camera.” ᴹ
+
+“The camera was the present,” says Makima, and takes hold of his belt. “This is the birthday.” ᴹᵏ
+
+The dogs don't get their dinner until nine.
 
 * * *
 
@@ -273,7 +395,7 @@ She doesn't say anything for a long time.
 
 Then she laughs, very small, into his neck. It's wet.
 
-**Idiot,** says Makima. ᴹᵏ
+**Idiot,** says Makima, and lifts her face and kisses him, at the sink, with the tea towel on the floor, for a long time. ᴹᵏ
 
 * * *
 

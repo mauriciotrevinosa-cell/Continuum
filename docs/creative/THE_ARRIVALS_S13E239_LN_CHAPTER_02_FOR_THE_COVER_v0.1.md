@@ -253,6 +253,8 @@ She takes his left hand, and turns it over, and puts the ring on his finger, slo
 
 They sit at the kitchen table with their hands together on the wood, between the file and the hydrangeas, two plain gold rings side by side.
 
+Later, neither of them takes them off for bed. Nobody says *we should take them off*; nobody says anything. In the dark she lies on her side facing him with her left hand on his chest, and he can feel the ring there, a small cool circle against his skin, warming. She kisses him. He finds the buttons of her nightdress. The ring catches once in his hair, and she laughs, and doesn't take it off for that either.
+
 Nobody says anything.
 
 Down the link there's something so big that neither of them will look at it. He can feel her not looking at it. He can feel himself not looking at it. It's there between them on the table like a third person, very large and very quiet and very patient, and they both sit there and look carefully at the rings and not at it, because if either of them looked at it they would have to say what it was, and it isn't time.

@@ -231,7 +231,21 @@ When the last bowl's in the rack she turns him round by the shoulders, with the 
 
 “Tonight you got the wrong fish,” says Mau, “and you were very brave about it.” ᴹ
 
-She gives him a little shove with the tea towel. He catches the other end and pulls it just far enough to bring her back to him. Her kiss tastes faintly of the pickled ginger she said she didn't want. He has a remark ready about that, too. She takes his hand and leads him down the hall before he can make it.
+She flicks the tea towel at his shoulder. He catches the other end and draws her back a step. She gives him the step and a little more. The backs of her legs meet the cupboard and he puts a hand at her waist before the handle can catch her.
+
+“Say it again,” she says. ᴹᵏ
+
+“You were very brave.” ᴹ
+
+“The other thing.” ᴹᵏ
+
+He starts to say it down the link out of habit. She puts her wet fingers to his chin and lifts his face. “Out loud.” ᴹᵏ
+
+“I love you.” ᴹ
+
+She holds his gaze for a second. He feels her pleasure coming back through the link and this time he knows just whose it is. Then her hand goes round to the back of his neck and she kisses him, smiling when the towel finally drops between them. He puts his other hand at her waist. She arches into him just enough to press her answer into his hands.
+
+When she steps away he bends to pick up the towel. She catches him by the wrist. “Leave it,” she says, and takes him with her. ᴹᵏ
 
 Much later, when he's almost asleep, she puts her cold feet between his ankles. “I'm going to ask for the wrong fish on purpose next week.” ᴹᵏ
 

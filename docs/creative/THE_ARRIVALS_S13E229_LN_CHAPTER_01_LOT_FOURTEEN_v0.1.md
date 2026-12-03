@@ -61,9 +61,9 @@ And he saw. And he remembered every link. And he made it, in the night, while sh
 
 “Put it on me,” says Makima. ᴹᵏ
 
-It comes out very fast. Very level. In the voice.
+It comes out very fast. Very level. In the office voice, because it's the only one she's got that's steady enough this morning.
 
-He knows what it means.
+Under it, down the link, the other one: **Please.** ᴹᵏ
 
 * * *
 
@@ -103,7 +103,7 @@ It doesn't come down the link the way it usually does, quick and plain like a no
 
 **I love you,** he says. ᴹ
 
-She puts her arms round his neck and pulls him down onto the bed, onto the tray, and the tea goes everywhere, and neither of them cares at all.
+She puts her arms round his neck and pulls him down onto the bed, onto the tray, and the tea goes everywhere, and neither of them cares at all. She pulls his old shirt off over his head. Hers was never on. By the time the tea has soaked into the sheets she's wearing nothing in the world but a thin gold chain and a red stone in the hollow of her throat, and he doesn't let her take it off.
 
 * * *
 

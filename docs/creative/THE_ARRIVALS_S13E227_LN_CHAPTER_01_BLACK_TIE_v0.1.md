@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 25
 **Source episode:** S13E227
-**Continuity state:** Monday 12 to Thursday 15 May, days seventy-eight to eighty-one. Monday: the yakuza names from the bag of eyes have led somewhere. Three Gun Devil fragments are going to be sold on Friday night, privately, at a charity gala in a hotel in Akasaka, to buyers from three countries. Makima will go as a guest, with her attaché. Tuesday and Wednesday: Mau keeps his promise to the old men and puts their families' eyes back, one house at a time, with nobody watching. Thursday: Makima buys him a suit. When they go into the inner room to plan the gala, Noise is already in a dinner jacket and Ciel in a long dress, ready. Makima laughs until she has to sit down. I love you in the fitting room, through a curtain.
+**Continuity state:** Monday 12 to Thursday 15 May, days seventy-eight to eighty-one. Monday: the yakuza names from the bag of eyes have led somewhere. Three Gun Devil fragments are going to be sold on Friday night, privately, at a charity gala in a hotel in Akasaka, to buyers from three countries. Makima will go as a guest, with her attaché. Tuesday and Wednesday: Mau keeps his promise to the old men and puts their families' eyes back, one house at a time, with nobody watching. Thursday: Makima buys him a suit. When they go into the inner room to plan the gala, Noise is already in a dinner jacket and Ciel in a long dress, ready. Makima laughs until she has to sit down. I love you in the fitting room, through a curtain; then she steps in behind the curtain and draws it, and kisses him in the new suit while the tailor coughs. Wednesday night, after thirty-one houses, she undresses him for the bath herself and gets in with him.
 
 *When: Monday, May 12, 1997. Makima's office.*
 
@@ -66,6 +66,18 @@ Makima sits down on the floor beside him.
 **I said yes.** He leans his head back against the wall. **It seemed kinder.** ᴹ
 
 She puts her hand on his knee. She doesn't say anything. She doesn't need to. He can feel it, down the link: not pride, exactly. Something quieter. Something like *of course you did*.
+
+After a while she gets up and runs the bath.
+
+She comes back and takes his hands and pulls him up off the floor, and the dogs slide off him, offended. In the bathroom, in the steam, she undresses him herself, the way she did the night of the Future Devil: his tie, his shirt, his belt, the rest, without hurrying, as if he's something that's been out working all day and needs putting away properly. Then she undresses herself, and gets in first, and holds out her hand.
+
+He gets in behind her. She leans back against his chest in the hot water and pulls his arms round her and holds them there, and they don't say anything for a long time.
+
+**Thirty-one,** she says, eventually, with her head back on his shoulder. ᴹᵏ
+
+**Thirty-one.** ᴹ
+
+She turns her head and kisses his jaw, and then, slowly, the corner of his mouth, and then she turns round in the water to face him, and he isn't tired any more.
 
 * * *
 
@@ -136,6 +148,10 @@ She's standing on the other side of it with her arms folded. She looks at him. A
 She comes forward. She straightens the bow tie, which doesn't need straightening, and the tailor makes a small pained noise from behind his counter.
 
 **I love you,** says Makima, with her hands on his collar. **Now it counts.** ᴹᵏ
+
+Then she steps into the changing room with him, and draws the curtain shut behind her, and in the very small space between the mirror and the curtain, in his new suit that he isn't supposed to crease, she kisses him, with her hands still on his collar, slowly, for a long time.
+
+On the other side of the curtain, the tailor who has measured three Prime Ministers coughs, very discreetly, twice, and goes into the back room and stays there until they come out.
 
 * * *
 

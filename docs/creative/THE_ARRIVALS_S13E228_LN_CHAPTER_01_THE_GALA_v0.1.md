@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 26
 **Source episode:** S13E228
-**Continuity state:** Friday, May 16, day eighty-two. The charity gala in Akasaka. Makima in a dark dress with Kobeni's mother's comb in her hair; Mau in the suit and the round glasses. Three hundred guests, three foreign buyers, a public auction of paintings and a Hawaiian holiday, and upstairs a private room with three Gun Devil fragments in a case. No fight. Mau buys the Hawaiian holiday by accident. The Russian buyer's bodyguard tries to lift Makima's evening bag and finds he can't close his hand. The American's man walks toward Mau with intent and stops a yard short, sweating, without knowing why. Upstairs, the fragments are simply no longer in the case when it's opened; Mau never went near it. They dance once, badly, and leave before the dessert. In the taxi she says it was the best evening of her life and then says she didn't say that.
+**Continuity state:** Friday, May 16, day eighty-two. The charity gala in Akasaka. Makima in a dark dress with Kobeni's mother's comb in her hair; Mau in the suit and the round glasses. Three hundred guests, three foreign buyers, a public auction of paintings and a Hawaiian holiday, and upstairs a private room with three Gun Devil fragments in a case. No fight. Mau buys the Hawaiian holiday by accident. The Russian buyer's bodyguard tries to lift Makima's evening bag and finds he can't close his hand. The American's man walks toward Mau with intent and stops a yard short, sweating, without knowing why. Upstairs, the fragments are simply no longer in the case when it's opened; Mau never went near it. They dance once, badly, and leave before the dessert. In the taxi she says it was the best evening of her life and then says she didn't say that. At home he takes the comb out of her hair first, then the zip.
 
 *When: Friday evening, May 16, 1997. A hotel in Akasaka.*
 
@@ -185,7 +185,7 @@ Makima puts her glass down.
 
 “Dance with me,” she says. ᴹᵏ
 
-It's an order. He's starting to know all her orders by now.
+Out loud it's the office voice, for the room. Down the link, at the same moment, small: **Please. I've never.** ᴹᵏ
 
 **Now,** says Ciel, inside, at the table with the plan. **The private room's empty. The guards are on the door, not in it. You've got ten minutes.** ᶜ
 
@@ -328,3 +328,29 @@ She's looking out of the window with her face perfectly composed.
 **Be quiet,** says Makima. ᴹᵏ
 
 She doesn't take her head off his shoulder all the way home.
+
+* * *
+
+*Home.*
+
+In the bedroom she stands in front of the mirror in the dark dress, with her shoes in her hand, and doesn't move, and waits.
+
+He knows what she's waiting for. He comes and stands behind her.
+
+He takes the comb out of her hair first. Kobeni's mother's comb. Slowly, so it doesn't pull, and her hair comes down all at once over her shoulders and his hands, and he puts the comb on the dresser, carefully, the way you'd put down something somebody's grandmother used.
+
+Then he finds the zip at the back of the dress.
+
+He undoes it slowly too. All the way down. She watches him in the mirror while he does it, with her face doing the thing it only does when there's nobody else in the room, and when it's undone the dress slides off her shoulders and down, the colour of the sea at night, into a dark pool round her feet.
+
+She steps out of it. She turns round. She starts on his bow tie, the one the tailor told him not to touch.
+
+“Eleven times,” she says. ᴹᵏ
+
+“I'm sorry about your feet.” ᴹ
+
+“I'm not.” She pulls the bow tie loose and drops it. “It was the best evening of my life.” ᴹᵏ
+
+“You didn't say that.” ᴹ
+
+“No,” says Makima, and pushes the jacket off his shoulders. “I didn't.” ᴹᵏ

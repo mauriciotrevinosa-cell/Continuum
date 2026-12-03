@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 24
 **Source episode:** S13E226
-**Continuity state:** Sunday, May 11, day seventy-seven. A whole Sunday with nothing in it. Breakfast in bed that turns into a second breakfast. Makima in his shirt again, reading aloud from the newspaper the parts she disagrees with. The dogs' walk in the drizzle with Beru carrying the old dog home in his arms. The Monaco Grand Prix on television at night, in the rain: Schumacher wins it by almost a minute, and Makima is unbearable about it, gloriously. "Second is the first person who lost," she says, to the Williams. Intimacy implied, the slow kind. Before sleep she asks him to tell her what the stars over the bay looked like; he tells her the number.
+**Continuity state:** Sunday, May 11, day seventy-seven. A whole Sunday with nothing in it. Breakfast in bed that turns into a second breakfast. Makima in his shirt again, reading aloud from the newspaper the parts she disagrees with. The dogs' walk in the drizzle with Beru carrying the old dog home in his arms. The Monaco Grand Prix on television at night, in the rain: Schumacher wins it by almost a minute, and Makima is unbearable about it, gloriously. "Second is the first person who lost," she says, to the Williams. That night, the slow kind: he undoes the shirt she's worn all day one button at a time, and it takes a long time, and neither of them minds. Before sleep she asks him to tell her what the stars over the bay looked like; he tells her the number.
 
 *When: Sunday, May 11, 1997. Home.*
 
@@ -40,6 +40,8 @@ It's an order. He gets up to go and make another one.
 She catches his wrist.
 
 “Later,” she says. ᴹᵏ
+
+She pulls. He comes back down onto the bed, onto her, and she pulls the shirt off over her own head, his shirt, without letting go of his wrist, and drops it on the dogs.
 
 * * *
 
@@ -158,6 +160,8 @@ He laughs so hard Tiramisu gets up and leaves the room.
 * * *
 
 *Later.*
+
+She's still in his shirt. She's been in it all day, through two breakfasts and a newspaper and a walk in the rain and Monaco, and when they get into bed he starts on the buttons, at the top, and does them one at a time, slowly, the way she did his on the night after the train, and she lies there and lets him and watches his face in the light from the street.
 
 It's slow, that night. The way it is sometimes, when there's nowhere to be and nothing to do and the rain is on the window. It takes a long time. Neither of them is in any hurry for it not to.
 

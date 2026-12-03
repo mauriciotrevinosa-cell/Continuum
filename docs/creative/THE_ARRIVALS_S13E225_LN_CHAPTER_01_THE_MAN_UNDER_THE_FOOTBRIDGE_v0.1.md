@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 23
 **Source episode:** S13E225
-**Continuity state:** Thursday 8 to Saturday 10 May, days seventy-four to seventy-six. Thursday afternoon: in Saitama a nine-year-old girl is hanging in the air under a footbridge, held by something nobody can see properly. The story has become a Devil: a thin black figure in a long coat with two round holes where its eyes should be, which catches children who fall and drops the ones who don't believe in it. Makima goes with Mau. It is small, new and frightened of him, because it was made out of him. He gets the girl down. Killing it would only send it back to Hell and leave the story to grow again. Makima collars it under her Control with one rule: catch, never drop. Mau agrees. From now on, in Saitama, children who fall are caught. Friday: Mau can't stop thinking about having a Devil with his outline. Saturday: rain, cranes, and she tells him it has his story, not his face.
+**Continuity state:** Thursday 8 to Saturday 10 May, days seventy-four to seventy-six. Thursday afternoon: in Saitama a nine-year-old girl is hanging in the air under a footbridge, held by something nobody can see properly. The story has become a Devil: a thin black figure in a long coat with two round holes where its eyes should be, which catches children who fall and drops the ones who don't believe in it. Makima goes with Mau. It is small, new and frightened of him, because it was made out of him. He gets the girl down. Killing it would only send it back to Hell and leave the story to grow again. Makima collars it under her Control with one rule: catch, never drop. Mau agrees. From now on, in Saitama, children who fall are caught. Friday: Mau can't stop thinking about having a Devil with his outline. Saturday: rain, cranes, and she tells him it has his story, not his face. She doesn't fold the next sheet; she turns round in her chair and kisses him, and the cranes wait.
 
 *When: Thursday, May 8, 1997. A footbridge over a railway cutting in Saitama.*
 
@@ -234,3 +234,9 @@ She puts her hand up and holds his wrist.
 “I know,” she says. “I love you. Pass me another sheet.” ᴹᵏ
 
 He passes her another sheet.
+
+She doesn't fold it. She holds it for a moment, a square of blue paper, looking at it. Then she puts it down on the table with the six cranes, and turns round in her chair, inside his arms, and looks up at him.
+
+“Later,” she says, about the crane, and pulls his head down, and kisses him. ᴹᵏ
+
+She stands up into it. The chair scrapes back. He lifts her onto the edge of the kitchen table, among the cranes, and two of them fall on the floor and the grey dog sniffs at them, and Makima doesn't notice, because she's pulling his shirt out of his trousers with both hands and has stopped thinking about Saitama altogether, and so, at last, has he.

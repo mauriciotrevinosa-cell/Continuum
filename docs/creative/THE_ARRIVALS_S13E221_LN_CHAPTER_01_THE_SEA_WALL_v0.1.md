@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 19
 **Source episode:** S13E221
-**Continuity state:** Monday 28 and Tuesday 29 April, days sixty-four and sixty-five. Monday is a last ordinary work day; Makima puts the Division on notice that she is unreachable for five days, which she has never done. Beru will keep the dogs. Tuesday, the first day of Golden Week: a train to the coast, a slow bus, then a walk along a cliff road to the little bay on the Izu peninsula with one guest house. The old woman who runs it calls Mau "your husband" to Makima, and neither of them corrects her. At dusk they sit on the sea wall where Makima once sat alone for a whole afternoon, long ago, with nobody knowing where she was. She tells him about that afternoon, and what she was then. He doesn't ask for more than she gives. They watch the light go.
+**Continuity state:** Monday 28 and Tuesday 29 April, days sixty-four and sixty-five. Monday is a last ordinary work day; Makima puts the Division on notice that she is unreachable for five days, which she has never done. Beru will keep the dogs. Tuesday, the first day of Golden Week: a train to the coast, a slow bus, then a walk along a cliff road to the little bay on the Izu peninsula with one guest house. The old woman who runs it calls Mau "your husband" to Makima, and neither of them corrects her. At dusk they sit on the sea wall where Makima once sat alone for a whole afternoon, long ago, with nobody knowing where she was. She tells him about that afternoon, and what she was then. He doesn't ask for more than she gives. They watch the light go. In the room at the top she pushes the two futons together and unties her yukata: "Your husband."
 
 *When: Monday, April 28, 1997. Public Safety headquarters.*
 
@@ -218,3 +218,29 @@ At eight o'clock the old woman comes out along the wall with a tray. Two cups of
 Makima looks at the tray.
 
 Then she picks up her cup, and drinks it.
+
+* * *
+
+*The room at the top. Night.*
+
+There are two futons on the tatami, laid out side by side the way a proper guest house lays them, with a careful hand's width of straw mat between them, and two cotton yukata folded on the pillows.
+
+Makima stands in the doorway and looks at the gap.
+
+Then she kneels down and pushes her futon across the tatami with both hands until there isn't one.
+
+The window is open. The sea is right there below it, close, breathing in and out on the sand. The room smells of salt and old wood and the soap the old woman uses on the sheets. Makima changes into the yukata with her back to him, unhurried, and ties the sash, and kneels on the futon, and looks at him over her shoulder.
+
+“Your husband,” she says. ᴹᵏ
+
+Out loud. Quietly. Testing it, the way you'd test water with your hand.
+
+“You said yes,” says Mau. ᴹ
+
+“I said yes.” She turns round on her knees to face him. She looks at him for a long moment in the light from the corridor, with the sea going in and out behind her. Then she takes the end of the sash and pulls it, slowly, and the knot comes undone. “Come here.” ᴹᵏ
+
+Not the office voice. Not the Saturday one. A voice he's never heard from her before, that sounds as if it's only just been invented, here, in a room nobody in the world knows she's in.
+
+He comes here.
+
+He kneels on the futon in front of her and puts his hands inside the open yukata, on her waist, on her bare skin, and she shivers, though the room isn't cold, and pulls the cotton off her own shoulders, and lets it fall behind her onto the mat.

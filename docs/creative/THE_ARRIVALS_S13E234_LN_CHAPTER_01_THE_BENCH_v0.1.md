@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 32
 **Source episode:** S13E234
-**Continuity state:** Saturday, May 31, day ninety-seven. Told from Aki's side. The bench goes in at nine; Aki is there to watch the workmen and reads the plaque for the first time (the line underneath, chosen by Makima: *Nobody told her to put it out*). He sits on it alone for an hour. Then somebody sits down at the other end. It's Himeno, smoking. He thinks the Future Devil has done something to his eye. She tells him he owes her a date and she's come to collect. Makima and Mau watch from far up the path with two dogs and then leave them to it. In the evening Himeno and Aki eat somewhere he's never checked for exits.
+**Continuity state:** Saturday, May 31, day ninety-seven. Told from Aki's side. The bench goes in at nine; Aki is there to watch the workmen and reads the plaque for the first time (the line underneath, chosen by Makima: *Nobody told her to put it out*). He sits on it alone for an hour. Then somebody sits down at the other end. It's Himeno, smoking. He thinks the Future Devil has done something to his eye. She tells him he owes her a date and she's come to collect. Makima and Mau watch from far up the path with two dogs and then leave them to it. At their own front door she kisses him; the flat is theirs again after three nights with a guest on the sofa. In the evening Himeno and Aki eat somewhere he's never checked for exits.
 
 *When: Saturday morning, May 31, 1997. The riverside park, at the bend.*
 
@@ -176,6 +176,22 @@ But it's smaller. Much smaller. It's the size of a pebble now, not a stone. He c
 She lets go of the lead. She puts both hands on his face, in the doorway, with the dogs going round their feet.
 
 **Good,** says Makima. ᴹᵏ
+
+She kisses him on the doorstep, where the old man in the cardigan could see if he were on his balcony, and she doesn't check whether he is.
+
+Then she opens the door, and pulls him in by the hands, and shuts it behind them, and leans on it.
+
+“Three nights,” she says. ᴹᵏ
+
+“With a guest on the sofa.” ᴹ
+
+“With a guest on the sofa who says the walls are thin.” She lets go of his hands and starts on the buttons of her coat, slowly, still leaning on the door, watching him. “She's out to dinner. She won't be back till late. If she's back at all.” ᴹᵏ
+
+“Makima.” ᴹ
+
+“The sofa's empty,” says Makima. “The whole flat's empty. For the first time since Tuesday.” The coat comes off. She drops it on the floor of the hall, which she never does. “I'd like it to be ours again for a while.” ᴹᵏ
+
+It isn't an order. He can hear that it isn't. He crosses the hall and takes the rest of it off her himself.
 
 * * *
 

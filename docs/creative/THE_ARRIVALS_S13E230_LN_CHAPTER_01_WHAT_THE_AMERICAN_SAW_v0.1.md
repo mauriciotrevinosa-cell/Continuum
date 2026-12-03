@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 28
 **Source episode:** S13E230
-**Continuity state:** Tuesday 20 to Thursday 22 May, days eighty-six to eighty-eight. Tuesday: the three Gun fragments from the gala go into the case with the others; Makima writes eleven lines about them for the top floor. The American who left the gala early has asked the American embassy, through the Foreign Ministry, for the name of "the man in round glasses who was with the Public Safety woman"; the request is refused, politely. First seed of foreign interest. Wednesday: Kishibe declares Denji and Power trained enough to stop breaking them every day; Denji gets a saw within an inch of Kishibe's throat, and the first person he looks at afterwards is Mau, who isn't there. Thursday: Makima goes down to the cold room alone and stands by Himeno's drawer for a long time. At home she says she wants to talk about something on Saturday, when there's time.
+**Continuity state:** Tuesday 20 to Thursday 22 May, days eighty-six to eighty-eight. Tuesday: the three Gun fragments from the gala go into the case with the others; Makima writes eleven lines about them for the top floor. The American who left the gala early has asked the American embassy, through the Foreign Ministry, for the name of "the man in round glasses who was with the Public Safety woman"; the request is refused, politely. First seed of foreign interest. That evening, with the floor empty, she tells him to lock the door and kisses him in her own chair; then they go home fast. Wednesday: Kishibe declares Denji and Power trained enough to stop breaking them every day; Denji gets a saw within an inch of Kishibe's throat, and the first person he looks at afterwards is Mau, who isn't there. Thursday: Makima goes down to the cold room alone and stands by Himeno's drawer for a long time. At home she says she wants to talk about something on Saturday, when there's time.
 
 *When: Tuesday, May 20, 1997. Makima's office.*
 
@@ -64,6 +64,36 @@ She doesn't say anything for a while. Mau can feel her thinking. Not the quick s
 She turns her chair round so she's facing the window, and him.
 
 **It's not bad yet,** she says. **But I want you to remember that he asked.** ᴹᵏ
+
+* * *
+
+*Seven o'clock.*
+
+The floor empties. Kobeni goes at six, with a nod at the door. Arai goes with her. The clerks go. The cleaner comes and empties the bins and goes. The corridor lights go down to the night setting.
+
+Makima is still at her desk. She hasn't written anything for half an hour. She's been looking at the telephone.
+
+“Lock the door,” she says. ᴹᵏ
+
+He locks the door.
+
+When he turns round she's pushed her chair back from the desk, and she's looking at him, and she holds out her hand. He goes to her. She pulls him down by the hand until he's sitting in her chair, the chief's chair, the big one, and then she sits down across his knees, in her work clothes, with her collar buttoned to the top over the chain, and puts her arms round his neck.
+
+“A man in America,” she says, “wants your name.” ᴹᵏ
+
+“He can't have it.” ᴹ
+
+“No.” She looks at him from very close. “It's mine.” ᴹᵏ
+
+She kisses him. In her own office, in her own chair, under the photograph of the Director on the wall, with the corridor lights on the night setting and the door locked. Slowly, and then not slowly. He gets two buttons of her collar undone and finds the chain with his mouth, and she makes a sound and catches his face in both hands.
+
+“Not here,” she says, breathless. ᴹᵏ
+
+“You started it.” ᴹ
+
+“I know I started it.” She gets up. She does her buttons up wrong. She picks up her coat. “Home. Now. Drive fast.” ᴹᵏ
+
+He drives fast. She has his tie off before they're out of the car park, and his shirt half undone at the first red light, and the lift up to the flat takes much too long.
 
 * * *
 

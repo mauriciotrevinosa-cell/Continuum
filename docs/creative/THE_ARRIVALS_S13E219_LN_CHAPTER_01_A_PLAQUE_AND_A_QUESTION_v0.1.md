@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 17
 **Source episode:** S13E219
-**Continuity state:** Tuesday 22 to Friday 25 April, days fifty-eight to sixty-one. Tuesday: Makima gives Aki his something without saying so. The ward office is told the bench is a Public Safety memorial, paid for and maintained by the Division, with a plaque. Aki finds out from the ward office and can't refuse it. Wednesday: Kishibe comes up to Makima's office for the first time in years, sits down without being asked, and asks what the attaché is. She gives him the file. He asks again. She smiles. He leaves. Thursday: in Saitama the students are telling each other a new story about a man in round glasses who catches you if you fall; Mau hears about it from a policeman and doesn't like it. Friday: a hard mission in a flooded underpass; Mau comes back lit up, and Makima climbs into his lap in the car park before anyone can see. Intimacy implied.
+**Continuity state:** Tuesday 22 to Friday 25 April, days fifty-eight to sixty-one. Tuesday: Makima gives Aki his something without saying so. The ward office is told the bench is a Public Safety memorial, paid for and maintained by the Division, with a plaque. Aki finds out from the ward office and can't refuse it. Wednesday: Kishibe comes up to Makima's office for the first time in years, sits down without being asked, and asks what the attaché is. She gives him the file. He tells her what his own enquiry found: no family register, no entry stamp, no school; before the twenty-fourth of February her attaché didn't exist. He asks again. She smiles. He leaves. Thursday: in Saitama the students are telling each other a new story about a man in round glasses who catches you if you fall; Mau hears about it from a policeman and doesn't like it. Friday: a hard mission in a flooded underpass; Mau comes back lit up, not a drop of the flood on him, and Makima climbs into his lap in the back of the car in the empty car park and pulls his tie loose; the windows fog.
 
 *When: Tuesday, April 22, 1997. The ward office, then headquarters.*
 
@@ -54,6 +54,16 @@ Kishibe opens it. He reads it. It doesn't take long. It's two pages.
 “Then you know what he is,” says Makima. ᴹᵏ
 
 Kishibe looks at her for a long time.
+
+“I asked somebody else something, too,” he says. “Quietly. Not through your office.” ᴷⁱ
+
+Makima waits.
+
+“Where he was born. Where he went to school. When he came into the country, and through which airport, and on what passport. A family register. A hospital. A parking ticket.” Kishibe puts the file back on her desk, squared, exactly where she slid it from. “There's nothing. Not one piece of paper. Before the twenty-fourth of February, your attaché didn't exist.” ᴷⁱ
+
+At the window, Mau doesn't move.
+
+“And then on the twenty-fourth,” says Kishibe, “he's standing beside you. With a pass with his name on it, in your handwriting.” ᴷⁱ
 
 “What is he?” he says again. ᴷⁱ
 
@@ -139,6 +149,16 @@ Mau doesn't catch him. He lands on his backside in the grass. His friends laugh.
 
 Mau starts the engine and drives back to Tokyo with his hands tight on the wheel.
 
+That night he's quiet. She doesn't ask him anything. She waits till he's lying on his back in the dark, and then she lies down on top of him, all of her, full length, the way she does on the sofa on Sundays, with her cheek on his chest and her feet on his shins, like a blanket that's decided to be heavy on purpose.
+
+**You can't catch everybody,** she says. ᴹᵏ
+
+**I know.** ᴹ
+
+**You caught one. That's why there's a story.** ᴹᵏ
+
+He puts his arms round her. She stays there, heavy and warm, until he falls asleep under her.
+
 * * *
 
 *Friday, April 25. A flooded underpass in Kōtō. Evening.*
@@ -157,18 +177,20 @@ Makima is waiting by the car in the empty car park.
 
 She sees him come up the steps. She sees his face.
 
-She doesn't say anything. She opens the back door of the car. She gets in, and pulls him in after her by the front of his torn coat, and shuts the door, and climbs into his lap facing him with her knees on either side of him before he's even got his breath.
+She doesn't say anything. She opens the back door of the car. She gets in, and pulls him in after her by the front of his coat, and shuts the door, and climbs into his lap facing him with her knees on either side of him before he's even got his breath.
 
-He's still laughing. He's soaking wet. She doesn't care either.
+He's still laughing. There isn't a drop of the flood on him, not a speck of the underpass. She doesn't care about any of it.
 
 “Look at you,” she says. ᴹᵏ
 
-“I'm wet.” ᴹ
+“I'm fine.” ᴹ
 
 “You're *happy*.” Her hands are on his face. “Look at you.” ᴹᵏ
 
 He looks at her. Without the glasses. All of her, too much, every eyelash, every breath, the pulse going in her throat, too fast.
 
 He doesn't put the glasses back on.
+
+She kisses him. She pulls his tie loose with one hand while she does it, and drops it somewhere in the footwell, and starts on his collar, and he finds the buttons of her coat, all six of them, and then the ones under it, and she laughs against his mouth because his hands are faster than they've ever been, still lit up from the underpass, and hers can't keep up.
 
 The car park is empty. The windows fog up. They don't drive home for quite a while.

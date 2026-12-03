@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 21
 **Source episode:** S13E223
-**Continuity state:** Saturday 3 to Monday 5 May, days sixty-nine to seventy-one. Saturday: the last morning at the bay. The old woman won't take the money for the last night and gives Makima a packet of folding paper. On the sea wall, Makima says she'll come back, and this time she means it. The bus, the train, Tokyo. Beru has kept all eight dogs alive and walked them in the rain and taught the old one to sit on command. Sunday: the twelfth crane goes on the shelf beside the two cinema tickets and the race tapes. Monday, Children's Day: carp streamers over the street. Kobeni has sent a postcard from her family's town. Back to work tomorrow.
+**Continuity state:** Saturday 3 to Monday 5 May, days sixty-nine to seventy-one. Saturday: the last morning at the bay. The old woman won't take the money for the last night and gives Makima a packet of folding paper. On the sea wall, Makima says she'll come back, and this time she means it. The bus, the train, Tokyo. Beru has kept all eight dogs alive and walked them in the rain and taught the old one to sit on command. Their own bed again after five nights of futons; she says it's too soft and they'll have to test it. Sunday: the twelfth crane goes on the shelf beside the two cinema tickets and the race tapes. Monday, Children's Day: carp streamers over the street. Kobeni has sent a postcard from her family's town. Back to work tomorrow.
 
 *When: Saturday, May 3, 1997. The bay.*
 
@@ -92,6 +92,26 @@ Mau looks at Beru over her head.
 “That's fine.” ᴹ
 
 “It was your sock, my king.” ᴮᵉ
+
+* * *
+
+*Saturday night.*
+
+Their own bed feels enormous after five nights on the floor.
+
+Makima lies in the middle of it on her back with her arms out, in his shirt, and sinks, and frowns at the ceiling.
+
+“It's too soft,” she says. ᴹᵏ
+
+“It's the same bed.” ᴹ
+
+“It's too soft now. The futons ruined it.” She turns her head on the pillow and looks at him, standing by the bed with his glasses in his hand. “We'll have to test it.” ᴹᵏ
+
+“Test it how?” ᴹ
+
+She doesn't answer. She just looks at him, and starts undoing the shirt from the bottom button up, slowly, without taking her eyes off his, and by about the third button he stops asking.
+
+Tiramisu, who has been waiting five days to sleep on Mau's pillow, is shut in the hall, and says so, at length.
 
 * * *
 

@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 31
 **Source episode:** S13E233
-**Continuity state:** Wednesday 28 to Friday 30 May, days ninety-four to ninety-six. Himeno stays hidden at the flat until Saturday, when the bench goes in. She learns the house: the eight dogs, Beru (who calls her "honoured guest" and is the first thing that makes her scream), the shelf, the two coats. She watches Mau and Makima for three days and says what she sees. She feels the thread of Makima's Control as a warmth at the back of her neck, never a pull. Makima and Himeno have their first real conversation alone, on the balcony, while Mau walks the dogs: about Aki, about what Makima is, about being somebody's. Friday night Himeno asks Mau to take her to see the bench before anybody else does. He takes her on Kamish, unseen.
+**Continuity state:** Wednesday 28 to Friday 30 May, days ninety-four to ninety-six. Himeno stays hidden at the flat until Saturday, when the bench goes in. She learns the house: the eight dogs, Beru (who calls her "honoured guest" and is the first thing that makes her scream), the shelf, the two coats. She watches Mau and Makima for three days and says what she sees, including, over Friday's breakfast, that the walls in this flat are very thin. "Yes," says Makima, and goes on buttering toast. She feels the thread of Makima's Control as a warmth at the back of her neck, never a pull. Makima and Himeno have their first real conversation alone, on the balcony, while Mau walks the dogs: about Aki, about what Makima is, about being somebody's. Friday night Himeno asks Mau to take her to see the bench before anybody else does. He takes her on Kamish, unseen.
 
 *When: Wednesday, May 28, 1997. Home.*
 
@@ -65,7 +65,13 @@ Himeno looks at the crane. Then at Makima. Then at Mau, on the floor with the do
 
 She watches them all day.
 
-She doesn't mean to be obvious about it. But she's a Devil hunter, and Devil hunters watch, and there's nothing else to do in the flat while they're at work except read and smoke on the balcony and be climbed on by dogs. When they come home in the evening she watches them come through the door.
+She doesn't mean to be obvious about it. But she's a Devil hunter, and Devil hunters watch, and there's nothing else to do in the flat while they're at work except read and smoke on the balcony and be climbed on by dogs.
+
+In the morning she watches them leave. Makima, in the hall, straightening Mau's tie, which doesn't need straightening, and then, without looking round at the sofa, kissing him, quickly, on the mouth, with her hand flat on his chest. Then opening the door, and by the second stair down being the head of the Special Division, and him a correct half step behind.
+
+Himeno lies on the sofa under the dogs and stares at the closed door for a long time.
+
+When they come home in the evening she watches them come through the door.
 
 She watches Mau take Makima's coat and hang it on its hook without either of them looking at the hook.
 
@@ -115,7 +121,31 @@ She thinks about it honestly. He can see her do it, the way Aki thinks about thi
 
 * * *
 
-*Friday, May 30. The balcony.*
+*Friday, May 30. Breakfast.*
+
+Himeno comes to the kitchen table at seven with the grey blanket round her shoulders and her hair flat on one side, and sits down, and pours herself tea, and looks at it.
+
+“The walls in this flat,” she says, to the tea, “are very thin.” ᴴⁱ
+
+Mau, at the stove, goes very still.
+
+Makima, across the table, doesn't. She picks up the butter knife and goes on buttering her toast, evenly, to all four corners.
+
+“Yes,” she says. ᴹᵏ
+
+Himeno chokes on her tea.
+
+Mau finds he urgently needs to look for something in the fridge. He stands with the fridge door open and his head inside it for some time.
+
+Himeno coughs until her eyes water. Then she sits back in her chair and looks at Makima, the head of the Special Division, the most frightening woman in Public Safety, calmly eating toast in her attaché's shirt with a thin gold chain showing at the open collar, and starts to laugh again, helplessly, into the blanket.
+
+“I'm glad,” she says, when she can. “Really. I'm glad. Somebody in this city should be.” ᴴⁱ
+
+“Thank you,” says Makima, and passes her the toast. ᴹᵏ
+
+* * *
+
+*Friday evening. The balcony.*
 
 Mau takes the dogs out on Friday evening. All eight. Beru goes with him; Beru is not to be separated from the old dog on walks any more.
 

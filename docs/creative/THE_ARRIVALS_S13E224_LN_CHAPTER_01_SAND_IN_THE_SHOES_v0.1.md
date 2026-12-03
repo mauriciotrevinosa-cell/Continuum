@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 22
 **Source episode:** S13E224
-**Continuity state:** Tuesday 6 and Wednesday 7 May, days seventy-two and seventy-three. Back to work. There's still sand in Mau's shoes, and Makima has a paper crane in her desk drawer. Kishibe looks at her and says she looks rested, which is not a compliment from him. While they were away, the Saitama story has spread to three more schools: the man in round glasses catches you if you fall, and if you don't believe in him he lets you drop. Two children have been hurt jumping. Kobeni is back with a bag of local sweets for the whole office and one separate small box for Makima. Wednesday night: the first ordinary night home after the trip; he says I love you into her hair while she's asleep and she answers without waking.
+**Continuity state:** Tuesday 6 and Wednesday 7 May, days seventy-two and seventy-three. Back to work. There's still sand in Mau's shoes, and Makima has a paper crane in her desk drawer. Kishibe looks at her and says she looks rested, which is not a compliment from him. While they were away, the Saitama story has spread to three more schools: the man in round glasses catches you if you fall, and if you don't believe in him he lets you drop. Two children have been hurt jumping. Kobeni is back with a bag of local sweets for the whole office and one separate small box for Makima. Tuesday night he's the one who starts it, at the sink, because he doesn't want to think about Saitama and she knows it. Wednesday night: the first ordinary night home after the trip; he says I love you into her hair while she's asleep and she answers without waking.
 
 *When: Tuesday, May 6, 1997. Public Safety headquarters.*
 
@@ -132,6 +132,28 @@ He feels something go through her that he's only felt once before: on the sea wa
 She puts the lid back on the box.
 
 She doesn't say anything. She puts the box in her desk drawer, next to the paper crane.
+
+* * *
+
+*Tuesday night. Home.*
+
+He's quiet all through dinner. She lets him be. She can feel what he's carrying: a footbridge, a girl, a story with his face in it.
+
+She's at the sink afterwards, with her sleeves pushed up, washing the rice pot. He comes up behind her.
+
+He doesn't say anything. He puts his arms round her waist, and his mouth on the side of her neck, under her ear, where her hair's tied up off it, and leaves it there.
+
+She stops washing the pot.
+
+It's him, this time. He's the one starting it. She can feel it down the link, and she can feel why: he doesn't want to think, not about Saitama, not about anything, not for an hour. He wants her instead. All of her. Now.
+
+She dries her hands on the towel without turning round. She leans back against him. His hands come up under her jumper, flat on her stomach, and she breathes in, and turns her head, and finds his mouth over her shoulder.
+
+“The pot,” she says, against it. ᴹᵏ
+
+“Tomorrow.” ᴹ
+
+She turns round in his arms. She pulls the jumper off over her head herself and drops it on the draining board, and takes hold of his belt, and the pot stays in the sink until morning.
 
 * * *
 

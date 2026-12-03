@@ -5,9 +5,23 @@
 **Volume:** 89
 **Reading order:** 20
 **Source episode:** S13E222
-**Continuity state:** Wednesday 30 April to Friday 2 May, days sixty-six to sixty-eight, at the bay. Days with nothing in them and no one to explain anything to. Wednesday: tide pools; he can see every living thing in a rock pool; she tries skipping stones and is terrible at it, and is outraged, and keeps trying until she gets one to skip twice. Thursday: rain all day; the old woman teaches Makima to fold paper cranes in the kitchen; Mau falls asleep on the tatami with his head in Makima's lap; the old woman calls them "the newlyweds" to a fisherman who brings fish. Friday: he swims, she refuses; at night on the beach she asks him what he'd do if he could do anything, and he says this. Intimacy implied every night.
+**Continuity state:** Wednesday 30 April to Friday 2 May, days sixty-six to sixty-eight, at the bay. Days with nothing in them and no one to explain anything to. Wednesday: tide pools; he can see every living thing in a rock pool; she tries skipping stones and is terrible at it, and is outraged, and keeps trying until she gets one to skip twice. Thursday: rain all day; the old woman teaches Makima to fold paper cranes in the kitchen; Mau falls asleep on the tatami with his head in Makima's lap; the old woman calls them "the newlyweds" to a fisherman who brings fish. Friday: he swims, she refuses; at night on the beach she asks him what he'd do if he could do anything, and he says this. Every morning they wake in the pushed-together futons with nothing on and the sea outside; every night ends in the room at the top.
 
 *When: Wednesday, April 30, 1997. The bay.*
+
+He wakes to the sound of the sea.
+
+It's right under the window. In, and out, and in. There's grey light on the ceiling, moving the way light moves when it's come off water. There's the cotton quilt over both of them and nothing else, and two yukata somewhere on the mat where they ended up last night, and Makima asleep on his chest with her hair all over him and one hand open on his heart.
+
+He doesn't move. He lies there and listens to the sea and to her, and for a long time there's nothing else in the world at all.
+
+When she wakes she doesn't say anything. She lifts her head and looks at him, at his eyes with no glasses in front of them, and smiles, the smile that nobody at Public Safety has ever seen, and kisses him, slowly, the way you'd kiss somebody when you've got nowhere to be for five days.
+
+They don't go down to breakfast until the old woman has called up the stairs twice.
+
+* * *
+
+*The tide pools.*
 
 The tide pools are at the north end, under the rocks, where the sea goes out further than you'd think and leaves the water behind in hollows.
 
@@ -77,6 +91,8 @@ Then she composes it.
 
 “That,” she says, “was the wrist.” ᴹᵏ
 
+Then she turns round in his arms, at the edge of the water, with her trouser legs rolled up and the sea round her ankles, and kisses him for it, quickly, with salt on her mouth, and goes back to throwing stones as if nothing has happened, and doesn't get another one to skip all morning.
+
 * * *
 
 *Thursday, May 1. Rain.*
@@ -137,6 +153,16 @@ He doesn't go back to sleep. He lies there with his head in her lap and watches 
 
 The twelfth crane is perfect. She puts it on the table with the others and looks at it for a long time. Then she gives it to him.
 
+That night he puts it on the windowsill of the room at the top, where it can look at the sea. She watches him do it from the futon, with the quilt up round her shoulders and her hair down.
+
+**Newlyweds,** she says. ᴹᵏ
+
+**She's old,** says Mau. **She gets things wrong.** ᴹ
+
+She laughs. She holds the quilt open.
+
+He gets in, and she pulls it closed over both of them, and wraps herself round him, all of her, bare and warm, with her face in his neck, and the rain goes on and on against the window, and the crane on the sill looks at the dark sea, and doesn't see anything else.
+
 * * *
 
 *Friday, May 2.*
@@ -188,3 +214,5 @@ The sea comes in round their feet. It's cold. Neither of them moves.
 She says it very quietly, the way you'd say something you weren't sure you were allowed to want.
 
 He takes her hand. They stand there at the edge of the water until the tide turns, and then they go back up the beach, and along the wall, and up to the room at the top that looks at the sea.
+
+She unties his yukata with fingers still cold from the water. He unties hers. Neither of them hurries. The crane is on the windowsill. The sea goes in and out below it. Nobody in the whole world knows where they are except an old woman who's asleep and a stone fox who's watching the water, and she pulls him down onto the futon by the front of the cotton, and says, against his mouth, very quietly, “Me too,” again, as if once wasn't enough.

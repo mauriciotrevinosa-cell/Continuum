@@ -11,7 +11,7 @@
 
 They don't get up until noon.
 
-It isn't a decision. Neither of them says *let's stay in bed*. Mau wakes at seven and doesn't move because she's asleep on his arm. She wakes at nine and doesn't move because he's awake and she can feel him not moving for her, and she likes it. By ten they're both awake and neither of them is admitting it. By eleven Tiramisu has given up waiting and gone to lie in the hall in protest.
+It isn't a decision. Neither of them says *let's stay in bed*. Neither of them has anything on, either, and the blanket is on the floor, and the window is open a crack on a warm morning, and that seems to settle it. Mau wakes at seven and doesn't move because she's asleep on his arm. She wakes at nine and doesn't move because he's awake and she can feel him not moving for her, and she likes it. By ten they're both awake and neither of them is admitting it. Then she moves her foot down his shin, slowly, on purpose, and he turns over, and they stop not admitting it. By eleven Tiramisu has given up waiting and gone to lie in the hall in protest.
 
 At noon she says, into his shoulder, “I want to see the sea.” ᴹᵏ
 
@@ -176,3 +176,5 @@ He laughs. She doesn't. She means it. She's lying with her head in his lap and h
 There's a pause.
 
 **I love you,** she says. **He was still robbed.** ᴹᵏ
+
+He starts to say something about Frentzen. She reaches up from his lap and pulls his head down by the collar and kisses him to stop him, upside down, which doesn't work very well, and they both start laughing, and she does it again until it works.

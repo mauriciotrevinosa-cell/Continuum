@@ -181,6 +181,12 @@ She looks at him across the table.
 
 **For asking why,** says Makima. **Everybody else would have asked if I could.** ᴹᵏ
 
+She gets up. She comes round the table to where he's sitting and stands between his knees and takes his face in her hands, and looks at him for a long moment, the way she looked at him on the futon at the bay.
+
+Then she kisses him. Not hard. Not to start anything. The way you'd put your hand on a door you've just decided to open, to feel how heavy it is.
+
+The dogs, who have been silent all morning, all start breathing again at once.
+
 * * *
 
 *Saturday afternoon.*

@@ -29,6 +29,18 @@ She thinks about it.
 
 He holds her tighter.
 
+After a while she turns round in his arms, in the dark, and puts her hand flat on his chest.
+
+**Villeneuve won,** she says. ᴹᵏ
+
+**He did.** ᴹ
+
+**You get a prize.** ᴹᵏ
+
+It isn't the way it was in March, on the sofa, with her unbuttoning the shirt slowly and watching his face. It's quieter than that. She just pulls her nightdress off over her head, in the dark, and lies down against him with nothing between them, all of her, and holds on, and kisses him very slowly, as if she wants to be somewhere that isn't Tuesday for a while.
+
+He takes her there.
+
 * * *
 
 *Monday, May 26.*

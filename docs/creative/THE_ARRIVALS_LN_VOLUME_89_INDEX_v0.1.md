@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E278; Sunday, March 30 to Thursday, July 31, 1997 (days 35–158 in Japan), every day covered
-**Chapter files:** 91
+**Coverage:** S13E208–S13E279; Sunday, March 30 to Friday, August 1, 1997 (days 35–159 in Japan), every day covered
+**Chapter files:** 92
 
 ## Reading order
 
@@ -101,3 +101,4 @@
 | 89 | S13E276 | Say It Again | `THE_ARRIVALS_S13E276_LN_CHAPTER_01_SAY_IT_AGAIN_v0.1.md` |
 | 90 | S13E277 | This Wasn't Fun | `THE_ARRIVALS_S13E277_LN_CHAPTER_01_THIS_WASNT_FUN_v0.1.md` |
 | 91 | S13E278 | The Only Photograph | `THE_ARRIVALS_S13E278_LN_CHAPTER_01_THE_ONLY_PHOTOGRAPH_v0.1.md` |
+| 92 | S13E279 | Where I Can See It | `THE_ARRIVALS_S13E279_LN_CHAPTER_01_WHERE_I_CAN_SEE_IT_v0.1.md` |

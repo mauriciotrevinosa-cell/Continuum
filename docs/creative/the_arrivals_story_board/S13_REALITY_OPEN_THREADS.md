@@ -79,6 +79,7 @@ Mauri quiere armar juntos el coraje de Denji y su conexión con Reze. Hay que es
 | 58 | La cena de la división porque Tokio ganó: Denji cree que es una cita con Makima ("Dinner") | prometida el 2 jul, ganada el 5 jul | mediados de julio, antes de Sumida |
 | 59 | Kobeni no gritó aunque lo sabía; le da las gracias a su sombra | 4–5 jul | sigue |
 | 60 | Himeno: "You two are going to break each other's hearts" (Mau y Denji, el mismo piloto, el mismo grito) | 1 jul | Sumida |
+| 61 | Mini rumor "Himeno × Mau" (Mauri, 2026-12-03): alguien oye a Mau y Himeno hablar de Francia en la escalera y se arma el chisme; Aki molesto aunque sabe la verdad; Himeno no puede aclararlo en público sin exponer a Makima. Propuesta de Claude: a Denji el rumor lo tranquiliza ("¿ves? anda con Himeno, no con Makima"), lo que hace peor Sumida. Además Makima suelta "cuando estuve en Francia", y Arai (el de "private family matter") une los puntos y no dice nada | propuesto, falta que Mauri escoja | semana del 7 al 11 jul |
 | 50 | Mau se da cuenta de que está de acuerdo con el razonamiento frío de Makima sobre Denji ("I'd rather he was angry in July") y no le gusta lo fácil que fue | 24 jun | parte de #27 |
 
 ## Cerrados

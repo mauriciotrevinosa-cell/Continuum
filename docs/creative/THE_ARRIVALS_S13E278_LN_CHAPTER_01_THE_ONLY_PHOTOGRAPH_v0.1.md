@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 91
 **Source episode:** S13E278
-**Continuity state:** Thursday 31 July, day one hundred and fifty-eight, the last day of July. Power comes back from being drained with smaller horns and a terrible temper and eats three people's breakfasts in the canteen. At a quarter to nine Denji is alone in Makima's office, waiting, and while Mau is down at the urn he tells her, very seriously, why he'd be better: he can't fly and things don't bounce off him, but he'd never make her frightened; and also there's a girl, she works at a café, she's called Reze, she says he's a child. Makima listens to all of it, and asks about Reze, and is kind. Mau comes in with the tea and, with Aki, Himeno, Kobeni and a newly drained Power coming through the door behind him, asks Makima the thing he's been wondering since last night, out loud, without thinking: does Power need a passport for New Zealand? Silence. Then the Division goes off like the second show at Sumida. Himeno grabs Kobeni: they deserve it, they *deserve* it, and so does Aki. Denji and Power scream the scream of the century. "It isn't booked yet," says Makima, far too late. Then Kishibe comes in without knocking, with a stack of newspapers, three of them foreign. The bridge is on the front of two. The third has a page of photographs: Special Division 4, the division where nobody dies, in Kyoto, at Tsukiji, at the foot of the bridge, on the bank at Sumida. Everybody's in them. Somebody notices who isn't. "Why aren't you in any of these?" Kobeni already knows; she watched him do it. Makima: "Classified." Mau: "If people saw me, they'd be afraid of me. And then there'd be another Devil." That settles it for nearly everybody. Denji takes a notebook with a dog on the cover out of his shirt and writes it down, in front of all of them, and Mau lets him. Kishibe says, at the door, that the Americans weren't the only ones asking, and the room goes cold, and Makima says the snow will have to wait. In the evening the prints are ready. The photograph of everybody on the blue mat: and in the back row, for the only time in any photograph that exists of him anywhere, Mau. The nineteen of Sunday. And the last frame, the twenty-fourth: her own face, close, looking down at him with her hand over his eyes, the face she has never let any camera see. "So you'd have one," she says, "where I'm looking at you." They put the photograph of everybody on the shelf beside the vase and the rings. They make love with the window open on the last night of July.
+**Continuity state:** Thursday 31 July, day one hundred and fifty-eight, the last day of July. Power comes back from being drained with smaller horns and a terrible temper and eats three people's breakfasts in the canteen. At a quarter to nine Denji is alone in Makima's office, waiting, and while Mau is down at the urn he tells her, very seriously, why he'd be better: he can't fly and things don't bounce off him, but he'd never make her frightened; and also there's a girl, she works at a café, she's called Reze, she says he's a child. Makima listens to all of it, and asks about Reze, and is kind. Mau comes in with the tea and, with Aki, Himeno, Kobeni and a newly drained Power coming through the door behind him, asks Makima the thing he's been wondering since last night, out loud, without thinking: does Power need a passport for New Zealand? Silence. Then the Division goes off like the second show at Sumida. Himeno grabs Kobeni: they deserve it, they *deserve* it, and so does Aki. Denji and Power scream the scream of the century. "It isn't booked yet," says Makima, far too late. Then Kishibe comes in without knocking, with a stack of newspapers, three of them foreign. The bridge is on the front of two. The third has a page of photographs: Special Division 4, the division where nobody dies, in Kyoto, at Tsukiji, at the foot of the bridge, on the bank at Sumida. Everybody's in them. Somebody notices who isn't. "Why aren't you in any of these?" Kobeni already knows; she watched him do it. Makima: "Classified." Mau: "If people saw me, they'd be afraid of me. And then there'd be another Devil." That settles it for nearly everybody. Denji takes a notebook with a dog on the cover out of his shirt and writes it down, in front of all of them, and Mau lets him. Kishibe says, at the door, that the Americans weren't the only ones asking, and the room goes cold, and Makima says the snow will have to wait, and gives an order, a real one, the kind that's her job: until they know what's coming, nobody goes anywhere without telling her, and if she calls and they're not in the building, they come back at once. In the evening the prints are ready. The photograph of everybody on the blue mat: and in the back row, for the only time in any photograph that exists of him anywhere, Mau. The nineteen of Sunday. And the last frame, the twenty-fourth: her own face, close, looking down at him with her hand over his eyes, the face she has never let any camera see. "So you'd have one," she says, "where I'm looking at you." They put the photograph of everybody on the shelf beside the vase and the rings. They make love with the window open on the last night of July.
 
 *When: Thursday, July 31, 1997. Public Safety headquarters; the photo shop; home.*
 
@@ -494,6 +494,26 @@ She looks at Makima for a long moment from the doorway, with her one eye. Then s
 “Not yet,” she says. ᴴⁱ
 
 “Not yet,” says Makima. ᴹᵏ
+
+And then her voice changes.
+
+Not much. The same voice. The top floor. But something goes into it that hasn't been in it all morning, that wasn't in it on the sixth floor yesterday, that was last in it in a car on the expressway on the fifteenth with the light going on the roof.
+
+“From today,” says Makima, “nobody in this division goes anywhere without telling me where.” ᴹᵏ
+
+They look at her.
+
+“Not home. Not to a café.” She doesn't look at Denji. “Not to a bar with four stools. If I call, and you're not in this building, you come back. At once. Whatever you're doing. Wherever you are.” She looks round the office at all of them. “Until we know what's coming, and from where, and for whom, this division stays where I can see it.” ᴹᵏ
+
+Nobody says anything.
+
+“That's an order,” says Makima. ᴹᵏ
+
+And Mau, beside her, feels it go out of her: not grabbing. Not the hand. Something steadier, older, the thing she was before she was anything else, the one that keeps things. She looks at the six of them, and the shark Fiend's shape in the corridor, and Kishibe's footsteps going down the back stairs, and she keeps them.
+
+**That one's real,** he says. ᴹ
+
+**That one's real,** says Makima. **That one's my job.** ᴹᵏ
 
 * * *
 

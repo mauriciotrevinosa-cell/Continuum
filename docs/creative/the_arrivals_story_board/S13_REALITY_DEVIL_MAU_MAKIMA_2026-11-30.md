@@ -313,6 +313,14 @@ Con Mau y Makima se vive cada día. Algunos capítulos cubren un pedacito de un 
     - Cap. 84, "Hero of Hell": "Cry for help and he will come". Los Devils que piden ayuda terminan despedazados junto con los que los perseguían. Algunos lo odian, otros huyen y otros lo adoran. Y lo que más temen: los Devils que se come desaparecen de la existencia, con todo y su nombre.
     - Caps. 81–83: la forma verdadera sale cuando Denji está quebrado (Power muerta, la puerta que abre, "ya no quiero pensar"). Ya baleada, Makima dice "Save me, Chainsaw Man".
     - Base para la comparación: Mau tiene la sierra negra que borra lo que corta (V89 #9 la siembra; él "sabe exactamente lo que hace"). Que la comparación crezca como rumor entre Devils, sin que nadie la confirme.
+  - **Mau contra Pochita, el entremés (Mauri, 2026-12-02).**
+    - Un Devil chico, aterrado por el rumor del de lentes redondos, pide ayuda: "Cry for help and he will come". Sale Chainsaw Man en su forma verdadera.
+    - Mau tiene que pelear contra él mientras protege a todos. Es un adelanto de lo que viene y le enseña a Pochita, a Denji y a Makima el nivel en el que de verdad juega Mau.
+    - Pochita, que se sentía el rey del Infierno, el temido, ve que por más que intenta no puede hacer nada, y que Mau ni siquiera le pone la mitad de la atención, porque está ocupado en que nadie muera: cero bajas.
+    - Makima está viendo cómo vencen al que idolatra. A ella la prende verlo, sin rodeos; esa noche se nota.
+    - Consecuencia de largo plazo: a Pochita le queda el ego dolido. Los Devils le siguen temiendo, porque todavía puede borrarlos, pero ya no lo consideran el más cabrón. Eso hace que pese más cuando Denji se rebele contra ellos y les arruine la fecha de la boda.
+    - Para el arco final, que se armará con calma: se mantiene la idea de Mauri de que es Makima la que lo derrota, y que decide no quedarse con él. Esta pelea es la semilla y el presagio más fuerte de eso.
+    - Pendiente: cuándo cae. Para que salga Pochita, en el canon hace falta que Denji esté quebrado o fuera de combate. Propuesta de Claude: en pleno arco de Reze, después de los internacionales, con Denji herido o roto cuando el Devil grita.
   - **El viaje sale a la luz (Mauri sí quiere el esquí en agosto, en el hemisferio sur).**
     - Con el arco de Reze ya empezado, Denji apenas la conoció y, después del coraje, medio sigue intentando con Makima, explicándole por qué él es mejor que Mau. También le puede contar a Makima de Reze.
     - Entonces llega Mau con una duda sobre el viaje que tienen planeado. Están Power, Aki, Himeno y Kobeni, y a Mau se le olvida no decirlo en voz alta.

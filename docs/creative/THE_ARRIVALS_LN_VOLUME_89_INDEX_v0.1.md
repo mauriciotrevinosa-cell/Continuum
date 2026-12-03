@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E276; Sunday, March 30 to Tuesday, July 29, 1997 (days 35–156 in Japan), every day covered
-**Chapter files:** 89
+**Coverage:** S13E208–S13E278; Sunday, March 30 to Thursday, July 31, 1997 (days 35–158 in Japan), every day covered
+**Chapter files:** 91
 
 ## Reading order
 
@@ -99,3 +99,5 @@
 | 87 | S13E275 | A Flower in the Rain | `THE_ARRIVALS_S13E275_LN_CHAPTER_02_A_FLOWER_IN_THE_RAIN_v0.1.md` |
 | 88 | S13E275 | Don't Take It Off | `THE_ARRIVALS_S13E275_LN_CHAPTER_03_DONT_TAKE_IT_OFF_v0.1.md` |
 | 89 | S13E276 | Say It Again | `THE_ARRIVALS_S13E276_LN_CHAPTER_01_SAY_IT_AGAIN_v0.1.md` |
+| 90 | S13E277 | This Wasn't Fun | `THE_ARRIVALS_S13E277_LN_CHAPTER_01_THIS_WASNT_FUN_v0.1.md` |
+| 91 | S13E278 | The Only Photograph | `THE_ARRIVALS_S13E278_LN_CHAPTER_01_THE_ONLY_PHOTOGRAPH_v0.1.md` |

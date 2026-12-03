@@ -407,7 +407,7 @@ Through the crowd. In the gold light, with the river beside her and the bridge b
 
 Only tonight they look.
 
-Mau watches them look. He can't help it. He isn't holding anything tonight, not round her; he let it all go when she left the flat, all the lines, every one. So they look. People on the mats. People on the path. A boy with a sparkler. An old man with a fan, who stops fanning. Two girls in matching pink, who turn round to watch her pass, and lean their heads together.
+Mau watches them look. He can't help it. He isn't holding anything round her tonight; he let those lines go when she left the flat, every one. Round himself he holds them still, out of habit, the way you'd keep a hand on a rail. But not round her. So they look. People on the mats. People on the path. A boy with a sparkler. An old man with a fan, who stops fanning. Two girls in matching pink, who turn round to watch her pass, and lean their heads together.
 
 She doesn't notice. Or she notices and lets them.
 

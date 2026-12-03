@@ -45,11 +45,11 @@ At seven she's in the shower and he's in the kitchen, because she called through
 
 * * *
 
-*Ten o'clock. Public Safety headquarters, the tea urn on the third floor.*
+*Ten o'clock. Public Safety headquarters, the tea urn on the first floor.*
 
 He hears it because he hears everything.
 
-He's not trying to. He's at the window of her office two floors up, with a stack of incident reports and his glasses on, and the building comes in the way it always comes in, all of it, every footstep and every drawer and every telephone, and somewhere in all of it, on the third floor, by the tea urn, two clerks from accounts are talking with their heads close together.
+He's not trying to. He's at the window of her office two floors up, with a stack of incident reports and his glasses on, and the building comes in the way it always comes in, all of it, every footstep and every drawer and every telephone, and somewhere in all of it, on the first floor, by the tea urn, two clerks from accounts are talking with their heads close together.
 
 “—on the platform. At Shinjuku. Last week. My cousin's friend works on the Yamanote line, she saw them.” ᶜˡ¹
 

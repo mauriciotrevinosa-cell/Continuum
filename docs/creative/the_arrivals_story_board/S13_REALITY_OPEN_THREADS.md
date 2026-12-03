@@ -20,18 +20,19 @@ Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y 
 7. **Mau está contenido, no nerfeado.** No hay que inventar canon: se coteja en el vault y, si no se puede, se acota.
 8. **Época 1997.** Se usan solo los perros ya nombrados (Tiramisu, "the old dog", el gris); son ocho en total.
 9. **El depto es el canon del cap. 80:** segundo y tercer piso de un edificio viejo de piedra, con paredes de libreros y sin elevador. El tercer piso es el cuarto largo y vacío.
-10. **Mau no ve colores en la Casa, pero en Reality sí.** Solo Mau ve la energía maldita. El link transmite sentimientos y habla deliberada, no pensamientos.
-11. **Calidad antes que velocidad.** Nada de relleno; la historia manda. Las ideas de Mauri se expanden; no son guion.
-12. **Reportes sin spoilers.** EPUB solo cuando Mauri lo pida. El recuadro del final va en español.
+10. **Cuartel general:** la oficina de Makima está en el tercer piso (V88 #50), la tetera y la cantina en el primero, las juntas del Director en el sexto. La escalera de atrás (con el foco fundido) va entre el segundo y el tercero.
+11. **Mau no ve colores en la Casa, pero en Reality sí.** Solo Mau ve la energía maldita. El link transmite sentimientos y habla deliberada, no pensamientos.
+12. **Calidad antes que velocidad.** Nada de relleno; la historia manda. Las ideas de Mauri se expanden; no son guion.
+13. **Reportes sin spoilers.** EPUB solo cuando Mauri lo pida. El recuadro del final va en español.
 
 ## Hilos abiertos
 
 | # | Hilo | Estado | Cierre planeado |
 |---|---|---|---|
-| 1 | El expediente de Kishibe: Mau no existe antes del 24 de feb; sospecha de Mau y Makima | abierto, escalando | Se cruza con los internacionales; confrontación después |
+| 1 | El expediente de Kishibe: Mau no existe antes del 24 de feb; sospecha de Mau y Makima | escalando: el 26 jun sabe del pasaporte y del registro creado el lunes; en un posavasos: "08.06. Tanaka. Who's Mrs." | Se cruza con los internacionales; confrontación después |
 | 2 | El americano pidió el nombre de Mau por la embajada | semilla | Agosto: internacionales |
 | 3 | Rumores en el trabajo (andén de Shinjuku, el "we" de la junta, la libreta del ex compañero de Himeno) | abierto | Sumida, 26 jul |
-| 5 | Himeno los cacha: "yo también quiero uno" / "es mío" / "¿quién dijo que lo quería de él?" | pendiente | semana del 23 al 27 jun |
+| 44 | Viaje a Francia en dragón: Makima en Kamish, Mau en Kaisel, "y echamos carrera"; salen al oscurecer del viernes 27 | decidido el 24 jun | 27–30 jun |
 | 6 | Makima aprende Sky a propósito; luego escoge otra técnica | abierto: el 20 jun casi lo logra en el tercer piso, cuando espera en vez de ordenar | primer éxito a propósito en julio |
 | 7 | El tercer piso: lo platican y luego lo vuelven cuarto de fin de semana | platicado el 20 jun (cama, cobija azul, lámpara baja, tapete; "después del verano") | remodelación después de los internacionales |
 | 8 | El viaje al norte (Matsushima), fin de semana de Marine Day, 19–21 jul: viaje de la división | anunciado el 20 jun en la cantina; posada de 11 cuartos con baño al mar, dos cuartos y usan uno | 19–21 jul |
@@ -41,7 +42,7 @@ Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y 
 | 12 | Arco del chico del Devil (Junpei), desde los dos rastros | pendiente | julio |
 | 13 | Tanabata, 7 jul: los deseos de todos. Cumpleaños de Makima (propuesta Tanabata, Mauri no ha confirmado) | pendiente | 7 jul |
 | 14 | Noche kaiju: Denji en la bahía y Chainsaw Man en las noticias sin Mau (Mau desvía cámaras) | pendiente | julio |
-| 15 | Otras divisiones piden a Mau ("donde estuvo él, cero muertos") | semilla | julio |
+| 15 | Otras divisiones piden a Mau ("donde estuvo él, cero muertos") | primera vez el 25 jun (División 2, Itabashi) | más en julio |
 | 16 | Sumida, 26 jul: foto de la Special Division con la cámara; Denji los ve besarse | pendiente | 26 jul |
 | 17 | El coraje de Denji al día siguiente: "¿desde cuándo?", "primer beso antes de conocerte", pide espacio y patrulla con Beam | pendiente | 27 jul |
 | 18 | A Power le drenan la sangre; Beam como compañero temporal | pendiente | fines de jul |
@@ -65,12 +66,20 @@ Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y 
 | 39 | Aki vio a Himeno llevarse la mano a la nuca cuando Makima se rió a 30 km; le va a preguntar | sembrado el 22 jun | cuando él pregunte (julio o más adelante) |
 | 40 | Makima: "Your girlfriend. Voy a decírselo a alguien que se va a sorprender mucho." (no puede ser Denji antes de Sumida) | sembrado el 21 jun | julio |
 | 41 | El maestro del kissaten ("Both of you"; le metió castella en el bolsillo); regresar algún sábado | sembrado el 21 jun | cuando toque |
-| 42 | Himeno: le pesa lo fácil que fue no decirle nada a Denji; ella sabe de dónde le viene | sembrado el 22 jun | Sumida / el coraje de Denji |
+| 42 | Himeno: le pesa lo fácil que fue no decirle nada a Denji; ella sabe de dónde le viene | sembrado el 22 jun; el 24 jun: "We're going to have to be better at this." / Aki: "Until Denji." | Sumida / el coraje de Denji |
+| 47 | Denji negó el chisme en la cantina: "¿Makima con ese baboso?"; además cree que la chica de Mau es "una que le gustan los coches" | 24 jun | le pega en Sumida (26 jul) |
+| 48 | La libreta del ex compañero de Himeno: "What is he." Los Devils ofrecen contratos a Mau como si fuera uno de ellos, o más grande | 25 jun | sigue; se junta con la comparación con Pochita (#23) |
+| 49 | "And Mrs.—": Makima casi dice el nombre en la cama; los anillos en la repisa | 26 jun | propuesta en 2000 (#28) |
+| 50 | Mau se da cuenta de que está de acuerdo con el razonamiento frío de Makima sobre Denji ("I'd rather he was angry in July") y no le gusta lo fácil que fue | 24 jun | parte de #27 |
 
 ## Cerrados
 
 | # | Hilo | Cerrado en |
 |---|---|---|
+| 5 | Himeno los cacha: "I want one too" / "He's mine" / "Who said I wanted it from him?" | V89 #50 |
+| 43 | El chisme presiona a Kobeni y a Himeno; Aki interrumpe; Denji lo niega; Makima celosa de sí misma | V89 #51 |
+| 45 | Misión con la División 2: los Devils le ofrecen contratos; "I've got a job" | V89 #52 |
+| 46 | El pasaporte lo hace Makima ("people are looking for you") | V89 #53 |
 | 4 | Kobeni los cacha besándose ("November"; la nota "Lock it. —K.") | V89 #46 |
 | 35 | La rota de la escalera en Tama | V89 #48 |
 | 36 | La cena de Himeno en casa de Aki | V89 #49 |

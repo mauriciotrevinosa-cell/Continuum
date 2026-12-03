@@ -423,7 +423,7 @@ Denji sits back in his chair with the look of a man who has just been told that 
 
 Across the canteen, Kobeni has put her face in her hands.
 
-**What's going on,** says Makima, from four floors up, who can feel Mau trying very hard not to laugh. ᴹᵏ
+**What's going on,** says Makima, from two floors up, who can feel Mau trying very hard not to laugh. ᴹᵏ
 
 **Denji feels sorry for me,** says Mau. **Because my girlfriend likes Formula One.** ᴹ
 

@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E246; Sunday, March 30 to Sunday, June 22, 1997 (days 35–119 in Japan), every day covered
-**Chapter files:** 49
+**Coverage:** S13E208–S13E250; Sunday, March 30 to Thursday, June 26, 1997 (days 35–123 in Japan), every day covered
+**Chapter files:** 53
 
 ## Reading order
 
@@ -59,3 +59,7 @@
 | 47 | S13E245 | Under the Tracks | `THE_ARRIVALS_S13E245_LN_CHAPTER_01_UNDER_THE_TRACKS_v0.1.md` |
 | 48 | S13E246 | The Sweeping Rota | `THE_ARRIVALS_S13E246_LN_CHAPTER_01_THE_SWEEPING_ROTA_v0.1.md` |
 | 49 | S13E246 | The Children | `THE_ARRIVALS_S13E246_LN_CHAPTER_02_THE_CHILDREN_v0.1.md` |
+| 50 | S13E247 | Who Said I Wanted Him | `THE_ARRIVALS_S13E247_LN_CHAPTER_01_WHO_SAID_I_WANTED_HIM_v0.1.md` |
+| 51 | S13E248 | That Drooling Idiot | `THE_ARRIVALS_S13E248_LN_CHAPTER_01_THAT_DROOLING_IDIOT_v0.1.md` |
+| 52 | S13E249 | Something to Offer | `THE_ARRIVALS_S13E249_LN_CHAPTER_01_SOMETHING_TO_OFFER_v0.1.md` |
+| 53 | S13E250 | A Person on Paper | `THE_ARRIVALS_S13E250_LN_CHAPTER_01_A_PERSON_ON_PAPER_v0.1.md` |

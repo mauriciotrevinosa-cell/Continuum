@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 45
 **Source episode:** S13E243
-**Continuity state:** Thursday 19 June, day one hundred and sixteen. Still raining. Morning: there is a pair of tiny knitted baby socks on Kobeni's desk with a card that says *November*. Nobody owns up. Arai, asked about it, says gravely that it is a private family matter, and by lunch the whole floor is saying it. Makima, in the Director's meeting at eleven, has a paperclip under her hand on the table and is trying to make it stand on nothing; it doesn't, and Mau, two floors down, feels her try nine times and has to leave the room. Afternoon, the fire escape: Himeno is smoking under the overhang. "How's it going with the redhead?" Mau laughs: "I hope well." He asks about Aki. Aki has asked her to dinner on Sunday at his flat, with Denji and Power, which is the least romantic thing any man has ever done, and she said yes before he'd finished. Then, talking about Aki's years, Himeno says something calm and reasonable that sounds, for a moment, exactly like Makima — and puts her hand to the back of her neck, and laughs, and says "God. Listen to me." Mau doesn't say anything. Evening, Aki's flat, Denji: he has decided to learn Formula One, in case. Aki tells him the next race is in France on the twenty-ninth. Denji falls asleep on the floor with a car magazine on his face. When he wakes up there's a pudding cup on the table beside him with *DENJI* written on the lid in Power's handwriting, which is the worst handwriting in Tokyo. Power has been eating everybody's pudding for three months. "It's poisoned," she says, from the sofa, not looking at him. "Eat it."
+**Continuity state:** Thursday 19 June, day one hundred and sixteen. Still raining. Morning: there is a pair of tiny knitted baby socks on Kobeni's desk with a card that says *November*. Nobody owns up. Arai, asked about it, says gravely that it is a private family matter, and by lunch the whole floor is saying it. Makima, in the Director's meeting at eleven, has a paperclip under her hand on the table and is trying to make it stand on nothing; it doesn't, and Mau, three floors down, feels her try nine times and has to leave the room. Afternoon, the fire escape: Himeno is smoking under the overhang. "How's it going with the redhead?" Mau laughs: "I hope well." He asks about Aki. Aki has asked her to dinner on Sunday at his flat, with Denji and Power, which is the least romantic thing any man has ever done, and she said yes before he'd finished. Then, talking about Aki's years, Himeno says something calm and reasonable that sounds, for a moment, exactly like Makima — and puts her hand to the back of her neck, and laughs, and says "God. Listen to me." Mau doesn't say anything. Evening, Aki's flat, Denji: he has decided to learn Formula One, in case. Aki tells him the next race is in France on the twenty-ninth. Denji falls asleep on the floor with a car magazine on his face. When he wakes up there's a pudding cup on the table beside him with *DENJI* written on the lid in Power's handwriting, which is the worst handwriting in Tokyo. Power has been eating everybody's pudding for three months. "It's poisoned," she says, from the sofa, not looking at him. "Eat it."
 
 *When: Thursday, June 19, 1997. Public Safety headquarters, Tokyo. Rain.*
 
@@ -55,7 +55,7 @@ Makima is in the Director's meeting.
 
 It's the monthly one. The heads of division, round the long table, with the Director at the end, going through figures. Devil incidents by ward. Civilian casualties by ward. Contracts renewed, contracts lapsed. Budget. Somebody from the Ministry, who doesn't know anything about Devils and has a great deal to say about budget.
 
-Mau isn't there. Mau is two floors down, at the window in her office, with the cloth folded in his pocket and his glasses on, watching the rain on the rooftops, when he feels her start.
+Mau isn't there. Mau is three floors down, at the window in her office, with the cloth folded in his pocket and his glasses on, watching the rain on the rooftops, when he feels her start.
 
 He knows what it is at once.
 
@@ -95,7 +95,7 @@ For about four seconds.
 
 Nine.
 
-He has to leave the room. He goes out of her office and down the corridor and into the stairwell, and stands there on the landing between the fourth and fifth floors with his hand over his mouth and his shoulders shaking, because the whole of it is coming down the link at him at once: the budget, and the man from the Ministry, and the Director at the end of the table, and the most powerful woman in the building sitting there in a meeting about ward figures, absolutely furious with a paperclip.
+He has to leave the room. He goes out of her office and down the corridor and into the stairwell, and stands there on the landing between the third and fourth floors with his hand over his mouth and his shoulders shaking, because the whole of it is coming down the link at him at once: the budget, and the man from the Ministry, and the Director at the end of the table, and the most powerful woman in the building sitting there in a meeting about ward figures, absolutely furious with a paperclip.
 
 **It's not funny,** says Makima. ᴹᵏ
 

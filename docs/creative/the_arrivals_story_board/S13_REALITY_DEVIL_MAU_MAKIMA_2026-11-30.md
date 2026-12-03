@@ -459,6 +459,25 @@ Mauri: esto cubre casi todo el resto del tramo de la mitad y un poco del final, 
 - **Nota de Claude.** La "otra división" es el ciclo sin muertes en chiquito: nadie se muere y nadie es libre del todo. Que Kobeni sea la que dice "estuvo mal" le da al lector una voz dentro del secreto, y que acepte igual dice mucho de ella.
 
 
+## Sumida, 26 de julio: secuencia propuesta (Claude, 2026-12-03; por confirmar con Mauri)
+
+Base: hilos #63–#68 y lo sembrado del 6 al 25 de julio (#29, #81, #87, #90–#93).
+
+1. **Mañana, en casa.** Mau le amarra el obi de verdad ("Saturday's the first time"), despacio, sin dejar que lo apure. Ciel y Noise despiertan en los muñequitos del alféizar.
+2. **Mediodía.** Kobeni y Arai apartan el tapete bajo el puente Kototoi: es su propia cita sin decirlo.
+3. **Tarde.** Llegan todos en yukata. Himeno ve a Makima de hortensias y se queda callada por primera vez. Denji no puede hablar. Mau y Makima llegan "separados", cuatro minutos, por última vez. Los muñequitos: "premios de un puesto"; Power quiere uno; Kobeni se los queda viendo.
+4. **Reze.** Denji va a los puestos por comida y ahí está ella ("next time"). Su plan A era pegar con los fuegos de cubierta; con Makima y el peso que no ubica, no puede. Denji la invita a la foto.
+5. **La foto.** La toma un extraño del tapete de al lado, como quería Makima, con la cámara del cumple. Toda la división y Reze junto a Denji. Mau sale con la presencia medio escondida.
+6. **Los fuegos.** Ciel en el hombro de Mau y Noise en la mano de Makima, viéndolos con sus propios ojos. Kobeni nota que las sombras se mueven (la legión cubriendo la ciudad).
+7. **Reze se va.** Denji la ve irse.
+8. **El beso (#65).** Al levantar el tapete, Denji ve que Mau se empieza a ir con Makima. Mau: ya no quiere esconderlo ("it's for somebody"), y la besa ahí, frente a todos. Himeno: "FINALLY". Power: "I KNEW IT" (desde "with some people" en junio). Denji, normal: "¿Cuánto llevan?" Makima: "De novios, siete semanas."
+9. **La noche de preguntas.** Cancelan sus planes y se quedan en el tapete. Cómo se conocieron: la casa que nadie ubica; "¿quién fue al cuarto de quién?"; Mau despertó en medio de la nada; Makima recuerda el coche. Denji no dice nada y ata cabos.
+10. **Las sombras (#66).** Kobeni pregunta. Mau: "So we'd have the day off, they've been covering everything." Makima: el clearance. "¿Un ejército?" "No, son los contratos." Denji: "Your contracts don't have drawbacks."
+11. **El Unlimited Void (#66).** Propuesta: esa misma noche, cuando el bando ya se vació. Ciel deja un momento su muñequito y entra a calibrar ("la cita se pausa"). Venda para Himeno y lentes para Kobeni.
+12. **Denji.** Camina a casa con Power sin decir nada y se queda viendo el techo. Al día siguiente: drenaje de Power, Beam, el coraje, la donación, la flor y la cabina (#17–#19).
+
+**Por confirmar con Mauri:** (a) ¿Reze le dice su nombre en Sumida (prometió "next time") o lo guarda para la cabina? (b) El 27 es domingo: ¿el coraje en domingo de guardia o el lunes 28? (c) ¿El Void esa noche o al día siguiente? (d) ¿Quién más reacciona en voz alta al beso?
+
 ## Decisiones que siguen abiertas
 
 - El contrato de Makima con el primer ministro y cómo se relaciona con la reconstrucción de Noise tras el tren.

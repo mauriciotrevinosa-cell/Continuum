@@ -45,6 +45,16 @@ Mau keeps walking. He's smiling.
 
 She doesn't laugh. But he can feel her not laughing, all the way down.
 
+**And you,** he says, **were very generous with prizes last night.** ᴹ
+
+She's on the phone. She doesn't miss a word of what she's saying into it. But her pen stops on the page, and he feels it go through her, a flash, warm, his own face from last night on the sofa the way she saw it, and then her pen starts again.
+
+**Villeneuve has to win a lot of races,** says Makima, **before you get another one like that.** ᴹᵏ
+
+**He's very good.** ᴹ
+
+**Then you'd better hope so,** she says, and hangs up on Kyoto.
+
 * * *
 
 Denji comes up at eleven, with both arms broken.

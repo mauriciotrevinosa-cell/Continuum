@@ -37,6 +37,18 @@ He puts the cigarette back in his mouth and goes on down the stairs.
 
 **Kishibe worries enough for everybody,** says Makima. **Come upstairs. I've got a form for you.** ᴹᵏ
 
+He goes up the last flight. Halfway, she adds, in exactly the same tone:
+
+**He's right, though. You are getting comfortable. You were very comfortable at six o'clock this morning.** ᴹᵏ
+
+Mau misses a step.
+
+The clerk coming down past him with a box of files looks at the man in round glasses who has just, for no reason anybody can see, caught himself on the banister.
+
+**You're going to get me killed on these stairs,** says Mau. ᴹ
+
+**Then don't be comfortable on the stairs,** says Makima. **Be comfortable at home. I've told you before.** ᴹᵏ
+
 * * *
 
 *Tuesday, April 15. The canteen.*

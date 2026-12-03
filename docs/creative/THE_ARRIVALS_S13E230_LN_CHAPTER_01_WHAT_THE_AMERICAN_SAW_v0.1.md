@@ -97,6 +97,24 @@ He drives fast. She has his tie off before they're out of the car park, and his 
 
 * * *
 
+*Wednesday, May 21. Home, early.*
+
+He makes breakfast while she's in the shower. He finds her coat in the hall where she dropped it last night, inside out, and her shoes in two different places, and his tie on the hall table on top of the dish for the keys.
+
+She comes out at half past seven, dressed, hair up, collar buttoned to the top over the chain, and looks at her coat on its hook, which he's turned the right way out and hung up.
+
+“My buttons,” she says. ᴹᵏ
+
+“You did them up wrong. In the office. All the way home.” ᴹ
+
+She looks at him over the coffee. Down the link there's a flash, the lift, the hall, the inside of the front door, and a little warm pleased thing under it.
+
+“Drive fast,” she says, deadpan, picking up her bag. ᴹᵏ
+
+He walks into the door frame.
+
+* * *
+
 *Wednesday, May 21. The lot by the river.*
 
 Kishibe declares them trained enough on Wednesday morning.

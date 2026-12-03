@@ -7,7 +7,15 @@
 **Source episode:** S13E199
 **Continuity state:** Sunday, March 16, day twenty-one. Himeno's funeral in Public Safety's small hall, with her body present. Aki, Denji, Power, Kobeni, Arai and the Division come. Denji confronts Mau in the corridor: he said nobody dies, he came up out of the floor, he cut Denji's arm off on Thursday "for nothing," and he couldn't save her. The arm is news to the others. Mau answers that they were hit on the train too and he was late. Aki stops it: "He brought her back." Denji: "He brought back a body." Afterwards, in twos and threes, the Division puts together what each of them has seen of the attaché. Kobeni says nothing. Makima watches Mau blame himself and looks at Himeno's face for a long time.
 
-*When: Sunday morning, March 16, 1997. Public Safety's small hall.*
+*When: Sunday morning, March 16, 1997. Home, then Public Safety's small hall.*
+
+They wake late, tangled, with the blanket over their heads still from last night and the dogs breathing at the door. Neither of them says anything about what day it is. She gets up first and goes to the shower, and calls from it, over the water, for him to make toast, and he makes toast, and burns one piece, and eats that one himself so she won't see.
+
+She ties his tie for him in the hall. Black. She does it slowly, the way she undid his buttons on Friday night, and when it's done she leaves her hands flat on his chest for a moment, over his heart, and then lets go.
+
+* * *
+
+*Public Safety's small hall.*
 
 The hall is small because Public Safety buries a lot of its own, and somebody decided long ago that a big hall would only make the empty seats more obvious.
 

@@ -7,7 +7,33 @@
 **Source episode:** S13E205
 **Continuity state:** Monday, March 24, day twenty-nine. Denji comes up to Makima's office straight from Kishibe's lot, bruised, and gives her an ultimatum: a real date with him, or he quits. Mau is at the window. Makima tells Denji plainly what quitting would mean for a boy with that heart. Denji turns on Mau instead: "You're just jealous. You jealous piece of shit." The air in the room goes heavy; the window cracks. Makima puts her hand on Mau's arm and it stops. Denji goes, frightened and more furious than before. Makima, after, enjoys Mau's jealousy and tells him so; he doesn't find it funny for at least ten minutes. A man from facilities comes to measure the glass; Makima tells him to leave it. By evening the building has the story: the chief's window cracked from the inside, with the Chainsaw boy in the room and the attaché sitting down. At the lot, Denji's hands won't stop shaking. At home she makes him say it out loud, that he was jealous, and he picks her up.
 
-*When: Monday afternoon, March 24, 1997. Makima's office.*
+*When: Monday, March 24, 1997. Home, then Makima's office.*
+
+She's in the shower when he wakes. She calls through the door for him to make breakfast, and then, as he's going, for the grey towel, not the blue one, and then, as he's coming back with the grey one, that she's changed her mind and wants him in here instead, and the breakfast can wait.
+
+The breakfast waits.
+
+At the office, in the morning, she sits at her desk with her hair still very slightly damp at the nape under her collar, and every time he looks at it he can feel her know he's looking.
+
+**Stop it,** she says, around eleven, without looking up. ᴹᵏ
+
+**I'm not doing anything.** ᴹ
+
+**You're thinking about the bath.** ᴹᵏ
+
+**You started it.** ᴹ
+
+**I asked for a towel.** ᴹᵏ
+
+**You asked for the grey one.** ᴹ
+
+She signs a form. Her ears have gone faintly pink. Nobody else in the building would see it. **I'm working,** she says. **You're working. Go and file something.** ᴹᵏ
+
+He goes and files something. He can feel her smiling at the form for ten minutes after.
+
+* * *
+
+*Afternoon.*
 
 Denji comes in without knocking, the way he's been practising, and stands in front of her desk with his hands in fists.
 

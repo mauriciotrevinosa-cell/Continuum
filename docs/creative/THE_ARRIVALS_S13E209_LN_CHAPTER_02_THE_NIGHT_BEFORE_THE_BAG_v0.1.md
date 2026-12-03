@@ -9,6 +9,22 @@
 
 *When: Thursday, April 3, 1997. Public Safety headquarters, then home.*
 
+At half past ten, in a meeting on the fifth floor, she finds a cherry petal inside her collar.
+
+She feels it against the back of her neck when she turns her head. She reaches up without thinking and takes it out, and looks at it on her fingertip: white, a little crushed, from a tree in Ueno, from her hair, from the bedroom floor at one o'clock this morning where he took them out of her hair one at a time and then took off everything else.
+
+She sends it to him. Not the petal. The moment.
+
+Two floors down, at the window, Mau puts his hand flat on the glass.
+
+**There was one left,** she says. ᴹᵏ
+
+**I thought I'd got them all.** ᴹ
+
+**You were busy.** She puts the petal in her notebook, between two pages, and closes it, and looks back at the man from the Ministry with her pleasant face on. **You were very busy.** ᴹᵏ
+
+* * *
+
 She goes down to the cold store at two in the afternoon and doesn't come back up until five.
 
 Mau feels her go. He feels her go down past the cells, past the Future Devil, down to the floor where they keep the things that have been taken off people and need to stay cold. He feels her stand there a long time. He feels her pick something up.

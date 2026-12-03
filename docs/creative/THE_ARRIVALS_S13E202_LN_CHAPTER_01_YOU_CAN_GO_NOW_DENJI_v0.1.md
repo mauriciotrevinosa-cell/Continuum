@@ -9,6 +9,20 @@
 
 *When: Wednesday morning, March 19, 1997. Makima's office.*
 
+At nine, in the middle of a meeting about rosters, with three section chiefs at her desk and her pleasant face on, she sends him last night.
+
+Not words. The thing itself, down the link, all at once: the sofa, her knees either side of him, the moment she lifted her arms for the shirt and the look on his face when she did. He's at the window with a report. The report goes on the floor.
+
+The three section chiefs look round.
+
+“Sorry,” says Mau, and picks it up. ᴹ
+
+**That's cheating,** he says. ᴹ
+
+**You stood still for a knife,** says Makima, and goes on discussing rosters without a flicker. **This is what happens.** ᴹᵏ
+
+* * *
+
 By ten o'clock Mau has read the same paragraph four times.
 
 It's a report on a Devil sighting in Setagaya that turned out to be a raccoon dog. Somebody has written three pages about it. Mau has to sign the bottom to say he's read it. He has read it. He's read it four times. Every time he gets to the end he finds he's forgotten the beginning, because the beginning is about a raccoon dog.
@@ -271,7 +285,29 @@ When he wakes up the light has gone gold and she's still there, heavy and warm a
 
 * * *
 
-*Friday, March 21. The lot by the river.*
+*Friday, March 21. Home, early.*
+
+She gets to the shower first and uses all the hot water.
+
+He finds this out at a quarter to seven, standing under a stream that goes from warm to cold in the time it takes him to reach for the soap. He doesn't need hot water. Infinity would keep the cold off him if he let it. That isn't the point.
+
+“You used all of it,” he says, at the kitchen door, with a towel round his waist. ᴹ
+
+She's at the table in his shirt with her hair in a towel and a cup of coffee, the picture of innocence. “Make breakfast,” she says. ᴹᵏ
+
+“You used *all* of it.” ᴹ
+
+“You took eleven minutes yesterday. I counted.” ᴹᵏ
+
+“That was yesterday.” ᴹ
+
+“And I was cold for all of them,” says Makima, and drinks her coffee, and looks at him over the cup, at the towel and the rest of him, with an expression that makes it very clear she isn't thinking about hot water at all. “Make breakfast. Or come here. One or the other. We've got twenty minutes.” ᴹᵏ
+
+He makes breakfast. She sulks about it, magnificently, all through the eggs, and tells him at the door that he made the wrong choice, and kisses him to prove it.
+
+* * *
+
+*The lot by the river.*
 
 He drives Denji and Power to the lot again in the morning. Denji doesn't speak to him the whole way. Power talks enough for both of them.
 

@@ -442,7 +442,17 @@ Mauri: esto cubre casi todo el resto del tramo de la mitad y un poco del final, 
 - **Himeno, Aki y Reze.** Tal vez Himeno decidió ayudar a cambio de poder estar siempre con Aki. Queda retorcido: Makima controla a Aki y a Himeno y los deja ser libres. Esconden que Aki sigue vivo, y luego lo mismo con Reze. Las muertes sí suceden; lo que cambia es que Makima va juntando las piezas que quiere, porque sigue intentando conseguir a Pochita.
 - **Notas de Claude.**
   - Cuadra con la tesis del control: quedarse con la gente en vez de tirarla sigue siendo poseerla. El ciclo sin muertes es más tierno y también más Makima.
-  - **Pregunta abierta: ¿Mau sabe que Aki (y luego Reze) siguen vivos?** Por el vínculo, Makima puede guardarse un plan pero no la sensación de estar escondiendo algo. Opción A: Mau lo sabe y es su "otra opción" hecha realidad; el coraje de Denji queda justificado y Mau no le esconde nada a Makima. Opción B: Makima se lo esconde, Mau siente que hay algo y es la primera grieta entre ellos. Lo decide Mauri.
+  - **Decidido (Mauri): Mau lo sabe.** Lleva tiempo viendo las consecuencias de no intervenir: el Gun Devil se les fue de las manos. Sacrificar a Aki junto con Makima es horrible, y él lo ve como un mal necesario. Es la cima de su endurecimiento (#50, la tesis del control). Mau sigue sin esconderle nada a Makima.
+
+### Aki, Himeno, Kobeni y la segunda mitad de la Parte 1 (Mauri, 2026-12-03)
+
+- **Aki vuelve.** Makima lo trae de vuelta por el contrato que hizo con Himeno. Aki queda como Fiend o híbrido bajo el control de Makima, pero con Himeno.
+- **La versión oficial.** A Denji y a los demás les venden que Himeno renunció después de lo de Aki y se fue a vivir con su familia.
+- **La división se rompe.** Mau anda cuidando a los que supuestamente están muertos y Denji lo resiente todavía más. En verdad los demás están en otro lado.
+- **Kobeni.** Como ya le cae bien a Makima, Makima le ofrece "la otra división" sin poder explicársela; en papel estaría muerta. Kobeni oye que su familia ya no va a saber nada de ella, y aun así acepta. Ahí le explican todo. Ella puede decirles que estuvo mal. Le explican que vender que Chainsaw Man derrotó al Gun Devil le dio esperanza a la humanidad: alguien destruyó a lo que tanto daño hizo. (Cotejar en el vault qué dice el canon de Kobeni y su familia antes de escribirlo.)
+- **De ahí pasamos a la segunda mitad de la Parte 1**, con esos cambios: una división oficial rota y otra escondida, hecha de gente que en papel está muerta.
+- **Nota de Claude.** La "otra división" es el ciclo sin muertes en chiquito: nadie se muere y nadie es libre del todo. Que Kobeni sea la que dice "estuvo mal" le da al lector una voz dentro del secreto, y que acepte igual dice mucho de ella.
+
 
 ## Decisiones que siguen abiertas
 

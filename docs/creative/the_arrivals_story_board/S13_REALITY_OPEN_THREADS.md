@@ -26,17 +26,21 @@ Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y 
 12. **Calidad antes que velocidad.** Nada de relleno; la historia manda. Las ideas de Mauri se expanden; no son guion.
 13. **Reportes sin spoilers.** EPUB solo cuando Mauri lo pida. El recuadro del final va en español.
 
+## Alto antes de Sumida (Mauri, 2026-12-03)
+
+Mauri quiere armar juntos el coraje de Denji y su conexión con Reze. Hay que escribir julio hasta la víspera de Sumida (25 jul) y ahí parar y avisarle antes de escribir el 26 en adelante.
+
 ## Hilos abiertos
 
 | # | Hilo | Estado | Cierre planeado |
 |---|---|---|---|
+| 55 | Mau combina Sky y Limitless para que nadie lo vea (dobla las líneas de vista de ojos y cámaras). Lo sigue puliendo; cada vez le cuesta menos (marzo sobre la bahía → junio en Tama → Francia, todo el fin de semana) (Mauri, 2026-12-03) | en práctica | en los internacionales se define bien cómo lo hace |
 | 1 | El expediente de Kishibe: Mau no existe antes del 24 de feb; sospecha de Mau y Makima | escalando: el 26 jun sabe del pasaporte y del registro creado el lunes; en un posavasos: "08.06. Tanaka. Who's Mrs." | Se cruza con los internacionales; confrontación después |
 | 2 | El americano pidió el nombre de Mau por la embajada | semilla | Agosto: internacionales |
 | 3 | Rumores en el trabajo (andén de Shinjuku, el "we" de la junta, la libreta del ex compañero de Himeno) | abierto | Sumida, 26 jul |
-| 6 | Makima aprende Sky a propósito; luego escoge otra técnica | abierto: el 20 jun casi lo logra en el tercer piso, cuando espera en vez de ordenar | primer éxito a propósito en julio |
+| 6 | Makima y Sky: ya funciona a propósito "for somebody" (cuando sostiene algo por alguien más; 4–5 jul). Falta: que escoja otra técnica en sus propios términos; que lo use oculto en público | avanzado | otra técnica: después del verano |
 | 7 | El tercer piso: lo platican y luego lo vuelven cuarto de fin de semana | platicado el 20 jun (cama, cobija azul, lámpara baja, tapete; "después del verano") | remodelación después de los internacionales |
 | 8 | El viaje al norte (Matsushima), fin de semana de Marine Day, 19–21 jul: viaje de la división | anunciado el 20 jun en la cantina; posada de 11 cuartos con baño al mar, dos cuartos y usan uno | 19–21 jul |
-| 11 | Ejercicio Tokio–Kioto (Mau vetado; capítulos en paralelo) | pendiente | finales de junio o principios de julio |
 | 12 | Arco del chico del Devil (Junpei), desde los dos rastros | pendiente | julio |
 | 13 | Tanabata, 7 jul: los deseos de todos. Cumpleaños de Makima (propuesta Tanabata, Mauri no ha confirmado) | pendiente | 7 jul |
 | 14 | Noche kaiju: Denji en la bahía y Chainsaw Man en las noticias sin Mau (Mau desvía cámaras) | pendiente | julio |
@@ -68,15 +72,21 @@ Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y 
 | 48 | La libreta del ex compañero de Himeno: "What is he." Los Devils ofrecen contratos a Mau como si fuera uno de ellos, o más grande | 25 jun | sigue; se junta con la comparación con Pochita (#23) |
 | 49 | "And Mrs.—" (26 jun); "pour votre mari" en la panadería (30 jun) y ella no la corrige; la botella de Volnay "for when it isn't for the cover", en la repisa junto a los anillos; una caja del 97 llega a Tokio en 1999 a nombre de Tanaka | sembrado | propuesta en 2000 (#28) |
 | 51 | La postal de la torre a Kobeni: ocho perros, unos lentes redondos y una gorra roja, sin firma. Le llega el lunes 7 jul | sembrado el 30 jun | 7 jul |
-| 52 | Kishibe al volver: "How was the weather?" (sabe del pasaporte) | pendiente | 1 jul |
 | 53 | Mau dejó que el polvo de Borgoña lo tocara, por ella; la primera vez en este mundo | 30 jun | momento cerrado; se puede recordar |
 | 54 | Denji y Mau gritaron lo mismo a la misma hora ("He didn't let him through"); Himeno lo notó | 29 jun | le pega en Sumida |
+| 56 | Kishibe vio la mano en el barranco y dijo "Tell him thanks" (primera vez que agradece algo); su investigación cambia de tono | 5 jul | sigue con #1 |
+| 57 | Kioto sabe: el de lentes, "He wasn't here" / Kishibe: "No. He wasn't." Número nueve, "see report" | 5 jul | se cruza con los internacionales (#21) |
+| 58 | La cena de la división porque Tokio ganó: Denji cree que es una cita con Makima ("Dinner") | prometida el 2 jul, ganada el 5 jul | mediados de julio, antes de Sumida |
+| 59 | Kobeni no gritó aunque lo sabía; le da las gracias a su sombra | 4–5 jul | sigue |
+| 60 | Himeno: "You two are going to break each other's hearts" (Mau y Denji, el mismo piloto, el mismo grito) | 1 jul | Sumida |
 | 50 | Mau se da cuenta de que está de acuerdo con el razonamiento frío de Makima sobre Denji ("I'd rather he was angry in July") y no le gusta lo fácil que fue | 24 jun | parte de #27 |
 
 ## Cerrados
 
 | # | Hilo | Cerrado en |
 |---|---|---|
+| 11 | El ejercicio Tokio–Kioto (Mau vetado; la mano en el barranco; Tokio 11, Kioto 9) | V89 #60–#62 |
+| 52 | Kishibe al volver: "How was the weather?" / "It rained at the end." | V89 #59 |
 | 9 | El viaje a Francia: el cuarto con la torre (reservado en abril), La Rochelle, Magny-Cours, Volnay | V89 #54–#58 |
 | 10 | Denji y la F1: escoge a Villeneuve "porque su papá murió" | V89 #57 |
 | 38 | Aki y Himeno ven Francia juntos | V89 #57 |

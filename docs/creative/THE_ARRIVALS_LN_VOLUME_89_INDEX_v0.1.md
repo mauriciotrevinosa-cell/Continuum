@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E253; Sunday, March 30 to the morning of Tuesday, July 1, 1997 (days 35–128 in Japan), every day covered
-**Chapter files:** 58
+**Coverage:** S13E208–S13E256; Sunday, March 30 to Saturday, July 5, 1997 (days 35–132 in Japan), every day covered
+**Chapter files:** 62
 
 ## Reading order
 
@@ -68,3 +68,7 @@
 | 56 | S13E252 | Magny-Cours | `THE_ARRIVALS_S13E252_LN_CHAPTER_01_MAGNY_COURS_v0.1.md` |
 | 57 | S13E252 | If You're Awake | `THE_ARRIVALS_S13E252_LN_CHAPTER_02_IF_YOURE_AWAKE_v0.1.md` |
 | 58 | S13E253 | A Bottle for Later | `THE_ARRIVALS_S13E253_LN_CHAPTER_01_A_BOTTLE_FOR_LATER_v0.1.md` |
+| 59 | S13E254 | Get Your Own Driver | `THE_ARRIVALS_S13E254_LN_CHAPTER_01_GET_YOUR_OWN_DRIVER_v0.1.md` |
+| 60 | S13E255 | The Attaché Stays in Tokyo | `THE_ARRIVALS_S13E255_LN_CHAPTER_01_THE_ATTACHE_STAYS_IN_TOKYO_v0.1.md` |
+| 61 | S13E256 | A Hand in the Dark | `THE_ARRIVALS_S13E256_LN_CHAPTER_01_A_HAND_IN_THE_DARK_v0.1.md` |
+| 62 | S13E256 | Somewhere to Come Back To | `THE_ARRIVALS_S13E256_LN_CHAPTER_02_SOMEWHERE_TO_COME_BACK_TO_v0.1.md` |

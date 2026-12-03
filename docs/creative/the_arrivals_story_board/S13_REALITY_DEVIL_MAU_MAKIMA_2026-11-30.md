@@ -431,6 +431,19 @@ Estas son escenas de ejemplo. La convivencia puede crecer con más días, activi
 - En una pelea posterior, Mau usa World Cutting Slash por primera vez en ese mundo y corta por accidente el tejido que mantiene ese mundo. Los dos salen y recuperan de golpe la Casa, a Yuka, sus promesas y la vida que vivieron juntos. Reservar una escena de verdad para que ambos tengan las dos vidas a la vez. Makima puede hablarle y ayudarlo a respirar con la mano en las costillas, igual que en el tren. El eco del cuarto se invierte si ahora ella le pide un minuto más a Mau. Se quedan el minuto entero.
 - Mau se come al Reality Devil y lo borra con la construcción de borrado que mostró como motosierra negra en el lago. Después **solo Mau conserva los recuerdos de la otra vida**. Ni Makima, ni Noise ni Ciel pueden devolvérselos o corroborarlos aunque hayan estado con él. El motivo exacto de que Mau conserve esa memoria y el resto la pierda se trabaja junto con la regla del borrado. Mau recuerda el amor de Makima, sus propias decisiones, las pérdidas, la gente a la que pudieron devolverle una elección y los días en que solo vieron una película o sacaron a los perros. Makima de la Casa sigue siendo su amiga y Yuka su esposa. Haber vivido esos años no le quita a Yuka su voz en cómo reciben lo que Mau recuerde y decida contar.
 
+## La mitad y el final de la Parte 1 (Mauri, 2026-12-03)
+
+Mauri: esto cubre casi todo el resto del tramo de la mitad y un poco del final, antes de que ganen la Parte 1. Sumida, Reze y la noche del beso están en S13_REALITY_OPEN_THREADS.md (#63–#67).
+
+- **La meta de Makima cambia.** En Chainsaw Man, técnicamente el final es un empate: o se arruina el mundo borrando todo, o no. Aquí la idea de Makima de borrar lo malo empieza a volverse otra: mantener el mundo en un ciclo donde nadie muera, porque Mau le da otra opción (donde está Mau, la cuenta de muertos es cero). Semilla a futuro: que Mau traiga de regreso un miedo (un Devil borrado), prueba de que borrar no es definitivo.
+- **De aquí a Aki, todo gira en cómo detener a Mau.** Mau es el centro de atención. Nadie sabe todavía que Makima es el Control Devil (solo Mau, y lo que ya saben los cercanos). Denji le pasa a Kishibe lo que vio en Sumida (#67).
+- **Cuando se enteran de lo que es Makima, cambia el enfoque.** Creen que Makima lo controla. Si matan a Makima, Mau queda libre, o muere. La teoría nace cuando alguien descubre lo de Himeno (que vive atada al Control de Makima). Eso da paso a la recta del último tramo.
+- **Denji siempre ha estado en contra de Mau.** Por su lado cumple lo de Pochita: se besa con Power, ama a Makima, anda con Reze. Luego se entera de que Mau y Makima son los responsables de lo de Aki y de que se lo mandaron a él.
+- **Himeno, Aki y Reze.** Tal vez Himeno decidió ayudar a cambio de poder estar siempre con Aki. Queda retorcido: Makima controla a Aki y a Himeno y los deja ser libres. Esconden que Aki sigue vivo, y luego lo mismo con Reze. Las muertes sí suceden; lo que cambia es que Makima va juntando las piezas que quiere, porque sigue intentando conseguir a Pochita.
+- **Notas de Claude.**
+  - Cuadra con la tesis del control: quedarse con la gente en vez de tirarla sigue siendo poseerla. El ciclo sin muertes es más tierno y también más Makima.
+  - **Pregunta abierta: ¿Mau sabe que Aki (y luego Reze) siguen vivos?** Por el vínculo, Makima puede guardarse un plan pero no la sensación de estar escondiendo algo. Opción A: Mau lo sabe y es su "otra opción" hecha realidad; el coraje de Denji queda justificado y Mau no le esconde nada a Makima. Opción B: Makima se lo esconde, Mau siente que hay algo y es la primera grieta entre ellos. Lo decide Mauri.
+
 ## Decisiones que siguen abiertas
 
 - El contrato de Makima con el primer ministro y cómo se relaciona con la reconstrucción de Noise tras el tren.

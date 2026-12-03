@@ -17,6 +17,8 @@ He doesn't move. He lies there and listens to the sea and to her, and for a long
 
 When she wakes she doesn't say anything. She lifts her head and looks at him, at his eyes with no glasses in front of them, and smiles, the smile that nobody at Public Safety has ever seen, and kisses him, slowly, the way you'd kiss somebody when you've got nowhere to be for five days.
 
+He kisses her back. She comes up onto her elbows over him on the futon, with the quilt sliding down her back and the sea-light moving on her shoulders, and her hair falls round both their faces and shuts out the room. Her skin smells of salt and of the old woman's soap. He runs his hands down her back under the quilt until there's no quilt left on her at all, and she shivers in the cool morning air from the open window and presses closer, down onto him, to get warm.
+
 They don't go down to breakfast until the old woman has called up the stairs twice.
 
 * * *

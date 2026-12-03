@@ -39,6 +39,10 @@ After a while she turns round in his arms, in the dark, and puts her hand flat o
 
 It isn't the way it was in March, on the sofa, with her unbuttoning the shirt slowly and watching his face. It's quieter than that. She just pulls her nightdress off over her head, in the dark, and lies down against him with nothing between them, all of her, and holds on, and kisses him very slowly, as if she wants to be somewhere that isn't Tuesday for a while.
 
+He kisses her back, just as slowly. He puts his hand on the back of her head, in her hair, and the other flat on her back, and holds her against him while they kiss, the whole long warm length of her, and feels her heart going under his own, fast, the way it's been going all day, and then, gradually, as he holds her, slower.
+
+She pulls his shirt up. He lets go of her long enough to get it off. Then she's back against him, skin to skin, with her face in his neck, breathing.
+
 He takes her there.
 
 * * *

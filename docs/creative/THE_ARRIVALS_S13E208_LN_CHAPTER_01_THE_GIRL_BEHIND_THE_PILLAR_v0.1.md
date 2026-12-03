@@ -21,7 +21,15 @@ She wakes first, for once, and he wakes to her watching him, lying on her front 
 
 “Then we should go.” ᴹ
 
-“We should,” Makima agrees, and doesn't move, and kisses the middle of his chest, and then a bit higher, and it's eleven before either of them finds their clothes.
+“We should,” Makima agrees, and doesn't move, and kisses the middle of his chest, and then a bit higher.
+
+“The blossoms,” he says. ᴹ
+
+“Will still be there at eleven.” She kisses his collarbone, and then his throat, slowly, working her way up, and slides her knee across him on the sheet. “They've been there all week. They can wait an hour.” ᴹᵏ
+
+She reaches the corner of his jaw. He turns his head and catches her mouth, and rolls them both over, and she laughs, and puts her arms round his neck, and pulls the blanket the rest of the way off the bed with her foot.
+
+It's eleven before either of them finds their clothes.
 
 * * *
 

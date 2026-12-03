@@ -327,6 +327,8 @@ He feels her smile in the dark.
 
 Then she turns over, toward him, and pulls him down by the back of the neck, and kisses him, slowly, and he finds the hem of his shirt that she's wearing and she lifts her arms for it.
 
+It goes on the floor. She pulls him over her, all of his weight, and wraps herself round him, arms and legs, and holds on, hard, the way she held on to his hand on the futon in Tama for two seconds when nothing else of her knew him. He kisses her throat, and the chain, and the stone in the hollow of it, and she breathes out against his ear something that isn't words.
+
 After that, for a while, nobody holds anything up at all, and she doesn't seem to mind about the not having to learn it.
 
 * * *

@@ -73,7 +73,11 @@ She doesn't say anything. She just looks at him, very close, with her thumbs on 
 
 It's an order. He stays like that.
 
-She kisses him. Then again, slower, with her thumbs still on his cheekbones, and the coffee goes cold on the bedside table for the second time that morning, and neither of them minds.
+She kisses him. Then again, slower, with her thumbs still on his cheekbones. Then his eyes, one and then the other, because he laughed until they watered. Then his mouth again.
+
+He puts his hands on her hips. She's in nothing but the blanket she's pulled round her shoulders, and when he moves his hands up under it she lets it slide off her shoulders and down onto his legs, and leans in, all of her, warm against him from his chest to his knees, and he stops thinking about birds at all.
+
+The coffee goes cold on the bedside table for the second time that morning, and neither of them minds.
 
 * * *
 

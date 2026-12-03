@@ -45,6 +45,10 @@ Makima pushes Mau onto his back and comes with him, the sheet sliding off her sh
 
 **Yes,** she says, and bends her head, **you can.** ᴹᵏ
 
+She kisses him. Her hair comes down round both their faces like a curtain and shuts out the room, the dog in the doorway, the grey light, all of it. He puts his hands on her back, on her waist, and pulls her down closer, and she lets him, all of her weight on him at once, warm and bare from his chest to his knees, and laughs against his mouth when he rolls them over and the blanket goes off the end of the bed onto Tiramisu.
+
+Tiramisu leaves the doorway in protest.
+
 The rest of the morning goes the way their mornings go: slowly, with the blanket on the floor.
 
 * * *

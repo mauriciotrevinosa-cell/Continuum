@@ -201,6 +201,12 @@ He looks at her in his shirt for a while.
 
 She looks back at him. Then, without taking her eyes off his, she reaches up inside the shirt and starts on the buttons of her blouse underneath it.
 
+Her blouse comes off from under his shirt, somehow, without the shirt coming off; she drops it on the kitchen floor and stands there in just his shirt, which is now exactly what she's wearing and nothing else, and does up one button of it, the middle one, and looks at him.
+
+“Fair,” she says. ᴹᵏ
+
+He crosses the kitchen. He lifts her onto the counter beside the sink, among the wet bowls, and she wraps her legs round his waist and her arms round his neck and kisses him with her wet hands in his hair, and he undoes the one button.
+
 They don't finish the washing up.
 
 They go to bed early. They don't go to sleep early. The last thing he hears before he stops hearing anything but her is Tiramisu, in the hall, settling down on the sock with a long satisfied sigh.
@@ -222,6 +228,12 @@ She wakes at nine. She doesn't open her eyes. She just moves her hand on his che
 **I know.** ᴹ
 
 **Then stay where you are.** ᴹᵏ
+
+He turns his head and kisses her hair. Then her forehead. She tips her face up without opening her eyes and he kisses her mouth, slowly, the way you can when there's nowhere to be, and she makes a small sound in her throat and moves the rest of the way on top of him, warm and heavy and bare all down the length of him, and pulls the blanket up over both their heads so that there's nothing in the world but the dark and her breath and her hair falling round his face.
+
+“Holiday,” she says, against his mouth, as if that explains everything. ᴹᵏ
+
+It does.
 
 They get up at eleven. Not before.
 

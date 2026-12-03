@@ -11,7 +11,11 @@
 
 They don't get up until noon.
 
-It isn't a decision. Neither of them says *let's stay in bed*. Neither of them has anything on, either, and the blanket is on the floor, and the window is open a crack on a warm morning, and that seems to settle it. Mau wakes at seven and doesn't move because she's asleep on his arm. She wakes at nine and doesn't move because he's awake and she can feel him not moving for her, and she likes it. By ten they're both awake and neither of them is admitting it. Then she moves her foot down his shin, slowly, on purpose, and he turns over, and they stop not admitting it. By eleven Tiramisu has given up waiting and gone to lie in the hall in protest.
+It isn't a decision. Neither of them says *let's stay in bed*. Neither of them has anything on, either, and the blanket is on the floor, and the window is open a crack on a warm morning, and that seems to settle it. Mau wakes at seven and doesn't move because she's asleep on his arm. She wakes at nine and doesn't move because he's awake and she can feel him not moving for her, and she likes it. By ten they're both awake and neither of them is admitting it. Then she moves her foot down his shin, slowly, on purpose.
+
+He turns over. She's lying on her back with her eyes shut and her face perfectly innocent and her foot still moving. He kisses the corner of her mouth. Her eyes stay shut. He kisses her throat, and the hollow at the base of it, and her shoulder, and she's still pretending to be asleep, badly, with her breath going short, until he gets to her breast and she gives up and opens her eyes and says “*Mau*,” and pulls him up by the hair to kiss him properly.
+
+They stop not admitting it. By eleven Tiramisu has given up waiting and gone to lie in the hall in protest.
 
 At noon she says, into his shoulder, “I want to see the sea.” ᴹᵏ
 

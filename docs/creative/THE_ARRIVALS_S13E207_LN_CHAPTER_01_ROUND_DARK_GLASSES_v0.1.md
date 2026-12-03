@@ -109,7 +109,13 @@ She puts her hand on his face. She wipes under one of his eyes with her thumb, a
 
 **Then look,** says Makima. **Look all you like. There's only one.** ᴹᵏ
 
-He looks. Then he does a great deal more than look, and she lets him, and pulls him closer, and they're forty minutes late for work, and neither of them apologises to anybody.
+He looks.
+
+He takes his time. Her face first, the one face, with nothing under it. Then the rest of her, in the grey light, all of it, the way he'd never let himself look while the old picture was still under everything. She lies there and lets him, very still, with her hand on his cheek, and he can feel her down the link feeling him look, and going warm all the way through.
+
+Then he puts his mouth where he's looking. Her shoulder. Her collarbone. The place under her breast where his hand went on the train, where her ribs move when she breathes. She breathes in, sharply, and her fingers go into his hair, and she pulls him up to her mouth and kisses him like somebody who's been waiting since the train for him to stop being afraid of her face.
+
+They're forty minutes late for work, and neither of them apologises to anybody.
 
 * * *
 

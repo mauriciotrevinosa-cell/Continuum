@@ -33,6 +33,8 @@ He lifts his head. His shirt is not in the doorway where it was dropped. It's in
 
 He stays.
 
+He puts his hands on her back, on the warm length of it under the curtain of her hair, and runs them down slowly to her waist, and she shivers and kisses him harder. The alarm clock goes on ticking on the table. Her knees slide down either side of him on the sheet. She's laughing against his mouth, very quietly, because they both know exactly what time it is and neither of them is going to do anything about it, and she sits up on him in the grey light with her hair falling round her shoulders and her hands flat on his chest, and looks down at him, and the clock can tick all it likes.
+
 It isn't five minutes. She's in the shower at twenty past seven, swearing, and he's in the hall in his trousers trying to get his shirt back from a dog who has decided it's his now, and the dogs have to make do with the short walk, and they get to headquarters at four minutes to ten with her hair still damp at the ends under the collar of her coat.
 
 She's perfectly composed by the time the lift opens. He's always slightly amazed by it.

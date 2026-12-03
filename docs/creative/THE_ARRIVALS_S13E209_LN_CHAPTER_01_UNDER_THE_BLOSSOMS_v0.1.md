@@ -19,7 +19,13 @@ It's deliberate. He knows it's deliberate, because he can feel her down the link
 
 “I'm checking.” ᴹᵏ
 
-He reaches for her under the blanket, and she shrieks, quietly, because her feet are still cold and now so are his hands, and Tiramisu barks at the door, and the alarm goes off, and neither of them pays the slightest attention to any of it for a while.
+He reaches for her under the blanket, and she shrieks, quietly, because her feet are still cold and now so are his hands, and Tiramisu barks at the door, and the alarm goes off.
+
+She reaches over him and slaps the alarm quiet without looking. Then she stays there, half across him, with her hair in his face and her cold feet tucked between his calves, and lets him warm his hands on her back, and her waist, and lower, and stops laughing.
+
+“Sea bream,” she says, against his neck, very quietly, not meaning fish at all. ᴹᵏ
+
+He rolls her over. She pulls him down by the back of the neck. Tiramisu, at the door, gives up barking. Nobody pays the slightest attention to anything else for a while.
 
 * * *
 

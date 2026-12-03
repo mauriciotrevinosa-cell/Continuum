@@ -267,6 +267,12 @@ That night, in bed, she takes the glasses off him, by the arms, the way she alwa
 
 “Not tonight,” says Makima, and turns off the lamp. ᴹᵏ
 
+In the dark, without the glasses and without the watch, he can only tell the time by her. She moves across the bed to him. She kisses the inside of his wrist, where the strap was, where there's a faint pale line, and then the palm of his hand, and then she puts his hand on her, flat, on her stomach, under the hem of her nightdress, and holds it there with her own.
+
+He pushes the nightdress up. She lifts her arms. It goes somewhere over the end of the bed, onto a dog, who sighs.
+
+He doesn't know what time it is for the rest of the night.
+
 * * *
 
 *Saturday, April 12. Home. Rain.*
@@ -284,6 +290,10 @@ He makes dinner.
 At nine she puts her book down and says, in exactly the same voice, “Bed.” ᴹᵏ
 
 It isn't about sleeping. He can tell from the voice, and from the way she's already standing up and holding out her hand, and from the way she starts on his buttons in the hall before they've got anywhere near the bed.
+
+She gets three undone before the bedroom door. He gets her jumper off over her head in the doorway and it catches on her hair and she's laughing inside it, blind, with her arms up, while he works it free. When her face comes out she's still laughing. She kisses him with the laugh still in her mouth and walks him backwards to the bed by his open shirt, and pushes, and he sits down, and she stands between his knees in the rainlight from the window and reaches behind her for the zip of her skirt.
+
+“Bed,” she says again, softer. ᴹᵏ
 
 * * *
 

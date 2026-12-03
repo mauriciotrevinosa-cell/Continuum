@@ -187,6 +187,14 @@ He comes up behind her and puts his arms round her waist and his chin on her sho
 
 “The camera was the present,” says Makima, and takes hold of his belt. “This is the birthday.” ᴹᵏ
 
+She undoes it right there in the kitchen, with the hydrangeas behind her and the evening light coming in level through the balcony door, without taking her eyes off his. Then she leaves it hanging open and takes his hand instead, and walks backwards down the hall, pulling him, past eight dogs who have been expecting dinner and are now expecting nothing.
+
+In the bedroom she stops. She doesn't let him do anything. She sits him on the edge of the bed and takes his glasses off and puts them by the camera, and stands in front of him and takes her own clothes off, one thing at a time, slowly, the jumper and the skirt and the rest, folding nothing, dropping all of it, until she's standing in the gold light from the window in nothing but the necklace he made her.
+
+“Happy birthday,” says Makima. ᴹᵏ
+
+He reaches for her. She comes. She pushes him back onto the bed and follows him down and kisses him, with her hair falling round them both, and starts on his shirt, and says it again against his mouth, *happy birthday*, the way she said *we* in the hall in April, as if it's a word she's only just learned and can't stop saying.
+
 The dogs don't get their dinner until nine.
 
 * * *

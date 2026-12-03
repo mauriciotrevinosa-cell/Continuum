@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 88
 **Source episode:** S13E275
-**Continuity state:** Monday 28 July, day one hundred and fifty-five, from about a quarter to ten until past noon. The third floor, the door shut. Runs alongside Chapter 87 (Denji, the same hours). She picks up her chair and sets it straight and stands behind it with her hands on its back and tries the top-floor voice, and it doesn't come. He doesn't shout; he isn't angry. He's hurt, for the first time in this world, and by the one person he loves, and he doesn't know it yet himself. He goes through it point by point, the way he'd go through a report: you gave me an order, a real one, the first since February; I felt the fear, and under it what I took for its meaning, *if he can't*; everybody else here does what you say, and I'm the one you can't make, and I stay anyway, and this morning you tried; I wouldn't have lost; you didn't ask, you ordered. Then he hears himself, and what's under every point: *you hurt me*. "I didn't know you could do that. I didn't know anybody could." It goes down the link into her, not anger, which she could have stood behind a chair and waited out, but hurt, small and bewildered, from the one thing nothing touches. That is what breaks her. Then she turns on herself: that's what I am; the hand goes out when I'm afraid; it went to you, the one thing I was careful with; I'll do it again; you should go to Division One, I'll sign it; you'd be safer from me. He'd thought it too, for one second, and now she's said it for him as a punishment. She tries to explain and can't, and then can: it erases; if it took him she wouldn't even know there'd been anybody to lose. He listens, this time, without naming it, and understands: it was never *if he can't*; it was *if I lose him*. Down the link fear for somebody and doubt about somebody feel almost the same; he felt the one and named it the other. He goes down on the carpet and holds her and says sorry, he misunderstood. "You can't die," she says, into his shirt. "That's an order." "Okay," says Mau. "I'll try." She can't walk down a corridor like this. Somebody's on the stairs. He calls Beru, and Exchanges: the two of them are on the white sofa at home among eight dogs, and Beru is standing in her office, alone. Kishibe opens the door without knocking and finds a very tall man in gloves setting a fallen chair upright, who bows to him, and goes down into his own shadow, and is gone.
+**Continuity state:** Monday 28 July, day one hundred and fifty-five, from about a quarter to ten until past noon. The third floor, the door shut. Runs alongside Chapter 87 (Denji, the same hours). She picks up her chair and sets it straight and stands behind it with her hands on its back and tries the top-floor voice, and it doesn't come. He doesn't shout; he isn't angry. He's hurt, for the first time in this world, and by the one person he loves, and he doesn't know it yet himself. He goes through it point by point, the way he'd go through a report: you gave me an order, a real one, the first since February; I felt the fear, and under it what I took for its meaning, *if he can't*; everybody else here does what you say, and I'm the one you can't make, and I stay anyway, and this morning you tried; I wouldn't have lost; you didn't ask, you ordered. Then he hears himself, and what's under every point: *you hurt me*. "I didn't know you could do that. I didn't know anybody could." It goes down the link into her, not anger, which she could have stood behind a chair and waited out, but hurt, small and bewildered, from the one thing nothing touches. That is what breaks her. Then she turns on herself: that's what I am; the hand goes out when I'm afraid; it went to you, the one thing I was careful with; I'll do it again; you should go to Division One, I'll sign it; you'd be safer from me. It hurts him more: before she's explained anything, it feels like she's pushing him away. "That's not what I wanted. I didn't say I wanted to go. Don't send me away. Not because you're angry with yourself." She tries to explain and can't, and then can: it erases; if it took him she wouldn't even know there'd been anybody to lose. He listens, this time, without naming it, and understands: it was never *if he can't*; it was *if I lose him*. Down the link fear for somebody and doubt about somebody feel almost the same; he felt the one and named it the other. He goes down on the carpet and holds her and says sorry, he misunderstood. "You can't die," she says, into his shirt. "That's an order." "Okay," says Mau. "I'll try." She can't walk down a corridor like this. Somebody's on the stairs. He calls Beru, and Exchanges: the two of them are on the white sofa at home among eight dogs, and Beru is standing in her office, alone. Kishibe opens the door without knocking and finds a very tall man in gloves setting a fallen chair upright, who bows to him, and goes down into his own shadow, and is gone.
 
 *When: Monday, July 28, 1997. The third floor, the door shut, from about a quarter to ten. At the same hours, Denji in the streets (Chapter 87).*
 
@@ -255,15 +255,29 @@ Her voice goes.
 
 He doesn't move.
 
-He stands there, beside his little table, with his hands at his sides, and the thing she just said goes into him and lies down next to the bruise.
+He stands there, beside his little table, with his hands at his sides, and it goes into him and lies down next to the bruise. And makes it bigger.
 
-He thought it. He did. Ten minutes ago. Sitting at the table with his hands flat on it, listing points. For one second he thought: *Division One. A few weeks. Somewhere I'm not being ordered.* He didn't say it. He thought it and he knew, thinking it, that he'd last about a day, that he'd be up the back stairs by Wednesday with a cup of tea.
+*You should go.*
 
-And she's just said it for him. Out loud. As a punishment. For herself.
+He didn't say that. He didn't want that. He sat at his table and told her she'd hurt him, and what came back down the link from her, out of all that crying, was *go*. *Somewhere I'm not.* *Sign it.*
 
-“No,” says Mau. ᴹ
+She's sending him away.
 
-She doesn't hear him. She's past hearing.
+He knows, somewhere, that she's doing it to herself. That it's a punishment, and it's hers, and he's only where it lands. He knows that. He can feel the shape of it. But he hasn't got there yet; he's still standing at the bottom of the bruise, and from down there it doesn't feel like her punishing herself. It feels like her pushing him away. Like a hand on his chest, the way she put her hand on the boy's chest under the railway, and then took it away.
+
+“That's not what I wanted,” says Mau. ᴹ
+
+His voice doesn't hold. It hasn't held all morning.
+
+“I didn't say I wanted to go,” he says. “I didn't say Division One. I didn't say anything about going. I said you hurt me. That's all I said.” He looks at her, holding on to the chair. “I don't want to go anywhere. I want to be *here*. I've only ever wanted to be here. And you—” ᴹ
+
+He stops.
+
+“Don't send me away,” says Mau. Very quietly. “Not because you're angry with yourself. Don't do that to me as well.” ᴹ
+
+She doesn't hear him.
+
+She's past hearing. She's holding on to the chair with her face gone and the crying coming out of her in waves, and the words go past her the way the rain went past him in the street.
 
 * * *
 
@@ -355,7 +369,7 @@ She nods into his shirt. Once. Very hard.
 
 He can't finish it either.
 
-“And you're not going to sign anything,” says Mau. “Not for Division One. Not for anybody. I thought it too. For one second. At the table. And I'd have lasted a day. I'd have been up the back stairs by Wednesday with a cup of tea pretending I'd come for something else.” ᴹ
+“And you're not going to sign anything,” says Mau. “Not for Division One. Not for anybody. I don't want to be anywhere you're not. I'd last a day. I'd be up the back stairs by Wednesday with a cup of tea, pretending I'd come for something else.” ᴹ
 
 A sound comes out of her that might, a long way under everything, be the beginning of a laugh. It doesn't get any further. It turns back into crying. But it was there.
 

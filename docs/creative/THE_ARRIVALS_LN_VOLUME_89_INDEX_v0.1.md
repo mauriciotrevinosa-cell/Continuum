@@ -3,8 +3,8 @@
 **Status:** LN PRODUCTION DRAFT — from the end of March 1997 into the spring. Drafted by Claude.
 **Volume:** 89
 **Season:** 13
-**Coverage:** S13E208–S13E256; Sunday, March 30 to Saturday, July 5, 1997 (days 35–132 in Japan), every day covered
-**Chapter files:** 62
+**Coverage:** S13E208–S13E261; Sunday, March 30 to Saturday, July 12, 1997 (days 35–139 in Japan), every day covered
+**Chapter files:** 67
 
 ## Reading order
 
@@ -72,3 +72,8 @@
 | 60 | S13E255 | The Attaché Stays in Tokyo | `THE_ARRIVALS_S13E255_LN_CHAPTER_01_THE_ATTACHE_STAYS_IN_TOKYO_v0.1.md` |
 | 61 | S13E256 | A Hand in the Dark | `THE_ARRIVALS_S13E256_LN_CHAPTER_01_A_HAND_IN_THE_DARK_v0.1.md` |
 | 62 | S13E256 | Somewhere to Come Back To | `THE_ARRIVALS_S13E256_LN_CHAPTER_02_SOMEWHERE_TO_COME_BACK_TO_v0.1.md` |
+| 63 | S13E257 | Again | `THE_ARRIVALS_S13E257_LN_CHAPTER_01_AGAIN_v0.1.md` |
+| 64 | S13E258 | Wishes on Paper | `THE_ARRIVALS_S13E258_LN_CHAPTER_01_WISHES_ON_PAPER_v0.1.md` |
+| 65 | S13E259 | Somebody Heard Paris | `THE_ARRIVALS_S13E259_LN_CHAPTER_01_SOMEBODY_HEARD_PARIS_v0.1.md` |
+| 66 | S13E260 | Yes by Mistake | `THE_ARRIVALS_S13E260_LN_CHAPTER_01_YES_BY_MISTAKE_v0.1.md` |
+| 67 | S13E261 | The Day Before | `THE_ARRIVALS_S13E261_LN_CHAPTER_01_THE_DAY_BEFORE_v0.1.md` |

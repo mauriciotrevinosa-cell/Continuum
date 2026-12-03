@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 81
 **Source episode:** S13E273
-**Continuity state:** Saturday 26 July, day one hundred and fifty-three, the Sumida fireworks, from half past six to the end of the second show. Denji goes up to the stalls on the path for drinks and ice. She's at the shaved-ice stall in a dark yukata with small white flowers: "It's next time." He asks her name; she says next time is a different time. She came to the river with a plan for the noise of the fireworks, and from the bridge she saw the blue mat and the white yukata, and the plan was over before it started. Denji asks her to be in the photo. She can't say no. The weight is there again, behind her, all round; she still can't find where it comes from. Makima, pleasantly: "Hello again." The photo, in the last of the light: an old man from the next mat takes it with the silver camera, with the flash. Back row: Aki, Himeno, Mau, Makima. Front: Arai, Kobeni, Power with Meowy, Denji, and the girl. Mau lets the lens see him, the first photograph he has ever let see him, because she wanted to be in it with all of them. The fireworks a little after seven. Ciel, on his shoulder, sees her first one with her own eyes, and holds on to his collar with both hands. Noise, in Makima's palm, looks up. Makima watches the two small figures and not the sky. Kobeni, during the third burst, takes Arai's hand herself; it's the first time she's been the one to do it. Himeno's head on Aki's shoulder. Twice, Kobeni sees the shadows along the bank move, like something leaving, and comes back. The girl's fingers go to her choker under the noise, and stop. Before the end of the second show she stands up and says she has to go. "Next time?" "Next time." Denji watches her go into the crowd.
+**Continuity state:** Saturday 26 July, day one hundred and fifty-three, the Sumida fireworks, from half past six to the end of the second show. Denji goes up to the stalls on the path for drinks and ice. She's at the shaved-ice stall in a dark yukata with small white flowers: "It's next time." He asks her name; she says next time is a different time. She came to the river with a plan for the noise of the fireworks, and from the bridge she saw the blue mat and the white yukata, and the plan was over before it started. Denji asks her to be in the photo. She can't say no. The weight is there again, behind her, all round; she still can't find where it comes from. Makima, pleasantly: "Hello again." The photo, in the last of the light: an old man from the next mat takes it with the silver camera, with the flash. Back row: Aki, Himeno, Mau, Makima. Front: Arai, Kobeni, Power with Meowy, Denji, and the girl. Mau lets the lens see him, the first photograph he has ever let see him, because she wanted to be in it with all of them. The fireworks a little after seven. Ciel, on his shoulder, sees her first one with her own eyes, and holds on to his collar with both hands. Noise, in Makima's palm, looks up. Makima watches the two small figures and not the sky. At the fourth, under the red, while a million people look up, Makima turns from the sky and kisses him, quickly, the last one that's only theirs; Ciel sees it from his shoulder and covers her face. Kobeni, during the third burst, takes Arai's hand herself; it's the first time she's been the one to do it. Himeno's head on Aki's shoulder. Twice, Kobeni sees the shadows along the bank move, like something leaving, and comes back. The girl's fingers go to her choker under the noise, and stop. Before the end of the second show she stands up and says she has to go. "Next time?" "Next time." Denji watches her go into the crowd.
 
 *When: Saturday, July 26, 1997, from half past six. The bank below Kototoi bridge. Twenty thousand fireworks over the Sumida, in two places, upstream and down.*
 
@@ -334,6 +334,32 @@ She's never been the one to do it. On the bridge with the gaps, he held out his 
 She's holding his hand on a blue mat on the bank of the Sumida river with the sky going off over them in gold and silver, and her face is the colour of the third one, and she doesn't look at him, and he doesn't look at her, and neither of them lets go.
 
 Further along the mat, Himeno has her head on Aki's shoulder. She's had it there since the first one. Aki's arm has gone round her. He hasn't noticed it doing it. She has.
+
+* * *
+
+At the fourth burst, Makima turns her face away from the sky.
+
+A big one, red, that opens over the river so wide and so bright that the whole bank goes red, every face on every mat turned up into it, a million of them, mouths open. Nobody looking at anything else. Nobody on the blue mat looking at anything but the sky.
+
+She turns her face from it and kisses him.
+
+Quickly. On the mouth. In the red light, with her hand that isn't holding Noise on the side of his face, under the noise, while the sky is still falling in sparks all the way down to the water.
+
+Nobody sees.
+
+A million people, and nobody sees, because a million people are looking up.
+
+She turns back to the sky before the red's gone. Her face is perfectly composed. Her hand finds his again on the mat between them.
+
+On his shoulder, six inches away, a small silver figure has stopped looking at the fireworks. She's looking at the two of them. With her own eyes. And then she puts both small hands over her small face, and keeps them there, and through the gaps between her fingers goes on watching the sky.
+
+**One more,** says Makima, down the link. **Just one. Before they know.** ᴹᵏ
+
+**Before they know?** ᴹ
+
+She doesn't answer that. She doesn't need to. She's had a week of *will you trust me with something*, and a morning of *tonight*, and a top of a slope she hasn't reached yet that she can feel coming the way you feel weather.
+
+**The last one that's only ours,** says Makima. ᴹᵏ
 
 * * *
 

@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 80
 **Source episode:** S13E273
-**Continuity state:** Saturday 26 July, day one hundred and fifty-three: the Sumida river fireworks. Morning: on the third floor, two small figures on the windowsill wake, one silver, one dark, and Ciel looks out at the river she'll see tonight. Noon, from Kobeni's side: she and Arai carry the mat down to the bank below Kototoi bridge, west side, and sit on it for six hours among ten thousand other mats. She shares her lunch. He brings ice without being asked. They don't call it anything. At five, at home, Mau ties her obi for the first time that counts, slowly, as the old woman said, not letting her rush him; she tries to rush him; he doesn't let her. Two small figures ride down the stairs in his hands. The others arrive at the mat from six: Himeno in a dark yukata with morning glories, dragging Aki in grey; Power in red with goldfish, and Meowy in a cloth bag; Denji in a borrowed navy yukata of Aki's, looking along the bank at a million faces for one. Mau and Makima come last. They arrive "separately", four minutes apart, for the last time. Himeno sees Makima in white with blue hydrangeas and, for the first time anybody can remember, has nothing to say. Denji looks at her and forgets the bank. Power asks what the two little dolls are. "Prizes. From a stall." He can't tell them he built two bodies so that two things inside his head could have a date outside it. Kobeni looks at them for a long time and doesn't ask.
+**Continuity state:** Saturday 26 July, day one hundred and fifty-three: the Sumida river fireworks. Morning: she wakes with *today* in her mouth; he won't tell her what the thing is ("Tonight"). She sends him for breakfast from the shower, and the old woman at the bakery gives him three custard fish, one for luck, "the first time's always the best one". Custard, a kiss across the table, the kitchen counter, and Beru at the door with eight dogs, looking at the ceiling. "You're making me wait for everything." Also in the morning: on the third floor, two small figures on the windowsill wake, one silver, one dark, and Ciel looks out at the river she'll see tonight. Noon, from Kobeni's side: she and Arai carry the mat down to the bank below Kototoi bridge, west side, and sit on it for six hours among ten thousand other mats. She shares her lunch. He brings ice without being asked. They don't call it anything. At three she falls asleep with her head in his lap and he doesn't move for an hour; at four she puts her hair up three times at the mirror and he puts in the last pin; "the back's for after". At five Mau ties her obi for the first time that counts, slowly, as the old woman said, not letting her rush him; she tries to rush him; he doesn't let her. Two small figures ride down the stairs in his hands. The others arrive at the mat from six: Himeno in a dark yukata with morning glories, dragging Aki in grey; Power in red with goldfish, and Meowy in a cloth bag; Denji in a borrowed navy yukata of Aki's, looking along the bank at a million faces for one. Mau and Makima come last. They arrive "separately", four minutes apart, for the last time. Himeno sees Makima in white with blue hydrangeas and, for the first time anybody can remember, has nothing to say. Denji looks at her and forgets the bank. Power asks what the two little dolls are. "Prizes. From a stall." He can't tell them he built two bodies so that two things inside his head could have a date outside it. Kobeni looks at them for a long time and doesn't ask.
 
 *When: Saturday, July 26, 1997. The Sumida river fireworks. Home, and the riverbank below Kototoi bridge. From six this evening until midnight, nothing in Tokyo reaches Special Division 4: the legion has the city.*
 
@@ -26,6 +26,122 @@ Beside her, the dark one doesn't move. He doesn't need to. He's already awake. H
 **Tonight,** says Noise. ᴺ
 
 Downstairs, on the second floor, in the bed, Mau lies awake and listens to them say it, and doesn't say anything, and feels Makima breathing on his chest, and doesn't move.
+
+* * *
+
+*Saturday morning. Home.*
+
+She wakes with one word in her mouth.
+
+He feels it before she says it. Coming up out of her sleep like something surfacing: not a thought, thoughts don't pass, but the shape of one, round and bright and impatient. She's on his chest. She hasn't moved off it all night. The tag's in her fist. Her hair's everywhere, over both of them, and the window's grey, and the city outside is already louder than it is on an ordinary Saturday.
+
+“Today,” says Makima. ᴹᵏ
+
+Into his chest. Without opening her eyes.
+
+“Today,” says Mau. ᴹ
+
+“You asked me last night if I'd trust you with something.” ᴹᵏ
+
+“I did.” ᴹ
+
+“And then you didn't let me sleep.” ᴹᵏ
+
+“You didn't let *me* sleep.” ᴹ
+
+“That's not what I remember,” says Makima, and opens her eyes, and lifts her head, and looks at him from two inches away with her hair in her face and the print of the chain on her cheek. “I remember you asking. And me saying yes. And then I remember you being very—” She stops. She considers the word. “Thorough,” she says. ᴹᵏ
+
+“You said yes,” says Mau. “I was saying thank you.” ᴹ
+
+“For an hour.” ᴹᵏ
+
+“It was a very big yes.” ᴹ
+
+She hits him with the pillow. She's been doing that a lot lately. She does it the way other people laugh. Then she stays there, on top of him, with the pillow between them, and looks at him over it.
+
+“What is it?” she says. ᴹᵏ
+
+“Tonight.” ᴹ
+
+“That's not an answer.” ᴹᵏ
+
+“It's the only one there is,” says Mau. ᴹ
+
+She looks at him for a long time. He can feel her want to ask again, and decide not to, and feel the not-asking all the way down, like holding a breath.
+
+“Breakfast,” she says. “I'm going to have a shower. Something—” She thinks. “Something for a festival. I don't know what you eat on the morning of a festival. Find out.” A pause. “Please.” ᴹᵏ
+
+* * *
+
+He finds out from the woman at the bakery by the station, who isn't the new girl, who's the old one, back from her holiday, and who looks at him for a long moment over the counter when he asks what you eat on the morning of the fireworks.
+
+“You're going?” she says. ᵇᵏ
+
+“We're going.” ᴹ
+
+“*We*,” says the woman at the bakery, and smiles, and puts two of the little sweet buns shaped like fish into a bag, the ones with custard, and then a third, and won't take money for the third. “For luck,” she says. “The first time's always the best one.” ᵇᵏ
+
+He doesn't ask how she knows it's the first time.
+
+* * *
+
+She's at the kitchen table in his shirt with her hair wet when he gets back. She's got the calendar from the kitchen wall down on the table in front of her, the one she checked in June to make sure the month had thirty days, and she's looking at today. At the twenty-sixth. At nothing written on it.
+
+She looks up.
+
+“What are those,” she says. ᴹᵏ
+
+“Fish.” ᴹ
+
+“They're not fish.” ᴹᵏ
+
+“They're festival fish. With custard. The woman at the bakery gave us one for luck.” He puts them on the table. “She said the first time's always the best one.” ᴹ
+
+Makima looks at the three small golden fish in their paper bag.
+
+“How did she know it was the first time?” ᴹᵏ
+
+“I didn't ask.” ᴹ
+
+She takes one. She bites the head off it. She chews, looking at him, with custard at the corner of her mouth.
+
+“You've got custard,” he says. ᴹ
+
+“Where?” ᴹᵏ
+
+He shows her.
+
+With his mouth. Across the kitchen table. And she makes a small sound and gets up and comes round the table without letting go of the fish, and he's against the counter, and she's against him, and the fish is somewhere, and his shirt is coming open on her, and her wet hair is dripping down his neck and he's letting it, every drop, and he's lifted her up on to the counter by the sink without either of them deciding to, and her hands are in his hair and her knees are on either side of him and—
+
+The door to the hall opens.
+
+Beru stands in it. In his gloves. With eight leads in one hand and eight dogs on the ends of them, all looking up into the kitchen with their heads on one side.
+
+Nobody moves.
+
+Beru looks at the ceiling.
+
+He backs out of the doorway, very slowly, with the dogs, and closes the door, very quietly, and they hear him go down the stone stairs to the street, eight dogs' claws on the stone, and the street door.
+
+Makima puts her forehead down on Mau's shoulder.
+
+She's shaking. He thinks for a moment it's the other thing. Then he feels it down the link, and it isn't. She's laughing. Silently, helplessly, with her forehead on his shoulder and her knees still on either side of him on the counter and the fish crushed somewhere between them.
+
+“He looked at the *ceiling*,” she says, muffled. ᴹᵏ
+
+“He always looks at the ceiling.” ᴹ
+
+“He *bowed*. Before he went. I saw. He bowed to the ceiling.” ᴹᵏ
+
+“He's very polite.” ᴹ
+
+She lifts her head. She looks at him, flushed, with her hair dripping and his shirt open and custard on both of them now.
+
+“Tonight,” she says. ᴹᵏ
+
+“Tonight.” ᴹ
+
+“You're making me wait for *everything*,” says Makima, and kisses him, hard, once, and gets down off the counter, and buttons his shirt back up on herself to the top, with great dignity, and goes to look for the fish.
 
 * * *
 
@@ -84,6 +200,50 @@ They don't call it anything.
 Neither of them would know what to call it. It's a Saturday. They're holding the mat. Himeno told them to. It's a job.
 
 At the end of the slope, under the tree, where nobody is looking, in the shadow of Kobeni's own body on the blue plastic, something she can't see shifts very slightly, as if pleased.
+
+* * *
+
+*Saturday afternoon. Home.*
+
+At three she falls asleep on the white sofa with her head in his lap.
+
+She didn't mean to. She lay down to look at the ceiling and think about tonight, she said, and was asleep in four minutes, with one hand on his knee and the other on the tag through his shirt, and the dogs back from their walk asleep round the sofa in a ring, and Beru somewhere in the flat not looking at anything.
+
+He doesn't move for an hour.
+
+He looks at her. Her face, asleep. Not the top floor. Not the ministers' face or the pleasant face or the face that ends meetings. Just her. Younger, asleep. Younger than anybody at Public Safety has ever seen her. Younger, he thinks, than she ever got to be, anywhere.
+
+He puts his hand in her hair. Very lightly. She doesn't wake. She turns her face a little into his hand, the way the old dog does, and stays there.
+
+At four she wakes all at once and sits up.
+
+“What time is it?” ᴹᵏ
+
+“Four.” ᴹ
+
+“My *hair*,” says Makima, as if it were a disaster in a distant city, and goes.
+
+He watches her do it, after. From the bedroom door. She sits at the little mirror on the chest of drawers in her slip with the pins in a dish and puts her hair up the way the old woman did it on Tuesday, with her arms up and her neck bare and her face very serious, three times, until it's right. He doesn't help. She doesn't ask. Down the link she knows exactly where he is and that he's watching, and every time she lifts her arms she does it a little more slowly than she needs to.
+
+On the third time she holds out a pin over her shoulder without looking round.
+
+He comes and takes it. He puts it in. At the back, where she can't see, where a strand was falling.
+
+She looks at him in the mirror.
+
+“There,” she says. ᴹᵏ
+
+He bends and puts his mouth against the side of her neck. Not the back. Not yet. The side, below her ear.
+
+“Not the back,” she says, watching him in the mirror. Her voice isn't level. “The back's for after.” ᴹᵏ
+
+“I know.” ᴹ
+
+“The old woman said.” ᴹᵏ
+
+“The old woman didn't say anything about the back of your neck.” ᴹ
+
+“The old woman,” says Makima, “didn't need to.” ᴹᵏ
 
 * * *
 

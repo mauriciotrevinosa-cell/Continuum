@@ -168,3 +168,5 @@ He's quiet.
 A clerk passing in the corridor sees the attaché at the window smile at nothing.
 
 He's started to think it's a habit.
+
+That night, the night before the school, she doesn't want to talk about Saitama. She wants him. She tells him so, in the dark, in the small voice, and takes his glasses off, and pulls him down, and they make love slowly and then not slowly, and afterwards she lies on his chest and says, *only if you have to*, once more, so he'll remember it in the morning.

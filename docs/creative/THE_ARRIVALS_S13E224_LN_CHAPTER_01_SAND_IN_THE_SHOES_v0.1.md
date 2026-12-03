@@ -161,7 +161,7 @@ She turns round in his arms. She pulls the jumper off over her head herself and 
 
 It's the first ordinary night since they came back.
 
-Nothing happens. That's what makes it ordinary. They walk the dogs. They eat. The old dog, who has decided while they were away that Beru is the most important person in the house, goes and sleeps in Mau's shadow on the kitchen floor, because that's where Beru lives. They watch half of a film and turn it off because it's bad. They have a bath. They go to bed.
+Nothing special happens. That's what makes it ordinary. They walk the dogs. They eat. The old dog, who has decided while they were away that Beru is the most important person in the house, goes and sleeps in Mau's shadow on the kitchen floor, because that's where Beru lives. They watch half of a film and turn it off because it's bad. They have a bath. They go to bed, and make love, unhurried, the ordinary way, the way you do on a Wednesday when nothing's wrong, with her laughing once at the dog snoring on the end of the bed.
 
 She falls asleep first. She always does, after a long day; she goes all at once, like a light being switched off, with her face against his shoulder and one hand closed in his shirt.
 

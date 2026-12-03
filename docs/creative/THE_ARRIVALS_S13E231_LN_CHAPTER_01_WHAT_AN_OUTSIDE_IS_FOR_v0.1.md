@@ -19,6 +19,8 @@ All day Mau can feel her waiting. Not for the bench. For tomorrow. For tea at th
 
 He waits with her.
 
+That night she reaches for him in the dark without saying anything, and he understands: not to talk, not to think about tomorrow, just this. They make love quietly, holding on, with her face in his neck, and she falls asleep still holding on.
+
 * * *
 
 *Saturday, May 24. The kitchen. Morning.*

@@ -29,6 +29,8 @@ Mau looks at the photograph.
 
 “Us.” She looks up at him. “I've been invited. The head of Public Safety's Special Division is always invited to these. I never go. This year I'm going.” A very small smile. “With my attaché.” ᴹᵏ
 
+She's in a very good mood all evening, the gala in her head like a game she's already won. At ten she says *I've never been to a dance*, in bed, out of nowhere, and he says *you've never been to a gala either*, and she says *that isn't what I asked*, and gets up on her knees on the mattress and holds out her hands, and he dances with her, badly, on the bed, until they fall over, and then they don't dance any more.
+
 * * *
 
 *Tuesday, May 13. A house in Shinagawa.*

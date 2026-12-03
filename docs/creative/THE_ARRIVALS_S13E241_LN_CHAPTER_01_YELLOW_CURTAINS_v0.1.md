@@ -259,6 +259,16 @@ On the line, Himeno laughs. It's wet.
 
 “Yes,” says Makima, and Mau, on the sofa, can feel her smile. ᴹᵏ
 
+She puts the phone down and comes and stands in front of the sofa in his shirt, and moves the old dog, who protests, and lies down on top of Mau instead.
+
+**You heard,** she says. ᴹᵏ
+
+**I heard.** ᴹ
+
+**Rubbing off on me.** She kisses him. **Rub off on me some more.** ᴹᵏ
+
+They make love on the sofa on a Sunday afternoon with the race still eleven hours away, and afterwards she sleeps there on top of him until it's dark, which is why she's wide awake at two.
+
 * * *
 
 *Monday, June 16. Two o'clock in the morning.*

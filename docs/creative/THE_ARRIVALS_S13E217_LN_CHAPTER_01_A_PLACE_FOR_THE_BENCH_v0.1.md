@@ -9,6 +9,20 @@
 
 *When: Saturday, April 19, 1997. Home.*
 
+The week has been too long. School roofs, a girl in the air, Aki's hand across Denji's ear, Kobeni's tea. They've slept, the last two nights, the way you sleep after weeks like that: like stones, the moment they lie down.
+
+On Saturday she wakes him at seven by taking his shirt off him while he's still asleep in it.
+
+He wakes with her hands on his ribs and her mouth on his shoulder and the shirt already halfway over his head.
+
+“Two nights,” says Makima, into his skin. “That's too many.” ᴹᵏ
+
+He agrees. He agrees for most of the morning. At ten she goes to run a bath and calls for him to bring the tea in when it's ready, and when he brings it in she's already in the water, and the tea goes cold on the edge of the bath.
+
+* * *
+
+*Evening.*
+
 He hangs the towel on the rail.
 
 He doesn't think about it. He comes out of the bath and reaches for the rail and it's there, on the rail, square and straight, the way she likes it. He's halfway to the bedroom before he realises he did it.

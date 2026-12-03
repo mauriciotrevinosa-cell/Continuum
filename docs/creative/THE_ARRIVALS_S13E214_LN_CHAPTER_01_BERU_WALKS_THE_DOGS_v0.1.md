@@ -29,6 +29,8 @@ Kobeni looks at the box. Then she looks round the office. Then she looks down th
 
 She doesn't open the box. She puts it in her drawer, very carefully, the way you'd put away a letter.
 
+That evening at home Makima says, at the sink, without turning round, *the good sweets*, as if she's accusing him of something. He says he doesn't know what she means. She dries her hands, and turns round, and backs him into the counter, and says that she's going to find out exactly what he does and doesn't know, and does, thoroughly, on the kitchen floor, with the dogs exiled to the balcony.
+
 * * *
 
 *Tuesday, April 8. Makima's office.*

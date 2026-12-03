@@ -9,6 +9,8 @@
 
 *When: Wednesday night, March 26, 1997. Inside.*
 
+They make love early, before eleven, slowly, with the lamp off because the lamp still does things to his eyes; and afterwards she falls asleep on him with her hand on his chest, and that's when he goes inside.
+
 There's a room inside him that has always been there.
 
 He knows it the way you know your own kitchen in the dark. A table. Chairs round it. A window that looks out onto nothing he can name and always has. A corridor going off one side with doors along it, most of them shut. He can't remember who the doors are for. He knows they're for somebody.

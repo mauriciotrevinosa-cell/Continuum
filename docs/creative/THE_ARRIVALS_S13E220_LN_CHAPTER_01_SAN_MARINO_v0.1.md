@@ -181,4 +181,4 @@ There's a pause.
 
 **I love you,** she says. **He was still robbed.** ᴹᵏ
 
-He starts to say something about Frentzen. She reaches up from his lap and pulls his head down by the collar and kisses him to stop him, upside down, which doesn't work very well, and they both start laughing, and she does it again until it works.
+He starts to say something about Frentzen. She reaches up from his lap and pulls his head down by the collar and kisses him to stop him, upside down, which doesn't work very well, and they both start laughing, and she does it again until it works. Then she sits up and turns round and kneels astride him on the sofa, the right way up, and kisses him until he's forgotten who won in San Marino. They make love there with the podium still on the television and Tiramisu barking at the champagne.

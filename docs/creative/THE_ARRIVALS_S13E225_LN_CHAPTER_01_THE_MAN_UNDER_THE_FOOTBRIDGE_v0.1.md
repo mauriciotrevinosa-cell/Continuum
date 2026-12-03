@@ -201,6 +201,8 @@ He doesn't say anything.
 
 **It caught her,** says Makima. **Even before I did anything. Even when it wasn't supposed to. It caught her because it didn't want to drop her.** She looks at him sideways. **Where do you think it got that from?** ᴹᵏ
 
+That night she doesn't let him think about it. She takes his glasses off in the hall and his shirt off in the kitchen and makes love to him on the sofa with the lights off, slowly, deliberately, until the only shape in his head is hers.
+
 * * *
 
 *Saturday, May 10. Home. Rain.*

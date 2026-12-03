@@ -49,7 +49,7 @@ He makes love to her slowly, for a long time, until there isn't any Tuesday at a
 
 *Monday, May 26.*
 
-Neither of them sleeps much.
+Neither of them sleeps much. At three in the morning, when it's clear neither of them is going to, she turns over and kisses him, and they make love in the dark, slowly, because it's better than lying there listening to each other not sleep; and afterwards, at last, for an hour, she does.
 
 At work it's an ordinary Monday. Kishibe breaks Denji and Power once, on schedule, and sends them home. Aki files a report about a Devil in a laundrette. Kobeni brings Makima tea without being asked and stands for a moment by the desk, looking at her, the way she looked at her on Monday last week when she saw the line of the chain under her collar.
 

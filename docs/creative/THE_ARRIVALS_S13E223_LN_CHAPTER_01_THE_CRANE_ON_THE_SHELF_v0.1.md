@@ -141,6 +141,8 @@ She looks at the shelf. At the tickets and the tapes and the cassette and the cr
 
 She leans against him. He puts his arm round her. They stand there for a while, looking at the shelf, like people looking at a view.
 
+Then she turns round in his arm and looks up at him, and he knows the look by now. She takes his hand and leads him away from the shelf and down the hall in the middle of a Sunday afternoon, and they make love with the curtains open and the carp streamers from tomorrow not yet up across the road, and afterwards she lies with her head on his chest and says *we'll need another shelf*, very seriously, as if it's the most important thing that's happened all day.
+
 * * *
 
 *Monday, May 5. Children's Day.*

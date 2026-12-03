@@ -113,7 +113,7 @@ She wears it all weekend.
 
 She wears it under her shirt, where nobody can see. When they walk the dogs on Sunday morning she wears it under her coat, with the collar done up, and every so often he sees her put her hand up to her collar and press, very lightly, to feel that it's still there.
 
-She wears it in the bath. She wears it to bed.
+She wears it in the bath. She wears it to bed, and nothing else, and on Sunday afternoon when they make love with the rain on the window it's the only thing she has on, and it lies warm in the hollow of her throat the whole time, catching the grey light.
 
 On Sunday night, lying in the dark with her head on his chest, she has it in her fingers, turning it over and over, the stone and the chain.
 

@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 46
 **Source episode:** S13E203
-**Continuity state:** Saturday evening, March 22, day twenty-seven. Because Himeno's body came back, Aki can do what he never could in the manga: he goes down to where Public Safety keeps her, on Makima's signature, and tells her he owes her a date. Later, at home, Mau tells Makima what the Future Devil said about him. She has no explanation; neither does he. It frightens both of them a little, and neither can tell whose fear it is.
+**Continuity state:** Saturday evening, March 22, day twenty-seven. Because Himeno's body came back, Aki can do what he never could in the manga: he goes down to where Public Safety keeps her, on Makima's signature, and tells her he owes her a date. Later, at home, Mau tells Makima what the Future Devil said about him. She has no explanation; neither does he. It frightens both of them a little, and neither can tell whose fear it is. In bed she undresses him slowly, to feel that all of him is there, and holds his head against her chest.
 
 *When: Saturday evening, March 22, 1997. Public Safety headquarters, the lower floors.*
 
@@ -118,3 +118,25 @@ She nods. She looks at the counter, where Tiramisu has got a piece of fish.
 “*Tiramisu*,” she says. ᴹᵏ
 
 The dog drops the fish and looks at her with an expression of complete innocence, and Mau laughs, and the cold small feeling between them gets a little smaller, though it doesn't go away.
+
+* * *
+
+*Later. The bedroom.*
+
+She doesn't let him undress himself.
+
+She sits him down on the edge of the bed and kneels on it behind him and does it herself, slowly, his shirt and then the rest, the way you'd go over something you'd been told might not be there, with her hands. His shoulders. The back of his neck. The ridge of his spine, one knuckle at a time, all the way down. As if she's counting.
+
+**What are you doing?** he says. ᴹ
+
+**Checking,** says Makima. **You've been doing it to me for a week. It's my turn.** ᴹᵏ
+
+She does the front of him too. His collarbones. His ribs. His heart, which she leaves her hand on for a long time. He sits still and lets her. When she's satisfied she pulls her own jumper over her head and drops it on the floor, and lies down, and pulls him down with her, and puts his head on her chest, over her heart, and holds it there, with her fingers in his hair and her chin on the top of his head.
+
+**Real,** she says. **All of it. I checked.** ᴹᵏ
+
+He lies there and listens to her heart. It's going faster than it should. Then, slowly, as she holds him, it isn't.
+
+After a while she starts to stroke his hair. After a longer while he turns his face and kisses the skin under his cheek, and then the skin beside it, and she stops stroking, and takes a breath, and doesn't let it out for a long time.
+
+The room can be whatever it likes.

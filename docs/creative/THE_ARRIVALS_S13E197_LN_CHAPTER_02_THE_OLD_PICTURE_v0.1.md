@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 38
 **Source episode:** S13E197
-**Continuity state:** Friday night, March 14, day nineteen, at home. The dogs. Mau's broken filter keeps laying the old picture of Makima dead against the window under the live one, and it brings on a panic attack in the kitchen. She brings his hand to her ribs and breathes with him, as on the train. Afterwards, on the floor with the dogs, they say aloud that the key night was the first time for both of them. "I knew." Before him she never had an equal. She tells him she doesn't know whether she can have children. He tells her she's the only one he wants. Their feelings run together on the link until neither can say whose fear or whose relief it is, and neither wants to. They go to bed together. The chapter cuts there.
+**Continuity state:** Friday night, March 14, day nineteen, at home. The dogs. Mau's broken filter keeps laying the old picture of Makima dead against the window under the live one, and it brings on a panic attack in the kitchen. She brings his hand to her ribs and breathes with him, as on the train. Afterwards, on the floor with the dogs, they say aloud that the key night was the first time for both of them. "I knew." Before him she never had an equal. She tells him she doesn't know whether she can have children. He tells her she's the only one he wants. Their feelings run together on the link until neither can say whose fear or whose relief it is, and neither wants to. They go to bed together. In the dark she undoes his shirt button by button and puts her hands flat on his chest: still here. He kisses her for the first time since the train. The shirts go on the floor. The chapter cuts there.
 
 *When: Friday night, March 14, 1997. Home.*
 
@@ -206,3 +206,29 @@ He takes it. She pulls him up off the floor, and the dogs scatter and regroup an
 Tiramisu sits down in the hall with an expression of deep betrayal.
 
 Mau is still holding her hand. She draws him in after her by it, and the door closes on the dog, and on the hall, and on the rest of the day.
+
+She doesn't turn the lamp on.
+
+She doesn't need to. He can see her anyway; he can see everything, all the time, and tonight for once he doesn't mind it. The streetlight comes in round the edge of the curtain and lies across the bed, and she stands in front of him in it, close, with her hair down, and starts on the buttons of his shirt.
+
+She does it slowly. From the top. One, and then the next, as if she's counting them, as if every one is a thing she wants to be sure of. Her fingers are steady. He can feel through the link that she's making them be.
+
+When the last one's undone she opens the shirt and puts both her hands flat on his chest, over his heart, and leaves them there.
+
+**Still here,** she says. ᴹᵏ
+
+He doesn't know if she means him or herself. He thinks she means both.
+
+He takes her face in his hands and kisses her.
+
+It's the first time since the train. He's had his hand on her ribs and his forehead on her shoulder and her fingers in his, all day, every few seconds, and he hasn't once kissed her, because every time he thought of it the other picture came up under the live one. It doesn't now. There's nothing under her. There's her mouth, warm, and the breath she takes against him, and the small sound she makes when he doesn't stop.
+
+The first kiss is to check. He can feel her know that. The second one isn't.
+
+She pushes the shirt off his shoulders and lets it fall. He finds the knot of her tie and pulls it loose, and then the buttons of her blouse, and his hands aren't as steady as hers were, and she laughs, very quietly, against his mouth, and puts her hands over his and helps.
+
+Her blouse goes on the floor beside his shirt.
+
+She takes his hand again, the one she's been holding all night, and sits down on the edge of the bed, and draws him down after her by it.
+
+And for the rest of the night, neither of them checks on anything at all.

@@ -27,9 +27,25 @@ He checks. He doesn't mean to. He reaches down the link the way he's been doing 
 
 **Less than yesterday.** Her hand moves on his chest. **Turn round.** ᴹᵏ
 
-He turns round. Tiramisu, recognising that he has lost, gets down off the bed with great dignity and goes to lie in the doorway, facing away from them, to make his feelings clear.
+He turns round.
 
-The rest of the morning goes the way their mornings go.
+She's right there, with her hair all over the pillow and one eye open. She looks at him for a moment with the one eye, as if she's checking something of her own. Then she puts her hand on the back of his neck and pulls him the last inch and kisses him, sleepily, and then less sleepily.
+
+Tiramisu, recognising that he has lost, gets down off the bed with great dignity and goes to lie in the doorway, facing away from them, to make his feelings clear.
+
+Makima pushes Mau onto his back and comes with him, the sheet sliding off her shoulders, and settles on top of him with her elbows on his chest and her chin on her hands, in nothing at all, and looks down at him through her hair.
+
+**Good morning,** she says. ᴹᵏ
+
+**Good morning.** ᴹ
+
+**You're not checking.** ᴹᵏ
+
+**I can see you.** ᴹ
+
+**Yes,** she says, and bends her head, **you can.** ᴹᵏ
+
+The rest of the morning goes the way their mornings go: slowly, with the blanket on the floor.
 
 * * *
 
@@ -68,6 +84,12 @@ The park is half empty. The cherry trees along the path have the first hard litt
 She laughs. One of the small dogs takes the opportunity to go round a tree the wrong way and the whole tangle of leads goes with it. It takes them both a while to undo, with a lot of stepping over and under, and when it's finally undone Mau has somehow ended up holding her hand instead of a lead.
 
 He doesn't let go of it. She doesn't make him.
+
+Under the last tree before the gate, where the path bends and the hedge hides it from the flats, she stops, and turns, and kisses him. Quickly. On the mouth. With six dogs pulling in six directions and the grey one sitting down in protest.
+
+“What was that for?” ᴹ
+
+“The buds,” says Makima, and walks on, and doesn't explain. ᴹᵏ
 
 On the way out of the park they pass the old man from the next balcony, in his cardigan, on a bench with a newspaper. He looks at the eight dogs. He looks at the joined hands. He looks at Mau, whose washing he watched dry in a square of clear sky on a grey Tuesday.
 
@@ -138,5 +160,17 @@ At the end, when the princess walks away down the long line of reporters, he goe
 He thinks about that. She feels him think about it. She feels him decide, somewhere down the link, that he doesn't like that ending at all, and that if it were him he'd have followed her anyway, all the way back to wherever princesses go, and stood outside it until somebody let him in.
 
 She doesn't say anything. She just turns the television off, and takes his hand, and they go to bed early.
+
+She lies down on her side facing him and pulls the blanket up over both their heads, the way children do, so that there's nothing in the world but the two of them in a small warm dark. She kisses him there. Slowly. His mouth, his eyelids, the place under his ear where her thumb went on the bench.
+
+**I'm not a princess,** she says. ᴹᵏ
+
+**No.** ᴹ
+
+**You'd follow me anyway.** ᴹᵏ
+
+**Anywhere.** ᴹ
+
+She finds the hem of his shirt under the blanket, and pulls it up, and he lifts his arms and lets her have it.
 
 Tomorrow is the funeral.

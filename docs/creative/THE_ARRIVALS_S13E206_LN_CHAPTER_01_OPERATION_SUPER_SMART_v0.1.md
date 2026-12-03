@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 49
 **Source episode:** S13E206
-**Continuity state:** Tuesday 25 to Thursday 27 March, days thirty to thirty-two. Kishibe's training, mostly from his side. Denji and Power skip a session and ambush him in the corridor of his building with blood weapons and spare glasses for disguise ("Commence Operation Super-Smart"); they lose, but it's the first time they've thought (manga ch. 31). Kishibe starts to like them, which he doesn't like. He asks Denji why he trains like a man with a grudge. "I'm going to beat the blindfold guy." Kishibe tells him what he saw on day one and what he's heard since. Then he telephones somebody who isn't Makima. Mau, meanwhile, is not there; he's watching the reports and the dogs.
+**Continuity state:** Tuesday 25 to Thursday 27 March, days thirty to thirty-two. Kishibe's training, mostly from his side. Denji and Power skip a session and ambush him in the corridor of his building with blood weapons and spare glasses for disguise ("Commence Operation Super-Smart"); they lose, but it's the first time they've thought (manga ch. 31). Kishibe starts to like them, which he doesn't like. He asks Denji why he trains like a man with a grudge. "I'm going to beat the blindfold guy." Denji tells him about the window: the air going heavy, the glass cracking from the inside, his own legs walking him backwards, and Makima's hand stopping it. Kishibe tells him what he saw on day one and what he's heard since. Then he telephones somebody who isn't Makima, and asks for every paper with the attaché's name on it from before February: a family register, an entry stamp, a school. He remembers the answer at the lot: "I don't know where I was born." Mau, meanwhile, is not there; he's watching the reports and the dogs.
 
 *When: Tuesday, March 25, 1997. A residential block in Tokyo, the third floor.*
 
@@ -101,7 +101,29 @@ Kishibe takes the cigarette out of his mouth.
 
 “Makima's attaché.” ᴷⁱ
 
-“*Yeah*.” Denji's jaw is tight. “He thinks he's so great. He sits up there all day with her. He cut my arm off and he didn't even take his sword out. He did all her paperwork in seven minutes just so I'd leave.” He stops. “I'm going to beat him.” ᴰᵉ
+“*Yeah*.” Denji's jaw is tight. “He thinks he's so great. He sits up there all day with her. He cut my arm off and he didn't even take his sword out. He did all her paperwork in seven minutes just so I'd leave.” He stops. ᴰᵉ
+
+Kishibe waits. He's good at waiting. There's more, and it's the part the boy doesn't want to say.
+
+“Monday,” says Denji. He's looking at the gravel. “I went up there. To ask her for—something. And he was at the window. And I said something to him. Something bad.” ᴰᵉ
+
+“What did he do?” ᴷⁱ
+
+“Nothing.” Denji's hand has started to shake. He sees it and puts it under his thigh. “That's the thing. Nothing. He didn't get up. He just turned his head at me. And the air went—” He can't find it. “Heavy. Like the river was on top of the room. And the window cracked. From the inside. I heard it go. And my legs walked backwards on their own, I didn't tell them to, they just *went*.” ᴰᵉ
+
+Power has stopped eating her bun.
+
+“And then?” says Kishibe. ᴷⁱ
+
+“And then she got up and put her hand on his arm,” says Denji, “and it stopped.” ᴰᵉ
+
+He says that last part very quietly.
+
+“Just her hand. On his sleeve. And it all just—stopped. Like turning off a tap.” He looks up at Kishibe. “Nobody can touch him. You couldn't. I couldn't, in the hotel. And she just put her hand on him.” ᴰᵉ
+
+Kishibe doesn't say anything for a long time. He takes the cigarette out of his mouth and looks at the end of it.
+
+“I'm going to beat him,” says Denji, as if saying it again will make it sound like it did the first time. ᴰᵉ
 
 Kishibe looks at him for a long time.
 
@@ -162,6 +184,14 @@ He listens for a long time.
 He listens again.
 
 “No,” says Kishibe. “No, I don't believe it either.” ᴷⁱ
+
+He thinks about the lot, last Friday, and a man in a black cloth standing by a car, being asked the easiest question in the world.
+
+“Do something for me,” he says. “Quietly. Not through her office. Pull everything with his name on it from before February. Family register. Entry stamp at the airport, if he came in through one. A school. A hospital. A driving licence. A parking ticket. I don't care what.” ᴷⁱ
+
+The voice on the line says something.
+
+“I asked him where he was born,” says Kishibe. “He said he didn't know. And he wasn't lying. I've watched a lot of men lie to me.” He looks out at the umbrellas. “A man that strong has to have come from somewhere. Find me where.” ᴷⁱ
 
 He hangs up. He stands in the telephone box for a while, smoking, watching the people go past outside with their umbrellas.
 

@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 48
 **Source episode:** S13E205
-**Continuity state:** Monday, March 24, day twenty-nine. Denji comes up to Makima's office straight from Kishibe's lot, bruised, and gives her an ultimatum: a real date with him, or he quits. Mau is at the window. Makima tells Denji plainly what quitting would mean for a boy with that heart. Denji turns on Mau instead: "You're just jealous. You jealous piece of shit." The air in the room goes heavy; the window cracks. Makima puts her hand on Mau's arm and it stops. Denji goes, frightened and more furious than before. Makima, after, enjoys Mau's jealousy and tells him so; he doesn't find it funny for at least ten minutes.
+**Continuity state:** Monday, March 24, day twenty-nine. Denji comes up to Makima's office straight from Kishibe's lot, bruised, and gives her an ultimatum: a real date with him, or he quits. Mau is at the window. Makima tells Denji plainly what quitting would mean for a boy with that heart. Denji turns on Mau instead: "You're just jealous. You jealous piece of shit." The air in the room goes heavy; the window cracks. Makima puts her hand on Mau's arm and it stops. Denji goes, frightened and more furious than before. Makima, after, enjoys Mau's jealousy and tells him so; he doesn't find it funny for at least ten minutes. A man from facilities comes to measure the glass; Makima tells him to leave it. By evening the building has the story: the chief's window cracked from the inside, with the Chainsaw boy in the room and the attaché sitting down. At the lot, Denji's hands won't stop shaking. At home she makes him say it out loud, that he was jealous, and he picks her up.
 
 *When: Monday afternoon, March 24, 1997. Makima's office.*
 
@@ -170,3 +170,99 @@ He doesn't find it funny for at least another ten minutes. She can feel him not 
 **No you don't,** says Makima. ᴹᵏ
 
 She's right. He doesn't.
+
+* * *
+
+*Five o'clock. Facilities.*
+
+The man from facilities comes up at five with a clipboard and a tape measure and a boy carrying a roll of brown tape. Somebody on the third floor heard the glass go, and somebody told somebody, and here he is.
+
+He stands in front of the window and looks at the crack for a long time. He puts his finger on the glass beside it, carefully, not on it.
+
+“From the inside,” he says, to nobody in particular. He sounds puzzled. “It's gone from the inside, ma'am. Something hit it from in here.” ᶠᶜ
+
+“Nothing hit it,” says Makima, without looking up. ᴹᵏ
+
+He looks round the office. At the chief at her desk. At the attaché at the little table under the window, writing, in his black cloth, two feet from the glass. At the chair across from the desk, which has been pushed back crooked, the way a chair gets pushed back when somebody stands up from it in a hurry.
+
+“I'll have it replaced tomorrow, ma'am,” he says. “It's not safe. If it goes the rest of the way—” ᶠᶜ
+
+“Leave it,” says Makima. ᴹᵏ
+
+He stops.
+
+“Ma'am, it's a safety—” ᶠᶜ
+
+“It won't go the rest of the way,” says Makima, pleasantly. “Leave it. I like it.” ᴹᵏ
+
+The man from facilities looks at her. Then at the attaché, who hasn't looked up once. Then at the crack, which stops exactly halfway across the pane as if somebody had told it to.
+
+He writes something on his clipboard. He tears off a strip of the boy's brown tape and sticks it along the bottom edge of the crack, for form's sake, and goes.
+
+By the time he's back in the basement, the story is in the lift ahead of him. By six it's on every floor. The chief's window cracked from the inside, with nobody touching it. The Chainsaw boy was in the room; a clerk on the stairs saw him come out white as paper. The attaché was sitting down the whole time. And the chief won't have it fixed.
+
+Nobody says what it means. Everybody has an opinion.
+
+* * *
+
+*The lot by the river. Evening.*
+
+Kishibe has gone to drink. Power has gone to buy meat buns with his change.
+
+Denji sits on the upturned crate on his own in the dusk, with the river going past, and holds his hands out in front of him and looks at them.
+
+They won't stop shaking.
+
+They haven't stopped since the stairs. He's had his neck broken twice today and his arm off once and a knife through his ear, and none of that made his hands do this. Kishibe frightens him every morning. That's different. Kishibe's a man, an old drunk man who moves funny, and you can see him coming if you're quick enough, and one day Denji's going to be quick enough.
+
+That wasn't a man.
+
+The air went heavy. That's all. He didn't do anything. He didn't even stand up. He just turned his head, and the air went heavy, like being at the bottom of the river, like the whole sky was sitting on the room, and the window went *tick*, and Denji's legs walked him backwards without asking him.
+
+And then she put her hand on his arm, and it stopped.
+
+He puts his shaking hands between his knees and squeezes them there.
+
+He doesn't know which part he's more scared of.
+
+* * *
+
+*Home. Night.*
+
+She waits till the dogs are fed. She waits till the dishes are done. She waits till he's sitting on the sofa with the cloth off his eyes and his head back and his eyes shut, letting the world be too much for a bit in private.
+
+Then she comes and stands in front of him.
+
+“Say it,” she says. ᴹᵏ
+
+He opens one eye.
+
+“Say it out loud,” says Makima. “Not down the link. Out loud. In my flat.” ᴹᵏ
+
+He looks at her. She's standing between his knees with her hands on her hips, in her stockinged feet, with her hair down, and her face is perfectly grave, and down the link she's so delighted with herself she's practically glowing.
+
+“I was jealous,” says Mau. ᴹ
+
+“Of Denji.” ᴹᵏ
+
+“Of Denji.” ᴹ
+
+“Who is sixteen.” ᴹᵏ
+
+“Who asked you out in front of me.” ᴹ
+
+“Who asked me out in front of you,” she agrees, and puts one knee on the sofa beside his hip, and then the other one beside his other hip, and sits down astride his lap and takes his face in both her hands. “And you cracked my window.” ᴹᵏ
+
+“I said I was sorry about the window.” ᴹ
+
+“I'm keeping the window,” says Makima. “I told facilities. I'm going to look at it every day.” She kisses him, slowly, on the mouth. “Nobody has ever been jealous over me before. Not like that. Not so the glass went.” ᴹᵏ
+
+“That's a terrible thing to be pleased about.” ᴹ
+
+“I know,” she says, against his mouth. “I'm very pleased.” ᴹᵏ
+
+He gets up.
+
+He gets up with her still on him, all at once, his hands under her thighs, and she makes a sound of pure surprise and locks her ankles behind his back and her arms round his neck and laughs, out loud, into his hair, as he carries her down the hall. The dogs scatter. He shoulders the bedroom door open. He puts her down on the bed and she pulls him down after her by his shirt, and the shirt doesn't survive the next part, two of its buttons go skittering away under the wardrobe, and she says “*Mau*,” in a voice nobody at Public Safety has ever heard, and he finds the zip of her skirt.
+
+Tiramisu finds the buttons in the morning.

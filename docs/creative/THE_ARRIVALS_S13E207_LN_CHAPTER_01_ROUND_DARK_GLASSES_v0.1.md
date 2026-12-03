@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 50
 **Source episode:** S13E207
-**Continuity state:** Wednesday night 26 to Friday 28 March, days thirty-one to thirty-three. Inside Mau, at the inner table, Ciel and Noise repair Mini Ciel, with Makima there. The doubling stops: no more old pictures laid under the live one, except a faint echo when he's exhausted. But Mini Ciel can no longer filter; the flood of detail stays. Ciel and Noise are closer than they were; Mau notices them sit together. On Friday Makima takes him to an optician in Ginza, and the blindfold becomes round, very dark glasses. Headquarters reacts. Kobeni stares. Himeno's old unit partner says he looks like a man who's seen too much. Denji says he looks stupid.
+**Continuity state:** Wednesday night 26 to Friday 28 March, days thirty-one to thirty-three. Inside Mau, at the inner table, Ciel and Noise repair Mini Ciel, with Makima there. The doubling stops: no more old pictures laid under the live one, except a faint echo when he's exhausted. But Mini Ciel can no longer filter; the flood of detail stays. Ciel and Noise are closer than they were; Mau notices them sit together. On Friday Makima takes him to an optician in Ginza, and the blindfold becomes round, very dark glasses. Headquarters reacts. Kobeni stares. Himeno's old unit partner says he looks like a man who's seen too much. Denji says he looks stupid. Thursday dawn he lies looking at her, only one of her, until she wakes and tells him to look all he likes; they're late for work. Friday night she takes the glasses off him herself: those are hers to take off.
 
 *When: Wednesday night, March 26, 1997. Inside.*
 
@@ -92,6 +92,24 @@ He's quiet.
 Mau looks at Makima, asleep. One of her. Only one.
 
 **That's all right,** he says. **I can live with too much. I couldn't live with that.** ᴹ
+
+* * *
+
+*Thursday morning.*
+
+He doesn't wake her. She wakes on her own a little after six, because she can feel him looking.
+
+She opens her eyes. He's lying on his side facing her, very close, with his head on his arm, looking at her face. Just looking. His eyes are wet.
+
+She doesn't ask. She can feel what it is.
+
+**Only one of you,** he says. ᴹ
+
+She puts her hand on his face. She wipes under one of his eyes with her thumb, and then the other. Then she takes hold of the blanket that's between them and pushes it down, all the way, off both of them, so there's nothing at all between her and his eyes in the grey light.
+
+**Then look,** says Makima. **Look all you like. There's only one.** ᴹᵏ
+
+He looks. Then he does a great deal more than look, and she lets him, and pulls him closer, and they're forty minutes late for work, and neither of them apologises to anybody.
 
 * * *
 
@@ -188,3 +206,23 @@ He puts them back on. Softer. Duller. Bearable.
 **I'm nice to you.** ᴹᵏ
 
 He doesn't argue with that. It's true.
+
+* * *
+
+*Home. Friday night.*
+
+In bed, she doesn't let him take the glasses off.
+
+She does it. She kneels up on the mattress in front of him and takes them off his face with both hands, by the arms, carefully, the way the old man in the cardigan showed her, and folds them, and puts them on the table by the bed next to her watch.
+
+The world comes in, sharp. She's the sharpest thing in it.
+
+“Those are mine to take off,” she says. “Only mine. Nobody else's.” ᴹᵏ
+
+“All right.” ᴹ
+
+“Say it.” ᴹᵏ
+
+“Only yours.” ᴹ
+
+“Good,” says Makima, and starts on the buttons of his shirt. ᴹᵏ

@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 51
 **Source episode:** S13E207
-**Continuity state:** Saturday, March 29, day thirty-four. The first whole day with the round glasses at home. She makes breakfast in his shirt and nothing else; he holds her waist from behind and won't let go, offers to order or use the Shop, turns off the gas and carries her back to bed (implied). Makima lets herself be looked after, the only way she knows: as orders. "Brush my hair." "Bring me the blanket." "Sit there." Mau knows it isn't control; she couldn't control him if she tried, and she doesn't try. It's just how she asks. He likes it. They argue about the dogs on the bed and lose to Tiramisu. Rain all afternoon; a film; I love you said without looking up from a book. Intimacy implied in the evening.
+**Continuity state:** Saturday, March 29, day thirty-four. The first whole day with the round glasses at home. She makes breakfast in his shirt and nothing else; he holds her waist from behind and won't let go, offers to order or use the Shop, turns off the gas and carries her back to bed (implied). Makima plays the chief on her own sofa: "Brush my hair." "Bring me the blanket." "Sit there." It's a Saturday game; she asks him things all week in the other voice, the one she keeps for him. He plays along, and likes it. They argue about the dogs on the bed and lose to Tiramisu. Rain all afternoon; a film; I love you said without looking up from a book. Evening: "Come here." She takes the glasses off him herself.
 
 *When: Saturday, March 29, 1997. Home, all day.*
 
@@ -73,19 +73,17 @@ He can feel her through the link. She's not reading. She hasn't read a word sinc
 
 **You ordered.** ᴹ
 
-**That's how I ask.** She turns another page she hasn't read. **Do you mind?** ᴹᵏ
+**It's Saturday,** says Makima, and turns another page she hasn't read. **On Saturdays I'm in charge.** ᴹᵏ
 
-He thinks about it while he works the brush through a knot at the back.
+**You're in charge every day.** ᴹ
 
-He doesn't mind. He knows exactly what it is. It isn't control. She couldn't control him if she tried, and she's never once tried; he'd feel it if she did. It's just the only shape she has for wanting something. Nobody ever taught her another one. For a very long time everybody who did what she wanted did it because she made them, and the words she's got left over from all that are the only words she knows.
+**On Saturdays I'm in charge of you.** ᴹᵏ
 
-So she says *brush my hair*, and what she means is *please, I'd like you to touch me for a while and I don't know how to say so*.
+He laughs, and works the brush through a knot at the back.
 
-He knows that. He can feel it. And he likes it, more than he'd be able to explain, that she says it like that to him and to nobody else.
+It's a game. They both know it. She asks him for things all week, in the other voice, the small one she keeps for him and nobody else: *can I look*, *can I come in*, *can I have the last one*. This is the office voice, brought home and put on for fun, like his shirt. The chief of the Special Division, on her own sofa, with her hair wet, giving orders to the only person in Tokyo she can't make do anything.
 
-**I don't mind,** he says. ᴹ
-
-**Good.** ᴹᵏ
+He brushes her hair. He likes the game. He likes that she only plays it with him.
 
 She leans back against his knees. The book stays open on hers, unread.
 
@@ -184,5 +182,11 @@ He can feel her contentment come up the link and meet his halfway, and somewhere
 It's an order. It's the same voice. He knows exactly what it means.
 
 He goes.
+
+She's sitting on the edge of the bed. She reaches up and takes his glasses off, the way she did last night, by the arms, and folds them and puts them by her watch. Then she takes hold of his belt and pulls him the last step, until he's standing between her knees, and looks up at him with the whole world come back sharp round her face.
+
+“Kiss me,” she says. ᴹᵏ
+
+That one isn't an order at all. He can hear the difference. He kisses her.
 
 Tiramisu, for once, is not allowed to settle anything.

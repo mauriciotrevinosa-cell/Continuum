@@ -5,9 +5,27 @@
 **Volume:** 88
 **Reading order:** 47
 **Source episode:** S13E204
-**Continuity state:** Sunday, March 23, day twenty-eight. Mau places anchors: soldiers in the shadows of the people he can't stand to be late for again. Power at the lot, Denji on a bus, Arai at his door, Kobeni through a shop window, Himeno's drawer in the cold room "in case." He tells no one but Makima. She asks how many. Six, counting Aki's. She asks whether he's going to put one in hers. He says she has Bellion. She says that's not what she asked. Afternoon matinee; evening at home.
+**Continuity state:** Sunday, March 23, day twenty-eight. Mau places anchors: soldiers in the shadows of the people he can't stand to be late for again. Power at the lot, Denji on a bus, Arai at his door, Kobeni through a shop window, Himeno's drawer in the cold room "in case." He tells no one but Makima. She asks how many. Six, counting Aki's. She asks whether he's going to put one in hers. He says she has Bellion. She says that's not what she asked. Afternoon matinee; evening at home; she runs a bath and pulls him into it.
 
 *When: Sunday morning, March 23, 1997. Tokyo.*
+
+He gets up at seven and she doesn't.
+
+She's asleep on her side with the blanket down round her hips and nothing on, the way she always sleeps now, her hair across the pillow and one hand open on the place where he was. He gets dressed in the half dark. Then he goes back and bends down and kisses her bare shoulder, once, and her hand closes round his wrist without her opening her eyes.
+
+**Where,** she says. ᴹᵏ
+
+**Errands.** ᴹ
+
+**On a Sunday.** ᴹᵏ
+
+**I'll tell you tonight. All of it.** ᴹ
+
+She thinks about that, asleep. Then she lets go of his wrist, and pulls the blanket up over her shoulder where he kissed it, as if she's keeping it, and goes back to sleep.
+
+* * *
+
+*The lot by the river.*
 
 He does it the way you'd post letters.
 
@@ -170,3 +188,15 @@ Makima looks at him for a long time. Then she takes her feet out of his lap and 
 **I know I asked.** She takes his hand. **Don't say them anyway.** ᴹᵏ
 
 He doesn't say anything else. He sits with her head on his shoulder and her hand in his, and her shadow and his shadow lying across the sofa cushion together, overlapping, so that there's no telling where one stops and the other starts.
+
+After a while she gets up without a word and goes down the hall, and he hears the bath start to run.
+
+She comes back to the doorway when it's full. She's taken her stockings off. She holds out her hand.
+
+“Get in,” she says. ᴹᵏ
+
+“Is that an order?” ᴹ
+
+“It's a bath,” says Makima, as if that settles it, and it does. ᴹᵏ
+
+The bathroom's full of steam. She stands him in the middle of it and undoes his shirt, and he undoes the zip at the back of her skirt, and they get in each other's way, and she laughs at him, low, in the steam, with her forehead against his chest. The shirt goes over the towel rail. Her blouse goes on top of it. Tiramisu puts his nose round the door to see what's happening, and Makima closes it on him with her foot, gently, without looking, and turns back to Mau with her hands already on his belt.

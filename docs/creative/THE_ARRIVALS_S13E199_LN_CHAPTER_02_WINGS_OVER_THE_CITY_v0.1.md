@@ -133,6 +133,10 @@ But up here, for now, it's very small.
 
 **I know.** He tightens his arms. **I love you.** ᴹ
 
+She turns round in his arms, inside the blanket, awkwardly, on the back of a dragon, with her knee in his ribs and her elbow in his collarbone and the wind taking her hair straight up into the dark, and kisses him. Her mouth is cold. Then it isn't.
+
+Kamish, who can feel everything that happens on his back, flies very straight and very level and pretends, with enormous dignity, that he can't.
+
 Below them, Tokyo goes on, all its windows lit, not one of them looking up.
 
 * * *
@@ -144,6 +148,16 @@ They come down into the shadow of their own building a little after one. Kamish 
 The dogs are asleep. Tiramisu opens one eye when they come in and closes it again in a way that clearly means *you went somewhere without me*.
 
 They don't go to sleep straight away.
+
+She stands in the hall with the blanket round her shoulders and her hair wrecked by the wind and her cheeks still cold from the bay, and looks at him. Then she lets go of the blanket. It drops round her feet.
+
+Under it she's in her house coat, buttoned wrong in the hurry to get out. He undoes it for her. From the top. His fingers are cold from the sky and she catches her breath at them and laughs, and takes both his hands and pushes them under her jumper against her waist, flat, to warm them, and holds them there, and watches his face while she does it.
+
+**Better than the bus,** she says again, quietly. ᴹᵏ
+
+He kisses her. She walks backwards down the hall, pulling him by the front of his shirt, past the sleeping dogs, and at the bedroom door she stops and pulls the shirt up over his head and drops it in the doorway, where Tiramisu will find it in the morning and take it to his bed as a hostage.
+
+The jumper goes next. He's the one who takes it off her.
 
 They make love that night, slowly, with the window open a crack and the cold coming in, and afterwards she falls asleep with her head on his chest. He lies awake a while longer, listening to her breathe. He doesn't check the link once.
 

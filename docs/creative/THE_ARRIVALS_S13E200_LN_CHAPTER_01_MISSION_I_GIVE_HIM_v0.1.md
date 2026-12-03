@@ -5,9 +5,41 @@
 **Volume:** 88
 **Reading order:** 42
 **Source episode:** S13E200
-**Continuity state:** Monday, March 17, day twenty-two. The meeting upstairs about the attaché: three superiors, the train, the street, the hole. Makima holds to her report and gives them the cover for the shadows: Mau's contract was to obtain a Devil's heart, which is why what serves him calls him king. Under the table Mau flirts with her over the link, and when one superior proposes moving him out from under her he says what he says about the morning; she almost laughs and calls him an idiot over the link, and one man notices her mouth. After the meeting Makima arranges for Kishibe to train Denji and Power. Denji and Power come up to her office and ask why she treats the attaché so well. "Mission I give him, mission he completes." If they find the Gun Devil there's a good chance Mau kills it. Denji hates that.
+**Continuity state:** Monday, March 17, day twenty-two. They wake up with nothing on and Tiramisu holding Mau's shirt hostage; she won't let him get up, and they're nearly late. The meeting upstairs about the attaché: three superiors, the train, the street, the hole. Makima holds to her report and gives them the cover for the shadows: Mau's contract was to obtain a Devil's heart, which is why what serves him calls him king. Under the table Mau flirts with her over the link, and when one superior proposes moving him out from under her he says what he says about the morning; she almost laughs and calls him an idiot over the link, and one man notices her mouth. After the meeting Makima arranges for Kishibe to train Denji and Power. Denji and Power come up to her office and ask why she treats the attaché so well. "Mission I give him, mission he completes." If they find the Gun Devil there's a good chance Mau kills it. Denji hates that.
 
-*When: Monday morning, March 17, 1997. Public Safety headquarters, the top floor.*
+*When: Monday morning, March 17, 1997. Home, then Public Safety headquarters.*
+
+The alarm goes at half past six and Makima puts her hand out from under the blanket and turns it off without looking, and puts the hand back on his chest, and doesn't move.
+
+Neither of them has anything on. The window's still open a crack from last night and the room is cold, and the bed isn't, and that seems to be the deciding factor.
+
+**Meeting,** says Mau. **Ten o'clock. Three men. A long table.** ᴹ
+
+**I know what's at ten o'clock.** ᴹᵏ
+
+**You have to get up.** ᴹ
+
+**You have to get up. You have to find your shirt.** ᴹᵏ
+
+He lifts his head. His shirt is not in the doorway where it was dropped. It's in Tiramisu's bed in the hall, under Tiramisu, who is lying on it with his chin on his paws and the expression of a dog who has taken a hostage and will be negotiating terms.
+
+**He's got it,** says Mau. ᴹ
+
+**Then you'll have to stay here,** says Makima reasonably, and rolls over onto him, warm all down the length of him, and puts her elbows either side of his head and her hair falls round both their faces like a curtain, and she looks down at him from very close with the face nobody at Public Safety has ever seen. **Five minutes.** ᴹᵏ
+
+**You said that on Saturday.** ᴹ
+
+**I meant it on Saturday.** She kisses him. **Stay.** ᴹᵏ
+
+He stays.
+
+It isn't five minutes. She's in the shower at twenty past seven, swearing, and he's in the hall in his trousers trying to get his shirt back from a dog who has decided it's his now, and the dogs have to make do with the short walk, and they get to headquarters at four minutes to ten with her hair still damp at the ends under the collar of her coat.
+
+She's perfectly composed by the time the lift opens. He's always slightly amazed by it.
+
+* * *
+
+*Public Safety headquarters, the top floor.*
 
 There are three of them, and they've chosen a room with a long table so that there will be a great deal of table between them and her.
 
@@ -121,9 +153,9 @@ Then she turns round and hits him in the chest with the flat of her folder. Not 
 
 “I know.” He's grinning. She can't see his eyes under the cloth, but she can see the grin, and she can feel it all the way down the link. “I felt it. It was the best thing that happened in that room.” ᴹ
 
-She hits him again with the folder. Then she lets the folder drop to her side and leans against him, just for the two floors it takes the lift to go down, her forehead against his shoulder.
+She hits him again with the folder. Then she lets the folder drop to her side and takes hold of the front of his coat with her other hand and pulls him down and kisses him, hard, for the two floors it takes the lift to go down, with the folder squashed between them and the numbers going past over the door.
 
-**I love you,** she says. **You idiot.** ᴹᵏ
+**I love you,** she says, against his mouth. **You idiot.** ᴹᵏ
 
 **I know.** ᴹ
 

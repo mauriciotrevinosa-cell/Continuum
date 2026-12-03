@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 44
 **Source episode:** S13E202
-**Continuity state:** Wednesday, March 19, day twenty-four. Mau spends the morning on reports at Makima's side and is bored by ten. She sends him after a Devil in the old Shinagawa sewers that has killed two technicians and a hunter. He kills it alone, unseen, and comes back by mid-afternoon from the sewers without a speck on him, and with a smile. Denji, with a day off from Kishibe for healing, is in Makima's office trying to talk to her. Mau sits down, finishes his reports, hers and the Division's pending ones in a few minutes, squares them on her desk and says: "Well, since we're done, you can go now, Denji." Denji goes, furious. Evening: the "I love you" game over the link; dinner; they go to bed early.
+**Continuity state:** Wednesday, March 19, day twenty-four. Mau spends the morning on reports at Makima's side and is bored by ten. She sends him after a Devil in the old Shinagawa sewers that has killed two technicians and a hunter. He kills it alone, unseen, and comes back by mid-afternoon from the sewers without a speck on him, and with a smile. Denji, with a day off from Kishibe for healing, is in Makima's office trying to talk to her. Mau sits down, finishes his reports, hers and the Division's pending ones in a few minutes, squares them on her desk and says: "Well, since we're done, you can go now, Denji." Denji goes, furious. Evening: the "I love you" game over the link; dinner; the sock; bed. Thursday 20 March is the spring equinox holiday: they stay in bed till eleven, he buys botamochi from the shop downstairs, she has never had a grave to visit, and they fall asleep on the sofa with her lying on top of him. Friday 21: at the lot Kishibe asks Mau where he was born. "I don't know." Evening: she kisses him in the car park before he starts the engine.
 
 *When: Wednesday morning, March 19, 1997. Makima's office.*
 
@@ -161,6 +161,16 @@ Makima turns the page of the report she's reading.
 
 Mau doesn't say anything. He doesn't need to. She can feel it.
 
+She puts the report down. She gets up, and goes to the door, and checks that it's shut, properly, the latch in. Then she comes back round the desk and stands in front of him, where he's still standing with his hands in his pockets, and takes hold of his tie.
+
+“Come here,” she says. ᴹᵏ
+
+He comes here. She kisses him, in the middle of her office, at a quarter to four on a Wednesday afternoon, with the Division's whole week of paperwork squared on the corner of her desk beside them.
+
+“What was that for?” he says. ᴹ
+
+“The raccoon dog,” says Makima, and lets go of his tie, and sits back down, and picks up the report, and doesn't look up again until five. ᴹᵏ
+
 * * *
 
 *Evening. Home.*
@@ -177,6 +187,116 @@ Two stations later she says it first. He says it back. At the next station a wom
 
 At home the dogs are waiting. Tiramisu has eaten one of Mau's socks. Makima says it's his own fault for leaving it where Tiramisu could reach it. Mau says Tiramisu can reach everywhere. They argue about it all the way through making dinner, cheerfully, while the dogs watch every movement of every knife.
 
-They go to bed early.
+She wins the argument about the sock by taking his shirt.
 
-They don't go to sleep early.
+Not the one he's wearing. Not at first. The clean one, off the back of the chair, and she puts it on over her own clothes and stands in the kitchen in it with the sleeves hanging over her hands and says that if Tiramisu can have his things then so can she, and that's fair, and that's the end of it.
+
+He looks at her in his shirt for a while.
+
+“You're wearing it over your clothes,” he says. ᴹ
+
+“Yes.” ᴹᵏ
+
+“That's wrong.” ᴹ
+
+She looks back at him. Then, without taking her eyes off his, she reaches up inside the shirt and starts on the buttons of her blouse underneath it.
+
+They don't finish the washing up.
+
+They go to bed early. They don't go to sleep early. The last thing he hears before he stops hearing anything but her is Tiramisu, in the hall, settling down on the sock with a long satisfied sigh.
+
+* * *
+
+*Thursday, March 20. The spring equinox. A holiday.*
+
+Nobody has to be anywhere.
+
+He wakes at seven out of habit and lies there. She's asleep on her front with her face in the pillow and one arm flung across him and the blanket down round her waist, and there isn't anything between his side and hers but warmth. Neither of them got as far as anything to sleep in. They seldom do any more.
+
+He doesn't move. He lies there and looks at the line of her back in the grey light from the curtain, and listens to her breathe, and to the dogs breathe, and to the city outside being quieter than it's ever been on a weekday, and finds he doesn't want to do anything else.
+
+She wakes at nine. She doesn't open her eyes. She just moves her hand on his chest, slowly, as if she's checking he's there, and then moves the rest of herself, closer, until she's lying half on top of him with her face in his neck.
+
+**It's a holiday,** she says. ᴹᵏ
+
+**I know.** ᴹ
+
+**Then stay where you are.** ᴹᵏ
+
+They get up at eleven. Not before.
+
+He goes down to the shop on the corner for something for breakfast and comes back with a box of botamochi, because the old woman behind the counter put it in his hands and told him it was the equinox and everybody eats them on the equinox, and he didn't know how to say no to her. Rice and sweet bean paste, round and heavy and sticky, six of them in a row.
+
+Makima, at the kitchen table in his shirt, looks at the box.
+
+“The equinox,” she says. ᴹᵏ
+
+“She said everybody eats them.” ᴹ
+
+“They do. They take them to the graves. It's the week you visit your family's graves. You clean the stones and leave food and light incense, and then you take the rest home and eat it.” ᴹᵏ
+
+She takes one out of the box and looks at it.
+
+He waits. He can feel her not saying something.
+
+“I've never had a grave to visit,” she says. “Not one. Nobody I belonged to that's in the ground.” She bites into the botamochi. “I used to watch people going, with their buckets and their flowers. On the trains. I used to wonder what it was like, to have somebody to clean a stone for.” ᴹᵏ
+
+“And now?” ᴹ
+
+She chews. She looks at him across the table, in his shirt, with sweet bean paste on her thumb.
+
+“Now I'd rather have somebody I don't have to,” says Makima. ᴹᵏ
+
+She licks the bean paste off her thumb. Then she eats a second one, and a third, and makes him eat the other three, and the dogs sit round the table in a ring and get nothing, and are outraged.
+
+In the afternoon they lie on the sofa. He's on his back along it and she's lying on top of him, full length, with her ear on his chest and her feet on his shins and a book open on his stomach that neither of them is reading. The window's open. Somebody a few balconies down is beating a futon. The dogs are asleep.
+
+At some point she falls asleep like that. At some point after that, so does he.
+
+When he wakes up the light has gone gold and she's still there, heavy and warm and breathing slowly, and the book has slid onto the floor, and the old dog is sitting beside the sofa looking at them both with the patient expression of an animal who would like his dinner but is prepared to wait.
+
+* * *
+
+*Friday, March 21. The lot by the river.*
+
+He drives Denji and Power to the lot again in the morning. Denji doesn't speak to him the whole way. Power talks enough for both of them.
+
+Kishibe breaks them three times before ten. Then, while they're lying in the gravel drinking blood out of plastic packets, he walks over to the car where Mau is standing, and stops two steps away, the way he did on Tuesday, and lights a cigarette.
+
+“Where were you born?” he says. ᴷⁱ
+
+It's an ordinary question. It's the kind of thing a man asks another man while he's lighting a cigarette.
+
+Mau thinks about it. He thinks about the rock in the sea on the first morning, and before that, nothing he could put a name to, not in this world.
+
+“I don't know,” he says. ᴹ
+
+Kishibe looks at him through the smoke.
+
+“Everybody knows where they were born,” he says. ᴷⁱ
+
+“I don't.” ᴹ
+
+Kishibe doesn't say anything else. He smokes the cigarette down to the end, looking at Mau, and then he drops it in the gravel and puts it out with his heel and goes back to breaking Denji's arms.
+
+He doesn't ask again. But Mau feels him not asking, all morning, the way you feel somebody standing behind you in a queue.
+
+* * *
+
+*Friday evening. The car park under headquarters.*
+
+She works late. He waits in the car.
+
+She comes down at eight, with her bag and her coat over her arm, across the dim concrete under the strip lights, between the pillars, and gets in the passenger side and shuts the door, and doesn't put her seatbelt on.
+
+He reaches for the key.
+
+She puts her hand over his on the key and stops him. Then she leans across the gearstick in the half dark and kisses him, slowly, with her hand still on his, for long enough that the strip light over the next bay flickers and goes out and neither of them notices.
+
+“Now,” she says, and sits back, and puts her seatbelt on. ᴹᵏ
+
+“What was that for?” ᴹ
+
+“It's been a long day,” says Makima. “And there's nobody down here.” ᴹᵏ
+
+He starts the car. She's asleep on his shoulder before they're out of Chiyoda.

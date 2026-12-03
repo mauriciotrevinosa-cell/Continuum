@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 43
 **Source episode:** S13E201
-**Continuity state:** Tuesday, March 18, day twenty-three. Kishibe's first morning with Denji and Power on an empty lot by the river: he breaks Denji's neck before saying good morning, and feeds them blood to show them what they are. Mau has brought them, at Makima's order, and stays at the edge. Kishibe throws a knife at him without warning; it stops in the air and drops. Kishibe asks what he is. "Her attaché." Kishibe: not a Devil, not a fiend, and nothing that should be standing up. He decides to keep an eye on him. Afternoon: Aki in hospital with the Curse sword across his knees, counting what the Fox and Curse contracts have cost him and the two years the Curse left him. Mau visits; neither of them says much.
+**Continuity state:** Tuesday, March 18, day twenty-three. Kishibe's first morning with Denji and Power on an empty lot by the river: he breaks Denji's neck before saying good morning, and feeds them blood to show them what they are. Mau has brought them, at Makima's order, and stays at the edge. Kishibe throws a knife at him without warning; it stops in the air and drops. Kishibe asks what he is. "Her attaché." Kishibe: not a Devil, not a fiend, and nothing that should be standing up. He decides to keep an eye on him. Afternoon: Aki in hospital with the Curse sword across his knees, counting what the Fox and Curse contracts have cost him and the two years the Curse left him. Mau visits; neither of them says much. Night: Makima finds Kishibe's knife in Mau's coat and puts it by the keys. She knows about Aki's two years already. She climbs into Mau's lap on the sofa and tells him never to stand still for a knife again, and doesn't let him answer.
 
 *When: Tuesday morning, March 18, 1997. An empty lot by the river.*
 
@@ -182,3 +182,63 @@ Mau stands up. At the door he stops, the way people do when there's one more thi
 He goes. Aki sits looking at the lighter.
 
 After a while he puts the cigarette back in the pack, and the pack back in the drawer, and puts the lighter on top of it, where he'll know where it is.
+
+* * *
+
+*Home. Night.*
+
+She's late. The meeting with the long table went on into the evening, and he's fed the dogs and walked them and started the rice by the time he hears her key.
+
+She doesn't say hello. She comes into the kitchen with her coat still on and puts her hand straight into the right-hand pocket of his coat where it's hanging on its hook by the door, the second hook, the one she gave him, and takes out Kishibe's knife.
+
+She knew it was there. Of course she did. She felt him put it there at nine o'clock this morning.
+
+She stands in the kitchen doorway turning it over in her fingers. It's a plain knife, nothing special, a hunter's knife with the black worn off the handle where a thumb's been resting on it for years.
+
+“He gave you a present,” she says. ᴹᵏ
+
+“He said he had more.” ᴹ
+
+“He has. He keeps them in his boots.” She weighs it in her hand. “He's never given one to anybody. He usually leaves them in people.” ᴹᵏ
+
+She puts it on the little shelf by the door, beside the dish where the keys go. Point to the wall. Then she takes her coat off and hangs it on the first hook, beside his.
+
+“Aki,” she says. ᴹᵏ
+
+He doesn't say *two years*. He promised Aki. But she isn't Denji and she isn't Power, and he can feel that she already knows; she knew before the doctor did. She's known what the Curse costs since the day she signed Aki's contract.
+
+“I know,” she says, before he can decide what to say. ᴹᵏ
+
+He feels something go through her when she says it. Not sorrow. Something cooler than that, and more careful, a thing put away in a drawer and the drawer shut. He doesn't like it. He doesn't say so. He files it, the way he files the things she does that he doesn't understand yet.
+
+* * *
+
+Later, on the sofa, with the dogs asleep in a heap and the rice eaten, she gets up from her end and comes and sits in his lap.
+
+She doesn't ask. She never asks for this. She just turns round and sits down across his knees, sideways, with her back against the arm of the sofa and her legs over his, and puts her arms round his neck, and looks at him from six inches away.
+
+“You stood there with your hands in your pockets,” she says. “While he threw a knife at your face.” ᴹᵏ
+
+“It couldn't touch me.” ᴹ
+
+“I know it couldn't touch you.” ᴹᵏ
+
+“Then—” ᴹ
+
+“Don't do it again.” ᴹᵏ
+
+He looks at her. She isn't joking. Down the link there's something small and cold and very old in her, curled up tight, the thing from the train: a woman finding out, late in a very long life, what it's like to watch somebody you can't afford to lose stand still in front of something sharp.
+
+“All right,” he says. ᴹ
+
+“Say it properly.” ᴹᵏ
+
+“I won't stand still for a knife again.” ᴹ
+
+“Good.” ᴹᵏ
+
+She kisses him. She keeps her arms round his neck while she does it, and shifts, and turns, until she isn't sitting sideways on his knees any more but astride them, facing him, with her knees either side of his hips and her hands in his hair. Tiramisu lifts his head from the heap, assesses the situation, and puts it down again with a sigh.
+
+Mau's hands find her waist. Then the hem of her shirt. He pulls it free of her skirt, slowly, and she lets go of his hair long enough to lift her arms.
+
+She doesn't let him say anything else after that.

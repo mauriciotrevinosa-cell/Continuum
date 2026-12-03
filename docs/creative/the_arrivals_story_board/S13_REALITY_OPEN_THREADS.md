@@ -24,6 +24,7 @@ Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y 
 9. **El depto es el canon del cap. 80:** segundo y tercer piso de un edificio viejo de piedra, con paredes de libreros y sin elevador. El tercer piso es el cuarto largo y vacío.
 10. **Cuartel general:** la oficina de Makima está en el tercer piso (V88 #50), la tetera y la cantina en el primero, las juntas del Director en el sexto. La escalera de atrás (con el foco fundido) va entre el segundo y el tercero.
 11. **Recuerdos de antes:** vagos, como un sueño al despertar; se conocen desde hace años pero no ubican la Casa (Mauri, 2026-12-03). **Mau no ve colores en la Casa, pero en Reality sí.** Solo Mau ve la energía maldita. El link transmite sentimientos y habla deliberada, no pensamientos.
+11b. **Six Eyes + sentidos de Maki (Mauri, 2026-12-03; kit V83 #3).** Sin lentes, Mau ve cómo están dispuestos y cómo se mueven los átomos, los cambios de carga eléctrica y el inicio de una técnica. Con el cuerpo siente temperatura, peso, presión, vibración y aire. Lo hace en 360°, a kilómetros, cada cosa a la vez. Los lentes lo atenúan en días normales; al quitárselos, todo está disponible. Usarlo en escenas de pelea, de calle y también en las íntimas ("de ti sí").
 12. **Calidad antes que velocidad.** Nada de relleno; la historia manda. Las ideas de Mauri se expanden; no son guion.
 13. **Reportes sin spoilers.** EPUB solo cuando Mauri lo pida. El recuadro del final va en español.
 

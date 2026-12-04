@@ -787,11 +787,23 @@ She makes a sound.
 
 “Ask,” he says. ᴹ
 
-“Here,” she says. Her voice isn't level at all now. She takes his hand and puts it where she means, and then, because he waits, because he's going to make her say it, she says it, out loud, in words she has never once in her life said to anybody, and he does exactly that, and tells her what he sees while he does, every bit of it, the warmth coming up under her skin wherever his mouth goes, her fingers opening and closing on his shoulders, her lip caught in her teeth under the black cloth.
+“Here,” she says. Her voice isn't level at all now. She takes his hand and puts it against her breast. Under his palm he feels her draw in a breath and hold it.
 
-She asks three more times.
+He takes his time about moving closer. The cloth has slipped high over one cheekbone. He smooths it down with the back of a finger, and she turns her face toward the touch.
 
-The last time she doesn't say *please*. She doesn't need to. He can hear it in how she asks.
+“Your mouth,” she says. Then, as if the second part has only just occurred to her, “Stay there a while.” ᴹᵏ
+
+He kisses her where she's asked him to. Her fingers close on his shoulder, and he can see a rush of heat travel down the skin under the necklace. He tells her where it starts. She says that's impossible, which comes out very evenly considering the way her grip has tightened.
+
+“What else?” she asks. ᴹᵏ
+
+“Your left hand's trying to pull my shirt apart.” ᴹ
+
+She lets go of the cloth bunched in her fist. Then she slides her hand inside the open collar instead. Her palm is so warm against his back that he takes a second to answer when she asks him to come closer again.
+
+“Your turn,” she says. Her lips brush him when she speaks. “Tell me what you want.” ᴹᵏ
+
+He wants her to kiss him. He says it out loud, because she asked, and puts a hand at her waist. She doesn't get the angle right at first. He feels her smile when their mouths finally meet.
 
 When she finally pulls the cloth off herself, her eyes are wet at the corners and bright and furious and laughing all at once, and the first thing she looks at is him.
 
@@ -809,7 +821,7 @@ She lets him see.
 
 * * *
 
-Afterwards she lies on him in the dark with her ear on his heart.
+Afterwards she reaches behind him to straighten the pillow, then ends up with her arm under it and his head resting on her wrist. He starts to shift so she can have the arm back. She nudges the pillow a little higher with her free hand and tells him she's comfortable. For once, he's the one who takes up the whole middle of the bed.
 
 “August,” she says. ᴹᵏ
 

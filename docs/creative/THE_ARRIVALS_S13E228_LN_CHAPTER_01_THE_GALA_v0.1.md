@@ -363,7 +363,21 @@ She takes another step. It's small enough that he can follow it by the warmth of
 
 He looks at her. “I found something better to look at.” ᴹ
 
-He gets the rest of the step right. She kisses him for it and backs him the short distance to the bed herself. When he nearly sits on the bow tie she takes it out from under him and throws it past the dress, toward the door. They make love with the comb still on the dresser.
+He gets the rest of the step right. She kisses him for it. He starts to step back and feels her toes curl on top of his bare foot.
+
+“That's twelve,” he says. ᴹ
+
+“That one was on purpose.” ᴹᵏ
+
+She leaves her foot there. He can feel the warmth of it, the slight shift of her weight as she rises to kiss him again. This time he keeps one hand where she put it and slides the other up her back. She catches her breath against his cheek when he finds the faint ridge the dress left where it was tightest. He follows it with the pad of his thumb and feels her settle more heavily against him.
+
+“Do we have to finish the dance?” he asks. ᴹ
+
+She reaches past him for the bow tie on the bed. For a second he thinks she's going to put it back on him. She draws it across his shoulder, then kisses the place the silk passed over. The tie falls out of her hand when she pushes him down onto the mattress.
+
+“You finished it,” she says, and follows him. ᴹᵏ
+
+They make love with the comb still on the dresser.
 
 Later she puts her feet on his shins. He gets a thumb into the sore place under her arch and she makes such a pleased sound that he does it again. From there he can see the comb still on the dresser, its teeth turned out where he left them.
 

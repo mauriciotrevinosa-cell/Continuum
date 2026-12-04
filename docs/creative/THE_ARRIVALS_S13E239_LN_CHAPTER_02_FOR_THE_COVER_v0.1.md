@@ -253,8 +253,6 @@ She takes his left hand, and turns it over, and puts the ring on his finger, slo
 
 They sit at the kitchen table with their hands together on the wood, between the file and the hydrangeas, two plain gold rings side by side.
 
-Later, neither of them takes them off for bed. Nobody says *we should take them off*; nobody says anything. In the dark she lies on her side facing him with her left hand on his chest, and he can feel the ring there, a small cool circle against his skin, warming. She kisses him. He finds the buttons of her nightdress. The ring catches once in his hair, and she laughs, and doesn't take it off for that either. They make love with the rings on, for the cover, and neither of them says *for the cover* once.
-
 Nobody says anything.
 
 Down the link there's something so big that neither of them will look at it. He can feel her not looking at it. He can feel himself not looking at it. It's there between them on the table like a third person, very large and very quiet and very patient, and they both sit there and look carefully at the rings and not at it, because if either of them looked at it they would have to say what it was, and it isn't time.
@@ -285,7 +283,17 @@ He gets in beside her.
 
 Neither of them takes them off.
 
-She turns over. She puts her back against his chest, the way she does, and pulls his arm over her, and finds his left hand in the dark, and laces her fingers into his, so the two rings are side by side against the front of her, against his shirt, over her heart.
+Makima puts her left hand on his chest. The gold is cool against his skin. He can feel it warm a little at a time as she moves her palm. When he turns to kiss her the ring catches in his hair, and the first sound she makes is a laugh right into his mouth.
+
+“Wait.” He takes her by the wrist and brings her hand away just enough to free the strand. Then he puts it back where it was. “There.” ᴹ
+
+She lifts it again, more carefully this time, and lays it along the back of his neck. “Do you want me to leave it on?” ᴹᵏ
+
+He looks down at her hand, then up at her. “Yes.” ᴹ
+
+The answer changes her face. She's still looking at him when she reaches for the hem of the shirt, and he helps her get it over her head without catching anything else in the ring. They make love with the rings on.
+
+Later she turns over and puts her back against his chest. She draws his arm around her, finds his left hand in the dark and laces their fingers together, so the two rings lie side by side over her heart.
 
 **For the cover,** she says, very quietly. ᴹᵏ
 

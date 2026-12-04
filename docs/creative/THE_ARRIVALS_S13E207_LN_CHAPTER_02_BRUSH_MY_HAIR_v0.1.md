@@ -225,7 +225,19 @@ She undoes the button. When he gets the last strand free she covers his hand wit
 
 **There,** she says, very quietly down the link. **A little longer.** ᴹᵏ
 
-He lets her set the pace. When she bends to kiss him again, he reaches back to move her watch out of the way. She catches him doing it and puts the glasses next to it herself, farther from the edge this time. They make love with the watch and the glasses safely out of reach. Neither of them checks where anything is after that.
+He stays there. When she bends for his mouth, he turns just far enough to kiss the place where her collar has fallen open. She slides a hand from his waist to his shoulder, then up into his hair. Her other hand has found his wrist again. Each time he thinks she's about to move him somewhere else, she holds him exactly where he is.
+
+“How long is a little longer?” he asks. ᴹ
+
+“I'll let you know.” ᴹᵏ
+
+He lifts his mouth just off her skin. Through the link he feels her anticipation, bright and immediate. He keeps still until she cracks one eye open at him.
+
+“You asked me to stay there.” ᴹ
+
+Makima laughs. She winds one lock of his hair round her finger and leans in until she can speak right beside his ear. “Now I'd like a kiss.” ᴹᵏ
+
+He gives her one, then reaches back to move her watch farther onto the table. She catches him doing it and shifts the glasses herself. They make love with both out of reach. Neither of them checks where anything is after that.
 
 * * *
 

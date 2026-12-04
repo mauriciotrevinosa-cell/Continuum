@@ -189,7 +189,17 @@ He puts one hand on the back of her thigh to help her get her knee past the cush
 
 He has to take a breath before he can answer. “You're going to miss the podium.” ᴹ
 
-She finds the remote without taking her eyes off him and turns the sound down. He takes it from her hand and puts it beside his leg. They make love on the sofa while the winners climb onto the podium.
+She finds the remote by touch and turns the sound down. Before she can put it aside he takes it and pauses the tape. The television freezes on a man's hand halfway to taking off his headset.
+
+“What if I need a replay?” she asks. ᴹᵏ
+
+He tucks the remote between the cushions on his side. “Ask me.” ᴹ
+
+Her gaze goes from his face to his hand, which is still warm against the back of her thigh. She brings one knee farther up the cushion until there's very little space between them, and waits to see what he does with the invitation. He kisses her just below the angle of her jaw. She tilts her head for more and ends up with her fingers hooked in the seam of his sleeve.
+
+“Again,” she says. ᴹᵏ
+
+He kisses her in the same place. She reaches down between the cushions and thumbs the play button while he's distracted. When he hears the commentator again he has no idea what the man is saying. They make love on the sofa while the winners climb onto the podium.
 
 * * *
 

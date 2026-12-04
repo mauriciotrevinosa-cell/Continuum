@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 39
 **Source episode:** S13E198
-**Continuity state:** Saturday, March 15, day twenty, at home. They wake up together with nothing on; the morning goes the way their mornings go. They shower together (implied). Mau still checks the link, though less often. All eight dogs drag them out to the park, where the old man from the next balcony sees them holding hands and tells them it's about time. Aki calls about the funeral tomorrow; Himeno's body will be there. Makima lets Mau stay close and tells him it can last as long as it needs to. Evening: a film on television and an early night.
+**Continuity state:** Saturday, March 15, day twenty, at home. They wake up together with nothing on; the morning goes the way their mornings go. They shower together (implied). Mau still checks the link, though less often. All eight dogs drag them out to the park, where the old man from the next balcony sees them holding hands and tells them it's about time. Aki calls about the funeral tomorrow; Himeno's body will be there. Makima lets Mau stay close and tells him it can last as long as it needs to. Evening: a film on television and an early night. After Aki's call Mau says Aki heard him and must know; Makima: most likely, but he won't say anything; he keeps what he notices to himself.
 
 *When: Saturday morning, March 15, 1997. Home.*
 
@@ -129,7 +129,25 @@ Makima tells him. There's a pause on the line.
 
 Another pause. Then Aki says thank you, very formally, and hangs up.
 
-Makima comes back and sits down next to him. The dogs rearrange themselves to make room. She doesn't say anything for a while.
+Makima comes back and sits down next to him. The dogs rearrange themselves to make room.
+
+“He heard me,” Mau says. ᴹ
+
+“Yes.” ᴹᵏ
+
+“Saturday afternoon. On your sofa.” He looks at the phone on the kitchen wall, as if Aki were still in it. “He knows.” ᴹ
+
+Makima thinks about it. Not long.
+
+“Most likely,” she says. “He isn't a stupid man. He's a careful one.” ᴹᵏ
+
+“Is he going to say anything?” ᴹ
+
+“No.” She says it the way she'd read out a forecast. “Not tomorrow. Not next week. Not unless somebody makes him. He'll put it with all the other things he notices and doesn't say.” She leans back into the sofa, against his arm. “He has a great deal of room for those.” ᴹᵏ
+
+Mau thinks of the level voice on the line, holding the heavy thing very carefully so as not to drop it. A man like that doesn't pick up anything else he doesn't have to. Not this week.
+
+She doesn't say anything else for a while.
 
 “You're still very close,” she says eventually. ᴹᵏ
 

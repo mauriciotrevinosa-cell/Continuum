@@ -199,11 +199,11 @@ She reaches back without turning round and takes his hand and pulls his arm over
 
 “Kyoto.” ᴹ
 
-“I've got the window,” she says. ᴹᵏ
+“You'll be in the seat by the window.” ᴹᵏ
 
-“You always take the window.” ᴹ
+“You gave me the window.” ᴹ
 
-“I like watching things go past,” says Makima. “All the way to Kyoto. And you next to me, looking past me at them.” She's quiet a moment. “I like watching you look at things.” ᴹᵏ
+“So you can see,” says Makima. “All the way. Everything going past.” She's quiet a moment. “I like watching you look at things.” ᴹᵏ
 
 He puts his mouth to the back of her neck.
 
@@ -217,7 +217,7 @@ She turns over in his arms, finally, and looks at him in the dark, very close, a
 
 They make love that way, the last night before the train, unhurried, with nothing at all to be afraid of.
 
-Afterwards she falls asleep in his arms. He lies awake a while, with her breathing against his chest and the tickets on the table by the keys, the window seat on top, and thinks about the train, and her by the window with her cheek near the glass, and everything going past.
+Afterwards she falls asleep in his arms. He lies awake a while, with her breathing against his chest and the tickets on the table by the keys, the window seat on top, and thinks about the train, and the window, and everything going past.
 
 He doesn't know yet. Neither of them does.
 

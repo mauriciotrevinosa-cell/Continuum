@@ -49,13 +49,13 @@ She kisses him. Her hair comes down round both their faces like a curtain and sh
 
 Tiramisu leaves the doorway in protest.
 
-They make love in the grey light, for the first time since the train, with her hair all over the pillow and her hands in his, and she tells him when she wants him closer, and laughs when the old bed creaks, and doesn't stop. Afterwards they lie there tangled, getting their breath back, and she says into his neck, *less than yesterday*, about the checking, and he laughs. The rest of the morning goes the way their mornings go: slowly, with the blanket on the floor.
+They make love in the grey light, slowly, with her hair all over the pillow and her hands in his, and she tells him when she wants him closer, and laughs when the old bed creaks, and doesn't stop. Afterwards they lie there tangled, getting their breath back, and she says into his neck, *less than yesterday*, about the checking, and he laughs. The rest of the morning goes the way their mornings go: slowly, with the blanket on the floor.
 
 * * *
 
 *Later that morning.*
 
-The shower is too small for two people. They establish this thoroughly. She backs him against the tiles with the water coming down on both of them and kisses him with her wet hair stuck to his chest, and he lifts her, and the shower is too small for that too, and they establish that as well. They try. They laugh too much. The hot water runs out halfway through the trying and neither of them notices it's gone cold until they're both shivering, and they come out laughing. Makima gets soap in her eye and blames him for it. He points out that he was nowhere near her eye. She points out that this is exactly why it's his fault. By the time they get out, the bathroom mirror is completely fogged and the hall floor is wet and the grey dog has come to investigate the noise and is standing in the doorway with its head on one side.
+The shower is too small for two people. They establish this thoroughly. She backs him against the tiles with the water coming down on both of them and kisses him with her wet hair stuck to his chest, and he lifts her, and the shower is too small for that too, and they establish that as well. They make love there anyway, against the tiles, until the hot water runs out and neither of them notices it's gone cold, and they come out shivering and laughing. Makima gets soap in her eye and blames him for it. He points out that he was nowhere near her eye. She points out that this is exactly why it's his fault. By the time they get out, the bathroom mirror is completely fogged and the hall floor is wet and the grey dog has come to investigate the noise and is standing in the doorway with its head on one side.
 
 Makima wraps herself in a towel and goes to find something to wear. Mau stands in the fogged-up bathroom for a moment longer.
 
@@ -183,6 +183,6 @@ She finds his hand under the blanket. He thinks she's going to put it back again
 
 “Closer than that.” ᴹ
 
-The blanket slides to their waists, and he pulls it back up over both of them and holds her instead, because tomorrow is the funeral, and that's what she wants tonight, and what he wants too. When she reaches for more of it with one cold foot, he pulls it up over her shoulder. She catches his hand before he can take it back and tucks it under her chin. The next time she opens her eyes he's asleep.
+The blanket slides to their waists and they make love with it tangled round their legs. Afterwards, when she reaches for it with one cold foot, he pulls it up over her shoulder. She catches his hand before he can take it back and tucks it under her chin. The next time she opens her eyes he's asleep.
 
 Tomorrow is the funeral.

@@ -243,6 +243,6 @@ Her blouse goes on the floor beside his shirt.
 
 She takes his hand again, the one she's been holding all night, and sits down on the edge of the bed, and draws him down after her by it.
 
-They make love for the first time since the train with the lamp off and her hand flat on his chest the whole time, over his heart, as if she's counting it. Once, halfway, she stops and holds his face in both hands and just looks at him, and he lets her. Then she says *closer*, very quietly, and he comes closer.
+She pulls the blanket over both of them. He can feel, under everything, that she wants him, a little, the way you'd feel warmth under a cold floor; and he feels her decide. Not tonight. Not on the day of the train, with Himeno lying under a sheet across the city. Tonight she only wants his skin against hers, all of it, with nothing in between, and his heart under her hand. She lies against him with her palm flat on his chest the whole time, over his heart, as if she's counting it. Once she lifts her head and holds his face in both hands and just looks at him, and he lets her. Then she says *closer*, very quietly, and he comes closer, into her arms, and that's all, and it's enough.
 
-Afterwards she falls asleep on him, still holding on. And for the rest of the night, neither of them checks on anything at all.
+She falls asleep on him like that, still holding on. And for the rest of the night, neither of them checks on anything at all.

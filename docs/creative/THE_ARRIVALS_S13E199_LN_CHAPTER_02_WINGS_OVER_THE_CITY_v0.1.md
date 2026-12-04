@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 41
 **Source episode:** S13E199
-**Continuity state:** Sunday night, March 16, day twenty-one, at home and then above Tokyo. Mau gives two of his shadows to Makima, Bellion and Kamish, so that somebody of his answers to her whenever he can't get there. He keeps Igris and Beru; Beru refuses outright to be anywhere but with his king. Makima accepts them as hers. Close to midnight they slip out and fly over the city on Kamish, with Mau bending every line of sight off them. They make love when they get home.
+**Continuity state:** Sunday night, March 16, day twenty-one, at home and then above Tokyo. Mau gives two of his shadows to Makima, Bellion and Kamish, so that somebody of his answers to her whenever he can't get there. He keeps Igris and Beru; Beru refuses outright to be anywhere but with his king. Makima accepts them as hers. Close to midnight they slip out and fly over the city on Kamish, with Mau bending every line of sight off them. They come home and undress and lie skin to skin, and don't make love: not the night of the funeral. *Tomorrow.*
 
 *When: Sunday night, March 16, 1997. Home, then over Tokyo.*
 
@@ -159,6 +159,6 @@ He kisses her. She walks backwards down the hall, pulling him by the front of hi
 
 The jumper goes next. He's the one who takes it off her.
 
-They make love that night, slowly, with the window open a crack and the cold coming in, and afterwards she falls asleep with her head on his chest. He lies awake a while longer, listening to her breathe. He doesn't check the link once.
+They don't make love that night. He could; she'd let him; he can feel her want to, a little, under the cold and the laughter from the sky. And under that, in both of them, the small hall this morning, and the body under the sheet, and Aki's face. She feels him feel it. She pulls him down on to the bed and pulls the covers over both of them, skin to skin, and puts her cold nose in his neck. *Tomorrow*, she says, down the link, knowing. *Tomorrow*, he says. She falls asleep with her head on his chest, and he lies awake a while longer, listening to her breathe. He doesn't check the link once.
 
 He doesn't need to. He can hear her.

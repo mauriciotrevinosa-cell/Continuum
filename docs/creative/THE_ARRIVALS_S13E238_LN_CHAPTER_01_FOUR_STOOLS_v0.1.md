@@ -505,7 +505,17 @@ He finds the zip. It's a different zip from the gala one, smaller, on a dress sh
 
 “My girlfriend,” says Mau. ᴹ
 
-The blue dress goes over the back of the chair.
+The blue dress goes over the back of the chair. She turns round in his arms in nothing but the necklace with the red stone in the hollow of her throat, and looks up at him, and he takes his glasses off without being asked, because he wants to see this: the woman who said *again* on a stool an hour ago, with the rain-light on her and her eyes wet at the corners and her mouth not knowing what to do with itself.
+
+She puts her hands flat on his chest. She walks him backwards to the bed and pushes, gently, and he sits, and she stands between his knees and takes his face in her hands and kisses him, slowly, deeply, her tongue finding his, as if she's saying it again without words. *Yes. Yes.* His hands go to the backs of her thighs and pull her in, and she comes, down into his lap, her knees either side of him, and wraps her arms round his neck and holds on so hard he can feel her heart through both of them.
+
+“Say it again,” she whispers. ᴹᵏ
+
+“My girlfriend,” says Mau, against her mouth. ᴹ
+
+“Again.” ᴹᵏ
+
+He says it again.
 
 They make love slowly, that night, for a long time, with the window open and the rain-smell coming in and the dress over the back of the chair; and afterwards she lies with her head on his chest and the necklace between them and says, down the link, very quietly, just before she falls asleep:
 

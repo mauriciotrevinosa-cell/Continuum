@@ -193,6 +193,6 @@ He doesn't mean to do it so hard. He puts her back against the wall by the coat 
 
 “Again,” he says. ᴹ
 
-“*We*,” says Makima, against his mouth, and then she's pushing the jacket off his shoulders, and then she's pulling him down the hall by his tie, and saying it all the way, *we, we*, as if she's only just learned the word and can't stop. ᴹᵏ
+“*We*,” says Makima, against his mouth, and then she's pushing the jacket off his shoulders, and then she's pulling him down the hall by his tie, and saying it all the way, *we, we*, as if she's only just learned the word and can't stop. At the bedroom door she turns him round and puts his back to it and kisses him there, hard, her whole body pressed along his from his chest to his knees, and undoes his shirt without looking at the buttons, and puts her mouth on his chest where the long scar starts, and follows it down. ᴹᵏ
 
 They make love with the hall light still on and his jacket on the floor by the two coats, and every so often she says it again, *we*, and laughs. Afterwards she lies across him in the dark with her chin on his chest and says it one more time, very quietly, just to hear it in a room where nobody's writing anything down.

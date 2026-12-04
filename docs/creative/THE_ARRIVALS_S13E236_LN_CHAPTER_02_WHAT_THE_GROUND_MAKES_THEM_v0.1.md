@@ -491,7 +491,7 @@ She lifts her head out of his shoulder. She looks at him from very close, with h
 
 **I know.** ᴹ
 
-She kisses him again. Her hands find the buttons of his shirt. His find hers.
+She kisses him again. Her hands find the buttons of his shirt. His find hers. She pushes him back on the sofa and comes down on top of him, still annoyed, and kisses him like an argument she intends to win, biting his lower lip, holding his wrists down against the cushions with her freshly brushed hair falling all round his face. He lets her win. She knows he's letting her. That's the part that makes her laugh, in the end, against his throat, and let go of his wrists so his hands can go where she wants them: up the backs of her thighs, under her skirt, to the warm small of her back.
 
 They make love on the sofa with the hairbrush on the floor, and she's still telling him he's in trouble when it's over.
 

@@ -101,7 +101,7 @@ She looks up.
 
 She looks at him a moment longer. Then she goes back to her paperwork, and he can feel something in her settle, very quietly, like a bird folding its wings.
 
-That night she tells him more. Not all of it. More than Kishibe will ever get. She tells it in bed with her head on his chest, and when she's finished she lifts her head and looks at him for a long time, waiting, the way she waited in the car on the motorway. He kisses her. She makes love to him as if she's paying back something she owes, and he tells her she doesn't owe him anything, and she says *I know*, and doesn't stop. Afterwards she sleeps with her face in his neck, and for once doesn't dream about anybody turning away.
+That night she tells him more. Not all of it. More than Kishibe will ever get. She tells it in bed with her head on his chest, and when she's finished she lifts her head and looks at him for a long time, waiting, the way she waited in the car on the motorway. He doesn't say anything. He holds her face in both hands and kisses her, slowly, her eyelids first, one and then the other, because they're wet, and then her mouth. She climbs on top of him. She takes his hands and puts them on her thighs and holds them there, and looks down at him with her hair falling round her face, and makes love to him as if she's paying back something she owes, and he tells her she doesn't owe him anything, and she says *I know*, and doesn't stop. Afterwards she sleeps with her face in his neck, and for once doesn't dream about anybody turning away.
 
 * * *
 

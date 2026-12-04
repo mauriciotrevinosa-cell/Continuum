@@ -57,7 +57,7 @@ He looks at her.
 
 He sits.
 
-She takes the window. At first there is a depot wall outside it, close enough for him to see the shadow of each brick through the cloth. Then the wall pulls away and they can see past the next track.
+At first there is a depot wall outside the window, close enough for him to see the shadow of each brick through the cloth. Then the wall pulls away and they can see past the next track.
 
 “How are the people in Kyoto going to know I'm supposed to come in with you?” he asks. ᴹ
 

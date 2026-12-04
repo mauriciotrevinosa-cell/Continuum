@@ -3,6 +3,10 @@
 **Fecha:** 2026-12-03. **Para:** Claude y Chat, antes de escribir cualquier escena íntima de Mau y Makima en Reality.
 **Origen:** Mauri pidió más picante y menos vainilla ("son dos adultos, no hay necesidad de tenerlo vainilla"). Chat señaló que el foreplay de Claude se repetía. Se midió V89 y se confirmó: "slowly, the..." aparece 23 veces, "with the window open" 17, "tag in her fist" 8, "ear on his heart" 7, y "la jala de la cadena" sale en ocho capítulos.
 
+## Qué es la intimidad aquí (Mauri, 2026-12-03)
+
+La intimidad es lo más abierto que una persona puede hacer con otra. Por eso nunca se usa para quitar una tristeza o un enojo: primero se habla y se cuida, y el deseo viene cuando ya están del mismo lado. Las escenas más valiosas son las que desnudan algo además del cuerpo. Por ejemplo, después de que Makima le muestra su lado feo, se desnuda como diciendo "esto es lo que soy", y Mau, en vez de irse, la abraza más cerca. Eso dice más que un "te amo". Mauri es muy exigente con el romance y la intimidad: que sean descriptivos, físicos y bien contados dentro de la historia.
+
 ## Lo que no cambia (reglas de S13_REALITY_OPEN_THREADS.md)
 
 - Casi cada otro día, con rachas y días dobles. Besos y cercanía siempre, además de los "I love you".

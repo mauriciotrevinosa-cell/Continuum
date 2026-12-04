@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 11
 **Source episode:** S13E214
-**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: Aki rings about the bench and Mau answers; Mau says Aki must know; Makima: most likely, but he won't say anything; then "your floor" (he laughs: he's only the attaché), and her revenge with the forgotten wet towel (my bed, my blanket, all of it, for four minutes); her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Nights together on Wednesday (the gardener), Friday (she takes the watch off him with the glasses), Saturday and Sunday (the bath).
+**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: Aki rings about the bench and Mau answers; Mau says Aki must know; Makima: most likely, but he won't say anything; then "my floor": Mau plays offended ("I see how it is, I'm just your attaché who answers the phone") and takes Tiramisu for a walk to think; her revenge with the forgotten wet towel (my bed, my blanket, all of it, for four minutes); her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Nights together on Wednesday (the gardener), Friday (she takes the watch off him with the glasses), Saturday and Sunday (the bath).
 
 *When: Monday, April 7, 1997. Public Safety headquarters.*
 
@@ -203,17 +203,31 @@ She considers it, briefly, the way she'd consider a line in a budget.
 
 “You're not worried.” ᴹ
 
-“About Aki?” Something at the corner of her mouth. “Aki is the last person in that building I'd worry about.” She holds out her hand, still without looking up from the file. “Come here. You're dripping on our floor.” ᴹᵏ
+“About Aki?” Something at the corner of her mouth. “Aki is the last person in that building I'd worry about.” She holds out her hand, still without looking up from the file. “Come here. You're dripping on my floor.” ᴹᵏ
 
-“*Your* floor,” says Mau, and laughs. “I'm only the attaché. I just answer the phone.” ᴹ
+Mau stops in the doorway. He puts a hand flat on his chest.
 
-Makima looks up from the file for the first time. She looks at him for a long, level moment, gold and perfectly pleasant.
+“*Your* floor,” he says. ᴹ
 
-“I see,” she says, and goes back to her file. ᴹᵏ
+“My floor,” agrees Makima, and turns a page. ᴹᵏ
 
-He should have known then.
+“I see how it is.” He draws himself up, damp, in his T-shirt, mortally wounded. “I'm just your attaché who answers the phone.” ᴹ
 
-He goes. He sits on the floor with his back against the sofa and her hand in his wet hair, and forgets all about the towel.
+“Mm,” says Makima. ᴹᵏ
+
+“Tiramisu.” Tiramisu lifts his head off the rug. “Get your lead. You and I are going for a walk. We need to think.” ᴹ
+
+Tiramisu is already at the door, because the word was *walk*.
+
+Makima doesn't look up. But the file has started shaking, very slightly, on her knees.
+
+“Take a coat,” she says. “Your hair's wet.” ᴹᵏ
+
+“Attachés don't need coats.” ᴹ
+
+He takes a coat.
+
+They go round the block twice. Tiramisu thinks about pigeons. Mau thinks about the file shaking on her knees, and laughs out loud under the railway bridge, by himself, at half past nine at night, so that a man coming home from the station crosses the road. When they get back she's still on the sofa, on the same page, and she holds out her hand without looking up. He goes and sits on the floor with his back against the sofa and her hand in his wet hair, and forgets all about the towel.
 
 Makima finds it at eleven, with her knee. She's been waiting an hour and a half for something, and here it is.
 
@@ -257,7 +271,7 @@ She lies there, looking at him. He can feel her try to stay angry. He can feel i
 
 “*Your* bed?” ᴹ
 
-“Your floor,” says Makima sweetly. “My bed. My pillows. My blanket.” ᴹᵏ
+“My floor,” says Makima sweetly. “My bed. My pillows. My blanket.” ᴹᵏ
 
 And she takes the blanket, all of it, in one long pull, and rolls herself up in it like something in a shop window, and turns her back on him again.
 

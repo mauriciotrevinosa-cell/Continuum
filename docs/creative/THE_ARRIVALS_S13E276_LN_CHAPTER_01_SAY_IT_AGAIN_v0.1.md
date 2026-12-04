@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 89
 **Source episode:** S13E276
-**Continuity state:** Monday 28 July from midday, to Tuesday 29 July, days one hundred and fifty-five and one hundred and fifty-six. On the white sofa she keeps saying sorry, in pieces, and he keeps saying she isn't wrong: she was allowed to be afraid, allowed to grab; only, next time, ask him afterwards. She still feels bad. So he spoils her the way he would anybody he loves, all afternoon, the whole list, and then fixes everything in the flat while she holds the screwdriver, and cooks her the simmered fish she always saves for last, and re-cuts her spring onions when she isn't looking, and feeds the eight dogs the good beef he was saving for Saturday: the omelette she once sent back, made properly; the green-tea ice cream; her feet; her head in his lap; all eight dogs called up on to the sofa with her. Inside, Ciel tells him he was wrong; he knows. Noise, who has held her body since February without putting it down for a second, says today she's heavy. Hold her anyway. Always. Beru comes home through the hall and reports that Kishibe saw him. "Let him," says Makima, and doesn't care, and is surprised that she doesn't. At dusk, with her head in his lap, he says he loves her, plainly, not down the link, and she says again, and he says it again, and she counts, and makes him say it four times. In the evening he goes to the Shop and doesn't count the cost: a blanket from a world that doesn't exist, which he rolls her up in until only her face shows ("I can't move anything." "That's the idea."); hot chocolate she drinks out of his hands; with Construction, the window seat she's wanted since she moved in and never said. He brushes her hair past a hundred, feeds her dinner a bite at a time, washes the salt off her face. She doesn't do one thing all evening. "Nobody's ever wrapped me up." "Get used to it." Late, she touches his jaw where the fist landed and says sorry once more; they don't make love that night; he holds her from behind with his arms round her until she turns over to see his face, and she asks him not to let go, even asleep. Tuesday night, relaxed and spoiled, she comes for him. Tuesday: something has changed and everyone can see it. She takes his arm at the front door and doesn't let go across the lobby, up the stairs, or in the meeting, where she stands at her desk with her hand on his back while she gives the day's orders, pleasantly, exactly as always. When he comes in at eleven with her tea, she smiles before she can stop it, the whole smile, in front of the wall, and doesn't put it away. Himeno sees it and has to go out to the back stairs. Denji comes in with Beam smelling of coffee and doesn't look at them, and at six goes west, to a café at a crossroads.
+**Continuity state:** Monday 28 July from midday, to Tuesday 29 July, days one hundred and fifty-five and one hundred and fifty-six. On the white sofa she keeps saying sorry, in pieces, and he keeps taking it off her: she was allowed to be afraid and to grab; he's the one who misread her in the moment, and he says sorry for it, and tells her to put her half down for today. She still feels bad. So he spoils her the way he would anybody he loves, all afternoon, the whole list, and then fixes everything in the flat while she holds the screwdriver, and cooks her the simmered fish she always saves for last, and re-cuts her spring onions when she isn't looking, and feeds the eight dogs the good beef he was saving for Saturday: the omelette she once sent back, made properly; the green-tea ice cream; her feet; her head in his lap; all eight dogs called up on to the sofa with her. Inside, Ciel tells him he was wrong; he knows. Noise, who has held her body since February without putting it down for a second, says today she's heavy. Hold her anyway. Always. Beru comes home through the hall and reports that Kishibe saw him. "Let him," says Makima, and doesn't care, and is surprised that she doesn't. At dusk, with her head in his lap, he says he loves her, plainly, not down the link, and she says again, and he says it again, and she counts, and makes him say it four times. In the evening he goes to the Shop and doesn't count the cost: a blanket from a world that doesn't exist, which he rolls her up in until only her face shows ("I can't move anything." "That's the idea."); hot chocolate she drinks out of his hands; with Construction, the window seat she's wanted since she moved in and never said. He brushes her hair past a hundred, feeds her dinner a bite at a time, washes the salt off her face. She doesn't do one thing all evening. "Nobody's ever wrapped me up." "Get used to it." Late, she touches his jaw where the fist landed and says sorry once more; they don't make love that night; he holds her from behind with his arms round her until she turns over to see his face, and she asks him not to let go, even asleep. Tuesday night, relaxed and spoiled, she comes for him. Tuesday: something has changed and everyone can see it. She takes his arm at the front door and doesn't let go across the lobby, up the stairs, or in the meeting, where she stands at her desk with her hand on his back while she gives the day's orders, pleasantly, exactly as always. When he comes in at eleven with her tea, she smiles before she can stop it, the whole smile, in front of the wall, and doesn't put it away. Himeno sees it and has to go out to the back stairs. Denji comes in with Beam smelling of coffee and doesn't look at them, and at six goes west, to a café at a crossroads.
 
 *When: Monday, July 28, 1997, from midday, to Tuesday, July 29. Home; then Public Safety headquarters. Power is away being drained. Prints of the roll on Thursday.*
 
@@ -51,23 +51,35 @@ She lifts her head.
 
 She looks at him.
 
-“You were allowed to grab,” he says. “It's the first thing your hand goes to. You said. I know it is. I've watched it go there a thousand times, at everybody. It went there today. At me.” He puts his hand on her face. “That's allowed. You're allowed to be what you are when you're frightened. So am I.” ᴹ
+“You were allowed to grab,” he says. “It's the first thing your hand goes to. I know it is. It went there today, at me, because you were frightened for me. That's all it was.” He puts his hand on her face. “The rest was mine.” ᴹ
 
-“Then what—” ᴹᵏ
+“Yours?” ᴹᵏ
 
-“Just ask me,” says Mau. “After. When you've grabbed, and it didn't work, because it never works on me. Ask me. *Can you?* And I'll tell you. Whatever the truth is.” ᴹ
+“I'm the one who got it wrong,” says Mau. ᴹ
 
-She's quiet for a long time.
+She stares at him.
 
-“And if the truth is no?” ᴹᵏ
+“I felt you afraid,” he says, “and I didn't ask what of. I decided. I sat at that table and decided you didn't believe in me, and I listed it at you like a report, while you were standing there frightened of losing me. I made you think you'd hurt me on purpose. You didn't. You never did. I misread you, in the moment, and I'm sorry.” ᴹ
 
-“Then I'll tell you no,” says Mau, “and we'll be frightened together. That's better than you being frightened on your own and me sitting at my table thinking you don't believe in me.” ᴹ
+“But I—” ᴹᵏ
+
+“No,” says Mau. Gently. “Not today. Today it's mine. You were frightened, and you grabbed, and I should have known what it was the second it happened. I know you better than anybody alive. I should have known.” ᴹ
+
+She looks at him for a long time with her face wrecked and her eyes enormous.
+
+He can feel it go into her. Not all at once. A little at a time, the way warmth goes into cold hands. The weight she's been carrying since the carpet behind her desk, *I did it to him*, and him taking it, quietly, a piece at a time, off her and on to himself, where it's lighter, because he isn't afraid of it.
+
+“It's not all yours,” she says, finally. Very small. ᴹᵏ
+
+“Then I'll carry my half,” says Mau, “and you put yours down for today. Just today. You can pick it back up tomorrow if you still want it.” ᴹ
 
 She puts her face back in his chest.
 
-“Ask,” she says. Muffled. As if she's practising the word. ᴹᵏ
+She doesn't say anything for a long time. Then, muffled, into his shirt:
 
-“Ask,” he agrees. ᴹ
+“I'm putting it down.” ᴹᵏ
+
+“Good,” says Mau. ᴹ
 
 * * *
 

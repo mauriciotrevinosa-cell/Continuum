@@ -41,7 +41,23 @@ Ciel gives him a moment to get his eyes on something without a person on it. He 
 
 She takes their tickets out when it's time to go. He follows her by the sway of the lunch bag at her wrist. For once she's the one having trouble turning both corners with one bag in each hand. He takes one before she can ask. By the time they're next to their seats, her hands are free to show him which way he's got his coat in the rack.
 
-Makima waits for him to sit down. She takes the window. At first there is a depot wall outside it, close enough for him to see the shadow of each brick through the cloth. Then the wall pulls away and they can see past the next track.
+He goes to the window seat. It's his; she said so last night, in the dark, with her back against him. *So you can see. All the way.*
+
+She puts her hand on his arm before he can sit.
+
+“I changed my mind,” says Makima. ᴹᵏ
+
+He looks at her.
+
+“The blindfold,” she says. “You'll be looking out of it for two hours with the filter broken. Everything going past at two hundred kilometres an hour, twice.” She takes the lunch bag off his wrist. “You'll be sick by Nagoya. Sit on the aisle. Look at me instead.” ᴹᵏ
+
+“You gave it to me.” ᴹ
+
+“And now I'm taking it back,” says Makima, perfectly pleasant, and slides past him into the window seat, and sits, and pats the aisle one. ᴹᵏ
+
+He sits.
+
+She takes the window. At first there is a depot wall outside it, close enough for him to see the shadow of each brick through the cloth. Then the wall pulls away and they can see past the next track.
 
 “How are the people in Kyoto going to know I'm supposed to come in with you?” he asks. ᴹ
 

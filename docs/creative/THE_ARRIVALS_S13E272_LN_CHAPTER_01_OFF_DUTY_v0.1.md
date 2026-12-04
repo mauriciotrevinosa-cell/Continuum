@@ -357,7 +357,7 @@ When he finally comes up the bed to her, her legs are still trembling. She can't
 
 “Your feet hurt,” says Mau. ᴹ
 
-“My feet,” says Makima, “are *fine*,” and pulls him down by the back of the neck, and kisses him, and tastes herself on his mouth, and doesn't care. ᴹᵏ
+“My feet,” says Makima, “are *fine*,” and pulls him down by the back of the neck, and kisses him, long and slow, still laughing, still shaking. ᴹᵏ
 
 She pulls his shirt off. He pulls hers. Her feet are warm now. She doesn't let him go.
 

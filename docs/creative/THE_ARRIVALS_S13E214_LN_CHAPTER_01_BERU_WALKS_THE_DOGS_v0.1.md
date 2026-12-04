@@ -203,7 +203,7 @@ She considers it, briefly, the way she'd consider a line in a budget.
 
 “You're not worried.” ᴹ
 
-“About Aki?” Something at the corner of her mouth. “Aki is the last person in that building I'd worry about.” She holds out her hand, still without looking up from the file. “Come here. You're dripping on my floor.” ᴹᵏ
+“About Aki?” Something at the corner of her mouth. “Aki is the last person in that building I'd worry about.” She holds out her hand, still without looking up from the file. “Come here. You're dripping on our floor.” ᴹᵏ
 
 He goes. He sits on the floor with his back against the sofa and her hand in his wet hair, and forgets all about the towel.
 

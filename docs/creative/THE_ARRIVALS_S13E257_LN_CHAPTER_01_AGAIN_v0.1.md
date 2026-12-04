@@ -339,15 +339,21 @@ In the bedroom she turns round in the doorway and puts her back to him.
 
 He does the zip. Slowly. All the way down. The blue dress comes open down her back like a door, and she stands there and lets it, and doesn't move, and he puts his mouth to the top of her spine where the zip started, and she makes a small sound and leans back into him.
 
-She turns round. The dress goes. She pulls his shirt over his head herself, impatiently, not bothering with the buttons, and the tag swings out on its chain and comes back and lands cold against his chest, and she catches it in her hand and holds it there.
+She turns round. The dress slides off her shoulders and catches at her hips, and she lets it, and stands there for a moment in the dark with the blue pooled round her waist, looking at him the way she looked at him on the stool, as if she's checking he's still going to mean it. Then she steps out of it. She undoes his shirt with her eyes on his, not quickly: a button, and a pause, and a button, as if each one were a question. At the bottom she slides both hands in under the cotton, flat on his stomach, and up, slowly, over his ribs to his chest, and the shirt goes off his shoulders because her hands take it there. The tag swings out on its chain and comes back and lands cold against his breastbone, and she catches it, and holds it there with her palm.
 
 “Leave it on,” she says. ᴹᵏ
 
 “I wasn't going to take it off.” ᴹ
 
-“Leave it on,” says Makima again, as if he hadn't spoken, and pulls him down by the chain.
+“Leave it on,” says Makima again, as if he hadn't spoken, and pulls him down by the chain on to the bed, and is in his lap before he's finished sitting, her knees either side of his hips on the mattress and the rain loud on the glass behind her. She settles her weight on him. On purpose. Slowly. And he feels her feel exactly how much he wants her, and her mouth curves against his.
 
-They make love in the dark with the rain on the arched windows, slowly, the whole long length of it, with the tag between them going warm, and she says his name and then she says something into his shoulder that isn't his name and isn't Japanese and isn't anything, and afterwards she lies on him with her ear to his heart and the chain wound twice round her fingers.
+“You've been waiting since the bar,” she says. Not a question. ᴹᵏ
+
+“Since the bar,” he admits. ᴹ
+
+His hands find her waist, and the long line of her back, and then, because she takes one of them by the wrist and puts it there, the warm weight of her breast, and she breathes out against his mouth a sound she has never once made on a stool in Golden Gai.
+
+They make love with the rain loud on the arched windows and the tag between them going warm, and she says his name and then she says something into his shoulder that isn't his name and isn't Japanese and isn't anything, and afterwards she lies on him with her ear to his heart and the chain wound twice round her fingers.
 
 “One month,” she says, into his chest. ᴹᵏ
 

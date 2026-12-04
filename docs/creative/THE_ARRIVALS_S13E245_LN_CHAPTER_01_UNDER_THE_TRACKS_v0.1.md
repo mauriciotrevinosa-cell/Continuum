@@ -277,9 +277,9 @@ It isn't a decision. They come in wet, or she comes in wet, the rain having got 
 
 She drops the coat on the floor.
 
-He takes her shirt off her there, by the shelves, the buttons wet under his fingers, while she pulls his collar open and kisses his throat and says *my boyfriend* against his skin, quietly, as if she's still testing it, and it still works. Her skirt. His shirt. The rug by the low glass table, and the dogs getting up off it in a body and going to the kitchen without being asked, because by now they know.
+He takes her shirt off her there, by the shelves, the buttons wet under his fingers, and she doesn't let him get past the third before she's pulled his collar open and put her mouth to his throat and said *my boyfriend* against his skin, quietly, as if she's still testing it, and it still works. He backs her into the shelves. Books shift behind her. She laughs, low, and hooks one bare foot round the back of his knee to keep him exactly there, and his hands go in under the open shirt, to the warm damp skin at her waist and up over her ribs, and she arches into them with her head back against a row of films she's watched alone more times than she can count. Her skirt. His shirt. The rug by the low glass table, and the dogs getting up off it in a body and going to the kitchen without being asked, because by now they know.
 
-They make love on the rug among her shelves, slowly, with the rain on the balcony doors and the lamp off and the whole wall of her books and her films round them in the dark, every one of them something she read or watched alone.
+They make love on the rug among her shelves, with the rain on the balcony doors and the lamp off and the whole wall of her books and her films round them in the dark, every one of them something she read or watched alone.
 
 Afterwards she lies there with her head on his arm, looking up at the shelves.
 

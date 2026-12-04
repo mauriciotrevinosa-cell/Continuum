@@ -323,7 +323,15 @@ She takes her feet out of his lap. She gets up off her end of the sofa and comes
 
 “I don't want ten years. I don't want a name nobody remembers.” She takes his glasses off and folds them and reaches past him and puts them on the arm of the sofa. “I know exactly what I want.” ᴹᵏ
 
-She kisses him. Slowly. Then she pulls her jumper over her head and drops it on the floor, and his hands are on her back, and she's pulling his shirt out of his trousers, and the dogs get up off the rug in a body and go to the kitchen, because by now they know, and the old one sighs on her way past.
+She kisses him. Then she pulls her jumper over her head and drops it on the floor and climbs into his lap on the sofa, astride, and settles there, and feels him, and for the first time all evening she smiles.
+
+“Seven Devils made you offers today,” she says. ᴹᵏ
+
+“Seven,” he agrees. “One of them was very insistent.” ᴹ
+
+“Here's mine,” says Makima. ᴹᵏ
+
+She takes his hands and puts them on her, and his hands are on her back, and she's pulling his shirt out of his trousers, and the dogs get up off the rug in a body and go to the kitchen, because by now they know, and the old one sighs on her way past.
 
 They make love on the sofa, which has been forgiven, with the lamp on low and her hands in his hair, and she doesn't take her eyes off his once.
 

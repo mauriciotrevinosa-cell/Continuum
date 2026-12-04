@@ -331,9 +331,17 @@ He doesn't say anything. He can't, for a moment.
 
 She kisses him.
 
-Then again, slower, with her hand coming up from his on her stomach to his face, to his hair, and she's moving closer, all of her, and he finds the hem of the shirt she's wearing, his, and she lifts her arms, and it goes over the side of the bed onto a dog, who sighs. His goes after it. The rain on the window.
+Then again, slower, with her hand coming up from his on her stomach to his face, to his hair, and she's moving closer, all of her, and he finds the hem of the shirt she's wearing, his, and she lifts her arms, and it goes over the side of the bed onto a dog, who sighs. His goes after it.
 
-They make love slowly in the dark with the rain on the glass and two days in front of them with nobody in Tokyo, and she doesn't say anything at all until the end, and then she says, against his ear, very quietly, both things again, one after the other, as if she's checking he got both:
+He takes his glasses off. In the dark he can see it all: the warmth spreading under her skin wherever his mouth goes, her collarbone, the soft underside of her breast, the long line of her ribs; the pressure of every fingertip she digs into his back; the moment her breath is going to change, a second before it does.
+
+“Two days,” she says. “Nobody in Tokyo.” ᴹᵏ
+
+“Nobody,” he says, against her ribs. ᴹ
+
+The rain on the window.
+
+They make love in the dark with the rain on the glass and two days in front of them with nobody in Tokyo, and she doesn't say anything at all until the end, and then she says, against his ear, very quietly, both things again, one after the other, as if she's checking he got both:
 
 “Stay out of Kyoto.” ᴹᵏ
 

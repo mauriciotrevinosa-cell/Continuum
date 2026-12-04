@@ -265,7 +265,9 @@ She says it quite simply, in the dark, looking down at him. Then she bends her h
 
 **Yours,** he says. ᴹ
 
-They make love slowly, with the window open on the warm wet night and the dogs asleep in the hall, and she says it again in the middle of it, *mine*, quietly, against his ear, the way you'd say a thing you wanted to be sure of, and again, at the end of it, holding on.
+The jealousy from the back stairs is still in her. He can feel it, hot and bright, and she doesn't hide it; she uses it. She takes his face in both hands and kisses him as if she's marking something, and then his jaw, and his neck, and the place under his ear she found in March, and her teeth, once, just hard enough that he'll feel it at his little table tomorrow when he turns his head. *Mine.* He slides both hands up the long bare line of her back and she presses down into them and doesn't stop.
+
+They make love with the warm wet night coming in and the dogs asleep in the hall, and she says it again in the middle of it, *mine*, quietly, against his ear, the way you'd say a thing you wanted to be sure of, and again, at the end of it, holding on.
 
 Afterwards she lies on his chest with her ear over his heart.
 

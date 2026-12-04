@@ -17,7 +17,17 @@ Not with words. With her mouth, at the hollow of his throat, where the chain of 
 
 She doesn't say anything either.
 
-She doesn't need to. She pulls his shirt off over his head in the dark, and he pulls hers, and the tag swings and lands between them, and she doesn't catch it this time; she lets it lie where it falls. They make love in the grey before the light comes, slowly and then not, with the window open and the first train going over somewhere and the birds starting up on the roofs, the birds she could hear if she wanted to, and doesn't.
+She doesn't need to. She's already astride him, the sheet slipping off her back, and as she settles her weight down she feels him answer her, and goes still, and he feels her smile against his throat.
+
+“Somebody's awake,” says Makima. ᴹᵏ
+
+“Somebody was asleep.” ᴹ
+
+“Not any more.” ᴹᵏ
+
+She sits up. She pulls off his shirt, the one she slept in, over her own head, and drops it on the floor, and takes his hands and puts them on her, both of them, flat on her breasts, and holds them there under hers, and leans into them with her eyes closed and her lip caught in her teeth.
+
+They make love in the grey before the light comes, slowly and then not, with the first train going over somewhere and the birds starting up on the roofs, the birds she could hear if she wanted to, and doesn't.
 
 Afterwards she lies on him with her chin on his chest, looking at him.
 
@@ -293,7 +303,7 @@ Then she folded the paper back over them, and moved them, very carefully, both o
 
 Now it's midnight, and the window is open, and the city is loud, and the yukata are on the chair, and she's in the bed with him, and the tag is in her fist.
 
-They made love an hour ago. Slowly. The whole long length of it, with her looking at him the whole time in the dark the way she's looked at him all week, as if she's filling her pockets with something, not stones this time. Something lighter. Afterwards she lay on him with her ear on his heart and didn't say anything, and neither did he, and the trains went over, and the clock in the living room didn't tick.
+They made love an hour ago. It started with her feet. She'd put them in his lap on the bed, the way she does on the sofa, and he'd started on them without being asked: his thumbs pressed slow into the arches, round the heels, along the bones of the ankles, until she was making small sounds she pretended were about how far she'd walked in Asakusa on Thursday, and then the feet weren't enough for either of them. She'd looked at him the whole time in the dark, the way she's looked at him all week, as if she's filling her pockets with something, not stones this time. Something lighter. Afterwards she lay across him and didn't say anything, and neither did he, and the trains went over, and the clock in the living room didn't tick.
 
 He's awake.
 

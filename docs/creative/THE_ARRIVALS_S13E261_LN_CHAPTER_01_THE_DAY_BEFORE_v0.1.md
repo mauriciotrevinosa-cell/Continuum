@@ -33,9 +33,19 @@ She takes it off slowly. She doesn't look away from him while she does it. And t
 
 “I wasn't going to.” ᴹ
 
-“Good,” says Makima, and puts her hands on his shirt, and undoes it from the top, all the way down, the way she undoes envelopes, and pushes it off his shoulders, and the tag swings and lands on his chest and she puts her mouth on it, and then on him.
+“Good,” says Makima.
 
-They make love on the rug on the third floor with the windows open and the sky in them, and the city starting up somewhere below, and a bird on the roof that she could hear if she wanted to and doesn't. Slowly. Not the way it was on Tuesday and Wednesday, with her holding his face so he couldn't look away. Something else. As if she's apologising with her whole body for something she's already said sorry for four times.
+She doesn't undo his shirt. She swings one knee over him instead and sits astride him on the faded rug, in nothing but the necklace, and takes both his hands and puts them on her: one on her hip, one flat under her breast, over her heart, where he can feel it going. She holds them there with hers. She leans down until her hair falls round both their faces like a curtain with the morning coming through it.
+
+“You let me sleep in my coat,” she says. “All night. On the *floor*.” ᴹᵏ
+
+“You wouldn't take it off.” ᴹ
+
+“Then make up for it,” says Makima, and moves her hips, once, slowly, and watches his face change. ᴹᵏ
+
+He sits up under her. He pulls her in by the waist, and his mouth finds the hollow of her throat where the red stone lies, and then lower, and her fingers go into his hair and hold on, and his shirt comes off somewhere in all of it, she doesn't let go of him long enough to say where.
+
+They make love on the rug on the third floor with the windows open and the sky in them, and the city starting up somewhere below, and a bird on the roof that she could hear if she wanted to and doesn't. Not the way it was on Tuesday and Wednesday, with her holding his face so he couldn't look away. Something else. As if she's apologising with her whole body for something she's already said sorry for four times.
 
 Afterwards she lies on him in the light and doesn't say anything for a long time.
 
@@ -341,9 +351,19 @@ He doesn't say anything. He kisses her.
 
 She kisses him back. Slowly. As if she's trying to make tonight last into tomorrow and through it and out the other side, and get to ten o'clock on Sunday night without having to stand in any of the hours in between.
 
-She pulls his shirt off over his head. He takes hers. She doesn't hurry. Nothing about it hurries. She lies under him in the dark with her hands on the back of his neck and her eyes open, and looks at him, the whole time, the way she's looked at him all day, as if she's filling her pockets with stones.
+He undresses her. Not her him; him her. The cardigan first, off her shoulders and down her arms, and then the blouse, one button at a time, and he takes his glasses off to do it, so that in the dark he can see all of it: the warmth rising under her skin wherever his fingers have just been, the pulse in the hollow of her throat climbing, the small catch in her breathing a second before she knows it's caught.
 
-They make love slowly in the dark in the bed under the arched windows, the long way, with nothing said, and the dogs asleep in the hall, and the clock in the living room not ticking, stopped at ten past four. Afterwards she lies with her ear on his heart and the tag in her fist, and he feels her, finally, start to let go into sleep.
+“You're looking,” she says. ᴹᵏ
+
+“I'm looking.” ᴹ
+
+“What do you see?” ᴹᵏ
+
+“You wanting me to hurry,” says Mau, and doesn't. ᴹ
+
+She makes a sound of outrage that turns into something else halfway, when his mouth finds her collarbone. She lies back with her hands in his hair and her eyes open on his the whole time, the way she's looked at him all day, as if she's filling her pockets with stones.
+
+They make love in the dark in the bed under the arched windows, the long way, with nothing said, and the dogs asleep in the hall, and the clock in the living room stopped at ten past four. Afterwards she lies across him with her cheek on his chest and her fingers hooked in the chain, and he feels her, finally, start to let go into sleep.
 
 “Ten o'clock,” she says, almost gone. ᴹᵏ
 

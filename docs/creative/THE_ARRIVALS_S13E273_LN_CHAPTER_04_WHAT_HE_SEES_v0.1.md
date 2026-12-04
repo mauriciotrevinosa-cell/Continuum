@@ -525,7 +525,7 @@ He puts his mouth to the back of her neck.
 
 He's waited all day. Since five o'clock this afternoon, when he didn't. She makes a small sound, and leans into him.
 
-The yukata goes off her shoulders. White, with blue hydrangeas, and one pink. On to the floor, on top of the obi. And his, the indigo, with hers, and she's pulling him towards the bed by the tag, walking backwards, the way she did on Tuesday night in the hall, only it counts.
+The yukata goes off her shoulders. White, with blue hydrangeas, and one pink. On to the floor, on top of the obi. And his, the indigo, with hers, and she's walking backwards towards the bed with both his hands in hers, the way she did on Tuesday night in the hall, only it counts.
 
 And she stops. At the edge of the bed. And looks back. At the white cotton and the indigo, in a heap on the floor together.
 
@@ -539,7 +539,7 @@ They make love with the window open and the city still loud outside, even now, a
 
 Because she's worth it.
 
-Afterwards she lies on him in the dark with her ear on his heart and the tag in her fist.
+Afterwards she lies on him in the dark with her hand flat on his chest, as if she's keeping it there.
 
 “Everybody saw,” she says. Into his chest. ᴹᵏ
 

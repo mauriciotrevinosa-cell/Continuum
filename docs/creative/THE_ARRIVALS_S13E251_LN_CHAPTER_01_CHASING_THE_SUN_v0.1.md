@@ -301,7 +301,7 @@ The coat comes off. Hers is already on the bed. She pulls his jumper up over his
 
 The shirt goes on the floor by the window.
 
-They make love in the small room under the roof with the balcony doors open and the tower in the window, slowly, the white cover pushed down to the foot of the bed and the cool Paris night coming in over them, and she doesn't close her eyes once, because she wants to see it, all of it, him and the window and the gold.
+They make love in the small room under the roof with the balcony doors open and the tower in the window, the white cover pushed down to the foot of the bed and the cool Paris night coming in over them, and she doesn't close her eyes once, because she wants to see it, all of it, him and the window and the gold.
 
 Afterwards she lies on his chest with her face turned to the window. The tower's still there. It doesn't go anywhere.
 

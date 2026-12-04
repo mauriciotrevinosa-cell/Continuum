@@ -305,9 +305,9 @@ She turns round and looks at him.
 
 He doesn't say anything. He goes to her and takes her left hand, the one with the ring, and kisses the back of it, over the gold, and then the inside of her wrist, and then, because she's looking at him like that, her mouth. She puts her hands on his chest and pushes, gently, backwards, toward the hall, toward the bedroom, the bed they keep not using, and he lets her walk him there step by step with her hands flat on his shirt and the ring cool through the cloth over his heart.
 
-In the bedroom she undoes his buttons. He undoes hers. Neither of them hurries. The rings catch the light from the street through the curtains every time a hand moves, small and gold, his and hers.
+In the bedroom she undoes his buttons. He undoes hers. Neither of them hurries, and then she does. She sits him down on the edge of the bed and stands between his knees and puts his hands on her hips, and then takes his left hand in her left, so that the rings touch, and draws it up, slowly, over her stomach to her breast, and keeps her own hand over it, pressing, while she watches his face. The rings catch the light from the street through the curtains every time a hand moves, small and gold, his and hers.
 
-They make love with the rings on, slowly, in the bed they finally make it to, with her left hand laced in his on the pillow the whole time, the rings pressed together, and she doesn't let go of it once.
+They make love with the rings on, in the bed they finally make it to, with her left hand laced in his on the pillow the whole time, the rings pressed together, and she doesn't let go of it once.
 
 Afterwards she lies with her head on his chest for a long time, turning the ring on her finger with her thumb.
 

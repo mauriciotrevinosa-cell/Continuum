@@ -441,9 +441,25 @@ She holds out her hand.
 
 He comes.
 
-She undoes his shirt. Slowly. From the top. She does it watching his face, the whole way down. She pushes it off his shoulders and the tag swings on its chain and comes back and she doesn't catch it this time. She lets it lie on his chest. She puts her hand flat over it. Then she takes her hand away and undoes her own blouse, one button, two, without looking down, still watching his face, and lets him take the rest, and he does, and the evening comes in through the open windows on to both of them, gold, and then pink.
+She doesn't undo his shirt. She undoes her own blouse first, standing in front of him on the rug with the evening coming gold through the long windows: one button and then the next, watching his face the whole way down. She lets it hang open. She doesn't take it off. She takes his hands and puts them inside it, at her waist, and moves them up, slowly, her hands over his, until he's holding the warm weight of her and her eyes have gone half shut.
 
-They make love on the rug on the third floor in the last of the light, with the windows open and the radio across the street and the city going on below, slowly, the whole long length of it, the way you'd walk home along a river when there's nowhere you have to be. And in the middle of it she says his name.
+“Glasses,” she says. ᴹᵏ
+
+He takes them off.
+
+The room comes in, all of it, every thread of the rug and every grain of the light. And in the middle of it, the only thing he's looking at: the flush climbing her throat, her pulse jumping under his thumb, her skin going bright wherever his hands are, as if he could see her wanting him from the inside.
+
+“What do you see?” ᴹᵏ
+
+“Everything.” ᴹ
+
+“And?” ᴹᵏ
+
+“You,” says Mau. ᴹ
+
+She pushes his shirt off his shoulders. The evening comes in on both of them, gold, and then pink.
+
+They make love on the rug on the third floor in the last of the light, with the radio across the street and the city going on below, the way you'd walk home along a river when there's nowhere you have to be. And in the middle of it she says his name.
 
 Out loud.
 

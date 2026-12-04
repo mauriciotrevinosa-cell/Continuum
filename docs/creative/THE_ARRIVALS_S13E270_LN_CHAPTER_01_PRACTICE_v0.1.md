@@ -387,7 +387,7 @@ He undoes the bow, and the ends, and the knot, and the first wind, and the secon
 
 She doesn't let him tie it a third time.
 
-She takes her hand away from the front of the yukata. The white cotton opens. She takes his hands and puts them inside it, on her, at the waist, where the obi was, and pulls him down by the tag, and kisses him in the hall in front of the mirror with eight sleeping dogs in a heap at the other end, and the yukata goes, slowly, off her shoulders, and his goes, and she's pulling him towards the bedroom by the chain, walking backwards, and the white cotton with the blue flowers and the one pink one is lying in the hall on top of the blue obi in a soft heap, very carefully, because even now, even like this, she stops at the door of the bedroom and looks back at it on the floor to make sure it isn't creased.
+She takes her hand away from the front of the yukata. The white cotton opens. She takes his hands and puts them inside it, on her, at the waist, where the obi was, and leans into them, and kisses him in the hall in front of the mirror with eight sleeping dogs in a heap at the other end, and the yukata goes, slowly, off her shoulders, and his goes, and she's pulling him towards the bedroom by the chain, walking backwards, and the white cotton with the blue flowers and the one pink one is lying in the hall on top of the blue obi in a soft heap, very carefully, because even now, even like this, she stops at the door of the bedroom and looks back at it on the floor to make sure it isn't creased.
 
 They make love with the window open and the city loud outside and her hair everywhere and her mouth saying *again* into his shoulder, and meaning something else.
 

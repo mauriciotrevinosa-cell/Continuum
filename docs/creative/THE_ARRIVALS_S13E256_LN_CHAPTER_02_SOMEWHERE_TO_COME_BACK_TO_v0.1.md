@@ -103,7 +103,7 @@ Then she puts the cup down on the boards beside the rug, very carefully, upright
 
 She reaches over and undoes the top button of his shirt. Then the next. She's in his other one, the white one, and nothing else, and when he puts his hand on her waist through the cotton she breathes in and closes her eyes, and then opens them again, because she wants to see. She pushes his shirt off his shoulders. He finds the hem of hers, and she lifts her arms, there on the rug, under the arched window, and it goes on the boards beside the cup.
 
-They make love on the faded rug in the middle of the long empty room, in the grey afternoon, with the rain coming down the three arched windows and the clock outside saying ten past four, slowly, the way you can when there's nowhere to be and nobody in Tokyo. It's the room's first afternoon. She tells him so, afterwards, lying on his chest with the rain loud on the glass.
+They make love on the faded rug in the middle of the long empty room, in the grey afternoon, with the rain coming down the three arched windows and the clock outside saying ten past four, unhurried, the way you can when there's nowhere to be and nobody in Tokyo. It's the room's first afternoon. She tells him so, afterwards, lying on his chest with the rain loud on the glass.
 
 “This is what it's for,” she says. ᴹᵏ
 

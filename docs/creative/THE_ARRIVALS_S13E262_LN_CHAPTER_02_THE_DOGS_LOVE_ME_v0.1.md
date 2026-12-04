@@ -397,7 +397,7 @@ He puts the jug down. He kneels by the bath, with his sleeves wet, and looks at 
 
 “It's going to be ours,” says Mau. ᴹ
 
-She looks at him for a long time. Then she reaches out of the water, wet, and takes hold of the tag through his shirt, and pulls him down, and kisses him, and the water goes everywhere, and none of it touches him, and then all of it does, because he lets it.
+She looks at him for a long time. Then she reaches out of the water, wet to the elbow, and takes hold of his collar, and pulls him down, and kisses him, and the water goes everywhere, and none of it touches him, and then all of it does, because he lets it.
 
 * * *
 
@@ -405,7 +405,9 @@ At the other end of the hall, on the television turned round on its stand, the b
 
 Nobody's watching. The commentator shouts anyway. Villeneuve, from half a minute stuck in the pits, from behind, wins at Silverstone, and it's the hundredth time a car from his team has ever won anything, and in England the crowd stands up in the grass, and in an old stone building with arched windows in Tokyo the television tells it to an empty hall and eight sleeping dogs.
 
-In the bedroom she's pulled his wet shirt off over his head and he's lifted her out of the bath onto the bed, wet, and the sheets are going to be soaked, and she doesn't care, and neither does he. They make love with the bathroom light on down the hall and the race over and the crowd in England still cheering, slowly, with her hands in his wet hair, and afterwards she lies on him with her head on his chest, over his heart, which is only his, and nothing else's, and listens to it.
+In the bedroom he lays her down on the bed, wet, and the sheets are going to be soaked, and neither of them cares. She peels his wet shirt off him a sleeve at a time, laughing because it sticks to him, and when it's finally off she puts both her cold wet feet flat on his stomach to watch him flinch. He doesn't flinch. He catches them. Both. He holds them against him and puts his mouth to the inside of her ankle, and then a little higher, and then higher, and she stops laughing.
+
+They make love with the bathroom light on down the hall and the race over and the crowd in England still cheering, with her hands in his wet hair, and afterwards she lies on him with her head on his chest, over his heart, which is only his, and nothing else's, and listens to it.
 
 “That's the one,” she says. ᴹᵏ
 

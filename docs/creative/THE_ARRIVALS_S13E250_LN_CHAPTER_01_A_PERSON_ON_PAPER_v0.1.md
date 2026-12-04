@@ -271,7 +271,7 @@ There's a shelf in the living room with two plain rings on it. *Till it isn't fo
 
 Then she kisses him again, harder, as if she's closing a door on it, gently, for now, not locking it. And pulls the shirt she's wearing, his, off over her head, and finds the buttons of his, and her hands aren't quite steady on them, and he puts his over hers and helps, the way she helped him on the night after the train.
 
-They make love slowly, in the dark, with the bag packed by the door and two red passports in its side pocket, and neither of them says the word she nearly said. Not once. Not at the end.
+They make love in the dark, with the bag packed by the door and two red passports in its side pocket, and neither of them says the word she nearly said. Not once. Not at the end.
 
 Afterwards she lies on his chest and listens to his heart for a long time.
 

@@ -737,9 +737,13 @@ Where they'll both see it.
 
 * * *
 
-They make love with the window open on the last night of July.
+She sits him on the edge of the bed. She stands between his knees in the lamplight and lets him undress her, all of it, slowly, his hands taking their time, and he does it with his glasses off because she asks him to, because there's a photograph on the bedside table of a face she's never let anyone see, and she wants him to see the real one too. When there's nothing left she puts one knee on the bed beside his hip, and then the other, and lowers herself into his lap, and feels him, and her breath goes.
 
-Slowly. The whole long length of it. With the city loud outside and the heat of August already in the air, coming. With the photograph of everybody on the shelf in the other room and the other photograph, the one with her face, on the bedside table under the clock that works, where he put it, face up, so he can see it.
+“Somebody liked the guidebook,” she says. ᴹᵏ
+
+“Somebody liked the penguins,” says Mau, and she laughs, and kisses the laugh out of his mouth. ᴹ
+
+They make love on the last night of July, with the heat of August already in the air, coming. With the photograph of everybody on the shelf in the other room and the other photograph, the one with her face, on the bedside table under the clock that works, face up, where he can see it.
 
 She doesn't hold his face this time. She doesn't hold the tag. She just holds him. All of him. And looks at him the whole time, the way she looks in the photograph. Without the hand over his eyes. Without anything.
 

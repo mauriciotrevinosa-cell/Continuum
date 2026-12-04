@@ -269,7 +269,7 @@ She doesn't have to think very hard.
 
 She gets up off the sofa, carefully, round the dogs, and holds out her hand, and he takes it, and she leads him through the dark flat to the bedroom, which they haven't been in since Thursday, past the shelf with the bottle on the end of it and the two caps and the rings, and pushes him down onto the bed, which is cold and enormous after four nights under a sloping roof, and pulls the shirt she slept in off over her head, and comes down to him, all of her, warm, wide awake at three in the morning in Tokyo with her body in Paris.
 
-They make love in the dark because there's nothing else anybody could possibly do at three in the morning, slowly, laughing at first about the clock, about the jet lag, about her body wanting dinner, and then not laughing, and she holds on to him and says his name into his neck as if she's somewhere else, and she is, a little, a room under a roof with a gold tower in the window.
+They make love in the dark because there's nothing else anybody could possibly do at three in the morning, laughing at first about the clock, about the jet lag, about her body wanting dinner, and then not laughing, and she holds on to him and says his name into his neck as if she's somewhere else, and she is, a little, a room under a roof with a gold tower in the window.
 
 Afterwards she lies there wide awake on his chest.
 

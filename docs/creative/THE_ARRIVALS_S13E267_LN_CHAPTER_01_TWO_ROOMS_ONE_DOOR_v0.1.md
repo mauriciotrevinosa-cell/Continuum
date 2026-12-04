@@ -413,9 +413,15 @@ He goes still.
 
 “Not the name,” says Makima. “I don't have the name either. Neither of us does. But I know it was before me. And I know I wasn't there.” Her hand stops at his hip. “And I know that if I ever find out, I won't need Denji to tell me what to do about it.” ᴹᵏ
 
-He reaches up and takes her face in his hands and pulls her down.
+He reaches up and takes her face in his hands and pulls her down. She's astride him on the thin futon with her knees on the tatami either side of his hips, and the sea air comes in at the window and raises gooseflesh all down her arms, and he follows it with his palms, shoulders to wrists, and back up her sides, slowly, and she shivers, and it isn't the air.
 
-They make love on the futon by the open window in a guest house at the end of a bay full of islands, slowly, very quietly, because the walls are paper and Himeno is two rooms down and has very good hearing, with her hand on the scar the whole time, and the sea going on below them, and the pine trees on the islands moving black against the stars.
+“Quietly,” she breathes against his mouth. “Himeno.” ᴹᵏ
+
+“Himeno has very good hearing.” ᴹ
+
+“Then you'll have to be very good,” says Makima, and rolls her hips against him, slow and deliberate, and watches him try. ᴹᵏ
+
+They make love on the futon by the open window in a guest house at the end of a bay full of islands, as quietly as two people can, because the walls are paper. Once she has to bite his shoulder to keep a sound in. Once he has to put his hand over her mouth, and she laughs against his palm without making a sound at all. Her other hand stays on the scar the whole time, and the sea goes on below them, and the pine trees on the islands move black against the stars.
 
 Afterwards she lies with her head on his chest and her ear over his heart and her hand still on the long scar, as if holding it closed.
 

@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 72
 **Source episode:** S13E265
-**Continuity state:** Wednesday 16 and Thursday 17 July, days one hundred and forty-three and one hundred and forty-four. Wednesday: the canteen television shows the bridge every half hour, and the morning papers have the name in big letters. The sixth floor meets about it all morning; Makima comes down with one order: no names. Denji has watched the footage eleven times and still can't believe it's him. He finds Makima on the stairs. "Did you see?" "I saw." Kishibe comes to her office at four and puts a sheet of paper on her desk with two numbers on it, forty-one and a hundred and sixty-three, and a zero, and says that her division is very lucky, and that luck has a shape. That night, on the sofa, she tells Mau what she minded: that a whole city went to sleep thinking about the boy on the tower, and not one person in it knows who held the bus. She wanted them to know. "You don't," she says. "I know you don't. I do." He puts it on the shelf with the others. Thursday after work she takes him to Asakusa, to an old shop near the river that sells yukata, because the fireworks are in nine days and she has never worn one. He picks hers: white cotton, with blue hydrangeas on it, and a pink one, small, near the hem. She picks his: dark indigo with a fine grey stripe, and a plain obi. The old woman who measures them asks if it's for her husband. She says yes. Out loud, to a stranger, for the first time. They walk back along the river where the fireworks will be, and the old woman's voice goes round and round in both of them all the way home, and that night she won't let him sleep till three.
+**Continuity state:** Wednesday 16 and Thursday 17 July, days one hundred and forty-three and one hundred and forty-four. Wednesday: the canteen television shows the bridge every half hour, and the morning papers have the name in big letters. The sixth floor meets about it all morning; Makima comes down with one order: no names. Denji has watched the footage eleven times and still can't believe it's him. He finds Makima on the stairs. "Did you see?" "I saw." Kishibe comes to her office at four and puts a sheet of paper on her desk with two numbers on it, forty-one and a hundred and sixty-three, and a zero, and says that her division is very lucky, and that luck has a shape. That night, on the sofa, she tells Mau what she minded: that a whole city went to sleep thinking about the boy on the tower, and not one person in it knows who held the bus. She wanted them to know. "You don't," she says. "I know you don't. I do." He puts it on the shelf with the others. Thursday is a heated day: he wakes her for once, slowly, down her spine ("don't make a habit of it"); she teases him over the link all morning until he writes the same sentence three times; she meets him on the back stairs and the clerk with the cousin walks past them within a foot, bent round, and tuts at the cup; at lunch she locks her door for the first time ever and sits on his table, and Kobeni knocks, is told "later", whispers "November" and stands guard outside. After work she takes him to Asakusa, to an old shop near the river that sells yukata, because the fireworks are in nine days and she has never worn one. He picks hers: white cotton, with blue hydrangeas on it, and a pink one, small, near the hem. She picks his: dark indigo with a fine grey stripe, and a plain obi. The old woman who measures them asks if it's for her husband. She says yes. Out loud, to a stranger, for the first time. They walk back along the river where the fireworks will be, and the old woman's voice goes round and round in both of them all the way home, and that night she won't let him sleep till three.
 
 *When: Wednesday, July 16, and Thursday, July 17, 1997. Public Safety headquarters, home, and Asakusa. Nine days before Sumida.*
 
@@ -221,6 +221,188 @@ He doesn't know what to do with any of it yet. But he can see, now, for the firs
 
 * * *
 
+*Thursday, before seven. Home.*
+
+He wakes her.
+
+For once. She's always the one; she wakes at six like a string pulled, and she's on him before he's properly awake, and he has never once in five months got there first. This morning he does. He wakes at half past five with the light grey in the arched windows and her asleep on her stomach beside him with her face turned towards him and one arm flung across his chest, and last night still sitting in both of them, quiet, *I want them to know who held the bus*.
+
+He doesn't want her to wake up into that.
+
+He moves her hair off her back. All of it, slowly, to one side, the way you'd move a curtain. And puts his mouth to the top of her spine, at the nape of her neck, and then the next bone down, and the next, one at a time, slowly, all the way down her back, with his hand flat on the warm small of it.
+
+She wakes somewhere around the middle of her shoulder blades.
+
+He feels it. The link coming on like a lamp. And then her voice, into the pillow, thick, outraged, not moving:
+
+“I'm asleep.” ᴹᵏ
+
+“You're not.” ᴹ
+
+“I'm *asleep*. It's not six.” ᴹᵏ
+
+“It's not six,” he agrees, against the small of her back. ᴹ
+
+She makes a sound that's meant to be a protest and isn't, and turns her face into the pillow, and when his mouth reaches the dip at the bottom of her spine she stops pretending to be anything at all. Her hand comes back blindly and finds his hair and holds on.
+
+She turns over. She looks up at him in the grey light with her hair everywhere and the print of the pillow on her cheek and her eyes still full of sleep and the rings in them waking up.
+
+“You've never done that,” she says. ᴹᵏ
+
+“You've never let me get there first.” ᴹ
+
+She thinks about this. She pulls him down by the back of the neck.
+
+“Don't make a habit of it,” says Makima, against his mouth, and wraps one leg round the back of his and doesn't let go. ᴹᵏ
+
+They make love in the grey before six, before the dogs, before anything, slow and warm and half asleep, with her laughing once at the beginning because the old dog groans at the foot of the bed, and not laughing after.
+
+Afterwards she lies looking at the ceiling.
+
+“Breakfast,” she says. “I'm going to have a shower.” A pause. “You're a terrible person. Something with egg.” ᴹᵏ
+
+* * *
+
+*Thursday morning. The third floor.*
+
+She teases him all morning.
+
+Down the link. While she reads a report from the Ministry with a face like a closed drawer and he writes up Tsukiji at his little table under the window. While Division One's clerk comes in for a signature. While the telephone rings and she answers it in the top-floor voice and says *yes, Director*, twice.
+
+**You woke me up,** she says. ᴹᵏ
+
+**You didn't mind.** ᴹ
+
+**I minded for about four seconds.** A page turns. **And then you did the thing at the bottom of my back, and I stopped minding anything.** ᴹᵏ
+
+He looks very hard at his report.
+
+**This morning,** says Makima, signing something, **you said please.** ᴹᵏ
+
+**I didn't.** ᴹ
+
+**Twice. Once into my shoulder. Once when I—** ᴹᵏ
+
+**Makima.** ᴹ
+
+**—when I turned over,** she finishes, primly, **and put my leg round you.** She hands the signed form to Division One's clerk with a pleasant smile. ᴹᵏ
+
+The clerk leaves. The door shuts.
+
+**You've written the same sentence three times,** says Makima. ᴹᵏ
+
+He looks down. He has.
+
+* * *
+
+*Thursday, eleven o'clock. The back stairs.*
+
+She meets him on the back stairs.
+
+She never takes the back stairs. Everybody knows that; the head of the Special Division uses the main stairs or the lift, and has never once in living memory stood on the landing between the second floor and the third under the broken light, where people go to cry and smoke and kiss.
+
+She's standing there when he comes down with the empty cup.
+
+He stops two steps above her.
+
+She doesn't say anything. She takes the cup out of his hand and puts it down on the step. She takes hold of his tie. And pulls him the last two steps down, against her, against the wall, under the broken light, and kisses him.
+
+Not quickly.
+
+Her mouth opens under his and her tongue finds his and her hands go up into his hair and hold his head where she wants it, and he has one hand flat on the wall beside her head and the other at her waist, and then under the hem of her jacket, on the warm cotton of her blouse at the small of her back, pulling her in, and she makes a sound against his mouth that he can feel in his teeth.
+
+Below them, on the turn of the stairs, a door bangs.
+
+Feet. Coming up. Quick, light, a woman's, with something rattling: a tray of cups. Up from the second floor. The back way, because the lift's slow.
+
+The clerk with the cousin.
+
+He feels her coming. He feels Makima feel him feel it, and not stop. Not move. Not take her mouth away from his.
+
+He bends it.
+
+Sky, Limitless, every line of sight on the stairwell, from the turn below and the landing above and the small window over the door. Round the two of them. So that the clerk with the cousin comes up the last flight with her tray of cups, humming, and walks past the landing under the broken light within a foot of them, so close her sleeve nearly touches Makima's, and sees an empty landing and a cup left on a step, and tuts at it, and goes on up to the third floor.
+
+Neither of them moves until her footsteps are gone.
+
+Then Makima laughs. Silently. Into his shoulder. Shaking. With her hands still in his hair.
+
+“She tutted at the cup,” she says, when she can. ᴹᵏ
+
+“She did.” ᴹ
+
+“She walked past *us* and tutted at the *cup*,” says Makima, and kisses him again, harder, still laughing, and then lets go of him all at once, and straightens her jacket, and her tie, and picks up the cup off the step, and hands it to him. ᴹᵏ
+
+“Tea,” she says. The top-floor voice. Perfectly composed. Her mouth isn't. “Please.” ᴹᵏ
+
+* * *
+
+*Thursday, half past twelve. The third floor.*
+
+At lunch she locks her door.
+
+She has never locked her door. Not once. He knows because he's sat at the little table under the window for five months and watched people walk in without knocking, Kishibe and the Director's secretary and Division One's clerk and Power. She gets up from her desk at half past twelve and walks across the office and turns the key in the lock, and the sound of it is very loud.
+
+She turns round and leans against the door and looks at him.
+
+“Lunch,” says Makima. ᴹᵏ
+
+“I'll go down and—” ᴹ
+
+“No,” she says. ᴹᵏ
+
+She comes back across the office. She doesn't go to her desk. She comes to the little table under the window, and takes the pen out of his hand, and puts it down, and sits on the edge of his table with her knees either side of him, the Tsukiji report crumpling under her, and takes his glasses off and folds them and puts them in his breast pocket.
+
+“You wrote the same sentence three times,” she says. ᴹᵏ
+
+“You were talking to me.” ᴹ
+
+“I'm not talking now,” says Makima, and pulls him in by the tie. ᴹᵏ
+
+He comes up out of the chair into her. His hands go to her knees, and then her thighs, over her stockings, up, under the hem of her skirt, slowly, and she breathes in and lets her head go back against the window, with the whole of Tokyo behind her and the sun on her hair, and he puts his mouth to the hollow of her throat above the knot of her tie, and undoes the tie with his teeth, and she laughs, breathless, and says *show-off*, and her blouse buttons start coming open under her own fingers—
+
+Somebody knocks.
+
+Two small knocks. Very polite. Then the handle turns, and doesn't turn, because it's locked, and stops.
+
+A silence.
+
+“Makima-san?” says Kobeni, through the door. Very small. “I've got the form. For the—for Saitama. You said by one.” ᴷᵒ
+
+Makima, sitting on the attaché's table with her blouse half undone and her tie in his teeth and his hands on her thighs under her skirt, closes her eyes.
+
+“Later, Kobeni,” she says. The top-floor voice. Perfectly level. ᴹᵏ
+
+Another silence. A long one.
+
+“Yes, Makima-san,” says Kobeni. ᴷᵒ
+
+And then, after a moment, much quieter, so quiet that only Mau could possibly hear it, and does, through the door:
+
+“...November.” ᴷᵒ
+
+Her footsteps go away down the corridor. Then they stop. And come back. And stop outside the door, and stay there.
+
+She's standing guard.
+
+Makima opens her eyes. She looks at the door. Then at him.
+
+“She's *guarding* the door,” she says. ᴹᵏ
+
+“She's guarding the door,” says Mau, with her tie still in his mouth. ᴹ
+
+And Makima puts her face in his shoulder and laughs so hard the table shakes, and when she lifts her head her eyes are wet and her mouth is wrecked and she says, very seriously, “Tonight,” and buttons her blouse back up, one button at a time, slowly, watching him the whole way, so that he has to watch her do it. ᴹᵏ
+
+“Tonight,” says Mau. ᴹ
+
+At one o'clock she unlocks the door. Kobeni is standing outside it with the form for Saitama held against her chest, staring at the opposite wall, the colour of the third burst at Sumida nine days from now.
+
+“Thank you, Kobeni,” says Makima, and takes the form. ᴹᵏ
+
+Kobeni doesn't say anything. She goes away very fast and doesn't look at the attaché all afternoon.
+
+* * *
+
 *Thursday, six o'clock. Asakusa.*
 
 On Thursday after work she takes him to Asakusa.
@@ -411,7 +593,19 @@ Then she takes his arm, and they walk on, along the river, under the bridges, pa
 
 She doesn't let him sleep till three.
 
-Not with words. With everything else. She takes his shirt off in the hall, and his glasses, and the rest of him in the bedroom, one thing at a time, without hurrying, the way the old woman measured him, as if she's taking his measurements herself, for something. She pushes him down on the bed and gets on top of him and looks at him in the dark with the rings in her eyes, and doesn't say anything, and doesn't need to.
+Not with words. With everything else. She takes his shirt off in the hall, and his glasses, and in the bedroom she stands him in the middle of the floor and walks round him once, slowly, the way the old woman did in the shop.
+
+“Arms,” says Makima. ᴹᵏ
+
+He lifts his arms. She measures him. Not with a tape. With her hands: shoulder to shoulder, slowly, palms flat; down his arms to the wrists; round his chest, under the arms, her cheek against his back as her hands meet in front; and then, kneeling, from the waist down, all the way, the outside of one leg and the inside of the other, and her mouth following where her hands have been.
+
+“Turn,” she says. ᴹᵏ
+
+He turns. He can hardly stand.
+
+“Hold still,” says Makima, very pleased with herself, the old woman's voice exactly. “You're not a parcel.” ᴹᵏ
+
+By the time she's done he's the one who can't hold still. She pushes him down on the bed and climbs on top of him and looks at him in the dark with the rings in her eyes, and doesn't say anything, and doesn't need to.
 
 At first there isn't room between them for anything she might say. She takes his hand and draws it around her back, then holds it there so she can lean her weight into it. He keeps it steady. They make love. Afterwards, when she settles against him and he reaches for the water, she takes it from him, has a long drink, and gives him the rest. She waits while he puts the glass down. Her hair falls forward when she leans over him again.
 

@@ -54,6 +54,7 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
 
 - **Sí:** los muslos (le encantan), los ojos (le encantan; los de Makima con los anillos, los de Mau sin lentes), los abrazos, Makima un poco dominante. Los pies también se valen. Se puede experimentar.
 - **No:** hablar como bebé (le parece estúpido). Nada muy kinky (ver Límites).
+- **Excepción (Mauri):** las noches de marzo alrededor de la muerte y el funeral de Himeno (V88 #38, #39, #41) se quedan como están, con su intimidad. La regla de "no cuando están tristes" es para peleas y enojos entre ellos.
 - **Después de una pelea de verdad no hay sexo esa noche.** Se nota cuánto se aman: se cuidan, se abrazan, se disculpan y hablan. El deseo vuelve hasta el día siguiente, cuando ya se relajaron. (Lunes 28 → martes 29.)
 
 ## Herramientas para variar (rotar, no repetir)

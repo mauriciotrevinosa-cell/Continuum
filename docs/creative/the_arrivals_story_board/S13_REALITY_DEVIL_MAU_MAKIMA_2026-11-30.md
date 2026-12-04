@@ -519,6 +519,116 @@ Base: hilos #63–#68 y lo sembrado del 6 al 25 de julio (#29, #81, #87, #90–#
 
 **Decidido (Mauri):** (a) Reze guarda su nombre para la cabina; en Sumida se lo vuelve a esquivar. (b) El coraje va el lunes 28; el domingo es de Denji solo. **Por confirmar:** (c) ¿El Void esa noche o al día siguiente? (d) ¿Quién más reacciona en voz alta al beso?
 
+## Arco de los internacionales (armado con Mauri, 2026-12-03/04)
+
+Sustituye las notas sueltas de "Los internacionales (Mauri; se arma con calma después)". Arranca donde se paró V89 #92: Kishibe abre la carpeta en la junta de las cinco del 1 de agosto.
+
+### Forma y ritmo
+- **Unos dos meses: agosto y septiembre.** Una guerra de estrategia, no tres días. Se escriben glimpses día por día, con la vida diaria corriendo debajo.
+- **La nieve pasa al invierno de Japón.** La temporada de Nueva Zelanda acaba a principios de octubre y Mau sale del arco en recuperación larga. El viaje es la recompensa de la recuperación.
+
+### Quién viene (canon cotejado, caps. 53–54 del vault)
+- **EE. UU.: los tres hermanos "inmortales".** Dos millones de dólares por traer al de la sierra; nunca han imaginado su muerte.
+- **URSS: Tolka.** Su "maestro" es Santa Claus. Reze es soviética: que manden a otro mientras ella sigue en misión significa que la dieron por perdida (propuesta de Claude).
+- **Alemania: Santa Claus.** El viejo de Múnich es un muñeco. La de verdad es la mujer de pelo morado, la maestra de Tolka. Su meta real en el canon es matar a Makima.
+- **China: Quanxi y sus cuatro chicas.** Le pidió a su general derechos humanos y educación para ellas.
+- **Más asesinos y Devils inventados** para las primeras oleadas.
+
+### Las oleadas
+- **Primero llegan los pendejos.** Creen que va a ser rápido y fácil, porque Mau es solo un rumor. Atacan de frente y mueren. Así el lector aprende las reglas.
+- **Los invencibles se mantienen como al inicio.**
+- **Quanxi no es pendeja.** Ve caer a los primeros y lee el terreno. Cualquier excusa para retrasarse y quedarse con sus chicas le queda.
+- **Mau respeta las reglas.** No interviene a menos que sea necesario, y cuida a la división 24/7, sin dormir.
+  - Mau ve que alguien los sigue, lo intercepta, se lo manda a Makima y regresa como si nada (Mauri, ya anotado).
+  - Alguien intenta agarrar a Kobeni y Mau ya lo mató sin pensarlo (Mauri, ya anotado).
+  - En algún punto se cae dormido después de días sin dormir.
+- **Mau habla directo con la Santa Claus de verdad.** No con el viejo ni con Tolka: con la mujer de pelo morado.
+  - Le dice: "You can try to take him. I was asked to keep the Special Division alive, so nobody dies."
+  - Ella intenta tocarlo, se ríe y le dice pendejo, y se da cuenta de que nunca lo toca. Mau la intimida.
+- **Cosmo, lejos de Mau.** Un Unlimited Void contra Cosmo otra vez se sentiría reciclado (ya pasó en V87). Si llega a pasar, cuenta como **otro error de la realidad**: una costura del mundo del Reality Devil.
+- **Power y Kobeni matan al pendejo de los inmortales**, como en el manga, con el carro de Kobeni.
+  - Mau sabe quién es y decide no meterse hasta el último segundo.
+  - Power, en su fumada, dice que percibió algo que Mau no. Denji se agarra de eso.
+  - Mau: "Thank God you're in Public Safety."
+  - Denji se ríe y lo molesta: tiene órdenes directas de su jefa, que además es su novia, "good dog".
+  - Mau: hijo de puta.
+
+### El Infierno y la barrera
+- **El plan de los asesinos es sacarlo del juego.** El Hell Devil lo manda al Infierno contra su voluntad.
+- **Con Limitless fuerza un hoyo entre el Infierno y el mundo.** Regresa madreado y encabronado. Darkness no lo toca: lo que lo daña es forzar la conexión.
+- **Con Makima, antes del voto:**
+  - Mau: está harto de jugarla tranquilo; quiere dormir bien e irse a su viaje.
+  - Makima: "You're an idiot. It'll kill you."
+  - Mau: "Then enjoy the show."
+- **Con Kishibe:** "Llevas preguntando qué puedo hacer. ¿Quieres ver?"
+- **Primer voto vinculante con barrera.** Revelar la mano da poder (regla de JJK) y aquí nace de la furia. Términos:
+  1. Todos ven lo que hace. En este mundo nadie tiene CE y nadie podía ver sus técnicas ni a Rika (V88 #1).
+  2. Todo ataque dentro de la barrera le pega a él, vaya dirigido a quien vaya. Así protege a los civiles.
+  3. Solo se sale matándolo: deadlock.
+  4. A cambio, un output brutal.
+  5. El pago va regido por un periodo: días sin CE. Es una deuda; por eso, si se rompe, hay castigo.
+- **Reloj con tres salidas.** La barrera termina cuando Mau muere, cuando no queda nadie que lo quiera matar, o cuando se acaba el tiempo. Lo obliga a acabar rápido.
+- **Técnicas: Limitless + Shrine.** Respeta el límite de dos; con tres le revienta el cerebro. El **RCT** lo mantiene vivo durante la barrera, porque ahí todavía tiene CE. El WCS no se usa.
+- **El Purple como amenaza.** Explica el hoyo de Tokio ("you blew a hole in Tokyo", Denji en el funeral). Carga uno del tamaño de la ciudad, visible para todos, y quizá nunca lo dispara: es carnada para que nadie se mueva.
+- **Denji puede ayudar, y Makima también.**
+- **Techo falso.** El mundo cree que vio su máximo, pero fue su coraje pagado con votos. Quedan dos creencias falsas circulando:
+  - Que su poder siempre va atado a un intercambio que lo deja vulnerable.
+  - Que la katana es la clave. Makima lo dijo desde el día 2: "the katana is how you use them".
+
+### El segundo voto y Pochita
+- **Antes de que entre el bloqueo, reconstruye la ciudad.** Construction es CE, así que tiene que ser antes. El cuerpo paga: hemorragia interna. Toda la ciudad lo ve reconstruir.
+- **Entra el bloqueo.** Ya no tiene CE, ni RCT, ni Infinity, ni Mahoraga ni la rueda (Ten Shadows es CE). Le queda el maná infinito del Black Heart.
+- **Alguien grita "help" y Pochita responde.** "Cry for help and he will come."
+- **La masterclass, a menos de un minuto.** Mau sin filtro: aquí no carga los traumas de doce temporadas ni el miedo a matar.
+  - **Va a un ~10%, por decisión suya.** Deja casi todo el bag guardado y pelea con las manos, para que nada se borre por accidente.
+  - **Tiene los sentidos de Maki, puede cerrar los ojos y va al doble de rápido que Pochita.** Beru va más o menos a su ritmo.
+  - Pochita cree que lo mató, y Mau está del otro lado, sentado, aplaudiendo: "Fast."
+- **Solo la boca borra. Los cortes solo lo hacen sangrar** (Mauri, decidido).
+- **El golpe que conecta.** El terror de Makima le cae encima por el link y lo afecta, y en ese medio segundo Pochita conecta. Mau al 100% no recibe ese golpe.
+- **El brazo como marioneta.** Pochita le arranca un brazo. Mau lo agarra con maná antes de que llegue la boca y lo sigue usando como marioneta, y ahí también pierde sangre.
+- **El Black Flash.** La hemorragia casi lo tumba, y él le prometió a su patrona que no se moriría ("you can't die, that's an order").
+  - Agarra la katana y jala el CE crudo de Rika. Sale un Black Flash desmadrado, como Yuta en JJK 0.
+  - La zona le da la lucidez para acabar con Pochita.
+- **El castigo doble.** El CE no era suyo, pero pasó por su cuerpo: le sacó la vuelta al pago. El costo del voto le cae encima doble.
+- **Pochita queda humillado.** Perdió contra un hombre que acababa de reconstruir una ciudad.
+
+### Tres lecturas del mismo golpe
+- **El mundo ve desgaste:** "se le puede ganar poco a poco". Es la lección equivocada.
+  - Empuja el Gun Devil: se cuenta cómo está dividido.
+  - Según el público, nadie en el mundo es más fuerte que el Gun Devil (fuera de Chainsaw, el del Infierno). Ya no basta el 20% de EE. UU.: se vuelve una carrera mundial por conseguir todas las piezas antes que Japón.
+- **Kishibe ve que Mau voltea hacia Makima justo antes del golpe.** Su debilidad es ella.
+  - De ahí sale lo icónico de Quanxi con Kishibe, "she's listening".
+  - Arman un plan para matar a Mau matando a Makima: dos pájaros de un tiro.
+- **Makima lo sintió todo por el link y sabe que fue ella.** Mauri: hay que hacer mucho más que el tropo de "aprender a controlar su miedo", que llevamos seis meses haciendo. Pendiente.
+
+### El después
+- **Mau es híbrido por el contrato con Makima.**
+  - Ella controla el caos dentro de él a cambio de salvarle la vida.
+  - Noise le construyó un cuerpo para salir, sin alejarse mucho de él. En Reality sí puede alejarse.
+  - En Reality ninguno de los dos lo recuerda, y de ahí nace el link.
+  - Son un cuerpo con cuatro: Mau, Makima, Noise y Ciel.
+  - Nunca toma sangre porque prefiere el RCT; aquí la sangre es lo que funciona.
+- **Makima se lo lleva, con Rika.** Rika se reconoce en ella porque Makima es parte de Mau, y nadie más la ha usado. Rika tiene su propia reserva, así que no toca el CE bloqueado. Con la sangre y con Rika solo logran parar la hemorragia; el cuerpo sigue batallando. Lo feo ya pasó.
+- **Con el CE bloqueado no hay Infinity, y es la primera vez que algo lo puede tocar.** También un bisturí: hay que abrirlo.
+- **Todos lo van a querer matar en el piso,** Kishibe y Seguridad Pública incluidos.
+  - Sale la reina de las maldiciones y lo protege todo el tiempo, visible para todos.
+  - Makima se fuerza a esconder su ataque de pánico.
+- **Rika, Beru y Kamish en alerta mientras se recupera.** Bellion, que vive en la sombra de Makima desde V88 #42, forma con el ejército de Mau un perímetro de gente, y eso le da al mundo otra cosa que mirar.
+- **Cierre de arco y arranque del siguiente.** Una Makima destruida y un Mau inconsciente que, por el link, todavía intenta calmarla.
+- **Makima y Japón contra el mundo.** Saben que en algún punto todos irán por Mau: habrá contratos y morirá gente. Mau dice "un mal necesario" y Makima está de acuerdo.
+
+### Lo que no se toca en este arco
+- **El WCS se guarda.** Es la llave para salir del mundo del Reality Devil, y Mau no sabe que está atrapado. Más adelante, el arma de Yoru lo obliga a usarlo: ahí sí se ve su techo.
+- **Tampoco aparecen** Unlimited Void (salvo como error de la realidad), el ejército completo en combate ni la forma conjunta.
+
+### Abierto
+- Cómo le llega a Mau lo que Makima sabe de Pochita: si se lo contó antes o se lo grita durante la pelea.
+- Qué hace Makima después, más allá del miedo. Propuesta de Claude: en vez de trabajar su miedo, se va a la ofensiva en la carrera por el Gun Devil.
+- Quién intenta aprovechar la ventana del quirófano. Propuesta de Claude: Kishibe llega a la puerta, ve a Rika y se da la vuelta.
+- Si las dagas entran en la pelea contra Pochita o se quedan en el bag.
+- Cuánto dura la visibilidad del primer voto. Propuesta de Claude: todo el bloqueo, para que se vea a Rika.
+- El final de Quanxi: aliada de Kishibe (Mauri) frente a la correa de Makima (propuesta de Claude).
+
 ## Decisiones que siguen abiertas
 
 - El contrato de Makima con el primer ministro y cómo se relaciona con la reconstrucción de Noise tras el tren.

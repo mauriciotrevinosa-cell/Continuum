@@ -111,7 +111,7 @@ Mauri quiere armar juntos el coraje de Denji y su conexión con Reze. Hay que es
 | 119 | La foto de todos en marco de madera clara, en la esquina del escritorio de Makima, mirando a la puerta: la ve cualquiera que entre (Kishibe la miró largo) | 1 ago | sigue |
 | 120 | La guía de Nueva Zelanda (Makima la compró): nieve en Queenstown, un fiordo con lluvia, glaciar, aguas termales, ballenas, pingüinos, y el lago con el cielo más oscuro, "not for everybody... the rest is for after". En la repisa junto a los anillos. Semilla de la luna de miel (#28, #49). Quizá les toque la filmación de El Señor de los Anillos después (Mauri) | 31 jul (V89 #91) | el viaje (#20); después de casarse |
 | 121 | Los que llegan: Mau siente gente nueva y cuidadosa (dos en el aeropuerto, uno en un hotel de Akasaka viendo el puente, una mujer en el tren de Osaka, el de la embajada); todo apunta al puente, al chico y al de lentes. Makima: "Watch. Don't touch. Not yet." Si uno se acerca al chico, ese no se vigila | 1 ago (V89 #92) | internacionales (#21) |
-| 122 | Kishibe: "I know who." La junta de las cinco: toda la división, Beam afuera, Kishibe abre la carpeta de Records | 1 ago (V89 #92) | **alto: armar con Mauri el arranque de los internacionales** |
+| 122 | Kishibe: "I know who." La junta de las cinco: toda la división, Beam afuera, Kishibe abre la carpeta de Records | 1 ago (V89 #92) | **armado con Mauri (2026-12-04): ver "Arco de los internacionales" en S13_REALITY_DEVIL_MAU_MAKIMA_2026-11-30.md** |
 | 50 | Mau se da cuenta de que está de acuerdo con el razonamiento frío de Makima sobre Denji ("I'd rather he was angry in July") y no le gusta lo fácil que fue | 24 jun | parte de #27 |
 
 ## Cerrados

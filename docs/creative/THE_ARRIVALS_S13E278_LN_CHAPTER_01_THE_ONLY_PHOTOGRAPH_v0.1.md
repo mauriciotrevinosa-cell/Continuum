@@ -777,7 +777,7 @@ For a long moment she doesn't say anything. He can feel her, under the cloth, re
 
 He does.
 
-“There's a mark on your lip,” he says, afterwards, “where you bit it this morning on the stairs. Your pulse is going in your throat like the helicopter. You're blushing. All the way down.” ᴹ
+“There's a mark on your lip,” he says, afterwards, “where you've been biting it since the guidebook. Your pulse is going in your throat like the helicopter. You're blushing. All the way down.” ᴹ
 
 “I am not.” ᴹᵏ
 

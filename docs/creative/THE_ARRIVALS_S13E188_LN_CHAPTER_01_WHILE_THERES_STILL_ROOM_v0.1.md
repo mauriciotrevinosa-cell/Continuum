@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 28
 **Source episode:** S13E188
-**Continuity state:** Tuesday, March 11, day sixteen. The unit goes out after Aki's discharge. Mau and Makima meet Kobeni at the station and arrive with her. Arai speaks to Denji about the hotel. Himeno's joke about a kiss goes badly when she gets sick. Arai and Aki take Denji home. Mau and Makima keep their relationship private.
+**Continuity state:** Tuesday, March 11, day sixteen. The unit goes out after Aki's discharge. Mau and Makima meet Kobeni at the station and arrive with her. Arai speaks to Denji about the hotel. Himeno's joke about a kiss goes badly when she gets sick. Arai and Aki take Denji home. Mau and Makima keep their relationship private. In the taxi home from the dinner she admits she counted her drinks to have exactly enough to start it; her mouth on his neck at a traffic light; the hall, his hand on her thigh above her stocking; "now you know".
 
 *When: Tuesday evening, March 11, 1997. The sixteenth day in Japan.*
 
@@ -164,3 +164,47 @@ Mau and Makima wait until they have shut both doors. There is a wind in the part
 “I think you'll know in the morning.” ᴹᵏ
 
 He looks up at the last train sign. Before he can suggest it, she nods toward the main road. They walk to where they can get a car without crossing in front of the station. The food is already getting to be a long way back in the evening. He can still taste the last drink she had.
+
+* * *
+
+*Tuesday night. Home.*
+
+In the car she leans against him.
+
+Not much. Her shoulder against his, on the back seat, with the driver's eyes in the mirror and the city going past orange and white. She had three drinks. He counted. She counted too, she said, for both of them, and she was very proud of it, and she has a little colour high on her cheeks that he's never seen there in an office.
+
+He's never seen her even slightly drunk.
+
+She isn't, really. She's just a degree less careful. Her hand is on his knee in the dark of the back seat where the driver can't see it, and it doesn't stay on his knee.
+
+“You said I'd know in the morning,” he says, very quietly. ᴹ
+
+“I did.” ᴹᵏ
+
+“Know what?” ᴹ
+
+She looks at him sideways. The streetlights go over her face.
+
+“That I counted the drinks,” says Makima, “so I'd have exactly enough to do this,” and she puts her mouth against the side of his neck, under his ear, in the back of a taxi, where the driver absolutely cannot see, and leaves it there for the whole of the next traffic light. ᴹᵏ
+
+He stops breathing.
+
+“Not enough to forget it,” she says, into his skin. “Just enough to start it.” ᴹᵏ
+
+* * *
+
+She doesn't wait for the hall light.
+
+She has him against the inside of the door before it's properly shut, her hands in his coat and then under it and then pushing it off his shoulders, and her mouth on his, hungry, a little clumsy, tasting of the last thing she drank. The dogs scatter. Her shoes go, one, two, kicked off somewhere in the dark. She pulls his tie loose and keeps hold of it.
+
+“Bed,” he manages. ᴹ
+
+“No,” says Makima. “Here first.” ᴹᵏ
+
+She takes his hand and puts it under the hem of her skirt, on her thigh, high, where her stocking ends and her skin begins, and holds it there, and looks at him in the dark of the hall, breathing fast, with her back against the door and the three drinks counted exactly.
+
+They do make it to the bed. Eventually. Some of their clothes don't.
+
+They make love with her laughing at the beginning and not at the end, and in the morning, when he wakes, she's already awake beside him, looking at him with her chin on her hand and her face perfectly composed and a mark on his neck under his ear that she put there in the back of a taxi.
+
+“Now you know,” says Makima. ᴹᵏ

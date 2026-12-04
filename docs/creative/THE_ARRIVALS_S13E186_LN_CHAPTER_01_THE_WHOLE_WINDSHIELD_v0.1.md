@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 26
 **Source episode:** S13E186
-**Continuity state:** Sunday, March 9, day fourteen. Mau and Makima arrange to record the Melbourne race and go to a matinee of Speed. Makima takes an interest in Annie and the people on the bus. They bring home both posters and leave the recording for Monday.
+**Continuity state:** Sunday, March 9, day fourteen. Mau and Makima arrange to record the Melbourne race and go to a matinee of Speed. Makima takes an interest in Annie and the people on the bus. They bring home both posters and leave the recording for Monday. She can't stop thinking about the bus in Speed; in bed she makes her first joke there ("fifty... don't slow down") and laughs at herself for it.
 
 *When: Sunday, March 9, 1997. The fourteenth day in Japan.*
 
@@ -94,3 +94,37 @@ At home, *Charade* curls toward *Speed* on the same end of the table. Mau puts t
 Makima opens another crease with the palm of her hand. “Pick one with somebody who knows what she's doing. I'll see what else there is when we get there.” ᴹᵏ
 
 The recorder still has its little light on. Mau gets down by it to make sure before they go to bed. Makima waits until he's done and takes his hand, leaving the television off. He puts his fingers through hers on the way down the hall and asks if they can have dinner by the screen on Monday. She asks what he's planning to cook. He tells her something they can eat without looking down.
+
+* * *
+
+*Sunday night. Home.*
+
+She's still thinking about the bus.
+
+He can feel it, all the way down the hall. The bus that couldn't go below fifty, and the woman driving it, and the man who never once let it slow down. She liked Annie. She liked her a great deal. She sits on the edge of the bed in her slip and talks about her while he hangs up his shirt: how calm she was, how she kept driving, how she never looked at the bomb.
+
+“You'd have stopped it,” she says. “The bus. You'd have just—” She makes a small gesture with her hand. Stopping a bus. ᴹᵏ
+
+“Probably.” ᴹ
+
+“There'd have been no film.” ᴹᵏ
+
+“A very short one.” ᴹ
+
+She looks at him. Something comes into her face that he's starting to recognise, that he'll know for the rest of his life: the look she gets just before she makes a joke she's pleased with.
+
+“Fifty,” says Makima. ᴹᵏ
+
+He waits.
+
+“If you go below fifty,” she says, perfectly serious, the top-floor voice, “something terrible happens.” ᴹᵏ
+
+He laughs. He can't help it. She doesn't. She holds out her hand, the top-floor face on, utterly composed, and he takes it, and she pulls him down on to the bed and rolls on top of him and holds his wrists against the pillow, lightly, and looks down at him.
+
+“Don't slow down,” says Makima. ᴹᵏ
+
+And then she laughs too, at herself, into his neck, because she's never made a joke in bed before and she isn't sure she's allowed, and he can feel her delighted that she did.
+
+He doesn't slow down. Not much.
+
+They make love with the posters curling on the table in the other room and the recorder's little red light on in the dark, and she laughs twice more in the middle of it, and once she says *fifty* and he has to stop and put his face in the pillow.

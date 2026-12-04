@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 31
 **Source episode:** S13E191
-**Continuity state:** Thursday, March 13, day eighteen. Makima arranges a meeting in Kyoto and asks Mau to accompany her as her attaché. At midday Denji asks Makima for a down payment on his wish, ignores two refusals and reaches for her chest; Mau comes in for lunch, sees only the hand and takes Denji's arm off at the elbow with Shrine, hand on the sheathed katana. "That was rude." Makima was handling it, tells him so, and enjoys his jealousy. Denji takes his arm to the infirmary and leaves resenting the attaché. Nobody else sees it. Aki remains in Tokyo with the unit. Mau and Makima prepare for the early train on Friday. The train has not left.
+**Continuity state:** Thursday, March 13, day eighteen. Makima arranges a meeting in Kyoto and asks Mau to accompany her as her attaché. At midday Denji asks Makima for a down payment on his wish, ignores two refusals and reaches for her chest; Mau comes in for lunch, sees only the hand and takes Denji's arm off at the elbow with Shrine, hand on the sheathed katana. "That was rude." Makima was handling it, tells him so, and enjoys his jealousy. Denji takes his arm to the infirmary and leaves resenting the attaché. Nobody else sees it. Aki remains in Tokyo with the unit. Mau and Makima prepare for the early train on Friday. The train has not left. The last night before the train: she pulls his arm round her; "I like watching you look at things"; his mouth at the back of her neck, his hand over her heart; unhurried, with nothing to be afraid of. Neither of them knows yet.
 
 *When: Thursday, March 13, 1997. The eighteenth day in Japan.*
 
@@ -182,3 +182,43 @@ He returns the envelope to the little table inside the door so they can leave it
 “If you leave enough to pack.” ᴹᵏ
 
 He goes to get a tin out of the cupboard. By the time they've packed the little bit that's left, they've agreed they should buy something at the station anyway. Makima leaves the tickets beside the keys, with the one for the window on top.
+
+* * *
+
+*Thursday night. Home.*
+
+The tickets are by the keys. The window seat on top.
+
+She goes to bed first. He checks the door, and the dogs, and the tickets again, and then stands in the bedroom doorway in the dark and looks at her. She's lying on her side with her back to him, not asleep. He can tell. She's waiting.
+
+He gets in behind her.
+
+She reaches back without turning round and takes his hand and pulls his arm over her, round her waist, and holds it against her stomach. Then she moves back against him, slowly, until there's no space between them anywhere, her back to his chest, her legs along his.
+
+“Kyoto,” she says. ᴹᵏ
+
+“Kyoto.” ᴹ
+
+“You'll be in the seat by the window.” ᴹᵏ
+
+“You gave me the window.” ᴹ
+
+“So you can see,” says Makima. “All the way. Everything going past.” She's quiet a moment. “I like watching you look at things.” ᴹᵏ
+
+He puts his mouth to the back of her neck.
+
+She makes a small sound and arches back into him, and he does it again, lower, and slides his hand up under the shirt she's sleeping in, flat over her stomach, up over her ribs, slowly, until it's resting under her breast, over her heart, where he can feel it going. She covers his hand with hers. She doesn't move it away. She moves it up.
+
+“Slowly,” she says. ᴹᵏ
+
+“Slowly,” he agrees. ᴹ
+
+She turns over in his arms, finally, and looks at him in the dark, very close, and kisses him the way you'd kiss somebody when there's all the time in the world, as if there's going to be tomorrow, and the day after, and every day after that.
+
+They make love that way, the last night before the train, unhurried, with nothing at all to be afraid of.
+
+Afterwards she falls asleep in his arms. He lies awake a while, with her breathing against his chest and the tickets on the table by the keys, the window seat on top, and thinks about the train, and the window, and everything going past.
+
+He doesn't know yet. Neither of them does.
+
+He sleeps.

@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 25
 **Source episode:** S13E185
-**Continuity state:** Saturday evening, March 8, day thirteen. Mau finds music he wants to keep listening to and Tiramisu settles in with him. Makima joins them. They decide to leave a cassette ready for the next time.
+**Continuity state:** Saturday evening, March 8, day thirteen. Mau finds music he wants to keep listening to and Tiramisu settles in with him. Makima joins them. They decide to leave a cassette ready for the next time. At eleven the song comes round again and he records it; they dance badly on the rug ("then slower"); the zip, the white sofa for the first time; the song is theirs.
 
 *When: Saturday evening, March 8, 1997. The thirteenth day in Japan.*
 
@@ -56,3 +56,45 @@ He looks at the radio again. One of the narrow buttons under the dial is red. He
 Makima rests her head against his. “He can get the next one.” ᴹᵏ
 
 The next one comes on before anybody moves. Mau keeps his hand around her and listens.
+
+* * *
+
+*Saturday night. Home.*
+
+The song comes round again at eleven.
+
+The same one. The one he found that afternoon on the radio, that made him stop with a dog in his arms, and that they've been waiting all evening to hear a second time so they can catch the start on the cassette.
+
+He presses the red button. The tape turns.
+
+And then, because the song is slow and the lamp is low and she's standing in the middle of the living room with her stockinged feet on the rug, he holds out his hand.
+
+She looks at it.
+
+“What?” ᴹᵏ
+
+“Dance.” ᴹ
+
+“I don't dance.” ᴹᵏ
+
+“Neither do I,” says Mau. ᴹ
+
+She takes his hand.
+
+She doesn't know how. Neither does he. They stand in the middle of the rug and sway, more or less in time, with her stiff in his arms like somebody standing at attention, and then less stiff, and then, somewhere in the second verse, she puts her head on his shoulder and her arms round his neck and stops trying to do it properly, and it's better.
+
+“Is this what people do?” she says, into his collar. ᴹᵏ
+
+“I think so.” ᴹ
+
+“It's very slow.” ᴹᵏ
+
+“That's the point,” says Mau. ᴹ
+
+She lifts her head and looks at him. The song's nearly over. The tape's still turning, catching it. Her eyes in the lamplight, the gold rings in them, very close.
+
+“Then slower,” says Makima. ᴹᵏ
+
+They stop dancing somewhere in the last chorus. Her hands go into his hair. His go to the zip at the back of her dress and stay there, not pulling it, until she says *go on*, and then pull it, all the way, slowly, the way the song is slow, and the dress comes off her shoulders, and the cassette clicks off at the end of the side, and neither of them hears it.
+
+They make love on the white sofa for the first time, with the radio still on low and Tiramisu banished to the hall, and afterwards she lies along him with her cheek on his chest and says the song's theirs now, and she'll know if he plays it for anyone else.

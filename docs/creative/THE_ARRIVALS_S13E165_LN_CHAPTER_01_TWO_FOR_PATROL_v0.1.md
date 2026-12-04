@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 5
 **Source episode:** S13E165
-**Continuity state:** Early 1997, the second evening and the following day. Mau and Makima have their first dinner after work. Makima asks Mau to see how Denji gets on under Aki without taking their assignment away from them. Mau sees Denji deal with a fiend and learns what Aki had expected him to do. Makima hears both accounts and assigns Power to Denji for paired patrols. No public demonstration of Mau's abilities. The relationship stays private.
+**Continuity state:** Early 1997, the second evening and the following day. Mau and Makima have their first dinner after work. Makima asks Mau to see how Denji gets on under Aki without taking their assignment away from them. Mau sees Denji deal with a fiend and learns what Aki had expected him to do. Makima hears both accounts and assigns Power to Denji for paired patrols. No public demonstration of Mau's abilities. The relationship stays private. The second night at home she asks, shy under the top-floor face, whether it's allowed two nights in a row; with Mini Ciel broken he sees two of her and she tells him to kiss both; she claims the scar across his chest ("then it's mine now"); the first pillow.
 
 *When: Early 1997. The second evening in Japan, then the third day.*
 
@@ -258,3 +258,49 @@ She looks. He has copied all of it, including the apartment number the dispatche
 **We can check it when they go,** she says. ᴹᵏ
 
 Power has managed to put both elbows on the desk while asking Denji whether he has any idea how long it took her to find him. He tells her he's only just got here. Makima lowers her eyes to the schedule to give them a little longer to finish the argument themselves.
+
+* * *
+
+*The second night. Home.*
+
+After dinner she doesn't know what to do with her hands.
+
+He can feel it. Down the link, new and raw, the way everything is still new between them: a woman who has run rooms full of men since before he can remember, standing in her own kitchen with two plates in the sink, not knowing whether you're allowed to want somebody two nights in a row.
+
+He dries his hands. He doesn't say anything. He waits.
+
+“Is it—” she says, and stops. ᴹᵏ
+
+“Allowed?” ᴹ
+
+She looks at him. Her face is the top floor. Her ears aren't.
+
+“Two nights,” says Makima. “In a row. Is that—do people—” ᴹᵏ
+
+“I don't know what people do,” says Mau. “I know what I want.” ᴹ
+
+He's not wearing the blindfold at home. Mini Ciel is still broken, and everything comes in twice, the live picture and a second one a beat behind it, like a photograph laid over a photograph. Two of her, in the kitchen doorway. Two of her blushing.
+
+“There are two of you,” he says. ᴹ
+
+“Then you'll have to kiss both,” says Makima, very seriously, as if it's an order, and it isn't, and they both know it isn't. ᴹᵏ
+
+He kisses both.
+
+It takes a while. The second one is always a beat late, and he chases it, and she laughs into his mouth the first time she understands what he's doing, a small surprised sound he's never heard from her. Her hands find his tie. She pulls it loose and keeps hold of the end of it and walks backwards with it, the way she'll do for years without either of them remembering who started it, and in the bedroom she undoes his shirt and stops at the first scar, the long one across his chest, and puts her fingertips on it.
+
+“Where's this from?” ᴹᵏ
+
+“I don't know.” ᴹ
+
+She traces it. Slowly. All the way down. As if she's reading it.
+
+“Then it's mine now,” says Makima, and puts her mouth where her fingers were. ᴹᵏ
+
+They make love the second night with the lamp on, because she wants to see what she's doing, and she asks him, twice, in the middle of it, very quietly, whether this is right, and both times he tells her, and the second time he can't finish the sentence.
+
+Afterwards she lies on her back beside him and looks at the ceiling with her hair all over the pillow.
+
+“Tomorrow,” she says. Not a question. ᴹᵏ
+
+He laughs. She hits him with the pillow. It's the first time she does that, too.

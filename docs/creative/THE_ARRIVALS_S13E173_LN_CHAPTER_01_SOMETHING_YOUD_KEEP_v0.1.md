@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 13
 **Source episode:** S13E173
-**Continuity state:** Fifth evening and sixth day in Japan. Power and Denji settle the old bargain and Power offers to help him when he needs it. Mau and Makima put up the hooks at home. At work, Makima keeps her distance when Denji reaches for her. She tells him about the Gun Devil and offers him a wish if he defeats it.
+**Continuity state:** Fifth evening and sixth day in Japan. Power and Denji settle the old bargain and Power offers to help him when he needs it. Mau and Makima put up the hooks at home. At work, Makima keeps her distance when Denji reaches for her. She tells him about the Gun Devil and offers him a wish if he defeats it. The hooks in the hall: he lifts her to see the last one, she kisses him from above, he carries her down the hall without putting her down.
 
 *When: Early 1997. The fifth evening in Japan, then the following day.*
 
@@ -202,3 +202,33 @@ When he's gone they can see each other straight across again.
 Mau puts his hand on the banister. “I can buy us the later ones if you need the morning.” ᴹ
 
 Makima puts a small circle around the matinee with the pen she still has from her desk. Underneath, where he's left some space, she writes *back row, two seats*. She gives him the slip. He puts it in his pocket with the key he takes out every night lately before he puts down his bag.
+
+* * *
+
+*The fifth evening. Home.*
+
+The hooks go up in the hall at eight.
+
+Four brass ones, for coats and leads, in a row by the door, because there's nowhere to hang anything and she's lived like that for years without noticing. He holds them against the wall and she tells him higher. Higher. A little to the left. He puts the first one in and she says it's crooked. It isn't crooked. He takes it out and puts it in again a hair to the right, and she looks at it with her head on one side and says *better*, as if she's saved it from something.
+
+The fourth one is too high for her to see properly.
+
+So he lifts her.
+
+He doesn't ask. He puts his hands at her waist and lifts her the way you'd lift something you weren't sure you were allowed to touch yet, and she's up, sitting on his forearm against the wall, with her hands on his shoulders and the hook at the height of her eyes.
+
+She doesn't look at the hook.
+
+She looks down at him. She's never been higher than him before. Her hair falls forward. Her knee is against his ribs. He can feel her heart going through her side, against his arm, faster than a woman looking at a brass hook has any reason for.
+
+“It's straight,” she says, without looking at it. ᴹᵏ
+
+“You didn't look at it.” ᴹ
+
+“It's straight,” says Makima, and bends her head and kisses him, upside down, from above, with her hands on either side of his face, and the dogs in the hall get up and leave in a body, because even on the fifth day they're learning. ᴹᵏ
+
+He doesn't put her down.
+
+He carries her like that, down the hall, with her laughing against his mouth because her head nearly hits the lamp, and she pulls at his collar the whole way, and by the time they reach the bedroom his shirt's undone and her blouse is coming loose from her skirt and she's stopped laughing.
+
+They make love with the hall light still on and the hooks still bare, and afterwards she lies across him and says the fourth one is crooked after all, and she's going to make him do it again tomorrow, and he says he knows.

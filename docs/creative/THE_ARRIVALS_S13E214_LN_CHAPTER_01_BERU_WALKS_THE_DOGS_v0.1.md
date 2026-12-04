@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 11
 **Source episode:** S13E214
-**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: Aki rings about the bench and Mau answers; Mau says Aki must know; Makima: most likely, but he won't say anything; then the wet towel; her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Nights together on Wednesday (the gardener), Friday (she takes the watch off him with the glasses), Saturday and Sunday (the bath).
+**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: Aki rings about the bench and Mau answers; Mau says Aki must know; Makima: most likely, but he won't say anything; then "your floor" (he laughs: he's only the attaché), and her revenge with the forgotten wet towel (my bed, my blanket, all of it, for four minutes); her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Nights together on Wednesday (the gardener), Friday (she takes the watch off him with the glasses), Saturday and Sunday (the bath).
 
 *When: Monday, April 7, 1997. Public Safety headquarters.*
 
@@ -205,9 +205,17 @@ She considers it, briefly, the way she'd consider a line in a budget.
 
 “About Aki?” Something at the corner of her mouth. “Aki is the last person in that building I'd worry about.” She holds out her hand, still without looking up from the file. “Come here. You're dripping on our floor.” ᴹᵏ
 
+“*Your* floor,” says Mau, and laughs. “I'm only the attaché. I just answer the phone.” ᴹ
+
+Makima looks up from the file for the first time. She looks at him for a long, level moment, gold and perfectly pleasant.
+
+“I see,” she says, and goes back to her file. ᴹᵏ
+
+He should have known then.
+
 He goes. He sits on the floor with his back against the sofa and her hand in his wet hair, and forgets all about the towel.
 
-Makima finds it at eleven, with her knee.
+Makima finds it at eleven, with her knee. She's been waiting an hour and a half for something, and here it is.
 
 She doesn't say anything. She picks it up between two fingers, holds it out at arm's length like a dead fish, carries it to the bathroom and hangs it on the rail. She comes back and gets into bed and lies down with her back to him, perfectly straight, radiating such theatrical offence that the old dog, asleep at the foot of the bed, gets up and goes to sleep in the hall instead.
 
@@ -245,11 +253,21 @@ She turns round.
 
 She lies there, looking at him. He can feel her try to stay angry. He can feel it not work.
 
-“Don't do it again,” she says. ᴹᵏ
+“Don't do it again,” she says. “Not on my bed.” ᴹᵏ
 
-“I won't.” ᴹ
+“*Your* bed?” ᴹ
 
-She lets him put his arm round her. She's laughing into the pillow by then, very quietly, the way she does when she doesn't want the dogs to know.
+“Your floor,” says Makima sweetly. “My bed. My pillows. My blanket.” ᴹᵏ
+
+And she takes the blanket, all of it, in one long pull, and rolls herself up in it like something in a shop window, and turns her back on him again.
+
+He lies there in his T-shirt with nothing over him at all, and starts laughing, and can't stop.
+
+“Our floor,” he says, to the back of her head. ᴹ
+
+“Too late.” ᴹᵏ
+
+It lasts four minutes. Then one corner of the blanket comes back over him, and then the rest of it, and she lets him put his arm round her. She's laughing into the pillow by then, very quietly, the way she does when she doesn't want the dogs to know.
 
 He doesn't do it again. The next night he comes out of the bath and hangs the towel on the rail without thinking about it, and she sees him do it from the bed, and doesn't say a word, and he can feel her be pleased about it for the whole rest of the evening.
 

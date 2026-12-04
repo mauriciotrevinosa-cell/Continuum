@@ -743,6 +743,64 @@ She sits him on the edge of the bed. She stands between his knees in the lamplig
 
 “Somebody liked the penguins,” says Mau, and she laughs, and kisses the laugh out of his mouth. ᴹ
 
+She reaches past him to the drawer of the bedside table.
+
+He knows what's in it before she opens it. The black cloth. The one he made with Construction on the second morning in February, that she tied round his eyes herself in the dark in March when the filter failed, that he hasn't needed since the glasses. She's kept it. Folded. In the drawer on her side.
+
+She holds it up between them.
+
+“It doesn't work on you,” she says. “Does it. Not really. Not since the glasses. You'd see me through it anyway.” ᴹᵏ
+
+“I'd see you through a wall.” ᴹ
+
+“Then it's wasted on you,” says Makima, and holds it out to him. “Do me.” ᴹᵏ
+
+He looks at her. She looks back, in his lap, with the cloth in her hand and the rings in her eyes and her chin up, very steady, and down the link, under the steadiness, something that isn't steady at all. She's never let anybody take her eyes away. Not once. Not in her whole life. She sees everything, always; it's what she is.
+
+He takes the cloth. He ties it round her eyes. Gently. Not tight. The way she tied it on him.
+
+She sits very still in his lap in the dark she's never been in.
+
+“Now what?” she says. ᴹᵏ
+
+Her voice has gone small.
+
+“Now you ask,” says Mau. ᴹ
+
+She goes still.
+
+“You said,” he says. “On Monday. After you grab, you ask. So ask. Not orders. Not *closer*. Tell me what you want. Out loud. And I'll tell you what I see.” ᴹ
+
+For a long moment she doesn't say anything. He can feel her, under the cloth, reaching for an order out of habit, and finding it, and putting it down.
+
+“Kiss me,” says Makima. Very quietly. “Please.” ᴹᵏ
+
+He does.
+
+“There's a mark on your lip,” he says, afterwards, “where you bit it this morning on the stairs. Your pulse is going in your throat like the helicopter. You're blushing. All the way down.” ᴹ
+
+“I am not.” ᴹᵏ
+
+“To here,” says Mau, and puts one finger on her, just above her heart, to show her where. ᴹ
+
+She makes a sound.
+
+“Ask,” he says. ᴹ
+
+“Here,” she says. Her voice isn't level at all now. She takes his hand and puts it where she means, and then, because he waits, because he's going to make her say it, she says it, out loud, in words she has never once in her life said to anybody, and he does exactly that, and tells her what he sees while he does, every bit of it, the warmth coming up under her skin wherever his mouth goes, her fingers opening and closing on his shoulders, her lip caught in her teeth under the black cloth.
+
+She asks three more times.
+
+The last time she doesn't say *please*. She doesn't need to. He can hear it in how she asks.
+
+When she finally pulls the cloth off herself, her eyes are wet at the corners and bright and furious and laughing all at once, and the first thing she looks at is him.
+
+“That was unfair,” she says. ᴹᵏ
+
+“You asked,” says Mau. ᴹ
+
+“I'm *keeping* it,” says Makima, and puts the cloth back in the drawer, not folded, just shoved in, and pulls him down. ᴹᵏ
+
 They make love on the last night of July, with the heat of August already in the air, coming. With the photograph of everybody on the shelf in the other room and the other photograph, the one with her face, on the bedside table under the clock that works, face up, where he can see it.
 
 She doesn't hold his face this time. She doesn't hold the tag. She just holds him. All of him. And looks at him the whole time, the way she looks in the photograph. Without the hand over his eyes. Without anything.

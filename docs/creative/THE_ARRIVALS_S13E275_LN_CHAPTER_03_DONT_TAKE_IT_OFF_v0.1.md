@@ -241,15 +241,27 @@ She can't get her breath.
 
 She stops.
 
-“You should go,” says Makima. ᴹᵏ
+She can't get her breath.
+
+He watches it happen and can't reach it. Her chest going too fast, short and shallow, as if there isn't enough air on the third floor. Her hand on the back of the chair shaking so hard the chair shakes. Her other hand at her own throat. Down the link it isn't one thing any more. It's everything at once, going round, faster and faster, like a room with all the doors locked and the walls coming in. And the same shape of fear comes round every time, heavier each time: what she did to him, and the certainty that she'll do it again.
+
+“You—” ᴹᵏ
+
+It doesn't come. She tries again. Between two sobs.
+
+“You should—” ᴹᵏ
+
+A breath. Not enough of one.
+
+“—go,” says Makima. ᴹᵏ
 
 He stares at her.
 
-“Division One asked for you,” she says. Crying. Holding on to the chair. “On Thursday. I said no. I'll sign it. Today. You should go. Somewhere I'm not. Somewhere that doesn't—where nobody's going to—” ᴹᵏ
+“Division One—” she says. Crying. Holding on to the chair. “Asked. Thursday. I said—no. I'll—I'll sign it. Today. You should—somewhere I'm not. Somewhere that doesn't—where nobody's—” ᴹᵏ
 
 Her voice goes.
 
-“You'd be safer from me,” she says. ᴹᵏ
+“You'd be safer,” she says, and the rest of it comes out in a whisper, as if it's the thing she's most afraid of in the world and she's saying it anyway, to punish herself with it. “From me.” ᴹᵏ
 
 * * *
 

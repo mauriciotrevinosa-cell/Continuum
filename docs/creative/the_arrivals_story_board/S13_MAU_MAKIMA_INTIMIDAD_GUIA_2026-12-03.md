@@ -50,6 +50,12 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
 - **Infinity apagado como regalo.** Nada lo toca a menos que él quiera. Elegir que la lluvia, el agua del baño o las manos de ella lo toquen es su forma de rendirse. Usarlo, pero no en todas las escenas.
 - **Humor.** Se ríe en medio, la molesta ("Terrible service here"). La risa de los dos es parte de lo íntimo.
 
+## Gustos de Mauri (2026-12-03)
+
+- **Sí:** los muslos (le encantan), los ojos (le encantan; los de Makima con los anillos, los de Mau sin lentes), los abrazos, Makima un poco dominante. Los pies también se valen. Se puede experimentar.
+- **No:** hablar como bebé (le parece estúpido). Nada muy kinky (ver Límites).
+- **Después de una pelea de verdad no hay sexo esa noche.** Se nota cuánto se aman: se cuidan, se abrazan, se disculpan y hablan. El deseo vuelve hasta el día siguiente, cuando ya se relajaron. (Lunes 28 → martes 29.)
+
 ## Herramientas para variar (rotar, no repetir)
 
 - **Iniciativa:** ella empieza; él empieza; empieza como juego y se vuelve serio; empieza como consuelo y se vuelve deseo.

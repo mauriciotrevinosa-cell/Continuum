@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 89
 **Source episode:** S13E276
-**Continuity state:** Monday 28 July from midday, to Tuesday 29 July, days one hundred and fifty-five and one hundred and fifty-six. On the white sofa she keeps saying sorry, in pieces, and he keeps saying she isn't wrong: she was allowed to be afraid, allowed to grab; only, next time, ask him afterwards. She still feels bad. So he spoils her, all afternoon, the whole list: the omelette she once sent back, made properly; the green-tea ice cream; her feet; her head in his lap; all eight dogs called up on to the sofa with her. Inside, Ciel tells him he was wrong; he knows. Noise, who has held her body since February without putting it down for a second, says today she's heavy. Hold her anyway. Always. Beru comes home through the hall and reports that Kishibe saw him. "Let him," says Makima, and doesn't care, and is surprised that she doesn't. At dusk, with her head in his lap, he says he loves her, plainly, not down the link, and she says again, and he says it again, and she counts, and makes him say it four times. Late, she wants to be sure he's there, and they make love slowly in the dark with her holding his face the whole time. Tuesday: something has changed and everyone can see it. She takes his arm at the front door and doesn't let go across the lobby, up the stairs, or in the meeting, where she stands at her desk with her hand on his back while she gives the day's orders, pleasantly, exactly as always. When he comes in at eleven with her tea, she smiles before she can stop it, the whole smile, in front of the wall, and doesn't put it away. Himeno sees it and has to go out to the back stairs. Denji comes in with Beam smelling of coffee and doesn't look at them, and at six goes west, to a café at a crossroads.
+**Continuity state:** Monday 28 July from midday, to Tuesday 29 July, days one hundred and fifty-five and one hundred and fifty-six. On the white sofa she keeps saying sorry, in pieces, and he keeps saying she isn't wrong: she was allowed to be afraid, allowed to grab; only, next time, ask him afterwards. She still feels bad. So he spoils her the way he would anybody he loves, all afternoon, the whole list, and then fixes everything in the flat while she holds the screwdriver, and cooks her the simmered fish she always saves for last, and re-cuts her spring onions when she isn't looking, and feeds the eight dogs the good beef he was saving for Saturday: the omelette she once sent back, made properly; the green-tea ice cream; her feet; her head in his lap; all eight dogs called up on to the sofa with her. Inside, Ciel tells him he was wrong; he knows. Noise, who has held her body since February without putting it down for a second, says today she's heavy. Hold her anyway. Always. Beru comes home through the hall and reports that Kishibe saw him. "Let him," says Makima, and doesn't care, and is surprised that she doesn't. At dusk, with her head in his lap, he says he loves her, plainly, not down the link, and she says again, and he says it again, and she counts, and makes him say it four times. Late, she touches his jaw where the fist landed and says sorry once more; they don't make love that night; he holds her from behind with his arms round her until she turns over to see his face, and she asks him not to let go, even asleep. Tuesday night, relaxed and spoiled, she comes for him. Tuesday: something has changed and everyone can see it. She takes his arm at the front door and doesn't let go across the lobby, up the stairs, or in the meeting, where she stands at her desk with her hand on his back while she gives the day's orders, pleasantly, exactly as always. When he comes in at eleven with her tea, she smiles before she can stop it, the whole smile, in front of the wall, and doesn't put it away. Himeno sees it and has to go out to the back stairs. Denji comes in with Beam smelling of coffee and doesn't look at them, and at six goes west, to a café at a crossroads.
 
 *When: Monday, July 28, 1997, from midday, to Tuesday, July 29. Home; then Public Safety headquarters. Power is away being drained. Prints of the roll on Thursday.*
 
@@ -116,6 +116,106 @@ She looks at him over the top of eight dogs.
 “In the middle,” says Mau. “Where you are.” ᴹ
 
 And she laughs. Not much. A little. Under the dogs. And the heavy thing in her moves a little, the way the water moves in the pan when somebody puts it down.
+
+* * *
+
+*Monday afternoon. The flat.*
+
+And then he fixes everything.
+
+He doesn't decide to. He gets up off the floor at three o'clock to put the ice cream back, and on the way to the kitchen he notices the tap. It's dripped since February. One drop every four seconds, into the steel sink, a small bright sound she stopped hearing years ago. He takes it apart. He finds the washer, worn to a sliver. He makes a new one with Construction in the palm of his hand and puts the tap back together, and the kitchen goes quiet, and she lifts her head on the sofa because something in her flat has stopped making a noise for the first time in years.
+
+Then the leg of the glass-topped table, which has rocked since before him. Then the hinge on the bedroom door that squeaks. Then the drawer in the hall that sticks halfway. Then the light in the bathroom that flickers if you shut the door too hard.
+
+She gets up off the sofa and follows him.
+
+She stands in the doorway of the bathroom in his shirt with eight dogs behind her and watches him stand on the edge of the bath with his arms up in the light fitting.
+
+“I can help,” says Makima. ᴹᵏ
+
+“You can hold this,” says Mau, and gives her the screwdriver. ᴹ
+
+She holds it. With both hands. Very seriously. Standing in the bathroom doorway with a screwdriver, the head of the Special Division, the woman who ends meetings, who stood up behind her desk this morning and shouted an order that went through the whole third floor.
+
+“I'm holding a screwdriver,” she says. ᴹᵏ
+
+“You're very good at it.” ᴹ
+
+“I'm the head of a division,” she says, “and I'm holding a screwdriver while you fix a light that's flickered for six years.” ᴹᵏ
+
+“Nobody else could hold it like that,” says Mau. ᴹ
+
+And her mouth does the thing, at the corner, for the first time since the carpet behind her desk. Just a little. He sees it from the top of the bath and pretends he doesn't, and goes on fixing the light, and she goes on holding the screwdriver as if it were the most important job in the building.
+
+* * *
+
+At four he makes dinner. A proper one. Not an omelette. Fish simmered slowly in soy and sake and ginger until it falls apart, the dish he's watched her save for last on every plate since February, and rice, and the pickled plums she likes, and a clear soup with a single folded slice of egg floating in it like a little yellow boat.
+
+She tries to help.
+
+She stands at the counter beside him and cuts the spring onion. She cuts it the way she signs things: fast, decisive, completely wrong. Pieces the length of her finger. He doesn't say anything. He lets her finish. He says *thank you*. And when she turns round to wash her hands he cuts every one of them again, very quickly, into rings so thin you could read through them, and puts them on the soup.
+
+She turns back round. She looks at the soup. At the spring onion on it, which is not the spring onion she cut.
+
+She looks at him.
+
+“You did that,” she says. ᴹᵏ
+
+“Did what?” ᴹ
+
+“You cut them again.” ᴹᵏ
+
+“They were already cut. I just made them smaller.” ᴹ
+
+She stares at him for a long moment, at the counter, with her wet hands.
+
+And then she laughs. Properly. Out loud, in the kitchen, the second time today, and this time it doesn't turn into anything else. She puts her wet hands on either side of his face and kisses him, hard, with her eyes still crying a little at the edges and her mouth laughing, and the soup goes on steaming beside them with its little yellow boat.
+
+“You fix *everything*,” she says, against his mouth. ᴹᵏ
+
+“I fix things.” ᴹ
+
+“You fix *everything*,” says Makima again, “even when I'm helping,” and he can feel her love it, down the link, the whole of her, like a cat that's found the one warm patch of floor in the house. ᴹᵏ
+
+* * *
+
+He feeds the dogs last.
+
+Not the dry food from the sack in the hall. He looks at the eight of them sitting in a row in the kitchen doorway with their eyes on the stove, and the old one at the front with his chin on his paws, and he thinks about the day they've had too. Eight dogs who watched their person come home through a shadow in the middle of the morning, crying, and lay round the sofa in a ring all afternoon without being asked.
+
+He gets the beef out. The good beef, the piece from the shop by the station, the one he was saving for the weekend.
+
+He cooks it for them.
+
+He sears it in the pan with nothing on it, the way you would for a person, and slices it, and cuts it into pieces the right size for each of them, small for Tiramisu, larger for the grey one, soft and chopped very fine for the old dog, who doesn't have many teeth left. He mixes it with rice and a little of the broth from the fish. He puts down eight bowls in a row on the kitchen floor.
+
+Eight dogs lose their minds.
+
+Makima sits at the kitchen table in his shirt with her chin on her hand and watches the head of the Special Division's eight dogs eat seared beef off the kitchen floor in a frenzy of tails, while the man who cooked it stands at the stove wiping his hands on a cloth and watching them as if it's the most natural thing in the world.
+
+Beru, in the doorway, looks at the ceiling.
+
+“That was the good beef,” says Makima. ᴹᵏ
+
+“It was.” ᴹ
+
+“That was for Saturday.” ᴹᵏ
+
+“They had a bad day too,” says Mau. ᴹ
+
+She looks at him for a long time from the table.
+
+“Everybody in this flat,” she says, slowly, “is being looked after today.” ᴹᵏ
+
+“Everybody in this flat had a bad day,” says Mau. ᴹ
+
+The old dog finishes first, because his was chopped finest. He comes over to the table, very slowly, and puts his chin on her knee and looks up at her with beef on his whiskers.
+
+She puts her hand on his head.
+
+“Gourmet,” she says to him. “Did you hear? You're gourmet now.” ᴹᵏ
+
+The old dog sighs, deeply, with total satisfaction, and doesn't move his chin.
 
 * * *
 
@@ -265,17 +365,35 @@ There's nothing there. Not a mark. Not even red.
 
 She keeps her hand there.
 
-Then she moves closer. And her mouth is on his jaw, where her hand was. And then on his mouth. Slowly. Not the way it was on Saturday, at the top of the slope, or on Sunday on the rug in the last of the light. Something more careful than either. As if she's checking.
+“I'm sorry,” she says. Again. ᴹᵏ
 
-She undoes one button on his shirt and stops. He waits for her to go on. One of her fingers is still hooked under the thread.
+It's the sixth time today. Or the tenth. He's stopped counting, and so, for once, has she. It doesn't come out like the others. It comes out very small, as if she's found one more piece of it somewhere and has to hand it over before she can sleep.
 
-“Closer?” she asks. ᴹᵏ
+“I know,” says Mau. ᴹ
 
-He sees how hard it is for her to give him just that one word and wait. He takes her hand and brings it the rest of the way to his chest. Her palm goes flat there. When he kisses her again she lets out the breath she's been holding, all at once, against his mouth.
+“I said *go*,” she says. “I said you'd be safer. I said it to *you*.” ᴹᵏ
 
-It's quiet with the window open. Somewhere down on the street a car goes by, and the light climbs the wall behind them and goes away. She has both hands on his face again. One thumb finds his jaw and rests there. He turns into it on purpose, so she can feel the difference between holding him in place and him leaning the weight of his head into her hand. They make love with her thumb resting there, on the part of his jaw she'd been afraid to touch.
+“You said it to yourself,” says Mau. “I was just standing where it landed.” ᴹ
 
-Later, when their breathing has slowed, her hand comes off his jaw. She settles lower until her ear is over his heart. He puts one hand between her shoulder blades, under the loose fall of her hair, and feels her finally let him take her weight.
+She doesn't answer that. Her face crumples a little in the dark, and he doesn't let it finish. He reaches over and gathers her in, all of her, the way you'd gather up a sheet that's slid off the bed, and pulls her against him, her back to his chest, his arms round her, one under her neck and one over her waist, his knees fitted in behind hers. As close as two people can be with nothing in between and nothing being asked.
+
+She goes rigid for a second. Then she doesn't.
+
+She takes the arm that's over her waist and pulls it tighter, and holds it there with both hands, against her stomach, as if he might take it back.
+
+“Don't let go,” she says. ᴹᵏ
+
+Not an order. He knows the difference now. They both do.
+
+“I'm not going to,” says Mau. ᴹ
+
+“Not even when I'm asleep.” ᴹᵏ
+
+“Not even then.” ᴹ
+
+She turns over, after a while, inside his arms, because she wants to see his face, and puts her forehead against his chin and her hand flat on his chest. She doesn't want anything else tonight. He can feel that she doesn't. Not his mouth, not his hands anywhere but where they are. Only this. Only to be held by the one person she was so afraid of losing that she tried to make him stay, and then tried to send him away, in the same morning.
+
+He holds her.
 
 “It's there,” she says, very quietly. ᴹᵏ
 
@@ -420,3 +538,89 @@ And he feels her mean it. Both things. The cold one, at the bottom, that knows e
 Both. At once. The way everything is with her.
 
 He holds her hand.
+
+* * *
+
+*Tuesday night. Home.*
+
+She's waiting for him in the hall.
+
+Not with the dogs. On her own. In his shirt, the white one from Saturday, with the sleeves rolled up and nothing under it, leaning in the doorway of the bedroom with her arms folded and her bare feet crossed at the ankle, as if she's been there a while and has opinions about how long he took on the stairs.
+
+He stops at the top of them.
+
+Two days. Two days of her lying in his lap and saying sorry and him making omelettes and calling the dogs up on to the sofa and saying *I love you* four times in the pink light, and holding her all night with his arms round her and his knees behind hers. Two days of her being somebody who needed to be carried.
+
+She doesn't look like somebody who needs to be carried tonight.
+
+She looks at him across the hall, from his glasses to his shoes and back, slowly. Down the link there's no sorry left in her anywhere. She's spent it all. What's there instead is warm and lazy and very sure of itself and has been thinking about him since about four o'clock this afternoon, and has decided something.
+
+“Your tie,” says Makima. ᴹᵏ
+
+He puts his hand up to it.
+
+“No,” she says. “Come here.” ᴹᵏ
+
+He comes. She doesn't uncross her arms until he's in front of her. Then she takes the end of his tie in one hand and pulls, very slowly, until the knot comes undone and the silk slides out from under his collar, and she keeps hold of it, and walks backwards into the bedroom with him on the other end of it, the way you'd lead something you'd caught.
+
+“You've been very good,” she says. “Two days. Omelettes.” ᴹᵏ
+
+“You sent the first one back.” ᴹ
+
+“In *June*.” ᴹᵏ
+
+The backs of her legs meet the bed. She sits on the edge of it and lets go of the tie and puts both hands flat on his stomach, and looks up at him.
+
+“Glasses,” she says. ᴹᵏ
+
+He takes them off.
+
+And there she is. All of it. The warmth already high in her face. Her pulse going in her throat, fast, faster than she's letting her voice go. The rings in her eyes. He's never been able to describe them; nobody could. Gold, and then gold inside the gold, and in the middle of them, looking up at him, wanting.
+
+He looks at her eyes for a long time.
+
+“What,” says Makima. ᴹᵏ
+
+“Your eyes,” says Mau. ᴹ
+
+She goes a little pink. She, who has been told by ministers that her eyes are frightening.
+
+“They're just eyes.” ᴹᵏ
+
+“They're not,” says Mau, and kneels down in front of her on the floor. ᴹ
+
+* * *
+
+He starts at her ankle. The one that was crossed over the other in the doorway. His mouth on the bone of it, and then the inside of her calf, slowly, and she leans back on her hands on the bed and watches him with those eyes, and her breath goes uneven, and then her knee, the inside of it, and then the inside of her thigh, above the hem of his shirt, where the skin is softest, and he stays there, his mouth and then his cheek against her, warm, for long enough that she says his name in a voice that has no top floor in it at all.
+
+She takes him by the hair. Not hard. Enough.
+
+“Up,” says Makima. ᴹᵏ
+
+He comes up. She pulls him down on to the bed by the hair and the shoulders and turns them both over, so that she's on top of him, astride, with his shirt still on her and her hands pinning his wrists to the sheet on either side of his head. She doesn't need to pin them. He lets her. She knows he lets her. That's the game.
+
+She leans down and kisses him, slow and deep, her tongue against his, and then not slow, and the shirt falls open, and her hair falls down round both their faces, and she sits back on him, deliberately, and feels exactly how much he's been thinking about her since about four o'clock this afternoon too.
+
+“Two days,” she says. ᴹᵏ
+
+“Two days,” he agrees. ᴹ
+
+“You can make up for them,” says Makima, and lets go of his wrists. ᴹᵏ
+
+They make love with her on top and his shirt on her until it isn't, and his hands on her thighs, and her eyes open on his the whole time, gold inside gold, and she laughs once in the middle of it, out loud, for no reason at all, because she's happy, and he feels it go through her and into him like the bell at the bar.
+
+* * *
+
+Afterwards she lies sprawled across him with one leg over both of his and her chin on his chest, looking at him.
+
+“Better?” he says. ᴹ
+
+She thinks about it.
+
+“I'm still sorry,” says Makima. ᴹᵏ
+
+“I know.” ᴹ
+
+“But I've stopped being sorry *at* you,” she says. “Now I'm just sorry next to you.” She puts her cheek down on his chest. “That's different.” ᴹᵏ
+
+“It is,” says Mau, and puts his arms round her, and she doesn't ask him not to let go. She doesn't need to.

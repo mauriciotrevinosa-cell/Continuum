@@ -534,6 +534,11 @@ Sustituye las notas sueltas de "Los internacionales (Mauri; se arma con calma de
 - **China: Quanxi y sus cuatro chicas.** Le pidió a su general derechos humanos y educación para ellas.
 - **Más asesinos y Devils inventados** para las primeras oleadas.
 
+### Tres bandos (Mauri, 2026-12-04)
+- **Los internacionales:** quieren dinero y más.
+- **Devils por su cuenta:** quieren a Pochita, porque ven que no anda en su forma completa.
+- **Devils con contrato:** son las herramientas de los países.
+
 ### Las oleadas
 - **Primero llegan los pendejos.** Creen que va a ser rápido y fácil, porque Mau es solo un rumor. Atacan de frente y mueren. Así el lector aprende las reglas.
 - **Los invencibles se mantienen como al inicio.**
@@ -552,10 +557,20 @@ Sustituye las notas sueltas de "Los internacionales (Mauri; se arma con calma de
   - Mau: "Thank God you're in Public Safety."
   - Denji se ríe y lo molesta: tiene órdenes directas de su jefa, que además es su novia, "good dog".
   - Mau: hijo de puta.
+- **Denji le guarda rencor todo el arco (Mauri).**
+  - Puede seguir amando a Makima, pero ama a Reze, justo como en el canon.
+  - Le tira a Mau toda la mierda que quiere, y Mau, por órdenes, no le puede tocar ni un pelo.
+  - El "good dog" del carro es rencor, no reconciliación.
+  - Mau anda como perro rabioso dos meses y medio, y luego lo jalan al Infierno. Por eso regresa a destruirlo todo.
 
 ### El Infierno y la barrera
 - **El plan de los asesinos es sacarlo del juego.** El Hell Devil lo manda al Infierno contra su voluntad.
 - **Con Limitless fuerza un hoyo entre el Infierno y el mundo.** Regresa madreado y encabronado. Darkness no lo toca: lo que lo daña es forzar la conexión.
+- **El Hell Devil (Mauri).** Al regresar, Mau sale y le mienta la madre. Puede ver dónde está.
+  - Le dice que, si quiere seguir existiendo, le traiga a los que hicieron el contrato para mandarlo abajo.
+  - El Hell Devil cumple, y Mau los mata con un Dismantle. Es oro y terror.
+  - El Hell Devil es el único al que perdona: solo hizo aquello por lo que le pagaron y, cuando Mau se lo pidió, cumplió.
+  - Por confirmar quiénes firmaron. Propuesta de Claude: si Santa firmó a través de un muñeco, el Hell Devil le trae el muñeco. Mau ve los hilos, lo corta igual y mira hacia donde llevan: "You're next."
 - **Con Makima, antes del voto:**
   - Mau: está harto de jugarla tranquilo; quiere dormir bien e irse a su viaje.
   - Makima: "You're an idiot. It'll kill you."
@@ -593,6 +608,7 @@ Sustituye las notas sueltas de "Los internacionales (Mauri; se arma con calma de
 - **Pochita queda humillado.** Perdió contra un hombre que acababa de reconstruir una ciudad.
 
 ### Tres lecturas del mismo golpe
+- **Cuando descubran que Makima es su debilidad (Mauri):** el mundo supone que ella lo tiene con correa. En verdad solo se aman. Son inteligentes, pero Mau rompe todo lo que saben.
 - **El mundo ve desgaste:** "se le puede ganar poco a poco". Es la lección equivocada.
   - Empuja el Gun Devil: se cuenta cómo está dividido.
   - Según el público, nadie en el mundo es más fuerte que el Gun Devil (fuera de Chainsaw, el del Infierno). Ya no basta el 20% de EE. UU.: se vuelve una carrera mundial por conseguir todas las piezas antes que Japón.
@@ -623,7 +639,7 @@ Sustituye las notas sueltas de "Los internacionales (Mauri; se arma con calma de
 
 ### Abierto
 - Cómo le llega a Mau lo que Makima sabe de Pochita: si se lo contó antes o se lo grita durante la pelea.
-- Qué hace Makima después, más allá del miedo. Propuesta de Claude: en vez de trabajar su miedo, se va a la ofensiva en la carrera por el Gun Devil.
+- Qué hace Makima después, más allá del miedo (Mauri: se arma después, sección por sección; el reloj es Aki). Propuesta de Claude: en vez de trabajar su miedo, se va a la ofensiva en la carrera por el Gun Devil.
 - Quién intenta aprovechar la ventana del quirófano. Propuesta de Claude: Kishibe llega a la puerta, ve a Rika y se da la vuelta.
 - Si las dagas entran en la pelea contra Pochita o se quedan en el bag.
 - Cuánto dura la visibilidad del primer voto. Propuesta de Claude: todo el bloqueo, para que se vea a Rika.

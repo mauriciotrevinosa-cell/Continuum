@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 79
 **Source episode:** S13E272
-**Continuity state:** Thursday 24 and Friday 25 July, days one hundred and fifty-one and one hundred and fifty-two. Thursday she wakes him before it's light, with her mouth and not a word, and they make love in the grey; afterwards: "Two days." At work Division One's captain comes up to the third floor in person to ask for the attaché on Saturday night: a million people on the riverbank, and every hunter in Tokyo will be on call. Makima says no. The first request for him she has ever refused. "My division is off duty on Saturday. All of it." Down the link: "You've never said no to one before." "I've never wanted anything on a Saturday before." That night in the kitchen Mau gives Beru the orders for Saturday: from six until midnight, the legion covers the city quietly, so that no call reaches Special Division 4. Makima, in the doorway, lends him Kamish and Bellion for the night. "You're giving them the night." "I'm giving us the night." Friday, the last day: Himeno hands out the plan for Saturday on the back of a menu. Denji asks Mau, of all people, whether you can find one person in a million. "If they want to be found." At home Makima takes the silver camera from her bedside table and gives it to him: twenty left, and one of them is for all of them. Night, the eve: the yukata laid out on the bed in their paper, side by side. They make love slowly with the window open. And at the end of it, in the dark, he asks her if she'll trust him with something tomorrow. She says yes without asking what. "It's for somebody," he says. She goes very still. She doesn't ask who. She knows who.
+**Continuity state:** Thursday 24 and Friday 25 July, days one hundred and fifty-one and one hundred and fifty-two. Thursday she wakes him before it's light, with her mouth and not a word, and they make love in the grey; afterwards: "Two days." At work Division One's captain comes up to the third floor in person to ask for the attaché on Saturday night: a million people on the riverbank, and every hunter in Tokyo will be on call. Makima says no. The first request for him she has ever refused. "My division is off duty on Saturday. All of it." Down the link: "You've never said no to one before." "I've never wanted anything on a Saturday before." That night in the kitchen Mau gives Beru the orders for Saturday: from six until midnight, the legion covers the city quietly, so that no call reaches Special Division 4. Makima, in the doorway, lends him Kamish and Bellion for the night. "You're giving them the night." "I'm giving us the night." Friday, the last day: Himeno hands out the plan for Saturday on the back of a menu. Denji asks Mau, of all people, whether you can find one person in a million. "If they want to be found." At home Makima takes the silver camera from her bedside table and gives it to him: twenty left, and one of them is for all of them. Night, the eve: the yukata laid out on the bed in their paper, side by side. Her feet "hurt"; they don't; he takes them anyway, the arch, each toe, the hollow inside the ankle, and then his mouth there, and up, the calf, the back of her knee, the inside of her thigh, until she hooks her leg over his shoulder and pulls him up the bed: "Terribly." They make love slowly with the window open. And at the end of it, in the dark, he asks her if she'll trust him with something tomorrow. She says yes without asking what. "It's for somebody," he says. She goes very still. She doesn't ask who. She knows who.
 
 *When: Thursday, July 24, and Friday, July 25, 1997. Home and Public Safety headquarters. The eve of Sumida.*
 
@@ -301,9 +301,59 @@ She stood at the end of the bed and looked at them for a long time.
 
 Then she folded the paper back over them, and moved them, very carefully, both of them, to the chair by the window. Side by side.
 
+*Friday, eleven o'clock. The bedroom.*
+
+She sits on the bed against the headboard with her knees up and her feet bare, and looks at him, and says her feet hurt.
+
+They don't. He can see that they don't. He can see everything about her feet, the way he can see everything, and there's nothing wrong with them except that they're cold, the way they always are at night, and that she's been standing on them in front of a chair looking at two yukata for twenty minutes.
+
+“They hurt,” says Makima again, perfectly serious, and puts them in his lap. ᴹᵏ
+
+He takes them.
+
+He takes the left one first, in both hands, and just holds it for a moment, warming it, his palms round the cold arch and the heel. She watches him over her knees. Then he starts. His thumbs, slowly, from the heel up into the arch, pressing, the long way, the way you'd smooth out a crease in good paper. Again. Slower. She lets her head go back against the headboard.
+
+“There,” she says. ᴹᵏ
+
+“There?” ᴹ
+
+“There,” she says, with her eyes shut, and he presses there, in the deep curve of the arch, and she makes a sound she has never made in any office. ᴹᵏ
+
+He does the ball of her foot. Each toe, one at a time, gently, between his finger and thumb, which makes her laugh and curl them and try to take the foot back, and he doesn't let her. He does the ankle: the small bones round it, and the hollow on the inside just below the bone, where the skin is thin and a pulse moves if you know how to look, and he knows how to look. He puts his thumb there and leaves it, and watches her pulse come up under it.
+
+She opens her eyes.
+
+He bends his head and puts his mouth where his thumb was. On the inside of her ankle. Softly.
+
+She stops breathing.
+
+“That's not,” she says, and has to start again, “that's not where my feet hurt.” ᴹᵏ
+
+“No,” agrees Mau, against her ankle. ᴹ
+
+He doesn't stop. The inside of her ankle, and then the long smooth line of her calf, slowly, his mouth and then his palm behind it, his thumb pressing into the muscle the way he pressed into the arch. Her shin under his other hand. The back of her knee, where she's ticklish and didn't know it until now, and she jerks and laughs out loud and then doesn't laugh, because he's still there, and his mouth is on the inside of her knee now, and higher, the inside of her thigh, where the skin is softest of all, under the hem of the shirt she's wearing, his.
+
+He stays there a long time.
+
+She has her hands flat on the sheet on either side of her, gripping it. Her eyes are open now, gold, on him, all the way open, watching his mouth on her thigh. Her breath going short and uneven. He can see the warmth climbing her, from where his mouth is, up, under the shirt, into her throat, into her face. He can see her pulse jumping in the side of her neck.
+
+He looks up at her.
+
+“Do they still hurt?” he says. ᴹ
+
+She looks down at him for a long moment, flushed, with her lip caught in her teeth.
+
+Then she lifts the leg he's not holding and hooks it over his shoulder, the back of her knee against the back of his neck, and pulls. Slowly. Firmly. All the way up the bed, until he's over her and her calf's still across his back, holding him there, and her hands come off the sheet and go into his hair.
+
+“Terribly,” says Makima. ᴹᵏ
+
+She pulls his shirt off. He pulls hers. Her feet are warm now. She doesn't let him go.
+
+* * *
+
 Now it's midnight, and the window is open, and the city is loud, and the yukata are on the chair, and she's in the bed with him, and the tag is in her fist.
 
-They made love an hour ago. It started with her feet. She'd put them in his lap on the bed, the way she does on the sofa, and he'd started on them without being asked: his thumbs pressed slow into the arches, round the heels, along the bones of the ankles, until she was making small sounds she pretended were about how far she'd walked in Asakusa on Thursday, and then the feet weren't enough for either of them. She'd looked at him the whole time in the dark, the way she's looked at him all week, as if she's filling her pockets with something, not stones this time. Something lighter. Afterwards she lay across him and didn't say anything, and neither did he, and the trains went over, and the clock in the living room didn't tick.
+They made love an hour ago. Afterwards she lay across him with her warm feet tucked between his ankles and didn't say anything, and neither did he, and the trains went over, and the clock in the living room didn't tick.
 
 He's awake.
 

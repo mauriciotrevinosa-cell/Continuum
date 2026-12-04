@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 70
 **Source episode:** S13E263
-**Continuity state:** Monday 14 July, day one hundred and forty-one. The sheets are still damp from the bath; she blames him, and sends him for breakfast from the shower. At work Denji tells the canteen about the date in pieces: the building that blew up, the melon soda, the cherry stalk he still has, "we both cried". He doesn't tell them about her hand. He wonders out loud where she had to be at ten. Power decides she has a dog. Kobeni chokes on her tea. Himeno asks if he listened; he says he listened so hard his ears hurt; Himeno gets up and goes to the back stairs. Over the link Makima teases Mau about moving the television. At the tea urn Mau bends for a dropped spoon and the tag swings out of his collar on its chain, MAU side up. Kishibe is beside him. He reads it before Mau puts it away. "A dog tag." "Yes." "Yours?" "Mine." "Who's got the other end of the lead?" Mau doesn't answer. Kishibe drinks his tea. Night, on the roof: Mau practises Sky and Limitless together, bending every line of sight over the whole street so that nobody looking up sees a man on a roof, and holds it for twenty minutes, longer than ever. Inside, Ciel and Noise are talking to each other the way they do when they think he's busy. Ciel says the fireworks over the Sumida river are in twelve days, and that she has only ever seen anything through his eyes. Noise says nothing for a long time, and then: "So have I." Makima comes up through the hatch with two cups of tea and sits with him on the leads and watches the city not see him.
+**Continuity state:** Monday 14 July, day one hundred and forty-one. The sheets are still damp from the bath; she blames him, and sends him for breakfast from the shower. At work Denji tells the canteen about the date in pieces: the building that blew up, the melon soda, the cherry stalk he still has, "we both cried". He doesn't tell them about her hand. He wonders out loud where she had to be at ten. Power decides she has a dog. Kobeni chokes on her tea. Himeno asks if he listened; he says he listened so hard his ears hurt; Himeno gets up and goes to the back stairs. Over the link Makima teases Mau about moving the television. At the tea urn Mau bends for a dropped spoon and the tag swings out of his collar on its chain, MAU side up. Kishibe is beside him. He reads it before Mau puts it away. "A dog tag." "Yes." "Yours?" "Mine." "Who's got the other end of the lead?" Mau doesn't answer. Kishibe drinks his tea. Night, on the roof: Mau practises Sky and Limitless together, bending every line of sight over the whole street so that nobody looking up sees a man on a roof, and holds it for twenty minutes, longer than ever. Inside, Ciel and Noise are talking to each other the way they do when they think he's busy. Ciel says the fireworks over the Sumida river are in twelve days, and that she has only ever seen anything through his eyes. Noise says nothing for a long time, and then: "So have I." Makima comes up through the hatch with two cups of tea and sits with him on the leads and watches the city not see him. At midnight, after the roof, she takes her ring from the shelf, the plain gold one from Tama, and puts it on: "Tonight it counts. Only tonight. Then they go back until it's real. But tonight I'm your wife." She undresses for him with the ring catching the light; "your turn, husband"; their hands laced on the pillow, rings together; in the morning it goes back on the shelf beside his, and all day she touches the bare place with her thumb.
 
 *When: Monday, July 14, 1997. Home, Public Safety headquarters, and the roof. Twelve days before the Sumida fireworks.*
 
@@ -344,3 +344,76 @@ She doesn't answer for a long time. She looks out at the city that can't see her
 He doesn't say anything. He holds the street. He holds it round both of them, and he keeps holding it, and he puts what she just said on the shelf next to the other two things.
 
 The camera outside the bank turns past them on its bracket, and sees a chimney.
+
+* * *
+
+*Monday, midnight. Home.*
+
+She comes down through the hatch first, and doesn't go to bed.
+
+She goes to the shelf.
+
+He watches her from the doorway of the living room. She stands in front of the shelf in the dark, in his old cardigan, with the empty teacup still in her hand, looking at the things on it. The vase with the flaw at the bottom, and the dried hydrangea in it, the colour of paper. The bottle from Volnay with the dust still on its shoulders. And the rings.
+
+Two plain gold rings, side by side on the wood, where she put them in June after Tama. *For the cover.* Neither of them has worn them since. *Till it isn't for the cover*, she said, and put them there, and they've been there ever since, every day, catching the light from the street at night, waiting.
+
+She puts the teacup down.
+
+She picks up hers.
+
+She doesn't put it on straight away. She holds it in her palm and looks at it. He can feel her, down the link, the thing from the roof still in her, *now it's lonely*, the long years of watching a city from above that couldn't see her. And something else, underneath, warmer, that's been growing in her since a woman at a tea urn asked *whose dog* and he didn't answer.
+
+She slides the ring on to her finger. Her left hand. The fourth finger.
+
+She turns round and holds it up, so he can see it in the light from the window.
+
+“Tonight it counts,” says Makima. ᴹᵏ
+
+He doesn't say anything. He comes across the room. He takes his own off the shelf, the other one, warm from the street-light, and puts it on, and she watches him do it with her hand still held up between them, and when it's on she puts her hand flat against his, palm to palm, ring to ring, the way she did in the bed in Tama with the yellow curtains.
+
+“Only tonight,” she says. “Then they go back. Until it's real.” ᴹᵏ
+
+“Until it's real,” says Mau. ᴹ
+
+“But tonight,” says Makima, very quietly, “I'm your wife.” ᴹᵏ
+
+* * *
+
+She doesn't let him take her to the bedroom.
+
+She takes him. By the hand with the ring on it. And in the bedroom she doesn't undress him; she stands in front of him and undoes her own cardigan, and the blouse under it, slowly, with her left hand, so that he has to watch the ring catch the light every time her fingers move to the next button. She lets them fall. She stands there in front of him in nothing but the ring and the red stone at her throat, and looks at him with her chin up, the top floor, the woman who ends meetings, deciding.
+
+“Your turn, husband,” she says. ᴹᵏ
+
+He's never heard her say it to him. Not to the old woman in the yukata shop, not to the ceiling at one in the morning. To him. Out loud.
+
+He doesn't remember taking his clothes off. He remembers her hands helping, impatient, and her laughing at how badly he's doing it, and the ring cold against his chest when she puts her palm flat there and pushes him down on to the bed, and then not cold.
+
+She climbs over him. She takes his left hand in her left and laces their fingers together and presses them down into the pillow beside his head, the two rings side by side, gold against gold, and holds them there. She kisses him, long and slow and deep, with her hair falling round both their faces and the ring pressing into the back of his hand, and he can feel it go through her down the link every time she feels the metal: *mine*, not like a door locking, not like the name of a place, something new, something with a vow in it.
+
+They make love with their hands laced on the pillow and the rings pressed together the whole time, and she doesn't let go of his hand once, not at the beginning and not at the end, and in the middle of it she says *husband* again, against his mouth, as if she's trying it on, the way she tried on the white yukata in front of the long mirror.
+
+It fits.
+
+* * *
+
+Afterwards she lies on him in the dark and holds her left hand up above them, so the ring catches the light from the street.
+
+She looks at it for a long time.
+
+“I'm putting it back in the morning,” she says. ᴹᵏ
+
+“I know.” ᴹ
+
+“On the shelf. Beside yours. Until it's real.” ᴹᵏ
+
+“I know,” says Mau. ᴹ
+
+She lowers her hand and puts it flat on his chest, over his heart, ring and all.
+
+“It felt real,” says Makima, very quietly. ᴹᵏ
+
+He puts his hand over hers.
+
+In the morning, before work, she takes it off and puts it back on the shelf, beside his, exactly where it was. She doesn't say anything. But all day at her desk, he feels her keep touching the bare place on her finger where it was, with her thumb, as if checking it's still there.
+

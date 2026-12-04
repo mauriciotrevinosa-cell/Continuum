@@ -5,7 +5,7 @@
 **Volume:** 88
 **Reading order:** 16
 **Source episode:** S13E176
-**Continuity state:** Tuesday night and Wednesday, days nine and ten in Japan. Aki, Denji and Power are settling into the apartment. Makima demonstrates how fragments of the Gun Devil draw together and briefs Denji about recovering the piece detected at the hotel. Aki will lead the unit. Mini Ciel fails to filter some of Mau's visual input briefly. Makima notices and helps him interrupt it. At night the filter fails; she ties the black cloth round his eyes herself and the room goes single; with nothing to see she puts his hands where she wants them and he learns her by touch.
+**Continuity state:** Tuesday night and Wednesday, days nine and ten in Japan. Aki, Denji and Power are settling into the apartment. Makima demonstrates how fragments of the Gun Devil draw together and briefs Denji about recovering the piece detected at the hotel. Aki will lead the unit. Mini Ciel fails to filter some of Mau's visual input briefly. Makima notices and helps him interrupt it. At night the filter fails; she ties the black cloth round his eyes herself and the room goes single; he still sees her through it, dimly, one of her now; she tells him to stop looking and feel, and puts his hands where she wants them, and he learns her by touch.
 
 *When: Early 1997. Tuesday evening and Wednesday, the ninth and tenth days in Japan.*
 
@@ -149,7 +149,7 @@ She doesn't ask. She gets out of bed in the dark and comes back with the black c
 
 “Lift your head,” she says. ᴹᵏ
 
-He lifts it. She ties it round his eyes. Not tight. Carefully, the way you'd bandage something. And the pictures stop. The room goes soft and dark and single.
+He lifts it. She ties it round his eyes. Not tight. Carefully, the way you'd bandage something. And the doubling stops. Not the seeing; nothing stops that, not a cloth, not closed eyes, not the dark. The eyes go on seeing straight through it. But the cloth quiets them, the way a hand over a bell quiets it, and the picture that comes through is one picture now, soft at the edges, single. One of her.
 
 “Better?” ᴹᵏ
 
@@ -157,15 +157,15 @@ He lifts it. She ties it round his eyes. Not tight. Carefully, the way you'd ban
 
 She doesn't lie back down.
 
-He can feel where she is without seeing her. The warmth of her, kneeling over him. The give of the mattress under her knees. The air moving when she does. Her breath, close, and then closer, on his mouth before her mouth is.
+He can see her through the cloth, dimly, the way you'd see someone through a paper screen with a lamp behind it: the warm shape of her, the light of her pulse. And under that, more than he's ever let himself notice, he can feel her. The warmth of her, kneeling over him. The give of the mattress under her knees. The air moving when she does. Her breath, close, and then closer, on his mouth before her mouth is.
 
-She kisses him. Slowly. With nothing to see, there's only this: her mouth, her hair falling on his face, her hand flat on his chest and then sliding down, her weight settling on him, a little at a time, as if she's asking with her body instead of her voice.
+She kisses him. Slowly. With the seeing gone quiet, there's room for this: her mouth, her hair falling on his face, her hand flat on his chest and then sliding down, her weight settling on him, a little at a time, as if she's asking with her body instead of her voice.
 
-“You can't see me,” she says, against his ear. ᴹᵏ
+“You can still see me,” she says, against his ear. ᴹᵏ
 
-“I can feel you.” ᴹ
+“Through anything.” ᴹ
 
-“Then feel,” says Makima. ᴹᵏ
+“Then stop looking,” says Makima. “Feel.” ᴹᵏ
 
 She takes his hands and puts them on her. Her waist. Her ribs. Higher. She moves them where she wants them, slowly, and holds them there, and breathes out when he understands, and he learns her that night the way you'd learn a room in the dark, by touch, every inch, with her telling him, very quietly, *there*, and *yes*, and once, *don't stop*.
 

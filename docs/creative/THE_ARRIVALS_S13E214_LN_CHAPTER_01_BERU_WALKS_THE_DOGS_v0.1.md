@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 11
 **Source episode:** S13E214
-**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: the wet towel; her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Nights together on Wednesday (the gardener), Friday (she takes the watch off him with the glasses), Saturday and Sunday (the bath).
+**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: Aki rings about the bench and Mau answers; Mau says Aki must know; Makima: most likely, but he won't say anything; then the wet towel; her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Nights together on Wednesday (the gardener), Friday (she takes the watch off him with the glasses), Saturday and Sunday (the bath).
 
 *When: Monday, April 7, 1997. Public Safety headquarters.*
 
@@ -174,6 +174,38 @@ Afterwards, asleep, he can feel her still laughing about it in her dreams.
 He leaves a wet towel on the bed.
 
 He doesn't mean to. He comes out of the bath and the phone goes and it's Aki about the bench, and he puts the towel down to answer it, and he puts it down on the bed, and then he forgets it's there.
+
+He's said *hello* before he's thought about whose phone it is.
+
+On the other end there's a pause. Not a long one. Aki, ringing Makima's flat at half past nine on a Thursday night about Himeno's bench, and getting the attaché, out of the bath, on the first ring.
+
+Then Aki says, perfectly evenly, that he's found two places that might do, and would Makima have time to look at them at the weekend. Mau says he'll tell her. Aki says thank you, and goodnight, and hangs up. He doesn't ask anything else. Not one thing.
+
+Mau goes through to the living room in a T-shirt, still damp. Makima is on the sofa with her feet up and a file on her knees.
+
+“That was Aki,” he says. ᴹ
+
+“About the bench.” She doesn't look up. ᴹᵏ
+
+“He rang here. At half past nine. And I answered it.” ᴹ
+
+“Yes,” says Makima, and turns a page. ᴹᵏ
+
+“He knows.” ᴹ
+
+She considers it, briefly, the way she'd consider a line in a budget.
+
+“Most likely,” she says. “He isn't a stupid man. He's a careful one.” ᴹᵏ
+
+“Is he going to say anything?” ᴹ
+
+“No.” She says it like a weather forecast. “Not to me. Not to you. Not to anybody, unless somebody makes him. He'll put it with all the other things he notices and doesn't say.” She turns another page. “He has a great deal of room for those.” ᴹᵏ
+
+“You're not worried.” ᴹ
+
+“About Aki?” Something at the corner of her mouth. “Aki is the last person in that building I'd worry about.” She holds out her hand, still without looking up from the file. “Come here. You're dripping on my floor.” ᴹᵏ
+
+He goes. He sits on the floor with his back against the sofa and her hand in his wet hair, and forgets all about the towel.
 
 Makima finds it at eleven, with her knee.
 

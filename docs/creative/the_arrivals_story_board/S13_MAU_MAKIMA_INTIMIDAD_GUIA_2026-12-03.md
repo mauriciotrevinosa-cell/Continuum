@@ -57,6 +57,20 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
 - **Cuerpo, sin anatomía gráfica:** ella sentada en él siente que él responde; las manos de él en su pecho bajo la blusa abierta; besos en la nuca, en la clavícula, en el hueco de la garganta donde está el collar; el muslo, la espalda, la cintura.
 - **Sentidos:** el olor del baño, el sabor del café o la natilla, la textura del algodón, el frío de la placa, el calor de la piel.
 
+## Progresión y días calenturientos (Mauri, 2026-12-03)
+
+- **Que se note que van creciendo.** Con los meses se piden más cosas, juegan más, se atreven más. Lo que en marzo era tímido, en agosto es juego, y en el otoño ya tiene sus códigos. Cada escena nueva debería tener algo que la anterior no tenía: una petición nueva, un juego nuevo, un lugar nuevo, una iniciativa nueva.
+- **Días calenturientos.** Algunos días andan muy calientes, al límite de lo que se puede escribir. Rachas: dos veces antes del trabajo, provocación por el vínculo toda la mañana ("this morning you were begging"), un beso demasiado largo en la escalera de atrás que casi los cacha alguien, la puerta de la oficina con seguro a la hora de la comida (Kobeni sabe por qué no tiene que tocar), y en la noche otra vez.
+- **Pedirse cosas en voz alta.** Makima aprende a pedir en vez de ordenar ("Tell me where you want me", "Again", "Slower", "Don't stop"), y le gusta que él también pida. Mau, que nunca pide nada, empieza a pedirle a ella.
+- **Juegos sin irse a lo kinky:**
+  - La venda de marzo: ella se la pone a él y no sirve de nada, porque Mau lo ve todo igual; entonces él se la pone a ella.
+  - El conteo de "Again": cuántas veces se lo hace repetir, y él la hace contar.
+  - Su corbata, su camisa, la placa, el obi: la ropa como juego.
+  - Retos: sin lentes, sin Infinity, sin el vínculo (que no se digan nada por dentro, solo en voz alta), quién aguanta más sin tocar.
+  - Hacerla esperar: él va lento a propósito porque ve exactamente cuánto lo quiere.
+  - Provocarse en público, sin que nadie vea (Mau dobla las miradas), y pagarlo en casa.
+- **Límites.** Todo con consentimiento y gusto de los dos; el acto en sí sigue en una línea; sin anatomía gráfica; nada humillante ni cruel.
+
 ## Muletillas a limitar (máximo una vez por volumen)
 
 - Ella lo jala de la cadena o de la placa.

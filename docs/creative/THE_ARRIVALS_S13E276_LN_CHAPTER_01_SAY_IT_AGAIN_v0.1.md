@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 89
 **Source episode:** S13E276
-**Continuity state:** Monday 28 July from midday, to Tuesday 29 July, days one hundred and fifty-five and one hundred and fifty-six. On the white sofa she keeps saying sorry, in pieces, and he keeps saying she isn't wrong: she was allowed to be afraid, allowed to grab; only, next time, ask him afterwards. She still feels bad. So he spoils her the way he would anybody he loves, all afternoon, the whole list, and then fixes everything in the flat while she holds the screwdriver, and cooks her the simmered fish she always saves for last, and re-cuts her spring onions when she isn't looking, and feeds the eight dogs the good beef he was saving for Saturday: the omelette she once sent back, made properly; the green-tea ice cream; her feet; her head in his lap; all eight dogs called up on to the sofa with her. Inside, Ciel tells him he was wrong; he knows. Noise, who has held her body since February without putting it down for a second, says today she's heavy. Hold her anyway. Always. Beru comes home through the hall and reports that Kishibe saw him. "Let him," says Makima, and doesn't care, and is surprised that she doesn't. At dusk, with her head in his lap, he says he loves her, plainly, not down the link, and she says again, and he says it again, and she counts, and makes him say it four times. Late, she touches his jaw where the fist landed and says sorry once more; they don't make love that night; he holds her from behind with his arms round her until she turns over to see his face, and she asks him not to let go, even asleep. Tuesday night, relaxed and spoiled, she comes for him. Tuesday: something has changed and everyone can see it. She takes his arm at the front door and doesn't let go across the lobby, up the stairs, or in the meeting, where she stands at her desk with her hand on his back while she gives the day's orders, pleasantly, exactly as always. When he comes in at eleven with her tea, she smiles before she can stop it, the whole smile, in front of the wall, and doesn't put it away. Himeno sees it and has to go out to the back stairs. Denji comes in with Beam smelling of coffee and doesn't look at them, and at six goes west, to a café at a crossroads.
+**Continuity state:** Monday 28 July from midday, to Tuesday 29 July, days one hundred and fifty-five and one hundred and fifty-six. On the white sofa she keeps saying sorry, in pieces, and he keeps saying she isn't wrong: she was allowed to be afraid, allowed to grab; only, next time, ask him afterwards. She still feels bad. So he spoils her the way he would anybody he loves, all afternoon, the whole list, and then fixes everything in the flat while she holds the screwdriver, and cooks her the simmered fish she always saves for last, and re-cuts her spring onions when she isn't looking, and feeds the eight dogs the good beef he was saving for Saturday: the omelette she once sent back, made properly; the green-tea ice cream; her feet; her head in his lap; all eight dogs called up on to the sofa with her. Inside, Ciel tells him he was wrong; he knows. Noise, who has held her body since February without putting it down for a second, says today she's heavy. Hold her anyway. Always. Beru comes home through the hall and reports that Kishibe saw him. "Let him," says Makima, and doesn't care, and is surprised that she doesn't. At dusk, with her head in his lap, he says he loves her, plainly, not down the link, and she says again, and he says it again, and she counts, and makes him say it four times. In the evening he goes to the Shop and doesn't count the cost: a blanket from a world that doesn't exist, which he rolls her up in until only her face shows ("I can't move anything." "That's the idea."); hot chocolate she drinks out of his hands; with Construction, the window seat she's wanted since she moved in and never said. He brushes her hair past a hundred, feeds her dinner a bite at a time, washes the salt off her face. She doesn't do one thing all evening. "Nobody's ever wrapped me up." "Get used to it." Late, she touches his jaw where the fist landed and says sorry once more; they don't make love that night; he holds her from behind with his arms round her until she turns over to see his face, and she asks him not to let go, even asleep. Tuesday night, relaxed and spoiled, she comes for him. Tuesday: something has changed and everyone can see it. She takes his arm at the front door and doesn't let go across the lobby, up the stairs, or in the meeting, where she stands at her desk with her hand on his back while she gives the day's orders, pleasantly, exactly as always. When he comes in at eleven with her tea, she smiles before she can stop it, the whole smile, in front of the wall, and doesn't put it away. Himeno sees it and has to go out to the back stairs. Denji comes in with Beam smelling of coffee and doesn't look at them, and at six goes west, to a café at a crossroads.
 
 *When: Monday, July 28, 1997, from midday, to Tuesday, July 29. Home; then Public Safety headquarters. Power is away being drained. Prints of the roll on Thursday.*
 
@@ -352,6 +352,88 @@ She closes her eyes. She doesn't say *again* a fifth time. She lies there with h
 “I know.” ᴹ
 
 “I'm going to remember that you said it four times on the day I shouted at you,” says Makima. “I'm going to remember that for longer than anything.” ᴹᵏ
+
+* * *
+
+*Monday evening. After the light goes.*
+
+Then he goes to the Shop.
+
+Not a shop. The Shop. The one inside him, that only he can see, where he pays with something that isn't money for things that aren't from here. He doesn't use it often in this world. He's careful where people can see. Nobody can see here but her and eight dogs and Beru, and Beru is looking at the ceiling.
+
+He doesn't count what it costs. He doesn't look at the number at all.
+
+A blanket, first. Not a blanket from any shop in Tokyo. The softest thing he can find in all the long lists, something woven from the wool of an animal that doesn't exist in this world, so light it barely weighs anything and so warm it holds the heat of your hand after you've taken it away, the colour of the inside of a shell. He takes it out of the air in the middle of the living room and it unfolds over his arms like water.
+
+She stares at it from the sofa.
+
+“Where did that—” ᴹᵏ
+
+“Don't ask,” says Mau. ᴹ
+
+He doesn't let her get up. He doesn't let her do anything. He picks her up off the sofa, all of her, dogs scattering, and sits down with her in his lap, and wraps the blanket round her. All the way round. Shoulders and arms and back and legs and feet, tucked in at the bottom, folded over at the top, until all that's left of the head of the Special Division is a face, looking out of a soft cream-coloured roll with an expression of total astonishment.
+
+“I can't move my arms,” says Makima. ᴹᵏ
+
+“You don't need your arms.” ᴹ
+
+“I can't move *anything*.” ᴹᵏ
+
+“That's the idea,” says Mau. ᴹ
+
+She looks at him out of the blanket for a long moment. He feels her, down the link, reach for the top floor, the part of her that's never once in her life let anybody do anything for her that she could do herself. He feels her find it. He feels her look at it.
+
+And put it down.
+
+She leans her head against his shoulder, wrapped, and stops trying to move.
+
+* * *
+
+He doesn't stop.
+
+Hot chocolate, from the Shop, thick, from somewhere the cocoa is better than anywhere on this earth, in a mug that keeps it exactly the right heat however long she takes. He holds it for her. She drinks it out of his hands, because she can't get hers out of the blanket, and gets some on her nose, and he wipes it off with his thumb, and she glares at him over the rim with chocolate on her lip and her eyes full of something that isn't a glare at all.
+
+Slippers. Lined with something softer than the blanket. He doesn't put them on her; she's in the blanket. He just puts them on the floor by the sofa, side by side, pointing at her, for later.
+
+With Construction he makes the thing he's watched her want and never say. A seat in the window. The big arched one in the living room that looks down on the street, where she stands every evening with her tea looking at the city she likes knowing is there. He builds it into the deep stone sill out of nothing, while she watches from the blanket: a wide wooden seat, low, curved to the curve of the arch, with cushions on it the blue of the hydrangeas and the cream of the blanket. Big enough for two. Just.
+
+She looks at it for a long time from inside the blanket.
+
+“That wasn't there this morning,” she says. ᴹᵏ
+
+“No.” ᴹ
+
+“I've wanted one of those since I moved in,” says Makima. “I never told you.” ᴹᵏ
+
+“You stand there every night,” says Mau. “With your tea. On one foot. And you put your hand on the stone where the seat should be.” ᴹ
+
+She doesn't say anything.
+
+He carries her over to it, blanket and all, and sits down in it with her in his lap, the two of them in the curve of the arched window with the city going blue outside and the lamps coming on in the street below, and the woman across the street, at her own window, watering her plants, looking up, and smiling, and looking away.
+
+* * *
+
+He brushes her hair.
+
+He gets her out of the blanket for that, just her head and shoulders, and sits behind her in the window seat and brushes it, slowly, from the crown to the ends, the way she asked him to on the twenty-ninth of March, the first time, when she said *brush my hair* as an order and meant it as something else. A hundred strokes. He counts. She doesn't stop him at a hundred. He goes on.
+
+He feeds her dinner in the window seat. A bite at a time. She doesn't argue. She opens her mouth like a bird and lets him, and the fourth time she laughs with her mouth full and nearly chokes, and he has to hit her on the back, and she laughs harder.
+
+He washes her face with a warm cloth, after, because she's been crying all day and it's dried on her, salt at the corners of her eyes. She closes her eyes and lets him. He's very careful.
+
+She doesn't do one thing. Not one, all evening. Not lift a cup or open a door or turn a page or give an order. He does it all, and she lets him, and somewhere around eight o'clock, in the window seat, wrapped in a blanket from a world that doesn't exist, with her hair brushed and her face washed and her head on his chest, she says, very quietly:
+
+“Nobody's ever done this.” ᴹᵏ
+
+“Done what?” ᴹ
+
+“Looked after me,” says Makima. “I've looked after everybody. Every person in that building. Every dog in this flat. I've never once—” She stops. “Nobody's ever wrapped me up.” ᴹᵏ
+
+He holds her.
+
+“Get used to it,” says Mau. ᴹ
+
+She laughs, a little, into his chest. And then she doesn't, and her hand finds its way out of the blanket, finally, the only thing she's moved in two hours, and takes hold of the front of his shirt, and holds on.
 
 * * *
 

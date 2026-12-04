@@ -69,7 +69,14 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
   - Retos: sin lentes, sin Infinity, sin el vínculo (que no se digan nada por dentro, solo en voz alta), quién aguanta más sin tocar.
   - Hacerla esperar: él va lento a propósito porque ve exactamente cuánto lo quiere.
   - Provocarse en público, sin que nadie vea (Mau dobla las miradas), y pagarlo en casa.
-- **Límites.** Todo con consentimiento y gusto de los dos; el acto en sí sigue en una línea; sin anatomía gráfica; nada humillante ni cruel.
+- **Hasta dónde llega lo descriptivo (Mauri y Claude, 2026-12-03).** Todo lo de antes del acto puede ser muy descriptivo:
+  - Besos con lengua, lentos o con hambre; morder labios, cuello, hombro.
+  - Besos y manos por todo el cuerpo: cuello, clavícula, pecho, estómago, espalda, cintura, muslos, tobillos.
+  - Desvestirse sin prisa, ella sentada encima sintiendo cómo él responde, provocarse con palabras.
+  - Lo que Mau ve y siente con los sentidos completos.
+- **Lo que no se describe.** El contacto genital explícito, el sexo oral en detalle y el acto mismo van implícitos, en la línea de siempre.
+- **Fuera del todo (lo kinky, según Mauri):** juego anal, objetos, dolor o humillación. Mauri es tranquilo en esto salvo un par de cosas que dirá si quiere.
+- **Límites.** Todo con consentimiento y gusto de los dos; nada humillante ni cruel.
 
 ## Muletillas a limitar (máximo una vez por volumen)
 

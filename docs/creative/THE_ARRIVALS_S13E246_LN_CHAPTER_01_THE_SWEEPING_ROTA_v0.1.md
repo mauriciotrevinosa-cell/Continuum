@@ -61,7 +61,7 @@ She doesn't answer that. She finishes the castella, and folds the napkin up into
 
 At two o'clock she goes to the shelf.
 
-The rings are where she put them last Saturday. Side by side on the wood, beside the vase with the lopsided hydrangea in it, which has started, slowly, at the edges, to go papery, the way the flower woman said it would.
+The rings are where she put them last Saturday. The vase has moved. This morning he took the lopsided head out before the first brown edge travelled across it, and gave her the stem to see what she wanted to keep. She tied it up by the kitchen window to dry. When she goes to get the rings she finds two small blue heads in the vase, with the palest green right at their edges. He has cut them short enough that she can see both rings from across the room.
 
 She picks up hers. She looks at it.
 
@@ -69,7 +69,7 @@ She picks up hers. She looks at it.
 
 “For the cover,” he agrees. ᴹ
 
-She puts it on. It goes over the knuckle and settles where it was for four days in Tama as if it had never been off. Then she picks up his, and takes his hand, and puts it on him, the way she did at the kitchen table on the night he made them, pushing it gently over the knuckle with her thumb. Her hand is steady this time.
+She puts it on. It goes over the knuckle and settles where it was for three nights in Tama as if it had never been off. Then she picks up his, and takes his hand, and puts it on him, the way she did at the kitchen table on the night he made them, pushing it gently over the knuckle with her thumb. Her hand is steady this time.
 
 Neither of them says anything else about it.
 
@@ -245,7 +245,7 @@ The chairman looks puzzled. The 410 husband looks politely blank. His wife puts 
 
 Makima looks at Mrs. Okada.
 
-“On purpose,” says Mrs. Okada, serenely, and drinks her tea. “Newlyweds. I remember what it's like. These walls.” She sets the cup down. “I thought you'd be shy.” ᵒᵏ
+“On purpose,” says Mrs. Okada, serenely, and drinks her tea. “I heard the board go and then somebody said a name. The two of you went so quiet after that I thought I'd better find a station with a longer song.” She sets the cup down. “Newlyweds. I remember what it's like.” ᵒᵏ
 
 Makima laughs.
 
@@ -307,11 +307,19 @@ He doesn't say anything. He goes to her and takes her left hand, the one with th
 
 In the bedroom she undoes his buttons. He undoes hers. Neither of them hurries, and then she does. She sits him down on the edge of the bed and stands between his knees and puts his hands on her hips, and then takes his left hand in her left, so that the rings touch, and draws it up, slowly, over her stomach to her breast, and keeps her own hand over it, pressing, while she watches his face. The rings catch the light from the street through the curtains every time a hand moves, small and gold, his and hers.
 
-They make love with the rings on, in the bed they finally make it to, with her left hand laced in his on the pillow the whole time, the rings pressed together, and she doesn't let go of it once.
+He opens his palm over her breast. She can still feel the rim of his ring where it rests against her skin. Her own band knocks against it when she moves his hand just a little lower so his thumb lies right where she wants it.
 
-Afterwards she lies with her head on his chest for a long time, turning the ring on her finger with her thumb.
+“Like that?” he asks. ᴹ
 
-Then she gets up, bare, and takes it off, and holds out her hand for his. He gives it to her. She goes through to the living room in the dark and he hears her put them down on the shelf, side by side, beside the vase, the two small sounds of gold on wood.
+Her mouth is open, ready to give him a perfectly good answer, and then he moves his thumb and she has to use her hand to answer instead. She presses his fingers closer for a moment. Then she brings that hand up and laces it in hers on the pillow, because the only thing she wants as much as being touched is to have something of his to hold on to.
+
+They make love with the rings pressed together. When she opens her hand for a better grip, he opens his too, without asking, and she gets to pull him close all over again.
+
+Afterwards he starts to pull the sheet back into place where it slipped off the bed. Makima has the damp corner at her hip. She moves it well out of the way and helps him spread a clean one across both of them. When she settles against him she can feel the ring move on her finger. She rolls it partway up, over the mark it made. Before it clears the knuckle she leans over to see if his left hand has one too.
+
+He shows her. She puts her lips to the mark she can see on that finger. He leaves the hand in hers and kisses the half of her face not on the pillow. There's time to stay with that. It wasn't one of the things the estate agent was entitled to ask them about, and she finds she likes it as much as any of the things they got to say at Mrs. Okada's table.
+
+When she gets up, bare, she takes her ring off and holds out her hand for his. He gives it to her. She goes through to the living room in the dark and he hears her put them down on the shelf, side by side, beside the vase, the two small sounds of gold on wood.
 
 She comes back and gets in and puts her cold feet on his legs.
 

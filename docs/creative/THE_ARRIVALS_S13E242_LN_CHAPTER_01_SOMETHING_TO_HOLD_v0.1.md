@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 44
 **Source episode:** S13E242
-**Continuity state:** Monday evening, 16 June, to Wednesday night, 18 June: days one hundred and thirteen to one hundred and fifteen. The rainy season has come in. Mau carries an umbrella he doesn't need and holds it over her. Monday: two hours' sleep, the race, the office. She falls asleep on the sofa at eight; he carries her to bed. In the dark she says the thing she's been not saying since Tama: on the futon, everything that kept her was his — the Infinity, the Shrine, the name said out loud — except her hand. She wants something of her own to hold with. She puts it as an order. Tuesday: at headquarters Kishibe hands her the Tama lease to sign off and asks how Osaka was. That night, in the room inside him, Ciel and Noise go over what her outer body, Noise's work, can carry: one small patch of Sky, his mana through the fusion, nothing at the same time as him, at home. She can't make it come. Nothing she has ever had to learn has been this; Control is taking hold of a thing that's already there. Sky isn't there until somebody holds it up. Wednesday: Denji asks Mau, for a friend, how you get a girl to like you. Mau brings home one stem from Kobeni's flower woman, the last hydrangea of the stall. At eleven Tiramisu jumps onto the sofa after the old dog and his tail takes the vase off the shelf. She catches it without thinking — a hand's width of nothing, a foot above the floor — and for about two seconds the vase stands on the air with the water rocking in it. Then the patch goes, the vase drops onto the rug unbroken, and a cold ache goes through the front of her head, and his. She can't do it again on purpose. Ciel: it answered something; it didn't answer being told. Makima keeps it to herself.
+**Continuity state:** Monday 16 to Wednesday 18 June, days one hundred and thirteen to one hundred and fifteen. Tama leaves Makima wanting a way to hold something up with her own hands. Tuesday, the 305 lease closes and Kishibe brings the first follow-up reports from the clinic. Mau and Makima dry the dogs' towels at home. Wednesday, Denji asks about a girl and Mau brings home a hydrangea. Makima catches the vase by accident on a fold of Sky Manipulation, using Mau's cursed energy through the link. A short attempt fails. Mau can see the formation with the Six Eyes. Makima will have to find her own cues. Noise confirms she can practise in the body he made her.
 
 *When: Monday, June 16, 1997, evening. Tokyo. The rainy season.*
 
@@ -41,7 +41,7 @@ She falls asleep on the train. Between Yotsuya and Shinjuku, sitting up, perfect
 
 She doesn't make it to nine.
 
-She feeds the dogs. She stands at the stove and makes rice and doesn't burn it, and they eat at the kitchen table with the empty vase on the shelf through the door and the two rings beside it, and she washes up, and then she sits down on the sofa for one minute with Tiramisu's head on her knee and is asleep before the minute's over.
+She feeds the dogs. She stands at the stove and makes rice and doesn't burn it, and they eat at the kitchen table with the white lacecaps on the shelf through the door and the two rings beside them, and she washes up, and then she sits down on the sofa for one minute with Tiramisu's head on her knee and is asleep before the minute's over.
 
 He lets her. He clears the table. He puts the race tape on the shelf with the others, at the end, where she won't have to look at it. He sits on the arm of the sofa and watches the rain on the window and listens to eight dogs breathing, and her.
 
@@ -93,241 +93,59 @@ He does understand. He's seen it. A Devil in a doorway in Tama, and her looking 
 
 She takes a breath.
 
-**Sky,** says Makima. ᴹᵏ
+**Something I can hold with,** she says. **When the thing in the room is something I can't put a collar on.** ᴹᵏ
 
-He's quiet.
+Mau rolls onto his side. He can see which hand she was looking at. It has gone back to its old place on the sheet.
 
-**You've got it,** she says. **The thing you stand on. You stood on it the first night, over the sea, all the way in from that rock. I was in your head the whole time. I felt you do it. Every jump.** ᴹᵏ
+**We can look,** he says. ᴹ
 
-He remembers. The dark water under him and the lit stacks coming up out of it, and her voice telling him which way, and the patch of nothing under his feet that he put down and let go and put down again, a hundred times, until there was land.
+She turns her hand palm up to take his again. **Tomorrow. You've had two hours of sleep.** ᴹᵏ
 
-**We share it,** says Makima. **All of it. The contract. We're one thing, really. You said so yourself. So it's mine too, a little. Isn't it.** ᴹᵏ
+**So have you.** ᴹ
 
-**A little,** he says. **Maybe.** ᴹ
-
-**Then teach me.** ᴹᵏ
-
-He smiles in the dark.
-
-**Will you?** she says, with her face against his shoulder, in the voice nobody at Public Safety has ever heard. ᴹᵏ
-
-**Tomorrow,** he says. ᴹ
-
-She's asleep before he's finished saying it, with his hand in hers, and he lies there for a long time listening to the rain and thinking about how to hold something up that you can't see, and how to explain it to a woman who has never in her life had to hold anything up that wasn't already hers.
-
-**I love you,** he says, down the link, when he's sure she's asleep. ᴹ
-
-**I know,** says Makima, who isn't. ᴹᵏ
+Neither of them reaches for the lamp. At some point she puts both feet against his legs and he turns far enough to get the blanket over them.
 
 * * *
 
 *Tuesday, June 17. Public Safety headquarters. Day one hundred and fourteen.*
 
-Kishibe comes in at ten with a brown envelope, which he puts on her desk without a word.
+Kishibe brings the cancellation form for flat 305 with two attachments, both from the clinic in Tama. The man from 410 slept in his own room for the first time in months on Saturday night. A woman from the first floor recognised her husband's voice on Sunday. She still has to ask him to stand where the light is when he comes in.
 
-She opens it. It's the lease. Block 14, Tama New Town, flat 312, in the names of Mr. and Mrs. Tanaka, with a cancellation form clipped to the front of it, already filled out in Kishibe's terrible handwriting, needing only a signature at the bottom.
+“Same clinic's checking on the rest of them,” he says. “They'll send the bills here if you sign.” ᴷⁱ
 
-She signs it.
+Makima reads both sheets and signs. The key goes in the envelope with the lease. She copies the clinic's number onto the back of the card the chairman gave her about the sweeping rota.
 
-He takes it back. He tucks it under his arm. He's already halfway to the door when he stops, with his back to them, and says, to the corridor:
+“You're going back for that?” Kishibe asks. ᴷⁱ
 
-“How was Osaka?” ᴷⁱ
+“I said I would.” ᴹᵏ
 
-Makima doesn't look up.
-
-“Humid,” she says. ᴹᵏ
-
-“It is, this time of year.” ᴷⁱ
-
-He goes.
-
-Mau, at the window, has his hand over his mouth. He's not quite sure what's going on in his face, but he's sure he doesn't want her to see it, and she doesn't need to, because she can feel it perfectly well from her desk.
-
-**Don't,** she says. ᴹᵏ
-
-**I'm not.** ᴹ
-
-**You are. I can feel you doing it.** ᴹᵏ
-
-**He's read the lease,** says Mau. ᴹ
-
-**He's read a lease,** says Makima. **A flat number and two names that aren't ours. That's all a lease is.** ᴹᵏ
-
-**He asked how Osaka was.** ᴹ
-
-**Kishibe asks everybody how everything was. He's been asking about you since March.** She writes something on a file. She underlines it. **He suspects. He doesn't know. With Kishibe there's a great deal of difference.** ᴹᵏ
-
-Then she puts the pen down and puts both her hands flat on the desk and looks at them, for a moment, and he feels it go through her down the link, not embarrassment, she doesn't really do embarrassment, but something next to it: the plain surprise of being known by people. Kobeni, who has known since a pillar in Ueno. Himeno, who slept on their sofa. Aki, who sat at four stools in Golden Gai and didn't look at the doors. And at the edges, more of them every week, the ones who don't know and wonder: a clerk who swears she saw them on a platform, the man from Himeno's old unit with his notebook, an old drunk in the doorway asking about the weather in Osaka.
-
-She doesn't seem to mind as much as she thinks she ought to.
-
-**Humid,** she says again, to herself, and picks the pen back up. ᴹᵏ
+He takes the envelope. He leaves the clinic's sheets on her desk and doesn't put anything in the file about the broom.
 
 * * *
 
-*The flat. Tuesday night. And the room inside him.*
+*Tuesday, June 17. Home. Evening.*
 
-They do it after dinner, with the dogs shut in the bedroom, which the dogs find very hard to believe.
+The rain has got to the back of the hall cupboard. Makima finds out when the dogs' spare towels come out damp. Mau brings a drying rack in from the balcony and she has him show her which legs fold underneath it. The floor is still cold from the rain. The larger towels are too long to hang straight. She folds them in half and clips the edges together, one clip blue and one green, and he puts the small ones on the bars underneath.
 
-They do it from inside first.
+She leaves a dry one by the front door. When the old dog comes in from the last walk Makima gets down on the floor, warms each paw in the towel and wipes between the pads without having to move her very far. Mau sits on the bottom step to do the other seven. The old dog sees this happening and comes right back round to Makima to get done again.
 
-He's never quite got used to watching her come in. One moment she's on the sofa beside him in his shirt with her knees up, and the next she's standing in the room inside him, on the floorboards, in the same shirt, with the same knees, looking round at the bookshelves and the long table and the window that looks out on nothing in particular, as if she's come to see a flat she's thinking of taking. Her body on the sofa outside goes still and quiet, the way a house goes quiet when everyone's in the back room.
+Later, in bed, she has the faint red line of a clothes peg on the thumb she puts against his palm. He presses it once to see if it hurts. She covers his hand with hers and says she could stand to have him hold it a little longer.
 
-Ciel is at the table already, with paper. Ciel is always at the table already, with paper.
+**How do you tell if a thing's worth the trouble of holding?** she asks after a while. ᴹᵏ
 
-Noise is standing by the window with his hands behind his back.
+He thinks of her folding the old dog's paw into the corner of the towel that was still dry. **Usually there's a person at the other end. That makes it worth the trouble.** ᴹ
 
-“You want Sky,” says Ciel. ᶜ
+The old dog puts her head up at the foot of the bed a few seconds after he says it. Makima reaches down with the hand she's been keeping in his and scratches behind her ear. Then she turns back towards him, and pulls him down by the back of the neck, and kisses him, slowly, and he finds the hem of his shirt that she's wearing and she lifts her arms for it.
 
-“Yes.” ᴹᵏ
+It goes on the floor. She pulls him over her, all of his weight, and wraps herself round him, arms and legs. His elbow is still braced beside her. She touches it to tell him she knows and then pulls again. He lets that last bit of weight go. Her chest moves under his when she takes her next breath.
 
-“In that.” ᶜ
+Two seconds on a futon in Tama. Here she has time to spread her hand over his back and find the muscle that still hasn't let go. She puts the heel of her palm into it. It softens a little when he breathes out. His mouth is at the hollow of her throat where the stone lies, and when he moves down, the pendant catches between their chests. She lifts it out of the way and he stays there long enough for her to feel her nipple draw tight against his lips. Her hand closes on the stone.
 
-Ciel doesn't point. She doesn't need to. She means the body on the sofa, outside, the one Noise made.
+“Would you do that again?” ᴹᵏ
 
-“Yes.” ᴹᵏ
+He can feel which part of it she means. All the same he asks her to show him. She touches his jaw with the warm pendant still in her palm, and guides him back.
 
-Ciel looks at Noise.
-
-Noise looks at Makima for a long moment, the way he looks at things he built, which is the way an old carpenter looks at a chair somebody else has been sitting on.
-
-“It'll carry a little,” he says. ᴺ
-
-“How little.” ᴹᵏ
-
-“A patch. Small. A hand. Maybe two.” He thinks. “It's not a Devil's body. It's a copy of one. A good copy. I made it to walk about in. I didn't make it to hold things up.” ᴺ
-
-“And the power for it,” says Ciel, “is his. Not yours. Your own doesn't work like this. You know that.” ᶜ
-
-“I know.” ᴹᵏ
-
-“So it comes through the contract. Through the place where you're the same thing. His mana, your hands.” ᶜ
-
-Ciel writes something. Ciel makes a little list, because Ciel always makes a little list, and turns the paper round so that Makima can read it, and Mau, from where he's sitting on the edge of the table, can read it upside down:
-
-*One technique.*
-
-*Small.*
-
-*At home.*
-
-*Not while he's running anything.*
-
-*Stop if your head hurts.*
-
-“The last one,” says Makima. ᴹᵏ
-
-“The last one is the important one,” says Ciel. “When two of you draw on the same thing at once, we don't know what happens. We know what happens to him when he holds two things at once. He bleeds. I don't want to find out what happens to you.” ᶜ
-
-Makima reads the list again. Then she looks at Mau.
-
-“You came in over the sea on it,” she says. “The whole way.” ᴹᵏ
-
-“A bit at a time,” says Mau. “Jumps. I let it go in between.” ᴹ
-
-“And when it's two things at once. It costs you.” ᴹᵏ
-
-“My nose bleeds. My head feels like it's in a vice. One thing on its own, not much. Two at once, that's the bill.” ᴹ
-
-She nods slowly. She folds the list up and puts it in the pocket of the shirt, inside him, where it doesn't exist, which is a thing only Makima would do.
-
-“Show me,” she says. ᴹᵏ
-
-* * *
-
-He shows her.
-
-Outside. In the living room, with the rain on the window and the dogs muttering behind the bedroom door, he holds his hand out flat, palm down, at the height of the table, and puts Sky under it. Not much. A square of nothing the size of a paperback, a foot under his palm. He takes a cup off the table, an ordinary teacup with a chip in the rim, and sets it down on the air.
-
-It stands there.
-
-Makima, sitting on the floor with her legs crossed and her elbows on her knees, looks at the cup standing on nothing, and he feels her look at it, down the link, with a kind of hunger he's never felt from her about anything that wasn't a person.
-
-**How,** she says. ᴹᵏ
-
-He tries to tell her. It isn't easy. He's been doing it so long he doesn't think about it any more, any more than he thinks about where his feet are when he walks. He tells her it isn't pushing and it isn't pulling. He tells her it isn't taking hold. He tells her you decide there's something there, and then you hold that decision up, the way you'd hold a plank up for someone to walk across, and you keep holding it, and as long as you keep holding it, there is.
-
-**It doesn't obey,** he says. **That's the thing. Nothing about it obeys. It's not there unless you hold it.** ᴹ
-
-She frowns.
-
-**Everything obeys,** says Makima. ᴹᵏ
-
-**Not this.** ᴹ
-
-He takes the cup off the air. He lets the patch go. He sits down on the floor opposite her and holds his hands out, palms up, and she puts her hands in them, and he opens the place inside where they're the same thing, the place the contract made, as wide as Ciel says he can, and he feels the mana go to her — a little — like water finding the next field over through a gap in a bank.
-
-**Now,** he says. ᴹ
-
-She tries.
-
-He can feel her try. It's the strangest thing he's ever felt from her. She goes at it the only way she knows how: she reaches out for the space above the table, and takes hold of it. She takes hold of it the way she takes hold of everything. Hard, cold, absolute, from above, a hand closing on a collar. *That is mine. That will hold. Hold.*
-
-Nothing happens.
-
-The air above the table stays air.
-
-She tries again. Harder. He feels the mana come through and go straight past the place where it's meant to go, like water off a roof, and pool somewhere uselessly and drain away.
-
-**It isn't listening,** she says. ᴹᵏ
-
-**It doesn't listen. That's what I'm saying. You're telling it.** ᴹ
-
-**I'm not telling it, I'm—** ᴹᵏ
-
-She stops. Because she is. He can feel that she is. She can feel that she is.
-
-She tries a third time, and a fourth, and somewhere around the sixth he feels the first faint cold ache behind her eyes, and says **Stop,** and she says **One more,** and he says **Ciel's list,** and she says **I hate that list,** and stops.
-
-She sits there on the floor with her hands in his. Her mouth is set. He knows that look from the office. He's seen it on her when a file won't add up.
-
-**I've never had to learn anything,** she says, after a while, quite quietly. ᴹᵏ
-
-He waits.
-
-**Do you understand? Never. Not how to read. Not how to fight. Not how to make people do things. I just could. I opened my eyes and I could. It was there. I took hold of it.** ᴹᵏ
-
-She looks at the place above the table where the cup stood.
-
-**And this isn't there,** she says. ᴹᵏ
-
-**No.** ᴹ
-
-**It's not there until somebody holds it up.** ᴹᵏ
-
-**That's all it is,** says Mau. **That's all it's ever been.** ᴹ
-
-She looks at him for a long time. He feels her turn that over, down the link, like a stone she's picked up off a beach that she's not sure she likes the weight of.
-
-Then she gets up off the floor, and goes and lets the dogs out of the bedroom before they take the door off its hinges, and is flattened in the hall again, and lies there under Tiramisu and the old dog, and says, to the ceiling:
-
-**Tomorrow.** ᴹᵏ
-
-* * *
-
-Later, in bed, in the dark, with the rain:
-
-**Is it always like that?** she says. **Holding things up. Is it always that tiring?** ᴹᵏ
-
-**Yes,** says Mau. ᴹ
-
-**Then why do you do it?** ᴹᵏ
-
-He thinks about it. He thinks about the sea, the first night, the dark under his feet and the patch he kept putting down, and her voice in his head the whole way telling him which way, and how he'd have kept putting it down for a year if that was how far away she was.
-
-**Because it's worth it,** he says. **When it's the right thing. When there's a person at the other end.** ᴹ
-
-She's quiet.
-
-**Not a cup,** she says. ᴹᵏ
-
-**No,** he says. **Not usually a cup.** ᴹ
-
-He feels her smile in the dark.
-
-Then she turns over, toward him, and pulls him down by the back of the neck, and kisses him, slowly, and he finds the hem of his shirt that she's wearing and she lifts her arms for it.
-
-It goes on the floor. She pulls him over her, all of his weight, and wraps herself round him, arms and legs, and holds on, hard, the way she held on to his hand on the futon in Tama for two seconds when nothing else of her knew him. He kisses her throat, and the chain, and the stone in the hollow of it, and she breathes out against his ear something that isn't words. They make love like that, holding on, and afterwards she doesn't let go for a long time.
+They make love like that. Afterwards he starts to ease off and she tightens one leg across the backs of his knees. “I'm comfortable,” she tells him, and when he settles again she lets her fingers open on his back. The stone drops into the crease of the sheet. He starts to reach for it. She catches that hand and fits it against her ribs so he can feel her breathing slow down. She can get it herself when she wants it. For a while they're both happier where they are. ᴹᵏ
 
 After that, for a while, nobody holds anything up at all, and she doesn't seem to mind about the not having to learn it.
 
@@ -459,7 +277,7 @@ She wraps it in newspaper. She won't take any money. He leaves it on the corner 
 
 Makima comes in at half past seven, and stops in the hall, and stands there in her wet coat with eight dogs round her legs looking past him into the living room at the shelf.
 
-The vase is back on the shelf. In it, on its own, one lopsided hydrangea the colour of a bruise.
+The vase is back on the shelf. Yesterday there was still something to see of the white heads. He could tell this morning from the water and the thin tips of the stems that there wouldn't be by tonight. Now there's one lopsided hydrangea the colour of a bruise in the vase, cut low enough to have room for the bigger side of its head.
 
 She doesn't say anything. She goes and stands in front of it with her coat still on, dripping on the floor, which isn't allowed, and looks at it.
 
@@ -485,9 +303,7 @@ He sees it go. The book stays where it is. The rings stay where they are. The va
 
 Mau doesn't move. He could. He could have it a hundred ways, Infinity, Sky, his hand, before it's fallen an inch. He doesn't, and afterwards he isn't sure whether that was a decision or just how slow it all is, at his speed, how much time there is to watch.
 
-And in the time there is to watch, he feels Makima move.
-
-Not her body. She's still lying with her head in his lap. Her hand comes up off her stomach, that's all, a little, the way your hand comes up when you see something going. And something goes out of him. He feels it go. The mana, through the place where they're one thing, the gap in the bank, all at once, not dragged, not taken, just *gone*, the way water goes when the ground drops away.
+Makima puts one foot on the floor and sits up. She reaches for the vase even though it's already gone past her hand. The movement pulls something warm through the link, straight out of Mau and into a spot just below her fingers. He sees cursed energy gather below her fingers. A hand's width of air folds flat at an angle to the fall. He knows that shape. He's made it a thousand times. This one settles exactly where she reached.
 
 And a foot above the floor, under the falling vase, there's something.
 
@@ -523,9 +339,13 @@ Makima lies with her head in his lap and her hand still up and looks at the vase
 
 **I know. I felt it.** ᴹ
 
-**I didn't tell it anything.** ᴹᵏ
+**What was that?** ᴹᵏ
 
-**No.** ᴹ
+**Sky Manipulation,** he says. **You bent the space under the vase into something it could land on. It's the same cursed technique I use to make a step. If I'd used levitation, I'd have put mana into the spell and held the vase itself. Watch where it caught. The vase never stopped falling until it hit the fold.** ᴹ
+
+She looks from his hands to her own. **I can make it?** ᴹᵏ
+
+**You just did.** ᴹ
 
 She sits up, slowly. She puts her hand to her forehead, where the ache is. She looks at her other hand as if it belongs to someone she's only just met. Then she gets off the sofa and kneels down on the wet rug in front of the vase and looks at it, close, the way she looked at it in the potter's shop at Kappabashi, with her hands on her knees.
 
@@ -537,53 +357,29 @@ She picks up a cup off the table, the one with the chip in the rim, and holds it
 
 It falls. It hits the rug. It rolls under the sofa. Tiramisu goes after it.
 
-She tries with a cushion. Nothing. A pencil. Nothing. She kneels there on the rug and reaches out for the air the way she did last night, and takes hold of it, and tells it, and he can feel it not happening, the mana going past and pooling uselessly and draining away, every time.
+She watches the teacup roll out of view. A little water she spilled getting up runs cold down the inside of her wrist. She looks at the place she reached for and finds nothing she can use to tell her where it was.
 
-**Stop,** he says, at the fifth. **Ciel's list.** ᴹ
+**I can't see what you saw.** ᴹᵏ
 
-She stops.
+**That much I can tell you,** Mau says. He takes a tissue out of the box at the end of the sofa and lays it flat on the table. **I can see where the cursed energy caught and where the fold began under your palm. You can watch this instead, or listen for it. If you catch the cup, even for a moment, it won't hit the floor when you expect it to.** ᴹ
 
-She sits back on her heels on the wet rug, with her hair coming down, in his shirt, with a dog bringing her a teacup in its mouth, and looks at the vase, and then at him.
+She lays the tissue out on the rug to mark a spot. She puts a wooden coaster in her hand and lets it go. On the second try it lands exactly in the middle of the tissue. That is the only thing she's got to show for it when she feels the little ache start again. She picks them both up and stops.
 
-**I can't do it,** she says. ᴹᵏ
+She gets a towel for the water and kneels on the rug with it. Ciel speaks while she's pressing it down with the heel of one hand. Makima keeps moving the towel to clean patches as they talk.
 
-**You just did it.** ᴹ
+**The vase held for two seconds,** says Ciel. **Your timing was right before you stopped to look at what you were doing.** ᶜ
 
-**Not on purpose. I can't do it on purpose.** ᴹᵏ
+**Can I do it again?** ᴹᵏ
 
-* * *
+**From that body?** says Noise. **You just did.** ᴺ
 
-*The room inside him. Midnight.*
+Makima sits back on the wet rug. **And there's more in it than two seconds.** ᴹᵏ
 
-“It answered something,” says Ciel. ᶜ
+**Work up to it,** says Noise. ᴺ
 
-She has the paper out again. She has written *11:04 p.m.* at the top of it and drawn a small careful vase, which is unlike her, and next to it a line, and next to the line, in her neat hand, *2 s.*
+Mau drops another towel next to her knee. **That was Dabura's light getting me over the ocean, by the way. Short jumps so I could correct between them. When I want a place to stand, I can use Sky. Two different jobs.** ᴹ
 
-“It didn't answer being told,” says Ciel. “It answered something else.” ᶜ
-
-“What?” says Makima. ᴹᵏ
-
-Ciel looks at her across the table for a long moment. Then she looks at Mau, sitting on the edge of the table, and then back.
-
-“I don't know yet,” she says, which is a thing Ciel almost never says, and says it plainly, without any pleasure. “I've got two seconds of it. I'll want more than two seconds before I tell you what I think.” ᶜ
-
-“But you think something.” ᴹᵏ
-
-“I always think something.” ᶜ
-
-Noise, at the window, with his hands behind his back, says without turning round:
-
-“The body held. That's the part I care about. It took the weight. It didn't like it, but it held.” ᴺ
-
-“The ache,” says Makima. ᴹᵏ
-
-“Is the body not liking it. It'll get used to it, a little. Not much. A hand, maybe two. I told you.” ᴺ
-
-Makima nods. She takes the folded list out of the pocket of the shirt she isn't really wearing and unfolds it and reads it again, and then she takes Ciel's pen, without asking, which nobody does, and adds a line at the bottom in her own hand, and folds it up again and puts it back.
-
-Mau doesn't read it. He doesn't need to. He felt her write it.
-
-*Don't tell anyone.*
+Makima looks down. The paper is dark where the last of the water has reached it. She puts the dry towel over that bit and presses. **Show me the ledge tomorrow. I want to see where you put your foot.** ᴹᵏ
 
 * * *
 
@@ -605,7 +401,7 @@ He knows. He doesn't say anything.
 
 She turns her head on the pillow.
 
-**It was me,** she says. **I think. A little. Your mana. But me.** ᴹᵏ
+**It was me,** she says. **I think. A little. It was your cursed energy, but I felt it catch.** ᴹᵏ
 
 **It was you.** ᴹ
 

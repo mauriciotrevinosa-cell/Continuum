@@ -321,7 +321,7 @@ He hears it go through Makima, the shape of it, though not the words. *Saturday'
 
 She's sitting up on the rug now, with her knees up and her arms round them, looking at the two small figures on the windowsill.
 
-“They've never seen anything,” she says. ᴹᵏ
+“They've only got your view of the city,” she says. ᴹᵏ
 
 “No.” ᴹ
 
@@ -343,7 +343,7 @@ She looks at him.
 
 She looks at him for a long time on the rug, on the third floor, under the lamp, with the two small figures on the windowsill behind him and the night coming in at the windows.
 
-She knows what he's doing. Not this. Not the small bodies. The other thing. The shelf. She doesn't know what's on it. She can't see it; thoughts don't pass. But she's been feeling it all week, the shape of something he's carrying, getting heavier, getting clearer, the way she can feel the shape of a key in his coat pocket from across a room. And tonight she's watched him take one thing off it and do something about it.
+She thinks of the things that have slipped through from him all week. The river once, while he was washing up. A stretch of ground seen from high up, with room for more people than the two of them. Each time he'd been in the middle of doing something else. Now she can see the two small bodies on the sill and how carefully he's stood them where they'll be able to see out, and she understands a little more of what he's been getting ready.
 
 She doesn't ask what the rest is.
 

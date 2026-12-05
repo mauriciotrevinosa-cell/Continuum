@@ -39,7 +39,7 @@ She lies back down on the sofa and puts the blanket over her face.
 
 She learns the house.
 
-She walks round it slowly, in a pair of Makima's trousers that are too long and one of Mau's shirts, with a cup of tea in her hand, looking at everything. The hooks with the leashes. The bowls. The two coats by the door, side by side.
+Makima lent her a shirt and a pair of shorts after breakfast. The shorts fit. The shirt looks like one she's seen Mau in. She walks round slowly with a cup of tea in her hand, looking at everything. The hooks with the leashes. The bowls. The two coats by the door, side by side.
 
 She stops at the shelf.
 

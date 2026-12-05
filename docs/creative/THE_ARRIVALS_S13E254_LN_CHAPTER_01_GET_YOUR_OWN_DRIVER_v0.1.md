@@ -247,9 +247,13 @@ Makima is quiet for a long time.
 
 They fall asleep at seven.
 
-It isn't a decision. They come in, and feed the dogs, and she sits down on the sofa for one minute to take off her shoes and the red socks, and he sits down beside her to wait, and the next thing he knows it's dark, and the clock on the kitchen wall says three, and every dog in the flat is asleep on one or other of them, and he's wide awake.
+It isn't a decision. They come in, and feed the dogs, and she sits down on the sofa for a minute to take off her shoes and the red socks, and he sits down beside her to wait.
 
-So is she. He can feel it before she moves. Down the link, the bright, flat, wrong-time wakefulness of a body that thinks it's still in France.
+* * *
+
+*Wednesday, July 2. Three in the morning. Home.*
+
+The next thing he knows it's dark, the clock on the kitchen wall says three and every dog in the flat is asleep on one or other of them. He's wide awake. So is she. He can feel it before she moves. Down the link, the bright, flat, wrong-time wakefulness of a body that thinks it's still in France.
 
 **Are you awake?** she says. ᴹᵏ
 
@@ -269,15 +273,29 @@ She doesn't have to think very hard.
 
 She gets up off the sofa, carefully, round the dogs, and holds out her hand, and he takes it, and she leads him through the dark flat to the bedroom, which they haven't been in since Thursday, past the shelf with the bottle on the end of it and the two caps and the rings, and pushes him down onto the bed, which is cold and enormous after four nights under a sloping roof, and pulls the shirt she slept in off over her head, and comes down to him, all of her, warm, wide awake at three in the morning in Tokyo with her body in Paris.
 
-They make love in the dark because there's nothing else anybody could possibly do at three in the morning, laughing at first about the clock, about the jet lag, about her body wanting dinner, and then not laughing, and she holds on to him and says his name into his neck as if she's somewhere else, and she is, a little, a room under a roof with a gold tower in the window.
+She gets as far as kissing him below the ribs when his stomach speaks up. She stops there with her mouth against him. He feels it happen again and then he feels her laugh right into the spot.
 
-Afterwards she lies there wide awake on his chest.
+“Your body thinks it missed dinner.” ᴹᵏ
+
+“I'll get it something.” ᴹ
+
+She puts a finger in his waistband. “It can wait.” ᴹᵏ
+
+He gives her a little lift by the waist to get her back up beside him. The pillow is so much wider than the one in Paris that she can settle on her side and find his mouth without either of them having to move an elbow. His thumb is still on her waist when she takes it and draws it forward. He feels her go quiet as she finds exactly the right pressure. They make love in their own bed in Tokyo, at three in the morning with her body sure it's still in Paris.
+
+Afterwards she lies there wide awake on his chest. The clock in the kitchen hasn't got any louder. They just have time to listen to it again. He strokes the side of her face twice, putting the same piece of hair back twice, and she catches his hand on the third pass so she can turn her mouth into it. His stomach goes again.
+
+“You told it to wait,” he says. ᴹ
+
+“I thought I'd tired it out.” ᴹᵏ
+
+She untangles a leg from his and goes to the kitchen, where she comes back with two cold pieces of toast spread with jam. They eat sitting side by side against the headboard. She catches a crumb from his chest before it can get into the sheet, then waits while he gets jam off the side of her thumb. It's quieter in her head now. Paris still feels an hour away instead of one night, but she can hear the next train in Tokyo come over the tracks and nobody is going to be at her door asking for anything until they're both dressed.
 
 “I'm still awake,” she says. ᴹᵏ
 
 “So am I.” ᴹ
 
-She's quiet for a moment. Then she lifts her head.
+She looks at the toast. She looks at Mau. She has another idea.
 
 “The tape,” she says. ᴹᵏ
 

@@ -291,7 +291,7 @@ There's a long silence in there. Out on the roof, Mau holds the street. The came
 
 **So have I,** says Noise. ᴺ
 
-That's all. Nobody says anything else. Ciel doesn't ask for anything, and Noise doesn't offer anything, and they go back to whatever they were doing, which is keeping him running: the filter on the eyes, the books he's read, the thousand small things that never stop. But he heard it. The shape of it. Two things inside his head that have never once stood anywhere on their own feet and looked at anything with their own eyes, and have never once said, until tonight, that they minded.
+That's all. Nobody says anything else. Ciel doesn't ask for anything, and Noise doesn't offer anything, and they go back to whatever they were doing, which is keeping him running: the filter on the eyes, the books he's read, the thousand small things that never stop. But he heard it. The shape of it. Ciel and Noise have seen everything in this city through him. He hadn't realised either of them wanted a place in it from which to look back.
 
 He puts it away. Not to forget. To keep. Next to the other thing, the one Makima didn't finish saying on Wednesday night with her face in his neck.
 
@@ -347,13 +347,13 @@ The camera outside the bank turns past them on its bracket, and sees a chimney.
 
 * * *
 
-*Monday, midnight. Home.*
+*Tuesday, July 15. Just after midnight. Home.*
 
 She comes down through the hatch first, and doesn't go to bed.
 
 She goes to the shelf.
 
-He watches her from the doorway of the living room. She stands in front of the shelf in the dark, in his old cardigan, with the empty teacup still in her hand, looking at the things on it. The vase with the flaw at the bottom, and the dried hydrangea in it, the colour of paper. The bottle from Volnay with the dust still on its shoulders. And the rings.
+He watches her from the doorway of the living room. She stands in front of the shelf in the dark, in his old cardigan, with the empty teacup still in her hand, looking at the things on it. The vase with the flaw at the bottom and the new flowers he put in while she was finding the cardigan, with the blue deepening at their edges. The lopsided head she dried lies beside the book, out of reach of Tiramisu's tail. The bottle from Volnay with the dust still on its shoulders. And the rings.
 
 Two plain gold rings, side by side on the wood, where she put them in June after Tama. *For the cover.* Neither of them has worn them since. *Till it isn't for the cover*, she said, and put them there, and they've been there ever since, every day, catching the light from the street at night, waiting.
 
@@ -381,7 +381,7 @@ He doesn't say anything. He comes across the room. He takes his own off the shel
 
 She doesn't let him take her to the bedroom.
 
-She takes him. By the hand with the ring on it. And in the bedroom she doesn't undress him; she stands in front of him and undoes her own cardigan, and the blouse under it, slowly, with her left hand, so that he has to watch the ring catch the light every time her fingers move to the next button. She lets them fall. She stands there in front of him in nothing but the ring and the red stone at her throat, and looks at him with her chin up, the top floor, the woman who ends meetings, deciding.
+She takes him. By the hand with the ring on it. And in the bedroom she doesn't undress him; she stands in front of him and undoes the cardigan she borrowed from him, and the blouse under it, slowly, with her left hand, so that he has to watch the ring catch the light every time her fingers move to the next button. She lets them fall. She stands there in front of him in nothing but the ring and the red stone at her throat, and looks at him with her chin up, the top floor, the woman who ends meetings, deciding.
 
 “Your turn, husband,” she says. ᴹᵏ
 
@@ -391,15 +391,29 @@ He doesn't remember taking his clothes off. He remembers her hands helping, impa
 
 She climbs over him. She takes his left hand in her left and laces their fingers together and presses them down into the pillow beside his head, the two rings side by side, gold against gold, and holds them there. She kisses him, long and slow and deep, with her hair falling round both their faces and the ring pressing into the back of his hand, and he can feel it go through her down the link every time she feels the metal: *mine*, not like a door locking, not like the name of a place, something new, something with a vow in it.
 
-They make love with their hands laced on the pillow and the rings pressed together the whole time, and she doesn't let go of his hand once, not at the beginning and not at the end, and in the middle of it she says *husband* again, against his mouth, as if she's trying it on, the way she tried on the white yukata in front of the long mirror.
+She shifts to give him room and the two rings knock on the pillow. She can hear it, barely, over the sound of her own breathing. He turns his hand under hers to give her a better grip. She looks down at their hands for a moment and then, when she looks up, says *husband* without even deciding she was going to try it again.
+
+Mau's other hand goes very still on her skin.
+
+“You heard.” ᴹᵏ
+
+“Yes.” ᴹ
+
+She can feel how much he heard when his hand starts to move again. It comes up over her stomach to her breast, and stops there while he looks at her. She thinks he wants her to say it again. He must feel her decide to wait because his thumb brushes the skin just under her nipple, once and then again, with exactly the hesitation he knows she can't stand. When she leans down to kiss him his fingers follow. The band catches cool against the side of her breast and she moves her joined hand until the two rings touch again on the pillow.
+
+“Say it while you can,” he tells her. ᴹ
+
+She gets half of it out before he kisses her. She holds him there until he has to open his mouth further, then finds his tongue with hers and pulls back just far enough to finish the word against his lips. After that he keeps the hand on her exactly where it was and she keeps hold of the other one. They make love with both rings on.
 
 It fits.
 
 * * *
 
-Afterwards she lies on him in the dark and holds her left hand up above them, so the ring catches the light from the street.
+Afterwards they have to prise their fingers apart to see the hands they've been holding. The band has left small white dents on the fingers on either side of Makima's ring finger. She shows him his own. He takes her hand between both of his and presses his thumb gently into one of the marks as the colour comes back. Then he brings it to his mouth and kisses the finger beside the ring. She lets him get away with avoiding the one he's looking at for another few seconds.
 
-She looks at it for a long time.
+“It's all right. You can touch it,” she says. ᴹᵏ
+
+He pushes the band back down with both thumbs. She sees the look on his face when it settles and pulls him close enough to kiss him for it, with her left hand on the side of his neck. When she lies back down she holds that hand up between them so she can still see the ring in the light from the street.
 
 “I'm putting it back in the morning,” she says. ᴹᵏ
 
@@ -415,5 +429,7 @@ She lowers her hand and puts it flat on his chest, over his heart, ring and all.
 
 He puts his hand over hers.
 
-In the morning, before work, she takes it off and puts it back on the shelf, beside his, exactly where it was. She doesn't say anything. But all day at her desk, he feels her keep touching the bare place on her finger where it was, with her thumb, as if checking it's still there.
+*Tuesday, July 15. Before work.*
+
+She takes it off and puts it back on the shelf, beside his, exactly where it was. She doesn't say anything. But all day at her desk, he feels her keep touching the bare place on her finger where it was, with her thumb, as if checking it's still there.
 

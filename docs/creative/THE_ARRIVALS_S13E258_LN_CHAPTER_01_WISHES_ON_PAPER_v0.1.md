@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 64
 **Source episode:** S13E258
-**Continuity state:** Monday 7 July, Tanabata, day one hundred and thirty-four. Still raining. She oversleeps for the first time he's known her and blames the tag. Back at work after Kyoto. Kobeni finds the postcard from Paris in her letterbox before work: the tower on the front; on the back, unsigned, eight dogs, round glasses, a red cap. She puts it in her breast pocket and touches it all day. At the tea urn she says thank you to the floor, to her own shadow, and the shadow doesn't answer. Kishibe's debrief in Makima's office, with Mau against the wall: he goes through the exercise without once mentioning a hand, and at the end, to Denji, "You've improved." Denji doesn't hear another word all day. Makima fixes the team dinner for Friday the eighteenth; Denji hears "Friday". Over the link, all through the debrief, she teases him about last night. The canteen woman puts up bamboo for Tanabata, and everyone writes a wish on a strip of coloured paper. Denji: DATE WITH MAKIMA-SAN, and underneath, smaller, *and jam*. Power: a list. Arai: *socks*. Kobeni: *I want to stay.* Aki: *Nobody on this team dies this year.* Himeno reads it and her hand goes to the back of her own neck; she folds hers so nobody can read it and ties it on the top branch. Mau: *Ten past four.* Kishibe reads it and asks what it means, and Mau says it's a time. Makima writes hers last, when the canteen is empty: *Again.* At home she hears the story of the weaver and the herdsman, allowed to cross the river of stars once a year, and is outraged. If it rains on Tanabata they can't cross at all. It's raining.
+**Continuity state:** Monday 7 July, Tanabata, day one hundred and thirty-four. Still raining. She oversleeps for the first time he's known her and blames the tag. Back at work after Kyoto. Kobeni finds the postcard from Paris in her letterbox before work: the tower on the front; on the back, unsigned, eight dogs, round glasses, a red cap. She puts it in her breast pocket and touches it all day. At the tea urn she says thank you to the floor, to her own shadow, and the shadow doesn't answer. Kishibe's debrief in Makima's office, with Mau against the wall: he goes through the exercise without once mentioning a hand, and at the end, to Denji, "You've improved." Denji doesn't hear another word all day. Makima fixes the team dinner for Friday the eighteenth; Denji hears "Friday". Over the link, all through the debrief, she teases him about last night. Later that morning they lock her office and make love. Mau straightens the room in a blink when Denji comes by, and Denji leaves pleased with himself because he thinks he made Makima laugh. Himeno guesses from Mau's face on the stairs and teases him in private. The canteen woman puts up bamboo for Tanabata, and everyone writes a wish on a strip of coloured paper. Denji: DATE WITH MAKIMA-SAN, and underneath, smaller, *and jam*. Power: a list. Arai: *socks*. Kobeni: *I want to stay.* Aki: *Nobody on this team dies this year.* Himeno reads it and her hand goes to the back of her own neck; she folds hers so nobody can read it and ties it on the top branch. Mau: *Ten past four.* Kishibe reads it and asks what it means, and Mau says it's a time. Makima writes hers last, when the canteen is empty: *Again.* At home she hears the story of the weaver and the herdsman, allowed to cross the river of stars once a year, and is outraged. If it rains on Tanabata they can't cross at all. It's raining.
 
 *When: Monday, July 7, 1997. Tanabata. Home, then Public Safety headquarters, then home. In Kobeni's building, the post comes at half past seven.*
 
@@ -199,6 +199,120 @@ She closes the file. She doesn't look at Denji. Down the link, for just a moment
 
 * * *
 
+*Monday, half past ten. Makima's office.*
+
+Mau comes in to collect the cups. Makima closes the file before he gets as far as the desk.
+
+“Are you coming back at eleven?” she asks. ᴹᵏ
+
+“With tea.” ᴹ
+
+She looks at the clock. Then at the latch.
+
+He puts the cups back down. “Which one of those am I supposed to do something about?” ᴹ
+
+“The latch.” ᴹᵏ
+
+He crosses back and slides it home. Same little click as in May, when he got two of her buttons undone and she picked up her coat and told him to drive fast.
+
+“Should I get the car?” he asks. ᴹ
+
+“Do you want to get the car?” ᴹᵏ
+
+She's taking her jacket off. He puts a hand in his pocket, feels the teeth of the keys, and leaves them where they are.
+
+“No,” he says. ᴹ
+
+“Good. I couldn't sit through that red light again.” ᴹᵏ
+
+He's already coming back across the room. She meets him on his side of the desk and fishes the tail of his tie out of his waistcoat. She has enough of it in her hand to pull him a step closer. They both take the step.
+
+“May I?” she asks. ᴹᵏ
+
+He loosens the knot for her. She draws the tie free very carefully, as if it's something she means to use again in a minute, and sets it on top of the debrief instead. When he kisses her she tries to keep her eyes open until he takes her by the waist and lifts her onto the desk. The heel she was standing on catches the edge of the drawer. She laughs into his mouth and takes both shoes off. He catches them before they hit the floor.
+
+“Do that with everything,” she says. ᴹᵏ
+
+He gets her jacket, both shoes, the pencil her elbow knocks off the desk, and the little brass clip she didn't realise was in her hair until he puts it beside her watch. The next time she moves her elbow, on purpose, he takes her hand instead and puts his mouth to the inside of her wrist.
+
+That takes long enough for her to reach past him and get her watch. She lays it with its face up on the report. “You have a minute to put me back the way you found me.” ᴹᵏ
+
+“Do you want me to?” ᴹ
+
+She glances at the door and then at him. The desk is on the wall beside it. That's why she can feel every little movement of his hand where it rests between her skirt and her knee, and still hear anybody coming up the corridor if she listens.
+
+“No,” she says. “Let's see whether you can make me forget when the minute's up.” ᴹᵏ
+
+He leaves the watch where she can see it. He unbuttons her blouse with his wrist still in her hand. She feels his breath on her breast before she feels his lips. When he kisses the skin just above her nipple she can keep one eye on the watch. Then his tongue touches it and the second hand jumps half the dial without her being able to account for it. She puts one bare foot against the back of his calf to bring him closer. He comes close enough for her to feel the front of his trousers against her thigh and then stops, waiting for her to decide if she still has time to ask.
+
+She only has time to get a hand to his belt. He lets her do it. By the time she hears herself say his name, his hand is halfway up her thigh and the desk has knocked once against the wall. Mau takes his mouth away just long enough to get one hand between the edge of the desk and the plaster. She looks up to see what he's doing. He bends back towards her, his mouth as close as it was before, and lets her feel him smile on her skin.
+
+“The timer?” he whispers. ᴹ
+
+Makima turns the watch over. “Finished.” ᴹᵏ
+
+They make love with the latch in.
+
+Afterwards Makima has a hand on his back and the other one on the edge of the desk, where the wood has pressed a line into the side of her leg. Mau lays his thumb in it and feels her thigh twitch under his hand.
+
+**One more minute.** ᴹᵏ
+
+Footsteps in the corridor. A hand comes down on the handle so hard it bangs the latch.
+
+“Makima-san? Is the door broken?” ᴰᵉ
+
+Mau has time to see that Denji's about to try it a second time. In the blink before he does, the jacket is back on Makima's shoulders, the line of her skirt is flat, and both cups are upright on their saucers. He puts the clip into her palm instead of trying to do her hair for her. When she moves to sit down he has his own glasses on and his tie just tight enough to pass from across the room. He opens the latch.
+
+“What is it, Denji?” Makima asks. Her voice sounds exactly as it did when Kishibe was in the visitor's chair. Her toes, hidden by the desk, are curled hard enough inside her shoes for him to see the leather move. ᴹᵏ
+
+Denji has the debrief on a single sheet, folded into quarters, and something pencilled at the bottom. He opens it on the desk with the care of someone presenting evidence.
+
+“Power says she killed three, but number six was only bleeding 'cause she called its mum a cow.” He taps the pencilled line. “I put that so it's official.” ᴰᵉ
+
+**This was a one-time thing,** says Makima down the link. She keeps her eyes on the sheet. ᴹᵏ
+
+**Sure, sure. Whatever you say, boss.** ᴹ
+
+She gets as far as picking up her pen before a laugh slips out. She covers it with a cough. Denji has already looked up.
+
+“I said we should put that in,” he says, delighted. “Aki said it wasn't relevant.” ᴰᵉ
+
+“Thank you, Denji,” says Makima. She has to look at the paper again. “Leave it with me.” ᴹᵏ
+
+On the landing Denji waits for Mau to come out with the cups.
+
+“See that?” ᴰᵉ
+
+“See what?” ᴹ
+
+“I made her laugh.” He elbows Mau lightly in the arm, or tries to. “You do all that tea and she never laughs at *you*.” ᴰᵉ
+
+He goes down the stairs grinning. Mau waits until he's on the next landing before he goes back in for the second saucer. Makima is still sitting exactly where he left her, with the report open in front of her and the hair clip in her hand.
+
+“You're an idiot,” she says, the moment he's shut the door. She almost gets to the end of it with a straight face. ᴹᵏ
+
+“I didn't even say it out loud.” ᴹ
+
+“You said it while I was looking straight at him.” She lays the clip on the report. “He thinks he's the funniest man in the building now.” ᴹᵏ
+
+“He might be. I didn't make you laugh until the second try.” ᴹ
+
+Her eyes come up. He puts both hands on the edge of the desk and leans in. She catches the knot of his tie and straightens it, then keeps hold of it until he bends another inch, enough to kiss her again without pulling it loose.
+
+“You forgot this,” he says when they part, and lifts a pencil out of the fold of her skirt. ᴹ
+
+She looks down at it. “Whose fault is that?” ᴹᵏ
+
+“Facilities. The latch worked perfectly.” ᴹ
+
+She gives him the clip. He holds her hair where she's put it so she can wind it up herself, and when her fingers brush his the two of them get another little fit of the same laugh. She stays sitting. He's got an imprint of the edge of her desk on the back of his hand, where he braced it, and she pulls it into her lap to rub the line with her thumb.
+
+“Go get the tea,” she says, quite convincingly. ᴹᵏ
+
+He goes. She has to put the report down again when he closes the door.
+
+* * *
+
 *Monday, eleven o'clock. The tea urn, first floor.*
 
 Kobeni is at the tea urn when he comes down for Makima's tea.
@@ -248,6 +362,28 @@ He stands at the urn with Makima's cup in his hand.
 **It was the cap.** ᴹ
 
 **I told you she'd notice the cap,** says Makima, very satisfied. **The pen was running out. I went over it four times.** ᴹᵏ
+
+He's still got that smile on the first turn of the stairs when he comes round the corner into Himeno. She's on her way down with a cigarette behind her ear. She takes one look at him and stops.
+
+“Denji says he made her laugh.” ᴴⁱ
+
+“So he told me.” ᴹ
+
+“And that's why you've been grinning into her tea since you got to the stairs.” ᴴⁱ
+
+Mau looks down at the tray. He can account for the knot in his tie, the two cups, and every object he moved in the office. His face has been doing what it likes for twelve minutes.
+
+Himeno watches him try to fix it. “Oh, you two are *terrible* at this.” ᴴⁱ
+
+“We're very good at tea.” ᴹ
+
+“Sure. Tell her I said to give you five minutes off before she asks for another cup.” She takes the cigarette out from behind her ear and starts down. “You've got to get that face under control before lunch, Attaché.” ᴴⁱ
+
+All the way up the last flight he can feel Makima enjoying herself. By the time he puts the tea on her desk she's composed enough to thank him just as she would on any other day.
+
+“Five minutes, was it?” she asks when he turns to go. ᴹᵏ
+
+He makes the mistake of looking back. She's smiling into her cup now. He tries to put his face right again on the other side of the door and doesn't manage it.
 
 * * *
 
@@ -381,7 +517,7 @@ Mau thinks about the clock on the wall of the living room on the second floor of
 
 “Both,” says Mau. ᴹ
 
-Kishibe goes on looking at him. Then he takes a sip of tea, and nods, as if that's an answer, and goes. And Mau knows, as surely as if he'd watched him do it, that somewhere in Kishibe's desk drawer there's a beer mat with *08.06. Tanaka. Who's Mrs.* on it, and that by tonight underneath it in the same pencil there will be *10:10 (16:10?)*.
+Kishibe goes on looking at him. Then he takes a sip of tea, and nods, as if that's an answer, and goes. And Mau knows, as surely as if he'd watched him do it, that somewhere in Kishibe's desk drawer there's a beer mat with *08.06. Tanaka. Where's February?* on it, and that by tonight underneath it in the same pencil there will be *10:10 (16:10?)*.
 
 Upstairs, at her desk, Makima laughs.
 

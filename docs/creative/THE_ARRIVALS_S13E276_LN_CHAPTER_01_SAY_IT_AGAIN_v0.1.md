@@ -371,7 +371,7 @@ She closes her eyes. She doesn't say *again* a fifth time. She lies there with h
 
 Then he goes to the Shop.
 
-Not a shop. The Shop. The one inside him, that only he can see, where he pays with something that isn't money for things that aren't from here. He doesn't use it often in this world. He's careful where people can see. Nobody can see here but her and eight dogs and Beru, and Beru is looking at the ceiling.
+He already has the little mug that keeps chocolate warm in his Inventory. He takes it out and sets it on the low table. For the blanket he opens the Shop. Usually he'd wait for an empty room to take the purchase out. Here there's Makima and eight dogs and Beru, and Beru is looking at the ceiling.
 
 He doesn't count what it costs. He doesn't look at the number at all.
 
@@ -393,7 +393,7 @@ He doesn't let her get up. He doesn't let her do anything. He picks her up off t
 
 “That's the idea,” says Mau. ᴹ
 
-She looks at him out of the blanket for a long moment. He feels her, down the link, reach for the top floor, the part of her that's never once in her life let anybody do anything for her that she could do herself. He feels her find it. He feels her look at it.
+She looks at him out of the blanket for a long moment. He feels her, down the link, reach for the habit that keeps her upright on the top floor. She'll let him make her tea or put her feet in his lap on any normal night. Today she's having trouble trusting him to be kind to her when she's still angry at herself. He feels her find it. He feels her look at it.
 
 And put it down.
 
@@ -403,7 +403,7 @@ She leans her head against his shoulder, wrapped, and stops trying to move.
 
 He doesn't stop.
 
-Hot chocolate, from the Shop, thick, from somewhere the cocoa is better than anywhere on this earth, in a mug that keeps it exactly the right heat however long she takes. He holds it for her. She drinks it out of his hands, because she can't get hers out of the blanket, and gets some on her nose, and he wipes it off with his thumb, and she glares at him over the rim with chocolate on her lip and her eyes full of something that isn't a glare at all.
+He buys hot chocolate from the Shop, thick, from somewhere the cocoa is better than anywhere on this earth, and pours it into the little mug. He holds it for her. She drinks it out of his hands, because she can't get hers out of the blanket, and gets some on her nose, and he wipes it off with his thumb, and she glares at him over the rim with chocolate on her lip and her eyes full of something that isn't a glare at all.
 
 Slippers. Lined with something softer than the blanket. He doesn't put them on her; she's in the blanket. He just puts them on the floor by the sofa, side by side, pointing at her, for later.
 
@@ -701,11 +701,39 @@ She leans down and kisses him, slow and deep, her tongue against his, and then n
 
 “You can make up for them,” says Makima, and lets go of his wrists. ᴹᵏ
 
-They make love with her on top and his shirt on her until it isn't, and his hands on her thighs, and her eyes open on his the whole time, gold inside gold, and she laughs once in the middle of it, out loud, for no reason at all, because she's happy, and he feels it go through her and into him like the bell at the bar.
+Mau touches her where his shirt has ridden up past the edge of her hip. The little tug of cotton there changes when her stomach tightens, and she looks down at where he's found her. He keeps his hand still until she draws it up and puts it inside the shirt, against warm skin.
+
+“Say what you want,” he says. ᴹ
+
+She has both knees either side of him. The one closer to the edge of the bed slips a little when she leans down. His other hand steadies it, and she takes the new balance as permission to get as close as she's been thinking about getting all day.
+
+“I want this off.” ᴹᵏ
+
+He slips the shirt up over her elbows. The last bit of cotton catches in her hair and she has to dip her head to let him free it. He takes the opportunity to kiss her breast, right where the fabric brushed it going up. Her nipple tightens under his mouth. She gets a hand to the back of his head while he moves his tongue, and when he looks up she can feel his breath on the spot he just left.
+
+“Other side,” she says, without moving the hand. ᴹᵏ
+
+He kisses the other side. She lets him have as long as he wants before she cups his face and guides his mouth up to hers. Both of them are smiling, and when their mouths reach the smile is still in their way. She has to kiss the corner of it first. Then she takes his lower lip between hers and lets go just to feel him lean up to ask for it back. He kisses her deeper this time, with her hair slipping through the hand he put at the back of her neck. Her tongue catches against his and she can feel when he has to break away for a breath. She gives him room for half of one. Then she moves her hips and feels him hard against the inside of her thigh. It's his turn to close his eyes. She puts a hand there to feel exactly how much of him she just got to move.
+
+They make love with her on top. At one point she laughs, out loud, because he goes to ask her a question at precisely the moment he becomes incapable of finishing it. She braces herself on his chest to look. “It can wait,” she tells him, and his answering laugh goes through her hand. ᴹᵏ
 
 * * *
 
-Afterwards she lies sprawled across him with one leg over both of his and her chin on his chest, looking at him.
+He remembers what he was going to ask when she has her head against his arm and her hair stuck to her neck.
+
+“Water?” he says. ᴹ
+
+She looks up at him. “*That* was your question?” ᴹᵏ
+
+“No. My question was where you'd put the shirt. I thought I might need it to get the water.” ᴹ
+
+She pulls one sleeve out from under her hip and wraps it around his fingers. “There. You're dressed.” ᴹᵏ
+
+He takes the sleeve with him. The rest of the shirt drops to the floor as he crosses to the door, which makes her laugh again. By the time he gets back with a glass and a cool washcloth she's sitting up against the headboard with the sheet around her waist. He lets her have the first drink. She holds the glass while he brushes the wet hair off her neck. Then he puts the cloth there, gently enough that she can lean back against it for as long as she likes.
+
+When she hands him the water, she pushes the cloth down to his chest instead. He winces at the cold and she feels it go through him and into the palm that was so warm a minute ago. She moves the cloth to one side and warms the spot with her hand. When he's finished drinking, he puts the glass down and comes back under the sheet. She makes room for his leg and then stretches one of hers across it. They're both still a little damp. The bed has room on either side for a dry spot if either of them wants to look for it.
+
+She props her chin on his chest and looks at him.
 
 “Better?” he says. ᴹ
 

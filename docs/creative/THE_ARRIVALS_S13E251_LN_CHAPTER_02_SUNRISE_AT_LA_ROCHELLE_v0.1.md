@@ -123,7 +123,7 @@ He picks her up. One arm under her knees and one behind her back, the way he car
 
 He doesn't fall.
 
-There's Sky under his foot, a hand's width of nothing, the way there was over the sea on the first night, and he steps on it, and there's another, further, and another, and he's running, and the rooftops of Paris go past under them, the zinc and the chimneys and a cat on a ledge that looks up and sees nothing, and then the city's behind them and there are fields, green and gold, and a long river, wide and slow and shining, with sandbanks in it and castles on its banks, and he's running down the river toward the sea with her in his arms, faster than a train, faster than anything on the ground, every step a hand's width of nothing in the air.
+He folds a hand's width of Sky under his foot, a ledge like the one she made for the vase. He steps on it, makes another further out and runs, and the rooftops of Paris go past under them, the zinc and the chimneys and a cat on a ledge that looks up and sees nothing, and then the city's behind them and there are fields, green and gold, and a long river, wide and slow and shining, with sandbanks in it and castles on its banks, and he's running down the river toward the sea with her in his arms, faster than a train, faster than anything on the ground, every step a hand's width of nothing in the air.
 
 Makima shrieks.
 
@@ -299,13 +299,29 @@ She tilts her head.
 
 She kisses him. Slowly. Then she pulls his jumper over his head and drops it on the floor by the window, and he finds the buttons of her blouse, and she lets him, with her hands on his shoulders and her eyes on his, and the blouse goes on top of the jumper, and the rest of it after, and the tower watches through the open doors.
 
-She walks him backward until he finds the bed with his heel. To get underneath the sloping ceiling she has to duck. He does it an instant too late and bumps his head. She puts a hand on the place it hit and looks at him for a moment, as if she's going to ask if he's all right. Then she kisses him there. He catches her wrist before she can let go and kisses the middle of her palm.
+She puts a knee on the mattress. When he leans back to make room for it he forgets about the sloping ceiling and bumps his head. She puts a hand on the place it hit and looks at him for a moment, as if she's going to ask if he's all right. Then she kisses him there. He catches her wrist before she can let go and kisses the middle of her palm.
 
 “Say the first one again.” ᴹ
 
-She says it against his ear when he's close enough to hear it without the link. Her fingers curl into his back. He feels her give him a second to move away, and takes it to move nearer instead. They make love with the last of the gold light reaching the bed from the balcony.
+She says the English word against his ear while he can still hold still and listen. Then he kisses along her jaw, and the next time she tries it she gets as far as the first sound before she has to take a breath. He likes hearing that sound by itself. When he kisses her again he keeps his hand at the back of her neck so she can feel him waiting for the rest.
+
+He stops. The heel of his hand is on the bed beside her.
+
+“I didn't say stop,” she says. ᴹᵏ
+
+“I thought you wanted to finish.” ᴹ
+
+She looks at him. There it is, the little movement in his cheek, just under where she wants to put her teeth. She pulls him down by the shoulder and gets the whole word into his ear, then asks him in Japanese to keep doing exactly what he was doing. They make love with the last of the gold light reaching the bed from the balcony.
 
 Later she lies on him with her chin on his chest. He can see the open doors over her shoulder. She traces the half-moons her fingers left near his shoulder with the very tips of her nails, careful this time, and feels him smile without either of them having to move.
+
+“Can I see?” he asks. ᴹ
+
+She tries turning his shoulder toward the balcony for the light. He reaches for the little mirror on the table, which ends up angling his own face toward him. She steals it and holds it up where he can actually see the marks. Neither of them looks at his shoulder for very long.
+
+“Still the first one?” she asks. ᴹᵏ
+
+He gives her the answer in French. His accent is dreadful. She closes the mirror face down and kisses him to try to teach him where to put his mouth for the vowel. That goes about as well as he intended.
 
 “Tomorrow,” she says. ᴹᵏ
 

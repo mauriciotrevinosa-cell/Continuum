@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 43
 **Source episode:** S13E241
-**Continuity state:** Saturday 14 June to the small hours of Monday 16 June, days one hundred and eleven to one hundred and thirteen. Saturday: the Tanakas move out. Makima tells Mrs. Okada they've been transferred; Mrs. Okada cries a little and gives them the rest of the eel. As they cross the playground, there are new yellow curtains in the window of 410. On the train home the cover is over and neither of them takes the ring off. At home: eight dogs flatten her in the hall; Beru reports that no harm came, but the old one ate a sock; the hydrangeas have gone brown, as she said they would, and she throws them out herself. The rings go on the shelf, side by side, by the book with the pressed flowers. "When it isn't for the cover." Neither of them says what that means. Sunday: Himeno rings. "Did it come?" "It came." "And?" "My hand knew." Night: they stay up for the Canadian Grand Prix, live at two in the morning. Villeneuve hits the wall on the second lap in front of his home crowd and Makima is unbearable for twenty minutes. Coulthard stalls in the pits. Then Panis hits the barrier, and the race is stopped and not restarted. Schumacher wins. She doesn't gloat. She holds his hand until the man on the television says Panis is conscious.
+**Continuity state:** Saturday 14 June to the small hours of Monday 16 June, days one hundred and eleven to one hundred and thirteen. Saturday: the Tanakas move out. Makima tells Mrs. Okada they've been transferred; Mrs. Okada cries a little and gives them the rest of the eel. As they cross the playground, there are new yellow curtains in the window of 410. On the train home the cover is over and neither of them takes the ring off. At home: eight dogs flatten her in the hall; Beru reports that no harm came, but the old one ate a sock; Makima trims the one blue stem still holding and saves it in a glass. Mau brings the vase back to the kitchen with two white lacecaps and a note with their name and "Love you." The rings go on the shelf, side by side, by the book with the pressed flowers. "When it isn't for the cover." Neither of them says what that means. Sunday: Himeno rings. "Did it come?" "It came." "And?" "My hand knew." Night: they stay up for the Canadian Grand Prix, live at two in the morning. Villeneuve hits the wall on the second lap in front of his home crowd and Makima is unbearable for twenty minutes. Coulthard stalls in the pits. Then Panis hits the barrier, and the race is stopped and not restarted. Schumacher wins. She doesn't gloat. She holds his hand until the man on the television says Panis is conscious.
 
 *When: Saturday, June 14, 1997. Tama New Town.*
 
@@ -135,9 +135,9 @@ Makima puts her arm over her eyes and laughs until the dogs think it's a game.
 
 * * *
 
-The hydrangeas have gone brown.
+The hydrangeas are tired from having the flat to themselves for three nights.
 
-She goes into the kitchen when she's got up off the floor and stands in front of the vase on the table. The blue heads have gone papery all over, the colour of old tea, and dropped some of their petals on the wood. The pink one in the middle has curled up at the edges like a hand closing.
+She finds a few petals on the kitchen table. The pink one in the middle has curled up at the edges like a hand closing. One of the blue stems is still good far enough up that she can cut it back. She goes to get the scissors.
 
 “Four days,” she says. ᴹᵏ
 
@@ -145,13 +145,23 @@ She goes into the kitchen when she's got up off the floor and stands in front of
 
 “I count everything.” ᴹᵏ
 
-She looks at them a moment longer.
+She stands the blue one in a tea glass while she empties the vase. She wraps the rest in yesterday's newspaper herself, stem by stem, and puts it in the bin on the balcony. Then she washes the vase and sets it on the shelf by the heaviest book in the flat. The three pink florets are still inside that book. Before she goes to shower she checks that the tapes are lying straight on top of it.
 
-Then she takes them out of the vase herself, one at a time, the way she put them in. She wraps them in yesterday's newspaper. She doesn't let him help. She carries them out to the bin on the balcony and puts them in, gently, as if they could feel it, and comes back and washes the vase and dries it and puts it on the shelf, empty, beside the heaviest book in the flat.
+Mau brings the vase back to the kitchen. He has seen the flat white kind in one of the buckets Kobeni took him past. The little buds were crowded in the middle, with only a few big white florets open at the edges. He had looked long enough then to get the shape of the stem. He uses Construction for one stem first and turns it in the light to check the small buds, then makes it a second with a narrower head so that both fit round the surviving blue one.
 
-She stands there with her hand on the book.
+The water's still running when he fills the vase. He takes a scrap of clean paper, writes on it, and leans it against the salt dish so she won't get it wet picking up the vase.
 
-Inside it, between two clean sheets of paper, three small pink flowers that won't go brown.
+*White lacecap hydrangeas.*
+
+*Love you.*
+
+When she comes in, she's got her wet hair in one hand and the other out for the blue stem she left in the glass. The glass is empty. She finds it in the vase between the white ones and reads the scrap on the table.
+
+Mau is crouched in the hall with the old dog. Makima comes as far as the doorway. He feels something through the link before she says anything. Then she comes the rest of the way over to him, bends down and kisses the side of his head.
+
+“Love you too.” ᴹᵏ
+
+She goes back for the vase. He follows in time to see her put the paper into the book, one page over from the pink florets. She takes the vase with her into the living room to see how the white looks there before the light goes.
 
 * * *
 
@@ -171,7 +181,7 @@ It's there again. The thing from Tuesday. The third person at the table, very la
 
 She picks up both rings.
 
-She gets up, and goes to the shelf, and puts them down there, beside the empty vase, beside the book with the flowers in it. Side by side. Hers, and his. Two small plain circles of gold on the wood, catching the light.
+She gets up, and goes to the shelf, and puts them down there, beside the vase with the white lacecaps in it, beside the book with the flowers and the note. Side by side. Hers, and his. Two small plain circles of gold on the wood, catching the light.
 
 “They can stay there,” she says. ᴹᵏ
 
@@ -191,7 +201,7 @@ Neither of them says anything else about it.
 
 They don't need to.
 
-In bed, in their own bed, enormous after four nights on a single futon, she lies on her back in the dark and listens.
+In bed, in their own bed, enormous after three nights on a single futon, she lies on her back in the dark and listens.
 
 “No radio,” she says. ᴹᵏ
 
@@ -201,7 +211,29 @@ In bed, in their own bed, enormous after four nights on a single futon, she lies
 
 “The dogs don't turn up the radio.” ᴹ
 
-“No,” says Makima, and rolls over onto him, and pulls the shirt she's wearing off over her head, and for the first time since Tuesday she doesn't bother being quiet at all. They make love in their own bed with no radio and no Mrs. Okada, and afterwards she laughs about it and says the dogs can turn up the radio if they like.
+“No.” Makima turns over and draws his hand up under the shirt she's wearing. His palm still has some of the bath's warmth in it. When he gets as far as her ribs she turns her face to his and tells him to move his hand higher. She says it in the small voice she used on the futon. He obeys her just as slowly as he did there. When she realises why he's smiling, she puts a hand against his throat and tries it once more at her normal speaking volume. ᴹᵏ
+
+“Better,” he says. He passes his thumb across her nipple. The skin tightens and the word she meant to say comes out as a breath. He waits until she looks at him. “Or did you mean here?” ᴹ
+
+She eases the shirt off, one arm at a time, keeping his other hand at the small of her back until she can get both hands on his shoulders. He kisses her breast while she's working the second sleeve free. When she asks him to stay there, he feels it through her ribs before he's out of breath himself.
+
+“Your turn,” she says when he lifts his head. ᴹᵏ
+
+He takes her hand and tells her what he wants plainly enough that nobody would need a wall as thin as Mrs. Okada's to hear it. She has a look ready for him. It lasts until her palm moves down and she feels how hard he is. She looks again. This time he gets to watch her smile before she moves her hand, and when she starts to ask him something he pulls her down to get her mouth beside his ear.
+
+“Still want me to whisper?” ᴹᵏ
+
+“I'd like to hear you from here.” ᴹ
+
+She decides to see if he can. They make love in their own bed, with the hall door closed and nobody needing to find the last verse of a song.
+
+Afterwards she stays on her side of the mattress long enough to get the bottom sheet straight, which neither of them could have done on the futon without getting up. Mau gets hold of the other edge. They meet in the middle and put the unused pillows to one side. There's room to do that here. There's room for her to reach for the water without getting off the bed, and for him to take the glass when she's done without either of them having to sit all the way up. Makima lays her ear on his shoulder. He leaves the smaller pillow under her knee so she can put a leg across him without having to lift it first.
+
+From the hall there's a long, unimpressed sigh. She can tell which dog it is, and he knows she can.
+
+“They can turn up the radio if they like,” she says, with her mouth right by his ear. ᴹᵏ
+
+He feels her laugh at her own whisper. It takes her another minute to turn back down to the pillow.
 
 * * *
 
@@ -267,7 +299,23 @@ She puts the phone down and comes and stands in front of the sofa in his shirt, 
 
 **Rubbing off on me.** She kisses him. **Rub off on me some more.** ᴹᵏ
 
-They make love on the sofa on a Sunday afternoon with the race still eleven hours away, and afterwards she sleeps there on top of him until it's dark, which is why she's wide awake at two.
+He pulls the sleeve of the shirt back to kiss the little white mark its cuff left at her wrist. She has her weight on that hand and has to slide a knee across his hip to give it to him. He feels her settle and opens his other hand under her thigh.
+
+**You're very obliging today,** she says. ᴹᵏ
+
+**Ask me for something difficult.** ᴹ
+
+She thinks about it long enough to run two fingers over his lips.
+
+“Take this off me without making me get up.” She pinches the cuff of the shirt. ᴹᵏ
+
+He's got one hand under her thigh, so he starts with what he can get to. A button at her ribs. Another one higher. She helps him by sitting a fraction closer when he reaches too far for the next, then feels him hard against her thigh and forgets to move back. He puts his mouth against her wrist just where the cuff was. She has to lean on the sofa back to let him finish getting the sleeve past her elbow. With her arm free he can kiss much higher, and she closes her hand in his hair so he knows where she's comfortable having him stay.
+
+“See,” he says when he has the shirt off at last. “You didn't have to get up.” ᴹ
+
+“I think you'd better lie back.” ᴹᵏ
+
+They make love with the race still eleven hours away. Later she reaches for the tape to check there's enough room on it and stops with her hand out over the table. Mau brings the tape over instead. She reads the label on his stomach, sets it back down and asks for the small cushion. He thinks she means for her. She lifts his head high enough to put it behind him, then stretches out along him until the warmth starts to collect under both of them. She sleeps there until it's dark, which is why she's wide awake at two.
 
 * * *
 

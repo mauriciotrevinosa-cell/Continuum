@@ -13,9 +13,7 @@ At half past twelve Makima puts on her coat.
 
 “I have an errand,” she says. ᴹᵏ
 
-She never has errands. Errands are things other people do for her. Mau turns round from the window.
-
-She's standing by the door with her bag over her shoulder, and she's looking at him, and there's something in her face he's never seen there, something careful and a little bit defiant, like somebody about to do a thing they've never done and daring you to say anything about it.
+Mau turns round from the window. She's standing by the door with her bag over her shoulder, waiting until she has his full attention. She usually tells him where she's going even when she wants to go by herself.
 
 “Don't look,” she says. ᴹᵏ
 
@@ -31,7 +29,7 @@ It's harder than it sounds. The glasses don't stop anything any more; the eyes g
 
 He doesn't see where she goes.
 
-He feels it, though. Down the link. Somewhere in Ginza, in a shop he doesn't see, Makima stands in front of something for a very long time. She's nervous. She's never been nervous in a shop in her life. She picks something up. She puts it down. She picks it up again.
+He feels it, though. Down the link. Somewhere in Ginza, in a shop he doesn't see, Makima stands in front of something for a very long time. She's nervous. He's watched her pick out plates and records and a coat in the time it takes most people to read the tag. This time she picks something up. She puts it down. She picks it up again.
 
 Then something goes through her, quick and bright and a bit frightened, like somebody jumping into cold water.
 
@@ -70,6 +68,8 @@ Then she looks at Mau, for a long time.
 “Never been given flowers,” she says. ᶠʷ
 
 “No,” says Mau. ᴹ
+
+He knew about the bushes by the bins. He'd watched her stop by them when the rain had made the heads heavy and she'd thought he was still inside. He hadn't thought to put that together with an empty place at the centre of her kitchen table. Now he's trying to think of a single person who might have handed her a stem just to see what she'd do with it. Kobeni has already said the answer. He has to hear her say it in his head a second time before he believes it.
 
 “And she likes hydrangeas.” ᶠʷ
 
@@ -425,7 +425,7 @@ Nobody says anything. Nobody needs to. Five glasses go up in a bar the size of a
 
 **I love you,** she says, down the link. ᴹᵏ
 
-And then, out loud, in front of all of them, the first time she has ever said it in front of anybody at all:
+Then she says it out loud. She looks straight at him, with everybody still holding their glasses.
 
 “I love you,” says Makima. ᴹᵏ
 
@@ -517,7 +517,41 @@ She puts her hands flat on his chest. She walks him backwards to the bed and pus
 
 He says it again.
 
-They make love slowly, that night, for a long time, with the window open and the rain-smell coming in and the dress over the back of the chair; and afterwards she lies with her head on his chest and the necklace between them and says, down the link, very quietly, just before she falls asleep:
+The next time she goes to kiss him, he gets there first. He closes his lips over hers and waits until he feels her mouth open. Then he draws back just far enough for her to follow, and the tip of her tongue finds the corner of his mouth. She laughs there, one breath against his cheek, and pulls him closer with both hands.
+
+He has his trousers on. She discovers the inconvenience of that when she shifts her hips and feels the hard length of his cock through the cloth. She does it once more, slowly, to make quite sure he knows she did it on purpose.
+
+“My girlfriend is a menace.” ᴹ
+
+She spends a moment smiling into his neck. He lifts her, and she helps him get the trousers out of their way, kicking one leg free for him when the fabric catches at his ankle. Then he sits back with her and touches her where her breast is warmest from being pressed to him. His thumb passes over her nipple. He feels her hold her breath for the second pass.
+
+“Let me see you,” he says. ᴹ
+
+She could have told him he's already looking. Instead she sits up and lets her hands slide down his shoulders until there's light on her face from the street. He holds her at the waist while she settles her knees. When she puts a hand between them he braces against it. He says her name with a question at the end.
+
+“Yes.” Her lips move against his temple. “Stay where you are.” ᴹᵏ
+
+She guides him and lowers herself a little at a time. He waits for her to tell him she has him before he lets his fingers tighten on her waist. Then he helps her lean back. The change in angle is immediate. She puts a hand on his knee behind her to keep from changing anything else. She wanted him to ask her an hour ago even though she knew the answer. She understands with a kind of inconvenient clarity that she's going to want the same thing tomorrow and the day after that, in the morning with the dogs making a mess at the door or standing out in the rain in a dress she hasn't bought yet.
+
+“What is it?” He stops long enough to hear her. ᴹ
+
+“You can say it whenever you want.” ᴹᵏ
+
+He waits for her to look up. “My girlfriend.” ᴹ
+
+She lets out a breath that ends against his throat. His hand comes up from her waist to the back of her head, and when he says it again he puts his mouth against her ear and stays close enough to feel how it goes through her. She comes with one hand against the back of his neck and the other still round his knee. She closes her eyes then. When she opens them he hasn't looked away, and she takes his face in both hands and kisses him until his breath breaks too.
+
+She stays in his lap until the tremor has gone from the knee she's been leaning on. Then she goes back on the mattress and helps him find the pillow he'd pushed over to her side. It's warm with the heat from her hair. He turns it over before he puts it under her head and she makes a pleased little sound he can feel down the link. He tests it once by laying his cheek on the cool side beside hers. She turns and kisses him there, with both their noses almost in the pillow.
+
+“Leave it on the chair,” she says when he gets up for the dress. ᴹᵏ
+
+“The zip's open.” ᴹ
+
+“I know that.” ᴹᵏ
+
+He turns the dress so the zip is on the side facing her. “There. You can see what I did to it.” ᴹ
+
+She laughs. He thought lightly enough that she'd go right back to sleep. When he comes back she's reading the tag sewn into the neckline, from where she's lifted it over the back of the chair, because she wants to remember the shop. She lets it go as soon as he lies down. The dress settles with a little rush of fabric. She lifts the covers for him and lays the stone in the hollow of his throat. It's cool again. She puts her mouth to the spot beside it to see how long it'll take him to get warm there, then thinks of a better place to put her cheek. She says, down the link, very quietly, just before she falls asleep:
 
 **My boyfriend.** ᴹᵏ
 

@@ -113,7 +113,7 @@ Her face does several things very quickly.
 
 Makima does not let go of his tie. She turns her head, that's all, and looks at Kobeni over his shoulder, perfectly calm, with her mouth still very slightly open and her other hand still on the back of his neck.
 
-Mau doesn't move either. He's not sure, afterwards, why. It seems too late to.
+Mau doesn't move either. He knows exactly where Kobeni is looking and how he'd bend that view if he chose to. She has already seen Makima's hand in his collar. The next thing she'd see would be an empty desk, and he'd still have to explain to her where he went. He lets her see him and reaches for the tea only after she's put it down.
 
 The tray rattles.
 
@@ -275,7 +275,7 @@ It's wooden, narrow, steep, painted dark green a long time ago and worn pale on 
 
 There's nothing in it. A chair. A box of old telephone directories. Dust, which the rain has been coming down past all week without disturbing.
 
-She came up here to practise. Ciel said *at home*, and this is home, and up here there's nothing to break.
+She came up here to practise. There is room to drop a cup without a dog trying to take it out of the air. She set a pencil on the boards to mark where she wants it to land.
 
 He sits on the floor by the door with his back to the wall and his glasses off. She stands in the middle of the room in his shirt and a pair of old trousers with a teacup in her hand, the chipped one, held out at arm's length over the boards.
 
@@ -287,7 +287,7 @@ It falls. It hits the floor and rolls, and comes to rest against the box of tele
 
 She picks it up and goes back to the middle of the room.
 
-He doesn't say *Ciel's list*. He watches. He can see her. He can see, with his glasses off and the rain-light coming grey through the arched windows, the exact place under the cup where she's reaching, and the mana coming through from him, through the gap in the bank, and going past, every time. It isn't pooling uselessly any more. That's new. It goes past, and it slows. It goes past, and for a fraction of a second it hesitates, as if it's thinking about stopping.
+She asks him to watch the release, and he does. He can see, with his glasses off and the rain-light coming grey through the arched windows, the exact place under the cup where she's reaching, and the cursed energy reaching it from him through the link. This time a fold starts. It slants down where it ought to be level. Each time she lets go, it holds its angle a fraction longer before it comes loose.
 
 “You're closer,” he says. ᴹ
 
@@ -299,7 +299,7 @@ She looks at him over her shoulder.
 
 “What's it doing?” ᴹᵏ
 
-“Thinking about it,” says Mau. ᴹ
+“The fold's higher on the side with the handle,” says Mau. “Turn the cup a little towards the window.” ᴹ
 
 She looks at the cup.
 
@@ -321,7 +321,7 @@ She stands there looking at it.
 
 “It was nearly.” ᴹ
 
-A cold ache, small, behind her eyes, behind his. Not much. Enough. She feels it too and puts her hand to her forehead and lowers it again and he says, finally, very gently, “Ciel's list,” and she says, “I *know*,” and sits down on the floor where she is, in the dust, in the middle of the long room, and puts her elbows on her knees.
+She brings her hand up to try again and feels the start of the cold ache. She lowers the cup to the boards, then takes the pencil and marks the edge of the place it landed. She wants to remember how far she turned it. Mau comes over with a scrap off the edge of the telephone directory so she can write that down instead of on the floor.
 
 He comes and sits beside her.
 
@@ -397,9 +397,21 @@ She puts her arms round his neck.
 
 He takes his coat off. He spreads it on the boards under the middle arched window, where the rain-light is, and she kneels down on it and looks up at him, and starts on the buttons of his shirt, slowly, from the top, while the rain comes down the glass behind her in long grey ribbons and the stopped clock above them says ten past four, as it has said for years. He undoes the shirt she's wearing, his, and pushes it off her shoulders. She lies back on the coat and pulls him down after her by the open front of his.
 
-They make love on his coat on the bare boards of the third floor, under the arched window, with the rain on the glass and the whole long empty room round them. It's the first thing that's ever happened in it.
+The coat slides an inch on the boards. She digs a heel into the floor to stop it and draws in a breath when she finds a stretch of wood the coat hasn't warmed. He runs his hand down the back of her leg and lifts her ankle into his lap.
 
-Afterwards they lie there on the coat with her head on his chest and her dusty feet tucked between his clean ones, watching the rain come down the window, and the light of a passing car go across the ceiling and be gone.
+“What else?” he asks. ᴹ
+
+She takes a second to work out which question he's asking. Then she puts her foot against the back of his thigh to bring him down and tells him, with her mouth against his ear. His answer is to remember her complaint about the dust and move his hand right up under her trousers, where his palm is warm enough that she arches off the coat.
+
+“How far up is it clean?” she asks. ᴹᵏ
+
+He slides his hand back out so that she can undo the waistband. He'll let her check for herself if she likes. She pulls the leg of her trousers free and finds she's put a heel in the dust again without meaning to. Mau catches it on his way down and lets her plant it against the inside of his knee. He leaves his mouth where hers was a moment ago, just below her ear, until she moves the foot to give him a different angle. He does the same thing lower down. It is as easy as that for her to give up laughing and ask him to do it again.
+
+She catches his shirt when his shoulder starts to slip off the coat. One sleeve is still on him. She draws that sleeve up to get his hand free and takes it between her hands long enough to feel which fingers have warmed from touching her. Before she'll put the shirt down she presses her mouth to the wrist with the cuff mark and holds it there for as long as he wants her to.
+
+They make love under the arched window, with the rain on the glass and the whole long empty room round them. It's the first thing that's ever happened in it.
+
+Afterwards he finds his coat half under both of them and half hanging free on the dusty boards. He folds the clean side back over her hip. She slides one dusty foot between his clean ones and puts the other on top of him to keep him from moving it. He cups the heel that caught when the coat slipped. Whether he'll make a face when the dust gets on his hand is something she has been wondering. He lets it through. All he does is rub where the floor was cold. She lies closer to him after that and watches the light of a passing car go across the ceiling and be gone.
 
 “A lamp,” she says. ᴹᵏ
 

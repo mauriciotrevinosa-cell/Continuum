@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 36
 **Source episode:** S13E237
-**Continuity state:** Thursday, June 5, day one hundred and two. Rain. Morning: Himeno knocks on Makima's door and invites her out on Friday at eight, "something that isn't work." Makima asks if it's an order; it's an invitation; she can say no. She looks at the attaché, who looks out of the window, and says yes. Told mostly from Denji's side. He finds Himeno, Mau and Kobeni with their heads together on the back stairs, and sees Himeno punch Mau's arm and the punch land, where his own never got closer than a line of light. At the bins in the back car park he reminds Himeno of their deal from March. She tells him she can't help him with Makima any more: not because of the attaché, because of herself. He doesn't understand. "Everybody's on his side." That evening Aki admits he's in on it too, and tells Denji it isn't against him. Denji says it feels like it. At home Makima stands in front of a wardrobe full of white shirts and closes it again without a word.
+**Continuity state:** Thursday, June 5, day one hundred and two. Rain. Morning: Himeno knocks on Makima's door and invites her out on Friday at eight, "something that isn't work." Makima asks if it's an order; it's an invitation; she can say no. She looks at the attaché, who looks out of the window, and says yes. Told mostly from Denji's side. He finds Himeno, Mau and Kobeni with their heads together on the back stairs, and sees Himeno punch Mau's arm and the punch land, where his own never got closer than a line of light. At the bins in the back car park he reminds Himeno of their deal from March. She tells him she can't help him with Makima any more: not because of the attaché, because of herself. He doesn't understand. "Everybody's on his side." That evening Aki admits he's in on it too, and tells Denji it isn't against him. Denji says it feels like it. At home Makima looks through her work and everyday clothes, then decides she'd rather choose something herself for Friday.
 
 *When: Thursday, June 5, 1997. Rain. Public Safety headquarters.*
 
@@ -337,15 +337,11 @@ They eat. It's not much. But it's more than Denji thought he'd get, and he doesn
 
 Makima stands in front of the wardrobe.
 
-It's open. Mau, in the bed, watches her stand there with her hand on the door. Inside, on hangers, are eleven white shirts and three black suits and four black ties, all exactly the same, and his shirts, which have colonised the left-hand end, and the dark dress from the gala in its bag at the very back.
-
-That's everything.
-
-She stands there for a long time.
+It's open. Mau, in the bed, watches her part the white shirts. The left-hand end is his now. On her side are her skirts, her dresses and the pale cardigan she already had when he moved in, with the cuff that always slips over her knuckles. His blue shirt is on her side again. She lets her fingers pass over it before she reaches for the dress she wore to the gala.
 
 *Something that isn't work.*
 
-She doesn't own anything that isn't work. He realises it at the same moment she does; he feels her realise it, very quietly, standing there. Three months of the two of them and eleven white shirts. Years and years, before that, of eleven white shirts.
+She could wear the long grey skirt or the dress at the back. She holds the dress out by the hanger. In the light next to the bed the navy looks almost black. Mau's looking at her over his glasses. She looks at his eyes for a second and knows she'd like something a little closer to that blue. She can go and find it tomorrow.
 
 She closes the wardrobe.
 
@@ -361,7 +357,7 @@ She doesn't say anything. She turns out the light and gets into bed beside him a
 
 He looks at her in the dark.
 
-She's never chosen a piece of clothing for herself because she wanted it. He knows that without her telling him. Everything in that wardrobe was chosen because it was correct.
+He thinks about the blue shirt hanging on her side. He'd gone looking for it on Tuesday and found her eating breakfast in it. He leaves that alone. He likes that she wants to surprise him.
 
 **All right,** he says. ᴹ
 
@@ -373,4 +369,28 @@ She's quiet for a while. Then she turns over, toward him, and puts her cold feet
 
 She kisses him. Then she sits up in the dark and pulls his shirt, the one she's wearing, off over her head, and drops it over the side of the bed, and lies back down on him with nothing on at all.
 
-She makes love to him angrily for some time after that, very thoroughly, and with great attention to detail; and afterwards she falls asleep with her face against his neck and one hand fisted in his shirt, which she's put back on at some point in the night without either of them noticing, and he lies awake listening to the rain on the balcony and thinking about a boy in a car park saying *I don't want anything else*, and about tomorrow, and about the paper in his coat pocket that says *HYDRANGEAS* in Kobeni's careful hand.
+The skin at the back of her knees is cold from the sheets. She tucks one against his hip and puts her mouth back where it was, catching his lower lip when he laughs.
+
+“I'm going to find a dress you couldn't have picked out if you tried.” ᴹᵏ
+
+“Good.” ᴹ
+
+“You don't get to tell me the colour.” ᴹᵏ
+
+He puts his hand on her bare back. “Can I tell you when I like it?” ᴹ
+
+She considers that. Then she takes his hand off her back and lays it against her breast. “You can tell me when you like something now.” ᴹᵏ
+
+He spreads his hand. The skin is cool where it was outside the sheet, warmer underneath. He tells her he likes the catch in her breathing when his thumb passes over her nipple. She holds his wrist just lightly enough that he can move it and asks him to say it without smiling. He can feel her getting ready to kiss the smile off him before he even gets a word out.
+
+This time he lets her miss. She gets his cheek. He turns his head and gives her the corner of his mouth and waits for her to come back for it. When she gets it she catches his lower lip with her teeth for a second, lets it go, and runs her tongue against his until the two of them have to pull apart to laugh. Her knee has slipped off his hip. He lifts it back into place. Then he puts his hand where she had moved it and touches her slowly enough that she can give him that sound again on purpose.
+
+“Anything you like,” she says when she can speak. ᴹᵏ
+
+He slides a hand to the small of her back and puts her where he wants her. She gives him time to check if that's exactly what he had in mind, because at this angle she can feel his cock against her thigh through the thin cotton. He looks at her. She moves nearer once to see what his face does and stays close when he takes hold of her hip.
+
+They make love. Afterwards she reaches over the edge of the bed for her shirt. Mau has the other sleeve. She pulls until she realises he's trying to turn it right way out for her, then takes the sleeve from him and puts it on backwards anyway. It rubs against her shoulder when she lies back; she gets him to smooth the seam with his hand under the collar. He's willing to keep his hand there long after she's stopped needing it. By then she's warm everywhere she was cold under the sheet earlier, and it's his sole remaining excuse to have it in her shirt.
+
+“Mine,” she says, and he lets her have it. ᴹᵏ
+
+She falls asleep with it on, her bare feet warm now against his shins. He lies awake listening to the rain on the balcony and thinking about a boy in a car park saying *I don't want anything else*, and about tomorrow, and about the paper in his coat pocket that says *HYDRANGEAS* in Kobeni's careful hand.

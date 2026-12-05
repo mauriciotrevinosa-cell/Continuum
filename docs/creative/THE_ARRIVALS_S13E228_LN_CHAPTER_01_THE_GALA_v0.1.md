@@ -11,7 +11,7 @@
 
 She's wearing the comb.
 
-Mau sees it when she comes out of the bedroom. A dark dress, very simple, very long, the colour of the sea at night. Her hair up, the way she never wears it at work. And in her hair, holding it, one of the plain wooden combs from Kobeni's mother.
+Mau sees it when she comes out of the bedroom. A dark blue dress, very simple, very long, the colour of the sea at night. Her hair up, the way she never wears it at work. And in her hair, holding it, one of the plain wooden combs from Kobeni's mother.
 
 He stops in the hall.
 

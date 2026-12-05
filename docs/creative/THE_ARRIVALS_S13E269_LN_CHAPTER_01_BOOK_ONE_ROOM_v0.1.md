@@ -177,7 +177,7 @@ Beru, at the back, bows.
 
 She stands up, eventually.
 
-She's covered in dog. Her dress has paw prints on it at the front, and her hair is everywhere, and her face is wet. She looks down the hall. At the living room. At the white sofa, and the shelves, and the vase with the dried hydrangea in it, papery, holding its shape, and the bottle from Volnay, and the rings. At the clock on the wall, stopped at ten past four.
+She's covered in dog. Her dress has paw prints on it at the front, and her hair is everywhere, and her face is wet. She looks down the hall. At the living room. At the white sofa, and the shelves, and the vase, with water clean to the neck and a purple head with tiny white flowers around its edge that she'll stop to look at as soon as the dogs let her, and the bottle from Volnay, and the rings. At the clock on the wall, stopped at ten past four.
 
 Home.
 

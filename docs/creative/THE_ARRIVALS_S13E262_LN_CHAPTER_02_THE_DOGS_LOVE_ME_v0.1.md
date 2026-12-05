@@ -89,7 +89,7 @@ The grey dog comes and puts his head on Mau's knee. Heavily. With his eyes turne
 
 He feels her smile.
 
-It comes up the link from a coffee place in Ginza like sun through a window. And under it, quickly, a thing she doesn't say, because thoughts don't pass, and he wouldn't want them to; but the feeling does. *I'm sorry too.*
+It comes up the link from a coffee place in Ginza like sun through a window. Under it, quickly, comes *I'm sorry too*, in the voice she uses with herself. He feels her thumb settle over the handle of her cup and knows she hasn't said a word.
 
 * * *
 
@@ -407,7 +407,25 @@ Nobody's watching. The commentator shouts anyway. Villeneuve, from half a minute
 
 In the bedroom he lays her down on the bed, wet, and the sheets are going to be soaked, and neither of them cares. She peels his wet shirt off him a sleeve at a time, laughing because it sticks to him, and when it's finally off she puts both her cold wet feet flat on his stomach to watch him flinch. He doesn't flinch. He catches them. Both. He holds them against him and puts his mouth to the inside of her ankle, and then a little higher, and then higher, and she stops laughing.
 
-They make love with the bathroom light on down the hall and the race over and the crowd in England still cheering, with her hands in his wet hair, and afterwards she lies on him with her head on his chest, over his heart, which is only his, and nothing else's, and listens to it.
+He lifts his head. She has a foot against his ribs and the other trapped by the edge of the wet sheet. He frees it; she uses it to turn him far enough to get him flat on his back. The wet part of the sheet comes with him.
+
+“You're getting that side very wet,” he says. ᴹ
+
+“I can make it worse.” ᴹᵏ
+
+She puts both hands in his hair. The drops she shakes free land on his cheeks, one cold, then another. She kisses away the first and takes his lower lip with the second. He follows her when she draws back. She waits just long enough to catch him at it, then brings her mouth down sideways so he can open his against hers. Under the wet sheet his hand slides round the back of her thigh. He settles his fingers high enough for her to get her leg free if she wants to. She uses the room to come closer instead.
+
+“You're dripping,” he says when they have to stop for a breath. ᴹ
+
+“Then dry me off.” ᴹᵏ
+
+The corner of the sheet he lifts is dry. She holds it against his cheek where the third drop landed. He turns his head to kiss the inside of her wrist, and when his mouth moves to her breast she feels the difference immediately. The cool skin tightens under his tongue. She lets the sheet fall and puts her free hand at the back of his head to ask him to stay a little longer. He does. By the time she reaches down to pull him up to her, she has his hair wetter than it was to begin with.
+
+They make love with the bathroom light on down the hall. Later she holds the towel when he comes back for it. She gets him sitting on the edge of the bed with the towel over his head and rubs his hair until he takes hold of her waist for balance.
+
+“Can you still hear it?” she asks. ᴹᵏ
+
+He tugs one edge out of his ear. The crowd in England is still going on, far away. His heart is going on much closer. She brings his head back down and lays her cheek against his chest, and he holds the dry bit of the towel around her shoulders while she listens.
 
 “That's the one,” she says. ᴹᵏ
 

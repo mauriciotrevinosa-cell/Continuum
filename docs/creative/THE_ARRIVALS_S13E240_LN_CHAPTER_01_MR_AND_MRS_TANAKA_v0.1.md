@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 41
 **Source episode:** S13E240
-**Continuity state:** Wednesday 11 and Thursday 12 June, days one hundred and eight and one hundred and nine. Beru stays home with the eight dogs. Flat 305, Block 14, Estate C, Tama New Town. Makima goes door to door with boxed towels, the way you do when you move in. Mrs. Okada in 304, who welcomed Arai and Kobeni on Monday, asks where the young couple expecting in November have gone; Makima says they found somewhere bigger, for the baby, and Mrs. Okada accepts this completely. Thursday they commute to headquarters like anybody else. Makima has never been on a rush-hour train; Mau keeps a pocket of space round her that nobody can explain. Thursday evening, the residents' association puts Mrs. Tanaka on the stairwell-sweeping rota for Sunday. On the stairs she meets the wife from the fourth floor, whose husband still doesn't know her: they'd had a row about curtains, the night it happened, and gone to sleep with their backs to each other. "Hold his hand when you sleep. I didn't." The walls are thin. Nothing comes on the first night or the second.
+**Continuity state:** Wednesday 11 and Thursday 12 June, days one hundred and eight and one hundred and nine. Beru stays home with the eight dogs. Flat 305, Block 14, Estate C, Tama New Town. Makima goes door to door with boxed towels, the way you do when you move in. Mrs. Okada in 304, who welcomed Arai and Kobeni on Monday, asks where the young couple expecting in November have gone; Makima says they found somewhere bigger, for the baby, and Mrs. Okada accepts this completely. Thursday they commute to headquarters like anybody else. Makima has never been on a rush-hour train; Mau keeps a pocket of space round her that nobody can explain. Thursday evening, the residents' association puts Mrs. Tanaka on the stairwell-sweeping rota for Sunday. On the stairs she meets the wife from the fourth floor, whose husband still doesn't know her: they'd had a row about curtains, the night it happened, and gone to sleep with their backs to each other. "Hold his hand when you sleep. I didn't." On the second night they make love on the futon and Mrs. Okada turns up her radio. The Devil stays out of 305 on both nights.
 
 *When: Wednesday, June 11, 1997. Home, then Tama New Town.*
 
@@ -53,7 +53,7 @@ She goes up the stairs.
 
 Flat 305 is two rooms and a kitchen. Tatami in the bedroom, a table and a television in the other room, a balcony on the playground side with a washing line. The second unit's instruments are still in the cupboard, where Arai left them. The bath where Kobeni slept is very small.
 
-Makima puts her bag down. She opens the other bag, the one he carried, and takes out the towels.
+Makima puts her overnight bag down. She opens the canvas one Mau brought up in front of the caretaker and takes out the towels. He shuts the door before he reaches into his Inventory for the torch and the spare batteries Arai asked him to bring. His katana stays in there. He puts the torch and batteries beside Arai's instruments in the cupboard. If anyone knocks, the only things on the table will be the towels and the keys to 305.
 
 There are four boxes. Good towels, from the department store, each in its own box with a paper band round it saying *greetings* in a nice hand. She bought them on Monday afternoon. He watched her do it, down the link, standing at the counter in the department store and asking the girl what was usual. The girl told her. Makima wrote it down.
 
@@ -319,25 +319,31 @@ The door closes.
 
 * * *
 
-*Night. Flat 305.*
+*Thursday, June 12. Night. Flat 305.*
 
-The walls are thin.
+At eleven they turn out the light. Makima finds his hand under the cover, the way she told the woman from 410 she would. The edge of his ring catches in the cuff of her nightshirt. He frees it and kisses her wrist. She keeps her arm there until she can feel her pulse against his mouth. By the time she wants that mouth somewhere else, she's forgotten whatever she was going to say about going to sleep.
 
-They find this out at about eleven o'clock, when Makima, in the dark, on the futon, with the rings together and the woman from 410 still on the landing in both their heads, turns over and kisses him as if she's trying to hold on to something with her mouth. And a little while after that, through the wall, from 304, very distinctly, there's the sound of Mrs. Okada turning her radio up.
+The first kiss pushes his elbow off the edge of the futon. He brings it back. The second does the same thing to her knee. She laughs into his mouth and pulls away just far enough to work out where they're both supposed to fit.
 
-Makima stops.
+“Stay there,” she whispers. She gets one leg over his, takes the hand he's been trying to keep on her waist and slips it under her shirt. The gold is cold. When he feels her flinch he stops, which makes her take the ring between two fingers and put it back on the very same spot. ᴹᵏ
 
-She lies very still against him in the dark.
+“I liked that.” ᴹᵏ
 
-Then she puts her face in his neck and laughs until she shakes, completely silently, for a long time; and he lies there holding her and laughing with her, without a sound, and through the wall Mrs. Okada's radio plays an old enka song about a harbour, quite loudly, all the way to the end.
+He waits there until the band warms. Then he moves his hand up and feels her stop laughing. At the next little sound he looks at her face. She glances at the wall. Across it, Mrs. Okada's kettle rattles against the gas ring. Mau touches his forehead to Makima's and asks, in a whisper, whether she'd rather go to sleep. She takes his hand out long enough to undo the shirt herself and lays it neatly beside the futon. Then she catches his palm against her bare side.
 
-When the singer comes round to the refrain again, Makima takes Mau's fingers off the edge of the futon and puts them on her waist. She's still smiling. He feels it against his mouth, even after he kisses her slowly enough that both of them forget to listen for the woman next door.
+“I'm making room for you.” ᴹᵏ
 
-He rolls far enough to let her get comfortable and the mattress gives a long, dry squeak. They go completely still. The radio goes on playing. Makima closes her eyes, bites the inside of her cheek, and buries another laugh against his collarbone.
+He lifts his hip so she can draw the blanket out from between them. His trousers get caught underneath him. She helps pull them free a little at a time, going still whenever the fabric rasps against the mat, until he's laughing too hard to be any help. She brings him back down by the shoulders. The laugh goes out of him on the first slow kiss. She leaves space for him to ask again and then answers out loud, very close to his ear.
 
-* * *
+They make love on the little futon. Halfway through, the board beneath Mau's knee gives a dry complaint. They go still enough to hear the click of a dial through the wall. A man with a big, sad voice starts singing about a harbour. Mrs. Okada turns him up. Makima puts her face into Mau's neck. He feels her shoulders go, and this time he has to put his mouth against her hair to keep from joining in.
 
-They make love to the rest of the song. After the radio goes quiet, she finds his left hand under the blanket, then his right. The rings click very softly when she fits their fingers together. Still facing him, she falls asleep holding both of his hands.
+She hooks her foot round his calf and points him a little to the left. They move onto the tatami together. The board stays quiet there. She looks at his face until he moves again, and when her breath catches she lets him hear it under the music.
+
+“Last verse,” he whispers when the tune comes round again. ᴹ
+
+“Then you'd better make it count.” ᴹᵏ
+
+By the time the song ends she's lying with her cheek on his shoulder. There's a line from the mat across his knee and a cool patch at the back of her neck where her hair fell out from under the blanket. He rubs her neck warm while she straightens the cover for both of them. Then two soft knocks come through the wall. Mrs. Okada says goodnight as if she's only just remembered there are people next door. Mau manages to say it back. Makima has to turn her face into the pillow. When she turns back she finds his hand and draws it under the cover again. She holds it the way she promised she would and waits until his fingers close on hers before she shuts her eyes.
 
 Nothing comes.
 

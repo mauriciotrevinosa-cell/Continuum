@@ -213,7 +213,7 @@ The flicker comes. A hand's width down. The ripple in nothing. The cup slows.
 
 It goes through.
 
-It's closer than last time. He can see that it's closer. The mana slows longer. It hesitates longer. For a third of a second, maybe, the cup sits on the air like a leaf on still water, and the air under it is almost something, almost there, almost held.
+It's closer than last time. He can see that it's closer. The fold holds longer. He sees its edge go slack a moment before the cup drops. For a third of a second, maybe, the cup sits on the air like a leaf on still water, and the air under it is almost something, almost there, almost held.
 
 Then it hits the boards and rolls to the box of telephone directories.
 
@@ -221,13 +221,13 @@ She doesn't say anything. She picks it up.
 
 “Again,” she says. ᴹᵏ
 
-She does it four more times. Each time the flicker. Each time the hesitation. Each time the cup goes through. At the fifth, the cold ache behind her eyes, and his, and she lowers the cup before he can say anything, and stands there in the middle of the long room with the rain on the windows.
+She moves the pencil mark a hand's width towards the window and starts over. Once the cup bounces on its handle. She changes sides, closes her eyes and tries to make the drop happen on the same breath. It lands softly enough that she opens her eyes early, expecting to find it level. It's on the rug. She puts her palm against the boards where it fell and feels the last little vibration. The fifth time she gets as far as lifting the cup and feels the ache start. She puts it down and writes *softer, handle towards the window* on the scrap by the lamp.
 
 “It's waiting for something,” she says. ᴹᵏ
 
 He looks up.
 
-“The air,” says Makima. “When I let go. It's waiting for something and I don't know what. It isn't me. I'm doing everything I did with the vase. I'm doing everything I did on the twentieth. And it waits, and waits, and then it decides I'm not it, and lets go.” ᴹᵏ
+“The air,” says Makima. “When I let go. It's waiting for something and I don't know what. It isn't me. I'm doing everything I did with the vase. I can turn the handle and get the landing soft. I still can't make it stay. And it waits, and waits, and then it decides I'm not it, and lets go.” ᴹᵏ
 
 “Ciel said it answered something,” says Mau. “With the vase. Not being told. Something else.” ᴹ
 
@@ -255,7 +255,7 @@ She comes and sits down by him against the wall, on the rolled rug, and leans he
 
 Kishibe briefs the Tokyo team at the lot at five.
 
-Mau isn't there. He's across the road, in the doorway of the tobacconist's where he stood in March, being somewhere the eye slides off. It's easier now. It's been easier since France. He doesn't have to think about it any more than he thinks about his own breathing.
+Mau waits across the road, in the doorway of the tobacconist's where he stood in March. He angles Sky across the entrance and lets Limitless bend the view past his shoulder. Kishibe looks straight at the doorway on his way to the lot and sees a shutter and a row of faded posters. It takes Mau less effort to hold that one view now. He can keep it there while he listens.
 
 He listens.
 
@@ -341,7 +341,11 @@ He takes his glasses off. In the dark he can see it all: the warmth spreading un
 
 The rain on the window.
 
-They make love in the dark with the rain on the glass and two days in front of them with nobody in Tokyo, and she doesn't say anything at all until the end, and then she says, against his ear, very quietly, both things again, one after the other, as if she's checking he got both:
+She moves the hand in his hair down to his jaw and tilts his face up out of her ribs. He follows the warmth to her nipple and kisses it once, watching it tighten. She takes a quick breath when he does it a second time with his tongue. Three of her fingertips press in at the base of his neck. He knows by the way they hold steady where she wants him to stay, but after a moment she tells him herself.
+
+Then she asks him to come up. Her palm spreads over his naked chest as soon as it's within reach. He can feel each knuckle relax. She moves the hand to his hip to pull him in against her, and catches his mouth before he can say anything. He kisses her back until she can put all of her weight against his arm. It takes both of them a little longer than she expected to remember what she had been about to say.
+
+They make love with two days in front of them with nobody in Tokyo. At the end, close enough that he can feel the movement of her lips against his ear, she says both things again:
 
 “Stay out of Kyoto.” ᴹᵏ
 
@@ -351,6 +355,12 @@ They make love in the dark with the rain on the glass and two days in front of t
 
 “I will.” ᴹ
 
-She lies on his chest afterwards and listens to his heart and he feels her, down the link, believe both. Completely. Without any trouble at all.
+She has a knee over one of his thighs and a hand between them. The last words make her pull back to look at him. He doesn't have to tell her again. He can feel the doubt go out of her at the same moment her fingers loosen on his arm.
+
+“Stay here, too,” she says. ᴹᵏ
+
+“I thought that was covered by the first one.” ᴹ
+
+“I mean right here.” She uses her foot to draw his leg back when he moves it. The rain has quietened down enough to hear the dog snoring against their shirts. She puts his hand beneath her breast where the skin is still warm and lays her own on top of it. For once she manages to fall asleep before either of them moves to get the blanket. ᴹᵏ
 
 He lies awake a long time after she's asleep, with his hand in her hair, feeling six soldiers in six shadows on a train that leaves at seven, and thinking about orders that might be the same and might not.

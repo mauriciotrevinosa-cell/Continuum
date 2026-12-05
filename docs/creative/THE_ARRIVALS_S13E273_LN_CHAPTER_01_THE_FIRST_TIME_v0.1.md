@@ -33,7 +33,7 @@ Downstairs, on the second floor, in the bed, Mau lies awake and listens to them 
 
 She wakes with one word in her mouth.
 
-He feels it before she says it. Coming up out of her sleep like something surfacing: not a thought, thoughts don't pass, but the shape of one, round and bright and impatient. She's on his chest. She hasn't moved off it all night. The tag's in her fist. Her hair's everywhere, over both of them, and the window's grey, and the city outside is already louder than it is on an ordinary Saturday.
+It comes through as she wakes. *Today.* He nearly answers before she says it aloud. She's on his chest. She hasn't moved off it all night. The tag's in her fist. Her hair's everywhere, over both of them, and the window's grey, and the city outside is already louder than it is on an ordinary Saturday.
 
 “Today,” says Makima. ᴹᵏ
 
@@ -481,7 +481,7 @@ The small silver figure stares back.
 
 He looks at her.
 
-He can't tell her. He can't tell any of them. *I built two bodies with my hands on the floor of a room on the third floor on Wednesday night so that two things that live inside my head, who have never once in their whole existence seen anything except through my eyes, could come to the fireworks and see them with their own. It's a date. They're on a date. One of them is sitting on my shoulder and has never seen my face from the outside before Wednesday and is trying very hard not to look at you because you're very loud. The other one is holding Makima's whole body upright right now while standing in her hand.*
+He can't tell her. He can't tell any of them. *I built two bodies with my hands on the floor of a room on the third floor on Wednesday night so that two things that live inside my head, who've only had my view of Tokyo until now, could come to the fireworks and see them with their own. It's a date. They're on a date. One of them is sitting on my shoulder and has never seen my face from the outside before Wednesday and is trying very hard not to look at you because you're very loud. The other one built the body of the woman whose hand he's standing in. He can see her hold him up to see the fireworks for himself.*
 
 “Throwing rings,” says Mau. ᴹ
 

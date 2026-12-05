@@ -7,7 +7,7 @@
 **Source episode:** S13E253
 **Continuity state:** Monday 30 June, day one hundred and twenty-seven, in France, into the morning of Tuesday 1 July in Tokyo. The last morning in the room under the roof: she wakes him with the tower grey in the window and won't let him get up yet. Then she goes to the bakery herself, to deal with the woman who keeps giving him things, and comes back pink: the woman gave her a free croissant too, *pour votre mari*. By the river they buy a postcard of the tower from a bookseller's box and send it to Kobeni, unsigned, with a drawing of eight dogs. Afternoon, Burgundy: he carries her to the slopes south of Beaune, rows of vines over the hills, stone villages with coloured roofs. A family cellar in Volnay, an old man and his granddaughter, cold stone and candles. The 1997 vintage is still on the vines; it won't be in bottles for two years. Mau orders a case of it anyway, to be sent to Tokyo when it's ready. And they buy one older bottle to take home, for later. "When?" says Mau. "When it isn't for the cover," says Makima. Between the vines on the way out she pulls him down into the rows and kisses him. They fly home east at three in the afternoon, French time, into the night, and the night is short going that way; they come down on their own roof in Tokyo at nine on Tuesday morning with a red cap, a blue cap, a poster, a badge, three pairs of socks and a bottle, and eight dogs and an ant waiting at the hatch.
 
-*When: Monday, June 30, 1997. Paris, then Burgundy, then the sky. In Tokyo it's already Monday evening, and Kobeni is on the late shift.*
+*When: Monday, June 30, 1997. Paris and Burgundy, then the flight east. Kobeni has the late shift in Tokyo. Mau and Makima land there Tuesday morning.*
 
 She wakes him with her hand on his face.
 
@@ -25,9 +25,23 @@ She looks past him at the window. At the tower. Then back at him.
 
 “Don't get up yet,” says Makima. ᴹᵏ
 
-He doesn't get up yet. She moves closer, all of her, warm under the white cover, and kisses him, slowly, and her hand goes from his jaw to his chest to the small of his back and pulls, and he goes. They make love in the grey early light in the room under the roof with the tower in the window, unhurried, as if there were no dragons and no Tokyo and no Tuesday, and she keeps her eyes on the window over his shoulder for some of it and on him for the rest.
+He doesn't get up yet. Makima lays her palm in the dip above his hip and kisses him with her cheek still creased from the pillow. He turns far enough to put a hand under the fall of her hair and feels her breath stop against his mouth when he draws the ends lightly across her breast.
 
-Afterwards she lies with her cheek on his chest and doesn't say anything for a long time.
+She takes the hair out of his hand as if it's hers to put away. Then she gives it back to him.
+
+“Do it again. I've got a better look at your face from here.” ᴹᵏ
+
+He lets the ends slip through his fingers one little bit at a time. She holds still and watches him until a lock comes loose and draws right across her nipple. It tightens and she moves her hand before she realises she's going to, catches the hair and pulls it back out of the way. He turns more fully towards her and replaces it with the backs of his fingers. That touch is warmer and has a little more weight to it. She helps him find it again.
+
+“Let me,” she says when he starts to take his turn reaching for her. ᴹᵏ
+
+She lays him back with the cover loose over his legs and gets a knee in that he can put his hand on. Then she takes his wrist and puts him exactly where he had wanted to go a minute ago. She likes his face when she does it. The tall window to his left is getting brighter. She can see every time his lips open to ask her a question and don't quite manage it. She brings her mouth back to his to hear the first one he does manage. He asks if she wants to stay this close.
+
+“Closer,” she says. ᴹᵏ
+
+He draws her into his arm and lets the cover go down enough for her to move with him. They make love in the grey early light. There are no dragons anywhere she has to think about. The tower stays where it is for the whole of it.
+
+Afterwards she puts a sock on his shin to get him to wriggle over onto the warm side. He swaps his pillow for hers and she gets the little dent he left right where she wants it under her ear. They lie looking out together. Makima holds his hand to the spot at her waist where it was when she asked him to come closer. It has got cool there. She waits for his palm to get warm again before she tries to work out how to tell him the thing she wants most on her last morning.
 
 “I'll miss the window,” she says. ᴹᵏ
 
@@ -279,7 +293,7 @@ She doesn't race this time. Neither does he. The two dragons fly side by side wi
 
 * * *
 
-*Tokyo. Tuesday morning.*
+*Tuesday, July 1. Tokyo. Nine in the morning.*
 
 They come down on their own roof at nine o'clock on Tuesday morning, Tokyo time, with the city already loud and hot and the rainy season gone for a day.
 
@@ -303,7 +317,7 @@ He doesn't brush it off.
 
 They have half an hour before she has to be at her desk. She uses it to put the box on the shelf.
 
-Not in it. On the shelf. The bottle, unwrapped from its newspaper, with the dust still on its shoulders and the number chalked on its side. She stands it at the end of the shelf, beside the two rings, beside the vase with the lopsided hydrangea gone papery, beside the book with the flowers in it, and the red cap goes next to it, and the blue cap, and the badge, and the poster rolled on top of the books.
+Not in it. On the shelf. The bottle, unwrapped from its newspaper, with the dust still on its shoulders and the number chalked on its side. She stands it at the end of the shelf, beside the two rings and the book with the flowers in it. Mau has the vase in the kitchen for the length of time it takes her to get the bottle out. When he brings it back there's fresh water and a stem with the smallest pink flowers held out from the side of it, almost level with the lip. She touches one, in her red socks with the dust still on his knees, and realises he spent some part of the flight thinking about what the blue heads would look like when they got home. The red cap goes next to the bottle, and the blue cap, and the badge, and the poster rolled on top of the books.
 
 She stands back and looks at it.
 

@@ -389,12 +389,26 @@ She takes his hand and puts it on the belt of her robe.
 
 He pulls on the wrong end. The knot tightens. She covers his hand with hers and shows him which end she left long, then lets go so he can do it. The cotton comes loose quietly. There's a strip of warmth at her waist where the belt was, and when he puts his fingers there she closes her eyes for a little while.
 
-The paper door is still a hand's width open. He looks toward it. She cups the back of his neck and brings him down far enough to hear her breathe, then draws the edge of the quilt up over his shoulder. They make love quietly enough that whenever either of them stops moving they can hear the water below the window.
+The paper door is still a hand's width open. Mau shifts it shut with one foot. Makima takes the loose end of the belt out of his hand and lays it down in reach. She puts the hand back in the gap in her robe, at the warmth the belt left across her stomach. It stays where she put it until she moves her hip to let him draw the fabric past it.
+
+“Can you still hear them?” she whispers. ᴹᵏ
+
+“I can hear you.” ᴹ
+
+She puts her mouth to the side of his neck to find out how little it takes for him to hear her. The lapel of her robe brushes his bare stomach as she moves. He starts to pull it off her shoulder. She leans towards his hand and lets it slip out, then lowers her mouth until he can feel the corner of it against the bottom of his ribs. She goes a little lower when his breathing catches. He puts his hand back at her waist and tells her, quietly and without the link, exactly where she can stay if she wants another sound out of him. She wants to hear that one. She makes room on the futon for his leg and kisses him there long enough to get it.
+
+He pulls her back up when she asks him to. His face is very near hers then. She lifts a knee enough to hook it over his hip, and he takes the weight of it in his hand. As he moves his thumb across the softer skin there she feels it in her stomach. She can feel his own hand getting steadier where he knows it's doing something she likes. It takes her longer to get his mouth back with hers than she wanted. When she does, she kisses him with enough hunger to get her lower lip caught between his teeth, and waits to feel how gently he lets it go.
+
+They make love quietly, with the sea going on underneath the window. Afterward she draws the quilt up over him. His shoulders are cold. She presses the heel of her hand against the one he was lying on and holds it still while he gets warmer. Then she remembers the paper door and looks at it herself. It has stayed closed. She can whisper what she wants to say without stopping to see if anybody else heard.
 
 “For somebody,” she says, so softly that the paper walls don't hear it and Himeno doesn't and nobody does but him. ᴹᵏ
 
 He doesn't know if she means herself, or him, or something he hasn't worked out yet.
 
-Later he finds the loose belt under his knee. She takes it from him and lays it on the boards beside the futon. When she lies back down she feels for his hand in the dark and turns it palm up so she can put hers into it.
+Later he finds the loose belt under his knee. She takes it from him and lays it on the boards beside the futon. He makes room under the quilt when she lies back down. She tries his chest first and thinks better of it, because she wants an easier angle on his face if one of them says something.
+
+“It's still me,” he says, very low. ᴹ
+
+She knows by the way he says it that it's for both of them. She takes his wrist out from under the quilt and kisses it, where she can feel his pulse but not make out a thing with her eyes. Then she turns his hand palm up so she can put hers into it.
 
 He holds on.

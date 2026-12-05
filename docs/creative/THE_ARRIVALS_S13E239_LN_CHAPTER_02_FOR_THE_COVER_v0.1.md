@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 40
 **Source episode:** S13E239
-**Continuity state:** Tuesday, June 10, day one hundred and seven. Arai and Kobeni report: nothing came. The neighbour on the left brought them a welcome box of sweets and asked Kobeni when the baby was due; Kobeni has not recovered. Himeno volunteers herself and Aki. Makima says no, gently, in front of everybody, and Himeno's hand goes to the back of her neck and she understands. Makima says she and the attaché will go in tomorrow. The briefing room goes silent; Kishibe drinks from his flask and doesn't look surprised. The estate office needs a surname: neither of them has one. Makima writes *Tanaka*. In the evening Mau makes two plain rings with Construction, at the kitchen table, from what his eyes keep of gold. They put them on each other "for the cover." Neither of them says anything else about it. Neither of them takes them off to sleep.
+**Continuity state:** Tuesday 10 June, day one hundred and seven. Arai hands over the two keys to 305 and his map of the landings. The night watch found nothing. Mrs. Okada's questions lead to Kobeni's answer about November. Makima assigns herself and Mau under an operational cover, then declines Himeno's offer privately. The lease says Tanaka. That evening Mau makes two gold rings, which both of them keep on.
 
 *When: Tuesday, June 10, 1997. Public Safety headquarters.*
 
@@ -61,83 +61,37 @@ Himeno makes a noise like a burst tyre and has to put her head down on the table
 
 * * *
 
-When the second unit's finished laughing, and Kobeni's gone to get a glass of water and not come back, Kishibe says it again, from the wall at the back.
+When the second unit's finished laughing, Arai puts both keys on the table with a drawing of the back stairs. One of the landings is around a corner from 305. He has marked it for whoever takes over.
 
-“It can tell.” ᴷⁱ
+Makima puts her hand on the drawing. “I'll take the flat from tomorrow. The attaché will handle surveillance with me. Second unit, keep someone on call at night. We have enough strangers coming in and out of that building already.” ᴹᵏ
 
-Nobody argues this time.
+The man with the notebook looks up at Mau. “Are you doing the same cover?” ˢᵘ
 
-“So,” says the man from the second unit, the one with the notebook. “Real couples only. Newly moved in. Frightened of losing each other.” He looks round the table. “Who's that, then? Who've we got?” ˢᵘ
+“The estate office already knows the names on the lease will change. As far as the neighbours are concerned, we're the next tenants.” ᴹᵏ
 
-There's a short pause.
+He writes that down. Power sits forward on the bench and Denji puts a hand over her mouth. Mau can see him do it without looking, which is the part he'll remember. He takes his hand off as soon as Makima looks over.
 
-Then Himeno sits up. She wipes her eyes. She looks at Aki, beside her, and Aki looks back at her, and Mau sees something go between them that doesn't need a link.
+“Is there something you'd like to add?” she asks. ᴹᵏ
 
-“Us,” says Himeno. ᴴⁱ
+“She's gonna say 'November' again.” ᴰᵉ
 
-The second unit turns round. Somebody whistles. Aki doesn't go red, quite; he goes a sort of determined pink and stays it.
+Power gives him an outraged look. Kishibe takes the copy of the watch rota and goes to relieve the officers from the second unit. He leaves the keys exactly where Arai put them.
 
-“We're new,” says Himeno. “We're real. And God knows I'm frightened of losing him. I've already done it once. From the other side.” She smiles, a bit crooked. “It'd come for us. You know it would.” ᴴⁱ
+After the room clears, Himeno catches Makima before she can pick up the map. “Aki and I could do the cover if you need us.” ᴴⁱ
 
-“No,” says Makima. ᴹᵏ
+“Would he like to?” ᴹᵏ
 
-* * *
+“I haven't asked.” Himeno's smile goes crooked. “I could.” ᴴⁱ
 
-She says it gently.
+“I know.” Makima keeps her voice low. “I know what I'd be asking of you, too. Let me do this one.” ᴹᵏ
 
-That's what everybody in the room will remember afterwards, Mau thinks. Not the *no*. Makima says no all the time. It's the way she says it. She doesn't use the voice. She doesn't make it an order. She just says it, quietly, to Himeno, across the table, the way you'd say it to somebody you were afraid for.
+Himeno's hand goes up to the back of her neck. Then she takes it away and moves her fingers onto the edge of Arai's map. She folds it so the marked landing is on the outside, and leaves it with the keys.
 
-The second unit doesn't understand. Mau can see them not understanding.
+“Three nights?” she asks. ᴴⁱ
 
-Himeno understands.
+“Three.” ᴹᵏ
 
-He watches her understand. He watches her open her mouth to argue, and stop, and look at Makima. He watches her hand come up, without her seeming to notice, to the back of her neck. It stays there.
-
-*A Devil that takes the thing between two people and cuts it.*
-
-*To somebody held on by a thread.*
-
-Himeno takes her hand down.
-
-“Yes, ma'am,” she says, quietly. ᴴⁱ
-
-Aki looks at her. He doesn't understand either. But he sees her face, and he doesn't ask.
-
-* * *
-
-“Then who?” says the man with the notebook. ˢᵘ
-
-Makima closes the file.
-
-“The attaché and I will go in tomorrow,” she says. ᴹᵏ
-
-* * *
-
-Nobody says anything.
-
-Mau has heard a lot of silences in this building. The silence after the train. The silence at the funeral. The silence in the canteen on Monday when Himeno came in for a coffee. This one is a different kind. It's the silence of fourteen people all thinking the same thing at once and every single one of them deciding, very fast, not to say it.
-
-The second unit looks at the table.
-
-Arai, who has come back without Kobeni, stops in the doorway.
-
-Aki looks at the wall.
-
-Himeno looks at Makima, and then at Mau, at the window, and the corner of her mouth goes up, very slowly, and she looks back at the table before anybody can see.
-
-On the bench by the window Power opens her mouth, and Denji, beside her, without looking, puts his hand over it.
-
-Mau sees that. He'll think about it later. Denji's hand going over Power's mouth before she could say whatever she was going to say. Not for Makima. Not for him. For Himeno, maybe; or for no reason he could have named. Just a hand going out, quick, the way you'd catch something falling.
-
-At the back of the room Kishibe takes a drink from his flask.
-
-He doesn't look surprised. He doesn't look anything at all.
-
-“It's a reasonable choice,” he says, to nobody in particular. “If it can tell.” ᴷⁱ
-
-He screws the top back on the flask.
-
-“Somebody'll have to tell me in the morning,” he says, “whether it could.” ᴷⁱ
+Himeno glances at Mau when she gets to the door. “Bring her home afterwards, will you?” ᴴⁱ
 
 * * *
 
@@ -291,9 +245,23 @@ She lifts it again, more carefully this time, and lays it along the back of his 
 
 He looks down at her hand, then up at her. “Yes.” ᴹ
 
-The answer changes her face. She's still looking at him when she reaches for the hem of the shirt, and he helps her get it over her head without catching anything else in the ring. They make love with the rings on.
+The answer changes her face. She's still looking at him when she reaches for the hem of the shirt. He helps her get it over her head and then keeps hold of her left hand, because he likes how directly she looks at him when he turns it over and kisses her palm.
 
-Later she turns over and puts her back against his chest. She draws his arm around her, finds his left hand in the dark and laces their fingers together, so the two rings lie side by side over her heart.
+She frees two fingers to turn his chin back up. “You can kiss me properly, you know.” ᴹᵏ
+
+“Is that what the ring's for?” ᴹ
+
+“You can take it off and find out.” ᴹᵏ
+
+He puts her hand along his jaw instead. She feels the band catch on the roughness there. He kisses her properly. She holds him against the scrape of her own ring until she feels the first sweep of his tongue and has to move her hand further back into his hair. When he bends his head towards her neck she turns far enough to give him room, bringing her left hand over his shoulder.
+
+He catches it before it can reach the sheet. He isn't trying to keep it still. He turns his hand under hers and offers her the harder part of his palm where the band sits. She presses their knuckles together. The small click of the gold gets him to look straight at her. She gets to see his face when she gives him another one of those kisses, wet and close enough to feel how fast he's breathing, without either of them letting go to catch a breath. When she finally does let go, she takes his ring hand back down with her and puts it on her bare hip.
+
+“Leave yours on too.” ᴹᵏ
+
+He rests the band where she put it. She feels the pressure of it when he guides her leg out from under the sheet and uses the space to get closer. One more kiss with his hand there and she has to remind herself that tomorrow they're supposed to be pretending.
+
+They make love with the rings on. Later she turns over to let him get his arm free. She feels him brush the small of her back first, one hand checking she has enough of the sheet. Then he offers her his left hand without reaching across for hers. She picks it up. The ring has warmed to the temperature of his skin. She turns it once with her thumb to make certain it moves freely, then laces her fingers in his. The two bands rest side by side where she draws them against her chest. He can feel how quietly she's breathing by the time the metal goes still.
 
 **For the cover,** she says, very quietly. ᴹᵏ
 

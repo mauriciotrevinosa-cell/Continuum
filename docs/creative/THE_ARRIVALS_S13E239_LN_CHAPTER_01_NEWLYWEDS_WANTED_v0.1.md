@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 39
 **Source episode:** S13E239
-**Continuity state:** Sunday 8 and Monday 9 June, days one hundred and five and one hundred and six. Sunday is Mau's birthday. He didn't know he had one. The attaché file upstairs needed a date of birth in February and Makima wrote one: the eighth of June. She picked it, and she has been waiting for it. Her present is a small silver camera, because she has felt him think *I want to remember this* for weeks. He asks when hers is; she hasn't got one. He says he'll pick it, and tell her when it comes. All eight dogs to the river; Himeno and Aki are on the bench, and Aki doesn't tell her to put the cigarette out; nobody stops. Monday: a file on Makima's desk. In a new block in Tama New Town, three couples who had just moved in have each woken, on their third night, beside somebody they didn't know. Nobody was hurt. The recognition comes back slowly, over weeks, and not all of it. The Division has sent two pairs of hunters from another unit in as pretend newlyweds; nothing came. Kishibe, in the briefing: "It can tell." Makima sends Arai and Kobeni for one night anyway, to be sure. Kobeni nearly dies. Denji won't look at Himeno. At home Makima says that if they fail, she and Mau will go. He asks if she's afraid of it. She says no. He can feel that it isn't quite true.
+**Continuity state:** Sunday 8 and Monday 9 June, days one hundred and five and one hundred and six. Makima has chosen Mau's birthday and gives him a silver camera. They take the dogs to the river. Monday, the Tama reports describe three households losing recognition after their third night. The cover pairs didn't draw it out. Kishibe and Makima identify what the households had in common. Arai and Kobeni watch the block from 305 and learn what the neighbours know. Makima asks Mau at home to take the assignment with her. They will use the real bond privately under a married cover.
 
 *When: Sunday, June 8, 1997. Home, then the river.*
 
@@ -195,7 +195,29 @@ In the bedroom she stops. She doesn't let him do anything. She sits him on the e
 
 He reaches for her. She comes. She pushes him back onto the bed and follows him down and kisses him, with her hair falling round them both, and starts on his shirt, and says it again against his mouth, *happy birthday*, the way she said *we* in the hall in April, as if it's a word she's only just learned and can't stop saying.
 
-She makes love to him for his birthday in the last of the gold light, and takes her time about it, and tells him what she wants and asks what he wants and gives it to him, and afterwards lies on his chest and says *the eighth of June*, very quietly, as if she's putting it on the shelf.
+“What do you want?” she asks. She's got his shirt halfway open, her knuckles resting against the next button. ᴹᵏ
+
+He lifts a hand to her cheek. “Come a bit higher.” ᴹ
+
+She moves up over him. Her hair slips forwards again, and he parts it with the hand at her cheek so he can see her when he kisses her. She hadn't known that was what he meant. She watches him for another beat when they part and then she dips to kiss him first. The button she was working on is still done up. Neither of them attends to it for quite a while.
+
+Eventually her mouth moves down to his chest. The first time he gives a little with the pressure of it, she lifts her eyes to check what she felt. He has her hair gathered in one hand. She likes the look on his face when she kisses him there with the light on her shoulder and his hand keeping everything out of the way. She undoes the last button. He expects her mouth to move lower and tries to help. She pushes him back by the front of his shirt.
+
+“Tell me what you want first.” ᴹᵏ
+
+“You know what I want.” ᴹ
+
+“I felt it. I want you to tell me.” ᴹᵏ
+
+His fingers flex in her hair. He makes her wait long enough to feel her hand start towards the open belt. Then he puts it back on his chest. He tells her how much he liked the pressure of her mouth and asks her to go lower. This time she makes him tell her how far. He slides one leg free when she works his trousers past his hip. When he forgets to help with the other one, she laughs against his skin and gets his heel out herself.
+
+He takes his turn before she can ask him another question. He rolls with her so she gets the warm patch on the mattress. She thinks he's going to kiss her on the mouth and then feels it lower, his lips closing over her nipple, his hand settled at the side of her breast to keep her from having to stretch towards him. She draws in a breath so quickly it almost sounds like a laugh. He looks up. She brings his head back down and holds his hair away from his eyes the same way he held hers.
+
+They make love in the last of the gold light. Later he brings her the comb she keeps next to the clock. She thinks he intends to hand it to her. He starts at the ends himself, on the bits he left tangled over her shoulder, with the comb in one hand and the other closing round her hair to keep it from pulling at the roots. She sits with the sheet over her legs and tries to count how many times he stops to kiss that shoulder before he's finished.
+
+“The eighth of June,” she says. ᴹᵏ
+
+He sets the comb down beside the camera. He kisses her at the side of her forehead this time and asks whether he gets to make dinner on his own birthday. She tells him he can if it means she gets to put his shirt on first.
 
 The dogs don't get their dinner until nine.
 
@@ -217,7 +239,7 @@ Then she hands it to him.
 
 It's a new building. Five storeys, white concrete, a stairwell at each end and a playground in front with a sandpit and two swings. Built last year. Most of the flats still have the protective film on the windows. People are still moving in.
 
-Three couples have moved in since March.
+Three couples in the block have reported the same thing since March.
 
 All three were newly married. All three had been in the flat two nights. And on the third night, each of them woke up in the middle of the night beside somebody they didn't know.
 
@@ -235,7 +257,7 @@ She sleeps in the other room.
 
 He reads the last page twice.
 
-It's a note from the second unit, from the man who was Himeno's partner once and has the notebook. Two pairs of hunters from another unit, posing as newlyweds, were placed in the empty flats on the third floor in May. Three nights each. Then a week each. Nothing came. No Devil, no sign of one, nothing in any of the instruments.
+It's a note from the second unit, from the man who was Himeno's partner once and has the notebook. Two pairs of hunters from another unit, posing as newlyweds, were placed in the empty flats on the third floor in May. They stayed a week each. Nothing came. No Devil, no sign of one, nothing in any of the instruments.
 
 Underneath, in pencil, somebody has added a line, in a hand Mau knows. Square, untidy, like a fist.
 
@@ -245,41 +267,23 @@ Underneath, in pencil, somebody has added a line, in a hand Mau knows. Square, u
 
 *Ten o'clock. The briefing room.*
 
-Kishibe says it out loud.
+Kishibe has the last page of the report in front of him. Makima hasn't opened hers again. The two of them have already read the same pencil mark.
 
-He's leaning on the wall at the back of the briefing room with his flask in his hand, where he always leans when he comes to these, which isn't often. The second unit's at the table. So are Aki and Himeno and Arai and Kobeni. Denji and Power are on the bench by the window, because Kishibe brought them, because Kishibe brings them everywhere now, the way you'd bring a pair of dogs you hadn't finished training.
+“The man on the swing,” she says. “What did he ask the police for?” ᴹᵏ
 
-Makima has the file open in front of her.
+“To go home,” says the man from the second unit. ˢᵘ
 
-“It can tell,” says Kishibe. ᴷⁱ
+“He was home. He'd have known the door if it was only her face he'd lost.” ᴹᵏ
 
-Everybody looks round.
+Kishibe puts his flask down. “He knew the door. He didn't have anyone on the other side of it.” ᴷⁱ
 
-“Two pairs,” he says. “Six nights each. Nothing. That's not a Devil that's shy. That's a Devil that knows the difference.” He drinks from the flask. “It doesn't want newlyweds. It wants people who'd be frightened of waking up next to a stranger. Who've got something to lose if they did. You put two hunters in a flat with a ring each and tell them to pretend, they're not frightened of that. They'd be relieved.” ᴷⁱ
+Mau looks down at the courtyard. Two officers are walking out under the trees. One holds the gate back without looking behind him and the other goes through.
 
-There's a short silence.
+“The first teams had nothing there for it to take,” Makima says. “Arai, Kobeni. Before you go, ride over with the second unit. I want times from the other residents, a way into the service spaces and somebody on the stairs if it comes for an occupied flat tonight.” ᴹᵏ
 
-“So we can't send pretend couples,” says one of the second unit. “That's what you're saying. It'll only come for real ones.” ˢᵘ
+“Are we staying there, ma'am?” asks Arai. ᴬʳᵃⁱ
 
-“That's what I'm saying,” says Kishibe. ᴷⁱ
-
-“Then what do we—” ˢᵘ
-
-“I don't know,” says Kishibe. “I'm not in charge.” ᴷⁱ
-
-He looks at Makima. Then, for a fraction of a second, so short that only somebody looking for it would see it, past Makima, at the window, where the attaché is standing with his back to the room.
-
-Then he drinks from the flask again.
-
-Mau, at the window, doesn't turn round. But he feels it. He feels it go past him like a draught.
-
-* * *
-
-“We'll be sure first,” says Makima. ᴹᵏ
-
-She closes the file.
-
-“One more night,” she says. “Tonight. Two people who haven't been in before. If it doesn't come, then Kishibe's right and we'll think again.” She looks along the table. “Arai. Kobeni.” ᴹᵏ
+“You'll have a room to watch from. Let the estate think you're moving in. They still live there. I'd prefer they get a night's sleep to the sound of somebody moving boxes than one to the sound of Public Safety going door to door.” ᴹᵏ
 
 Kobeni makes a sound.
 
@@ -291,7 +295,7 @@ Arai, beside her, has gone perfectly still. He's a good officer, Arai. He's been
 
 “Ma'am,” says Kobeni, “I—ma'am, I'm not—I don't know how to be *married*—” ᴷᵒ
 
-“You don't have to be married,” says Makima. “You have to sleep in the flat for one night and see if anything comes. If it does, you call for the second unit. If it doesn't, you come back in the morning and tell me.” ᴹᵏ
+“You don't have to be married,” says Makima. “Take turns on watch. If anything moves in the building, call the second unit before you go after it.” ᴹᵏ
 
 “But the *neighbours*—” ᴷᵒ
 
@@ -351,17 +355,15 @@ Then he looks back down at his tray, and doesn't eat anything else.
 
 *Evening. Home.*
 
-“If they don't find anything,” says Makima, at the sink, “we'll go.” ᴹᵏ
+“I'll use 305 after Arai brings the keys back,” says Makima, at the sink. She waits until he looks up. “With you, if you'd like to.” ᴹᵏ
 
 He's washing. She's drying. He doesn't stop washing.
 
-He's been waiting for her to say it all afternoon. He felt her decide it in the briefing room, the moment Kishibe said *it'll only come for real ones*. He felt the decision go into her like a key into a lock. He didn't say anything then. He doesn't say anything now.
+His hand stops in the bowl he's washing. She sets the dish towel down and leaves him time to answer. At work she could have put his name on a form. Here she has left a little puddle from the wet cup she didn't finish drying, and when he puts his hand on the counter beside hers she covers it with her own.
 
-He washes a bowl.
+“I'd like to,” he says. ᴹ
 
-“We?” he says. ᴹ
-
-“Who else?” Makima dries a cup. “It only comes for real couples. Who've just moved in. Who'd be frightened of waking up next to a stranger.” She puts the cup on the shelf. “I can't send Himeno and Aki. I won't. And there isn't anybody else in the Division who'd do.” ᴹᵏ
+She takes the cup back up. “Good. Because if Himeno offers, I'm going to say no.” ᴹᵏ
 
 “Why can't you send Himeno?” ᴹ
 

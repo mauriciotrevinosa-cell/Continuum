@@ -7,7 +7,7 @@
 **Source episode:** S13E261
 **Continuity state:** Friday 11 and Saturday 12 July, days one hundred and thirty-eight and one hundred and thirty-nine. Friday morning she wakes on the third-floor rug still in her coat and won't let him get up; she takes it off then, and everything else, and they make love on the rug with the morning coming in at the windows. At work, Denji asks everybody what you wear to a cinema. Aki finds Mau at the tea urn and says one word: "Sunday." "I know." "Are you all right?" "No. Yes." Aki nods, as if that's the right answer, and says that he'll make sure Denji is out of the flat by eleven. Saturday, they go back to the kissaten under the tracks at Yurakucho for the first time since June. The master brings the usual, twice, and the castella, and looks at the two of them for a long moment, and says nothing about anything, and brings a second castella. She can't keep her hands off him, under the trains, where nobody can see. At the same hour, at Aki's flat, Himeno and Power dress Denji for tomorrow. Power says he looks like a sad noodle. Himeno does his collar, and tells him to listen to her, and to let her pick, and not to talk during the film, and every piece of advice is true and every one of them hurts. Denji asks Aki what you do on a date. Aki, at the window, smoking: "You listen." Saturday night at home, she can't sleep, and he knows why, and they make love slowly in the dark to put tomorrow off a little longer.
 
-*When: Friday, July 11, and Saturday, July 12, 1997. Home, Public Safety headquarters, Yurakucho. On Saturday afternoon, at the same hour as the kissaten, Aki's flat.*
+*When: Friday, July 11 to the early hours of Sunday, July 13, 1997. Home, Public Safety headquarters, Yurakucho. On Saturday afternoon, at the same hour as the kissaten, Aki's flat.*
 
 * * *
 
@@ -45,9 +45,27 @@ She doesn't undo his shirt. She swings one knee over him instead and sits astrid
 
 He sits up under her. He pulls her in by the waist, and his mouth finds the hollow of her throat where the red stone lies, and then lower, and her fingers go into his hair and hold on, and his shirt comes off somewhere in all of it, she doesn't let go of him long enough to say where.
 
-They make love on the rug on the third floor with the windows open and the sky in them, and the city starting up somewhere below, and a bird on the roof that she could hear if she wanted to and doesn't. Not the way it was on Tuesday and Wednesday, with her holding his face so he couldn't look away. Something else. As if she's apologising with her whole body for something she's already said sorry for four times.
+She starts to sit up to get the coat out from under his knee and he takes hold of a sleeve. For a second they're both pulling on the same bit of lining. Then he lets go of it and cups the back of her neck instead.
 
-Afterwards she lies on him in the light and doesn't say anything for a long time.
+“We've talked about Sunday.” ᴹ
+
+She nods. Her forehead moves against his. Under his hand he feels the tension leave the back of her neck before the lining slips from her fingers. She puts that hand on his chest. Then she bends down, finds the place under his jaw where he'll lift his chin to give her a better angle, and takes the time he gives her. Mau feels her lose the angle when he touches the inside of her thigh.
+
+“You're doing it again,” she tells him. ᴹᵏ
+
+“What?” ᴹ
+
+Her hand moves down his bare chest, brushes his waistband, and settles where she can feel the answer start before he says anything. “That.” ᴹᵏ
+
+He laughs into her mouth. She feels him open it for her this time, and brings one knee higher on the rug so that when she leans closer she can stay there. They make love as the light reaches the far windows.
+
+Afterwards they lie there for a while with a corner of the rug making a rectangular mark in his back. She discovers it when he rolls far enough for her to fish her coat out from underneath him. She puts her palm over the mark, rubs it once, then slips the coat around his shoulders and lays her head back down on him.
+
+“I thought you didn't want me to let you sleep in it,” he says. ᴹ
+
+“It's all right if *you're* wearing it.” ᴹᵏ
+
+He has to get one arm out of it to touch her hair. She shifts to help him and traps the other sleeve under her hips, which suits her perfectly well until he looks at the clock.
 
 “We're going to be late,” he says. ᴹ
 
@@ -327,11 +345,11 @@ At the sink, Aki closes his eyes.
 
 * * *
 
-*Saturday night. Home.*
+*Sunday, July 13. One in the morning. Home.*
 
 She can't sleep.
 
-They've been in bed since eleven. It's one now. She's lying on her side with her back to him and his arm round her and her hand over his on her stomach, and she's been awake the whole time, and so has he, and both of them know the other one's awake, and neither of them has said anything.
+They've been in bed since eleven. She's lying on her side with her back to him and his arm round her and her hand over his on her stomach. Every time a car comes round the corner she can see the cardigan over the back of the chair in the moving light. She knows perfectly well what she's going to wear. She keeps looking at it.
 
 Down the link it's very quiet. Not the quiet of sleep. The quiet of somebody standing very still in a doorway, looking at a river they have to cross in the morning.
 
@@ -343,27 +361,25 @@ Down the link it's very quiet. Not the quiet of sleep. The quiet of somebody sta
 
 “Not the blue dress.” ᴹ
 
-She turns over. In the dark he can see her face. Her eyes with the rings in them, very close.
+She turns over so he can see her face. “The blue dress is yours.” ᴹᵏ
 
-“Never the blue dress,” says Makima. “The blue dress is yours.” ᴹᵏ
+He gets up first. She thinks he's going to get the dress out and she watches him go as far as the chair. He brings the cardigan back to bed instead. The cuffs are cold. She puts it on over her nightshirt and sits up to draw it round herself. He helps her fix the sleeve that always hangs a little too low.
 
-He doesn't say anything. He kisses her.
+“You could have worn it tonight,” he says. “Before you wear it anywhere else.” ᴹ
 
-She kisses him back. Slowly. As if she's trying to make tonight last into tomorrow and through it and out the other side, and get to ten o'clock on Sunday night without having to stand in any of the hours in between.
-
-He undresses her. Not her him; him her. The cardigan first, off her shoulders and down her arms, and then the blouse, one button at a time, and he takes his glasses off to do it, so that in the dark he can see all of it: the warmth rising under her skin wherever his fingers have just been, the pulse in the hollow of her throat climbing, the small catch in her breathing a second before she knows it's caught.
-
-“You're looking,” she says. ᴹᵏ
-
-“I'm looking.” ᴹ
+She gets her hand out of the cuff. She puts it behind his ear and kisses him. It takes her a while to decide to do it again. The shirt she's sleeping in has one of his buttons missing, and he finds the gap when she lets him put his hand flat against her stomach. He has her move back into the pillow before he takes his glasses off. Then she can see him looking at exactly the place he just touched.
 
 “What do you see?” ᴹᵏ
 
-“You wanting me to hurry,” says Mau, and doesn't. ᴹ
+“Where you got warm.” He puts his lips on the skin over the gap. “And what's going to happen the next time you breathe.” ᴹ
 
-She makes a sound of outrage that turns into something else halfway, when his mouth finds her collarbone. She lies back with her hands in his hair and her eyes open on his the whole time, the way she's looked at him all day, as if she's filling her pockets with stones.
+She tries to hold that breath. He kisses her higher. Her chest rises into his mouth without her deciding to let go, and she puts her palm over the back of his head, to keep him there while she tells him where he was right. He waits, lips warm against her, until she's given him the rest of the sentence.
 
-They make love in the dark in the bed under the arched windows, the long way, with nothing said, and the dogs asleep in the hall, and the clock in the living room stopped at ten past four. Afterwards she lies across him with her cheek on his chest and her fingers hooked in the chain, and he feels her, finally, start to let go into sleep.
+“Can I have the shirt?” he asks. ᴹ
+
+She slips one arm out of the cardigan so he can get the shirt past her elbow. When he's got it, she lets the cardigan fall back over her shoulders. She draws his wrist down and lays a kiss in the middle of his palm. Then she guides it under her bare thigh and keeps moving until he looks at her and takes his turn telling her where to put a hand. She does exactly what he asks. The side of his mouth gives, so she kisses it, then finds the warmth of his tongue on the other side. When he has to stop, she keeps her forehead close and lets him catch his breath with the cardigan brushing his chest.
+
+They make love with their feet warm under the sheet. Afterwards Mau takes the cardigan by the sleeve so it won't get crushed while they sleep. Makima stops him halfway to the chair. She wants to take it off herself, at her pace. He holds it for her while she does it. When he comes back, having folded it across the back of the chair, she reaches for his hand and puts it under her cheek. It must be awkward for him, because she took it wrist first. He turns it as slowly as he can to get comfortable without making her let go, and she kisses his fingers once when he has it right.
 
 “Ten o'clock,” she says, almost gone. ᴹᵏ
 

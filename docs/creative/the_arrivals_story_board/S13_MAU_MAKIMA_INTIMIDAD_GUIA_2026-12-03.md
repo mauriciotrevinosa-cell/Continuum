@@ -1,17 +1,18 @@
 # Mau y Makima: guía de intimidad (Reality)
 
-**Fecha:** 2026-12-03. **Para:** Claude y Chat, antes de escribir cualquier escena íntima de Mau y Makima en Reality.
+**Fecha:** 2026-12-03. **Para:** Claude y Chat, antes de escribir cualquier escena íntima de Mau y Makima en Reality. **Actualizada:** 2026-12-04.
 **Origen:** Mauri pidió más picante y menos vainilla ("son dos adultos, no hay necesidad de tenerlo vainilla"). Chat señaló que el foreplay de Claude se repetía. Se midió V89 y se confirmó: "slowly, the..." aparece 23 veces, "with the window open" 17, "tag in her fist" 8, "ear on his heart" 7, y "la jala de la cadena" sale en ocho capítulos.
 
 ## Qué es la intimidad aquí (Mauri, 2026-12-03)
 
 La intimidad es lo más abierto que una persona puede hacer con otra. Por eso nunca se usa para quitar una tristeza o un enojo: primero se habla y se cuida, y el deseo viene cuando ya están del mismo lado. Las escenas más valiosas son las que desnudan algo además del cuerpo. Por ejemplo, después de que Makima le muestra su lado feo, se desnuda como diciendo "esto es lo que soy", y Mau, en vez de irse, la abraza más cerca. Eso dice más que un "te amo". Mauri es muy exigente con el romance y la intimidad: que sean descriptivos, físicos y bien contados dentro de la historia.
 
-## Lo que no cambia (reglas de S13_REALITY_OPEN_THREADS.md)
+## Ritmo y formas del encuentro
 
 - Casi cada otro día, con rachas y días dobles. Besos y cercanía siempre, además de los "I love you".
-- **Forma:** antes (foreplay con ropa saliendo, iniciativa, tacto, provocación), una línea que deja claro que hacen el amor ("They make love" o equivalente), y se retoma justo después o un poco después.
-- El acto en sí queda fuera de escena; el antes y el después sí se escriben con calor. Sin anatomía gráfica.
+- **Forma variable.** Hay encuentros que se cuentan desde la primera provocación hasta que se quedan juntos después. Otros se apoyan en el antes y vuelven justo al terminar o a la mañana siguiente. En una escena desarrollada, dejar que lo que sucede en la página marque dónde termina y dónde empieza el después.
+- **Regla para los encuentros breves (Mauri, 2026-12-05).** Si hicieron el amor y el durante queda fuera de cámara, confirmarlo dentro de la escena antes de pasar al después. Usar «They made love», «They make love» o una frase igual de clara, según el tiempo narrativo. Si la escena termina en besos o jugueteo sin esa confirmación, ahí se quedó el encuentro. Mantenerlo así en la continuidad de las escenas y capítulos siguientes.
+- **El durante también puede tener espacio.** Según el encuentro, quedarse con un tramo breve o desarrollarlo entero. La duración nace de lo que les pasa y de cómo cambia el juego entre ellos.
 - Mañana después: desayuno mientras ella se baña, se pican, conviven, y bromas por el vínculo en el trabajo.
 
 ## Lo que dice el oficio (investigación, 2026-12-03)
@@ -30,13 +31,13 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
 
 - Lo más descriptivo y sensual posible dentro de los límites: describir el antes con el cuerpo, no con adjetivos. No "she wants him"; mejor: ella se sienta en él, siente cómo responde, se le curva la boca y se lo dice.
 - Son muy físicos los dos, todo el tiempo, no solo en la cama. Si ella le pone los pies en los muslos, él se los masajea: los pulgares en el arco, el talón, el tobillo, la boca en el interior del tobillo. Manos en la cintura, en la espalda, en el pecho; muslos, nuca, cabello, mandíbula.
-- Libertad total para variar y subir el calor, sin irse a lo kinky.
+- Mauri dio libertad para sorprenderlo con juegos nuevos y llevar más lejos la provocación. La iniciativa puede cambiar de manos durante la escena. Mantener el consentimiento de ambos y los límites concretos ya acordados.
 - Antes de cerrar una escena, revisar: ¿qué toca cada uno?, ¿qué ve Mau con los ojos completos?, ¿qué dice ella para provocarlo?, ¿qué cambia en el cuerpo del otro?
 
 ## Qué le gusta a cada uno
 
 **Makima**
-- **Marcar el paso.** Le gusta empezar y decidir el ritmo, "como si corrigiera su trabajo". Pero lo que la desarma es cuando él toma el control sin pedir permiso, porque nadie más puede.
+- **Marcar el paso.** Le gusta empezar y decidir el ritmo, "como si corrigiera su trabajo". Pero lo que la desarma es cuando él toma la iniciativa y ella decide seguirle el juego.
 - **Las órdenes como juego.** En la cama sus "órdenes" son pedidos ("Closer", "Again", "Don't stop", "Tell me where you want me"). Después del 28 de julio sabe la diferencia entre ordenar y pedir, y pedir la excita más.
 - **Provocar su calma.** Le encanta romperle la compostura: sentarse en él y sentir cómo responde su cuerpo, y decírselo ("Somebody's happy", "Someone liked that"). Ganarle.
 - **Posesiva.** "Mine", la marca, revisar que es suyo. Celos que se vuelven deseo.
@@ -53,7 +54,7 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
 ## Gustos de Mauri (2026-12-03)
 
 - **Sí:** los muslos (le encantan), los ojos (le encantan; los de Makima con los anillos, los de Mau sin lentes), los abrazos, Makima un poco dominante. Los pies también se valen. Se puede experimentar.
-- **No:** hablar como bebé (le parece estúpido). Nada muy kinky (ver Límites).
+- **No:** hablar como bebé. Los límites y la aprobación de juegos nuevos están al final.
 - **Excepción (Mauri):** las noches de marzo alrededor de la muerte y el funeral de Himeno (V88 #38, #39, #41) se quedan como están, con su intimidad. La regla de "no cuando están tristes" es para peleas y enojos entre ellos.
 - **Después de una pelea de verdad no hay sexo esa noche.** Se nota cuánto se aman: se cuidan, se abrazan, se disculpan y hablan. El deseo vuelve hasta el día siguiente, cuando ya se relajaron. (Lunes 28 → martes 29.)
 
@@ -65,7 +66,7 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
 - **Ánimo:** juguetón, hambriento, tierno, desesperado, de reconciliación, de celebración, celoso, lento y perezoso.
 - **Ropa:** el cierre del vestido azul, la camisa de él puesta en ella, el obi, la corbata, los calcetines rojos, la gorra, el yukata.
 - **Palabras:** provocaciones, órdenes-pedido, "again", "mine", su nombre en voz alta, el "I know" que dice todo.
-- **Cuerpo, sin anatomía gráfica:** ella sentada en él siente que él responde; las manos de él en su pecho bajo la blusa abierta; besos en la nuca, en la clavícula, en el hueco de la garganta donde está el collar; el muslo, la espalda, la cintura.
+- **Cuerpo:** ella sentada en él siente que él responde; las manos de él en su pecho bajo la blusa abierta; besos en la nuca, en la clavícula, en el hueco de la garganta donde está el collar; el muslo, la espalda, la cintura.
 - **Sentidos:** el olor del baño, el sabor del café o la natilla, la textura del algodón, el frío de la placa, el calor de la piel.
 
 ## Progresión y días calenturientos (Mauri, 2026-12-03)
@@ -73,7 +74,7 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
 - **Que se note que van creciendo.** Con los meses se piden más cosas, juegan más, se atreven más. Lo que en marzo era tímido, en agosto es juego, y en el otoño ya tiene sus códigos. Cada escena nueva debería tener algo que la anterior no tenía: una petición nueva, un juego nuevo, un lugar nuevo, una iniciativa nueva.
 - **Días calenturientos.** Algunos días andan muy calientes, al límite de lo que se puede escribir. Rachas: dos veces antes del trabajo, provocación por el vínculo toda la mañana ("this morning you were begging"), un beso demasiado largo en la escalera de atrás que casi los cacha alguien, la puerta de la oficina con seguro a la hora de la comida (Kobeni sabe por qué no tiene que tocar), y en la noche otra vez.
 - **Pedirse cosas en voz alta.** Makima aprende a pedir en vez de ordenar ("Tell me where you want me", "Again", "Slower", "Don't stop"), y le gusta que él también pida. Mau, que nunca pide nada, empieza a pedirle a ella.
-- **Juegos sin irse a lo kinky:**
+- **Juegos aprobados para variar:**
   - La venda de marzo: ella se la pone a él y no sirve de nada, porque Mau lo ve todo igual; entonces él se la pone a ella.
   - El conteo de "Again": cuántas veces se lo hace repetir, y él la hace contar.
   - Su corbata, su camisa, la placa, el obi: la ropa como juego.
@@ -85,9 +86,23 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
   - Besos y manos por todo el cuerpo: cuello, clavícula, pecho, estómago, espalda, cintura, muslos, tobillos.
   - Desvestirse sin prisa, ella sentada encima sintiendo cómo él responde, provocarse con palabras.
   - Lo que Mau ve y siente con los sentidos completos.
-- **Lo que no se describe.** El contacto genital explícito, el sexo oral en detalle y el acto mismo van implícitos, en la línea de siempre.
-- **Fuera del todo (lo kinky, según Mauri):** juego anal, objetos, dolor o humillación. Mauri es tranquilo en esto salvo un par de cosas que dirá si quiere.
-- **Límites.** Todo con consentimiento y gusto de los dos; nada humillante ni cruel.
+- **Vocabulario.** Usar el inglés directo que encaje con la voz y el contacto del momento. La anatomía disponible incluye lips, tongue, throat, breasts, nipples, waist, hips, ass, thighs, cock, pussy y clit. Wet, hard, ache, pulse, come o came pueden concretar una reacción cuando la escena lo pide. La precisión importa más que alternar palabras por turno. Evitar que dos términos carguen con toda la escena o que una lista de anatomía dicte lo que hacen.
+- **Límites acordados.** Todo entre adultos, con consentimiento y gusto de los dos. Juego anal, objetos sexuales, dolor y humillación quedan fuera. La libertad para inventar juegos convive con esos límites expresos.
+
+## Las muestras son el mínimo (Mauri, 2026-12-04)
+
+Comparar la escena entera con las [muestras del chat](S13_MAU_MAKIMA_INTIMIDAD_MUESTRAS_2026-12-04.md). Su nivel de detalle sensorial, iniciativa de ambos, variedad y continuidad física es el piso. Ampliar donde el momento lo pida. Una viñeta puede ser breve y aun así tener ese nivel. Las muestras dan ejemplos de ejecución y son material para inventar, no secuencias fijas.
+
+- **Acción y reacción.** Seguir quién se acerca, exactamente dónde y con qué toca, qué queda entre sus cuerpos, cómo cambian el apoyo, la presión o el calor, quién lo siente y qué hace con esa sensación. Si Makima lo dirige, seguir también qué quiere Mau y cómo se lo hace saber. En un beso con lengua, mostrar cómo uno toma la iniciativa, cómo le responde el otro y qué los hace separarse o volver a buscarse.
+- **Punto de vista.** Con los Six Eyes abiertos Mau puede ver cambios de pulso, calor, tensión y carga eléctrica. El vínculo deja que ambos reciban sensaciones y emociones según las reglas de Reality. Makima conserva su propia percepción física y elige qué hacer con lo que siente. Usar los detalles que cambian lo que pasa entre ellos.
+- **Escalada después de hacerse novios.** V89 #37 marca cuándo lo hacen oficial para ellos. Conservar el juego anterior y dejar que a partir de ahí los dos se atrevan a pedir más, provocarse en voz alta o por el vínculo y cambiar quién marca el ritmo. Sumida es un hito posterior y aparte, cuando lo hacen público.
+- **La escena empieza donde cambia el día compartido.** Darle tiempo al paso de una rutina, una broma o una salida hacia el contacto. Desarrollar el juego antes de decidir cuánto mostrar del encuentro. Dar el mismo cuidado al regreso a la convivencia. Puede durar poco, pero hay que poder seguir qué los trae y qué se dan al quedarse juntos.
+- **El después tiene sus propios ritmos.** Pueden quedarse en la cama y pedirse «again», cambiar de lugar, bañarse juntos, salir tarde o sencillamente quedarse hablando. La cocina da pie al desayuno americano de la Shop, waffles, huevos y salchichas. La bañera puede ser otra ocasión para jugar o el primer momento de calma. Alternar quién pide que se queden y qué se dan antes de levantarse.
+- **Alcance de la revisión (Mauri, 2026-12-05).** Mauri pidió una revisión integral desde V89 #36, incluso de las escenas que ya había señalado en su lectura. La corrección puntual del primer cruce del océano también se aplica en V88 #1. Revisar los encuentros en contexto, incluido lo que pasa luego en el capítulo siguiente. Mantener las excepciones de marzo y la noche de cuidado tras una pelea de verdad.
+
+## La escena de la oficina
+
+Quedó en **V89 #64, Wishes on Paper**, después del debrief de Kishibe y antes de las once. Ya son novios en privado. Denji todavía interpreta lo que ve según el trabajo y la versión que imagina de Makima. La puerta tiene el seguro puesto. El guiño al #28 es el coche y el semáforo. En mayo apenas llegaron a casa y esta vez los dos deciden quedarse. Mau acomoda la oficina y a los dos en un parpadeo al oírlo llegar. «This was a one-time thing» y «Sure, sure. Whatever you say, boss» van por el vínculo. A Makima se le escapa la risa al mismo tiempo que Denji le presenta su corrección del informe. Denji presume habérsela sacado. Después Makima le dice a Mau «You're an idiot» y se quedan un momento a solas todavía riéndose. Himeno, que ya conoce la relación, reconoce la cara de Mau en la escalera y lo molesta en privado antes de que él le lleve el té a Makima.
 
 ## Muletillas a limitar (máximo una vez por volumen)
 

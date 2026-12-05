@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 45
 **Source episode:** S13E243
-**Continuity state:** Thursday 19 June, day one hundred and sixteen. Still raining. Morning: there is a pair of tiny knitted baby socks on Kobeni's desk with a card that says *November*. Nobody owns up. Arai, asked about it, says gravely that it is a private family matter, and by lunch the whole floor is saying it. Makima, in the Director's meeting at eleven, has a paperclip under her hand on the table and is trying to make it stand on nothing; it doesn't, and Mau, three floors down, feels her try nine times and has to leave the room. Afternoon, the fire escape: Himeno is smoking under the overhang. "How's it going with the redhead?" Mau laughs: "I hope well." He asks about Aki. Aki has asked her to dinner on Sunday at his flat, with Denji and Power, which is the least romantic thing any man has ever done, and she said yes before he'd finished. Then, talking about Aki's years, Himeno says something calm and reasonable that sounds, for a moment, exactly like Makima — and puts her hand to the back of her neck, and laughs, and says "God. Listen to me." Mau doesn't say anything. Evening, Aki's flat, Denji: he has decided to learn Formula One, in case. Aki tells him the next race is in France on the twenty-ninth. Denji falls asleep on the floor with a car magazine on his face. When he wakes up there's a pudding cup on the table beside him with *DENJI* written on the lid in Power's handwriting, which is the worst handwriting in Tokyo. Power has been eating everybody's pudding for three months. "It's poisoned," she says, from the sofa, not looking at him. "Eat it."
+**Continuity state:** Thursday 19 June, day one hundred and sixteen. Still raining. Morning: there is a pair of tiny knitted baby socks on Kobeni's desk with a card that says *November*. Nobody owns up. Arai, asked about it, says gravely that it is a private family matter, and by lunch the whole floor is saying it. Makima, in the Director's meeting at eleven, has a paperclip under her hand on the table and is trying to make it stand on nothing; it doesn't, and Mau, three floors down, feels her try until she gets a headache and puts it away. Afternoon, the fire escape: Himeno is smoking under the overhang. "How's it going with the redhead?" Mau laughs: "I hope well." He asks about Aki. Aki has asked her to dinner on Sunday at his flat, with Denji and Power, which is the least romantic thing any man has ever done, and she said yes before he'd finished. Then, talking about Aki's years, Himeno says something calm and reasonable that sounds, for a moment, exactly like Makima — and puts her hand to the back of her neck, and laughs, and says "God. Listen to me." Mau doesn't say anything. Evening, Aki's flat, Denji: he has decided to learn Formula One, in case. Aki tells him the next race is in France on the twenty-ninth. Denji falls asleep on the floor with a car magazine on his face. When he wakes up there's a pudding cup on the table beside him with *DENJI* written on the lid in Power's handwriting, which is the worst handwriting in Tokyo. Power has been eating everybody's pudding for three months. "It's poisoned," she says, from the sofa, not looking at him. "Eat it."
 
 *When: Thursday, June 19, 1997. Public Safety headquarters, Tokyo. Rain.*
 
@@ -59,11 +59,11 @@ Mau isn't there. Mau is three floors down, at the window in her office, with the
 
 He knows what it is at once.
 
-Under her hand on the table — he can feel it, the way he can feel most of what she's doing when she isn't keeping it from him — there's a paperclip. An ordinary steel paperclip. She's got her palm flat over it, with the file open in front of her, nodding at the man from the Ministry, and she's reaching for the air under her palm, a quarter of an inch above the table, and taking hold of it.
+An image comes through before he feels her trying to move anything. Her fingers flat on the table and the steel glint of a paperclip through the gap beside her thumb, from her side of the room. The file is open in front of her. She's nodding at the man from the Ministry and reaching for the air under her palm, a quarter of an inch above the table.
 
 *Hold.*
 
-Nothing. He feels the mana go through, from him to her, through the gap in the bank, and go straight past and pool and drain.
+Nothing. He feels her draw cursed energy through the link. The air below the paperclip ripples and settles flat against the table again.
 
 She tries again.
 
@@ -77,7 +77,7 @@ Nothing.
 
 She tries again. He feels it go past. He feels the man from the Ministry say something about the Shinjuku figures and her nod at exactly the right moment, without hearing a word of it, with her hand flat on the table over a paperclip that won't do anything.
 
-**Ciel's list,** he says. **At home. It says at home.** ᴹ
+**There's a deputy sitting across from you,** he says. **What happens to his face if the paperclip stays in the air?** ᴹ
 
 **It's a small paperclip.** ᴹᵏ
 
@@ -89,11 +89,7 @@ She tries again. He can feel her getting cross, which is a rare and particular t
 
 Six. Seven.
 
-At the eighth he feels the faint first cold ache start behind her eyes, the one from last night, and says **Stop,** and she does.
-
-For about four seconds.
-
-Nine.
+The paperclip taps the table early. She has a finger down beside it to hear the difference and she feels the faint ache starting behind her eyes. She slides the paperclip into the file. The man from the Ministry has to ask for an answer twice while she decides whether she's annoyed with the clip or herself.
 
 He has to leave the room. He goes out of her office and down the corridor and into the stairwell, and stands there on the landing between the third and fourth floors with his hand over his mouth and his shoulders shaking, because the whole of it is coming down the link at him at once: the budget, and the man from the Ministry, and the Director at the end of the table, and the most powerful woman in the building sitting there in a meeting about ward figures, absolutely furious with a paperclip.
 
@@ -255,13 +251,15 @@ She tries again after dinner. On purpose. With the cup with the chip in the rim,
 
 Nothing.
 
-She tries four times. He sits on the sofa and watches her and doesn't say *Ciel's list*. On the fifth she lowers the cup and turns round and looks at him.
+She spreads a hand towel on the rug and turns the cup so that the handle faces the lamp. A fall straight down gives her a different sound from a handle striking first. Twice it goes sideways. On the third try Mau hears the dull tap of the cup going straight down onto the towel. She puts a finger against the handle to check where it landed. The next two do neither thing she wants. She lowers the cup herself on the fifth and turns round and looks at him.
 
 “You're thinking something,” she says. ᴹᵏ
 
-He is. He's thinking about a fire escape, and a sentence that sounded like a good idea. He doesn't give it to her. He gives her the other thing instead, the thing that's always there under it: her, at arm's length over a rug, cross with a teacup, in his shirt.
+He is. He's thinking about the fire escape. Makima's eyes go to the far window of the flat, where there isn't one.
 
-She feels it land. She puts the cup down on the table.
+“The stairs at work?” she asks. “I just saw the wet railing.” ᴹᵏ
+
+He hadn't meant to show her. He nods, and by then there's another picture coming through after it, clear enough that she looks down at herself to check it. Her, at arm's length over a rug, cross with a teacup, in his shirt. She puts the cup down on the table.
 
 “That's cheating,” she says. ᴹᵏ
 
@@ -271,13 +269,39 @@ She feels it land. She puts the cup down on the table.
 
 “Good.” ᴹ
 
-“I'm telling you so you don't say *Ciel's list*,” says Makima, and sits down astride his lap, and puts her hands in his hair. “I've got something else I'd rather learn tonight.” ᴹᵏ
+“I'm telling you because you'll ask me in a minute.” Makima sits down astride his lap and puts her hands in his hair. “I've got something else I'd rather learn tonight.” ᴹᵏ
 
 “You already know it.” ᴹ
 
 “Then I'll practise,” she says, and kisses him, and starts on his buttons with her other hand. ᴹᵏ
 
-They make love on the sofa with the chipped cup on the table beside them, and for the rest of the night she doesn't try to hold anything up but him. Afterwards, lazily, from the sofa, she holds the cup out at arm's length one more time and lets go, and it drops on the rug, and she laughs into his shoulder and doesn't care.
+He waits until she's got one side of the shirt open and starts doing the buttons up from the bottom again.
+
+Her eyes come up to his. “I saw that.” ᴹᵏ
+
+He gets one more button through before her hand catches his. She pushes the two halves apart herself and leans in until he can feel the open shirt against either side of his ribs and her skin in between. He draws a finger down the hard little knot of tension in her back, the one she's been holding since she tried to catch the cup. She breathes against his mouth and lets one shoulder drop. Then the other.
+
+She catches his hand halfway down her back and puts it inside the waistband of her skirt. There is a place he can reach from here that makes her balance go. The first time his fingers find it she has to put a hand against the sofa back to keep upright. He puts his mouth on her shoulder and waits until she looks at him.
+
+“Am I allowed to help with this?” he asks. ᴹ
+
+“You can start by taking that off.” She nods at the skirt. “Then I'll tell you what else you're allowed to do.” ᴹᵏ
+
+He comes up with it in his hand and hangs it over the arm of the sofa. She reaches for his belt before he can sit back down. They make love on the sofa.
+
+Later she gets as far as putting one foot on the rug and decides she'll live with being thirsty. Mau brings her the chipped cup instead. She drinks, tips it to check there isn't anything left, and then hands it to him. He thinks she's finished with it until she holds her hand out again. She stretches her arm past the edge of the sofa, waits until he's looking, and lets the cup drop the last few inches onto the rug.
+
+“Did you see how close I got?” she asks. ᴹᵏ
+
+“To the floor?” ᴹ
+
+She laughs into his shoulder and leaves the cup exactly where it is. When he starts to get up for the book he left on the sill, she draws his arm back around her.
+
+“I'll get it in the morning,” he says. ᴹ
+
+“You could get it now.” She lifts her head enough to move his arm higher. “I just wanted you to take me with you.” ᴹᵏ
+
+He looks at the window. It's three steps away. He takes her with him anyway. She holds the book for him on the way back, with one arm round his neck, and turns the pages from his lap until they get to the place he'd stopped reading.
 
 * * *
 

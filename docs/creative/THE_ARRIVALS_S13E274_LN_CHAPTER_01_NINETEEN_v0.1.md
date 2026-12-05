@@ -25,7 +25,7 @@ Out loud. Not the bell down the link. Out loud, in the bedroom, on his chest, th
 
 “You left them.” ᴹ
 
-“On the *floor*. All night. I've never left anything on the floor in my life. I fold the newspaper before I throw it away.” ᴹᵏ
+“On the *floor*. All night. The woman showed me twice how to fold mine and I left it in a knot with yours.” ᴹᵏ
 
 “I know. I've watched you.” ᴹ
 
@@ -371,7 +371,7 @@ At home he keeps going.
 
 *Eleven:* the white sofa, empty, with the dent in the cushion where she sits.
 
-*Twelve:* the shelf. The vase with the flaw at the bottom and the dried hydrangea in it, the colour of paper, holding its shape. The rings, side by side. The bottle from Volnay with the dust on its shoulders. The regulations manual from 1989.
+*Twelve:* the shelf. The vase with the flaw at the bottom, the fresh blue head, and beside it the dried one in its little fold of tissue. He frames the two together. The folded note is in the book, so he tells her to put her finger on the page before he takes it. The rings, side by side. The bottle from Volnay with the dust on its shoulders. The regulations manual from 1989.
 
 *Thirteen:* the clock on the wall. Stopped. Ten past four.
 
@@ -459,7 +459,13 @@ The room comes in, all of it, every thread of the rug and every grain of the lig
 
 She pushes his shirt off his shoulders. The evening comes in on both of them, gold, and then pink.
 
-They make love on the rug on the third floor in the last of the light, with the radio across the street and the city going on below, the way you'd walk home along a river when there's nowhere you have to be. And in the middle of it she says his name.
+Mau kisses her in the last of the light. She scoots nearer on the rug and finds a patch the sun warmed all afternoon. It would be a shame to move away from it. She lifts her foot to draw him closer, and he gets his hand beneath her knee while she looks down, trying to work out if there's room for a second person in this one small warm place.
+
+There is. He raises her knee a little higher, pushes the open blouse back out of their way and puts his mouth to the place his hand warmed. She feels the pressure change when he touches her nipple with the tip of his tongue. She holds still for it, just long enough to find out if he'll do it twice, and then she lifts a hand to show him how much she wants him to.
+
+He lies back a minute later because she asks him to, and because he's curious what she has in mind when she straddles him with the blouse still on one shoulder so all the warmth on that side is trapped. It brushes his chest when she bends down. He puts a hand inside it to touch her back, and she slips her hand down over his hip to draw him nearer. She can feel exactly when they get close enough. There's a small breath against her chin, and she starts to smile before she has even looked at his face.
+
+They make love on the rug in the last of the light. The radio across the street has got to the next song when she lifts her mouth from his for a moment, because she wants to hear herself say his name.
 
 Out loud.
 

@@ -245,7 +245,7 @@ He says it to her.
 
 To Makima. In her office. In front of all of them.
 
-Nobody has ever said *don't* to Makima. Not on this floor. Not in this building. Mau feels it go through the room like a crack going through ice: Himeno's hand going to her mouth, Aki's whole body going rigid, Kobeni's breath stopping, Arai's eyes closing. Power, swaying, with Meowy pressed against her chest, staring.
+Mau has told her to stop before. Usually she knows him well enough to hear why he's saying it. Today the word comes out with a roomful of people listening and she stiffens before she looks at him. He feels it go round the room: Himeno's hand going to her mouth, Aki's whole body going rigid, Kobeni's breath stopping, Arai's eyes closing. Power, swaying, with Meowy pressed against her chest, staring.
 
 And Makima.
 
@@ -413,7 +413,11 @@ Denji, with his fist drawn back to his shoulder, has stopped too. He's staring a
 
 Mau looks at her.
 
-At her face. At what's in it. And he feels, down the link, what's under it, all of it, the whole terrified weight. And under that, in the middle of it, like a stone at the bottom of a river, the thing that made her say it like that. Not *please*. Not *may I*. Not the game they've played since spring, where her orders are how she asks.
+At her face. The fear reaches him while her mouth is still open. Then he takes in what she's just said and his stomach drops. Across the office Makima catches the edge of the desk. He feels the fear rise again when she does. He can't tell whether it came from her that time or whether she's feeling what went through him when she said *order*.
+
+*If he can't.*
+
+That much comes in her voice. He looks at her to see if she's going to finish it.
 
 A real one.
 
@@ -695,7 +699,7 @@ Not *please*. Not *may I*.
 
 An order.
 
-And under it, the reason. He felt the reason. He felt it the way he feels everything she feels: all of it, at once, the whole terrified weight of it. *If it wakes. If he's got nothing between them. If.*
+Across the room she takes a breath. He feels it catch and has to draw one himself. There's still enough fear going between them to give the words their weight, even here at the table, with Denji gone.
 
 *If he can't.*
 

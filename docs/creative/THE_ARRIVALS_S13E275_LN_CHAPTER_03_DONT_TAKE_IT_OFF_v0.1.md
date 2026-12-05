@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 88
 **Source episode:** S13E275
-**Continuity state:** Monday 28 July, day one hundred and fifty-five, from about a quarter to ten until past noon. The third floor, the door shut. Runs alongside Chapter 87 (Denji, the same hours). She picks up her chair and sets it straight and stands behind it with her hands on its back and tries the top-floor voice, and it doesn't come. He doesn't shout; he isn't angry. He's hurt, for the first time in this world, and by the one person he loves, and he doesn't know it yet himself. He goes through it point by point, the way he'd go through a report: you gave me an order, a real one, the first since February; I felt the fear, and under it what I took for its meaning, *if he can't*; everybody else here does what you say, and I'm the one you can't make, and I stay anyway, and this morning you tried; I wouldn't have lost; you didn't ask, you ordered. Then he hears himself, and what's under every point: *you hurt me*. "I didn't know you could do that. I didn't know anybody could." It goes down the link into her, not anger, which she could have stood behind a chair and waited out, but hurt, small and bewildered, from the one thing nothing touches. That is what breaks her. Then she turns on herself: that's what I am; the hand goes out when I'm afraid; it went to you, the one thing I was careful with; I'll do it again; you should go to Division One, I'll sign it; you'd be safer from me. It hurts him more: before she's explained anything, it feels like she's pushing him away. "That's not what I wanted. I didn't say I wanted to go. Don't send me away. Not because you're angry with yourself." She tries to explain and can't, and then can: it erases; if it took him she wouldn't even know there'd been anybody to lose. He listens, this time, without naming it, and understands: it was never *if he can't*; it was *if I lose him*. Down the link fear for somebody and doubt about somebody feel almost the same; he felt the one and named it the other. He goes down on the carpet and holds her and says sorry, he misunderstood. "You can't die," she says, into his shirt. "That's an order." "Okay," says Mau. "I'll try." She can't walk down a corridor like this. Somebody's on the stairs. He calls Beru, and Exchanges: the two of them are on the white sofa at home among eight dogs, and Beru is standing in her office, alone. Kishibe opens the door without knocking and finds a very tall man in gloves setting a fallen chair upright, who bows to him, and goes down into his own shadow, and is gone.
+**Continuity state:** Monday 28 July, day one hundred and fifty-five, from about a quarter to ten until past noon. The third floor, the door shut. Runs alongside Chapter 87 (Denji, the same hours). She picks up her chair and sets it straight and stands behind it with her hands on its back and tries the top-floor voice, and it doesn't come. He doesn't shout; he isn't angry. He's hurt by the person he trusts most and spends the first part of the conversation trying to explain the order before he can name what it did to him. He goes through it point by point, the way he'd go through a report: you gave me an order, a real one, the first since February; I felt both our fears and heard the beginning of a thought, *if he can't*; everybody else here does what you say, and I'm the one you can't make, and I stay anyway, and this morning you tried; I wouldn't have lost; you didn't ask, you ordered. Then he hears himself, and what's under every point: *you hurt me*. "I didn't know you could do that. I didn't know anybody could." It goes down the link into her, not anger, which she could have stood behind a chair and waited out, but hurt, small and bewildered, from the one thing nothing touches. That is what breaks her. Then she turns on herself: that's what I am; the hand goes out when I'm afraid; it went to you, the one thing I was careful with; I'll do it again; you should go to Division One, I'll sign it; you'd be safer from me. It hurts him more: before she's explained anything, it feels like she's pushing him away. "That's not what I wanted. I didn't say I wanted to go. Don't send me away. Not because you're angry with yourself." She tries to explain and can't, and then can: it erases; if it took him she wouldn't even know there'd been anybody to lose. He listens, this time, without naming it, and understands: it was never *if he can't*; it was *if I lose him*. Her fear of losing him and his fear that she doubted him had gone through the link together. He'd taken both for hers. It hurts him to realise what he accused her of while she was trying to tell him why she'd been terrified. He goes down on the carpet and holds her and says sorry, he misunderstood. "You can't die," she says, into his shirt. "That's an order." "Okay," says Mau. "I'll try." She can't walk down a corridor like this. Somebody's on the stairs. He calls Beru, and Exchanges: the two of them are on the white sofa at home among eight dogs, and Beru is standing in her office, alone. Kishibe opens the door without knocking and finds a very tall man in gloves setting a fallen chair upright, who bows to him, and goes down into his own shadow, and is gone.
 
 *When: Monday, July 28, 1997. The third floor, the door shut, from about a quarter to ten. At the same hours, Denji in the streets (Chapter 87).*
 
@@ -73,7 +73,7 @@ That makes her look.
 
 She opens her mouth.
 
-“And under it,” says Mau, “I felt why.” ᴹ
+“And there was something I heard under it,” says Mau. ᴹ
 
 He stops.
 
@@ -83,7 +83,7 @@ He isn't sure he wants to say the next part. He says it anyway.
 
 She goes white.
 
-“That's what was under it,” he says. “I didn't hear it. Thoughts don't pass. But I felt the shape of it. *If he can't. If it wakes, and he's got nothing in the way, and he can't.*” His hands are still flat on the table. “You didn't think I could. So you made sure. In front of all of them. You gave me an order.” ᴹ
+“I heard you think those words. After that there was so much fear it felt like it was coming from both sides.” His hands are still flat on the table. “And you were looking right at me. I thought, *she doesn't think I can handle it*. Then you gave me an order. In front of everyone.” ᴹ
 
 * * *
 
@@ -169,13 +169,15 @@ Without his say. Across her own office. With five words.
 
 He looks down at his hands on the table.
 
-“I didn't know you could do that,” he says. Very quietly. Not to her, really. To the table. “I didn't know anybody could.” ᴹ
+“I didn't know you could do that,” he says. Very quietly. “I didn't know anybody could.” ᴹ
+
+A corner of her cup sticks out from behind the papers on his table. He'd brought it in for her before the meeting and kept it here so the sun wouldn't get on it. He's been looking at it on and off all morning, trying to work out whether he should take it to her. He puts a finger through the handle now. He almost gets up to do it.
+
+“You hurt me, Makima.” His voice catches on her name. He sets the cup back down without having moved it more than an inch. ᴹ
 
 * * *
 
-She feels it.
-
-Not the words. He didn't say the words. The other thing. It goes down the link into her before he can stop it, before he even knows it's going, the way the bank went into him at the top of the slope when he took his glasses off: all of it, at once, with no edge on it.
+She'd felt it before he found the words. All of it, at once, with no edge on it. Then he says her name exactly the way he says it at home, with nobody there to hear it but her, and there's nothing left for her to mistake it for.
 
 Not anger.
 
@@ -185,7 +187,7 @@ It isn't anger.
 
 It's hurt.
 
-Small, and low down, and bewildered, like a dog that's been kicked by the one hand it never once flinched from. Coming up the link at her from a man sitting at a little table with his hands flat on it, who has never in five months been hurt by anything, whom nothing touches.
+Small, and low down, and bewildered, like a dog that's been kicked by the one hand it never once flinched from. Coming up the link at her from a man sitting at a little table with his hands flat on it, whom she held through the worst of March with his shirt stiff from what the train did to him. She knows what it costs him to say he's hurt. She'd never had to hear him say it about her.
 
 Hurt.
 
@@ -261,7 +263,9 @@ He stares at her.
 
 Her voice goes.
 
-“You'd be safer,” she says, and the rest of it comes out in a whisper, as if it's the thing she's most afraid of in the world and she's saying it anyway, to punish herself with it. “From me.” ᴹᵏ
+“You'd be safer,” she says. The rest comes out so quietly he has to look at her mouth to catch it. “From me.” ᴹᵏ
+
+She tries to take her hand off the chair. If she can get to the desk she can put a date on the request. There's a place for her signature. She knows where it is. She can do that much for him, even if it means tomorrow there's nobody at the little table under the window. The thought of that table empty catches in her throat and she can't make it the two steps to the desk.
 
 * * *
 
@@ -327,17 +331,17 @@ She stops.
 
 “I wouldn't even know there'd been anybody to lose,” says Makima. ᴹᵏ
 
+In Tama she'd asked him to say her name once more. He'd had his hand on her cheek when he said it. That had been enough to bring her eyes back to his. What she's trying to tell him now is what it would be like if there were nobody left to say it.
+
 * * *
 
 And he understands.
 
 All of it. All at once. The way you understand the shape of a room when somebody puts the light on, and the things you'd been feeling your way round in the dark turn out to be a chair, a table, a coat on a hook.
 
-It was never *if he can't*.
+He can put the words back where he heard them now. *If he can't.* That part was hers. Then came the order, and with it his own fear that she'd looked at him and seen somebody she couldn't trust. He'd felt her take that fear in. By the time it came back to him he couldn't tell which part had started where.
 
-He felt her fear. That part was true; feelings pass, all of them, all the time. But he felt it from the outside, and he reached for what it meant, and he took the wrong thing. Fear *for* somebody and doubt *about* somebody feel almost the same, down the link. The same cold. The same hand closing. From the outside of a feeling you can't always tell which way it faces.
-
-He felt *I'm afraid* and he named it *I don't believe in you*.
+He'd thought *she doesn't believe in me*. She'd been looking at him and thinking of the flat with two cups and nobody else to drink out of one. Now she has to stop between breaths to get the words out because he sat there and told her what she meant before she'd managed to tell him herself.
 
 It was *I can't lose you*.
 
@@ -373,13 +377,15 @@ She cries into his chest.
 
 Into her hair.
 
-“I'm sorry. I read it wrong. I felt you afraid and I thought you were afraid I'd lose. That you didn't believe I could. You weren't afraid I'd lose.” He holds her harder. “You were afraid of losing me.” ᴹ
+“I'm sorry. I read it wrong. I thought you were looking at me and thinking I couldn't do it. That was what I was afraid you'd think.” He feels her fingers move against his shirt. “You were afraid of losing me.” ᴹ
 
 She nods into his shirt. Once. Very hard.
 
-“And I sat there,” he says, “and I listed things at you. Like a report. When you were—” He stops. “I'm sorry. I should have listened. Before. Not after you'd—not after I'd made you—” ᴹ
+“And I sat there,” he says, “and I listed things at you. Like a report. I saw you trying to get a word in and kept going. I thought if I got the whole thing right you'd understand why it hurt. All I did was tell you what you'd meant before you could tell me yourself.” ᴹ
 
-He can't finish it either.
+He can still feel the ache the order left. It hurts to think of her hearing him say *you didn't believe I could* with everything she'd just watched. He'd made her try to explain the worst thing she could imagine while she could barely get a breath.
+
+“I hurt you too,” he says. “I'm sorry I made you fight to tell me.” ᴹ
 
 “And you're not going to sign anything,” says Mau. “Not for Division One. Not for anybody. I don't want to be anywhere you're not. I'd last a day. I'd be up the back stairs by Wednesday with a cup of tea, pretending I'd come for something else.” ᴹ
 
@@ -529,7 +535,7 @@ He Exchanges.
 
 The office goes.
 
-Not with a sound. Not with light. Just: the carpet under his knees is the carpet, and then it's the white sofa, soft, giving under both of them. The light from the window behind the desk is the light through the arched windows of the living room on the second floor. The smell of the office, paper and ink and the radiator, is the smell of the flat, books and dogs and the dried hydrangea on the shelf.
+Not with a sound. Not with light. Just: the carpet under his knees is the carpet, and then it's the white sofa, soft, giving under both of them. The light from the window behind the desk is the light through the balcony doors in the living room. The smell of the office, paper and ink and the radiator, is the smell of the flat, books and dogs and the green of the stems he trimmed that morning.
 
 The clock on the wall, stopped at ten past four.
 
@@ -537,7 +543,7 @@ Eight dogs lifting their heads off the floor of the hall all at once, and the ol
 
 She's in his arms on the white sofa.
 
-She lifts her head off his chest and looks round. At the room. At the shelves of books and tapes. At the vase with the flaw at the bottom and the hydrangea in it the colour of paper. At the rings on the shelf, side by side. At the bottle from Volnay with the dust on its shoulders.
+She lifts her head off his chest and looks round. At the room. At the shelves of books and tapes. At the vase with the flaw at the bottom and the white head he set in it before work. A scrap of tissue beside it holds the old flower she kept. At the rings on the shelf, side by side. At the bottle from Volnay with the dust on its shoulders.
 
 Home.
 

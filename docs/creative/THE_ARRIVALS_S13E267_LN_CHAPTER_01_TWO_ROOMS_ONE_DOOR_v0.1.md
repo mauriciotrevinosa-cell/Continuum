@@ -19,7 +19,7 @@ Aki arrives second, with the tickets in an envelope, and stands beside her, and 
 
 Then Mau.
 
-From the south end of the concourse, alone, in a light jacket and the dark glasses, with a small bag.
+From the south end of the concourse, alone, in a light jacket and the dark glasses, with a small canvas bag. It has a change of clothes and the towel Makima made him show her before they left. Everything bulkier is in his Inventory. At the station he has both hands where anybody who happens to look can see them.
 
 And four minutes after him, from the north end, alone, in a pale summer dress and a cardigan, with a small bag: Makima.
 
@@ -385,7 +385,7 @@ He puts his hand on his chest.
 
 * * *
 
-*Saturday, midnight. Upstairs.*
+*Sunday, July 20. Just after midnight. Upstairs.*
 
 At midnight the sliding door opens.
 
@@ -421,9 +421,21 @@ He reaches up and takes her face in his hands and pulls her down. She's astride 
 
 “Then you'll have to be very good,” says Makima, and rolls her hips against him, slow and deliberate, and watches him try. ᴹᵏ
 
-They make love on the futon by the open window in a guest house at the end of a bay full of islands, as quietly as two people can, because the walls are paper. Once she has to bite his shoulder to keep a sound in. Once he has to put his hand over her mouth, and she laughs against his palm without making a sound at all. Her other hand stays on the scar the whole time, and the sea goes on below them, and the pine trees on the islands move black against the stars.
+She brings his hand up to her cheek. “If I'm loud,” she whispers, and shows him where, lightly, with his palm across her mouth. ᴹᵏ
 
-Afterwards she lies with her head on his chest and her ear over his heart and her hand still on the long scar, as if holding it closed.
+He moves it aside to kiss her. She gets his lower lip between hers and he makes a small, surprised sound of his own. The look she gives him would have made him laugh anywhere else. Here she has to turn his face into the side of her neck and let him laugh there, where she can feel it but there's nobody else to hear.
+
+They make love on the futon by the open window. When she feels his back tighten she touches the scar again, without taking her eyes off him, and asks with a little tilt of her chin if it's all right. He puts his forehead to hers. Her hand stays there while the sea goes on below them and the pines move black against the stars.
+
+Afterwards she rests with her hand still spread on the scar. He pulls the quilt from where it's bunched at her feet, but she keeps one foot outside in the cool air. From down here she can see the last bit of light on the water through the open window. He draws the quilt up an inch more when she shivers.
+
+“Were you really worried I'd be loud?” he asks, right beside her ear. ᴹ
+
+She lifts her head to look at him. “I was worried *I'd* be loud.” ᴹᵏ
+
+“So was I.” ᴹ
+
+She has to put her face against his chest for a minute. He feels her laugh there. No sound at all this time.
 
 On the other side of the half-open paper door, her futon lies in the dark with the cover turned down, exactly as the old woman left it, all night.
 

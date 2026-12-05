@@ -347,7 +347,7 @@ Kobeni isn't looking at the photographs at all.
 
 She's looking at Mau. Pale. Very still. With the careful stillness. Because she already knows.
 
-She watched him do it. On a red bridge in Matsushima, ten days ago, walking behind him and Makima on to the meeting bridge, and seeing, for one second, the place where two people should have been, holding hands, and wasn't. A stretch of empty bridge with the sun on it. She's watched him do it on the stairs, a dozen times, since. She never said anything. She's never had the clearance.
+She watched him do it. On a red bridge in Matsushima, eleven days ago, walking behind him and Makima on to the meeting bridge, and seeing, for one second, the place where two people should have been, holding hands, and wasn't. A stretch of empty bridge with the sun on it. She's watched him do it on the stairs, a dozen times, since. She never said anything. She's never had the clearance.
 
 “Why aren't you in any of these?” says Himeno. Slowly. ᴴⁱ
 
@@ -639,7 +639,7 @@ She takes his hand. The one that isn't holding the photograph.
 
 They put the photograph of everybody on the shelf.
 
-Not in a frame. They haven't got a frame; she says she'll buy one, a proper one, plain, wood, and he knows she will, tomorrow, at lunch. For tonight she just stands it on the shelf, leaning against the books, between the grey-blue vase with the flaw at the bottom and the papery hydrangea in it, and the rings, side by side, and the bottle from Volnay with the dust on its shoulders.
+Not in a frame. They haven't got a frame; she says she'll buy one, a proper one, plain, wood, and he knows she will, tomorrow, at lunch. For tonight she just stands it on the shelf, leaning against the books, between the grey-blue vase with the flaw at the bottom and the rings. There are new flowers today, two pale green heads going to yellow at their edges. She leaves a space to one side for the lopsided one in the tissue and slides the photograph over a little so she can see the bottle from Volnay on the other side.
 
 All of them. On the blue mat. Under the bridge.
 
@@ -813,7 +813,11 @@ When she finally pulls the cloth off herself, her eyes are wet at the corners an
 
 “I'm *keeping* it,” says Makima, and puts the cloth back in the drawer, not folded, just shoved in, and pulls him down. ᴹᵏ
 
-They make love on the last night of July, with the heat of August already in the air, coming. With the photograph of everybody on the shelf in the other room and the other photograph, the one with her face, on the bedside table under the clock that works, face up, where he can see it.
+She takes his hand and brings it across her to the lamp. He thinks she wants him to switch it off. She puts his hand down beside it and keeps her own over his wrist. In the light he can see two versions of her look straight back at him, the one in the photograph and the one watching to see what he'll do.
+
+He brings his hand back up to her face. The hair there is caught in the corner of her mouth. He puts it behind her ear, then takes a little more of it up so she can lean over him without having to touch it again. She likes how much of his face she can see from here. When he kisses her she can feel the softness of the second kiss coming, because the first one was all for getting her to open her mouth.
+
+They make love on the last night of July with the lamp exactly where it is. In the other room the photograph of everybody is on the shelf. This one can stay where the two of them can see it.
 
 She doesn't hold his face this time. She doesn't hold the tag. She just holds him. All of him. And looks at him the whole time, the way she looks in the photograph. Without the hand over his eyes. Without anything.
 

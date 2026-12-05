@@ -389,13 +389,23 @@ She doesn't let him tie it a third time.
 
 She takes her hand away from the front of the yukata. The white cotton opens. She takes his hands and puts them inside it, on her, at the waist, where the obi was, and leans into them, and kisses him in the hall in front of the mirror with eight sleeping dogs in a heap at the other end, and the yukata goes, slowly, off her shoulders, and his goes, and she's pulling him towards the bedroom by the chain, walking backwards, and the white cotton with the blue flowers and the one pink one is lying in the hall on top of the blue obi in a soft heap, very carefully, because even now, even like this, she stops at the door of the bedroom and looks back at it on the floor to make sure it isn't creased.
 
-They make love with the window open and the city loud outside and her hair everywhere and her mouth saying *again* into his shoulder, and meaning something else.
+At the bed he puts the chain out of the way on the table. She looks up at the gap it leaves and touches it with two fingers, just barely, before she takes over getting them both under the covers. They tangle the top sheet. He gives it a tug and pulls the edge right under one of her knees, which leaves her stuck halfway across him until they can stop laughing long enough to get her free.
+
+Once she's free, she takes his wrist and brings his hand to the warm stripe the obi left round her waist. The mark is still there when he runs his thumb across it. She puts her chin against his shoulder to see how long she can pretend that doesn't do anything to her. He feels her lift into his hand before she has time to tell him.
+
+“I haven't got another knot to tie,” he says. ᴹ
+
+“I know.” She puts his hand back when he starts to move it. “We got past that bit.” ᴹᵏ
+
+He kisses her neck again, from in front this time, where she can turn into it and feel the bare skin at his throat without the chain between them. Her fingers travel down his back until she can draw him closer. She tells him she'd like him there and stays with her mouth against his shoulder while he settles into the space she's made.
+
+They make love. She says *again* once more, and then laughs a little when he lifts his head, because they both know what she means this time.
 
 * * *
 
-Afterwards she lies on him in the dark.
+Afterwards she tries to untangle the sheet while there's still enough light coming in to see which way it goes. Mau finds the same trapped corner underneath her knee and frees it with one pull. She takes it off him and puts it back, properly this time, over both of them. From there it's an easy thing to get her mouth against the back of his neck and kiss him the way he kissed her when he took her obi off. He goes very quiet. She feels it in his shoulder before she hears him miss a breath.
 
-“That didn't count,” she says. ᴹᵏ
+“That was for the knot,” she says, and settles down against him again. “And tonight didn't count.” ᴹᵏ
 
 “No.” ᴹ
 
@@ -403,7 +413,7 @@ Afterwards she lies on him in the dark.
 
 “Saturday's the first time,” says Mau. ᴹ
 
-She's quiet for a while. Her hand on the tag.
+She's quiet for a while. Her hand finds the spot where the tag usually lies. She follows the warm skin with one fingertip and thinks about the stretch of bare neck she had under her mouth.
 
 “You tied it well,” she says. ᴹᵏ
 

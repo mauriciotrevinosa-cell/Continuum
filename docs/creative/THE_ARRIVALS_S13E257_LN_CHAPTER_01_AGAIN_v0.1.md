@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 63
 **Source episode:** S13E257
-**Continuity state:** Sunday 6 July, day one hundred and thirty-three. One month since the bar with four stools. She wakes first and counts: thirty days, because June has thirty, so it's a month today and not tomorrow, and she's been sure of it since Friday. She has a present ready and is afraid he's forgotten; he hasn't, and he won't tell her what he's planned. She sends him for breakfast from the shower. The rain doesn't touch him on the way; the bean-jam buns do, because he lets them. Her present: a dog tag from the shop where the dogs' tags are made, on a steel chain, stamped MAU on one side and IF FOUND RETURN TO MAKIMA on the other. He puts it on and doesn't take it off. A Sunday of nothing much, with eight dogs and the rain: the race tape from France again, her feet in his lap, the dried hydrangea on the shelf gone the colour of paper. At eight he takes her back to Golden Gai, up the ladder of a staircase, to the four stools and the old woman and the record player. Nobody else this time. He asks her again, because she said "Again" a month ago, and he means to ask her every month. She makes him say it twice. The old woman takes down two glasses and then a third, and the bottle with the dust on its shoulders. Home through Shinjuku in the rain on his back, under the umbrella she holds over both of them, though it can only keep her dry. In bed the tag is cold against her and she won't let him take it off; they make love, and afterwards she holds it in her fist and falls asleep like that.
+**Continuity state:** Sunday 6 July, day one hundred and thirty-three. One month since the bar with four stools. She wakes first and counts: thirty days, because June has thirty, so it's a month today and not tomorrow, and she's been sure of it since Friday. She has a present ready and is afraid he's forgotten; he hasn't, and he won't tell her what he's planned. She sends him for breakfast from the shower. The rain doesn't touch him on the way; the bean-jam buns do, because he lets them. Her present: a dog tag from the shop where the dogs' tags are made, on a steel chain, stamped MAU on one side and IF FOUND RETURN TO MAKIMA on the other. He puts it on and doesn't take it off. A Sunday of nothing much, with eight dogs and the rain: the race tape from France again, her feet in his lap, a fresh pale green hydrangea in the vase and the dried lopsided one in tissue by the book. At eight he takes her back to Golden Gai, up the ladder of a staircase, to the four stools and the old woman and the record player. Nobody else this time. He asks her again, because she said "Again" a month ago, and he means to ask her every month. She makes him say it twice. The old woman takes down two glasses and then a third, and the bottle with the dust on its shoulders. Home through Shinjuku in the rain on his back, under the umbrella she holds over both of them, though it can only keep her dry. In bed the tag is cold against her and she won't let him take it off; they make love, and afterwards she holds it in her fist and falls asleep like that.
 
 *When: Sunday, July 6, 1997. Home, then Golden Gai. The Tokyo team got back from Kyoto last night; Denji spends the day at Aki's with a plaster on his forehead, telling Power about the dinner he's been promised.*
 
@@ -173,7 +173,7 @@ Beru takes the dogs out at noon in the rain, and they come back in a wet stamped
 
 In the afternoon she falls asleep in the middle of a sentence with her head on his chest and her hand over the tag. He doesn't move for two hours. He watches the rain on the arched windows and the clock that stopped at ten past four before either of them came here and the shelf with the vase on it.
 
-The hydrangea's dry now. The lopsided one, the last one, the colour of a bruise. It's gone papery all through, the way the flower woman said it would, and it hasn't fallen apart. It stands in the grey-blue vase with the flaw at the bottom, beside the rings and the bottle from Volnay with the dust still on its shoulders, and holds its shape. She won't throw it away. He knows she won't. Next to it the regulations manual from 1989 with three pink flowers pressed in the middle, and the two race tapes on top to keep it heavy.
+The pink head he'd made on Tuesday was beginning to tip as he brought the buns in this morning. He changed it for a pale green one while she was in the shower, before she had to clear anything off the wood. It's in the grey-blue vase with the flaw at the bottom. The lopsided one she kept from the night of the vase is dry now. She's laid it beside the book in a fold of the tissue from the flower stall, where it can hold its shape. Nobody moves it to make room for anything else. Inside the book are three pressed pink florets. One page over is the note about the white ones. She always puts the race tapes back after she closes the book.
 
 A shelf of small things that won't come home with them.
 
@@ -353,7 +353,21 @@ She turns round. The dress slides off her shoulders and catches at her hips, and
 
 His hands find her waist, and the long line of her back, and then, because she takes one of them by the wrist and puts it there, the warm weight of her breast, and she breathes out against his mouth a sound she has never once made on a stool in Golden Gai.
 
-They make love with the rain loud on the arched windows and the tag between them going warm, and she says his name and then she says something into his shoulder that isn't his name and isn't Japanese and isn't anything, and afterwards she lies on him with her ear to his heart and the chain wound twice round her fingers.
+At first the tag is cold between them. She slips a finger under it to lift it away from her breast and leaves just enough space for his mouth in its place. Mau watches her chin come up. One of her hands is still at his neck, fingers spread, and he can feel exactly when they stop resting there and start drawing him closer.
+
+He gets his mouth free long enough to say, “You gave me that so I wouldn't get lost.” ᴹ
+
+“I know where you are.” ᴹᵏ
+
+She lets the tag drop when he moves up to kiss her. It lands warm this time. She goes to catch it again. He gets there first and holds it flat under his palm.
+
+“Ask nicely.” ᴹ
+
+“May I have it back?” ᴹᵏ
+
+He kisses her with his hand still covering it. She's free to take it at any time. She waits until he starts to get distracted, until she can feel against her thigh exactly what he's giving his attention to now. Then she gets the edge of the tag under two fingers and draws it out. He folds his hand round her hip and puts the other one where he caught her watching it a moment ago. She has the tag, but she's too busy asking him to move his thumb one more time to make much of it.
+
+They make love with the rain loud on the arched windows. Later she has the tag flat in her palm between them. She turns it over to read the other side and feels it start to slide. He puts his hand beneath hers before it can fall. She puts it back on his chest herself and smooths the little red pressure line the chain left over his collarbone. There's one on her wrist too. He puts his lips against hers when she shows him. It's a slow kiss this time. She's still smiling when he lets her get comfortable again.
 
 “One month,” she says, into his chest. ᴹᵏ
 

@@ -11,15 +11,15 @@
 
 “Good morning, attaché,” says Makima. ᴹᵏ
 
-She's at the kitchen table in his shirt with her hair down and a cup of coffee he made her, and she says it in the voice. The top-floor voice. The one she uses for ministers.
+She's at the kitchen table with her hair down and a cup of coffee he made her, in the blue shirt that keeps moving from his side of the wardrobe to hers. She says it in the voice. The top-floor voice. The one she uses for ministers.
 
 Mau stops in the kitchen doorway.
 
 “Good morning,” he says carefully. ᴹ
 
-She turns a page of the newspaper.
+She turns a page of the newspaper. He goes to the counter, where he's left his coffee in the orange mug she offered him the day they bought it. He'd picked it up in the shop and looked from the glaze to her eyes so plainly that she hadn't bothered asking why he liked it.
 
-He goes to the counter. He makes toast. The dogs come and sit in a semicircle round his feet, all eight of them, the way they do every morning, in case.
+He makes toast. The dogs come and sit in a semicircle round his feet, all eight of them, the way they do every morning, in case.
 
 When he turns round with the plates, he sees his coat.
 
@@ -81,7 +81,7 @@ He goes very still.
 
 He lets out a breath.
 
-So that's the shape of it. It's not thoughts. It's never been thoughts. It's what he feels, all the time, whether he wants her to have it or not; and what he says to her, when he means to say it. In between, there's a gap. A small one. Just big enough to hide a plan in, as long as he doesn't hide the fact that there's a plan.
+She got his nerves, all of them, and even how hard he was trying. The three words were clear as anything in his head. Here in the car, this morning, she'd heard none of them. He could still ask her the way he wanted to.
 
 **Are you going to ask me what it is?** he says. ᴹ
 

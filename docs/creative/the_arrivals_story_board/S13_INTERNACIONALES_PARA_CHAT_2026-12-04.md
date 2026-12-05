@@ -79,7 +79,7 @@ Mauri pidió una pasada completa de romance y salseo en V88–V89, aplicando la 
 - **Mau es híbrido por el contrato con Makima.** Ella controla el caos dentro de él a cambio de salvarle la vida. Ninguno de los dos lo recuerda en Reality, y de ahí nace el link. Son un cuerpo con cuatro: Mau, Makima, Noise y Ciel.
 
 ### La guía de intimidad completa
-Copia de [S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md](S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md). Si cambia, manda la guía.
+Copia de [S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md](S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md). Si cambia, manda la guía. La revisión posterior al 4 de diciembre usa el [archivo de muestras aprobadas y variantes](S13_MAU_MAKIMA_INTIMIDAD_MUESTRAS_2026-12-04.md) como mínimo y parte desde V89 #36.
 
 **Fecha:** 2026-12-03. **Para:** Claude y Chat, antes de escribir cualquier escena íntima de Mau y Makima en Reality.
 **Origen:** Mauri pidió más picante y menos vainilla ("son dos adultos, no hay necesidad de tenerlo vainilla"). Chat señaló que el foreplay de Claude se repetía. Se midió V89 y se confirmó: "slowly, the..." aparece 23 veces, "with the window open" 17, "tag in her fist" 8, "ear on his heart" 7, y "la jala de la cadena" sale en ocho capítulos.

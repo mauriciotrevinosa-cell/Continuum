@@ -103,7 +103,35 @@ Then she puts the cup down on the boards beside the rug, very carefully, upright
 
 She reaches over and undoes the top button of his shirt. Then the next. She's in his other one, the white one, and nothing else, and when he puts his hand on her waist through the cotton she breathes in and closes her eyes, and then opens them again, because she wants to see. She pushes his shirt off his shoulders. He finds the hem of hers, and she lifts her arms, there on the rug, under the arched window, and it goes on the boards beside the cup.
 
-They make love on the faded rug in the middle of the long empty room, in the grey afternoon, with the rain coming down the three arched windows and the clock outside saying ten past four, unhurried, the way you can when there's nowhere to be and nobody in Tokyo. It's the room's first afternoon. She tells him so, afterwards, lying on his chest with the rain loud on the glass.
+Makima takes him by the waist to pull him towards her, and the rug goes with them for half an inch. She stops him long enough to work her heel underneath the fold and kick it flat. Mau kisses the underside of her breast while she's doing it. The heel slips. She flattens the fold properly this time and looks down at him.
+
+“You could wait until I've finished.” ᴹᵏ
+
+“I could.” He puts his cheek against her ribs and waits so sweetly and so still that she has to laugh. Then she puts her foot flat on the floor, draws his face back up with a hand in his hair, and asks him to do it again. ᴹ
+
+There's a long stretch of afternoon after that. She has him do it again as promised. The next time his mouth moves higher she keeps her hand in his hair and uses the free one to find his wrist. She brings his fingers down to the inside of her thigh. He opens his mouth to ask her something.
+
+“Tell me what it looks like from there,” she says first. ᴹᵏ
+
+He looks at her face before he looks at her leg. The smallest lift of his fingers sends a shiver from her hip into her belly. He tells her where he can see it start. She says she felt it somewhere else first. This time she moves his fingers where she means so he can tell her what he sees there. When his thumb reaches her clit, she pushes into the heel of his hand. He tries the same pressure twice before he changes it. The second time he tells her in advance when he's going to move. She still loses part of her breath.
+
+“Would you like me to stop talking?” he asks. ᴹ
+
+She opens her eyes. “Only when I tell you to.” ᴹᵏ
+
+He keeps talking. She lasts about another minute before she decides she wants to find out if he likes it too.
+
+Then she has him on his back, with her thighs braced either side and a hand flat on his stomach. He can see her looking at the shape his ribs make when he breathes. When she tells him exactly which muscles moved under her palm, he laughs. She turns that palm and lets it move lower, and the laugh breaks off in the middle. She gives him a chance to ask her to stay there. He has to take a breath before he can. She stays exactly where he asked until he lifts his hips to show her that he wants something else.
+
+They make love on the rug. Later he goes looking for the shirt and finds it half under the cup. He gets the cloth free without tipping it. Makima gets up onto one elbow long enough to use the clean sleeve to wipe her hand and then holds it in front of him.
+
+“Which of us has to do the laundry?” ᴹᵏ
+
+“You said this room was ours.” ᴹ
+
+She hands him the shirt with great care. “Then you may wash your half.” ᴹᵏ
+
+He puts it out of reach and lies back down on the wrong end of the rug, where the boards are cool against his back. She moves across to be nearer him. Her foot finds the bunched fold she worked so hard to straighten. She works it flat with her heel a second time, then hooks it back up so it lies against the side of his leg and keeps the draught off both of them. The cup is still upright. It's the room's first afternoon. She tells him so.
 
 “This is what it's for,” she says. ᴹᵏ
 
@@ -123,7 +151,7 @@ The rain has stopped. It's very quiet.
 
 She waits.
 
-He watches the air under the cup. The mana coming through from him to her, through the gap in the bank, going toward the place a hand's width down, slowing—
+He watches the air under the cup. The cursed energy coming from him through the link, catching on the thin edge of a fold a hand's width down—
 
 And something sits up.
 
@@ -143,7 +171,7 @@ She's standing on the rug with the cup at arm's length, waiting, and down the li
 
 Not gone. Not like the train, the silence, the half-second when the link went dead and he thought she was. He's there. She can feel the shape of him. But all of him, all at once, every part of him that's always there at the edge of her, warm, close, the way the dogs are there in the next room, has gone west. Four hundred kilometres. Down a thread into a dark place full of running water, into a shadow on a wet rock, into a hand.
 
-He's sitting by the door with his eyes open. There's nobody behind them.
+He's sitting by the door with his eyes open. She says his name and one of his fingers moves on his knee. The rest of his attention is on a girl standing in a ravine.
 
 The room goes thin.
 
@@ -263,81 +291,27 @@ She puts her hand flat on his chest, over his heart, where she puts it.
 
 * * *
 
-*Later. The room inside him.*
+*Friday, July 4. Later. The third floor.*
 
-“It answered something,” says Ciel. ᶜ
+Makima brings the chipped cup back after she's washed the blood off. Ciel asks her to find the little notebook by the lamp. Makima sits on the rug and marks down ten seconds, possibly more. The eighteenth is on the facing page, next to a sketch of the vase.
 
-She has the paper out. She's written *July 4, 11:07 p.m.* at the top, and drawn the cup, carefully, and beside it, in her neat hand, *10 s+*. Under it there's another drawing, older, from the twentieth of June: the vase. *2 s.*
+**What were you looking at when you let go?** asks Ciel. ᶜ
 
-Makima sits across the table from her in the shirt she isn't really wearing in here, with her hands round a cup of tea that doesn't exist.
+Makima turns her cup in her hands. **Him.** ᴹᵏ
 
-“You said that last time,” she says. ᴹᵏ
+**You were looking at the vase the first time. Last night you were trying to make the cup drop in the right place. What were you trying to hold tonight?** ᶜ
 
-“I've got more than two seconds now,” says Ciel. ᶜ
+There's rain collecting on the outside of the window. She watches a drop gather at the sill and stop there. **The room,** she says, finally. **He was holding them. Kobeni and Denji. And I'd been looking at him sitting here thinking how empty it would be if he wasn't in it. I wanted it to be here when he came back.** ᴹᵏ
 
-She looks at the two drawings side by side.
+Mau has come to sit on the rug with her. He runs one finger over the chipped rim where the cup was in the air. **You were still holding it when I got here.** ᴹ
 
-“The vase,” she says. “Your hand came up. You didn't decide. The dog's tail took it off the shelf, and something of yours went out to hold it.” ᶜ
+**And she lowered it,** Noise says. **Next time stop before the blood.** ᴺ
 
-“I know.” ᴹᵏ
-
-“And tonight he went. All of him. Four hundred kilometres. And you let go of the cup without deciding, and it held. And it held the whole time he was gone.” ᶜ
-
-Makima is very still.
-
-“It doesn't answer you telling it,” says Ciel. “It never has. I thought at first it answered fright. The vase falling. It doesn't. Or not only.” She taps the two drawings. “Both times, you were holding something up for somebody else. Not for you. The vase was his. He brought the flower. And tonight—” ᶜ
-
-She stops. She looks at Makima across the table.
-
-“What were you holding tonight?” says Ciel. ᶜ
-
-Makima looks at her tea.
-
-It takes her a long time to answer. Mau, sitting on the edge of the table, can feel her find it, slowly, the way she finds the hole in a report, except this time it isn't a hole.
-
-“The room,” she says. ᴹᵏ
-
-Ciel waits.
-
-“He was holding them,” says Makima. “Kobeni. Denji. All of them. Four hundred kilometres away. All of him was there.” She turns the cup that doesn't exist. “And the room went thin. Without him in it. Like it used to be. Before.” ᴹᵏ
-
-She looks up at Mau.
-
-“So I held it,” she says. “The room. While he was gone. So he'd have somewhere to come back to.” ᴹᵏ
-
-Nobody in the room inside him says anything for a while.
-
-Noise, at the window with his hands behind his back, turns his head.
-
-“The body held,” he says. “Ten seconds. More. It didn't like it. It held.” ᴺ
-
-“The blood,” says Makima. ᴹᵏ
-
-“Is the body not liking it,” says Noise. “It'll get used to it. A little. You'll bleed less. You won't stop bleeding altogether if you push it.” ᴺ
-
-Makima nods.
-
-She looks at the drawing of the cup.
-
-“I don't think I've ever held anything up for anybody,” she says. Not to Ciel. Not to Noise. To the table. “Not once. Everything I ever held, I held because it was mine. I took hold of it. I kept it.” ᴹᵏ
-
-“You held Himeno up,” says Mau. ᴹ
-
-She looks at him.
-
-“That was for you,” she says. ᴹᵏ
-
-“That's what Ciel means,” says Mau. ᴹ
-
-Makima looks at him for a long time across the table in the room inside him, and then at the two drawings, the vase and the cup, side by side in Ciel's neat hand.
-
-Then she reaches over and takes Ciel's pen, without asking, which nobody does, and writes underneath the two drawings, small:
-
-*For somebody.*
+Makima puts the cup down. She writes *for somebody* beneath the time, then closes the book herself. She's done with the cup tonight.
 
 * * *
 
-*Friday night. Home.*
+*Saturday, July 5. Two in the morning. Home.*
 
 She doesn't let go of him all night.
 
@@ -359,17 +333,25 @@ Some time after two she wakes, and he feels her wake, and feel for him, and find
 
 He did. Coming back up the long thread from the west, out of the ravine, out of Kobeni's shadow, he felt it before he saw the cup: a room, held. Kept warm. Kept the same. A place to come back to, with somebody standing in the middle of it.
 
-She kisses his neck. Then his jaw. Then, more awake, his mouth, and her hand comes out of his shirt and goes to the buttons instead, and she's pulling the blanket over both their heads in the dark, and he lets her have the shirt, and she lets him have hers, and they make love under the blanket at two in the morning with the dogs grumbling at the foot of the bed, slowly, holding on, as if each of them is holding the room up for the other.
+She kisses his neck, and then finds his jaw by following it with her nose in the dark. His mouth is warm from sleep. He put his glasses away after he came back. If she wanted the light she'd have to reach over him for it. She puts her hand into his shirt instead, flat over his breastbone, until she can feel him warm all the way through.
+
+He draws the blanket up over the backs of their heads. It makes a small, airless room until she laughs against his mouth and he has to lift an edge to let both of them breathe. She catches his free hand and puts it beneath her shirt, against her back, where she found it wanting to go all evening. He stays there until she rolls a little towards him to see what he'll do with the room she gives him.
+
+“Would you come closer?” she asks. ᴹᵏ
+
+He pulls his shirt off and finds the hem of hers caught between them. She lifts an elbow to let him get it free. What she wanted was to feel him nearer. She can count every breath with the palm she puts back against his chest. When he kisses her again, she presses her knee against his leg and asks him to stay just like that until she tells him to move.
+
+They make love under the blanket with the dogs grumbling at the foot of the bed. Afterwards he eases her hair out from under his shoulder and props the cover up so she can feel the cool air on her face. She checks the floor with one bare foot. It's cold enough that she draws the foot back in at once and fits it between his ankles. He opens his eyes at that. She asks if he needs her to move it. He holds her feet between his until they're warm.
 
 * * *
 
 *Saturday, July 5. The third floor.*
 
-She does it again in the morning, on purpose.
+After breakfast she takes the cup upstairs to try Sky again. This time she means to hold it up without moving a hand.
 
 He watches. She stands on the rug in his shirt with the cup, and she doesn't wait for the air this time, and she doesn't tell it. She looks at him. Sitting by the door. With his glasses off and the morning coming grey through the arched windows behind her.
 
-He can feel what she's doing. She's thinking about him coming back. About the door. About somewhere to come back to.
+He sees himself in the doorway from where she's standing. For a moment he's looking at himself through her eyes, coming back into the light last night. He feels where she sets the fold beneath the cup before her fingers open.
 
 She lets go.
 

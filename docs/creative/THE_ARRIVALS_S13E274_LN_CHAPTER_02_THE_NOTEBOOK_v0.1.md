@@ -219,7 +219,7 @@ Denji looks at her.
 
 He sits on a bench by the river with the notebook on his knee.
 
-He's never written anything down in his life. Not on purpose. He signed things in the yakuza's office when they told him to. He wrote his name on the forms at Public Safety, badly. He wrote DATE WITH MAKIMA-SAN on a yellow strip of paper in the canteen three weeks ago, so hard the pen went through.
+Nobody has ever given him a notebook to keep his own thoughts in. He signed things in the yakuza's office when they told him to. He wrote his name on the forms at Public Safety, badly. He wrote DATE WITH MAKIMA-SAN on a yellow strip of paper in the canteen three weeks ago, so hard the pen went through.
 
 He opens the notebook to the first page.
 
@@ -291,7 +291,7 @@ He looks at the river. At the boats. At the families on the other bank, and the 
 
 And he works it out.
 
-All by himself. Sitting on a bench by the river with a notebook with a cartoon dog on it on his knee. He's never worked anything out before. Aki works things out. Himeno. Kishibe. Makima-san. Not him. He just does things, and finds out afterwards what they were.
+All by himself. Sitting on a bench by the river with a notebook with a cartoon dog on it on his knee. Aki could go through what happened with him and pick the holes in it. Himeno could. He wants to work through this one before either of them sees the page.
 
 But he works this out.
 

@@ -435,9 +435,9 @@ He gives her the rest of his weight a little at a time. She can feel where his b
 
 “Where's the key?” she asks softly. ᴹᵏ
 
-“In my trousers.” He opens his eyes. “Do you want it back?” ᴹ
+“In my Inventory.” He opens his eyes. “Do you want it on the hook when we're home?” ᴹ
 
-“I'm deciding where to put a hook.” ᴹᵏ
+“I'd like it by the door when you're here.” ᴹᵏ
 
 She feels his laugh in her ribs before she hears it. He moves his hand a little higher on her back, until she can let her own shoulder down. The lamp is still on. She can see herself reaching across him to turn it off. She waits. The weight of him changes one more time as he falls asleep, and she's awake long enough to feel all of it.
 

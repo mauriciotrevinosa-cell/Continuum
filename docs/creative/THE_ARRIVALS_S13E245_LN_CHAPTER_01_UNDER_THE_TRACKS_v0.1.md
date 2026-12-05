@@ -277,9 +277,23 @@ It isn't a decision. They come in wet, or she comes in wet, the rain having got 
 
 She drops the coat on the floor.
 
-He takes her shirt off her there, by the shelves, the buttons wet under his fingers, and she doesn't let him get past the third before she's pulled his collar open and put her mouth to his throat and said *my boyfriend* against his skin, quietly, as if she's still testing it, and it still works. He backs her into the shelves. Books shift behind her. She laughs, low, and hooks one bare foot round the back of his knee to keep him exactly there, and his hands go in under the open shirt, to the warm damp skin at her waist and up over her ribs, and she arches into them with her head back against a row of films she's watched alone more times than she can count. Her skirt. His shirt. The rug by the low glass table, and the dogs getting up off it in a body and going to the kitchen without being asked, because by now they know.
+He starts on her shirt there by the shelves. The buttons are wet under his fingers. She doesn't let him get past the third before she pulls his collar open and puts her mouth to his throat and says *my boyfriend* against his skin, quietly, as if she's still testing it. He backs her into the shelves. Books shift behind her. She laughs and hooks one bare foot round the back of his knee to keep him there. His hands go in under the open shirt and she arches into them against a row of films she's watched alone more times than she can count. The dogs get up off the rug in a body and go to the kitchen.
 
-They make love on the rug among her shelves, with the rain on the balcony doors and the lamp off and the whole wall of her books and her films round them in the dark, every one of them something she read or watched alone.
+When they get down to the rug, Mau is still on the button she didn't let him finish. He kisses her just below it. She slips a hand inside his open shirt so she can feel his shoulders move when he kisses her again, lower. Somewhere behind his heel a dog's claws click twice on the kitchen tiles and stop.
+
+“My boyfriend,” he says, lifting his head. “You've been waiting all day to say it in here.” ᴹ
+
+“I've said it in here before.” She catches his look. “To the dogs. They were very discreet.” ᴹᵏ
+
+He laughs, which lets her get him on his back. She takes her time opening the two buttons that still hold his shirt closed, because now he's the one waiting to be touched and she wants to see how long he can wait. The answer is until her lips actually reach the skin she's uncovered. His back lifts off the rug. She puts a hand under it, feeling the curve he's made for her, and looks up to see him watching.
+
+“What are you doing down there?” ᴹ
+
+“Finishing my buttons.” ᴹᵏ
+
+“You're nowhere near the buttons.” ᴹ
+
+She raises her head to check. Her palm is well below the last one and she's holding very still, because of the face he'll make if she moves it. She waits until he meets her eyes and then moves it, just a little. His head goes back into the rug. She gets up enough to kiss him, tasting the hint of sweet cream from the castella when his tongue finds hers. He reaches down to finish the rest of her buttons himself. They make love among the shelves, with the lamp off and the whole wall of books and films round them, every one of them something she read or watched alone.
 
 Afterwards she lies there with her head on his arm, looking up at the shelves.
 

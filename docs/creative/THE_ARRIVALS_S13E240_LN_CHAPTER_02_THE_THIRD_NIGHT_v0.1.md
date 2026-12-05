@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 42
 **Source episode:** S13E240
-**Continuity state:** Friday, June 13, day one hundred and ten. Morning: Mrs. Okada at the door with grilled eel "for your husband," and a look. At headquarters Kishibe, passing the office door, says "Third night, Mrs. Tanaka," and keeps walking: he has read the lease. Night: they go to sleep holding hands, as the woman from 410 asked. At ten past three Mau, awake, sees it in the doorway: the outline of a person with nothing inside, like a hole cut in the dark the shape of somebody you know. It can't touch either of them; it doesn't need to. Makima wakes, and for two seconds she looks at him and doesn't know who he is. Her hand never lets go. Through the link, the feeling knows him when her face doesn't. He does what he promised at the sink and says her name out loud, and asks her again, twice. She comes back. Then she looks at the thing in the doorway, and says she doesn't want this one, and Mau takes it apart with Shrine without waking the block. At dawn the woman from 410 knocks: her husband woke at three and asked her why the curtains weren't yellow.
+**Continuity state:** Friday, June 13, day one hundred and ten. Morning: Mrs. Okada at the door with grilled eel "for your husband," and a look. At headquarters Kishibe, passing the office door, says "Third night, Mrs. Tanaka," and keeps walking: he has read the lease. Friday night they lie down holding hands. At 3:10 a.m. on Saturday the Devil sees them and tries to retreat. Mau bends its view from the threshold with Sky and Limitless. It senses him anyway and briefly obscures Makima's recognition of the face in front of her. Infinity stops its hand. Mau drops Sky, keeps Infinity up and pins the Devil with killing intent. Makima wakes, and for two seconds the face feels like a stranger's. Her memories and the link remain intact. Her hand never lets go. Through the link, the feeling knows him when her face doesn't. He does what he promised at the sink and says her name out loud, and asks her again, twice. She comes back. Then she looks at the thing in the doorway, and says she doesn't want this one, and Mau takes it apart with Shrine without waking the block. At dawn the woman from 410 knocks: her husband woke at three and asked her why the curtains weren't yellow.
 
 *When: Friday, June 13, 1997. Tama New Town, then Public Safety headquarters.*
 
@@ -19,7 +19,7 @@ She has a covered dish in both hands, the kind you'd carry to a neighbour. She's
 
 “For your husband,” says Mrs. Okada. ᵒᵏ
 
-And she looks past Makima, into the flat, at Mau, who is standing in the kitchen doorway in his socks with a cup of tea, and she gives him a look. It's a very short look. It's a look that has been married for thirty-eight years and has lived beside a thin wall for fifty, and it says, perfectly plainly and without the least embarrassment, *eel is for stamina, young man, and from what I heard last night you'll be needing it*.
+She looks past Makima into the flat, straight at Mau in the kitchen doorway with his socks and his tea. She hums the first few notes of the song about the harbour as she takes one hand off the dish. Then she gives him a look which, from a woman who's been married for thirty-eight years, needs no translation. *Eel is for stamina, young man, and from what I heard last night you'll be needing it.*
 
 Then she pats Makima's hand, the one with the ring, and goes back into 304, and closes the door.
 
@@ -55,27 +55,7 @@ And keeps walking.
 
 Makima, at her desk, doesn't look up. Her pen doesn't stop. She goes on writing in exactly the same hand at exactly the same speed, and the footsteps go away down the corridor and round the corner and are gone.
 
-**He's read the lease,** says Mau. ᴹ
-
-**Yes.** ᴹᵏ
-
-**He wanted us to know he'd read it.** ᴹ
-
-**Yes.** She writes another line. **He's telling me he knows. He's telling me he's not going to say anything. He's telling me he wants me to know that it's his choice not to.** ᴹᵏ
-
-**Is that a threat?** ᴹ
-
-Makima thinks about it.
-
-**No,** she says. **It's Kishibe.** ᴹᵏ
-
-She writes another line.
-
-**He's the only person in this building who makes jokes at me,** she says. She's quiet for a moment. **I don't think anybody else would dare.** ᴹᵏ
-
-**Do you mind?** ᴹ
-
-**No,** says Makima, and Mau can feel, under it, that this is true, and that it surprises her. ᴹᵏ
+Makima puts the cap on her pen. She opens the night log and moves the latest call from 410 to the top of the page. The husband was seen on the stairs at two in the morning, looking for a door he had lived behind for months. She reads the time out to Mau and asks him to put the log by his side of the futon.
 
 * * *
 
@@ -103,9 +83,15 @@ She looks at him in the dark. He can see her perfectly; the glasses are on the f
 
 **I'm frightened,** says Makima. ᴹᵏ
 
-It's the first time she's said it.
+He holds her hand tighter. She turns his ring with her thumb as far as it'll go before his finger turns with it.
 
-He doesn't say *I know*. He doesn't say anything clever. He just holds her hand tighter.
+**She said he makes her tea,** says Makima. **He knows she's his wife. He's seen the photographs. And he still makes it for her like she's a guest.** ᴹᵏ
+
+He waits. She looks up from his hand.
+
+**What if it's you?** she asks. **What if you wake up and you're kind to me like that?** ᴹᵏ
+
+He doesn't say anything clever. He puts her hand flat against his chest and keeps his over it until she can feel him breathe.
 
 **I'm here,** he says. ᴹ
 
@@ -115,7 +101,7 @@ After a long time, she sleeps.
 
 * * *
 
-*Ten past three.*
+*Saturday, June 14. Ten past three. Flat 305.*
 
 He sees it in the doorway.
 
@@ -125,25 +111,23 @@ Then with his eyes.
 
 It's standing in the doorway between the bedroom and the other room. It's the shape of a person. That's all. Just the shape. An outline, a little taller than a man, with arms and a head, and inside the outline there's nothing. Not black. Not dark. Nothing. As if somebody had cut the shape of a person out of the night with very sharp scissors and taken the piece away.
 
-He looks at it, and it looks like somebody.
+It looks like somebody. The blank where its face should be keeps almost settling into one he knows.
 
-That's the horror of it. He can see it doing it. It hasn't got a face, but the not-face is doing something, shifting, the way a word you can't quite remember shifts in your head. It looks like somebody you know. Somebody you knew once. Somebody you'd recognise if you could just get a little closer.
+Then the shape tilts towards the futon, catches sight of her and recoils so fast it strikes the jamb. The outline folds in on itself. Its head turns back towards the hall. When it finds Mau looking at it, its shoulder flattens against the frame, the way a cat tries to make itself small when it can see a dog at either end of an alley.
 
-It doesn't come any closer.
+**In the doorway,** Mau tells her. **Stay where you are.** ᴹ
 
-It stands in the doorway with no face, and turns the place where its head should be, slowly, from him to her.
+Makima's thumb moves once against his. As far as the thing can see, she's still asleep.
 
-* * *
+Mau folds the angle from the threshold with Sky and lets Limitless carry the view around his side of the futon. From where it stands, there is a woman on the mat and bare tatami beside her. When it edges an inch to the left he has to follow the angle. It can still feel him. He can tell by the way it keeps one shoulder turned towards the hall even when it leans closer to look at her.
 
-He doesn't move.
+Its hand comes up. The tips of its fingers slow against Infinity. It snatches them back, looks from the empty mat to Makima, and goes to pull itself the rest of the way into the hall.
 
-He's lying exactly where he was, facing her, with her hand in his. He doesn't need to move. Infinity is there, where it always is when he sleeps, close round both of them, the way it's been round her every night since the train. Nothing that walks across that room is going to touch her.
+Then Mau feels it reach her anyway.
 
-It doesn't walk across the room.
+It comes through the recognition between them. He can feel that much when her grip changes. The thing's fingers are still out in the hall, nowhere near a surface Infinity could keep it from crossing. He lets go of Sky. Infinity stays where it is. The thing sees him again. It gives a single high hiss and backs into the jamb a second time.
 
-It doesn't need to.
-
-He watches it understand that. He watches it look at Makima, asleep, with her hand in his, and lean, very slightly, in the doorway, the way you'd lean toward a sound. And he feels something go across the room. Not through the air. Not through anything Infinity can stop. It goes the way a smell goes, or a memory: through nothing at all, straight to her.
+It tries for the stairs. Mau lets it feel exactly what he means to do if it takes another step. The foot it had lifted never lands. Its fingers slide down the wall and stop halfway. He keeps the intent on the thing in the doorway and turns his face to Makima.
 
 Makima opens her eyes.
 
@@ -173,7 +157,7 @@ And down the link—
 
 The link is still there.
 
-Of course it is. It was never in her head. It's not a memory. It's not a name or a face or anything you could forget. It's lower than that, older: the place where two things were fused into each other once, by a contract, long before this world. And down it, from her, under the polite empty frown, he can feel it: not who he is. She doesn't know who he is. But what he is. To her.
+The Devil has put something over the face she's looking at. It hasn't taken anything with it. Of course the link is still there. It was never in her head. It's not a memory. It's not a name or a face or anything you could forget. It's lower than that, older: the place where two things were fused into each other once, by a contract, long before this world. And down it, from her, under the polite empty frown, he can feel it: not who he is. She doesn't know who he is. But what he is. To her.
 
 Her face doesn't know him.
 
@@ -191,13 +175,13 @@ Her hand doesn't let go.
 
 He does what he promised.
 
-He says it at the sink on Monday with soap on his hands. *If you wake up, and you don't know who I am.* He says it out loud now, in the dark, eight inches from her, without the glasses, with the light in his eyes that he knows she can see.
+He said it at the sink on Monday with soap on his hands. *If you wake up, and you don't know who I am.* He says it out loud now, in the dark, eight inches from her, without the glasses, with the light in his eyes that he knows she can see.
 
 “Makima,” he says. ᴹ
 
 Her frown moves.
 
-“Your name's Makima,” he says. “You have eight dogs. You like Schumacher. You count everything. Yesterday you went on a rush-hour train for the first time and hated it, and you sat in a community hall and listened to people argue about bicycles for forty minutes and loved it. You're on the sweeping rota for the twenty-second.” His voice isn't steady. He doesn't try to make it steady. “A week ago, in a bar with four stools, I asked you to be my girlfriend. You made me say it twice.” ᴹ
+“Your name's Makima,” he says. “You have eight dogs. You like Schumacher. You count everything. On Thursday you went on a rush-hour train for the first time and hated it, and you sat in a community hall and listened to people argue about bicycles for forty minutes and loved it. You're on the sweeping rota for the twenty-second.” His voice isn't steady. He doesn't try to make it steady. “A week ago, in a bar with four stools, I asked you to be my girlfriend. You made me say it twice.” ᴹ
 
 Her lips have parted.
 
@@ -233,11 +217,9 @@ Then she lifts her head.
 
 She doesn't look at him. She turns, on the futon, still holding his hand, still holding his shirt, and looks over his shoulder at the doorway.
 
-It's still there.
+It's where Mau stopped it, half in the room with one hand on the hall wall. At *twice* it manages to turn its head. This is the part where a person usually starts screaming at the stranger in their bed.
 
-The shape with nothing in it. Standing in the doorway with no face, the not-face shifting, the way a forgotten word shifts. Waiting. As if it doesn't understand what's happened. As if this has never happened to it before.
-
-Makima looks at it.
+Makima turns enough to look it in the face. Its hand slides down the wall. The place where its knees ought to be gives a little. One of the four Horsemen is watching it now, with her eyes open. Its eyes flick to the stairs. The foot angled that way still won't move.
 
 Mau feels her look at it. He feels, down the link, a thing he's felt from her a few times, not many: at the yakuza warehouse, with the bag of eyes; on the train, at the end. Something very cold and very old and very quiet, rising up through her like water filling a well.
 
@@ -267,7 +249,7 @@ The pieces don't fall. They just aren't there any more.
 
 The doorway is a doorway.
 
-Through the wall, in 304, Mrs. Okada snores, gently, and turns over. Upstairs, the child sleeps. Nobody in Block 14 wakes up at all.
+Through the wall, in 304, Mrs. Okada snores, gently, and turns over. Shrine leaves the plaster intact and the child upstairs asleep.
 
 * * *
 
@@ -289,11 +271,17 @@ She's quiet.
 
 **I felt it.** ᴹ
 
-**My face didn't. My name didn't. I didn't know anything. I didn't know who you were or where I was or what my name was.** She presses her face harder against him. **But my hand knew. And the—** She stops. **Underneath. It knew.** ᴹᵏ
+**I looked right at you and couldn't put your face with any of it.** She presses her face harder against him. **But my hand knew. And the—** She stops. **Underneath. It knew.** ᴹᵏ
 
 **It's not in your head,** he says. **It never was.** ᴹ
 
-She lifts her face. She looks at him in the dark.
+She lifts her face. She starts to bring her left hand up to her cheek and gets as far as bringing his with it. Her mouth folds for a moment. He wipes her cheek with his free hand and waits there when he feels her lean into it.
+
+“Say my name once more,” she says. ᴹᵏ
+
+“Makima.” ᴹ
+
+She shuts her eyes. For a little while her breathing won't come evenly. He says it once more without being asked. When she opens her eyes again she can finish what she wanted to tell him.
 
 **She told me,** says Makima. **On the stairs. Hold his hand. If she hadn't told me—** ᴹᵏ
 
@@ -309,7 +297,7 @@ He doesn't make her.
 
 * * *
 
-*Dawn.*
+*Saturday, June 14. Dawn.*
 
 There's a knock on the door at half past five.
 
@@ -323,7 +311,7 @@ She's in the cardigan. She's barefoot. Her face is wet. She's standing on the la
 
 Nobody moves.
 
-“At three,” she says. “He woke up at three o'clock. I heard him. I was in the other room. He got up and he came and stood in the door and he—” She stops. She takes a breath. “He said *why aren't the curtains yellow*.” ᵗʷ
+“A little after three,” she says. “I heard him get up. I was in the other room. He got up and he came and stood in the door and he—” She stops. She takes a breath. “He said *why aren't the curtains yellow*.” ᵗʷ
 
 She starts to cry.
 

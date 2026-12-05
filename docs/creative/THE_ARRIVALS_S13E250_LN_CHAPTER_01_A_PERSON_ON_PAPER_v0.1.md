@@ -217,7 +217,7 @@ He hangs up.
 
 He doesn't stop. He stands in the box a little longer, with the rain on the roof, and then he goes back into the bar, and has one more, and writes something on the back of a beer mat, very small, and puts it in his wallet.
 
-*08.06. Tanaka. Who's Mrs.*
+*08.06. Tanaka. Where's February?*
 
 * * *
 
@@ -271,9 +271,35 @@ There's a shelf in the living room with two plain rings on it. *Till it isn't fo
 
 Then she kisses him again, harder, as if she's closing a door on it, gently, for now, not locking it. And pulls the shirt she's wearing, his, off over her head, and finds the buttons of his, and her hands aren't quite steady on them, and he puts his over hers and helps, the way she helped him on the night after the train.
 
-They make love in the dark, with the bag packed by the door and two red passports in its side pocket, and neither of them says the word she nearly said. Not once. Not at the end.
+His hand settles at her waist. She turns enough to bring the seam of his shirt under her fingers. She gets a nail in under the placket and runs it lightly along the skin beneath, feeling him stretch under her touch. It buys her a minute in which she can look at him as long as she likes and he's too busy trying to find out where her hand is going to ask what she nearly called herself.
 
-Afterwards she lies on his chest and listens to his heart for a long time.
+“Mr. Tanaka,” she says again. ᴹᵏ
+
+“I'm here.” ᴹ
+
+She was going to say something clever this time. “Come closer,” she says instead. ᴹᵏ
+
+He gets an elbow under him and comes up far enough for her to slide the shirt off one shoulder. The cuff stays around his wrist. She uses it to guide his hand to her breast. His thumb catches her nipple on the way up, and she sucks in a breath against his mouth, close enough for him to feel it. He rolls his thumb over the same spot, with a little less pressure. Her grip on the cuff tightens.
+
+“More,” she tells him. ᴹᵏ
+
+He gives her more, and she turns her face to his to kiss him while she can still manage it. She feels his tongue slip against hers. When he draws back for a breath she follows, catching the lower lip he keeps smiling with, and has to stop herself from smiling too. Then she reaches between them. Through his trousers she can feel his cock hard against the heel of her hand. His fingers go still on her. She pulls back just enough to see what his face does when she strokes him again.
+
+“Urgent business,” she says. ᴹᵏ
+
+He laughs once, into her collarbone. “Very.” ᴹ
+
+She lets go of the cuff and undoes his belt. He helps her shift her knee before she tries to pull his trousers past it and takes his turn kissing her while she works. They make love with the bag packed by the door and both passports in the side pocket.
+
+Afterwards she gets his shirt off the sheet because the empty cuff is caught under her hip. She means to put it on, gets one arm halfway into it and changes her mind. She pushes it behind his head instead, to take the edge off the hard headboard. He moves his arm so she can settle on his chest. There is a red line at his shoulder from where the seam lay beneath him. She runs a finger along it and watches the colour fade under her fingertip.
+
+“Want it back?” she asks, touching the shirt. ᴹᵏ
+
+“Are you cold?” ᴹ
+
+“I will be if you move.” ᴹᵏ
+
+He stays. She finds the spot where his heart is easiest to hear and puts her ear there. It takes her a little while to remember that they're leaving tomorrow.
 
 “Friday,” she says. ᴹᵏ
 

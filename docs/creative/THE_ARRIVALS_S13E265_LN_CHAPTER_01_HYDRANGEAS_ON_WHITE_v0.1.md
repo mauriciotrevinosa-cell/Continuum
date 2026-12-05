@@ -255,11 +255,25 @@ She thinks about this. She pulls him down by the back of the neck.
 
 “Don't make a habit of it,” says Makima, against his mouth, and wraps one leg round the back of his and doesn't let go. ᴹᵏ
 
-They make love in the grey before six, before the dogs, before anything, slow and warm and half asleep, with her laughing once at the beginning because the old dog groans at the foot of the bed, and not laughing after.
+The old dog groans at the foot of the bed. She laughs, her mouth still against his, and tells him they'd better hurry before anybody puts in a request for breakfast.
 
-Afterwards she lies looking at the ceiling.
+Mau slides his hand under her knee to pull her closer. “I thought you said not to make a habit of it.” ᴹ
 
-“Breakfast,” she says. “I'm going to have a shower.” A pause. “You're a terrible person. Something with egg.” ᴹᵏ
+She feels him look up between one kiss and the next. The light isn't far enough across the room for him to need eyes the way she needs them, but it's far enough for her to see his face when she says, “I might have been talking about getting up early.” ᴹᵏ
+
+She takes his hand and puts it back on the place at the base of her spine. He asks if she wants him to turn her over again. She thinks about it. Then she moves onto her side, one leg still over his, until he can get his mouth there without either of them having to leave the warm pocket in the sheets. He starts higher than she expects. Her shoulder lifts as he goes down. When he finally gets there she can feel the same little break in her breathing that gave her away before, even with her hand over her mouth. She takes it off on purpose this time.
+
+Mau lifts his head. “You were going to hurry.” ᴹ
+
+“I changed my mind.” She puts a hand on his hip and feels him shift towards it. “You can say please again.” ᴹᵏ
+
+He does. The first time she can barely hear it against her shoulder. The second time she has turned enough to see his face when he says it, and she kisses him so fast after that he almost doesn't finish.
+
+They make love in the grey before six. Later Makima makes it as far as sitting on the edge of the mattress with both feet on the floor. Mau puts a hand round her waist to see if she wants help. She uses it to drag him close and sits there in the dim light with his cheek against her back. When the dog sighs behind them, she reaches down to scratch one ear before she leaves the room.
+
+“I'm going to have a shower,” she says. “You're a terrible person. Something with egg.” ᴹᵏ
+
+He makes a folded omelette small enough for her to eat under a towel without scooping her wet hair into it. She takes his first bite right off his fork, standing barefoot in front of the stove. He gives her the next one too, before she can say please back to him. Neither of them is dressed when she takes the plate and eats half of it sitting on the kitchen counter with him between her knees.
 
 * * *
 
@@ -607,13 +621,27 @@ He turns. He can hardly stand.
 
 By the time she's done he's the one who can't hold still. She pushes him down on the bed and climbs on top of him and looks at him in the dark with the rings in her eyes, and doesn't say anything, and doesn't need to.
 
-At first there isn't room between them for anything she might say. She takes his hand and draws it around her back, then holds it there so she can lean her weight into it. He keeps it steady. They make love. Afterwards, when she settles against him and he reaches for the water, she takes it from him, has a long drink, and gives him the rest. She waits while he puts the glass down. Her hair falls forward when she leans over him again.
+At first there isn't room between them for anything she might say. She takes his hand and draws it around her back, then holds it there so she can lean her weight into it. Mau presses his thumb just above her waist. Her ribs flex. He can see it happening and feels the follow-through when she takes the whole breath against his mouth.
+
+“When you do that,” she starts. ᴹᵏ
+
+He stops long enough for her to finish.
+
+“Keep your hand there when you do it.” ᴹᵏ
+
+He does. She shifts on his lap until the heel of that hand has a place to rest and she's free to move with the weight of it. He can feel the slight drag against his stomach each time she adjusts. Then she puts her open hand across his lower ribs where she used it to measure him. He says, “How wide?” and nearly gets away with making the joke until she puts her mouth over his and finds how short he was on breath. They make love with his hand where she told him to keep it. ᴹ
+
+Afterwards his shoulder has got cold where she pulled the blanket off the first time. She rubs it without looking for anything to say. He holds still so she can take her time. Then he reaches to the floor for the water and she takes it from him, letting the cool glass rest against the inside of her wrist before she drinks. She offers him the rest. For a minute they sit against different pillows, sharing the glass, and neither of them reaches for the light. He catches a drop on her chin with his thumb.
 
 “You still awake?” she asks. ᴹᵏ
 
-He answers by putting his hand back where she wanted it. She lifts her eyes to his and smiles, all at once and without any of the care she usually takes about it. There goes whatever he was about to say. They make love again.
+“Come here and find out.” ᴹ
 
-Somewhere around one o'clock, with her hair all over his chest and her hand on the tag, she says, very quietly, into the dark, to nobody, to the ceiling, to the clock in the other room that stopped at ten past four:
+She gets close enough to watch his face and puts his hand where it was before. Then he draws her closer himself, just under the ribs, so she knows what he's asking her to do. She does it very slowly, because she's got all the time in the world to watch him answer. The second time he reaches for her hair to take her mouth again, she catches both of his wrists in her hands and lets him get them back one at a time. They make love again. Afterward he stops to find where the blanket ended up this time. She tells him he may put it back so long as he leaves his hands underneath it.
+
+*Friday, July 18. One in the morning. Home.*
+
+With her hair all over his chest and her hand on the tag, she says, very quietly, into the dark, to nobody, to the ceiling, to the clock in the other room that stopped at ten past four:
 
 “Husband.” ᴹᵏ
 

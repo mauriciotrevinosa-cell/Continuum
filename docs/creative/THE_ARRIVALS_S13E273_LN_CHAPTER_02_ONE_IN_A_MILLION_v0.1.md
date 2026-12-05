@@ -307,7 +307,7 @@ She's seen the Sumida fireworks every year for longer than she can count. From r
 
 She's never seen them like this.
 
-**They've never seen anything,** she says, down the link. ᴹᵏ
+**Look at the two of them,** she says, down the link. **They get to decide where to look now.** ᴹᵏ
 
 **No.** ᴹ
 

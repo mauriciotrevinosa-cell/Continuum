@@ -63,7 +63,7 @@ He sees her before she sees him. Coming along the pavement from the direction of
 
 She's the most beautiful thing he's ever seen.
 
-He's seen her every day for five months. He's seen her in her office and in the corridor and in the canteen and on a train in March with a hole in her and on a bridge in the rain. And he's never seen her like this. In a cardigan. On a Sunday. Coming towards him on purpose.
+He's seen her every day for five months. He's seen her in her office and in the corridor and in the canteen and on a train in March with a hole in her and on a bridge in the rain. He's seen the clothes in the city before. It's the sight of her looking up from the crowd to find him on purpose on a Sunday that he didn't know how to picture.
 
 She sees him. She stops in front of him.
 

@@ -267,9 +267,23 @@ She says it quite simply, in the dark, looking down at him. Then she bends her h
 
 The jealousy from the back stairs is still in her. He can feel it, hot and bright, and she doesn't hide it; she uses it. She takes his face in both hands and kisses him as if she's marking something, and then his jaw, and his neck, and the place under his ear she found in March, and her teeth, once, just hard enough that he'll feel it at his little table tomorrow when he turns his head. *Mine.* He slides both hands up the long bare line of her back and she presses down into them and doesn't stop.
 
-They make love with the warm wet night coming in and the dogs asleep in the hall, and she says it again in the middle of it, *mine*, quietly, against his ear, the way you'd say a thing you wanted to be sure of, and again, at the end of it, holding on.
+Mau turns his head enough to give her the other side of his neck. She can feel the smile in his cheek when she gets there.
 
-Afterwards she lies on his chest with her ear over his heart.
+“Do you need both sides to match?” he asks. ᴹ
+
+“That one's for me.” She runs her lips over the spot under his ear and feels how still he goes. “Where do you want yours?” ᴹᵏ
+
+He takes her hand and answers. The little game of keeping his face still lasts until her thumb moves on the second pass and his fingers close on her waist without him deciding to grip any harder. She can feel his breath warm the side of her face. It takes her a moment to remember which of them had thought she was winning.
+
+They make love, and somewhere in the middle she says *mine* again, against his ear. His hand moves up to the back of her head, and he asks her to say it where he can see her say it.
+
+Afterwards she gets one elbow under herself to look at his neck. He turns his head so she can see the little mark she left. She can feel how warm it is with the back of her finger.
+
+“Did I get you?” ᴹᵏ
+
+“A little.” ᴹ
+
+She kisses it again, this time without her teeth. He puts a hand at the base of her neck where she's been holding her head up for him all evening and runs a thumb back and forth over the muscle until she lets him carry the weight of it. Her cheek settles against his chest. She can still reach his neck from here if she stretches. For now she leaves both of them comfortable.
 
 “Mine,” she says, once more, sleepily, as if she's putting it in a drawer to keep. ᴹᵏ
 

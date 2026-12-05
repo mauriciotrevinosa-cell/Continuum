@@ -333,9 +333,23 @@ She kisses him. Then she pulls her jumper over her head and drops it on the floo
 
 She takes his hands and puts them on her, and his hands are on her back, and she's pulling his shirt out of his trousers, and the dogs get up off the rug in a body and go to the kitchen, because by now they know, and the old one sighs on her way past.
 
-They make love on the sofa, which has been forgiven, with the lamp on low and her hands in his hair, and she doesn't take her eyes off his once.
+She tugs his collar open, finds warm skin there and touches it with the backs of her fingers. Mau catches her hand and looks up at her. He has it turned over and is kissing the place a cup handle usually rests before she understands he's about to make her ask to have it back.
 
-Afterwards she lies along him with her cheek on his chest and her hair across his face.
+“I'd like my hand, please.” ᴹᵏ
+
+“For what?” ᴹ
+
+“So I can get you out of that jacket.” ᴹᵏ
+
+He gives the hand back. She pushes the jacket off his shoulders and has to shift her weight to pull it out from behind him. He slips his arm out of the sleeve and lays it over the arm of the sofa. By the time he's got it there, she's holding his open collar in both hands, waiting for him to pull her back into his lap. When he does, she tips his chin up to see if he's still taking her entirely seriously. He is. She has to kiss him to spoil it. Her tongue brushes his, and she feels the corner of his mouth give before the rest of him does. He kisses back with a hand behind her knee. When he lifts it she slides closer along the cushion and feels the fabric rustle against the back of her leg.
+
+“Is the sofa forgiven?” he asks. ᴹ
+
+“The sofa's on probation.” ᴹᵏ
+
+She runs her open hand down his chest to feel how that goes over. His stomach tightens. She kisses him right there and stops just below it, looking up until he takes the belt out of her way. Then she braces one hand on the cushion to give him room. He asks her where she'd like him. Her answer gets him to stop asking about the sofa.
+
+They make love there. Afterwards one of her elbows is wedged between his side and the back of the cushion. It takes both of them a minute to get it free. He fishes the jacket off the arm and she spreads it over them, one sleeve falling across his stomach. He starts to smooth it out. She slips her hand underneath, puts it back where it was when she kissed him and leaves it still. Her hair's in his face and he doesn't bother moving it.
 
 “What would you have taken?” she asks. ᴹᵏ
 

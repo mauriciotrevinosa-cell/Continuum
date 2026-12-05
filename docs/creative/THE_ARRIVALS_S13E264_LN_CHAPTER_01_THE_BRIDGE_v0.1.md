@@ -343,17 +343,21 @@ And it sticks.
 
 * * *
 
-*Two in the morning. Home.*
+*Wednesday, July 16. Two in the morning. Home.*
 
-They make love at two in the morning with the bay still on them.
+They come home at two in the morning with the bay still on them.
 
 Not on him. Nothing's on him. Not the spray off the water or the dust off the warehouse roof or the smell of the thing. But it's on her. In her hair. In her coat, which she drops in the hall without hanging it up, which she never does. And she's on him before the door's properly shut, in the hall, against the wall, with eight dogs scattering, with her hands in his shirt and her mouth on his.
 
 He carries her to the bedroom. She doesn't let go of him long enough to be undressed properly; she does it herself, the work blouse, the skirt, fast, her fingers clumsy on her own buttons for the first time he has ever seen, and then his, and she bites his lower lip, not gently, and pushes him down on to the bed and comes down on top of him like somebody falling. He can feel her heart through her ribs against his, going like the blades of the helicopter. He puts both hands flat on her bare back and holds her there, all of her, pressed against him, until it slows. A little. Not much.
 
-They make love fast and then not fast, with the city outside and the sirens still going somewhere a long way off, and she doesn't say his name, or *mine*, or anything at all. She just holds on. Hard. With both hands. As if she's on a bridge somewhere, and the road's tilting, and he's the only thing that isn't sliding.
+The sirens are still going somewhere a long way off. Makima uncurls her hand from his shoulder and tries to catch up to the way he's breathing. When she does, he draws her onto her side so she won't have to lift her weight to look at him. He asks if she'd like to stay there a while.
 
-Afterwards she lies on him with her face in his neck, breathing him in, as if checking he still smells like himself.
+“With you,” she says into his neck. A little later she lifts her head to tell him the rest where he can see her. He kisses her, and by the time she draws back he's breathing as hard as she is. She gets a knee up to give him room. ᴹᵏ
+
+They make love with the sirens still going. She presses a palm to his chest when she wants him slower and feels him cover it with his. His face is close enough for her to ask him to stay just there and be sure he'll hear it. When the next siren goes by she can't remember how long it's been since the last one.
+
+Afterwards she keeps hold of one corner of the blanket while he reaches for the rest of it. He gets one foot out into the cold and she pulls him right back under with her. She covers the shoulder she'd been holding. Then she lays her face against his neck and breathes him in, as if checking he still smells like himself.
 
 She doesn't say anything about the bridge.
 

@@ -397,7 +397,11 @@ She doesn't let go of it. Not up the hill, not through the barrier, not on the p
 
 Denji doesn't tell her to.
 
-At the barrier, Aki looks back at Mau.
+At the barrier, Kobeni reaches up to push the glasses higher on her nose and finally remembers whose they are. She takes them off and holds them back to Mau in both hands.
+
+“Thank you,” she says. He puts them on before she turns away. ᴷᵒ
+
+Aki looks back at Mau.
 
 Just once. Over the heads of the crowd. With his face doing nothing at all.
 
@@ -405,9 +409,9 @@ Then he puts his hand on the back of Denji's neck, the way you would with a dog,
 
 * * *
 
-*Midnight. The city.*
+*Sunday, July 27. Midnight. The city.*
 
-At midnight, the legion comes home.
+At midnight, while Mau and Makima are walking home along the river, the legion comes home.
 
 Beru first, out of the dark of the hall of the old stone building, in his gloves, to stand at the kitchen table and bow. Kaisel, from over the river, silver-black, folding down into the shadows on the roof. Kamish, from the bay end, enormous, careful, folding down out of the sky into the shadow of the water tank on the roof, and lying there like a cat by a stove. Bellion, from the far bank, without a sound.
 
@@ -423,7 +427,7 @@ Nobody in Tokyo died at the fireworks.
 
 * * *
 
-*Saturday, eleven o'clock. The river.*
+*Saturday, July 26, eleven o'clock. Earlier, on the river.*
 
 At eleven they walk home along the river after all.
 
@@ -463,7 +467,7 @@ She doesn't say anything else. She takes his face in her free hand, the one with
 
 * * *
 
-*Sunday, one o'clock in the morning. Home.*
+*Sunday, July 27. One in the morning. Home.*
 
 Ciel and Noise go back to the windowsill of the long room on the third floor.
 
@@ -531,15 +535,31 @@ And she stops. At the edge of the bed. And looks back. At the white cotton and t
 
 She doesn't go back to fold them.
 
-For the first time in five months, she leaves something where it fell.
+She leaves both yukata where they fell. He can still see her thinking about the fold at the hem when she takes his hand and goes with him anyway.
 
 * * *
 
-They make love with the window open and the city still loud outside, even now, at one in the morning, a million people going home. Slowly. The whole long length of it. With her hands in his hair and her eyes open and on his, the whole time, the way she looked at him at the top of the slope, and he doesn't put his glasses on, and he doesn't look away, and he sees her. All of her. Everything she's made of. Every second.
+At the bed, he takes his glasses off and puts them down on her side. They land on her book. Makima puts her hand on the cover, just beside them.
 
-Because she's worth it.
+“Do you want them?” ᴹᵏ
 
-Afterwards she lies on him in the dark with her hand flat on his chest, as if she's keeping it there.
+“No.” ᴹ
+
+She wipes her thumb across his lower lip, where some of her lipstick is still there from the bank. She can see the smudge on her skin. He can see the little flakes of colour caught in its lines and the temperature change beneath it, spreading from the tip of her thumb towards her wrist. What he wants to look at, above all that, is her eyes when he takes the thumb in his hand and kisses off what she left there.
+
+She gets both hands in his hair and takes his mouth back. He puts a hand behind her hips and sits her down. Then he's the one who goes slowly. He kisses the shoulder where the edge of the yukata left a shallow line, and then the place under it where the warmth of the cotton is still in her skin. Her breath comes out across his cheek. When he lifts his head her mouth is open and her eyes are still exactly where he left them.
+
+“Tell me something you can see.” ᴹᵏ
+
+He puts his fingertips on her breast, to either side of the place he's looking at. “You're getting warmer right here.” ᴹ
+
+“Show me.” ᴹᵏ
+
+He does, with his mouth this time. She tastes the same to him as she did at the top of the slope, a little salt and the last of the sweetness she'd had there, and her nipple tightens against his tongue. Her fingers find the back of his neck. She holds him there until she needs his mouth higher, until she can ask him where he wants hers and hear him answer.
+
+They make love with the sounds of the city coming through the open window. At the end she waits, her hand over his ribs, until he can open his eyes again. They're still bright enough that she can see the blue without the lamp. She keeps her eyes on his, letting him feel what happens to her each time he looks at her that way. After a while he puts a hand over hers on his chest and she feels it come back to her.
+
+Afterwards she sits up to free the lock of hair caught under his shoulder. She picks up the glasses from her book, folds both arms and fits them in their case. The click is louder than what she's about to say. She sets the case back beside the book and stretches out over him. Their elbows touch. His hand is warm under her shoulder where he makes a place for her. She takes one breath and rests her palm flat against his chest.
 
 “Everybody saw,” she says. Into his chest. ᴹᵏ
 

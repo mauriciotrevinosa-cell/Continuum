@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 79
 **Source episode:** S13E272
-**Continuity state:** Thursday 24 and Friday 25 July, days one hundred and fifty-one and one hundred and fifty-two. Thursday she wakes him before it's light, with her mouth and not a word, and they make love in the grey; afterwards: "Two days." At work Division One's captain comes up to the third floor in person to ask for the attaché on Saturday night: a million people on the riverbank, and every hunter in Tokyo will be on call. Makima says no. The first request for him she has ever refused. "My division is off duty on Saturday. All of it." Down the link: "You've never said no to one before." "I've never wanted anything on a Saturday before." That night in the kitchen Mau gives Beru the orders for Saturday: from six until midnight, the legion covers the city quietly, so that no call reaches Special Division 4. Makima, in the doorway, lends him Kamish and Bellion for the night. "You're giving them the night." "I'm giving us the night." Friday, the last day: Himeno hands out the plan for Saturday on the back of a menu. Denji asks Mau, of all people, whether you can find one person in a million. "If they want to be found." At home Makima takes the silver camera from her bedside table and gives it to him: twenty left, and one of them is for all of them. Night, the eve: the yukata laid out on the bed in their paper, side by side. Her feet "hurt"; they don't; he takes them anyway, the arch, each toe, the hollow inside the ankle, and then his mouth there, and up, the calf, the back of her knee, the inside of her thigh, until she hooks her leg over his shoulder and keeps him exactly there: "Terribly." He goes down on her; afterwards her legs won't stop trembling. "Look what you did." They make love slowly with the window open. And at the end of it, in the dark, he asks her if she'll trust him with something tomorrow. She says yes without asking what. "It's for somebody," he says. She goes very still. She doesn't ask who. She knows who.
+**Continuity state:** Thursday 24 and Friday 25 July, days one hundred and fifty-one and one hundred and fifty-two. Thursday she wakes him before it's light, with her mouth and not a word, and they make love in the grey; afterwards: "Two days." At work Division One's captain comes up to the third floor in person to ask for the attaché on Saturday night: a million people on the riverbank, and every hunter in Tokyo will be on call. Makima says no. The first request for him she has ever refused. "My division is off duty on Saturday. All of it." Down the link: "You've never said no to one before." "I want this Saturday with everyone." That night in the kitchen Mau gives Beru the orders for Saturday: from six until midnight, the legion covers the city quietly, so that no call reaches Special Division 4. Makima, in the doorway, lends him Kamish and Bellion for the night. "You're giving them the night." "I'm giving us the night." Friday, the last day: Himeno hands out the plan for Saturday on the back of a menu. Denji asks Mau, of all people, whether you can find one person in a million. "If they want to be found." At home Makima takes the silver camera from her bedside table and gives it to him: twenty left, and one of them is for all of them. Night, the eve: the yukata laid out on the bed in their paper, side by side. Her feet "hurt"; they don't; he takes them anyway, the arch, each toe, the hollow inside the ankle, and then his mouth there, and up, the calf, the back of her knee, the inside of her thigh, until she hooks her leg over his shoulder and keeps him exactly there: "Terribly." He goes down on her; afterwards her legs won't stop trembling. "Look what you did." They make love slowly with the window open. And at the end of it, in the dark, he asks her if she'll trust him with something tomorrow. She says yes without asking what. "It's for somebody," he says. She goes very still. She doesn't ask who. She knows who.
 
 *When: Thursday, July 24, and Friday, July 25, 1997. Home and Public Safety headquarters. The eve of Sumida.*
 
@@ -27,15 +27,23 @@ She doesn't need to. She's already astride him, the sheet slipping off her back,
 
 She sits up. She pulls off his shirt, the one she slept in, over her own head, and drops it on the floor, and takes his hands and puts them on her, both of them, flat on her breasts, and holds them there under hers, and leans into them with her eyes closed and her lip caught in her teeth.
 
-They make love in the grey before the light comes, slowly and then not, with the first train going over somewhere and the birds starting up on the roofs, the birds she could hear if she wanted to, and doesn't.
+His left hand is lower than his right. She notices when the pad of his thumb moves first, catching her nipple, and she opens her eyes to see whether he did it on purpose. His mouth is still right where she left it against her throat. She brings it up where she can see it, and kisses the smile she's caught him making.
 
-Afterwards she lies on him with her chin on his chest, looking at him.
+“Are you awake enough to do that again?” she asks. ᴹᵏ
+
+He slides the other hand higher until she has enough to keep track of on both sides. She leans into him. She takes her hands off his so they can get where they're going, then has to put one at the back of his neck when he tries the same thing with his mouth. He stays there until she pulls him back up for a kiss. While she's doing it she reaches between them with her free hand, and gets the pleasure of seeing him open his eyes when she touches him. At first she can still feel the sheet under her knuckles. He moves it aside so she has his skin right against hers. She takes her time with the tip of one finger until he tells her what to do with the rest of her hand.
+
+They make love in the grey before the light comes. There is one train going over somewhere nearby when they stop for breath, and another by the time they have finished looking for his shirt in the bed and concluded that it really did go on the floor. He makes a move to get it. She puts a pillow across his stomach and stays on top of the pillow.
+
+“You can get up after I warm up,” she tells him. ᴹᵏ
+
+He tucks the ends of the sheet under her ankles. Before she thinks to tell him she'll want the shirt anyway, his hands are around her cold feet under the sheet, warming them together. She lies with her chin on the pillow, looking at him.
 
 “Two days,” she says. ᴹᵏ
 
 “Two days.” ᴹ
 
-“I've never counted days to something before.” She thinks about it. “I've counted days *since* things. A hundred and fifty since February. A month since the bar. I've never counted *to* anything.” ᴹᵏ
+“I thought I knew what two days felt like.” She thinks about it. “Then I took these two off the calendar at work. I think about Saturday every time I look at it now.” ᴹᵏ
 
 “How does it feel?” ᴹ
 
@@ -95,7 +103,7 @@ She's writing. She doesn't look up.
 
 Her pen stops on the page.
 
-**I've never wanted anything on a Saturday before,** says Makima. ᴹᵏ
+**I want this Saturday with everyone. I've already told them they're off,** says Makima. ᴹᵏ
 
 He looks at her across the office. At the back of her head, bent over her desk. At her hand, holding the pen, not moving.
 
@@ -347,25 +355,43 @@ Then she lifts the leg he's not holding and hooks it over his shoulder, the back
 
 “Terribly,” says Makima. ᴹᵏ
 
-He goes down on her.
+She slides down from the headboard until she's flat on the sheet and draws him with her. He goes down on her. She shifts his hand to the top of her thigh so she has something to push against. The first touch of his tongue against her clit makes her hips lift into his palm. He starts to follow her and she tightens her fingers in his hair.
 
-That's all there is to say about it, and it's everything. She stops being able to say anything at all for quite a long time. Her hands stay in his hair. The old dog, at the foot of the bed, gets up and leaves the room with tremendous dignity.
+“Stay where you were. I moved because I liked it.” ᴹᵏ
 
-When he finally comes up the bed to her, her legs are still trembling. She can't make them stop. She lies there with her hair everywhere and her face flushed down to her collarbone and her eyes wet at the corners, laughing breathlessly at her own knees, which won't hold still.
+He stays. She feels his mouth return to the same spot and his free hand catch her heel when it slips down his back. The steadier he holds her, the less she can keep her legs still. When she comes, her fingers close hard around his wrist. He leaves his cheek against her thigh afterwards, warm and still, while she lets go of him one finger at a time. At the foot of the bed the old dog gets up and leaves the room with tremendous dignity.
 
-“Look what you did,” she says. ᴹᵏ
+“Look what you did,” she says when he comes back up the bed. Her knees are still shaking. ᴹᵏ
 
-“Your feet hurt,” says Mau. ᴹ
+“Your feet hurt.” ᴹ
 
-“My feet,” says Makima, “are *fine*,” and pulls him down by the back of the neck, and kisses him, long and slow, still laughing, still shaking. ᴹᵏ
+“My feet are *fine*.” ᴹᵏ
 
-She pulls his shirt off. He pulls hers. Her feet are warm now. She doesn't let him go.
+She pulls him down and kisses him, laughing when their teeth knock. Then she tilts her head, slides her tongue against his and feels the laugh turn into a breath he lets out through his nose against her cheek. She gets his shirt up and off. He takes hers with it, and her hand goes down his chest and finds his cock warm and hard against her palm. She closes her fingers and watches his eyes open.
+
+“Now I want you inside me.” ᴹᵏ
+
+He shifts over her and cups the back of her knee. She guides him with her own hand and feels the first slow stretch as he presses inside. He pauses with his forearm braced beside her ribs. She can feel how much weight he's keeping off her, the slight tremor in the arm beside her, and how still he's holding his hips while he waits for her.
+
+“A little closer,” she says. ᴹᵏ
+
+She slides her heel behind his calf and draws him in as he moves. The new angle sends the pressure deeper and she loses her grip on his shoulder for a second. He feels it.
+
+“There?” ᴹ
+
+She nods, then remembers their game. “There. Again.” ᴹᵏ
+
+He finds the same angle on the next movement. She keeps one hand low on his back so she can feel the muscles tighten each time he comes closer. When he tells her he's close, she brings her other hand to his jaw and kisses him until he has to break away for a breath. He comes inside her with his face against her neck. His fingers tighten at her waist and stay there until the last shiver has gone out of his back.
+
+She lets her leg slide down, eases onto her side with him and puts one warm foot between his ankles. He shifts to make room for the other one.
+
+“How are your feet now?” he asks. ᴹ
+
+She waits until he's looking at her. “I may have exaggerated.” ᴹᵏ
 
 * * *
 
-Now it's midnight, and the window is open, and the city is loud, and the yukata are on the chair, and she's in the bed with him, and the tag is in her fist.
-
-They made love an hour ago. Afterwards she lay across him with her warm feet tucked between his ankles and didn't say anything, and neither did he, and the trains went over, and the clock in the living room didn't tick.
+By midnight the window is still open. The yukata are on the chair and she hasn't gone to get them. She lies across him with her warm feet tucked between his ankles, listening to the trains go over. Neither of them has said anything since he stopped laughing about the feet.
 
 He's awake.
 
@@ -401,7 +427,7 @@ All of her. On top of him, in the dark, with the tag in her fist, she goes absol
 
 She doesn't ask who.
 
-He feels her not ask. He feels her know. Not what. He hasn't told her what; thoughts don't pass, and he's kept it, all week, in the space between them where a plan can sit. But *who*. She knows who. She heard it on the meeting bridge, coming out of her own mouth. *When it's for somebody.* She's had a week to wonder who that somebody would be.
+She gets a moment of tomorrow from where he's lying. The river again, and this time her own hand in his. She waits long enough to feel him picture turning to look at her. Then she remembers the meeting bridge and her own voice saying *when it's for somebody*. She knows who he'll be looking at. She's happy to find out the rest beside him.
 
 She knows.
 

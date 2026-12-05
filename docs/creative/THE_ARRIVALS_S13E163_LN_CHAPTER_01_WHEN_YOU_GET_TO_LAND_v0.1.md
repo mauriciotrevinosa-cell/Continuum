@@ -133,7 +133,7 @@ He lets her feel him laugh. She has a hand over the car door and has to turn tow
 
 Mau takes too much of the first jump.
 
-It's quick. The place he meant to stop is behind him almost as soon as he can see it. When he lets the light go he's alone over open water, with the rock very far back and nothing in arm's reach to put his hand on. He drops as far as a wave lifting its head before Limitless catches him. He feels the catch in his stomach. His boots hover over cold spray.
+Dabura's light carries him past the place he meant to stop almost as soon as he can see it. He has kept the same heading. The water hasn't. The horizon is dropping away under his feet, and if he keeps going in a straight line there'll be an awful lot of empty sky between him and the ocean the next time he looks. He cuts the light. Limitless catches him just above the spray after he drops back towards the surface. He feels the catch in his stomach and waits there until he can see which way is down.
 
 **Did you get somewhere?** Ciel asks. ᶜ
 
@@ -143,7 +143,7 @@ Noise is holding up two fingers a little way apart. He waits until Mau can see t
 
 **Less,** Noise says. ᴺ
 
-Mau stays above the water until he can hear every voice without having to pick it out of the sound under his feet. Then he goes a short way, just to see a different part of the swell, and stops again. He has to turn twice before he knows which way he went. On the next jump he picks out a white streak of wake and passes it well to the left. Whatever made it is far enough ahead to miss him.
+Mau stays above the water until he can hear every voice without having to pick it out of the sound under his feet. Then he picks a patch of swell, uses the light to get to it, and cuts it again. There he can check the horizon and pitch the next jump a little lower to follow the water. It takes him twice to get the angle right. By the time he picks out a white streak of wake he's doing it in short bursts. He passes well to the left of whatever made it, and stops to find the next piece of the coastline.
 
 Land grows out of the dark slowly enough that he can keep it on the same side between jumps. It shows as a line of lit windows. They aren't windows. He gets close enough to see the lights hung over metal arms stretching out above the water, then the black ribs and yellow squares of the machines they belong to. He makes his last jump toward a break in the lights. He puts his feet down behind an empty stack of crates, out of the reach of the nearest lamp.
 

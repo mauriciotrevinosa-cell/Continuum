@@ -319,7 +319,9 @@ She hasn't since he came in the door. She was waiting in the hall with the dogs,
 
 She hasn't let go of the shirt. Or the tag through it. She's been sitting in his lap for twenty minutes with her face in his neck and one fist closed on the tag through his shirt, and her other arm round him, and not saying anything.
 
-Tuesday night was the same. Tuesday night she'd said, in the bedroom, in the dark, with his shirt already half off and her hands on his chest: *Say it.* And he'd said *say what*, and she'd said, *whose you are*, and he'd said it, and she'd made him say it again, and then she'd pushed him back on the bed and taken the rest of his clothes off herself, slowly, one thing at a time, as if she were checking each one for somebody else's name, and they'd made love with her holding his face in both hands the whole time, so that he couldn't look anywhere else, and she'd said it herself, at the end, into his mouth, *mine*, like a door locking.
+Tuesday night she'd asked him whose he was. He'd told her and she'd made him say it again, but the third time he held his mouth just far enough from hers to make her work for it. She got a hand up into his hair. He caught her other hand in the sheet where she'd put it to brace herself. It took one kiss for her to forget why she wanted him to pay so much attention, and another before she remembered to tell him what she wanted him to do with the hand he'd just caught.
+
+They'd made love with both of them looking, because by then it was as important to her to see him choose where to put his hands as it was to feel him put them there. At the end she said *mine* again, very quietly, and he kissed her before she could say it a second time.
 
 Tonight it's the same, only worse. Only she's more ashamed of it.
 
@@ -371,7 +373,7 @@ And then she stops. She doesn't finish it. Whatever comes after it, she holds it
 
 But he hears it anyway.
 
-He hears it the way he hears everything she doesn't say: not as words, because words don't pass, but as the shape the not-saying leaves behind. A door she's standing in front of. A thing on the other side of it that she wants so much it frightens her, and that she's never once in her whole long life been allowed to want, and that she's not going to ask him for, because asking for it would be an order, and she doesn't give him orders any more. Not real ones.
+The words come through while her mouth is still against his neck. He knows what it sounds like when she means to speak to him through the link. This is quieter. She's thinking it to herself.
 
 *I want to be seen.*
 
@@ -383,4 +385,20 @@ And somewhere inside him, very quietly, without any fuss, the way you'd move a b
 
 “Bed,” says Makima, after a while. Not an order. A question with no question mark. ᴹᵏ
 
-“Bed,” says Mau, and stands up with her still wrapped round him, legs and arms and fist and all, and carries her down the hall like that, and she doesn't let go of the tag the whole way, and she doesn't let go of it afterwards either, when the shirt's on the floor and the rest of everything with it and she's on top of him in the dark saying *mine* again, quieter than last night, not like a door locking this time, more like somebody saying the name of a place they live.
+“Bed,” says Mau, and stands up with her still wrapped round him, legs and arms and fist and all. He carries her down the hall like that. When he sets her on the bed she has the tag in one hand and the back of his shirt in the other. She lets the shirt go first. He sits there beside her long enough for her to decide where to put the hand.
+
+She puts it flat to his face. There's still light from the hall on him until he turns his head to kiss the middle of her palm. Then she sees only the outline of his cheek against her thumb. She keeps her hand there when she pulls him close and feels his lips come apart. He doesn't hurry. His mouth slips against hers, warm, and when she opens hers properly for him her fingers let the tag fall against his chest.
+
+She gets the next button of his shirt undone. He starts on the one above it, and she stops his hand beside his shoulder because she's enjoying taking it off him herself. When she has it free she puts her mouth on the place she wanted when they were still on the sofa. He turns his head to give her more of it.
+
+He asks where she'd like his hand. She brings it under her blouse and sets it at her waist, where she's been bending towards him all evening. His thumb strokes that spot twice. Her breath gets warmer against his neck the second time. She sits up to get out of the blouse and comes back to find his hand exactly where she left it.
+
+They make love with the hall light still on. She says *mine* once, close enough that he can see her mouth form it. She says it quietly. She wants to hear it between the two of them in a voice she can believe.
+
+Afterwards he finds her hand against the sheet and covers it with his. There's cool metal at the side of one finger. She lifts the tag out from under his chest and lets it lie flat where neither of them has to keep hold of it.
+
+“Would you leave the hall light on?” she says. ᴹᵏ
+
+“Of course.” ᴹ
+
+She waits for him to settle again, then turns her head until she can see his face in what's coming through the door. He stays awake long enough to look back.

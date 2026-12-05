@@ -5,9 +5,9 @@
 **Volume:** 89
 **Reading order:** 54
 **Source episode:** S13E251
-**Continuity state:** Friday 27 June, day one hundred and twenty-four, into the small hours of Saturday in Paris. Morning: the bag by the door; she sends him for breakfast from the shower and eats it watching the clock. At headquarters she tells Kishibe he has the Division until Tuesday; he doesn't ask where; Himeno looks at Mau all day like she knows. At dark, from the roof of their building, Kamish comes up out of the shadow for Makima and Kaisel for Mau: smaller, faster, silver-black, and so happy to be in the air that he does a roll over Chiyoda before anybody's ready. Mau bends every eye in Tokyo off them. They race west. Flying west, the sun doesn't set; it hangs on the edge of the world in front of them for hours, over Siberia, over the Urals, gold the whole way. She wins the first half and he lets her, then doesn't. Somewhere over Poland she reaches across the gap between the two dragons and holds his hand. Paris before midnight. The room is hers: she booked it in April under Tanaka, on the top floor of a small hotel on the Left Bank, with a balcony and the tower lit gold across the river. "I booked it before you asked me anything," she says. They make love with the balcony doors open and the tower in the window, and sleep till noon.
+**Continuity state:** Friday 27 June, day one hundred and twenty-four, into the small hours of Saturday in Paris. Morning: the bag by the door; she sends him for breakfast from the shower and eats it watching the clock. At headquarters she tells Kishibe he has the Division until Tuesday; he doesn't ask where; Himeno looks at Mau all day like she knows. At dusk, from the roof of their building, Kamish comes up out of the shadow for Makima and Kaisel for Mau: smaller, faster, silver-black, and so happy to be in the air that he does a roll over Chiyoda before anybody's ready. Mau bends every eye in Tokyo off them. They race west. Flying west, the sun doesn't set; it hangs on the edge of the world in front of them for hours, over Siberia, over the Urals, gold the whole way. She wins the first half and he lets her, then doesn't. Somewhere over Poland she reaches across the gap between the two dragons and holds his hand. Paris before midnight. The room is hers: she booked it in April under Tanaka, on the top floor of a small hotel on the Left Bank, with a balcony and the tower lit gold across the river. "I booked it before you asked me anything," she says. They make love with the balcony doors open and the tower in the window, and sleep till noon.
 
-*When: Friday, June 27, 1997. Tokyo, then the sky, then Paris. In Tokyo it's evening when they leave; in Paris, the same evening, it's still early afternoon.*
+*When: Friday, June 27, 1997. Tokyo at dusk, then Paris before midnight, local time.*
 
 The bag has been by the door since Thursday night, and she's looked at it eleven times before breakfast.
 
@@ -145,7 +145,7 @@ Kaisel makes a sound Mau has never heard him make. It isn't a roar. It's small a
 
 * * *
 
-He puts the line of sight round them before they leave the roof.
+He lays Sky along their outline before they leave the roof and uses Limitless to bend the sightlines across it. From the street, the air over the water tank looks exactly the way it did before Kamish arrived. Makima's on the inside of the bend. He leaves her view of Kaisel clear.
 
 The thing he did in March, over the bay, and has been practising on the balcony when she isn't looking, and in the stairwell at Tama, and every day, a little, without anybody noticing: every eye in Tokyo that looks this way, from every window and every street and every car, bending, very gently, round two dragons on a roof, so that whoever looks up sees the sky, a few stars, a plane going over, nothing at all. It's finer than it was in March. It takes less of him. He can talk while he does it.
 
@@ -165,7 +165,7 @@ She thinks about it.
 
 He lets some through. A little. Her hair lifts off her shoulders. She closes her eyes for a second, and he feels her, down the link, feel it.
 
-Then she climbs onto Kamish's neck, between two great plates of scale, the way she did in March, and settles, and takes hold, and looks across the roof at him on Kaisel with an expression he knows very well from the sofa on race nights.
+He pats the side pocket of the bag to make sure both passports are zipped in and puts the whole thing in his Inventory. Makima watches it go. Then she climbs onto Kamish's neck, between two great plates of scale, the way she did in March, and settles, and takes hold. She looks across the roof at him on Kaisel with an expression he knows very well from the sofa on race nights.
 
 “Second,” says Makima, “is the first person who lost.” ᴹᵏ
 
@@ -269,7 +269,7 @@ Through the windows, across the rooftops and the river, the tower.
 
 All of it. Gold, from the bottom to the top, in the dark, filling the windows.
 
-He stands in the doorway with the bag.
+He takes the travel bag back out of the Inventory once they're inside. He stands a moment in the doorway with it still in his hand.
 
 “When did you book this?” he says. ᴹ
 
@@ -301,9 +301,21 @@ The coat comes off. Hers is already on the bed. She pulls his jumper up over his
 
 The shirt goes on the floor by the window.
 
-They make love in the small room under the roof with the balcony doors open and the tower in the window, the white cover pushed down to the foot of the bed and the cool Paris night coming in over them, and she doesn't close her eyes once, because she wants to see it, all of it, him and the window and the gold.
+There's still a band of heat across his chest where her arm lay across it on the balcony. She follows that line with her palm after his shirt comes off, looks where she's touched him, then looks up at his face.
 
-Afterwards she lies on his chest with her face turned to the window. The tower's still there. It doesn't go anywhere.
+“What did you tell them about me?” he asks. ᴹ
+
+“That you'd need an extra pillow.” Her hand goes still. “I knew that much in April.” ᴹᵏ
+
+He kisses her with his hand at the nape of her neck. Her hair's cold where it's been turned towards the balcony. She takes that hand and brings it down to her ribs, where she can feel the warmth of it when she breathes all the way in. He follows that breath with his palm, kisses her where she's just put it and waits for her to ask him to come back up.
+
+She does the same to him a minute later. She lays him back and takes her time finding which kisses make him reach for her and which make him lie still and let her have him. He keeps one hand on her hip. Every so often his thumb moves, because he can tell when she's enjoying how patient he's being and he likes spoiling that for her. Eventually she catches it and gets it exactly where she wants it. He gets a look at her face then that she knows she'll remember every time she sees a picture of the tower.
+
+They make love in the room she booked before she could ask him to come with her. Afterwards she gets up to pull the cover from the foot of the bed. Standing there with it gathered in both arms, she looks around at the door, the little table under the window, his shoes beside hers, and says, “I got here first. I want that on the record.” ᴹᵏ
+
+Mau holds a corner of the cover up for her. “It's on the record.” ᴹ
+
+She gets under the cover first and holds its edge open for him. Cold air comes in with him. She presses both palms to his ribs until he warms up, then pulls him by the shoulder so they'll be able to see out of the window without either of them having to lift their head. The tower's still there. It doesn't go anywhere.
 
 “It's gold,” she says. ᴹᵏ
 
@@ -318,5 +330,9 @@ He puts his hand in her hair.
 “It isn't a present,” says Makima, sleepily. “It's so we'll be on time.” ᴹᵏ
 
 He laughs. She smiles against his chest. Some time later, while they're still watching, the gold lights on the tower go out, all at once, the way a house goes dark when the last person in it goes to bed. They lie in the dark with the tower a tall black shape against the city's glow, and she says *oh*, softly, as if somebody had turned off something she was reading.
+
+* * *
+
+*Saturday, June 28. Noon. Paris.*
 
 They sleep till noon. The camera's on the table by the bed, with twenty-two pictures left. She takes the first of the French ones herself, half asleep, of him, asleep, with the window behind him and the tower in it, grey in the late morning, and the light on his face. He doesn't know until the film's developed. She never tells him she took it.

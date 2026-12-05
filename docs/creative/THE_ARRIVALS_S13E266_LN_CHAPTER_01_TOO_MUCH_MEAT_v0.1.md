@@ -7,9 +7,33 @@
 **Source episode:** S13E266
 **Continuity state:** Friday 18 July, day one hundred and forty-five. The team dinner, because Tokyo won in Kyoto: a yakiniku place in Shinjuku, a private room upstairs, eight o'clock. Denji comes in a clean shirt with his hair flattened, expecting a table for two, and finds the whole Special Division round a grill. *All of you.* He sits through the first plate. Then he goes down to the street for air. Under the awning of the shop next door, a girl in a white blouse and a dark skirt, with short dark hair and a choker, is losing a fight with a drinks machine that has eaten her coin. Denji kicks it in the right place; he grew up knowing where. She laughs. They talk, on the kerb, for twenty minutes: about the machine, the meat, the boss who said *all of you*, how he thought it was a date. She's kind about it. All the time, she feels something above her, upstairs, behind the windows: a weight, a pressure, like standing under a cliff in the dark. She can't find where it is. She touches her choker more than she means to. Upstairs Makima says, without turning her head, "Would you make sure he hasn't gone home?" Mau goes down. He sees the girl and knows her at once with his eyes: something folded up inside her that isn't a heart, with a pin in it. He doesn't let any of it reach his face. "There's too much meat," he says. "Our boss over-ordered. Come up." She can't say no without it looking strange. She comes up. Makima looks at her once. Kobeni goes cold all over and looks at Mau, and Mau shakes his head a quarter of an inch. The girl sits beside Denji and is charming to everyone, and is very careful, and can't do anything at all. Himeno asks her name. She tells Denji he can have it next time. She leaves before dessert. Down the link: they both know what she is, and they leave her be. The soldier in Denji's shadow is told to sit closer. Denji walks home in the dark with Power, happy again; Power says he smells of her.
 
-*When: Friday, July 18, 1997. Shinjuku, eight o'clock. The weekend after is the Division's trip north to Matsushima.*
+*When: Friday, July 18, 1997. Home in the morning; the Division dinner in Shinjuku at eight. The trip to Matsushima leaves tomorrow.*
+
+Makima wakes up to Mau sitting on the foot of the bed with four towels on his knee.
+
+“Are they for the dogs?” she asks. ᴹᵏ
+
+“For the hot spring.” ᴹ
+
+“They'll have towels.” ᴹᵏ
+
+“You went back for our own at the last place.” ᴹ
+
+She reaches with a bare foot and pulls the top towel off his knee. It's the grey one from the bath, which she would have taken back for herself as soon as he put it in the wrong bag. She leaves it on her feet now. He comes back from the hall with the little train bag open and she holds one half of it down so he can fit both of their towels into it.
+
+“Tomorrow I want breakfast here before we go,” she says. ᴹᵏ
+
+“Something quick?” ᴹ
+
+“Something we can take our time over. Set the alarm early.” ᴹᵏ
+
+He does. She watches him set it, then holds the empty half of the bag open for two more things. His glasses case, which he was looking for, and the camera, with its strap wound in a neat coil around her fingers.
+
+She finds the purple stem he made for her trip while she's washing a breakfast plate. The blue one it replaces hasn't dropped any petals yet. He holds the vase where the water won't drip on her socks. She turns it a quarter turn, back to where the little white flowers around the edge are facing her, and tells him where to leave it while they're gone.
 
 * * *
+
+*Friday, July 18. Eight o'clock. Shinjuku.*
 
 Denji comes in a clean shirt.
 

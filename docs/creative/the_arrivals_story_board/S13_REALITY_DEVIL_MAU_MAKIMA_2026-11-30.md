@@ -527,6 +527,8 @@ Sustituye las notas sueltas de "Los internacionales (Mauri; se arma con calma de
 
 ### Forma y ritmo
 - **Unos dos meses: agosto y septiembre.** Una guerra de estrategia, no tres días. Se escriben glimpses día por día, con la vida diaria corriendo debajo.
+- **El foco, con asterisco (Mauri, 2026-12-05).** Seguimos a Mau y Makima; eso no se mueve. Pero a quien persiguen es a Denji, y Mau es un rumor. Durante el arco la historia gira alrededor de Denji y Reze, y Mau se mueve alrededor. El error sería que todo cambie a Mau a mitad del arco, mientras sigue siendo un rumor. La pelea de Mau es el cierre.
+- **Columna de manga, cierre de Mau (propuesta de Claude).** Unas siete semanas siguen la columna del manga: el carro de Kobeni y Power, Quanxi, Santa, los hermanos, Reze cuidando a Denji a escondidas. Mau respeta las reglas y aguanta el rencor de Denji. La última semana explota: el Infierno, la barrera, Pochita, el quirófano.
 - **La nieve pasa al invierno de Japón.** La temporada de Nueva Zelanda acaba a principios de octubre y Mau sale del arco en recuperación larga. El viaje es la recompensa de la recuperación.
 
 ### Quién viene (canon cotejado, caps. 53–54 del vault)
@@ -595,6 +597,9 @@ Sustituye las notas sueltas de "Los internacionales (Mauri; se arma con calma de
 ### El segundo voto y Pochita
 - **Antes de que entre el bloqueo, reconstruye la ciudad.** Construction es CE, así que tiene que ser antes. El cuerpo paga: hemorragia interna. Toda la ciudad lo ve reconstruir.
 - **Entra el bloqueo.** Ya no tiene CE, ni RCT, ni Infinity, ni Mahoraga ni la rueda (Ten Shadows es CE). Le queda el maná infinito del Black Heart.
+- **Denji y Santa (Mauri).** En la segunda confrontación con Santa, Denji le pide a Mau que se la deje. Mau se la deja y se enfoca en el resto. Le da peso a Denji y a lo que le permite Mau.
+  - **Cómo eso activa a Pochita (propuesta de Claude).** La pelea contra Santa deja a Denji roto, que es la condición canónica para que salga Pochita. Al dejarle a Santa, Mau abre la puerta a su propia pelea más difícil.
+  - **Por decidir:** el voto hace que todo ataque en la barrera le pegue a Mau, así que dentro Denji no podría romperse. O la pelea contra Santa es fuera de la barrera, o Denji le pide a Mau que no cargue sus golpes.
 - **Alguien grita "help" y Pochita responde.** "Cry for help and he will come."
 - **La masterclass, a menos de un minuto.** Mau sin filtro: aquí no carga los traumas de doce temporadas ni el miedo a matar.
   - **Va a un ~10%, por decisión suya.** Deja casi todo el bag guardado y pelea con las manos, para que nada se borre por accidente.
@@ -640,7 +645,8 @@ Sustituye las notas sueltas de "Los internacionales (Mauri; se arma con calma de
 - **Tampoco aparecen** Unlimited Void (salvo como error de la realidad), el ejército completo en combate ni la forma conjunta.
 
 ### Abierto
-- Cómo le llega a Mau lo que Makima sabe de Pochita: si se lo contó antes o se lo grita durante la pelea.
+- ~~Cómo le llega a Mau lo que Makima sabe de Pochita.~~ Resuelto: el link ya pasa recuerdos y pensamientos (regla 11a). Le llega lo que sabe y también su terror.
+- **Consecuencia del bloqueo para Makima:** su Sky usa el CE de Mau (regla 4b), así que durante el bloqueo ella también lo pierde. Solo le queda Rika.
 - Qué hace Makima después, más allá del miedo (Mauri: se arma después, sección por sección; el reloj es Aki). Propuesta de Claude: en vez de trabajar su miedo, se va a la ofensiva en la carrera por el Gun Devil.
 - Quién intenta aprovechar la ventana del quirófano. Propuesta de Claude: Kishibe llega a la puerta, ve a Rika y se da la vuelta.
 - Si las dagas entran en la pelea contra Pochita o se quedan en el bag.

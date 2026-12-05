@@ -111,6 +111,22 @@ Comparar la escena entera con las [muestras del chat](S13_MAU_MAKIMA_INTIMIDAD_M
 
 Quedó en **V89 #64, Wishes on Paper**, después del debrief de Kishibe y antes de las once. Ya son novios en privado. Denji todavía interpreta lo que ve según el trabajo y la versión que imagina de Makima. La puerta tiene el seguro puesto. El guiño al #28 es el coche y el semáforo. En mayo apenas llegaron a casa y esta vez los dos deciden quedarse. Mau acomoda la oficina y a los dos en un parpadeo al oírlo llegar. «This was a one-time thing» y «Sure, sure. Whatever you say, boss» van por el vínculo. A Makima se le escapa la risa al mismo tiempo que Denji le presenta su corrección del informe. Denji presume habérsela sacado. Después Makima le dice a Mau «You're an idiot» y se quedan un momento a solas todavía riéndose. Himeno, que ya conoce la relación, reconoce la cara de Mau en la escalera y lo molesta en privado antes de que él le lleve el té a Makima.
 
+## Juegos nuevos por usar (Mauri y Claude, 2026-12-05)
+
+Para salir de lo que ya se repite (los pies, el talón detrás de la pantorrilla, la bañera más el desayuno). Cada uno se usa una vez y se vuelve callback, no rutina.
+- **La apuesta de la Fórmula 1.** Gana el piloto de ella o el de él; da igual, ella decide de todos modos.
+- **La venda al revés.** Ella va vendada y él la ve todo. Aunque no vea, ella sigue dirigiendo y dominando.
+- **Ella lo sujeta.** Makima le agarra las manos y se las sostiene, le pone una mano en el cuello y lo guía. Decide dónde quiere todo de él en el foreplay. Cuando cae la ropa, entra el "They made love".
+- **Órdenes por el link.** En una misión o una junta, con Kobeni y Himeno al lado, Makima le manda por el link lo que le va a hacer. Mau tiene que seguir como si nada, más caliente que nunca. En la noche, cumplido punto por punto.
+- **Sin manos.** Un reto: él no la puede tocar con las manos, solo con la boca, hasta que ella diga. Ella tarda a propósito.
+- **El parpadeo.** Makima parpadea y ya están sin ropa, todo doblado y acomodado. Se enoja con el callback de que es ella la que le quita los lentes y se los pone, y ahora fue todo. Mau ofrece regresarlo todo y ella decide que esta vez es aceptable.
+- **El collar (sorpresa para Mauri; no contárselo antes).** A Mau le ponen un collar, o una marca de propiedad de Makima en el traje. Callback de la placa MAU / IF FOUND RETURN TO MAKIMA. Que sea de amor y posesión, nunca humillante.
+- **También en la lista:** el catálogo del Shop (ella escoge algo para la noche), el tercer piso vacío con lluvia y una cobija, bailar lento y quitarse algo en cada vuelta, el onsen del viaje a la nieve.
+
+## Sin repetir pasajes (Mauri, 2026-12-05)
+
+A Mauri le estresa leer algo casi letra por letra igual a lo de tres capítulos atrás. Repetir un juego como callback está bien; repetir las mismas frases no. Antes de cerrar una escena íntima, comparar sus frases con las de los capítulos anteriores del mismo volumen y reescribir lo que se repita.
+
 ## Muletillas a limitar (máximo una vez por volumen)
 
 - Ella lo jala de la cadena o de la placa.

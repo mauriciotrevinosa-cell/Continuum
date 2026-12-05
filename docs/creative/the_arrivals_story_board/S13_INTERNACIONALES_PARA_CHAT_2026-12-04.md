@@ -303,6 +303,17 @@ Sustituye las notas sueltas de "Los internacionales (Mauri; se arma con calma de
 - **Cierre de arco y arranque del siguiente.** Una Makima destruida y un Mau inconsciente que, por el link, todavía intenta calmarla.
 - **Makima y Japón contra el mundo.** Saben que en algún punto todos irán por Mau: habrá contratos y morirá gente. Mau dice "un mal necesario" y Makima está de acuerdo.
 
+#### Ideas sueltas por pulir (Mauri, 2026-12-05)
+Mauri sigue leyendo y van a salir más; esto se pule cuando lleguemos.
+- **Makima por fuera y por dentro.** Hacia el mundo sabe ser fría; por dentro se puede estar muriendo del terror.
+- **Lo de Santa es un ejemplo.** Se pule según lo que se decida al final; tal vez es el Purple y una masacre total.
+- **El regreso del Infierno.**
+  - Mau sale con el pelo **completamente blanco**. El forzar el punto entre el mundo y el Infierno trae mucho esfuerzo, que el RCT quita, pero el pelo se le queda blanco. En el canon ya le crece blanco el lado izquierdo desde "Small King" (DECISION_HISTORY), así que aquí el blanco termina de tomarle toda la cabeza.
+  - Llega con un frío. Dice "stop" y todo se detiene.
+  - La camisa viene rota y se la quita. Por primera vez el mundo ve cada cicatriz: siempre usa camisas de manga larga, y Makima ya las conocía. En el kit: la zona del ojo dañada, los dedos alterados, las perforaciones del pecho, la herida del corte de Sukuna, la costura de la última Red Gate, la pantorrilla mordida. Mauri añade las mordidas de Beru y de Sukuna.
+  - Eso da un terror nuevo. Si algo lo tocó, lo cortó, lo quemó y lo mordió, la pregunta deja de ser qué es Mau y pasa a ser qué le hizo eso.
+- **El modelo del cuerpo de Sukuna.** Que lo saque y pelee así, por el amor al juego. Por cotejar: el kit registra los modelos de Makima, de Reze y la luz de Dabura, no uno de Sukuna, y está el límite de dos técnicas.
+
 #### Lo que no se toca en este arco
 - **El WCS se guarda.** Es la llave para salir del mundo del Reality Devil, y Mau no sabe que está atrapado. Más adelante, el arma de Yoru lo obliga a usarlo: ahí sí se ve su techo.
 - **Tampoco aparecen** Unlimited Void (salvo como error de la realidad), el ejército completo en combate ni la forma conjunta.

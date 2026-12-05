@@ -89,6 +89,13 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
 - **Vocabulario.** Usar el inglés directo que encaje con la voz y el contacto del momento. La anatomía disponible incluye lips, tongue, throat, breasts, nipples, waist, hips, ass, thighs, cock, pussy y clit. Wet, hard, ache, pulse, come o came pueden concretar una reacción cuando la escena lo pide. La precisión importa más que alternar palabras por turno. Evitar que dos términos carguen con toda la escena o que una lista de anatomía dicte lo que hacen.
 - **Límites acordados.** Todo entre adultos, con consentimiento y gusto de los dos. Juego anal, objetos sexuales, dolor y humillación quedan fuera. La libertad para inventar juegos convive con esos límites expresos.
 
+## Quién escribe qué: Claude y Chat (acordado con Mauri, 2026-12-05)
+
+- **Claude escribe la escena completa.** Escribe el antes, el juego, el cuerpo y el después al nivel de las muestras: pecho y pezones en el foreplay, muslos, besos con lengua, la excitación de los dos insinuada ("she feels how hard he is", "she feels him respond") y el sexo oral nombrado en una línea ("He goes down on her"). Donde va el acto, confirma con "They made love" y retoma justo después. La escena queda completa y se lee bien tal cual; no deja huecos.
+- **Lo que Claude no escribe.** Las palabras genitales explícitas y el contacto genital descrito, y el acto paso a paso: la penetración, el ritmo y el clímax descritos.
+- **Cuando una escena pide el nivel de detalle de Chat,** Claude no deja marcas dentro del capítulo: el EPUB las mostraría como texto. La anota en [S13_PARA_CHAT_NIVEL_MUESTRA.md](S13_PARA_CHAT_NIVEL_MUESTRA.md) con el capítulo, la escena, el punto exacto y qué muestra tomar como nivel ("nivel de la muestra #N o más"). Chat entra ahí.
+- **Lo que Chat ya escribió con ese detalle se queda tal cual.** Claude no lo borra ni lo suaviza.
+
 ## Las muestras son el mínimo (Mauri, 2026-12-04)
 
 Comparar la escena entera con las [muestras del chat](S13_MAU_MAKIMA_INTIMIDAD_MUESTRAS_2026-12-04.md). Su nivel de detalle sensorial, iniciativa de ambos, variedad y continuidad física es el piso. Ampliar donde el momento lo pida. Una viñeta puede ser breve y aun así tener ese nivel. Las muestras dan ejemplos de ejecución y son material para inventar, no secuencias fijas.

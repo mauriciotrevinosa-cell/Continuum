@@ -113,7 +113,7 @@ Quedó en **V89 #64, Wishes on Paper**, después del debrief de Kishibe y antes 
 
 ## Juegos nuevos por usar (Mauri y Claude, 2026-12-05)
 
-Para salir de lo que ya se repite (los pies, el talón detrás de la pantorrilla, la bañera más el desayuno). Cada uno se usa una vez y se vuelve callback, no rutina.
+Para salir de lo que ya se repite (los pies, el talón detrás de la pantorrilla, la bañera más el desayuno). **Son ejemplos e ideas, no los únicos (Mauri):** sirven de punto de partida para inventar más. Cada uno se usa una vez y se vuelve callback, no rutina. **Cuándo:** desde agosto, en el arco de los internacionales; no se meten en V89 #46–#92, que Mauri está leyendo (2026-12-05).
 - **La apuesta de la Fórmula 1.** Gana el piloto de ella o el de él; da igual, ella decide de todos modos.
 - **La venda al revés.** Ella va vendada y él la ve todo. Aunque no vea, ella sigue dirigiendo y dominando.
 - **Ella lo sujeta.** Makima le agarra las manos y se las sostiene, le pone una mano en el cuello y lo guía. Decide dónde quiere todo de él en el foreplay. Cuando cae la ropa, entra el "They made love".

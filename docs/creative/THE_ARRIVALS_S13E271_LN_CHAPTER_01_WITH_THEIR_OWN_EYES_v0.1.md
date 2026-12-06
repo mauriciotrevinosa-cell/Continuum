@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 78
 **Source episode:** S13E271
-**Continuity state:** Wednesday 23 July, day one hundred and fifty. This morning she brings him coffee in bed, "for practice". At lunch Himeno organises Sumida in the canteen with a pencil and the back of a menu. A million people go; you have to hold a place on the bank from the morning. Kobeni and Arai volunteer to take the mat down at noon, together, and nobody says anything, very loudly. Power will bring Meowy. Denji asks whether Makima-san is coming. "Everybody's coming," says Himeno. Then he asks how many people go, and hears *a million*, and goes quiet, thinking about one of them. At four Kishibe looks in: the American embassy has asked again. Different man, same question: the name of the man with the round glasses. "I said I didn't know it," says Kishibe, at the door. "Which isn't true any more." Night, the third floor. Mau tells Ciel and Noise he heard them on the roof. Then, with Construction, on the rug, he builds two small bodies, each the size of a hand: a pale, silvery one for Ciel, and a small dark one for Noise, like a shadow somebody cut out and stood up. They go into them. Ciel stands on the rug in a body of her own for the first time and turns round slowly, looking at the room, and the lamp, and Makima, and then up, at the one thing she has never been able to see in all the time she's existed: his face. Noise checks that he can hold Makima's body and his own small one at once ("She's light"). They walk on the rug. Makima lies on her stomach with her chin on her hands and watches them as if they were the fireworks. Then they go back inside until Saturday. "Saturday's the first time," says Ciel.
+**Continuity state:** Wednesday 23 July, day one hundred and fifty. This morning she brings him coffee in bed, "for practice" (terrible; he drinks all of it), then practises making him late: her hand at the back of his neck keeping him on the pillow, his hand put on her hip; forty minutes late; "I'm a very quick study." At lunch Himeno organises Sumida in the canteen with a pencil and the back of a menu. A million people go; you have to hold a place on the bank from the morning. Kobeni and Arai volunteer to take the mat down at noon, together, and nobody says anything, very loudly. Power will bring Meowy. Denji asks whether Makima-san is coming. "Everybody's coming," says Himeno. Then he asks how many people go, and hears *a million*, and goes quiet, thinking about one of them. At four Kishibe looks in: the American embassy has asked again. Different man, same question: the name of the man with the round glasses. "I said I didn't know it," says Kishibe, at the door. "Which isn't true any more." Night, the third floor. Mau tells Ciel and Noise he heard them on the roof. Then, with Construction, on the rug, he builds two small bodies, each the size of a hand: a pale, silvery one for Ciel, and a small dark one for Noise, like a shadow somebody cut out and stood up. They go into them. Ciel stands on the rug in a body of her own for the first time and turns round slowly, looking at the room, and the lamp, and Makima, and then up, at the one thing she has never been able to see in all the time she's existed: his face. Noise checks that he can hold Makima's body and his own small one at once ("She's light"). They walk on the rug. Makima lies on her stomach with her chin on her hands and watches them as if they were the fireworks. Then they go back inside until Saturday. "Saturday's the first time," says Ciel.
 
 *When: Wednesday, July 23, 1997. Home, Public Safety headquarters, the third floor. Three days before Sumida.*
 
@@ -38,6 +38,22 @@ It's terrible. It's the worst coffee he's ever had. It's so strong the spoon wou
 “It's terrible,” says Makima. ᴹᵏ
 
 “It's terrible,” he agrees, and drinks the rest of it, all of it, every drop, looking at her over the rim, and she watches him do it, and down the link something goes through her that's warmer than the coffee and a great deal better made.
+
+She takes the empty cup out of his hands and puts it on the floor with hers.
+
+“What else are you practising?” he says. ᴹ
+
+“Making you late.” She gets up onto the bed on her knees, in his shirt, and straddles him over the sheet, and sits back. “You've made me late twice. I want to know how it's done.” ᴹᵏ
+
+“It's not difficult.” ᴹ
+
+“Show me, then,” says Makima, and puts her hand round the back of his neck, not hard, her fingers in the short hair there, and holds him like that, and kisses him, and when he tries to come up off the pillow to her she keeps him where he is with that one hand, and comes down to him instead, at her own speed, which is slow. She tastes of the terrible coffee. He doesn't care at all. Her other hand takes his and puts it under the shirt, on her bare waist, and then lower, on her hip, and holds it there, and she moves against him through the sheet, once, and watches his face, and does it again, deliberately, the way she'd test a new pen.
+
+“Is this how it's done?” she says, against his mouth. ᴹᵏ
+
+He can't answer. She can feel exactly why down the link, and it's the most satisfying thing she's learned all week.
+
+They're forty minutes late. On the stairs at headquarters she looks at her watch, and then at him, and says, perfectly pleasantly, “I'm a very quick study,” and goes up ahead of him, and he has to stop on the landing for a moment and look at the wall.
 
 * * *
 

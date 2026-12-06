@@ -127,7 +127,7 @@
   - **El detalle:** un shikigami es energía maldita, y en este mundo nadie la ve. Los perros quizá lo huelan, pero Makima no lo vería.
   - **Opciones:** que sea el perro que solo Mau ve y los perros persiguen, o guardarlo para cuando el primer voto de los internacionales haga visible todo lo de Mau, y entonces Makima por fin lo conoce.
   - **Tercera opción (Mauri, 2026-12-05): un voto vinculante.** Mau hace un voto para que solo Makima y los perros puedan ver a Ear. Lo que paga está por decidir. Propuesta de Claude: algo chico y justo, como que Ear nunca pelea en este mundo y solo es perro de la casa, o que solo se ve dentro de la casa.
-  - Por decidir con Mauri.
+  - **Decidido (Mauri, 2026-12-05):** el voto. Mau sacrifica un shikigami de pelea para tener un perro más: Ear nunca pelea en este mundo, es solo perro de la casa, y solo lo ven Makima y los perros. Cuando regresen de Reality, el voto se puede cancelar.
 
 ## Pendiente de cotejar
 - **El alcance de Construction.** En el kit está demostrada a escala chica; en Reality ya construyó el asiento en la ventana.

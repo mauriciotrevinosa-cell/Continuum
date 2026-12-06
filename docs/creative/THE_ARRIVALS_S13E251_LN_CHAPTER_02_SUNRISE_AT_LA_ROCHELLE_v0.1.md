@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 55
 **Source episode:** S13E251
-**Continuity state:** Saturday 28 June, day one hundred and twenty-five, in France. Noon: she sends him down for croissants and coffee from the shower the size of a cupboard; they eat on the balcony no bigger than a table, her in his lap on the one chair, with the tower grey in daylight. Beru reports through the shadow: no harm has come to the house; the old one has eaten a sock. Afternoon: the film festival at La Rochelle, four hundred and seventy kilometres away. He carries her: Sky under his feet, the countryside going past below, nobody looking up; she shrieks, then laughs, then tells him to go faster. The old port with its two towers. A small hall, an old silent film called *Sunrise*, a man at a piano under the screen. A woman at the café afterwards looks at Mau too long; Makima takes his arm and says, in perfect French, pleasantly, that he's hers. He buys her the festival poster and carries it rolled under his arm all the way home. Evening, Paris again: dinner at a little place with paper tablecloths, the tower lit gold. She can't stop touching him. They make love with the balcony doors open, and afterwards she says *mine* in three languages to see which she likes best.
+**Continuity state:** Saturday 28 June, day one hundred and twenty-five, in France. Noon: the shower is the size of a cupboard and fits two if nobody minds elbows (they make love; the floor below bangs with a broom); then he goes down for croissants and coffee; they eat on the balcony no bigger than a table, her in his lap on the one chair, with the tower grey in daylight. Beru reports through the shadow: no harm has come to the house; the old one has eaten a sock. Afternoon: the film festival at La Rochelle, four hundred and seventy kilometres away. He carries her: Sky under his feet, the countryside going past below, nobody looking up; she shrieks, then laughs, then tells him to go faster. The old port with its two towers. A small hall, an old silent film called *Sunrise*, a man at a piano under the screen. A woman at the café afterwards looks at Mau too long; Makima takes his arm and says, in perfect French, pleasantly, that he's hers. He buys her the festival poster and carries it rolled under his arm all the way home. Evening, Paris again: dinner at a little place with paper tablecloths, the tower lit gold. She can't stop touching him. They make love with the balcony doors open, and afterwards she says *mine* in three languages to see which she likes best.
 
 *When: Saturday, June 28, 1997. Paris, then La Rochelle, then Paris. In Tokyo it's already Saturday evening; Beru is walking the dogs.*
 
@@ -13,13 +13,15 @@ The shower is the size of a cupboard.
 
 He finds this out at noon, when she wakes up, and stretches, and looks at the window, where the tower is grey now in the daylight with tourists crawling up it like ants on a stalk, and says *oh* very softly, and then gets up and goes to the shower in the corner behind a door he'd taken for a wardrobe, and finds that she can turn round in it, just, if she keeps her elbows in.
 
-“Croissants,” she calls, over the water. ᴹᵏ
+He finds out it isn't big enough for two, and then that it is, if nobody minds about elbows, and nobody does. The water runs out of hot before they run out of anything else. She laughs the whole time, against the tiles, against his shoulder, at the elbows, at the noise the pipes make, and then stops laughing, and they make love in a shower the size of a wardrobe in Paris with the window open and the tower outside it, and somebody on the floor below bangs on the ceiling with a broom.
+
+“Croissants,” she says afterwards, still against the tiles, still out of breath. ᴹᵏ
 
 “Croissants?” ᴹ
 
 “There's a bakery. On the corner. I smelled it last night. I want croissants, and coffee, the big kind, in a bowl, and I want them on the balcony.” ᴹᵏ
 
-He's already putting his shoes on.
+He's already drying himself, and then putting his shoes on.
 
 “And Mau.” ᴹᵏ
 

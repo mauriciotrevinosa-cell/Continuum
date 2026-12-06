@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 54
 **Source episode:** S13E251
-**Continuity state:** Friday 27 June, day one hundred and twenty-four, into the small hours of Saturday in Paris. Morning: the bag by the door; she sends him for breakfast from the shower and eats it watching the clock. At headquarters she tells Kishibe he has the Division until Tuesday; he doesn't ask where; Himeno looks at Mau all day like she knows. At dusk, from the roof of their building, Kamish comes up out of the shadow for Makima and Kaisel for Mau: smaller, faster, black, and so happy to be in the air that he does a roll over Chiyoda before anybody's ready. Mau bends every eye in Tokyo off them. They race west. Flying west, the sun doesn't set; it hangs on the edge of the world in front of them for hours, over Siberia, over the Urals, gold the whole way. She wins the first half and he lets her, then doesn't. Somewhere over Poland she reaches across the gap between the two dragons and holds his hand. Paris before midnight. The room is hers: she booked it in April under Tanaka, on the top floor of a small hotel on the Left Bank, with a balcony and the tower lit gold across the river. "I booked it before you asked me anything," she says. They make love with the balcony doors open and the tower in the window, and sleep till noon.
+**Continuity state:** Friday 27 June, day one hundred and twenty-four, into the small hours of Saturday in Paris. Morning: the bag by the door; she eats breakfast in a towel watching the clock, twelve hours till dark, and decides one of them can be used before work. At headquarters she tells Kishibe he has the Division until Tuesday; he doesn't ask where; Himeno looks at Mau all day like she knows. At dusk, from the roof of their building, Kamish comes up out of the shadow for Makima and Kaisel for Mau: smaller, faster, black, and so happy to be in the air that he does a roll over Chiyoda before anybody's ready. Mau bends every eye in Tokyo off them. They race west. Flying west, the sun doesn't set; it hangs on the edge of the world in front of them for hours, over Siberia, over the Urals, gold the whole way. She wins the first half and he lets her, then doesn't. Somewhere over Poland she reaches across the gap between the two dragons and holds his hand. Paris before midnight. The room is hers: she booked it in April under Tanaka, on the top floor of a small hotel on the Left Bank, with a balcony and the tower lit gold across the river. "I booked it before you asked me anything," she says. They make love with the balcony doors open and the tower in the window, and sleep till noon.
 
 *When: Friday, June 27, 1997. Tokyo at dusk, then Paris before midnight, local time.*
 
@@ -31,11 +31,17 @@ He laughs. She points her chopsticks at him.
 
 **Twelve,** says Makima. **You missed one. I looked at it from the bed.** ᴹᵏ
 
+She's still in the towel. She looks at the clock, and at the bag, and then, for a long considering moment, at him.
+
+**Twelve hours,** she says. **And only one of them before work.** ᴹᵏ
+
+They're at headquarters at half past nine, which is late for her and has never happened before, and she walks in with her hair not quite dry and the most pleasant face anybody on the third floor has ever seen.
+
 * * *
 
 *Headquarters.*
 
-She tells Kishibe at nine.
+She tells Kishibe at twenty to ten.
 
 He's in the corridor outside her office with his unlit cigarette, on his way to the lot, and she stops him with her folder under her arm, the way she'd stop anybody, pleasantly.
 

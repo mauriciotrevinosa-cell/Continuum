@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 46
 **Source episode:** S13E244
-**Continuity state:** Friday 20 June, day one hundred and seventeen. Rain. They wake at five on the sofa where they fell asleep, cramped, with the old dog on their feet; he carries her to bed for another hour, and at seven she sends him for breakfast from the shower. At the tea urn at ten, two clerks are telling each other that the chief and the attaché were seen standing much too close on the platform at Shinjuku; Arai, passing, says "private family matter," and they don't know what to do with that. At noon, after a bad hour with a man from the Ministry, Makima kisses Mau in her office and the latch isn't in: Kobeni knocks once, the door swings open under her knuckles, and she says the first word that comes into her head, which is "November." She leaves the tea on the floor and walks into the door frame. Later a note in her careful hand: *Lock it. —K.* At lunch Denji finds Mau's guidebook to Matsushima and demands to come; Power demands louder; Makima, arriving at the table, makes it a Division trip for the Marine Day weekend, 19 to 21 July. Down the link: *We'll have the nights.* Evening: Makima practises Sky in the long empty room on the third floor, under the arched windows and the stopped clock, and fails, closer than before. Sitting on the floor in the dust she says she never knew what to put up here. He says a bed. For the weekends, for the days they don't want to do anything. She says: after the summer. They make love on his coat on the bare boards with the rain on the arched glass. At three, Division Two's captain knocks and asks to borrow Mau for a Devil in the Nerima underpass that has killed two of his hunters this month; forty minutes, nobody hurt. Himeno: "That's three times this month the Second's borrowed you. Nobody's died on one yet. People are starting to count." Makima signs the return form: *undamaged*.
+**Continuity state:** Friday 20 June, day one hundred and seventeen. Rain. They wake at five on the sofa where they fell asleep, cramped, with the old dog on their feet; he carries her to bed for another hour, and at seven she sends him for breakfast from the shower. At the tea urn at ten, two clerks are telling each other that the chief and the attaché were seen standing much too close on the platform at Shinjuku; Arai, passing, says "private family matter," and they don't know what to do with that. At noon, after a bad hour with a man from the Ministry, Makima kisses Mau in her office and the latch isn't in: Kobeni knocks once, the door swings open under her knuckles, and she says the first word that comes into her head, which is "November." She leaves the tea on the floor and walks into the door frame. Later a note in her careful hand: *Lock it. —K.* At lunch Denji finds Mau's guidebook to Matsushima and demands to come; Power demands louder; Makima, arriving at the table, makes it a Division trip for the Marine Day weekend, 19 to 21 July. Down the link: *We'll have the nights.* Evening: Makima practises Sky in the long empty room on the third floor, under the arched windows and the stopped clock, and fails, closer than before. Sitting on the floor in the dust she says she never knew what to put up here. He says a bed. For the weekends, for the days they don't want to do anything. She says: after the summer. They make love on his coat on the bare boards with the rain on the arched glass. At three, Division Three's captain knocks and asks to borrow Mau for a Devil in the Nerima underpass that has killed one of his hunters and put two in hospital; forty minutes, nobody hurt. Himeno: "That's three times this month somebody's borrowed you. Nobody's died on one yet. People are starting to count." Makima signs the return form: *undamaged*.
 
 *When: Friday, June 20, 1997. Home, then Public Safety headquarters. Rain.*
 
@@ -269,9 +269,9 @@ At the other end of the long table Kobeni, who has very good hearing for a perso
 
 *Three o'clock. Makima's office.*
 
-The captain of Division Two knocks, which almost nobody does, and stands in the doorway with his hat in his hands like a man come to borrow a ladder from a neighbour he's a little afraid of.
+The captain of Division Three knocks, which almost nobody does, and stands in the doorway with his hat in his hands like a man come to borrow a ladder from a neighbour he's a little afraid of.
 
-“There's a thing in the underpass at Nerima,” he says. “Under the Seibu line. It's had two of mine this month.” He doesn't look at Makima. He looks at the window, at the man standing at it. “I was told to ask you. If I could have him for an hour.” ᵈ²
+“There's a thing in the underpass at Nerima,” he says. “Under the Seibu line. It's had one of mine, and put two more in hospital.” He doesn't look at Makima. He looks at the window, at the man standing at it. “I was told to ask you. If I could have him for an hour.” ᵈ³
 
 Makima doesn't look up from her file.
 
@@ -279,13 +279,13 @@ Makima doesn't look up from her file.
 
 The captain turns his hat round once in his hands, and asks him.
 
-It takes forty minutes, with the drive. The underpass is a long wet throat of a tunnel with the trains going over it and the lights out, and the thing at the far end of it is the kind of Devil that waits until you've stopped looking, and has two dead hunters' worth of patience. Mau looks at it. It never gets to stop being looked at. He kills it with the hunters of Division Two standing in a row at the mouth of the tunnel with their hands on their weapons, and comes back out into the rain with his coat dry and his shoes clean, and the youngest of them, a boy with a spear contract, steps backwards off the kerb.
+It takes forty minutes, with the drive. The underpass is a long wet throat of a tunnel with the trains going over it and the lights out, and the thing at the far end of it is the kind of Devil that waits until you've stopped looking, and has a dead hunter's worth of patience. Mau looks at it. It never gets to stop being looked at. He kills it with the hunters of Division Three standing in a row at the mouth of the tunnel with their hands on their weapons, and comes back out into the rain with his coat dry and his shoes clean, and the youngest of them, a boy with a spear contract, steps backwards off the kerb.
 
 It'll come back. They always do, in Hell and then here, years from now, under some other bridge. But not this month, and not for anybody's son.
 
 Himeno is in the corridor when he gets back, with the files she was supposed to deliver an hour ago.
 
-“That's three times this month the Second's borrowed you,” she says. ᴴⁱ
+“That's three times this month somebody's borrowed you,” she says. ᴴⁱ
 
 “Is it?” ᴹ
 

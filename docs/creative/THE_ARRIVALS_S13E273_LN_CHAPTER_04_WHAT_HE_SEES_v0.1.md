@@ -413,7 +413,7 @@ Then he puts his hand on the back of Denji's neck, the way you would with a dog,
 
 At midnight, while Mau and Makima are walking home along the river, the legion comes home.
 
-Beru first, out of the dark of the hall of the old stone building, in his gloves, to stand at the kitchen table and bow. Kaisel, from over the river, silver-black, folding down into the shadows on the roof. Kamish, from the bay end, enormous, careful, folding down out of the sky into the shadow of the water tank on the roof, and lying there like a cat by a stove. Bellion, from the far bank, without a sound.
+Beru first, out of the dark of the hall of the old stone building, in his gloves, to stand at the kitchen table and bow. Kaisel, from over the river, a black blade against the lights, folding down into the shadows on the roof. Kamish, from the bay end, enormous, careful, folding down out of the sky into the shadow of the water tank on the roof, and lying there like a cat by a stove. Bellion, from the far bank, without a sound.
 
 They're not back yet. Mau and Makima. The flat is empty except for eight dogs asleep in a heap in the hall.
 

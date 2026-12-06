@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 54
 **Source episode:** S13E251
-**Continuity state:** Friday 27 June, day one hundred and twenty-four, into the small hours of Saturday in Paris. Morning: the bag by the door; she sends him for breakfast from the shower and eats it watching the clock. At headquarters she tells Kishibe he has the Division until Tuesday; he doesn't ask where; Himeno looks at Mau all day like she knows. At dusk, from the roof of their building, Kamish comes up out of the shadow for Makima and Kaisel for Mau: smaller, faster, silver-black, and so happy to be in the air that he does a roll over Chiyoda before anybody's ready. Mau bends every eye in Tokyo off them. They race west. Flying west, the sun doesn't set; it hangs on the edge of the world in front of them for hours, over Siberia, over the Urals, gold the whole way. She wins the first half and he lets her, then doesn't. Somewhere over Poland she reaches across the gap between the two dragons and holds his hand. Paris before midnight. The room is hers: she booked it in April under Tanaka, on the top floor of a small hotel on the Left Bank, with a balcony and the tower lit gold across the river. "I booked it before you asked me anything," she says. They make love with the balcony doors open and the tower in the window, and sleep till noon.
+**Continuity state:** Friday 27 June, day one hundred and twenty-four, into the small hours of Saturday in Paris. Morning: the bag by the door; she sends him for breakfast from the shower and eats it watching the clock. At headquarters she tells Kishibe he has the Division until Tuesday; he doesn't ask where; Himeno looks at Mau all day like she knows. At dusk, from the roof of their building, Kamish comes up out of the shadow for Makima and Kaisel for Mau: smaller, faster, black, and so happy to be in the air that he does a roll over Chiyoda before anybody's ready. Mau bends every eye in Tokyo off them. They race west. Flying west, the sun doesn't set; it hangs on the edge of the world in front of them for hours, over Siberia, over the Urals, gold the whole way. She wins the first half and he lets her, then doesn't. Somewhere over Poland she reaches across the gap between the two dragons and holds his hand. Paris before midnight. The room is hers: she booked it in April under Tanaka, on the top floor of a small hotel on the Left Bank, with a balcony and the tower lit gold across the river. "I booked it before you asked me anything," she says. They make love with the balcony doors open and the tower in the window, and sleep till noon.
 
 *When: Friday, June 27, 1997. Tokyo at dusk, then Paris before midnight, local time.*
 
@@ -99,7 +99,7 @@ He doesn't say anything. He doesn't need to. He looks down at his shadow on the 
 
 Kamish comes up first.
 
-He comes up out of the shadow of the building the way he came up in March, like a wave coming up out of the sea, enormous, dark, scales like old iron, and his wings open over the whole roof and the street and half the next street, and every pigeon on every ledge in the block goes up at once. He sets one foot on the roof, very carefully, the way you'd step onto ice, and the whole building creaks.
+He comes up out of the shadow of the building the way he came up in March, like a wave coming up out of the sea, enormous, black as the shadow he came out of, scale on scale, and his wings open over the whole roof and the street and half the next street, and every pigeon on every ledge in the block goes up at once. He sets one foot on the roof, very carefully, the way you'd step onto ice, and the whole building creaks.
 
 He lowers his head to Makima.
 
@@ -119,7 +119,7 @@ The rumble goes up at the end, like a question, like somebody saying *really?*
 
 Then Kaisel.
 
-He comes up fast. That's the first thing about Kaisel: he does everything fast. He's out of the shadow before Mau's finished calling him, smaller than Kamish by half, silver-black, long and narrow like a blade, with wings that are mostly edges. He doesn't land. He comes up out of the shadow and straight up into the air above the roof, and hangs there for one second, wings spread, looking down at the city, at the sky, at the last of the sun.
+He comes up fast. That's the first thing about Kaisel: he does everything fast. He's out of the shadow before Mau's finished calling him, smaller than Kamish by half, black as the shadow he came out of, long and narrow like a blade, with wings that are mostly edges. He doesn't land. He comes up out of the shadow and straight up into the air above the roof, and hangs there for one second, wings spread, looking down at the city, at the sky, at the last of the sun.
 
 Then he rolls.
 
@@ -131,7 +131,7 @@ Makima watches him do it with her hand still on Kamish's nose.
 
 “Only in the air,” says Mau. ᴹ
 
-Kaisel comes down. He lands on the parapet, all four feet on the narrow stone, balanced like a cat on a fence, and lowers his head to Mau, and Mau puts his hand flat on the silver-black scales between his eyes and feels him vibrating. Not rumbling. Vibrating, the whole length of him, like a wire with a current in it.
+Kaisel comes down. He lands on the parapet, all four feet on the narrow stone, balanced like a cat on a fence, and lowers his head to Mau, and Mau puts his hand flat on the black scales between his eyes and feels him vibrating. Not rumbling. Vibrating, the whole length of him, like a wire with a current in it.
 
 “Yes,” Mau tells him. “All the way. As far as you like.” ᴹ
 
@@ -203,7 +203,7 @@ Kamish is enormous and Kamish is slow to start, but once Kamish is going he goes
 
 Mau lets her. For a while.
 
-Kaisel doesn't like it. He can feel Kaisel not liking it, under his hands, the whole silver length of him straining, every edge of every wing wanting to go. *We're faster. We're faster. Why aren't we faster.*
+Kaisel doesn't like it. He can feel Kaisel not liking it, under his hands, the whole black length of him straining, every edge of every wing wanting to go. *We're faster. We're faster. Why aren't we faster.*
 
 Over the long dark land, somewhere after the second river, Mau leans down along Kaisel's neck and says, very quietly:
 
@@ -211,7 +211,7 @@ Over the long dark land, somewhere after the second river, Mau leans down along 
 
 Kaisel goes.
 
-He goes the way a blade goes. He folds half his wings and drops a hundred feet and comes up under Kamish and past him in one long silver line, so close that the wind of him lifts Makima's hair straight up, and then he's in front, and then he's a long way in front, and then he does another roll, in the gold light, for no reason, because he's winning.
+He goes the way a blade goes. He folds half his wings and drops a hundred feet and comes up under Kamish and past him in one long black line, so close that the wind of him lifts Makima's hair straight up, and then he's in front, and then he's a long way in front, and then he does another roll, in the gold light, for no reason, because he's winning.
 
 Makima shrieks.
 
@@ -225,7 +225,7 @@ He doesn't know who wins in the end. Nobody does. There isn't a line. Somewhere 
 
 Somewhere over Poland, she reaches across.
 
-The two dragons are flying so close that their wingtips overlap, Kamish's great dark edge above, Kaisel's silver one below, and the gap between their necks is the width of a room. She takes one hand off Kamish's scale and holds it out across the gap, into the wind, into the dark, with the first stars coming out above her.
+The two dragons are flying so close that their wingtips overlap, Kamish's great dark edge above, Kaisel's narrow black one below, and the gap between their necks is the width of a room. She takes one hand off Kamish's scale and holds it out across the gap, into the wind, into the dark, with the first stars coming out above her.
 
 He takes it.
 

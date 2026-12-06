@@ -95,7 +95,7 @@ He turns her again. When she comes back, the top button of the shirt she's weari
 
 He turns her again. Another button. She doesn't stop dancing. She keeps her eyes on his and lets him turn her, and every time she comes back into his arms there's one button fewer, and every time her breath is a little shorter, and by the chorus the shirt's open all the way down and moving round her with the turns, and on the last turn he slides it off her shoulders and it stays on the rug, behind them, where she spun out of it.
 
-She dances the rest of the record with nothing on at all, in the grey light, barefoot on the rug, with her cheek on his chest and his hands on the small of her back, slowly, the way the woman on the record wants. The dogs lie along the sofa and watch with enormous seriousness. Eight people on a train three hundred miles away are alive, and he checks on them, every few seconds, and holds her.
+She dances the rest of the record with nothing on at all, in the grey light, barefoot on the rug, with her cheek on his chest and his hands on the small of her back, slowly, the way the woman on the record wants. The dogs lie along the sofa and watch with enormous seriousness. Six people on a train three hundred miles away are alive, and he checks on them, every few seconds, and holds her.
 
 The song ends. The needle runs on into the last groove and goes round, and round, crackling, for a very long time before either of them notices, because by then they're on the rug as well, and she's taken his shirt back, and his trousers, and everything, and the dogs have gone to the kitchen.
 

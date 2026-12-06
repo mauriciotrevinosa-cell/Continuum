@@ -139,6 +139,16 @@ He feels her laugh. Not on her face. Her face is reading the Ministry. Down the 
 
 And she has to put the Ministry down. She has to put it face down on her desk and put her hand flat on top of it and look out of the window for a moment with her mouth pressed very tightly together, because two seconds is a number now, between them, and it's going to be a number for years.
 
+Ten minutes later she gets up from her desk with the Ministry under her arm and comes across the ten feet of office, and doesn't say anything, and sits on the edge of his little table, sideways, with her back against the window frame and her stockinged feet up on the seat of his chair, beside him, one on either side of his knee.
+
+He looks at her.
+
+“The light's better here,” says Makima, and goes on reading the Ministry. ᴹᵏ
+
+The light is not better there. The light is exactly the same. She reads there for the rest of the afternoon, and every so often, without looking up, she moves one foot and puts it on his thigh, and leaves it, and he writes the whole Tsukiji report with one hand and her ankle in the other.
+
+In June she worked ten feet away and that was close. It isn't close any more.
+
 * * *
 
 *Monday, three o'clock. The tea urn, first floor.*

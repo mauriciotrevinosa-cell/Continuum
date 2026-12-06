@@ -85,6 +85,8 @@ It's quieter on a Sunday. Families going home from the city with shopping bags. 
 
 She sits beside him with her left hand on her knee, and every so often she looks at it.
 
+Her other hand isn't on her knee. It's under the shopping bag on her lap, where the families can't see it, and it has hold of his little finger. Just that. Just the one finger, the whole way to Tama, as if the train might go round a corner and lose him.
+
 **Mrs. Okada,** she says. ᴹᵏ
 
 **Mrs. Okada.** ᴹ

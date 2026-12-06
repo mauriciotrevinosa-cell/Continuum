@@ -269,6 +269,14 @@ It goes the way these things go, by the van drivers and the tea urn and the cant
 
 *They talked to him. All of them. They begged. They offered him things. Like he was a Devil. Like he was a bigger one.*
 
+She's waiting when he comes back up the stairs. In her office doorway, which she never does: the head of the Special Division doesn't wait in doorways, people come to her. She stands there with a file she isn't reading until he's close enough, and then takes hold of his sleeve, the cuff, between two fingers, and walks him into the office by it like a woman leading a horse, and doesn't let go until the door's shut behind them. Then she lets go of the sleeve and takes the rest of him.
+
+“An afternoon,” she says, into his shirt. “You were gone an afternoon.” ᴹᵏ
+
+“You lent me.” ᴹ
+
+“I know. I'm not lending you again for at least a week.” She doesn't move her face out of his shirt. “I've decided.” ᴹᵏ
+
 At the tea urn on the first floor the two clerks from accounts are there again, with the woman from dispatch and the secretary from the second unit. But they're not talking about the platform at Shinjuku any more. They're not talking about doors.
 
 “What *is* he?” says the clerk who used to say *people stand on platforms*. ᶜˡ²

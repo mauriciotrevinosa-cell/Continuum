@@ -73,6 +73,8 @@ She says both. In the same voice. One after the other. He can feel that she mean
 
 She hands him back the cup.
 
+Then she doesn't go back up. She stands on the landing under the broken light for a moment, with the sixth floor still on her face, and then she puts her forehead on his chest, on his tie, and stays there. One minute. Two. She doesn't say anything. Her hand comes up and holds his lapel. Upstairs a door bangs and somebody shouts for her, and she says, into his tie, very calmly, *let them*, and doesn't move for another minute, and only then goes back up to the room full of directors, with her face exactly as pleasant as it was before.
+
 * * *
 
 *Wednesday, a quarter past eleven. The main stairs.*

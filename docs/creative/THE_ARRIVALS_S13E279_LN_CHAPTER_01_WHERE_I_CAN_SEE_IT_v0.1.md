@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 92
 **Source episode:** S13E279
-**Continuity state:** Friday 1 August, day one hundred and fifty-nine. The first day of August, and the first day under the order. Morning: she wakes and finds the twenty-fourth photograph face up on his bedside table and pretends to be embarrassed about it and isn't. She sends him for breakfast from the shower. At lunch she buys a frame, plain wood, and doesn't take it home; she puts it on her desk, with the photograph of everybody in it, facing out, where anyone who comes in will see it. The Division lives under the order and finds out what it means: Power asks permission to go to the toilet, loudly, twice; Himeno tells Makima she's going down to the canteen, and then to the back stairs, and then back. At noon Denji knocks and says, very formally, that he's going to the café at the crossroads, west, and will be back by two. "Thank you for telling me." He feels strange all the way there: she knows where he is now. Mau has felt the city change since yesterday. Not Devils. People. New ones, careful ones, arriving: at the airport, at hotels in Akasaka, on a train from Osaka, at the embassy with the eagle on its letters. Like stones dropped into water, one after another, the rings spreading. "Watch," says Makima. "Don't touch. Not yet." He sends nothing. He watches. At four Kishibe comes up the back stairs with a folder under his arm and says, in the doorway, "I know who." At five Makima calls them all in. Aki, Himeno, Kobeni, Arai, Power, Denji back from the café smelling of coffee, Beam in the corridor with his head round the door, Kishibe by the desk. Mau beside her, her hand flat on his back. "Close the door," says Makima. Kishibe puts the folder on the desk, beside the framed photograph, and opens it.
+**Continuity state:** Friday 1 August, day one hundred and fifty-nine. The first day of August, and the first day under the order. Morning: she wakes and finds the twenty-fourth photograph face up on his bedside table and pretends to be embarrassed about it and isn't. She sends him for breakfast from the shower. At lunch she buys a frame, plain wood, and doesn't take it home; she puts it on her desk, with the photograph of everybody in it, facing out, where anyone who comes in will see it. The Division lives under the order and finds out what it means: Power asks permission to go to the toilet, loudly, twice; Himeno tells Makima she's going down to the canteen, and then to the back stairs, and then back. At noon Denji knocks and says, very formally, that he's going to the café at the crossroads, west, and will be back by two. "Thank you for telling me." He feels strange all the way there: she knows where he is now. Mau has felt the city change since yesterday. Not Devils. People. New ones, careful ones, arriving: at the airport, at hotels in Akasaka, on a train from Osaka, at the embassy with the eagle on its letters. Like stones dropped into water, one after another, the rings spreading. "Watch," says Makima. "Don't touch. Not yet." He sends nothing. He watches. At four Kishibe comes up the back stairs with a folder under his arm and says, in the doorway, "I know who." At five Makima calls them all in. Aki, Himeno, Kobeni, Arai, Power, Denji back from the café smelling of coffee, Beam in the corridor with his head round the door, Kishibe by the desk. Mau beside her, her hand flat on his back. "Close the door," says Makima. Kishibe puts the folder on the desk, beside the framed photograph, and opens it. She finds the twenty-fourth photograph face up by the bed, then gives him the real one: over him, her hair falling round both their faces like in the picture, "You can have the real one"; at her desk at half past nine.
 
 *When: Friday, August 1, 1997. Home, then Public Safety headquarters. The first day of the order: nobody goes anywhere without telling her.*
 
@@ -37,7 +37,19 @@ She makes a sound against his chest that's meant to be outrage. It isn't outrage
 
 She doesn't turn the photograph over.
 
-“Breakfast,” she says. “I'm going to have a shower. Something with egg.” She gets up. She stops at the door, without the sheet, and looks back at the bedside table. At her own face, looking up at the ceiling from beside his pillow. “Please,” says Makima. “And leave it where it is.” ᴹᵏ
+She looks at it a while longer. Then she looks at him. Then she moves.
+
+She comes up off his chest and over him, onto her hands, one either side of his head, and lets her hair fall forward round both their faces the way it falls in the photograph, a red curtain with the grey morning coming through it, and looks down at him from six inches away.
+
+“Like this?” she says. ᴹᵏ
+
+He can't answer. It's the face. Not the one in the photograph: this one, live, the thing in it she's never let a camera see, and she's letting him see it on purpose, now, in the morning, knowing exactly what it does to him. She can feel what it does to him. She watches it happen.
+
+“You don't need the photograph,” she says, very low. “You can have the real one.” ᴹᵏ
+
+She lowers herself the last six inches, slowly, until her mouth is on his, and keeps her hair round them like a tent, and kisses him for a long time without letting him come up off the pillow to her, and then lets him.
+
+She's at her desk at half past nine. She's never once been at her desk at half past nine in her life before this summer. Kobeni has stopped looking surprised.
 
 * * *
 

@@ -405,6 +405,12 @@ Mau stares at it.
 
 “You never asked.” She hands him her club. “Here. I'll show you how to hold it.” ᴹᵏ
 
+He saw it, though. All of it, the way he sees everything: the turn of her hips, where her weight went, the angle of her wrists at the top and the half-second she held it there. He could do it now. One look is all it ever takes him. He could step up to the tee and put the next one two yards from the flag, beside hers.
+
+He decides not to.
+
+He's terrible at something. He'd like to stay terrible at it for a while, with her. If she feels him decide it, down the link, she doesn't say.
+
 She stands behind him. She puts her arms round him and her hands over his on the grip and moves his fingers, one at a time, into the right places. She's close enough that he can feel her breathe against the back of his neck. He doesn't hear a word she says about grip.
 
 **You're not listening,** she says. ᴹᵏ

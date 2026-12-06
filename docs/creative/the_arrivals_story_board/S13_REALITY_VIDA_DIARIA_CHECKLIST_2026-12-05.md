@@ -1,0 +1,37 @@
+# Reality: checklist de vida diaria (Mauri, 2026-12-05)
+
+**Para:** Claude y Chat, antes de escribir cada día de Mau y Makima. También vale para la pasada de V89 #46–#92 y para los arcos que vienen.
+
+**Por qué.** Viven juntos y trabajan juntos, pero lo diario se pierde. Mau parece que solo va a pararse frente a una ventana; las cosas aparecen una vez y desaparecen; la ropa y el cuerpo de Mau no se notan en casa; y la pareja no avanza en lo cotidiano. Cada día debería traer varias de estas cosas, aunque sea en una línea.
+
+## La pareja
+- **Que se note que avanza.** Makima cada vez más encimosa, consentida y posesiva (regla 2b). Mau consintiéndola a más no poder. Lo de hoy debe sentirse un paso más allá que lo de hace un mes.
+- **Mini cosas de vivir juntos:** ver la [sección en la guía de intimidad](S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md).
+  - El roce de pasada y la toalla.
+  - El baño.
+  - Ella cocinando, él llegando por atrás, besos en la nuca, ella soltando todo y él cargándola. O ella guiándolo en la cocina. Son cientos de variaciones, no siempre la misma.
+- **Vacaciones y días libres (Francia, fines de semana, el viaje a la nieve): al 11.** Sin oficina, se les nota el hambre: más seguido, más juego, más antes y más después.
+
+## Las cosas que vuelven
+- **Lo que aparece una vez tiene que volver.**
+  - El reloj que ella le dio (V89 #11, "it isn't a present"). Lo trae en la muñeca a diario, y en la noche ella se lo quita junto con los lentes, como ritual.
+  - El golf (#11, #20). Él pudo aprenderlo de una mirada y eligió quedarse malo con ella.
+  - La F1, el kissaten, los discos, el cine, la placa de perro, las hortensias, la camisa azul que emigra a su lado.
+- **El bag y el kit en lo cotidiano:** ver la [hoja del bag](S13_MAU_BAG_COTIDIANO_2026-12-05.md). Rotar, no repetir siempre los mismos tres recursos.
+
+## La ropa y el cuerpo de Mau
+- **En la oficina:** camisa de botones, saco y corbata, con las mangas largas que tapan todo.
+- **En casa, otra ropa:** camisetas, suéteres, ropa sin botones, pants. No siempre camisa de botones.
+- **Las cicatrices.** En el trabajo nadie las ve: camisa y saco las tapan. En casa sí existen. Makima las ve, las toca, las conoce de memoria, y a veces pregunta por una. La larga del hombro a la cadera, las del pecho, las de la espalda (ver kit). Que aparezcan en la cama, en el baño y al cambiarse, no solo en las escenas grandes.
+
+## El trabajo de Mau
+- **No solo se queda en la ventana.** Convive: platica con Kobeni, Himeno y Arai en la cantina y en los pasillos, aguanta a Denji y a Power, ayuda con papeleo, le trae el café a Makima, y lo buscan de otras divisiones.
+- **Sale a misiones.** Va con la división y a veces con otras unidades. Lo piden porque, en las misiones donde él estuvo, no ha muerto nadie. Que se mencione y que se vea.
+- **Los Devils son un ciclo sin fin.** Mientras no los borre, regresan. Mau puede ir por los de alto riesgo, los que de otra forma matarían a varios hunters, y matarlos. Así se justifica que la mortalidad baje sin que él tenga que estar en todas partes.
+- **Que se note en el mundo.** Hunters que lo miran raro, gente de otras divisiones pidiéndolo, la cifra de cero muertes corriendo como rumor (ver la semilla en S13_REALITY_DEVIL_MAU_MAKIMA: "las misiones donde estuvo él: cero").
+
+## Antes de cerrar un capítulo
+- ¿Hubo al menos una mini cosa de pareja?
+- ¿Volvió algo que llevaba rato sin aparecer?
+- ¿Se ve a Mau haciendo algo además de mirar por la ventana?
+- ¿Se repite alguna frase de capítulos anteriores? Si sí, reescribirla.

@@ -127,6 +127,17 @@ Para salir de lo que ya se repite (los pies, el talón detrás de la pantorrilla
 
 A Mauri le estresa leer algo casi letra por letra igual a lo de tres capítulos atrás. Repetir un juego como callback está bien; repetir las mismas frases no. Antes de cerrar una escena íntima, comparar sus frases con las de los capítulos anteriores del mismo volumen y reescribir lo que se repita.
 
+## Las mini cosas de vivir juntos (Mauri, 2026-12-05)
+
+Viven juntos, pero faltan las cosas chiquitas de la vida en pareja, y se nota. Que cada día tenga alguna, aunque sea de una línea.
+
+- **El roce de pasada.** Ella sale del baño en toalla y no pasa nada: eso rompe lo que venimos construyendo. Que haya algo: una nalgada al pasar, un agarre de nalga mientras ella busca en el refri, él que se queda mirando y ella que lo cacha. A veces se queda ahí y a veces se vuelve algo más.
+- **El baño.** Si Mau se va a bañar, que ella a veces se meta, o lo jale, o lo llame desde la tina. Y al revés. No cada vez, pero que no se olvide que existe.
+- **Lo que empieza tiene que volver.** El golf (V89 #11 y #20, "terrible at golf for three weeks") y luego desapareció. Igual la F1, el kissaten de Yurakucho, los discos, el cine, cocinar juntos, el baile. Un pasatiempo que aparece queda en la vida de ellos: vuelve cada tanto, él mejora o no, ella se burla.
+- **La rutina compartida.** Quién se levanta primero; el café; ella leyendo en su regazo; él sosteniéndola en la fila del mercado; pelear por el control de la tele; las notas en el refri; quién saca a qué perro; el lado de la cama; los pies fríos de ella en sus piernas.
+- **Pedir y dar sin escena.** Ella le pide que la cargue hasta la ventana; él le acomoda el pelo; ella le roba la camisa; él le guarda la última fresa.
+- **Usar el bag en lo cotidiano** ([la hoja](S13_MAU_BAG_COTIDIANO_2026-12-05.md)): el desayuno con las manos de Momo mientras la consiente en el sofá, sin necesidad de que se vuelva escena entera.
+
 ## Muletillas a limitar (máximo una vez por volumen)
 
 - Ella lo jala de la cadena o de la placa.

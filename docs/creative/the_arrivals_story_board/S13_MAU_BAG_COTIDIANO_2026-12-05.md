@@ -126,6 +126,7 @@
   - Sería precioso que se uniera a los ocho perros.
   - **El detalle:** un shikigami es energía maldita, y en este mundo nadie la ve. Los perros quizá lo huelan, pero Makima no lo vería.
   - **Opciones:** que sea el perro que solo Mau ve y los perros persiguen, o guardarlo para cuando el primer voto de los internacionales haga visible todo lo de Mau, y entonces Makima por fin lo conoce.
+  - **Tercera opción (Mauri, 2026-12-05): un voto vinculante.** Mau hace un voto para que solo Makima y los perros puedan ver a Ear. Lo que paga está por decidir. Propuesta de Claude: algo chico y justo, como que Ear nunca pelea en este mundo y solo es perro de la casa, o que solo se ve dentro de la casa.
   - Por decidir con Mauri.
 
 ## Pendiente de cotejar

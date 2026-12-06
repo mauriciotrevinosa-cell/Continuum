@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 75
 **Source episode:** S13E268
-**Continuity state:** Sunday 20 July, Marine Day, day one hundred and forty-seven. At half past five the bath over the water is anybody's, and nobody else is up. They go down together and sit in the cedar tub with the bay going from grey to pink and the islands coming out of the mist one by one; she bickers with him about who took the blanket and who snores, and sends him up to beg the old woman for tea. At breakfast Power tells Denji, at the top of her voice, that Makima-san has EIGHT dogs, and Denji is so relieved that he eats three bowls of rice. The sightseeing boat among the islands: gulls take Power's prawn crackers out of her hand and she declares war on the sky. At the little temple hall on its rock, the bridge has gaps between the planks so you have to look where you're stepping; Kobeni can't make herself look down, and Arai holds out his hand without a word, and she takes it, and doesn't let go on the other side. In the afternoon, the long red bridge to Fukuura island, the one the old woman calls the meeting bridge, where couples cross together. Himeno drags Aki. Kobeni and Arai. Denji alone, with his hands in his pockets. Power at a run. Mau holds the lines of sight round the two of them, and they cross hand in hand where nobody can see. Halfway over he offers to let go: to let the strangers on the bridge see. She stops him. Not strangers. Not yet. "When it's for somebody." He puts it on the shelf. On the island, under the pines, Denji sits on a rock and tells Mau, of all people, that he met a girl; he doesn't know why he's telling him. That night, the second night through the paper door.
+**Continuity state:** Sunday 20 July, Marine Day, day one hundred and forty-seven. At half past five the bath over the water is anybody's, and nobody else is up. They go down together and sit in the cedar tub with the bay going from grey to pink and the islands coming out of the mist one by one; she bickers with him about who took the blanket and who snores, and sends him up to beg the old woman for tea. At breakfast Power tells Denji, at the top of her voice, that Makima-san has EIGHT dogs, and Denji is so relieved that he eats three bowls of rice. The sightseeing boat among the islands: gulls take Power's prawn crackers out of her hand and she declares war on the sky. At the little temple hall on its rock, the bridge has gaps between the planks so you have to look where you're stepping; Kobeni can't make herself look down, and Arai holds out his hand without a word, and she takes it, and doesn't let go on the other side. In the afternoon, the long red bridge to Fukuura island, the one the old woman calls the meeting bridge, where couples cross together. Himeno drags Aki. Kobeni and Arai. Denji alone, with his hands in his pockets. Power at a run. Mau holds the lines of sight round the two of them, and they cross hand in hand where nobody can see. Halfway over he offers to let go: to let the strangers on the bridge see. She stops him. Not strangers. Not yet. "When it's for somebody." He puts it on the shelf. On the island, under the pines, Denji sits on a rock and tells Mau, of all people, that he met a girl; he doesn't know why he's telling him. That night, the second night through the paper door. In the dawn bath she repeats what he begs in bed ("Please. Again. Don't stop.") from his lap, rocking against him; Himeno's footsteps come down the path ("too early, why am I awake") and they freeze with hands over each other's mouths until she goes back; then he begs for tea.
 
 *When: Sunday, July 20, 1997. Marine Day. Matsushima: the bath at dawn, the bay, the temple hall, Fukuura island.*
 
@@ -58,6 +58,32 @@ He looks at her. At her face with the steam on it and her hair up, wet at the ed
 “Beg?” ᴹ
 
 “You're very good at begging,” she says. “I've heard you.” ᴹᵏ
+
+He doesn't go for the tea.
+
+He stays where he is, up to his shoulders in the cedar water, and looks at her, until she opens one eye to see why there's no splash of him getting out.
+
+“Say that again,” he says. ᴹ
+
+She opens the other eye. Then she moves, through the water, the way she moves across a meeting room when she's decided how it's going to end, and settles into his lap facing him, her knees either side of him on the cedar bench, the water slopping over the rim onto the boards, and puts her arms round his neck.
+
+“You're very good at begging,” she says, against his mouth. “I've heard you. *Please.* *Again.* *Don't stop.*” ᴹᵏ
+
+She says each one lower than the last, in his voice, nearly, with the pink light on her wet shoulders and the islands coming out of the mist behind her one by one. He takes hold of her hips under the water. She rocks forward against him, once, very slowly, to see what his face does. It does what she wanted. She does it again.
+
+A door slides somewhere up the garden path.
+
+They both go still.
+
+Footsteps on the stones. Bare feet. Somebody coming down through the dew toward the bath room, slow, half asleep, yawning.
+
+Makima puts her hand over his mouth. He puts his over hers. They stay like that, in the water, in each other's laps and hands, eyes wide, looking at each other over their own fingers, while the footsteps come closer, and stop at the edge of the garden, and a voice they both know says, very quietly, to itself, *too early, too early, why am I awake*, and the footsteps turn round and go back up the path, and the door slides shut.
+
+Himeno.
+
+Makima takes her hand off his mouth. He takes his off hers. She puts her forehead on his shoulder and shakes, silently, the whole length of her, and he holds her and shakes too, and the bath slops over the rim onto the boards again, and the gulls start up over the bay.
+
+“Now,” she whispers, when she can, “go and beg for tea.” ᴹᵏ
 
 He gets out of the bath. He gets out of it the way he got in, letting the water go, letting it run off him, and dries himself, and puts the robe on, and doesn't say anything at all, and she doesn't open her eyes, and down the link she's laughing so hard the tub ripples.
 

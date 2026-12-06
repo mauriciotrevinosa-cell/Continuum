@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 62
 **Source episode:** S13E256
-**Continuity state:** Friday 4 and Saturday 5 July, days one hundred and thirty-one and one hundred and thirty-two. Runs alongside Chapter 61 (Kyoto, the same hours). Friday: nobody in Tokyo. She sleeps till nine, sends him for breakfast from the shower, and wears his shirt all day. On the third floor she practises with the chipped cup and fails, closer each time. He checks the six soldiers on the train to Kyoto every hour without meaning to; she teases him that he's checking on them the way he checked on her in March. Afternoon on the rolled-out rug under the arched windows, the rain on the glass, the first time the room is used for what it's going to be for. At eleven at night, one last try. And Mau goes: down the link she feels all of him go four hundred kilometres west into a dark ravine, into Kobeni's shadow, into a hand. The room goes thin without him. She lets go of the cup without thinking, the way she let go of the vase, and it stands on the air. It stays there as long as he's gone. When he comes back it's still there, and she keeps it there on purpose, five seconds, ten, and sets it down. A drop of blood on her lip; he wipes it off with his thumb. A hand, one second, Kobeni didn't scream; nobody died; he didn't go to Kyoto. Both orders. Ciel, inside: it answers when she's holding something up for somebody else. "You were holding them," says Makima. "I was holding the room. So you'd have somewhere to come back to." Saturday: she does it again, on purpose, thinking of him at the door. Kishibe telephones at seven: eleven to nine. And then, after a pause: "Tell him thanks." She says she'll tell him.
+**Continuity state:** Friday 4 and Saturday 5 July, days one hundred and thirty-one and one hundred and thirty-two. Runs alongside Chapter 61 (Kyoto, the same hours). Friday: nobody in Tokyo. She sleeps till nine, sends him for breakfast from the shower, and wears his shirt all day. On the third floor she practises with the chipped cup and fails, closer each time. He checks the six soldiers on the train to Kyoto every hour without meaning to; she teases him that he's checking on them the way he checked on her in March. Afternoon on the rolled-out rug under the arched windows, the rain on the glass, the first time the room is used for what it's going to be for. At eleven at night, one last try. And Mau goes: down the link she feels all of him go four hundred kilometres west into a dark ravine, into Kobeni's shadow, into a hand. The room goes thin without him. She lets go of the cup without thinking, the way she let go of the vase, and it stands on the air. It stays there as long as he's gone. When he comes back it's still there, and she keeps it there on purpose, five seconds, ten, and sets it down. A drop of blood on her lip; he wipes it off with his thumb. A hand, one second, Kobeni didn't scream; nobody died; he didn't go to Kyoto. Both orders. Ciel, inside: it answers when she's holding something up for somebody else. "You were holding them," says Makima. "I was holding the room. So you'd have somewhere to come back to." Saturday: she does it again, on purpose, thinking of him at the door. Kishibe telephones at seven: eleven to nine. And then, after a pause: "Tell him thanks." She says she'll tell him. At midday she puts on an old French record and teaches him to dance; he watches her feet once and leads; on every turn a button of the shirt she's wearing comes undone, and she dances the rest of the record in nothing, until they end up on the rug with the needle going round in the last groove.
 
 *When: Friday, July 4, 1997. Home. At the same hours, on a hillside north of Kyoto, the Tokyo team are in the woods (Chapter 61).*
 
@@ -54,6 +54,50 @@ He is. He didn't know he was. He's sitting on the sofa with her feet in his lap 
 She looks at him over the book. He can feel her not say it: *I was on a train too.*
 
 “Check on them,” says Makima, softly. “It's all right. I don't mind sharing you with a train.” ᴹᵏ
+
+* * *
+
+*Midday. The living room.*
+
+She puts a record on.
+
+She doesn't say why. She gets up off the sofa in his shirt and nothing else and goes to the wall of shelves and runs her finger along the records the way she runs it along the tapes, and pulls one out, old, the sleeve gone soft at the corners, a woman singing in French over a slow band, and puts it on, and turns round, and holds out her hand.
+
+“Dance,” she says. ᴹᵏ
+
+“I can't dance.” ᴹ
+
+“You couldn't play golf.” ᴹᵏ
+
+He gets up. She takes his right hand in her left and puts his other hand on her waist, through the shirt, and shows him: the step, the turn, the step. She moves him round the rug like a chess piece. He watches her feet once.
+
+Then he leads.
+
+Not badly. Not like a man who's been shown a step once. He leads her round the rug in the grey light from the arched windows as if he's done it a hundred times, and turns her under his arm, and brings her back, and she comes back into him with her eyes wide and her mouth open.
+
+“You said you couldn't dance,” she says. ᴹᵏ
+
+“I couldn't. A minute ago.” ᴹ
+
+“That's *cheating*.” ᴹᵏ
+
+“You said you liked it when I take the lead.” ᴹ
+
+She opens her mouth to say she never said that, and shuts it, because she did, in the dark, in May, and he remembers everything.
+
+He turns her again. When she comes back, the top button of the shirt she's wearing is undone. She looks down at it.
+
+“That's my shirt,” she says. ᴹᵏ
+
+“It's my shirt.” ᴹ
+
+“I've been wearing it all morning. That makes it mine.” ᴹᵏ
+
+He turns her again. Another button. She doesn't stop dancing. She keeps her eyes on his and lets him turn her, and every time she comes back into his arms there's one button fewer, and every time her breath is a little shorter, and by the chorus the shirt's open all the way down and moving round her with the turns, and on the last turn he slides it off her shoulders and it stays on the rug, behind them, where she spun out of it.
+
+She dances the rest of the record with nothing on at all, in the grey light, barefoot on the rug, with her cheek on his chest and his hands on the small of her back, slowly, the way the woman on the record wants. The dogs lie along the sofa and watch with enormous seriousness. Eight people on a train three hundred miles away are alive, and he checks on them, every few seconds, and holds her.
+
+The song ends. The needle runs on into the last groove and goes round, and round, crackling, for a very long time before either of them notices, because by then they're on the rug as well, and she's taken his shirt back, and his trousers, and everything, and the dogs have gone to the kitchen.
 
 * * *
 

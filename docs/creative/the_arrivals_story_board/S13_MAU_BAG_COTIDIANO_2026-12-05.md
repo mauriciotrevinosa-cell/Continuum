@@ -98,6 +98,23 @@
 **Movement Learner.**
 - **Ideas:** aprender a bailar, a cocinar un platillo o a atarle el obi viendo una sola vez y con práctica (la señora de los yukatas, V89 #77).
 
+## Lo que está detrás de la pared (Mauri, 2026-12-05)
+
+- **Mau tiene todo lo que ha visto:** lo de Rimuru, Gojo, Yuta, Frieren y todos los demás. Mucho sigue detrás de la pared para que no lo mate mientras el cuerpo crece. Eso está bien y se respeta.
+- **Lo que ya salió de la pared no es de una sola vez.** Una vez que algo se usó en escena, queda en la rotación y vuelve, aunque sea en chico. El problema es mover cosas al bag y que se vuelvan un one-off. Ejemplo: el combo del Purple con el modelo de Reze es reciente (V87) y tiene que poder volver a salir.
+- **Al escribir un día,** preguntarse qué de lo ya desbloqueado lleva mucho sin aparecer y si cabe aquí.
+
+## La colección de Noise en Reality (Mauri, 2026-12-05)
+
+- **Cada Devil que Mau ve, Noise lo analiza y lo guarda, como pokébolas.** Patrones, mecanismos y cómo funciona su contrato.
+- **Coleccionar no es poder usarlo.** Lo recolectado queda detrás de la pared hasta que el cuerpo aguante, igual que todo lo demás.
+- **Los Devils que ya pasaron por V88–V89** (cotejar en los capítulos): Bat, Leech, Eternity, Ghost, Zombie, Katana, Fox, Angel, Snake, Sea Cucumber, el Devil del Desconocido de Tama, los fragmentos del Gun Devil y el Future de Aki. En agosto se suman los de los internacionales.
+- **Ideas para escena:**
+  - Noise lleva la cuenta como un Pokédex y Mau la consulta.
+  - Makima pregunta cuántos van y le molesta que el Control Devil no esté en la lista (o que sí).
+  - Noise se emociona con un Devil raro y Mau tiene que decirle que no se lo puede quedar.
+  - Un patrón recolectado se vuelve útil en lo cotidiano.
+
 ## Sombras y compañía
 
 - **Beru** pasea a los perros y recibe en la puerta (regla 4c).

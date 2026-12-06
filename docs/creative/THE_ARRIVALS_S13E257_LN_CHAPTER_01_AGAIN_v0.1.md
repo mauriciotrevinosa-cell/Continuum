@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 63
 **Source episode:** S13E257
-**Continuity state:** Sunday 6 July, day one hundred and thirty-three. One month since the bar with four stools. She wakes first and counts: thirty days, because June has thirty, so it's a month today and not tomorrow, and she's been sure of it since Friday. She has a present ready and is afraid he's forgotten; he hasn't, and he won't tell her what he's planned. She sends him for breakfast from the shower. The rain doesn't touch him on the way; the bean-jam buns do, because he lets them. Her present: a dog tag from the shop where the dogs' tags are made, on a steel chain, stamped MAU on one side and IF FOUND RETURN TO MAKIMA on the other. He puts it on and doesn't take it off. A Sunday of nothing much, with eight dogs and the rain: the race tape from France again, her feet in his lap, a fresh pale green hydrangea in the vase and the dried lopsided one in tissue by the book. At eight he takes her back to Golden Gai, up the ladder of a staircase, to the four stools and the old woman and the record player. Nobody else this time. He asks her again, because she said "Again" a month ago, and he means to ask her every month. She makes him say it twice. The old woman takes down two glasses and then a third, and the bottle with the dust on its shoulders. Home through Shinjuku in the rain on his back, under the umbrella she holds over both of them, though it can only keep her dry. In bed the tag is cold against her and she won't let him take it off; they make love, and afterwards she holds it in her fist and falls asleep like that.
+**Continuity state:** Sunday 6 July, day one hundred and thirty-three. One month since the bar with four stools. She wakes first and counts: thirty days, because June has thirty, so it's a month today and not tomorrow, and she's been sure of it since Friday. She has a present ready and is afraid he's forgotten; he hasn't, and he won't tell her what he's planned. She sends him for breakfast from the shower. The rain doesn't touch him on the way; the bean-jam buns do, because he lets them. Her present: a dog tag from the shop where the dogs' tags are made, on a steel chain, stamped MAU on one side and IF FOUND RETURN TO MAKIMA on the other. He puts it on and doesn't take it off. A Sunday of nothing much, with eight dogs and the rain: the race tape from France again, her feet in his lap, a fresh pale green hydrangea in the vase and the dried lopsided one in tissue by the book. At eight he takes her back to Golden Gai, up the ladder of a staircase, to the four stools and the old woman and the record player. Nobody else this time. He asks her again, because she said "Again" a month ago, and he means to ask her every month. She makes him say it twice. The old woman takes down two glasses and then a third, and the bottle with the dust on its shoulders. Home through Shinjuku in the rain on his back, under the umbrella she holds over both of them, though it can only keep her dry. In bed the tag is cold against her and she won't let him take it off; they make love, and afterwards she holds it in her fist and falls asleep like that. Wet dogs soak her; he dries her with one of Frieren's washing spells ("You could always do that." "Since the spring."); she strips and makes him do it again with the towel, slowly, kneeling.
 
 *When: Sunday, July 6, 1997. Home, then Golden Gai. The Tokyo team got back from Kyoto last night; Denji spends the day at Aki's with a plaster on his forehead, telling Power about the dinner he's been promised.*
 
@@ -170,6 +170,26 @@ It rains all day and they do nothing.
 It's the best kind of nothing. The kind he didn't know you could have until he had it. He puts the tape of the French race in the machine again, because she asks for it, not the whole thing, just the last ten laps, and she lies on the white sofa with her feet in his lap and watches Villeneuve hold off the blue car at the last corner and says, as she says every time, “He didn't let him through,” as if it might go differently. ᴹᵏ
 
 Beru takes the dogs out at noon in the rain, and they come back in a wet stampede, and eight dogs shake themselves one after another all over the living room, and none of it touches Mau, and all of it touches Makima, and she shrieks and throws a cushion at Beru, who catches it and bows.
+
+She's soaked. Her shirt, his shirt, is stuck to her, and her hair's dripping down her neck, and she stands in the middle of the living room with her arms out and her mouth open, outraged, while eight wet dogs look up at her with love.
+
+Mau says a word under his breath, one of Frieren's, a small one for drying washing, and a warm breath of air goes round her, once, from her bare feet to the top of her head, and she's dry. Shirt, hair, all of it. Warm, as if she's stood in front of a stove.
+
+She looks down at herself. She looks at him.
+
+“You could always do that,” she says. ᴹᵏ
+
+“Since the spring.” ᴹ
+
+“All the times I've stood in this hall dripping.” She takes a step toward him. “All the towels.” ᴹᵏ
+
+“You like the towels.” ᴹ
+
+She stops in front of him. She considers it. Then she goes to the bathroom and comes back with the big grey one and puts it in his hands and pulls the dry shirt off over her head and drops it on the floor, and stands there in the grey light from the windows with nothing on and her chin up.
+
+“Again,” she says. “With the towel.” ᴹᵏ
+
+He does it with the towel. He does it slowly, from her hair down, the way you'd dry something you'd been given to look after, her shoulders, her back, the backs of her knees, and by the time he's knelt to do her feet she has her hands in his hair and isn't dry anywhere that matters, and the dogs have been sent to the kitchen, and the tape of the French race is still running on the television with nobody watching it at all.
 
 In the afternoon she falls asleep in the middle of a sentence with her head on his chest and her hand over the tag. He doesn't move for two hours. He watches the rain on the arched windows and the clock that stopped at ten past four before either of them came here and the shelf with the vase on it.
 

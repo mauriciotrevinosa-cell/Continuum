@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 77
 **Source episode:** S13E270
-**Continuity state:** Tuesday 22 July, day one hundred and forty-nine. For once he sleeps past six and she doesn't; she lies and watches him for half an hour and then wakes him by reading both sides of the tag out loud. She sends him for breakfast from the shower. At work the canteen has two new things to talk about. Power has told everybody that Makima-san has eight dogs, and the Records table is trying to work out who walks them. And Kobeni and Arai came back from the north holding hands on the platform at Tokyo station, where the clerk with the cousin's cousin saw them. Asked, Arai says "Private family matter," and the canteen gives up. Denji is the happiest anybody has seen him. In the evening, Asakusa: the yukata are ready. The old woman dresses Makima behind a screen, and when she comes out in white cotton with blue hydrangeas and one pink one at the hem, with her hair up, Mau forgets for a moment how to stand. Makima looks at herself in the long mirror for a long time without saying anything. She won't wear it home: "Saturday." But she asks the old woman to teach Mau the obi knot, so that on Saturday he can tie it for her. The old woman teaches him, three times, on Makima, with a look on her face. At home, at eleven, she puts it on again: "Practice. This doesn't count." He ties it. She checks it in the mirror. "Again." He unties it and ties it. The third time she doesn't let him finish.
+**Continuity state:** Tuesday 22 July, day one hundred and forty-nine. For once he sleeps past six and she doesn't; she lies and watches him for half an hour and then wakes him by reading both sides of the tag out loud. "You were found. That means you're returned": she pins his wrists to the pillow with one hand and decides what's done with him, stopping every time he moves a finger; then sends him for breakfast. At work the canteen has two new things to talk about. Power has told everybody that Makima-san has eight dogs, and the Records table is trying to work out who walks them. And Kobeni and Arai came back from the north holding hands on the platform at Tokyo station, where the clerk with the cousin's cousin saw them. Asked, Arai says "Private family matter," and the canteen gives up. Denji is the happiest anybody has seen him. In the evening, Asakusa: the yukata are ready. The old woman dresses Makima behind a screen, and when she comes out in white cotton with blue hydrangeas and one pink one at the hem, with her hair up, Mau forgets for a moment how to stand. Makima looks at herself in the long mirror for a long time without saying anything. She won't wear it home: "Saturday." But she asks the old woman to teach Mau the obi knot, so that on Saturday he can tie it for her. The old woman teaches him, three times, on Makima, with a look on her face. At home, at eleven, she puts it on again: "Practice. This doesn't count." He ties it. She checks it in the mirror. "Again." He unties it and ties it. The third time she doesn't let him finish.
 
 *When: Tuesday, July 22, 1997. Home, Public Safety headquarters, and the yukata shop in Asakusa. Four days before Sumida.*
 
@@ -51,9 +51,31 @@ She thinks about it. She lets the tag go. It drops back on his chest, cold, on i
 
 “Like somebody who isn't counting anything,” she says. ᴹᵏ
 
-She gets up. She goes to the door. She stops in the doorway, without the sheet, in the morning, the way she does.
+He reaches for her. She takes his wrists, both of them, and puts them down on the pillow above his head, and holds them there, one in each hand, and leans over him with the tag swinging between them on its chain.
 
-“Breakfast,” she says. “Something with egg. I'm going to have a shower.” A pause. “Please. And then I want to go to Asakusa.” ᴹᵏ
+“No,” she says. “You were found. That means you're returned.” ᴹᵏ
+
+“To whom?” ᴹ
+
+“Read it.” ᴹᵏ
+
+He looks at the tag, swinging an inch above his chest. She lowers herself until it's caught between them, cold, and then warm.
+
+“Makima,” he says. ᴹ
+
+“Correct.” She shifts his wrists into one of her hands, which she has no hope of holding them with and both of them know it, and he doesn't move them anyway, and with the other hand she draws the sheet off him, slowly, all the way down, and looks. “So I decide what's done with you.” ᴹᵏ
+
+She decides at length. She keeps his wrists on the pillow the whole time, with one hand, as if it's the only thing holding him there, and every time he so much as tightens a finger she stops whatever she's doing and waits, looking at him, until he lets the hand go loose again, and then goes on, slower, to punish him. Her mouth on his throat. On his chest, over the tag. On the long scar, all the way down. He lies there and lets her and doesn't move his hands, and it's the hardest thing anyone has ever asked of him, and she can feel exactly how hard down the link, and that's the point.
+
+When she finally lets go of his wrists it's only so she can put his hands where she wants them, on her hips, and hold them there while she settles over him.
+
+“*If found*,” she says, very low, looking down at him, and doesn't finish it. ᴹᵏ
+
+* * *
+
+Afterwards she gets up. She goes to the door. She stops in the doorway, without the sheet, the way she does.
+
+“Breakfast,” she says. “Something with egg. You're doing it, I've done enough.” A pause. “Please. And then I want to go to Asakusa.” ᴹᵏ
 
 “It's Tuesday.” ᴹ
 

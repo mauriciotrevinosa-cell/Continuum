@@ -283,9 +283,9 @@ In the room under the roof she opens the balcony doors before she takes her coat
 
 She takes the badge off her coat very carefully and puts it on the table by the bed next to the camera. Then the coat. Then she turns round.
 
-She doesn't let him do anything. She walks him backwards to the bed with her hands on his chest the way she did on Sunday, in Tokyo, with the rings, and sits him down on the edge of it, and stands between his knees, and takes his glasses off herself and folds them and puts them by the badge.
+She doesn't let him do anything. She walks him backwards to the bed with her hands on his chest the way she did on Sunday, in Tokyo, with the rings, and sits him down on the edge of it, and stands between his knees, and takes his glasses off herself and folds them and puts them by the badge, and the watch beside them.
 
-“Mine,” she says. ᴹᵏ
+“Mine,” she says, and unbuttons his shirt, and pushes it off his shoulders, and puts her mouth on the scar at his collarbone, the one that's still a little raised, and says it again against his skin. “*Mine.*” ᴹᵏ
 
 Then, in French, the short quick thing she said at the café, with *moi* at the end.
 

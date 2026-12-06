@@ -325,9 +325,9 @@ She takes her feet out of his lap. She gets up off her end of the sofa and comes
 
 “No.” ᴹ
 
-“I don't want ten years. I don't want a name nobody remembers.” She takes his glasses off and folds them and reaches past him and puts them on the arm of the sofa. “I know exactly what I want.” ᴹᵏ
+“I don't want ten years. I don't want a name nobody remembers.” She takes his glasses off and folds them and reaches past him and puts them on the arm of the sofa. Then his wrist: she undoes the strap of the watch one-handed, the way she does every night now, and lays it beside the glasses, face up, so it can't see. “I know exactly what I want.” ᴹᵏ
 
-She kisses him. Then she pulls her jumper over her head and drops it on the floor and climbs into his lap on the sofa, astride, and settles there, and feels him, and for the first time all evening she smiles.
+She kisses him. Then she pulls her jumper over her head and drops it on the floor and climbs into his lap on the sofa, astride, and settles there, and feels him, and for the first time all evening she smiles. Her hands go under his T-shirt and find the scars by memory, the long one first, then the knot on his side, the way you'd count the stairs in a house you know in the dark.
 
 “Seven Devils made you offers today,” she says. ᴹᵏ
 

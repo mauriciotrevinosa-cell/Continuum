@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 64
 **Source episode:** S13E258
-**Continuity state:** Monday 7 July, Tanabata, day one hundred and thirty-four. Still raining. She oversleeps for the first time he's known her and blames the tag. Back at work after Kyoto. Kobeni finds the postcard from Paris in her letterbox before work: the tower on the front; on the back, unsigned, eight dogs, round glasses, a red cap. She puts it in her breast pocket and touches it all day. At the tea urn she says thank you to the floor, to her own shadow, and the shadow doesn't answer. Kishibe's debrief in Makima's office, with Mau against the wall: he goes through the exercise without once mentioning a hand, and at the end, to Denji, "You've improved." Denji doesn't hear another word all day. Makima fixes the team dinner for Friday the eighteenth; Denji hears "Friday". Over the link, all through the debrief, she teases him about last night. Later that morning they lock her office and make love. Mau straightens the room in a blink when Denji comes by, and Denji leaves pleased with himself because he thinks he made Makima laugh. Himeno guesses from Mau's face on the stairs and teases him in private. The canteen woman puts up bamboo for Tanabata, and everyone writes a wish on a strip of coloured paper. Denji: DATE WITH MAKIMA-SAN, and underneath, smaller, *and jam*. Power: a list. Arai: *socks*. Kobeni: *I want to stay.* Aki: *Nobody on this team dies this year.* Himeno reads it and her hand goes to the back of her own neck; she folds hers so nobody can read it and ties it on the top branch. Mau: *Ten past four.* Kishibe reads it and asks what it means, and Mau says it's a time. Makima writes hers last, when the canteen is empty: *Again.* At home she hears the story of the weaver and the herdsman, allowed to cross the river of stars once a year, and is outraged. If it rains on Tanabata they can't cross at all. It's raining.
+**Continuity state:** Monday 7 July, Tanabata, day one hundred and thirty-four. Still raining. She oversleeps for the first time he's known her and blames the tag. Back at work after Kyoto. Kobeni finds the postcard from Paris in her letterbox before work: the tower on the front; on the back, unsigned, eight dogs, round glasses, a red cap. She puts it in her breast pocket and touches it all day. At the tea urn she says thank you to the floor, to her own shadow, and the shadow doesn't answer. Kishibe's debrief in Makima's office, with Mau against the wall: he goes through the exercise without once mentioning a hand, and at the end, to Denji, "You've improved." Denji doesn't hear another word all day. Makima fixes the team dinner for Friday the eighteenth; Denji hears "Friday". Over the link, all through the debrief, she teases him about last night. Later that morning they lock her office and make love. Mau straightens the room in a blink when Denji comes by, and Denji leaves pleased with himself because he thinks he made Makima laugh. Himeno guesses from Mau's face on the stairs and teases him in private. The canteen woman puts up bamboo for Tanabata, and everyone writes a wish on a strip of coloured paper. Denji: DATE WITH MAKIMA-SAN, and underneath, smaller, *and jam*. Power: a list. Arai: *socks*. Kobeni: *I want to stay.* Aki: *Nobody on this team dies this year.* Himeno reads it and her hand goes to the back of her own neck; she folds hers so nobody can read it and ties it on the top branch. Mau: *Ten past four.* Kishibe reads it and asks what it means, and Mau says it's a time. Makima writes hers last, when the canteen is empty: *Again.* At home she hears the story of the weaver and the herdsman, allowed to cross the river of stars once a year, and is outraged. If it rains on Tanabata they can't cross at all. It's raining. In the shower she takes his watch, reads it (eight minutes left), puts it by the soap: "You did a Devil in four. You can have four of mine." At headquarters at nine exactly; only Kobeni can tell.
 
 *When: Monday, July 7, 1997. Tanabata. Home, then Public Safety headquarters, then home. In Kobeni's building, the post comes at half past seven.*
 
@@ -36,6 +36,22 @@ She wakes all at once, the way she does, and looks at the clock that works on th
 She looks at him as if he's said something obscene.
 
 “No,” she says, and lets go of the chain, finally, finger by finger, and gets out of bed and goes to the shower without the sheet, and from the hall, over her shoulder: “Coffee. Strong. Please. I've got eleven minutes.” ᴹᵏ
+
+He's at the coffee when the shower stops being the only sound. She's calling him. Not for the coffee.
+
+He goes to the bathroom door. She's under the water with her hair plastered flat and the steam all round her, and she looks at him through it, and at the watch on his wrist, and holds out her hand for it.
+
+He gives it to her. She reads it, dripping.
+
+“Eight minutes,” she says. ᴹᵏ
+
+“You'll be late.” ᴹ
+
+“I'll be late,” says Makima, “for the second time in my life, both times because of you.” She puts the watch on the shelf by the soap, face up, where she can see it. “You did a Devil in four. You can have four of mine.” ᴹᵏ
+
+He gets in. She keeps one eye on the watch the whole time, and stops being able to read it at about the third minute, and in the fourth she's got both hands flat on the tiles and his mouth on the back of her neck and she says something about the deputy that isn't a word.
+
+She's at headquarters at nine o'clock exactly. Nobody can tell. Nobody except Kobeni, who looks at her wet hair, and her pleasant face, and at the attaché two steps behind her looking at the ceiling, and goes and stands in the stationery cupboard for a while.
 
 * * *
 

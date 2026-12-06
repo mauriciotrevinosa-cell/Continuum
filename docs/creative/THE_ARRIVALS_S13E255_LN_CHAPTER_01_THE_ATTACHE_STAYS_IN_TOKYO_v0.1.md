@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 60
 **Source episode:** S13E255
-**Continuity state:** Wednesday 2 and Thursday 3 July, days one hundred and twenty-nine and one hundred and thirty. Wednesday: the memo from the sixth floor. A joint exercise with the Kyoto office, Friday and Saturday, in a closed training ground in the hills north of Kyoto: two teams, a set of captured minor Devils released into the woods, points for each one brought in alive. Kyoto has asked, through the deputy, that the attaché not take part, "in the interests of a fair exercise." The deputy agrees. Makima reads it with her pleasant face and tells the deputy that if the attaché isn't allowed in Kyoto, neither is she: Kishibe will lead the Tokyo team. Down the link she's furious, and then she isn't: two days, at home, with nobody. Denji, told he's going, asks Makima what he gets if they win. "If the team wins, I'll take the team to dinner." Denji hears *dinner* and *I'll take*. Mau, at the window, asks her afterwards what the order is. The top floor's order: don't intervene. Hers: nobody dies. Wednesday night, the third floor: she practises with the chipped cup and fails, closer again. Thursday: Kishibe briefs the team; Mau goes down to the lot at dusk and checks the six soldiers in six shadows one by one without anybody seeing him do it. Night: she asks him to stay out of Kyoto, and means it, and also asks him to keep them alive, and means that too. They make love; she says both things again, after, to be sure he heard both.
+**Continuity state:** Wednesday 2 and Thursday 3 July, days one hundred and twenty-nine and one hundred and thirty. Wednesday: the memo from the sixth floor. A joint exercise with the Kyoto office, Friday and Saturday, in a closed training ground in the hills north of Kyoto: two teams, a set of captured minor Devils released into the woods, points for each one brought in alive. Kyoto has asked, through the deputy, that the attaché not take part, "in the interests of a fair exercise." The deputy agrees. Makima reads it with her pleasant face and tells the deputy that if the attaché isn't allowed in Kyoto, neither is she: Kishibe will lead the Tokyo team. Down the link she's furious, and then she isn't: two days, at home, with nobody. Denji, told he's going, asks Makima what he gets if they win. "If the team wins, I'll take the team to dinner." Denji hears *dinner* and *I'll take*. Mau, at the window, asks her afterwards what the order is. The top floor's order: don't intervene. Hers: nobody dies. Wednesday night, the third floor: she practises with the chipped cup and fails, closer again. Thursday: Kishibe briefs the team; Mau goes down to the lot at dusk and checks the six soldiers in six shadows one by one without anybody seeing him do it. Night: she asks him to stay out of Kyoto, and means it, and also asks him to keep them alive, and means that too. They make love; she says both things again, after, to be sure he heard both. In her office after the memo he does her shoulders; she pulls his tie and kisses him upside down and bites his lip ("You're the one I'm allowed to bite"). On the third floor she warms her cold hands under his jumper, and they don't stay still. At night a third promise, sealed into his shoulder.
 
 *When: Wednesday, July 2, 1997. Public Safety headquarters. The rainy season back.*
 
@@ -193,6 +193,24 @@ He nods.
 
 “They might,” she agrees. “If they are, you'll know which one I meant.” ᴹᵏ
 
+She's still furious. He can feel it under the pleasant face, down the link, hot and tight, the sixth floor and Kyoto and *in the interests of a fair exercise*, going round and round with nowhere to go.
+
+He comes round the desk. He stands behind her chair and puts his hands on her shoulders, on the tight place at the base of her neck where she keeps the sixth floor, and works his thumbs into it, slowly, until her pen stops moving.
+
+She leans her head back against him. She shuts her eyes.
+
+“They asked for you not to be there,” she says. “As if you were a weapon I'd bring to a picnic.” ᴹᵏ
+
+“I am a weapon you'd bring to a picnic.” ᴹ
+
+That gets him a laugh, a short one, out through her nose. She reaches up without opening her eyes and takes hold of his tie and pulls, until he's bent all the way down over her chair, upside down to her, and kisses him like that, upside down, and bites his lower lip, not gently.
+
+“That's for the sixth floor,” she says. ᴹᵏ
+
+“I'm not the sixth floor.” ᴹ
+
+“No. You're the one I'm allowed to bite.” She lets go of the tie. “Do my shoulders again.” ᴹᵏ
+
 * * *
 
 *Wednesday night. The third floor.*
@@ -248,6 +266,16 @@ She comes and sits down by him against the wall, on the rolled rug, and leans he
 “And me.” ᴹ
 
 “And you,” she agrees. “The cup and you.” ᴹᵏ
+
+She puts the chipped cup down on the boards, on the pencil mark, carefully, and comes and sits in his lap by the door, sideways, with her legs across his and her back against the wall, and puts her cold hands up under his jumper, flat on his stomach, to warm them, without asking.
+
+He flinches. She smiles.
+
+“You let me,” she says. ᴹᵏ
+
+“I always let you.” ᴹ
+
+“I know.” She leaves them there. After a while they're warm and she doesn't move them, and after a while longer they aren't still either, and the cup sits on its pencil mark in the middle of the empty room with nobody looking at it at all.
 
 * * *
 
@@ -362,5 +390,7 @@ She has a knee over one of his thighs and a hand between them. The last words ma
 “I thought that was covered by the first one.” ᴹ
 
 “I mean right here.” She uses her foot to draw his leg back when he moves it. The rain has quietened down enough to hear the dog snoring against their shirts. She puts his hand beneath her breast where the skin is still warm and lays her own on top of it. For once she manages to fall asleep before either of them moves to get the blanket. ᴹᵏ
+
+Before she sleeps she makes him promise a third thing, which is that he'll be in this bed when she wakes on Saturday, whatever happens on a hillside north of Kyoto, and he promises, and she kisses the promise into his shoulder as if she's sealing it.
 
 He lies awake a long time after she's asleep, with his hand in her hair, feeling six soldiers in six shadows on a train that leaves at seven, and thinking about orders that might be the same and might not.

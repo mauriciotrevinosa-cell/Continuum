@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 58
 **Source episode:** S13E253
-**Continuity state:** Monday 30 June, day one hundred and twenty-seven, in France, into the morning of Tuesday 1 July in Tokyo. The last morning in the room under the roof: she wakes him with the tower grey in the window and won't let him get up yet. Then she goes to the bakery herself, to deal with the woman who keeps giving him things, and comes back pink: the woman gave her a free croissant too, *pour votre mari*. By the river they buy a postcard of the tower from a bookseller's box and send it to Kobeni, unsigned, with a drawing of eight dogs. Afternoon, Burgundy: he carries her to the slopes south of Beaune, rows of vines over the hills, stone villages with coloured roofs. A family cellar in Volnay, an old man and his granddaughter, cold stone and candles. The 1997 vintage is still on the vines; it won't be in bottles for two years. Mau orders a case of it anyway, to be sent to Tokyo when it's ready. And they buy one older bottle to take home, for later. "When?" says Mau. "When it isn't for the cover," says Makima. Between the vines on the way out she pulls him down into the rows and kisses him. They fly home east at three in the afternoon, French time, into the night, and the night is short going that way; they come down on their own roof in Tokyo at nine on Tuesday morning with a red cap, a blue cap, a poster, a badge, three pairs of socks and a bottle, and eight dogs and an ant waiting at the hatch.
+**Continuity state:** Monday 30 June, day one hundred and twenty-seven, in France, into the morning of Tuesday 1 July in Tokyo. The last morning in the room under the roof: she wakes him with the tower grey in the window and won't let him get up yet. Then she goes to the bakery herself, to deal with the woman who keeps giving him things, and comes back pink: the woman gave her a free croissant too, *pour votre mari*. By the river they buy a postcard of the tower from a bookseller's box and send it to Kobeni, unsigned, with a drawing of eight dogs. Afternoon, Burgundy: he carries her to the slopes south of Beaune, rows of vines over the hills, stone villages with coloured roofs. A family cellar in Volnay, an old man and his granddaughter, cold stone and candles. The 1997 vintage is still on the vines; it won't be in bottles for two years. Mau orders a case of it anyway, to be sent to Tokyo when it's ready. And they buy one older bottle to take home, for later. "When?" says Mau. "When it isn't for the cover," says Makima. Between the vines on the way out she pulls him down into the rows and kisses him. They fly home east at three in the afternoon, French time, into the night, and the night is short going that way; they come down on their own roof in Tokyo at nine on Tuesday morning with a red cap, a blue cap, a poster, a badge, three pairs of socks and a bottle, and eight dogs and an ant waiting at the hatch. In the vineyard she pushes him onto his back in the dust and lies on him and kisses the earth off his face until the shadows cross the row. Over Siberia she steps across from Kamish to Kaisel ("Madness"; "I am carrying the box alone") and sleeps inside Mau's coat. At the door she kisses the dust on his knee.
 
 *When: Monday, June 30, 1997. Paris and Burgundy, then the flight east. Kobeni has the late shift in Tokyo. Mau and Makima land there Tuesday morning.*
 
@@ -247,7 +247,7 @@ She stands in the row between the vines, with the box in her arms and the villag
 
 He goes very still.
 
-There's a shelf in Tokyo with two plain rings on it. Side by side. Beside a vase and a book with three pink flowers in it. *Till it isn't for the cover.* She's never said it out loud since that Saturday in June. She hasn't needed to. It's been on the shelf.
+There's a shelf in Tokyo with two plain rings on it. Side by side. Beside a vase and a book with three pink flowers in it. *Till it isn't for the cover.* She's never said it out loud since that Sunday in June. She hasn't needed to. It's been on the shelf.
 
 She's just said it in a vineyard in Burgundy, with a bottle in her arms.
 
@@ -271,6 +271,22 @@ She feels him do it. Down the link. She goes very still in his arms.
 
 Then she puts her forehead against his, in the row between the vines, both of them kneeling in the dust, and doesn't say anything, and doesn't need to.
 
+Then she pushes.
+
+Not hard. One hand flat on his chest, and he goes, backwards, onto the warm earth between the vines, onto his back in the dust of somebody's grandfather's vineyard with the leaves over him and the sky in pieces through them, and she comes down after him and lies on him the whole length of him, the way she lies on him on the sofa at home, with her chin on his chest and her dusty knees either side of his.
+
+“There's earth in your hair,” she says. ᴹᵏ
+
+“I know.” ᴹ
+
+“On your shirt. Your good shirt.” ᴹᵏ
+
+“I know.” ᴹ
+
+She looks at him for a long time, at the dust on his face that he's letting stay there, and then she kisses it off, one place at a time, his cheekbone, his jaw, the corner of his mouth, slowly, as if it's the only job she has. His hands go under her coat, to the small of her back, warm through the blouse, and stay. A bee goes past. Somewhere down the hill the old man's grandson is calling a dog.
+
+They stay in the row until the shadows of the vines have crept all the way across it and the earth under him has started to cool, and when they get up she doesn't brush him off either.
+
 * * *
 
 *The sky. Going east.*
@@ -282,6 +298,18 @@ Going east, the night is short.
 They fly into it. The sun goes down behind them almost as soon as they're up, over the hills of Burgundy, and the dark comes up to meet them from the east, and they go into it, over Germany, over Poland, over the long dark land, and the stars come out, and they're hardly out before they start to go again, the sky in front of them going grey, then pink, then gold, a morning coming at them while the evening they left is still behind them.
 
 She doesn't race this time. Neither does he. The two dragons fly side by side with their wingtips almost touching, and she reaches across the gap somewhere over the long dark land, the way she did going the other way, and holds his hand, and doesn't let go of it until the sea.
+
+Somewhere over the long dark land, with the stars out in thousands and the air so cold it hurts, she lets go of his hand, and says something to Kamish, and Kamish says, very deep, “*Madness,*” and brings himself in close, closer, until his wing is under Kaisel's.
+
+She stands up on his neck. In the dark. Two miles up.
+
+Mau's heart stops. Then she steps across, over the gap, over nothing at all, onto Kaisel, and sits down in front of him, and pulls his coat open and gets inside it with him, her back to his chest, and does the coat up again round both of them as far as it'll go.
+
+“You're warmer,” she says, as if that explains it. ᴹᵏ
+
+“*I am carrying the box alone,*” says Kamish, from the dark beside them, with enormous dignity. ᴷ
+
+“You're very strong,” Makima tells him, and leans her head back on Mau's shoulder, and falls asleep inside his coat somewhere over Siberia, with his arms round her and her cold hands tucked into his sleeves, and he doesn't move for four hours.
 
 **I don't want to go home,** she says, over the sea, with the sun up and Japan coming out of the haze ahead of them. ᴹᵏ
 
@@ -328,5 +356,7 @@ She stands back and looks at it.
 “After the summer,” Makima agrees. ᴹᵏ
 
 She takes his hand. She looks at the bottle, and the rings beside it, for a long moment.
+
+At the door she stops, and looks down at his knees, at the Burgundy on them, and crouches in her work skirt in the hall, and kisses one dusty knee, quickly, and stands up before he can say anything.
 
 Then she lets go, and picks up her bag, and goes to work, in the red socks, and doesn't change them, and he goes after her, a correct half step behind on the stairs, with Burgundy on his knees.

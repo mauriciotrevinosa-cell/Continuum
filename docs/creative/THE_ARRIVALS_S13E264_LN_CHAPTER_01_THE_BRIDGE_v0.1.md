@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 71
 **Source episode:** S13E264
-**Continuity state:** Tuesday 15 July, day one hundred and forty-two. At ten past nine at night something comes up out of Tokyo Bay off Shibaura, the size of an office building, part crab and part whale and part nothing, and walks towards the lights. Every division in the city is called out. In the car, Makima gives Mau the order in two parts: nobody dies, and nobody sees you. "This one's Denji's." Down the link he feels the reason, cold and quick, and doesn't argue. They stand on the roof of a bonded warehouse on the Hinode side with the whole bay in front of them, and he holds the lines of sight round both of them while he works. The Devil climbs on to the Rainbow Bridge. There are cars on the bridge, and a bus. Mau holds the bus in place on the road while the deck tilts, and nobody on it ever knows why it didn't slide. Six soldiers in six shadows. Power opens her wrist for Denji in the back of a truck. Denji goes up the bridge cable with the saws out, a hundred metres in the air, in the white floodlights of a news helicopter, and takes the thing apart at the top of the tower while all of Tokyo watches on television. Mau bends the helicopter camera's line round the warehouse roof and round every shadow on the bridge, and lets it see Denji. Kishibe, at the foot of the bridge, counts the people coming off it: all of them. At midnight on the late news a newsreader, looking for a name for what she's showing, calls it a chainsaw man. At home, at two in the morning, still with the bay on them, they make love, and she doesn't say anything about the bridge, and he can feel her not saying it.
+**Continuity state:** Tuesday 15 July, day one hundred and forty-two. At ten past nine at night something comes up out of Tokyo Bay off Shibaura, the size of an office building, part crab and part whale and part nothing, and walks towards the lights. Every division in the city is called out. In the car, Makima gives Mau the order in two parts: nobody dies, and nobody sees you. "This one's Denji's." Down the link he feels the reason, cold and quick, and doesn't argue. They stand on the roof of a bonded warehouse on the Hinode side with the whole bay in front of them, and he holds the lines of sight round both of them while he works. The Devil climbs on to the Rainbow Bridge. There are cars on the bridge, and a bus. Mau holds the bus in place on the road while the deck tilts, and nobody on it ever knows why it didn't slide. Six soldiers in six shadows. Power opens her wrist for Denji in the back of a truck. Denji goes up the bridge cable with the saws out, a hundred metres in the air, in the white floodlights of a news helicopter, and takes the thing apart at the top of the tower while all of Tokyo watches on television. Mau bends the helicopter camera's line round the warehouse roof and round every shadow on the bridge, and lets it see Denji. Kishibe, at the foot of the bridge, counts the people coming off it: all of them. At midnight on the late news a newsreader, looking for a name for what she's showing, calls it a chainsaw man. At home, at two in the morning, still with the bay on them, they make love, and she doesn't say anything about the bridge, and he can feel her not saying it. After, under the low lamp, she checks all of him for marks though nothing touched him, scar by scar, then with her mouth: "Lie still... Good."
 
 *When: Tuesday, July 15, 1997. Public Safety headquarters, then Tokyo Bay. All of Tokyo, from ten past nine, on television.*
 
@@ -370,6 +370,16 @@ He doesn't ask. He lies there in the dark with her weight on him and her hand fl
 “Forty-one,” she says, finally, into his chest. ᴹᵏ
 
 “Forty-one.” ᴹ
+
+Later, when the sirens have thinned out to one, far off, over toward the bay, she sits up in the dark and turns the lamp on, low, and looks at him.
+
+Not his face. Him. All of him, under the lamp, the way she'd go over a report she'd already read twice. Nothing touched him tonight. She knows nothing touched him. She was standing beside him on the roof while the bay came up the side of the bridge. She checks anyway. Her fingers go over his shoulders, his chest, the old scars one by one, the long one, the knot on his side, the place at his collarbone, as if one of them might be new.
+
+“Nothing,” he says. “I let nothing.” ᴹ
+
+“I know.” She doesn't stop. She turns his hand over and looks at the palm, and at the fingers, the bent ones, and kisses each knuckle, and then the inside of the wrist where the watch was. “I'm checking anyway. Lie still.” ᴹᵏ
+
+He lies still. She checks all of him, slowly, with her hands and then her mouth, every inch she's already sure of, and when she's finished she turns the lamp off and lies down on him again and says, into his chest, very quietly, “Good,” as if he's passed something.
 
 “And a hundred and sixty-three.” ᴹᵏ
 

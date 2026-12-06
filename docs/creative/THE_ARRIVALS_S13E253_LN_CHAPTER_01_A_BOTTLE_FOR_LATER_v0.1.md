@@ -309,7 +309,7 @@ A pause.
 
 Makima laughs so hard she has to sit down on the tar, with the box in her lap and the dogs all over her and the red cap knocked crooked, laughing, in the morning, on her own roof, in Tokyo, home.
 
-Mau stands beside her and looks at it all: the dogs, the ant, the hatch, the stopped clock on its little tower above them saying ten past four as it has for years. Kamish sinking into his shadow on the tar like a mountain going to bed. Kaisel last, with one look up at the sky, still vibrating.
+Mau stands beside her and looks at it all: the dogs, the ant, the hatch, the stopped clock on its little tower above them saying ten past four as it has for years. Kamish sinking into her shadow on the tar like a mountain going to bed. Kaisel last, into his, with one look up at the sky, still vibrating.
 
 He has dust on his knees. Burgundy dust, dry and pale. He let it.
 

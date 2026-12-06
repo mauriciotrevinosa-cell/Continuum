@@ -103,7 +103,7 @@ He comes up out of the shadow of the building the way he came up in March, like 
 
 He lowers his head to Makima.
 
-He doesn't speak. Kamish doesn't speak, mostly. He rumbles. The rumble goes through the roof and through the stone and through the soles of her feet, and it says, quite clearly, *my queen*, and something else, under it, that Mau has never heard from Kamish in all the time he's had him.
+He speaks. Kamish's voice is so deep it doesn't come through the air so much as through the roof and the stone and the soles of her feet, and he says, quite clearly, *my queen*. And there's something else in it, under the words, that Mau has never heard from Kamish in all the time he's had him.
 
 Pleasure.
 
@@ -253,7 +253,7 @@ He feels it. Down the link, the laughing stops, not all at once, gradually, the 
 
 They put the dragons down on the roof of a building on the Left Bank, a narrow old one with a mansard roof and a row of chimney pots, beside the hatch to the top floor.
 
-Kamish lands like a mountain settling. Kaisel lands like a cat. Mau thanks them both, his hand on Kamish's great nose, and on Kaisel's narrow one, still vibrating, and they go down into his shadow on the zinc of the roof, slowly, reluctantly, Kaisel last, with one look up at the sky before he goes.
+Kamish lands like a mountain settling. Kaisel lands like a cat. Mau thanks them both, his hand on Kamish's great nose, and on Kaisel's narrow one, still vibrating, and they go down into the shadows on the zinc of the roof, Kamish into hers and Kaisel into his, slowly, reluctantly, Kaisel last, with one look up at the sky before he goes.
 
 “How did you know this roof?” he asks. ᴹ
 

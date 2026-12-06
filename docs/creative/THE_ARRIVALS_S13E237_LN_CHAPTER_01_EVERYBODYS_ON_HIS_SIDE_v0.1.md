@@ -87,7 +87,7 @@ He's halfway down when he hears voices.
 
 He stops.
 
-They're on the landing below him. He can't see them, not properly: just shapes in the dim light from the window. But he knows the voices. Of course he does.
+They're on the landing below him. Denji can't see them, not properly: just shapes in the dim light from the window. But he knows the voices. Of course he does.
 
 Himeno.
 
@@ -245,7 +245,7 @@ It stays there.
 
 Mau hears all of it.
 
-Not on purpose. He's at the window, and the back car park is three floors down and round the corner of the building, and the glasses don't stop anything any more. He hears Denji's voice go up in the rain. *You hit him.* He hears *everybody's on his side*.
+Not on purpose. He's at the window, and the back car park is three floors down and round the corner of the building, and the glasses only soften it; they've never stopped anything. He hears Denji's voice go up in the rain. *You hit him.* He hears *everybody's on his side*.
 
 He doesn't move.
 

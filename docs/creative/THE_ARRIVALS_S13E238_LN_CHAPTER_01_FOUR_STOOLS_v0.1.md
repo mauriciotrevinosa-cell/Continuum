@@ -25,7 +25,7 @@ She looks at him a moment longer. Then she goes.
 
 He stands at the window and doesn't look.
 
-It's harder than it sounds. The glasses don't stop anything any more; the eyes go where they go, all the time, whether he sends them or not. For an hour and a half he stands at the window and holds them in, the way you'd hold your breath, and every time they start to drift after her down the street he pulls them back and makes them look at the rain on the glass instead.
+It's harder than it sounds. The glasses only soften it; they've never stopped anything, and the eyes go where they go, all the time, whether he sends them or not. For an hour and a half he stands at the window and holds them in, the way you'd hold your breath, and every time they start to drift after her down the street he pulls them back and makes them look at the rain on the glass instead.
 
 He doesn't see where she goes.
 

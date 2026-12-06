@@ -661,6 +661,8 @@ She reaches up and takes the chain of the tag out of his collar. She looks at it
 
 *Thursday night. The sofa.*
 
+She eats dinner in his lap now. She's stopped pretending there's a reason, the way she pretended in June that the light was better on his side of the office. She sits sideways across his knees on the sofa with the bowl in her hand and the dogs arranged round them in a ring, and feeds him every third mouthful without asking, and when he tries to take the bowl to wash it she says *no* and keeps it, and him.
+
 After dinner she gets something out of her bag.
 
 He felt her buy it. At lunch, at the big bookshop in Shinjuku, while he was at the urn and she said she had to go out for twenty minutes and didn't say why. He didn't look. He felt her standing in front of a shelf for a long time, deciding, the way he stood in front of a shelf in June deciding on a thin book with a soft cover and a bay full of islands on the front.

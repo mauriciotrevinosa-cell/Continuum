@@ -379,6 +379,8 @@ At home he keeps going.
 
 *Fifteen:* her hands, on the windowsill.
 
+Between fifteen and sixteen she turns round from the window and holds her arms up, the way she did at the bottom of the ladder stairs in Golden Gai, and he puts the camera down and carries her to the sofa. It's four steps. She makes him do it slowly. On the sofa she doesn't let him put her down; she settles across his lap with her book and her feet up on the arm and reads like that, and when he reaches for the camera again she takes his hand and puts it back on her hip. “After,” she says. “I'm not finished being carried.” ᴹᵏ
+
 He goes up to the third floor.
 
 * * *

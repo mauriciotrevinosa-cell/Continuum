@@ -37,7 +37,7 @@ She's still in the towel. She looks at the clock, and at the bag, and then, for 
 
 They're at headquarters at half past nine, which is late for her and has never happened before, and she walks in with her hair not quite dry and the most pleasant face anybody on the third floor has ever seen.
 
-The third floor notices. It would notice an earthquake less. Kobeni looks at the clock over the door, and at her watch, and at the clock again, as if one of them must be broken. Arai, at the filing cabinet, stops with a drawer half open. At the first-floor tea urn by ten o'clock it's a fact, passed from cup to cup: *the chief came in at half past nine*. In six years nobody has ever seen her come in after eight. One of the clerks suggests she might be ill. The other one has seen her face, and says, darkly, that she isn't ill.
+The third floor notices. It would notice an earthquake less. Kobeni looks at the clock over the door, and at her watch, and at the clock again, as if one of them must be broken. Arai, at the filing cabinet, stops with a drawer half open. At the first-floor tea urn by ten o'clock it's a fact, passed from cup to cup: *the chief came in at half past nine*. Nobody on the third floor has ever seen her come in after eight. One of the clerks suggests she might be ill. The other one has seen her face, and says, darkly, that she isn't ill.
 
 * * *
 

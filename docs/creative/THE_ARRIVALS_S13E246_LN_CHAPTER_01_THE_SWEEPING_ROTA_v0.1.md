@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 48
 **Source episode:** S13E246
-**Continuity state:** Sunday 22 June, day one hundred and nineteen. Runs alongside Chapter 49 (Aki's flat, the same evening). Morning: they wake on the rug under the grey blanket, stiff, with a slice of castella in her coat pocket that the old man must have slipped there. She sends him for breakfast from the shower; he burns the toast; she eats it anyway. Afternoon: the rings go back on, for the cover, and the Tanakas take the Keiō line to Tama New Town, because Makima promised Mrs. Okada on the stairs eight days ago that they were still on the rota. The residents' chairman has a clipboard; Mrs. Okada has a broom for each of them; the 410 couple come down to help, and the husband, whose face is still coming back to him, knows his wife's name now and holds her hand on the landing without being told. Mau sweeps two flights and not a speck lands on him; Mrs. Okada notices and decides Osaka must agree with him. Dinner at 304: eel again, and Mrs. Okada confesses she turned the radio up on their second night on purpose. Makima laughs out loud, helplessly, at Mrs. Okada's table. At home she doesn't take the ring off: it was for the cover today; it can be till they go to bed. They make love with the rings on, and afterwards she puts both of them back on the shelf.
+**Continuity state:** Sunday 22 June, day one hundred and nineteen. Runs alongside Chapter 49 (Aki's flat, the same evening). Morning: they wake on the rug under the grey blanket, stiff, with a slice of castella in her coat pocket that the old man must have slipped there. Her back hurts from the floor: she runs a bath and makes him do her back with his thumbs until the water goes cool; he burns the toast afterwards; she eats it anyway. Afternoon: the rings go back on, for the cover, and the Tanakas take the Keiō line to Tama New Town, because Makima promised Mrs. Okada on the stairs eight days ago that they were still on the rota. The residents' chairman has a clipboard; Mrs. Okada has a broom for each of them; the 410 couple come down to help, and the husband, whose face is still coming back to him, knows his wife's name now and holds her hand on the landing without being told. Mau sweeps two flights and not a speck lands on him; Mrs. Okada notices and decides Osaka must agree with him. Dinner at 304: eel again, and Mrs. Okada confesses she turned the radio up on their second night on purpose. Makima laughs out loud, helplessly, at Mrs. Okada's table. At home she doesn't take the ring off: it was for the cover today; it can be till they go to bed. They make love with the rings on, and afterwards she puts both of them back on the shelf.
 
 *When: Sunday, June 22, 1997. Home, then Tama New Town. In the same hours, in Aki's flat, Aki is cooking for Himeno and the children (Chapter 49).*
 
@@ -41,9 +41,13 @@ She stands in the hall holding it in her palm.
 
 She looks at it for a long time. He can feel her go back over it: the counter, the coins, the old man's finger pushing the extra money back across the wood. Her coat over the back of the chair at the corner table while they drank the coffee. The old man going past it, once, with a cloth over his arm.
 
-She doesn't say anything. She takes it into the kitchen and puts it on a plate, on its own, on the table, and goes to the shower, and calls through the door for tea and toast, and the castella can be for after.
+She doesn't say anything. She takes it into the kitchen and puts it on a plate, on its own, on the table, for after.
 
-He burns the toast. He's thinking about the old man. She eats it anyway, the burnt toast, standing at the counter in a towel, and then she cuts the slice of castella exactly in half with a knife, and gives him the half with more crust, because she knows he likes the crust, and eats hers very slowly.
+Then, because the floor was very hard, she runs a bath for her back. She doesn't let him make breakfast first. She calls him in and makes him get in behind her, and leans back against his chest, and tells him where: low down, on the left, where the rug wasn't enough. He does it with his thumbs, slowly, the way she showed him once with her own feet, and she goes soft all the way through, a muscle at a time, until her head's on his shoulder and her eyes are shut and the water's going cool.
+
+“Lower,” she says, once, and then, “No. There,” and then nothing at all for a long time. ᴹᵏ
+
+He burns the toast afterwards. He's thinking about the old man, and about her back. She eats it anyway, the burnt toast, standing at the counter in a towel, with her back to him so he can see the red marks his thumbs left, and then she cuts the slice of castella exactly in half with a knife, and gives him the half with more crust, because she knows he likes the crust, and eats hers very slowly.
 
 **He's never done that either,** she says. ᴹᵏ
 

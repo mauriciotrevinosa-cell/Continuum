@@ -5,25 +5,23 @@
 **Volume:** 89
 **Reading order:** 50
 **Source episode:** S13E247
-**Continuity state:** Monday 23 June, day one hundred and twenty. Morning: her bare finger where the ring was; she sends him for breakfast from the shower and he hums the enka song from Mrs. Okada's radio while he cooks. At ten he hums it down the link in the middle of her meeting, and she nearly loses her face in front of the Director's deputy. At lunch she pulls him into the back stairwell, the one with the broken light, and Himeno comes down for a smoke and finds them. "I want one too." Makima, not letting go of him: "He's mine." Himeno, lighting her cigarette, perfectly calm: "Who said I wanted it from him?" — and laughs at Mau's face until she has to sit on the step. Then she lets slip that Aki's watching the race in France on Sunday, and stops, and looks at Mau. Makima, serenely, on her way up the stairs: "I don't know anything about France." Himeno to Mau, delighted: "You're taking her to France." Night: Makima says Himeno doesn't want him; good; she's the only one who does. They make love; afterwards she says it again, *mine*, as if she's filing it.
+**Continuity state:** Monday 23 June, day one hundred and twenty. Morning: her bare finger where the ring was; she cooks, in his T-shirt, and he hums the enka song from Mrs. Okada's radio while he cooks. At ten he hums it down the link in the middle of her meeting, and she nearly loses her face in front of the Director's deputy. At lunch she pulls him into the back stairwell, the one with the broken light, and Himeno comes down for a smoke and finds them. "I want one too." Makima, not letting go of him: "He's mine." Himeno, lighting her cigarette, perfectly calm: "Who said I wanted it from him?" — and laughs at Mau's face until she has to sit on the step. Then she lets slip that Aki's watching the race in France on Sunday, and stops, and looks at Mau. Makima, serenely, on her way up the stairs: "I don't know anything about France." Himeno to Mau, delighted: "You're taking her to France." Night: Makima says Himeno doesn't want him; good; she's the only one who does. They make love; afterwards she says it again, *mine*, as if she's filing it. At night she pulls him into the bath in his T-shirt, for the song, and keeps the shirt.
 
 *When: Monday, June 23, 1997. Home, then Public Safety headquarters. Rain in the morning, clearing.*
 
 She wakes with her hand on his chest, and looks at it.
 
-He feels her look. Down the link, a small surprise, the kind you get when you reach for a cup that's always in one place and it's somewhere else. Her left hand, flat on his skin. The finger where the ring was all yesterday, bare now, with the faintest pale mark at the base of it where the gold sat for a day.
+He feels her look. Down the link, a small surprise, the kind you get when you reach for a cup that's always in one place and it's somewhere else. Her left hand, flat on his skin, across the long pale scar. The finger where the ring was all yesterday, bare now, with the faintest pale mark at the base of it where the gold sat for a day.
 
-She doesn't say anything about it. She moves her thumb over the place, once. Then she gets up and goes to the shower.
+She doesn't say anything about it. She moves her thumb over the place, once. Then she gets up, in his T-shirt and nothing else, and goes to the kitchen herself.
 
-“Rice,” she calls, over the water. “And the fish from yesterday, if Mrs. Okada's eel is finished. And don't burn anything.” ᴹᵏ
+She cooks about once a week. It's a treat for him and a warning to the rice. He follows her and sits at the table and watches her do it: the fish from yesterday, Mrs. Okada's eel finished, the rice washed three times because she counts.
 
-He goes to the kitchen.
+He's halfway through watching her before he notices he's humming. It's the song from Mrs. Okada's radio, the enka one about the harbour, the one that played all the way to the end through the wall of 305 while they lay on the futon holding each other and shaking with silent laughter. He doesn't know the words. He knows the tune, every note of it, because his ears keep everything.
 
-He's halfway through the rice before he notices he's humming. It's the song from Mrs. Okada's radio, the enka one about the harbour, the one that played all the way to the end through the wall of 305 while they lay on the futon holding each other and shaking with silent laughter. He doesn't know the words. He knows the tune, every note of it, because his ears keep everything.
+The rice paddle stops.
 
-The shower stops.
-
-She comes to the kitchen door in a towel with her hair dripping and looks at him.
+She turns round from the stove and looks at him.
 
 “Stop that,” she says. ᴹᵏ
 
@@ -33,11 +31,11 @@ She comes to the kitchen door in a towel with her hair dripping and looks at him
 
 He hums the next line.
 
-She points the hairbrush at him. “I will put you on the balcony with the dogs.” ᴹᵏ
+She points the rice paddle at him. “I will put you on the balcony with the dogs.” ᴹᵏ
 
 “The dogs like that song.” ᴹ
 
-“The dogs have no taste.” She comes in and takes a piece of the fish out of the pan with her fingers and eats it, standing at the stove in her towel beside him, and he can feel her down the link trying very hard not to hear the tune in her head, and failing, and being furious about it in a way that's mostly delight. ᴹᵏ
+“The dogs have no taste.” He gets up and comes behind her at the stove, and takes a piece of the fish out of the pan with his fingers, and she slaps his hand and then eats it out of his fingers anyway, leaning back against him in his T-shirt, and he can feel her down the link trying very hard not to hear the tune in her head, and failing, and being furious about it in a way that's mostly delight. ᴹᵏ
 
 * * *
 
@@ -45,7 +43,7 @@ She points the hairbrush at him. “I will put you on the balcony with the dogs.
 
 She's in a meeting. It's the Director's deputy, a thin careful man with a fountain pen, and three section heads, and a long discussion about the summer leave roster, which is a matter of great sensitivity on the sixth floor.
 
-Mau is in her office, two floors down, at the window, with nothing to do.
+Mau is in her office, two floors down, at his table under the cracked window, working through her incident reports, which she lets him do now because he's faster than her secretary and doesn't sigh.
 
 He hums it down the link.
 
@@ -240,6 +238,10 @@ There's a pause.
 She's in the bath when he gets back from walking the dogs. He hears her call through the door: the towel, the grey one, and would he bring the tea, and would he stop humming that song on the stairs, the neighbours will think he's mad.
 
 He brings the towel and the tea. He doesn't stop humming.
+
+She takes the tea. Then she takes his wrist, and pulls, and he goes into the bath in his T-shirt, and the water goes over the side, and the dogs come to the door to see, and she laughs so hard she has to put the tea down on the tiles.
+
+“That's for the song,” she says, and pulls the wet T-shirt off over his head, and doesn't give it back. ᴹᵏ
 
 Later, in bed, with the lamp off and the rain gone and the street quiet, she lies on her side facing him with her chin on his shoulder.
 

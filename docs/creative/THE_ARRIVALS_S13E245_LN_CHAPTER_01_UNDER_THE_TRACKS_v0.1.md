@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 47
 **Source episode:** S13E245
-**Continuity state:** Saturday 21 June, day one hundred and eighteen. Rain, then not. Morning: grey footprints on the sheets from the third floor's dust, hers; she sends him for breakfast from the shower and finds he's eaten the last pickled plum, which she had counted. Afternoon: she takes him to Yurakucho, under the railway arches, to a kissaten six tables wide where the cups shake every two minutes when a train goes over. She has come here alone on Saturdays for years, to the corner table, with a book. The master has never asked her name; to him she's the young lady with the book. Under the trains she can't hear the birds and rats that bring her the city; it's the only place in Tokyo where she has ever been just one person. Today the master asks, "And this is—?" and she says, "My boyfriend," the first time to a stranger. He brings the usual, twice, and a second slice of the castella she always has, and won't take money for it. In Hibiya Park, under the umbrella, she says it again to herself to see how it sounds. Night: they make love on the rug among her shelves; afterwards, under a blanket, she puts on a film from the wall she watched alone more times than she can count, and at the scene where she always cried, she doesn't.
+**Continuity state:** Saturday 21 June, day one hundred and eighteen. Rain, then not. Morning: grey footprints on the sheets from the third floor's dust, hers; he follows her into the shower and washes the grey off her feet, then up past her knee, until the hot water runs out. Afternoon: she takes him to Yurakucho, under the railway arches, to a kissaten six tables wide where the cups shake every two minutes when a train goes over. She has come here alone on Saturdays for years, to the corner table, with a book. The master has never asked her name; to him she's the young lady with the book. Under the trains she can't hear the birds and rats that bring her the city; it's the only place in Tokyo where she has ever been just one person. Today the master asks, "And this is—?" and she says, "My boyfriend," the first time to a stranger. He brings the usual, twice, and a second slice of the castella she always has, and won't take money for it. In Hibiya Park, under the umbrella, she says it again to herself to see how it sounds. Night: they make love on the rug among her shelves; afterwards, under a blanket, she puts on a film from the wall she watched alone more times than she can count, and at the scene where she always cried, she doesn't.
 
 *When: Saturday, June 21, 1997. Home, then Yurakucho.*
 
@@ -43,7 +43,25 @@ She lifts her head. She looks down the bed at the grey prints. She looks at her 
 
 * * *
 
-She calls through the bathroom door, over the water, for rice and miso and the pickled plums, and he makes rice and miso and goes to the jar for the pickled plums, and there's one left. One. He eats it, because it's there, while he's stirring the miso.
+He doesn't make breakfast.
+
+He goes after her, following the grey prints across the floorboards, and opens the bathroom door on the steam, and she looks round at him from under the water with her hair plastered flat and her eyebrows up.
+
+“The sheets,” she says. ᴹᵏ
+
+“I'm starting with the feet.” ᴹ
+
+He gets in, T-shirt and all, which makes her laugh, and then pulls it off over his head and drops it on the tiles, which makes her stop laughing and look at him the way she does in the mornings when the light's on his back and every old scar shows, the long one, the ones on his chest, the place on his side that healed in a knot. She puts her hand on that one. She always finds that one first.
+
+He kneels in the water. He takes her ankle and lifts her foot onto his knee and washes it, the grey sole, slowly, with the soap and his thumbs, the way he'd clean something he wanted to keep. She holds on to the wall. Then the other foot. By the time the second sole is clean she's stopped holding the wall and is holding his hair instead.
+
+“That's not where the dust was,” she says, when his mouth gets to her knee. ᴹᵏ
+
+“I'm being thorough.” ᴹ
+
+They don't come out until the hot water runs out.
+
+Afterwards he makes rice and miso and goes to the jar for the pickled plums, and there's one left. One. He eats it, because it's there, while he's stirring the miso.
 
 She comes out in a towel with her hair dripping and looks at the table, and then at the jar, and then at him.
 
@@ -62,6 +80,14 @@ She comes out in a towel with her hair dripping and looks at the table, and then
 “That's what you said about the fish.” ᴹᵏ
 
 He opens his mouth, and she points the empty jar at him, and he shuts it again. She sits down at the table in her towel and eats her rice with enormous dignity and no plum, and every so often looks at him over the bowl, and he can feel down the link that she's having a wonderful time.
+
+When her bowl is empty she gets up, comes round the table, and sits down sideways in his lap, towel and wet hair and all, and puts her arms round his neck.
+
+“You owe me a plum,” she says, against his ear. ᴹᵏ
+
+“I'll buy you a jar.” ᴹ
+
+“I don't want a jar. I want *that* plum.” The towel has come loose at the top and she does nothing about it. She kisses him on the side of the neck, slowly, where she can feel his pulse, and then bites, lightly. “That's for the plum.” ᴹᵏ
 
 At the end she puts her chopsticks down.
 

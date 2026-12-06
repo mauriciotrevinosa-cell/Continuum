@@ -467,6 +467,8 @@ He lies back a minute later because she asks him to, and because he's curious wh
 
 They make love on the rug in the last of the light. The radio across the street has got to the next song when she lifts her mouth from his for a moment, because she wants to hear herself say his name.
 
+“I love you,” she says, with the nineteenth photograph still in her other hand. “Take one of that.” ᴹᵏ
+
 Out loud.
 
 Not down the link. Not into his shoulder, under her breath, where only he can hear it. Out loud, in the long room, with the windows open, in her own voice, his name, the one on the tag. As if she wanted the street to hear it. As if there's nobody left in the whole city to hear it who doesn't know.

@@ -389,6 +389,8 @@ He kisses her with his hand still covering it. She's free to take it at any time
 
 They make love with the rain loud on the arched windows. Later she has the tag flat in her palm between them. She turns it over to read the other side and feels it start to slide. He puts his hand beneath hers before it can fall. She puts it back on his chest herself and smooths the little red pressure line the chain left over his collarbone. There's one on her wrist too. He puts his lips against hers when she shows him. It's a slow kiss this time. She's still smiling when he lets her get comfortable again.
 
+“I love you,” she says, on the anniversary of a month, and he can hear her trying it against the four stools, and the rain, and finding that it's truer tonight than it was there.
+
 “One month,” she says, into his chest. ᴹᵏ
 
 “One month.” ᴹ

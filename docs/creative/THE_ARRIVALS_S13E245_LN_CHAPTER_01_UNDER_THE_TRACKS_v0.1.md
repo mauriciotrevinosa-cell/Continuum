@@ -321,6 +321,8 @@ He laughs, which lets her get him on his back. She takes her time opening the tw
 
 She raises her head to check. Her palm is well below the last one and she's holding very still, because of the face he'll make if she moves it. She waits until he meets her eyes and then moves it, just a little. His head goes back into the rug. She gets up enough to kiss him, tasting the hint of sweet cream from the castella when his tongue finds hers. He reaches down to finish the rest of her buttons himself. They make love among the shelves, with the lamp off and the whole wall of books and films round them, every one of them something she read or watched alone.
 
+“I love you,” she says, on the rug, before he can say anything, and then looks pleased with herself, because she said it first, in front of all her shelves. ᴹᵏ
+
 Afterwards she lies there with her head on his arm, looking up at the shelves.
 
 Then she gets up, bare, and goes to the wall, and runs her finger along a row of videotapes at shoulder height, and pulls one out without looking, the way you'd find a light switch in your own house.

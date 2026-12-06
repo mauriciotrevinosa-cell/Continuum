@@ -375,6 +375,8 @@ Then she asks him to come up. Her palm spreads over his naked chest as soon as i
 
 They make love with two days in front of them with nobody in Tokyo. At the end, close enough that he can feel the movement of her lips against his ear, she says both things again:
 
+She says it into his shoulder like a fourth order, *I love you*, and makes him say it back, as if it has to be signed for.
+
 “Stay out of Kyoto.” ᴹᵏ
 
 “I will.” ᴹ

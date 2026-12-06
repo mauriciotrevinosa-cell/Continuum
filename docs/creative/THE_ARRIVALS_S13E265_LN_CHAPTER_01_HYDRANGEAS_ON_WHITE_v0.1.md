@@ -271,6 +271,8 @@ He does. The first time she can barely hear it against her shoulder. The second 
 
 They make love in the grey before six. Later Makima makes it as far as sitting on the edge of the mattress with both feet on the floor. Mau puts a hand round her waist to see if she wants help. She uses it to drag him close and sits there in the dim light with his cheek against her back. When the dog sighs behind them, she reaches down to scratch one ear before she leaves the room.
 
+“I love you,” she says, on the edge of the mattress, getting dressed, as if it's on a list between her stockings and her watch. Then she stops, and comes back, and says it again, not on any list.
+
 “I'm going to have a shower,” she says. “You're a terrible person. Something with egg.” ᴹᵏ
 
 He makes a folded omelette small enough for her to eat under a towel without scooping her wet hair into it. She takes his first bite right off his fork, standing barefoot in front of the stove. He gives her the next one too, before she can say please back to him. Neither of them is dressed when she takes the plate and eats half of it sitting on the kitchen counter with him between her knees.

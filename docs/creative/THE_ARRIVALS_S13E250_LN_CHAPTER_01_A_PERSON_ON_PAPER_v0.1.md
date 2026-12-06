@@ -317,6 +317,8 @@ He laughs once, into her collarbone. “Very.” ᴹ
 
 She lets go of the cuff and undoes his belt. He helps her shift her knee before she tries to pull his trousers past it and takes his turn kissing her while she works. They make love with the bag packed by the door and both passports in the side pocket.
 
+Afterwards she says it to the ceiling, conversationally, the way she'd mention the weather: “I love you.” Then, in case the ceiling didn't catch it: “I love him.” ᴹᵏ
+
 Afterwards she gets his shirt off the sheet because the empty cuff is caught under her hip. She means to put it on, gets one arm halfway into it and changes her mind. She pushes it behind his head instead, to take the edge off the hard headboard. He moves his arm so she can settle on his chest. There is a red line at his shoulder from where the seam lay beneath him. She runs a finger along it and watches the colour fade under her fingertip.
 
 “Want it back?” she asks, touching the shirt. ᴹᵏ

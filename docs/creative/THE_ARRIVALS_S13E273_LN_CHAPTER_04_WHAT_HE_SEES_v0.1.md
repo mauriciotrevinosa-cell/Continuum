@@ -559,6 +559,8 @@ He does, with his mouth this time. She tastes the same to him as she did at the 
 
 They make love with the sounds of the city coming through the open window. At the end she waits, her hand over his ribs, until he can open his eyes again. They're still bright enough that she can see the blue without the lamp. She keeps her eyes on his, letting him feel what happens to her each time he looks at her that way. After a while he puts a hand over hers on his chest and she feels it come back to her.
 
+She says it into the yukata, into his neck, into the dark, over and over, as if she's been holding it all night in front of a million people and can finally put it down.
+
 Afterwards she sits up to free the lock of hair caught under his shoulder. She picks up the glasses from her book, folds both arms and fits them in their case. The click is louder than what she's about to say. She sets the case back beside the book and stretches out over him. Their elbows touch. His hand is warm under her shoulder where he makes a place for her. She takes one breath and rests her palm flat against his chest.
 
 “Everybody saw,” she says. Into his chest. ᴹᵏ

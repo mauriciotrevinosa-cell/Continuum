@@ -351,6 +351,8 @@ Then he takes her ankle, lifts it, and cups her heel through the red sock. She w
 
 He looks up at her. She turns the ankle in his hand to point the way. When they make love, the socks stay where they are.
 
+“I love you,” she says, into his neck, in the red socks. “Even though your driver lost.” ᴹᵏ
+
 By the time the room goes quiet again, she's drawn the cover up over both of them with her feet. One of the socks has twisted halfway round. She refuses to fix it till she's warm, so he tucks that foot between his calves. She lies with her chin on his chest and looks past him at the red cap on the table.
 
 “I'm going to wear that to work,” she says. ᴹᵏ

@@ -319,6 +319,8 @@ Her mouth is open, ready to give him a perfectly good answer, and then he moves 
 
 They make love with the rings pressed together. When she opens her hand for a better grip, he opens his too, without asking, and she gets to pull him close all over again.
 
+She says it to the ring first, very quietly, *I love you*, with her eyes on the gold. Then she looks up and says it to him, properly, out loud, and he says it back into her palm.
+
 Afterwards he starts to pull the sheet back into place where it slipped off the bed. Makima has the damp corner at her hip. She moves it well out of the way and helps him spread a clean one across both of them. When she settles against him she can feel the ring move on her finger. She rolls it partway up, over the mark it made. Before it clears the knuckle she leans over to see if his left hand has one too.
 
 He shows her. She puts her lips to the mark she can see on that finger. He leaves the hand in hers and kisses the half of her face not on the pillow. There's time to stay with that. It wasn't one of the things the estate agent was entitled to ask them about, and she finds she likes it as much as any of the things they got to say at Mrs. Okada's table.

@@ -169,6 +169,8 @@ Then she has him on his back, with her thighs braced either side and a hand flat
 
 They make love on the rug. Later he goes looking for the shirt and finds it half under the cup. He gets the cloth free without tipping it. Makima gets up onto one elbow long enough to use the clean sleeve to wipe her hand and then holds it in front of him.
 
+She falls asleep saying it. She gets as far as *I love* and then she's gone, mid-word, and he finishes it for her, quietly, into her hair.
+
 “Which of us has to do the laundry?” ᴹᵏ
 
 “You said this room was ours.” ᴹ

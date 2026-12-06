@@ -41,6 +41,8 @@ She lays him back with the cover loose over his legs and gets a knee in that he 
 
 He draws her into his arm and lets the cover go down enough for her to move with him. They make love in the grey early light. There are no dragons anywhere she has to think about. The tower stays where it is for the whole of it.
 
+She tells him three times in a row, very fast, *I love you, I love you, I love you*, as if she's making up for the hours on the dragon when the wind took everything she said.
+
 Afterwards she puts a sock on his shin to get him to wriggle over onto the warm side. He swaps his pillow for hers and she gets the little dent he left right where she wants it under her ear. They lie looking out together. Makima holds his hand to the spot at her waist where it was when she asked him to come closer. It has got cool there. She waits for his palm to get warm again before she tries to work out how to tell him the thing she wants most on her last morning.
 
 “I'll miss the window,” she says. ᴹᵏ

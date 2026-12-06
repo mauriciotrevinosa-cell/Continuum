@@ -59,6 +59,8 @@ Her hand moves down his bare chest, brushes his waistband, and settles where she
 
 He laughs into her mouth. She feels him open it for her this time, and brings one knee higher on the rug so that when she leans closer she can stay there. They make love as the light reaches the far windows.
 
+**I love you,** she says, down the link, while her mouth is busy with something else entirely. He laughs. She bites him for laughing and says it again out loud, so there's no mistake. ᴹᵏ
+
 Afterwards they lie there for a while with a corner of the rug making a rectangular mark in his back. She discovers it when he rolls far enough for her to fish her coat out from underneath him. She puts her palm over the mark, rubs it once, then slips the coat around his shoulders and lays her head back down on him.
 
 “I thought you didn't want me to let you sleep in it,” he says. ᴹ

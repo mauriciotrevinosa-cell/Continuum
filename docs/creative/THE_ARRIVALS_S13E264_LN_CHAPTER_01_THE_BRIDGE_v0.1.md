@@ -357,6 +357,8 @@ The sirens are still going somewhere a long way off. Makima uncurls her hand fro
 
 They make love with the sirens still going. She presses a palm to his chest when she wants him slower and feels him cover it with his. His face is close enough for her to ask him to stay just there and be sure he'll hear it. When the next siren goes by she can't remember how long it's been since the last one.
 
+She says it into his palm, after, and closes his fingers over it, as if it's something he can keep in his pocket for the next time a building walks out of the bay.
+
 Afterwards she keeps hold of one corner of the blanket while he reaches for the rest of it. He gets one foot out into the cold and she pulls him right back under with her. She covers the shoulder she'd been holding. Then she lays her face against his neck and breathes him in, as if checking he still smells like himself.
 
 She doesn't say anything about the bridge.

@@ -211,6 +211,8 @@ She just goes. The dam comes down. She puts both her hands over her face and ben
 
 *Sunday, half past ten. The white sofa.*
 
+She came back from the cinema and said it before she'd even got her shoes off, at the door, into his chest: “I love you. I missed you all day. I was rude to a whole cinema in my head.” ᴹᵏ
+
 They watch the race.
 
 She's eating a tonkatsu sandwich in his lap, with the crusts off. He's eating the green tea. The dogs have had a biscuit each and have forgiven everybody for everything and gone to sleep in a heap on the rug. On the television, small and bright and loud, the cars go round and round a field in England where it's the middle of the afternoon, under a white sky.

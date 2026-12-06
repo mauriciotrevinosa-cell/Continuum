@@ -355,6 +355,8 @@ She runs her open hand down his chest to feel how that goes over. His stomach ti
 
 They make love there. Afterwards one of her elbows is wedged between his side and the back of the cushion. It takes both of them a minute to get it free. He fishes the jacket off the arm and she spreads it over them, one sleeve falling across his stomach. He starts to smooth it out. She slips her hand underneath, puts it back where it was when she kissed him and leaves it still. Her hair's in his face and he doesn't bother moving it.
 
+“I love you,” he says, for once first. She goes still, and lifts her head, and looks at him as if he's done something unfair. “I was going to say that.” “Say it anyway.” She does. Twice. To win. ᴹᵏ
+
 “What would you have taken?” she asks. ᴹᵏ
 
 “Hm?” ᴹ

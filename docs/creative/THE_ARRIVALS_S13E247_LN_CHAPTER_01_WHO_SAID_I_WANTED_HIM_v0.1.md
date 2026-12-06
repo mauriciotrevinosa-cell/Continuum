@@ -279,6 +279,8 @@ He takes her hand and answers. The little game of keeping his face still lasts u
 
 They make love, and somewhere in the middle she says *mine* again, against his ear. His hand moves up to the back of her head, and he asks her to say it where he can see her say it.
 
+**I love you,** she says, down the link, in the middle of it, and then catches herself and says it out loud as well, crossly, as if the link were cheating. ᴹᵏ
+
 Afterwards she gets one elbow under herself to look at his neck. He turns his head so she can see the little mark she left. She can feel how warm it is with the back of her finger.
 
 “Did I get you?” ᴹᵏ

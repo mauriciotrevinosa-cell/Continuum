@@ -427,6 +427,8 @@ He moves it aside to kiss her. She gets his lower lip between hers and he makes 
 
 They make love on the futon by the open window. When she feels his back tighten she touches the scar again, without taking her eyes off him, and asks with a little tilt of her chin if it's all right. He puts his forehead to hers. Her hand stays there while the sea goes on below them and the pines move black against the stars.
 
+“I love you,” she whispers, so quietly the room next door can't possibly hear, and then, much louder, because she's decided she doesn't care if Himeno does: “I love you.” ᴹᵏ
+
 Afterwards she rests with her hand still spread on the scar. He pulls the quilt from where it's bunched at her feet, but she keeps one foot outside in the cool air. From down here she can see the last bit of light on the water through the open window. He draws the quilt up an inch more when she shivers.
 
 “Were you really worried I'd be loud?” he asks, right beside her ear. ᴹ

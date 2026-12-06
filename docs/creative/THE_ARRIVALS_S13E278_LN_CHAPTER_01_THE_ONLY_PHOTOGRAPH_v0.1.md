@@ -819,6 +819,8 @@ He brings his hand back up to her face. The hair there is caught in the corner o
 
 They make love on the last night of July with the lamp exactly where it is. In the other room the photograph of everybody is on the shelf. This one can stay where the two of them can see it.
 
+“I love you,” she says, with the blindfold in her fist. “I'm saying it out loud. You told me to ask out loud.” ᴹᵏ
+
 She doesn't hold his face this time. She doesn't hold the tag. She just holds him. All of him. And looks at him the whole time, the way she looks in the photograph. Without the hand over his eyes. Without anything.
 
 She lets him see.

@@ -389,6 +389,8 @@ She lets her leg slide down, eases onto her side with him and puts one warm foot
 
 She waits until he's looking at her. “I may have exaggerated.” ᴹᵏ
 
+Then, with her feet still tucked into his hands, before she says anything else at all: “I love you. They never hurt. You knew they never hurt.” ᴹᵏ
+
 * * *
 
 By midnight the window is still open. The yukata are on the chair and she hasn't gone to get them. She lies across him with her warm feet tucked between his ankles, listening to the trains go over. Neither of them has said anything since he stopped laughing about the feet.

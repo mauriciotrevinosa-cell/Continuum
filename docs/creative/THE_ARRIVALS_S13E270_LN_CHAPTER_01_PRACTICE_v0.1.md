@@ -423,6 +423,8 @@ He kisses her neck again, from in front this time, where she can turn into it an
 
 They make love. She says *again* once more, and then laughs a little when he lifts his head, because they both know what she means this time.
 
+“*If found*,” she says, and then finishes it differently, very low, looking down at him: “I love you. Return to me.” ᴹᵏ
+
 * * *
 
 Afterwards she tries to untangle the sheet while there's still enough light coming in to see which way it goes. Mau finds the same trapped corner underneath her knee and frees it with one pull. She takes it off him and puts it back, properly this time, over both of them. From there it's an easy thing to get her mouth against the back of his neck and kiss him the way he kissed her when he took her obi off. He goes very quiet. She feels it in his shoulder before she hears him miss a breath.

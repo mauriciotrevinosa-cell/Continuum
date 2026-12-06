@@ -15,6 +15,8 @@ He finds this out at noon, when she wakes up, and stretches, and looks at the wi
 
 He finds out it isn't big enough for two, and then that it is, if nobody minds about elbows, and nobody does. The water runs out of hot before they run out of anything else. She laughs the whole time, against the tiles, against his shoulder, at the elbows, at the noise the pipes make, and then stops laughing, and they make love in a shower the size of a wardrobe in Paris with the window open and the tower outside it, and somebody on the floor below bangs on the ceiling with a broom.
 
+In Paris she says it in French, badly, the one phrase she bought off the woman at the bakery for the price of a croissant, and then in Japanese, and then in English, and then she runs out of languages and just kisses him.
+
 “Croissants,” she says afterwards, still against the tiles, still out of breath. ᴹᵏ
 
 “Croissants?” ᴹ

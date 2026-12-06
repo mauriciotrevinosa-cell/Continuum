@@ -405,6 +405,8 @@ She can feel how much he heard when his hand starts to move again. It comes up o
 
 She gets half of it out before he kisses her. She holds him there until he has to open his mouth further, then finds his tongue with hers and pulls back just far enough to finish the word against his lips. After that he keeps the hand on her exactly where it was and she keeps hold of the other one. They make love with both rings on.
 
+“I love you,” he says. “I know,” says Makima, and then, because that isn't fair and she knows it: “I love you. Don't stop saying it first. I like losing.” ᴹᵏ
+
 It fits.
 
 * * *

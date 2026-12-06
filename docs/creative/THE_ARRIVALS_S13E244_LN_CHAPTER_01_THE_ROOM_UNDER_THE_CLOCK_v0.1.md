@@ -451,6 +451,8 @@ She catches his shirt when his shoulder starts to slip off the coat. One sleeve 
 
 They make love under the arched window, with the rain on the glass and the whole long empty room round them. It's the first thing that's ever happened in it.
 
+In the middle of it she stops him with a hand flat on his chest and waits, in the rain-light, until he's looking at her. “I love you,” she says, like an instruction, and only then lets him go on. ᴹᵏ
+
 Afterwards he finds his coat half under both of them and half hanging free on the dusty boards. He folds the clean side back over her hip. She slides one dusty foot between his clean ones and puts the other on top of him to keep him from moving it. He cups the heel that caught when the coat slipped. Whether he'll make a face when the dust gets on his hand is something she has been wondering. He lets it through. All he does is rub where the floor was cold. She lies closer to him after that and watches the light of a passing car go across the ceiling and be gone.
 
 “A lamp,” she says. ᴹᵏ

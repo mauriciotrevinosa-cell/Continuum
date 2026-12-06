@@ -395,6 +395,8 @@ He asks where she'd like his hand. She brings it under her blouse and sets it at
 
 They make love with the hall light still on. She says *mine* once, close enough that he can see her mouth form it. She says it quietly. She wants to hear it between the two of them in a voice she can believe.
 
+“I love you,” she says, with the hall light on, so he can see her mouth say it. “Out loud. In the light. I want you to see me say it.” ᴹᵏ
+
 Afterwards he finds her hand against the sheet and covers it with his. There's cool metal at the side of one finger. She lifts the tag out from under his chest and lets it lie flat where neither of them has to keep hold of it.
 
 “Would you leave the hall light on?” she says. ᴹᵏ

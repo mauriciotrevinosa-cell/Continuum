@@ -313,6 +313,8 @@ She turns the gas off by feel without looking and turns round in his arms, and h
 
 They make love on the kitchen counter with dinner going cold in the pan and the rain on the window, and afterwards she sits there on the counter in his arms with her blouse round her elbows and her forehead on his shoulder, laughing, quietly, about the Yamanote line.
 
+“I love you,” she tells him, on the counter, with her forehead against his, and then, because the dinner's ruined and she doesn't care at all: “I love you more than that fish.” ᴹᵏ
+
 * * *
 
 They eat afterwards. It's cold, and it's good. The dogs sit round the table in a ring and get nothing and are outraged about it.

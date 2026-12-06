@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 79
 **Source episode:** S13E272
-**Continuity state:** Thursday 24 and Friday 25 July, days one hundred and fifty-one and one hundred and fifty-two. Thursday she wakes him before it's light, with her mouth and not a word, and they make love in the grey; afterwards: "Two days." At work Division One's captain comes up to the third floor in person to ask for the attaché on Saturday night: a million people on the riverbank, and every hunter in Tokyo will be on call. Makima says no. The first request for him she has ever refused. "My division is off duty on Saturday. All of it." Down the link: "You've never said no to one before." "I want this Saturday with everyone." That night in the kitchen Mau gives Beru the orders for Saturday: from six until midnight, the legion covers the city quietly, so that no call reaches Special Division 4. Makima, in the doorway, lends him Kamish and Bellion for the night. "You're giving them the night." "I'm giving us the night." Friday, the last day: Himeno hands out the plan for Saturday on the back of a menu. Denji asks Mau, of all people, whether you can find one person in a million. "If they want to be found." At home Makima takes the silver camera from her bedside table and gives it to him: twenty left, and one of them is for all of them. Night, the eve: the yukata laid out on the bed in their paper, side by side. Her feet "hurt"; they don't; he takes them anyway, the arch, each toe, the hollow inside the ankle, and then his mouth there, and up, the calf, the back of her knee, the inside of her thigh, until she hooks her leg over his shoulder and keeps him exactly there: "Terribly." He goes down on her; afterwards her legs won't stop trembling. "Look what you did." They make love slowly with the window open. And at the end of it, in the dark, he asks her if she'll trust him with something tomorrow. She says yes without asking what. "It's for somebody," he says. She goes very still. She doesn't ask who. She knows who.
+**Continuity state:** Thursday 24 and Friday 25 July, days one hundred and fifty-one and one hundred and fifty-two. Thursday she wakes him before it's light, with her mouth and not a word, and they make love in the grey; afterwards: "Two days." At work Division One's captain comes up to the third floor in person to ask for the attaché on Saturday night: a million people on the riverbank, and every hunter in Tokyo will be on call. Makima says no. The first request for him she has ever refused. "My division is off duty on Saturday. All of it." Down the link: "You've never said no to one before." "I want this Saturday with everyone." That night in the kitchen Mau gives Beru the orders for Saturday: from six until midnight, the legion covers the city quietly, so that no call reaches Special Division 4. Makima, in the doorway, lends him Kamish and Bellion for the night. "You're giving them the night." "I'm giving us the night." Friday, the last day: Himeno hands out the plan for Saturday on the back of a menu. Denji asks Mau, of all people, whether you can find one person in a million. "If they want to be found." At home Makima takes the silver camera from her bedside table and gives it to him: twenty left, and one of them is for all of them. Night, the eve: the yukata laid out on the bed in their paper, side by side. Her feet "hurt"; they don't; he takes them anyway, the arch, each toe, the hollow inside the ankle, and then his mouth there, and up, the calf, the back of her knee, the inside of her thigh, until she hooks her leg over his shoulder and keeps him exactly there: "Terribly." He goes down on her; afterwards her legs won't stop trembling. "Look what you did." They make love slowly with the window open. And at the end of it, in the dark, he asks her if she'll trust him with something tomorrow. She says yes without asking what. "It's for somebody," he says. She goes very still. She doesn't ask who. She knows who. After the orders to Beru she climbs into his lap on the kitchen chair: "Saturday's theirs... Tonight's mine"; he carries her to bed with her ankles locked round him.
 
 *When: Thursday, July 24, and Friday, July 25, 1997. Home and Public Safety headquarters. The eve of Sumida.*
 
@@ -178,6 +178,22 @@ She puts the cup down. She looks at him.
 He thinks about a warehouse roof at the bay, and a bridge, and a bus, and a newsreader looking for a name.
 
 “It is now,” says Mau. ᴹ
+
+She gets up out of her chair. She doesn't go anywhere. She comes round the corner of the table and sits down in his lap on the kitchen chair, astride, in his shirt, with her wet hair dripping onto his collar, and puts her arms round his neck.
+
+“Saturday's theirs,” she says. “The city. The bridges. All of it.” ᴹᵏ
+
+“Saturday's ours.” ᴹ
+
+“Saturday night is ours. Saturday is a million people.” She kisses him, once, slowly, and pulls back to look at him. “Tonight's mine. Just mine. Nobody else's at all.” ᴹᵏ
+
+His hands go under the shirt, onto her bare back, still damp from the bath, warm, and up, along her spine, and she arches into them like the old dog when you find the place, and makes a small pleased sound against his mouth, and doesn't stop kissing him.
+
+“Bed,” she says, eventually, without moving. ᴹᵏ
+
+“You're on me.” ᴹ
+
+“Then carry me,” says Makima, and locks her ankles behind the chair, and he stands up with her wrapped round him and the chair coming with them for a step until she unhooks her feet, laughing, and he carries her down the dark hall like that, with her mouth on his neck the whole way, saying *mine*, saying *tonight*, saying *I love you* between the two, as if they're all the same word.
 
 * * *
 

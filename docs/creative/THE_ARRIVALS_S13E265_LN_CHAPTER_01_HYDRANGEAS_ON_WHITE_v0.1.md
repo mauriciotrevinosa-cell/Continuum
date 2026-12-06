@@ -93,7 +93,7 @@ Just that. Not *was I good*. Not *did you see the monster* or *did you see the b
 
 Makima looks down at him from halfway up the stairs.
 
-Mau is on the landing above her with her empty cup. He can't see her face from here. He can feel it. And down the link, for just a moment, something goes through her that he's felt twice now, on a street in Yurakucho and on a warehouse roof in the dark: the old thing, at the foot of a tower. It goes through her. And it isn't for the boy. It's for what's in him. And she knows it, and she hates knowing it, and she can't do anything about it, and it's smaller, it's smaller than it was, but it isn't nothing.
+Mau is on the landing above her with her empty cup. Her back is to him, and he sees her face anyway, the way he sees everything. He feels it, too. And down the link, for just a moment, something goes through her that he's felt twice now, on a street in Yurakucho and on a warehouse roof in the dark: the old thing, at the foot of a tower. It goes through her. And it isn't for the boy. It's for what's in him. And she knows it, and she hates knowing it, and she can't do anything about it, and it's smaller, it's smaller than it was, but it isn't nothing.
 
 “I saw,” says Makima. ᴹᵏ
 

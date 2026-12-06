@@ -151,7 +151,7 @@ Kobeni looks up at him, and nods, and puts the kettle down very carefully on the
 
 Himeno is looking at her tea.
 
-Mau can't see her face from two floors up. But he can hear what her voice does when she says, after a while, lightly, to nobody:
+From two floors up Mau can see her face, through two ceilings, the way he sees everything: very still over the cup, giving nothing away. It's her voice that gives it away, when she says, after a while, lightly, to nobody:
 
 “We're going to have to be better at this.” ᴴⁱ
 

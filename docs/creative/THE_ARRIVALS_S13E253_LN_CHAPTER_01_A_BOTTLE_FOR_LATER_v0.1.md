@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 58
 **Source episode:** S13E253
-**Continuity state:** Monday 30 June, day one hundred and twenty-seven, in France, into the morning of Tuesday 1 July in Tokyo. The last morning in the room under the roof: she wakes him with the tower grey in the window and won't let him get up yet. Then she goes to the bakery herself, to deal with the woman who keeps giving him things, and comes back pink: the woman gave her a free croissant too, *pour votre mari*. By the river they buy a postcard of the tower from a bookseller's box and send it to Kobeni, unsigned, with a drawing of eight dogs. Afternoon, Burgundy: he carries her to the slopes south of Beaune, rows of vines over the hills, stone villages with coloured roofs. A family cellar in Volnay, an old man and his granddaughter, cold stone and candles. The 1997 vintage is still on the vines; it won't be in bottles for two years. Mau orders a case of it anyway, to be sent to Tokyo when it's ready. And they buy one older bottle to take home, for later. "When?" says Mau. "When it isn't for the cover," says Makima. Between the vines on the way out she pulls him down into the rows and kisses him. They fly home east at three in the afternoon, French time, into the night, and the night is short going that way; they come down on their own roof in Tokyo at nine on Tuesday morning with a red cap, a blue cap, a poster, a badge, three pairs of socks and a bottle, and eight dogs and an ant waiting at the hatch. In the vineyard she pushes him onto his back in the dust and lies on him and kisses the earth off his face until the shadows cross the row. Over Siberia she steps across from Kamish to Kaisel ("Madness"; "I am carrying the box alone") and sleeps inside Mau's coat. At the door she kisses the dust on his knee.
+**Continuity state:** Monday 30 June, day one hundred and twenty-seven, in France, into the morning of Tuesday 1 July in Tokyo. The last morning in the room under the roof: she wakes him with the tower grey in the window and won't let him get up yet. Then she goes to the bakery herself, to deal with the woman who keeps giving him things, and comes back pink: the woman gave her a free croissant too, *pour votre mari*. By the river they buy a postcard of the tower from a bookseller's box and send it to Kobeni, unsigned, with a drawing of eight dogs. Afternoon, Burgundy: he carries her to the slopes south of Beaune, rows of vines over the hills, stone villages with coloured roofs. A family cellar in Volnay, an old man and his granddaughter, cold stone and candles. The 1997 vintage is still on the vines; it won't be in bottles for two years. Mau orders a case of it anyway, to be sent to Tokyo when it's ready. And they buy one older bottle to take home, for later. "When?" says Mau. "When it isn't for the cover," says Makima. Between the vines on the way out she pulls him down into the rows and kisses him. They fly home east at three in the afternoon, French time, into the night, and the night is short going that way; they come down on their own roof in Tokyo at nine on Tuesday morning with a red cap, a blue cap, a poster, a badge, three pairs of socks and a bottle, and eight dogs and an ant waiting at the hatch. In the vineyard she pushes him onto his back in the dust and lies on him and kisses the earth off his face until the shadows cross the row. Over Siberia she steps across from Kamish to Kaisel ("Madness"; "I am carrying nobody. This is undignified.") and sleeps inside Mau's coat. At the door she kisses the dust on his knee.
 
 *When: Monday, June 30, 1997. Paris and Burgundy, then the flight east. Kobeni has the late shift in Tokyo. Mau and Makima land there Tuesday morning.*
 
@@ -293,7 +293,7 @@ They stay in the row until the shadows of the vines have crept all the way acros
 
 *The sky. Going east.*
 
-They leave at three in the afternoon, French time, from the hill above Volnay, Kamish for her and Kaisel for him, with the box strapped to Kamish's neck with Mau's belt and the poster rolled inside Makima's coat.
+They leave at three in the afternoon, French time, from the hill above Volnay, Kamish for her and Kaisel for him, with the box and the rolled poster in Mau's Inventory. She watches the box go into nothing the way she watched the bag go on Friday, and keeps her hand for a moment on the place in the air where it was.
 
 Going east, the night is short.
 
@@ -309,7 +309,7 @@ Mau's heart stops. Then she steps across, over the gap, over nothing at all, ont
 
 “You're warmer,” she says, as if that explains it. ᴹᵏ
 
-“*I am carrying the box alone,*” says Kamish, from the dark beside them, with enormous dignity. ᴷ
+“*I am carrying nobody,*” says Kamish, from the dark beside them, with enormous dignity. “*This is undignified.*” ᴷ
 
 “You're very strong,” Makima tells him, and leans her head back on Mau's shoulder, and falls asleep inside his coat somewhere over Siberia, with his arms round her and her cold hands tucked into his sleeves, and he doesn't move for four hours.
 
@@ -337,7 +337,7 @@ A pause.
 
 “The old one has eaten another sock,” says Beru. ᴮᵉ
 
-Makima laughs so hard she has to sit down on the tar, with the box in her lap and the dogs all over her and the red cap knocked crooked, laughing, in the morning, on her own roof, in Tokyo, home.
+Mau takes the box out of the Inventory and puts it in her hands, and Makima laughs so hard she has to sit down on the tar, with the box in her lap and the dogs all over her and the red cap knocked crooked, laughing, in the morning, on her own roof, in Tokyo, home.
 
 Mau stands beside her and looks at it all: the dogs, the ant, the hatch, the stopped clock on its little tower above them saying ten past four as it has for years. Kamish sinking into her shadow on the tar like a mountain going to bed. Kaisel last, into his, with one look up at the sky, still vibrating.
 

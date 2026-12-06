@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 51
 **Source episode:** S13E248
-**Continuity state:** Tuesday 24 June, day one hundred and twenty-one. Morning: she wakes him humming the harbour song, in revenge. At half past ten the busybodies at the first-floor tea urn corner Kobeni with the kettle: the door's always shut, he never leaves her side, the platform at Shinjuku, and yesterday Himeno came out of the back stairs laughing and the attaché came out after her looking like he'd seen a ghost. Kobeni nearly says *private family matter* and can't finish it. Himeno arrives and they turn on her. Aki, behind them: "Don't you have work?" They scatter. Kobeni's hands shake for an hour. At lunch Power tells Denji what everyone's whispering. Denji laughs until he chokes: Makima, with *him*? That drooling idiot in the sunglasses who does paperwork for fun? She doesn't let anybody near her. Aki, Himeno and Kobeni say nothing; Himeno tells him to eat his lunch. Mau hears every word from two floors up and feels it go in. Makima, down the link: he'll find out when he finds out. Evening: Makima is jealous of the woman on the platform, who is very forward, and whom she doesn't like at all. Over dinner, perfectly calmly: "Plane or dragon?" She doesn't know anything about France; she knows about Magny-Cours. Kamish speaks up from her shadow on the floor: "Dragon. Obviously." He wants to go. Mau says Kaisel should come too, he hasn't stretched his wings since they came to this city. "Bring him," says Makima.
+**Continuity state:** Tuesday 24 June, day one hundred and twenty-one. Morning: she wakes him humming the harbour song, in revenge. At half past ten the busybodies at the first-floor tea urn corner Kobeni with the kettle: the door's always shut, he never leaves her side, the platform at Shinjuku, and yesterday Himeno came out of the back stairs laughing and the attaché came out after her looking like he'd seen a ghost. Kobeni nearly says *private family matter* and can't finish it. Himeno arrives and they turn on her. Aki, behind them: "Don't you have work?" They scatter. Kobeni's hands shake for an hour. At lunch Power tells Denji what everyone's whispering. Denji laughs until he chokes: Makima, with *him*? That drooling idiot in the sunglasses who does paperwork for fun? She doesn't let anybody near her. Aki, Himeno and Kobeni say nothing; Himeno tells him to eat his lunch. Mau hears every word from two floors up and feels it go in. Makima, down the link: he'll find out when he finds out. Evening: Makima is jealous of the woman on the platform, who is very forward, and whom she doesn't like at all. Over dinner, perfectly calmly: "Plane or dragon?" She doesn't know anything about France; she knows about Magny-Cours. Kamish speaks up from her shadow on the floor: "Dragon. Obviously." He wants to go. Mau says Kaisel should come too, he hasn't stretched his wings since they came to this city. "Bring him," says Makima. Evening: "this woman" on the platform; "Show me." He shows her at the stove, hand on her back, then under the blouse; she drops the spoon; on the counter ("I still want her name." "Makima." "Never heard of her."); dinner eaten cold.
 
 *When: Tuesday, June 24, 1997. Home, then Public Safety headquarters.*
 
@@ -279,9 +279,43 @@ He starts to laugh. He can't help it. He puts the chopsticks down on the table a
 
 “Hm,” says Makima, and turns back to the stove. “Well. She can't have you.” ᴹᵏ
 
+She stirs. He goes back to the chopsticks. Then, without turning round:
+
+“Show me.” ᴹᵏ
+
+“Show you what?” ᴹ
+
+“What she did. This woman. On the platform.” The spoon goes round, slowly. “The whole first floor saw. I want to know what they saw.” ᴹᵏ
+
+He puts the chopsticks down.
+
+He comes up behind her at the stove and puts his hand flat on the small of her back, over the blouse, exactly where it was at Shinjuku, and leaves it there.
+
+“That's all,” he says. ᴹ
+
+“That's all they saw.” She doesn't stop stirring. “That isn't all she wanted.” ᴹᵏ
+
+So he shows her what she wanted. The hand goes under the hem of the blouse, flat on her bare back, and up, slowly, one vertebra at a time, and his mouth goes to the back of her neck, where her hair's pinned up and the skin is warm from the steam. She keeps stirring. She stirs very badly. His other arm comes round her waist and his hand goes up under the front of the blouse, over her ribs, and takes her breast in his palm, and his thumb goes over it once, slowly, and she drops the spoon in the pan.
+
+“The Yamanote line,” she says, not at all steadily, “doesn't come past this kitchen.” ᴹᵏ
+
+“No.” ᴹ
+
+“Then she's allowed.” ᴹᵏ
+
+She turns the gas off by feel without looking and turns round in his arms, and he lifts her up onto the counter beside the stove, and she pulls him in with her heels, and takes his face in both hands.
+
+“I still want her name,” she says, against his mouth. ᴹᵏ
+
+“Makima.” ᴹ
+
+“Never heard of her,” says Makima, and kisses him, and unbuttons the rest of the blouse herself because his hands are busy, and sends the dogs to the living room with one look over his shoulder. They go, offended.
+
+They make love on the kitchen counter with dinner going cold in the pan and the rain on the window, and afterwards she sits there on the counter in his arms with her blouse round her elbows and her forehead on his shoulder, laughing, quietly, about the Yamanote line.
+
 * * *
 
-They eat. It's good. The dogs sit round the table in a ring and get nothing and are outraged about it.
+They eat afterwards. It's cold, and it's good. The dogs sit round the table in a ring and get nothing and are outraged about it.
 
 Halfway through, without looking up from her bowl, in exactly the voice she used to tell Kishibe the Division's leave dates, she says:
 

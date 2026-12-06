@@ -355,7 +355,7 @@ She goes to the shelf.
 
 He watches her from the doorway of the living room. She stands in front of the shelf in the dark, in his old cardigan, with the empty teacup still in her hand, looking at the things on it. The vase with the flaw at the bottom and the new flowers he put in while she was finding the cardigan, with the blue deepening at their edges. The lopsided head she dried lies beside the book, out of reach of Tiramisu's tail. The bottle from Volnay with the dust still on its shoulders. And the rings.
 
-Two plain gold rings, side by side on the wood, where she put them in June after Tama. *For the cover.* Neither of them has worn them since. *Till it isn't for the cover*, she said, and put them there, and they've been there ever since, every day, catching the light from the street at night, waiting.
+Two plain gold rings, side by side on the wood, where she put them in June after Tama. *For the cover.* They've worn them once since, for the sweeping rota, and only till bed. *Till it isn't for the cover*, she said that night, and put them back, and they've been there ever since, every day, catching the light from the street at night, waiting.
 
 She puts the teacup down.
 

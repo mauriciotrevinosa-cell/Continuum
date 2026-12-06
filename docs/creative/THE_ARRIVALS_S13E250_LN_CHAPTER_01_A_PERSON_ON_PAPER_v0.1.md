@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 53
 **Source episode:** S13E250
-**Continuity state:** Thursday 26 June, day one hundred and twenty-three. Morning: they wake on the sofa under the old dog again; he cooks while she keeps his warm place on the sofa, under the dog, and tells him that if he wants something on top of him he'll have to settle for the dog. At ten there's a passport on his table under the cracked window. Red, ten years. TANAKA, MAU. Born Tokyo, 8 June. The photograph from his pass in February. She did it herself, through the Ministry's own channel, with a family register entry that didn't exist on Monday. She tells him why: after the gala, the American, Kishibe, and now Itabashi, people are looking for him, and more of them every week, some they can see and some they can't. A man with no papers is a question; a man with papers is an answer, a dull one. She wanted him dull on paper. Tanaka: it was already on a lease. They won't need it on Friday; Kamish doesn't check passports. He'll need it for everything after. That night, from the telephone box outside his bar, Kishibe hears from his contact: a passport issued on Tuesday on a Public Safety request, Tanaka Mau, born Tokyo, the eighth of June, and a family register entry created on Monday. "The eighth of June," says Kishibe. Somebody has decided the man should exist, as of this week. Night: packing. In bed she calls him Mr. Tanaka, and starts to say *Mrs.*, and stops. They make love; neither of them says what she nearly said.
+**Continuity state:** Thursday 26 June, day one hundred and twenty-three. Morning: they wake on the sofa under the old dog again; he cooks while she keeps his warm place on the sofa, under the dog, and tells him that if he wants something on top of him he'll have to settle for the dog. At ten there's a passport on his table under the cracked window. Red, ten years. TANAKA, MAU. Born Tokyo, 8 June. The photograph from his pass in February. She did it herself, through the Ministry's own channel, with a family register entry that didn't exist on Monday. She tells him why: after the gala, the American, Kishibe, and now Itabashi, people are looking for him, and more of them every week, some they can see and some they can't. A man with no papers is a question; a man with papers is an answer, a dull one. She wanted him dull on paper. Tanaka: it was already on a lease. They won't need it on Friday; Kamish doesn't check passports. He'll need it for everything after. That night, from the telephone box outside his bar, Kishibe hears from his contact: a passport issued on Tuesday on a Public Safety request, Tanaka Mau, born Tokyo, the eighth of June, and a family register entry created on Monday. "The eighth of June," says Kishibe. Somebody has decided the man should exist, as of this week. Night: packing. In bed she calls him Mr. Tanaka, and starts to say *Mrs.*, and stops. They make love; neither of them says what she nearly said. Before bed he undresses her in a blink, everything folded on the chair; "I take things off *you*. That's the arrangement"; she decides it's acceptable this once, and takes forty minutes over his shirt.
 
 *When: Thursday, June 26, 1997. Home, then Public Safety headquarters.*
 
@@ -242,6 +242,32 @@ She looks at the bag. At the blue dress in its tissue paper. At the two passport
 She zips the bag. She puts it by the door. She stands looking at it.
 
 “Yes,” she says. “I'm very happy about packing.” ᴹᵏ
+
+She turns from the bag and starts on the top button of her blouse, on her way to bed.
+
+He's faster.
+
+It isn't anything. It's the speed he doesn't use at work and doesn't use in front of anybody, the speed that's the reason the Katana Man never saw the end of the sentence. One moment she's standing by the door with her fingers on the top button. The next she's standing by the door with nothing on at all, and on the chair beside her, folded, squared at the corners like a shop display, are her blouse, her skirt, her stockings rolled together, her slip, her watch with its strap fastened, and on the very top, folded once, the last thing.
+
+She looks down at herself.
+
+She looks at the chair.
+
+She looks at him, leaning on the doorframe exactly where he was, with his hands in his pockets.
+
+“I take your glasses off,” says Makima. ᴹᵏ
+
+“You do.” ᴹ
+
+“I take things off *you*. That's how it works. That's the arrangement.” She doesn't cover herself. She's never covered herself in front of him, and she isn't going to start now, standing in the lamplight in the doorway with her arms folded under her breasts and her chin up, the top floor, the woman who ends meetings, deeply affronted. “You can't just—” She gestures at the chair. “*All* of it.” ᴹᵏ
+
+“I can put it back.” ᴹ
+
+She thinks about it. She looks at the chair, where her clothes are folded better than she has ever folded them, and at him, and down the link he can feel the affront losing a fight with something warmer and a great deal more interested.
+
+“No,” she says, at last. She comes across the room to him, unhurried, the whole length of the lamplight, and starts on his buttons, one at a time, very slowly, looking at him the whole way down. “This once, it's acceptable.” ᴹᵏ
+
+She takes half an hour over his shirt. He's never been undressed so slowly in his life. He understands, about halfway down, that this is the point.
 
 * * *
 

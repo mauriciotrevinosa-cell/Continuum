@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 59
 **Source episode:** S13E254
-**Continuity state:** Tuesday 1 July, day one hundred and twenty-eight. Back at work at half past nine with Burgundy on his knees and France in her socks. Kishibe, passing the office door: "How was the weather?" Makima: "It rained at the end." Kishibe stops, and keeps walking. Himeno says *bon retour* to Mau on the back stairs without breaking stride. Kobeni has had a very quiet three days. At lunch Denji tells the whole canteen about the race: the red one won, but *his* driver, the blue and white one, held off the light blue one at the last corner by the width of a wheel, and he didn't let him through. Mau, at the next table, says: "Villeneuve." Denji stares: you know him? "He's my driver." Denji is outraged. Get your own driver. Makima, two floors up, has to put her face in a file. Evening: jet lag. They fall asleep at seven and wake at three, wide awake, and make love in the dark because there's nothing else to do at three; then she puts on the tape she set before they left, and they watch the race they were at, looking for themselves in the crowd. They aren't in it. He bent every camera. "Even the one where I kissed you?" "Especially that one."
+**Continuity state:** Tuesday 1 July, day one hundred and twenty-eight. Back at work at half past nine with Burgundy on his knees and France in her socks. Kishibe, passing the office door: "How was the weather?" Makima: "It rained at the end." Kishibe stops, and keeps walking. Himeno says *bon retour* to Mau on the back stairs without breaking stride. Kobeni has had a very quiet three days. At lunch Denji tells the whole canteen about the race: the red one won, but *his* driver, the blue and white one, held off the light blue one at the last corner by the width of a wheel, and he didn't let him through. Mau, at the next table, says: "Villeneuve." Denji stares: you know him? "He's my driver." Denji is outraged. Get your own driver. Makima, two floors up, has to put her face in a file. Evening: jet lag. They fall asleep at seven and wake at three, wide awake, and make love in the dark because there's nothing else to do at three; then she puts on the tape she set before they left, and they watch the race they were at, looking for themselves in the crowd. They aren't in it. He bent every camera. "Even the one where I kissed you?" "Especially that one." At eleven, "the receipts from France": she locks the door (Kobeni's note), sits him in her chair, sits on the desk and kisses him for each receipt, his hand held on her thigh above the stocking; "Busy" to the knock; "I'll count the rest at home."
 
 *When: Tuesday, July 1, 1997. Public Safety headquarters, then home.*
 
@@ -86,6 +86,46 @@ Kobeni stares at the red.
 She doesn't say anything. She goes back to her desk. She sits down. Then she puts her face in her hands and stays like that for some time, not crying, not laughing, just a girl with her face in her hands thinking very hard about a sliver of red sock, and what it might mean, and deciding, with great effort, that she isn't going to think about it any more.
 
 She hasn't had the postcard yet. It's somewhere in a mail sack on a plane. It'll be on her mat next Monday.
+
+* * *
+
+*Eleven o'clock. Her office.*
+
+“The receipts,” says Makima, at eleven, “from France.” ᴹᵏ
+
+She says it at her door, in her office voice, for the benefit of the corridor. Then she shuts the door, and he hears the latch go in, and she takes a folded note out of her desk drawer, small, in a careful hand, *Lock it. —K.*, and looks at it, and puts it back, and he has to sit down.
+
+She makes him sit in her chair. Her chair. Nobody sits in her chair. She sits on the edge of the desk in front of him, with her knees either side of his, and lays the receipts out on the blotter behind her one at a time, without looking at them, because she knows exactly what each one is.
+
+“The hotel,” she says. ᴹᵏ
+
+She leans down and kisses him, once, the way you'd stamp a document.
+
+“The bakery.” Another. Longer. “The bakery woman, who gave you things.” A third, which is not a stamp at all, and her fingers come up into his hair and hold on. “The socks.” ᴹᵏ
+
+By the socks she's taken his hand off the arm of her chair and put it on her knee, under the hem of her skirt, and moved it, slowly, up, to the top of her stocking, where it ends, to the bare skin above it, and left it there, and held it there with her own hand over it, so he can't move it and can't take it away.
+
+“You're not counting,” she says. ᴹᵏ
+
+“I'm counting.” ᴹ
+
+“How many?” ᴹᵏ
+
+He has no idea. She knows he has no idea. She can feel it down the link, and it's the best thing that's happened to her since Paris.
+
+“Magny-Cours,” she says, and lets go of his hand on her thigh, which means *move it*, and he moves it, higher, and she closes her eyes and loses track of the receipts herself.
+
+Somebody knocks.
+
+“Busy,” says Makima, without opening her eyes and without the slightest change in her voice, the voice that could freeze a sixth-floor corridor, and whoever it is goes away very quickly. ᴹᵏ
+
+She opens her eyes and looks down at him. She takes his hand out from under her skirt and puts it back on the arm of her chair, exactly where it was, and straightens the hem, and gets down off the desk.
+
+“That's the receipts,” she says. ᴹᵏ
+
+“You didn't count them.” ᴹ
+
+“I know exactly how many there are.” She unlocks the door. “I'll count the rest at home.” ᴹᵏ
 
 * * *
 

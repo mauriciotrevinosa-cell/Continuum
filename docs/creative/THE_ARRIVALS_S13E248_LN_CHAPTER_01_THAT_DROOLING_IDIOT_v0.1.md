@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 51
 **Source episode:** S13E248
-**Continuity state:** Tuesday 24 June, day one hundred and twenty-one. Morning: she wakes him humming the harbour song, in revenge. At half past ten the busybodies at the first-floor tea urn corner Kobeni with the kettle: the door's always shut, he never leaves her side, the platform at Shinjuku, and yesterday Himeno came out of the back stairs laughing and the attaché came out after her looking like he'd seen a ghost. Kobeni nearly says *private family matter* and can't finish it. Himeno arrives and they turn on her. Aki, behind them: "Don't you have work?" They scatter. Kobeni's hands shake for an hour. At lunch Power tells Denji what everyone's whispering. Denji laughs until he chokes: Makima, with *him*? That drooling idiot in the sunglasses who does paperwork for fun? She doesn't let anybody near her. Aki, Himeno and Kobeni say nothing; Himeno tells him to eat his lunch. Mau hears every word from two floors up and feels it go in. Makima, down the link: he'll find out when he finds out. Evening: Makima is jealous of the woman on the platform, who is very forward, and whom she doesn't like at all. Over dinner, perfectly calmly: "Plane or dragon?" She doesn't know anything about France; she knows about Magny-Cours. Kamish rumbles from the shadow on the floor: he wants to go. Mau says Kaisel should come too, he hasn't stretched his wings since they came to this city. "Bring him," says Makima.
+**Continuity state:** Tuesday 24 June, day one hundred and twenty-one. Morning: she wakes him humming the harbour song, in revenge. At half past ten the busybodies at the first-floor tea urn corner Kobeni with the kettle: the door's always shut, he never leaves her side, the platform at Shinjuku, and yesterday Himeno came out of the back stairs laughing and the attaché came out after her looking like he'd seen a ghost. Kobeni nearly says *private family matter* and can't finish it. Himeno arrives and they turn on her. Aki, behind them: "Don't you have work?" They scatter. Kobeni's hands shake for an hour. At lunch Power tells Denji what everyone's whispering. Denji laughs until he chokes: Makima, with *him*? That drooling idiot in the sunglasses who does paperwork for fun? She doesn't let anybody near her. Aki, Himeno and Kobeni say nothing; Himeno tells him to eat his lunch. Mau hears every word from two floors up and feels it go in. Makima, down the link: he'll find out when he finds out. Evening: Makima is jealous of the woman on the platform, who is very forward, and whom she doesn't like at all. Over dinner, perfectly calmly: "Plane or dragon?" She doesn't know anything about France; she knows about Magny-Cours. Kamish speaks up from her shadow on the floor: "Dragon. Obviously." He wants to go. Mau says Kaisel should come too, he hasn't stretched his wings since they came to this city. "Bring him," says Makima.
 
 *When: Tuesday, June 24, 1997. Home, then Public Safety headquarters.*
 
@@ -315,21 +315,21 @@ She thinks about it. He can feel her think about it seriously, the way she thoug
 
 “I've been on aeroplanes,” she says. ᴹᵏ
 
-On the floor by his chair, in the shadow under the table, something moves.
+On the floor by her chair, in the shadow under the table, something moves.
 
-It isn't a dog. All eight dogs are round the table, and all eight of them turn their heads at the same moment, and look at his shadow on the floorboards, which has gone very dark, darker than a shadow ought to be, and very slightly, deep down, the way a lake moves when something large turns over at the bottom of it, it shifts.
+It isn't a dog. All eight dogs are round the table, and all eight of them turn their heads at the same moment, and look at her shadow on the floorboards, which has gone very dark, darker than a shadow ought to be, and very slightly, deep down, the way a lake moves when something large turns over at the bottom of it, it shifts.
 
-Then a sound comes up out of it. Very low. Through the floorboards and the table legs and the soles of their feet. Like a mountain clearing its throat.
+Then a voice comes up out of it. Very low. Through the floorboards and the table legs and the soles of their feet. Like a mountain clearing its throat.
 
 The grey dog gets up and leaves the room.
 
-“Kamish,” says Mau, “has an opinion.” ᴹ
+“*Dragon,*” says Kamish. “*Obviously.*” ᴷ
 
-“I gathered,” says Makima. ᴹᵏ
+“I gathered you'd have an opinion,” says Makima. ᴹᵏ
 
-The sound comes again. Longer this time. It goes on for a while, and rises at the end, and the teacups chime on the table, and the old dog, who has heard Kamish before and is not impressed, sighs and puts her chin on Mau's foot.
+The voice comes again, longer this time, and the teacups chime on the table, and the old dog, who has heard Kamish before and is not impressed, sighs and puts her chin on Mau's foot.
 
-“He says,” Mau translates, “that he's been in a shadow in Tokyo since March, and he hasn't flown properly since the night we went over the bay, and France is a very long way, and he'd like to go.” ᴹ
+“*I have been in a shadow in Tokyo since March,*” says Kamish. “*I have not flown properly since the night over the bay. France is a very long way. An aeroplane would take all night and smell of other people. I would like to go.*” ᴷ
 
 Makima looks at the shadow on the floor.
 
@@ -339,7 +339,9 @@ Makima looks at the shadow on the floor.
 
 “Then he can take us,” says Makima, to the shadow. “If he wants to.” ᴹᵏ
 
-The shadow goes very still. Then, very deep, a single short sound, like a door the size of a house closing. Yes.
+The shadow goes very still. Then, very deep, like a door the size of a house closing:
+
+“*Yes.*” ᴷ
 
 * * *
 
@@ -347,7 +349,7 @@ The shadow goes very still. Then, very deep, a single short sound, like a door t
 
 She looks up.
 
-“He hasn't stretched his wings since we came here,” Mau says. “Not properly. He's been in there with the others, and Beru talks to him, and Igris, but he's a dragon. He's for the sky. He's been folded up in the dark for months.” ᴹ
+“He hasn't stretched his wings since we came here,” Mau says. “Not properly. He's been in there with the others, and Beru talks to him, and Igris sits with him, but he's a dragon. He's for the sky. He's been folded up in the dark for months.” ᴹ
 
 He doesn't know how much of this she knows. She knows his shadows. She's met Bellion and Beru, and Kamish's back, and his voice through the floor. She's never met Kaisel. Kaisel is quiet. Kaisel is smaller than Kamish and faster, and doesn't talk, and does the one thing he was made for better than anything Mau has ever seen do anything.
 

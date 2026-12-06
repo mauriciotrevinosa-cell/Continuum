@@ -57,11 +57,11 @@ Makima doesn't say anything for a moment. She feels something come up the link f
 
 “And Kamish,” says Mau. “He won't fit in here. But he's yours too. If you need to be somewhere fast, or high, or away. He'll come when you call.” ᴹ
 
-From somewhere very deep in the shadow on the floor comes a sound like a mountain clearing its throat. It goes through the floorboards. Every dog in the flat looks up.
+From somewhere very deep in the shadow on the floor comes a voice like a mountain clearing its throat. It goes through the floorboards. Every dog in the flat looks up.
 
-“He says yes,” Mau translates. ᴹ
+“*Yes,*” says Kamish. “*Call, and I come. My queen.*” ᴷ
 
-“I gathered,” says Makima. ᴹᵏ
+“I gathered,” says Makima, and finds that her voice isn't quite steady. ᴹᵏ
 
 She looks at Bellion. She looks at the deep place in the shadow where the dragon's voice came from. She knows what Mau is giving her. Not two soldiers. Two pieces of the thing he is. Two pieces he's choosing not to keep.
 

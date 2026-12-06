@@ -307,7 +307,9 @@ He stays. She finds the spot where his heart is easiest to hear and puts her ear
 
 “Kamish says we should leave at dark.” ᴹᵏ
 
-“Kamish is right.” ᴹ
+“*At dark,*” agrees a voice from the floor, very deep and very quiet, so as not to wake the dogs. ᴷ
+
+“Kamish is right,” says Mau. ᴹ
 
 She's quiet a while longer. Then, very softly, half asleep, not quite to him, she says it again, the first part only, the safe part, the way you'd turn a stone over in your pocket:
 

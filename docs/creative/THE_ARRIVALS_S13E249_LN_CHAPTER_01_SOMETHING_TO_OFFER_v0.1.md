@@ -35,7 +35,11 @@ She signs the bottom of the second page.
 
 “The afternoon,” she says. “Not the evening.” She holds out the paper. “Bring yourself back for dinner.” ᴹᵏ
 
-**And Kamish wants to discuss routes,** she adds, down the link, as he takes it. **He's been rumbling about the Himalayas since six.** ᴹᵏ
+As he takes it, a voice comes up from her shadow under the desk, as quietly as something that size can manage.
+
+“*Routes,*” says Kamish. “*We must discuss routes.*” ᴷ
+
+**He's been on about the Himalayas since six,** she adds, down the link. ᴹᵏ
 
 * * *
 

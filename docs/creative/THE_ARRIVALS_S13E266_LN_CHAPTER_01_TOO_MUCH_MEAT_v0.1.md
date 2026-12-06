@@ -519,6 +519,8 @@ He keeps his face perfectly still. Kobeni, across the table, glances at him, at 
 
 **Then we'll have to be quick about not packing,** says Makima, and above the table turns to Himeno and asks, pleasantly, whether the inn has a bath that faces the sea.
 
+**I love you,** she adds, down the link, while Himeno answers about the bath, as if it were a footnote to the train times. **That's not for the table. That's for you.** ᴹᵏ
+
 * * *
 
 *Friday, eleven o'clock. The street.*

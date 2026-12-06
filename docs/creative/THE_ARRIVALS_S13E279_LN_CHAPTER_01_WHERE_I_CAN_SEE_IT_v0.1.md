@@ -51,6 +51,8 @@ She lowers herself the last six inches, slowly, until her mouth is on his, and k
 
 She's at her desk at half past nine. She's never once been at her desk at half past nine in her life before this summer. Kobeni has stopped looking surprised.
 
+She turns at her office door, with the whole corridor behind him, and says it, not down the link, out loud, in her office voice, as if it were a memo: “I love you. Bring me the Kanda file.” And goes in. Two clerks at the end of the corridor walk into each other.
+
 * * *
 
 *Friday, half past twelve. Ginza.*

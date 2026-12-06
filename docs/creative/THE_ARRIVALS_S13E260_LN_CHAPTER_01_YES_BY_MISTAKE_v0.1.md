@@ -317,6 +317,10 @@ After a while she takes his hand and puts it on her hair, without saying anythin
 
 She doesn't stop being sad. But she lets him take her coat off, there on the rug, and then her shoes, and she lies against him in her work shirt with her bare feet between his and lets herself be held, which is a thing she's only been learning since February.
 
+“I love you,” she says, into his shirt, in the dark, flat and tired and completely certain. “Even today. Especially today.” ᴹᵏ
+
+He says it back into her hair, with the six pins in a row beside them, and she holds on.
+
 For a long time nobody says anything.
 
 “I could tell him,” she says eventually. “Tomorrow. I could take him aside and say, I'm sorry, Denji-kun, I was distracted, I misheard you, I can't.” ᴹᵏ

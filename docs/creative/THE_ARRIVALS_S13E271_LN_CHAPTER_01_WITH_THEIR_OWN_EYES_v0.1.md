@@ -55,6 +55,10 @@ He can't answer. She can feel exactly why down the link, and it's the most satis
 
 They're forty minutes late. On the stairs at headquarters she looks at her watch, and then at him, and says, perfectly pleasantly, “I'm a very quick study,” and goes up ahead of him, and he has to stop on the landing for a moment and look at the wall.
 
+**I love you,** she says, down the link, from the top of the stairs, without looking back. **You were very good at being late.** ᴹᵏ
+
+By ten the first floor knows: the chief was forty minutes late, the second time this summer, and the attaché came up the stairs behind her with his tie done wrong. Himeno, passing him in the corridor with a stack of files, stops, does his tie up properly without a word, pats it flat on his chest, and walks on, grinning at nothing. Kishibe, at the far end, looks at his watch and doesn't say anything at all, which from Kishibe is a speech.
+
 * * *
 
 *Wednesday, half past twelve. The canteen.*

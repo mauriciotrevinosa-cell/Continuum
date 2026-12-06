@@ -107,6 +107,8 @@ Under their own table Makima's ankle has been against his since Sendai. Now, in 
 
 Somewhere past Fukushima Makima falls asleep like that. Her hand slides off her knee onto his thigh and stays there, warm, and every so often, asleep, her thumb moves, once, the way it moves on the tag at night. He doesn't move for two hours either. He holds the carriage's eyes off her, out of habit, and then, about Utsunomiya, he stops bothering, and lets them look.
 
+She wakes at Ueno with a crease from his shirt on her cheek and says it before she's properly awake, into his shoulder, out loud, in a train carriage: “I love you.” Kobeni, across the aisle, pretends with enormous concentration to be asleep.
+
 * * *
 
 He looks at them all the way to Tokyo.

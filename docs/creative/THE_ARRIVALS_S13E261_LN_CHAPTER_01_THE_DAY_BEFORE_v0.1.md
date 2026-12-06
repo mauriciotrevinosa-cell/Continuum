@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 67
 **Source episode:** S13E261
-**Continuity state:** Friday 11 and Saturday 12 July, days one hundred and thirty-eight and one hundred and thirty-nine. Friday morning she wakes on the third-floor rug still in her coat and won't let him get up; she takes it off then, and everything else, and they make love on the rug with the morning coming in at the windows. At work, Denji asks everybody what you wear to a cinema. Aki finds Mau at the tea urn and says one word: "Sunday." "I know." "Are you all right?" "No. Yes." Aki nods, as if that's the right answer, and says that he'll make sure Denji is out of the flat by eleven. Saturday, they go back to the kissaten under the tracks at Yurakucho for the first time since June. The master brings the usual, twice, and the castella, and looks at the two of them for a long moment, and says nothing about anything, and brings a second castella. She can't keep her hands off him, under the trains, where nobody can see. At the same hour, at Aki's flat, Himeno and Power dress Denji for tomorrow. Power says he looks like a sad noodle. Himeno does his collar, and tells him to listen to her, and to let her pick, and not to talk during the film, and every piece of advice is true and every one of them hurts. Denji asks Aki what you do on a date. Aki, at the window, smoking: "You listen." Saturday night at home, she can't sleep, and he knows why, and they make love slowly in the dark to put tomorrow off a little longer.
+**Continuity state:** Friday 11 and Saturday 12 July, days one hundred and thirty-eight and one hundred and thirty-nine. Friday morning she wakes on the third-floor rug still in her coat and won't let him get up; she takes it off then, and everything else, and they make love on the rug with the morning coming in at the windows. At work, Denji asks everybody what you wear to a cinema. Aki finds Mau at the tea urn and says one word: "Sunday." "I know." "Are you all right?" "No. Yes." Aki nods, as if that's the right answer, and says that he'll make sure Denji is out of the flat by eleven. Saturday morning, golf again, to keep Sunday out of her head: he's still terrible on purpose; on the fifth tee she says she felt him decide in April and asks for one shot, for her; he puts it two yards from the flag beside hers ("Show-off"), then hits the next into the pond. Saturday afternoon, they go back to the kissaten under the tracks at Yurakucho for the first time since June. The master brings the usual, twice, and the castella, and looks at the two of them for a long moment, and says nothing about anything, and brings a second castella. She can't keep her hands off him, under the trains, where nobody can see. At the same hour, at Aki's flat, Himeno and Power dress Denji for tomorrow. Power says he looks like a sad noodle. Himeno does his collar, and tells him to listen to her, and to let her pick, and not to talk during the film, and every piece of advice is true and every one of them hurts. Denji asks Aki what you do on a date. Aki, at the window, smoking: "You listen." Saturday night at home, she can't sleep, and he knows why, and they make love slowly in the dark to put tomorrow off a little longer.
 
 *When: Friday, July 11 to the early hours of Sunday, July 13, 1997. Home, Public Safety headquarters, Yurakucho. On Saturday afternoon, at the same hour as the kissaten, Aki's flat.*
 
@@ -146,6 +146,36 @@ Aki finishes his tea. He puts the cup down on the tray.
 “Himeno told me,” he says, “that when you're with her you laugh.” He's looking at the urn, not at Mau. “I didn't believe her. In March I didn't believe you could. I thought you were—” He stops again. “Anyway. She was right. I've heard it.” ᴬᵏⁱ
 
 He goes.
+
+* * *
+
+*Saturday morning. The course in the hills.*
+
+She wakes at six with tomorrow already in her, and he can feel it, and by seven he's put the hired clubs in the car.
+
+The nine-hole course is the same as in April, the clubhouse man the same, the cow in the field across the road very possibly the same cow. Mau's first drive goes into the trees. His second goes into the pond. She hits hers straight down the middle, two yards from the flag, as she always does, and doesn't say anything, and he can feel her, down the link, a little less full of Sunday than she was at six.
+
+It works for four holes. On the fifth tee she stops with her club over her shoulder and looks at him.
+
+“You could hit it,” she says. ᴹᵏ
+
+He doesn't answer.
+
+“You could have hit it since April. Since the first hole. I felt you decide.” She swings the club down and leans on it. “You've been terrible on purpose for three months.” ᴹᵏ
+
+“I like being terrible at it.” ᴹ
+
+“I know you do.” Something at the corner of her mouth. “Hit one anyway. One. For me.” ᴹᵏ
+
+He looks at her for a moment. Then he tees up, and stands the way she stood in April, the turn of the hips, the weight going over, the wrists, the half-second at the top, and swings.
+
+The ball goes up into the grey morning and comes down on the green and rolls, and stops, two yards from the flag, beside hers.
+
+There's a silence on the fifth tee.
+
+“Show-off,” says Makima, very softly, and she's never sounded happier to be beaten at anything. ᴹᵏ
+
+His next shot goes into the pond. She laughs so loudly the cow looks up. All the way round the back nine she doesn't think about Sunday once, and he can feel exactly how much she isn't thinking about it, and on the ninth green, where nobody can see, she kisses him for the pond.
 
 * * *
 

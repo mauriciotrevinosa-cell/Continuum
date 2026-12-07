@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 89
 **Source episode:** S13E275
-**Continuity state:** Monday 28 July, day one hundred and fifty-five, from about a quarter to ten until past noon. The third floor, the door shut. Runs alongside Chapter 88 (Denji, the same hours). She picks up her chair and sets it straight and stands behind it with her hands on its back and tries the top-floor voice, and it doesn't come. He doesn't shout; he isn't angry. He's hurt by the person he trusts most and spends the first part of the conversation trying to explain the order before he can name what it did to him. He goes through it point by point, the way he'd go through a report: you gave me an order, a real one, the first since February; I felt both our fears and heard the beginning of a thought, *if he can't*; everybody else here does what you say, and I'm the one you can't make, and I stay anyway, and this morning you tried; I wouldn't have lost; you didn't ask, you ordered. Then he hears himself, and what's under every point: *you hurt me*. "I didn't know you could do that. I didn't know anybody could." It goes down the link into her, not anger, which she could have stood behind a chair and waited out, but hurt, small and bewildered, from the one thing nothing touches. That is what breaks her. Then she turns on herself, and what she folded up at Matsushima comes out: that's what I am; the hand goes out when I'm afraid; and before any of them, *you*: "Look at what I did to you"; she saw it at Matsushima, she put him in front of Sukuna, pushed him till somebody else fell, "you've got a hole in you with my voice in it"; *a Devil doesn't get to keep this*, said to herself every morning for nine days, at the fireworks too; nobody loves a Devil, she doesn't deserve a thing on the shelf, not *you*; when the boy drew his fist back she thought *that's how I lose him*, and grabbed; it went to him again; she'll do it again; you should go to Division One, I'll sign it; you'd be safer from me. It hurts him more: before she's explained anything, it feels like she's pushing him away. "That's not what I wanted. I didn't say I wanted to go. Don't send me away. Not because you're angry with yourself." She doesn't hear; she lets go of the chair, "Then I'll go. You keep the room", and gets as far as the corner of her desk, a yard from the door, before her legs nearly go. She tries to explain and can't, and then can: it erases; if it took him she wouldn't even know there'd been anybody to lose. He listens, this time, without naming it, and understands: it was never *if he can't*; it was *if I lose him*. Her fear of losing him and his fear that she doubted him had gone through the link together. He'd taken both for hers. It hurts him to realise what he accused her of while she was trying to tell him why she'd been terrified. Under it, nine days deep, he sees the rest: she'd been hurting herself with it since Matsushima, and he'd let her. He goes down on the carpet with her, between her and the door, and holds her and says sorry, he misunderstood. Then he doesn't stop there, the way he stopped at Matsushima: he heard *a Devil doesn't get to keep this*, let her fold it up, and is sorry for that too; he never blamed her, not for the hole, the voice, whoever fell, this morning, not once ("You *should*—" "I don't. You can't make me"); somebody loves a Devil, it's already happened, she can't give it back or sign it away or walk out of the room from it; "You deserve to be loved. Not because you've earned it. Nobody earns it." It goes into her, not all the way, enough that her next breath goes all the way in. She doesn't calm down: it keeps coming back from the bottom, worse. "You can't die... That's an—" she can't finish it; "Okay. I'll try"; the laugh turns into crying and the crying catches on the way in. She can't breathe properly, short and high, a hand at her throat. He doesn't ask; he decides. He calls Beru, and Exchanges: the two of them are on the white sofa at home among eight dogs, and Beru is standing in her office, alone. On the sofa he puts her hand flat on his chest, over the hole, and breathes with her, in, hold, out, until hers goes all the way down. Kishibe opens the door without knocking and finds a very tall man in gloves setting a fallen chair upright, who bows to him, and goes down into his own shadow, and is gone.
+**Continuity state:** Monday 28 July, day one hundred and fifty-five, from about a quarter to ten until past noon. The third floor, the door shut. Runs alongside Chapter 88 (Denji, the same hours). She picks up her chair and sets it straight and stands behind it with her hands on its back and tries the top-floor voice, and it doesn't come. He doesn't shout; he isn't angry. He's hurt by the person he trusts most and spends the first part of the conversation trying to explain the order before he can name what it did to him. He goes through it point by point, the way he'd go through a report: you gave me an order, a real one, the first since February; I felt both our fears and heard the beginning of a thought, *if he can't*; everybody else here does what you say, and I'm the one you can't make, and I stay anyway, and this morning you tried; I wouldn't have lost; you didn't ask, you ordered. Then he hears himself, and what's under every point: *you hurt me*. "I didn't know you could do that. I didn't know anybody could." It goes down the link into her, not anger, which she could have stood behind a chair and waited out, but hurt, small and bewildered, from the one thing nothing touches. That is what breaks her. Then she turns on herself, and what she folded up at Matsushima comes out: that's what I am; the hand goes out when I'm afraid; and before any of them, *you*: "Look at what I did to you"; she saw it at Matsushima, she put him in front of Sukuna, pushed him till somebody else fell, "you've got a hole in you with my voice in it"; *a Devil doesn't get to keep this*, said to herself every morning for nine days, at the fireworks too; nobody loves a Devil, she doesn't deserve a thing on the shelf, not *you*; when the boy drew his fist back she thought *that's how I lose him*, and grabbed; it went to him again; she'll do it again; you should go to Division One, I'll sign it; you'd be safer from me. It hurts him more: before she's explained anything, it feels like she's pushing him away. "That's not what I wanted. I didn't say I wanted to go. Don't send me away. Not because you're angry with yourself." She doesn't hear; she lets go of the chair, "Then I'll go. You keep the room", and gets as far as the corner of her desk, a yard from the door, before her legs nearly go. She tries to explain and can't, and then can: it erases; if it took him she wouldn't even know there'd been anybody to lose. He listens, this time, without naming it, and understands: it was never *if he can't*; it was *if I lose him*. Her fear of losing him and his fear that she doubted him had gone through the link together. He'd taken both for hers. It hurts him to realise what he accused her of while she was trying to tell him why she'd been terrified. Under it, nine days deep, he sees the rest: she'd been hurting herself with it since Matsushima, and he'd let her. He goes down on the carpet with her, between her and the door, and holds her and says sorry, he misunderstood. Then he doesn't stop there, the way he stopped at Matsushima: he heard *a Devil doesn't get to keep this*, let her fold it up, and is sorry for that too; he never blamed her, not for the hole, the voice, whoever fell, this morning, not once ("You *should*—" "I don't. You can't make me"); somebody loves a Devil, it's already happened, she can't give it back or sign it away or walk out of the room from it; "You deserve to be loved. Not because you've earned it. Nobody earns it." It goes into her, not all the way, enough that her next breath goes all the way in. She doesn't calm down: it keeps coming back from the bottom, worse. "You can't die... That's an—" she can't finish it; "Okay. I'll try"; the laugh turns into crying and the crying catches on the way in. She can't breathe properly, short and high, a hand at her throat. He doesn't ask; he decides. He calls Beru, and Exchanges: the two of them are on the white sofa at home among eight dogs, and Beru is standing in her office, alone. On the sofa he puts her hand flat on his chest, over the hole, and breathes with her, in, hold, out, until hers goes all the way down. At home it keeps coming back even while he holds her; in the fourth wave: "The only person I've ever wanted to marry is a Devil." "I *knew* you liked Power." He laughs; she laughs once, all the way out. "Mine has red hair... and she's got me completely under control." "It doesn't work on you." "Not that kind." At a quarter past twelve Kishibe opens the door without knocking and finds a very tall man in gloves setting the chair upright; he puts his elbow through the alarm. Every bell in the building; guns and Aki's sword in the doorway. Down the link: "My King, they are trying to kill me. May I kill the ones who are being disrespectful?" Before Mau can answer, Kobeni pushes through, knows the dark, and stands in front of him with her arms out: "He's Mau-san's. A contract. He's *ours*." Beru bows to her like he bows to Makima: "My lady. Thank you for the introduction. But I must go." Walks out past them all, three steps at a walk, then a gust, and nobody saw where. Kishibe switches off the bells and writes it down, *Gardener?*, underlined twice.
 
 *When: Monday, July 28, 1997. The third floor, the door shut, from about a quarter to ten. At the same hours, Denji in the streets (Chapter 88).*
 
@@ -569,6 +569,44 @@ The old dog comes and puts his chin on the edge of the sofa, beside her other ha
 
 * * *
 
+He thinks it's over. It isn't.
+
+He's got her breathing. He's got the blanket off the back of the sofa round her shoulders and his hand in her hair, and the dogs have come in one by one and arranged themselves round the sofa in a ring, and for a minute she's quiet against him. Then the old dog sighs, the way he sighs every evening, the most ordinary sound in the flat, and it comes back. From nowhere. From the bottom. Because this is home, and this morning she nearly walked out of it, and some part of her still thinks she should have.
+
+He doesn't say *shh*. He doesn't tell her to stop. He holds her through it, and when it eases he holds her through the next one, and the one after that. He isn't going anywhere. It's the only thing he has to show her, and he shows her it every time it comes back.
+
+Somewhere in the fourth one he says, into her hair:
+
+“You know the worst part?” ᴹ
+
+She shakes her head against his chest.
+
+“The only person I've ever wanted to marry,” says Mau, “is a Devil.” ᴹ
+
+She goes quiet. Not calm. Quiet, the way you go quiet to hear the end of something.
+
+Then, through the crying, in a voice like wet paper:
+
+“I *knew* you liked Power.” ᴹᵏ
+
+He laughs. He can't help it. It comes out of him the way it came out on the bank at Sumida, helpless, shaking both of them.
+
+And she laughs. Once. Small and wet and broken in the middle, into his shirt. The first one all day that gets all the way out before the crying catches it.
+
+“No,” says Mau, when he can. “Mine has red hair.” ᴹ
+
+She sniffs.
+
+“The most beautiful eyes anybody's ever had. A look that could kill a man across a room.” He considers it. “It has. And she's got me completely under control.” ᴹ
+
+“That's not true,” she says, wrecked, muffled, indignant. “It doesn't work on you.” ᴹᵏ
+
+“Not that kind,” says Mau. ᴹ
+
+She doesn't answer. She cries a little more. But it's a different kind now, with the laugh still somewhere inside it, and her hand on his chest, over the hole, has stopped holding on and is only resting there.
+
+* * *
+
 *Monday, a quarter past twelve. The third floor.*
 
 Kishibe doesn't knock.
@@ -591,27 +629,83 @@ Then he turns round.
 
 Kishibe looks at his face. And afterwards, at home, at his kitchen table, with a beer mat in front of him and a pencil, he'll try to write down what the face was, and won't be able to. He'll write *not a face* and cross it out. He'll write *a helmet?* and cross that out too.
 
-The tall man looks at Kishibe in the doorway.
+He doesn't think about any of that now. He's been a hunter for thirty years, and thirty years decides for him. He steps back into the corridor without taking his eyes off it and puts his elbow through the glass of the alarm on the wall.
 
-He bows.
+Every bell in Public Safety goes off at once.
 
-Not much. A soldier's bow. Correct.
+* * *
 
-Then he steps back, one step, into the shadow of the desk. And goes down into it. Not like a man going down stairs. Like a stone into deep water. Straight down. Into the shadow on the carpet behind the desk, which takes him the way water takes a stone, and closes over the top of his head, and is a shadow again.
+They come up the stairs at a run.
 
-The office is empty.
+Division Two from the floor below with their guns out. Two of Division One who happened to be in the canteen. Aki, with his sword half drawn and his face white, because the bells are on the *third* floor, and the third floor is hers. Himeno behind him. Arai. The clerk with the cousin, who has no business being there, at the back, with a tray.
+
+They fill the corridor. They fill the doorway. Six barrels and a sword point at the tall man behind Makima's desk, who stands there with his gloved hands folded in front of him, perfectly still, and looks at them, one at a time, as if he's memorising their faces.
+
+On a white sofa across the city, in the middle of the worst morning of a woman's life, something taps at the back of Mau's head.
+
+**My King,** says Beru, very politely. **They are trying to kill me.** ᴮᵉ
+
+A pause, while a man from Division Two works the slide of his pistol.
+
+**May I kill the ones who are being disrespectful?** ᴮᵉ
+
+Mau opens his mouth to answer.
+
+He doesn't get to.
+
+* * *
+
+Somebody's pushing through from the back.
+
+Somebody small. Under the arms, between the elbows, past the clerk with the tray, saying *excuse me, excuse me, sorry, excuse me* in a voice that's shaking so hard it barely holds the words together. She comes out of the front of the crowd into the doorway, and looks at the tall man in the gloves, and knows him.
+
+Not his face. Nobody could know his face. She knows the *dark*. She's felt it under her own feet since spring. She saw a hand come up out of her shadow in a ravine in Kyoto. She saw the shadows go along the bank at Sumida, away and back, while a million people looked at the sky.
+
+Kobeni steps into the office.
+
+She turns her back on him. She stands between the tall man and six guns and a sword, with her arms out, shaking from her hair to her shoes, the way somebody once stood in front of her.
+
+“He's Mau-san's,” she says. ᴷᵒ
+
+Nobody moves.
+
+“He's—one of his. A contract. A Devil with a contract. He's—” She can't think of the word. She finds one. “He's *ours*. He was just—he was putting the chair back.” ᴷᵒ
+
+The corridor is completely silent, apart from the bells.
+
+Aki is the first to lower his sword. Then Himeno puts her hand on the arm of the man from Division Two, and pushes it down, gently, until the pistol points at the floor.
+
+Behind Kobeni, the tall man looks down at the top of her head.
+
+Then he bows. Not the soldier's bow. Lower. The bow he gives to Makima.
+
+“My lady,” says Beru, out loud, in a voice like something very old turning over in the ground. “Thank you for the introduction.” ᴮᵉ
+
+Kobeni makes a sound like a kettle.
+
+“But I must go,” says Beru. ᴮᵉ
+
+He comes round the desk. He stops at the little table under the window and picks up the folded glasses, carefully, as if they might be asleep. He walks to the door, unhurried, with his hands folded, and the crowd in the doorway gets out of his way without anybody deciding to: a sword, six guns, a tray. He walks out into the corridor, past Kishibe, who doesn't move, and inclines his head to him in passing, as one old soldier to another.
+
+He takes three steps down the corridor at a walk.
+
+Then the air moves. A gust, down the length of the third floor, that lifts every paper on the noticeboard and slams the door of the stationery cupboard.
+
+And the corridor is empty.
+
+Nobody saw which way. Nobody saw him go. He was there, three steps from the stairs, and then he wasn't, and the bells go on ringing over nothing.
 
 * * *
 
 Kishibe stands in the doorway for a long time.
 
-He looks at the chair, square to the desk. At the shadow behind it, which is just a shadow. At the little table under the window with the folded glasses on it. At the long square of light on the wall.
+He looks at the chair, square to the desk. At the little table under the window, empty now, without even the glasses. At the long square of light on the wall. At Kobeni, in the middle of the carpet, with her arms still half out, beginning to understand what she's just done in front of half the building.
 
-He doesn't go in.
+He reaches back without looking and switches the bells off.
 
-He puts his hat back on. He takes a notebook out of his coat. He writes something in it, standing in the doorway, slowly, with a pencil.
+Then he takes a notebook out of his coat. He writes something in it, standing in the doorway, slowly, with a pencil.
 
-*12:15. M's office. Empty. Tall man, gloves. Set chair straight. Bowed. Went into floor.*
+*12:15. M's office. Empty. Tall man, gloves. Set chair straight. Alarm. Kobeni: "Mau-san's. A contract. Ours." Called her "my lady." Walked out. Then didn't exist.*
 
 He looks at it.
 
@@ -623,6 +717,8 @@ He thinks about a clerk in Records with a cousin who lives by the river, who say
 
 He underlines *gardener*. Twice.
 
-He closes the notebook. He closes the door. Quietly, the way you'd close a door on a room with something asleep in it.
+He puts the notebook away. He looks at Kobeni.
+
+“You'd better sit down,” he says, “before you fall down.” ᴷⁱ
 
 He goes back down the back stairs, past the broken light, and doesn't hurry.

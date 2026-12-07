@@ -13,7 +13,7 @@
 
 She keeps saying sorry.
 
-On the white sofa, in his arms, with the old dog's chin on the cushion by her hand and the other seven arranged round the sofa in a ring, looking at her. She says it in pieces. Into his shirt. Not all at once. A piece, and then a silence, and then another piece, the way the rain stopped.
+On the white sofa, in his arms, with the old dog's chin on the cushion by her hand and the other seven arranged round the sofa in a ring, looking at her. She says it in pieces. Into his shirt. Not all at once. A piece, and then a silence, and then another piece, the way the crying keeps coming back.
 
 “I'm sorry,” says Makima. ᴹᵏ
 
@@ -289,15 +289,13 @@ Out of the shadow by the door. Tall, in his gloves, with something in one hand t
 
 He bows. To the living room. To the sofa, where a woman is lying under eight dogs.
 
-He tells them. Without words; he's never needed words with Mau. Through the line. The office. The chair, set straight. The light on the wall. And the door opening, without a knock, and a man in the doorway with a hat in his hand.
+He tells them. Without words; he's never needed words with Mau. Through the line. The office. The chair, set straight. The light on the wall. The door opening, without a knock, and a man in the doorway with a hat in his hand. Kishibe, who looked at his face for a long time, and then put his elbow through the glass. The bells. The guns. And a small woman with a bob, pushing through all of them to stand in front of him with her arms out.
 
-Kishibe.
-
-Who looked at him. At his face. For a long time.
+He seems to think that was the best part.
 
 Mau looks at the sofa.
 
-She's heard it. Not from Beru; from him. He felt it go down the link into her the moment it came into him. *Kishibe saw Beru. In your office. Go into the floor.*
+She's heard it. Not from Beru; from him. He felt it go down the link into her the moment it came into him. *Kishibe saw Beru. Half the building saw Beru. Kobeni introduced him.*
 
 He waits for it. The thing that always comes, when something gets near the secret. The cold, quick, practical hand. *What does he know. What can he prove. What do I do.*
 

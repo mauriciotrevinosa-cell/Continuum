@@ -37,3 +37,14 @@
 - ¿Volvió algo que llevaba rato sin aparecer?
 - ¿Se ve a Mau haciendo algo además de mirar por la ventana?
 - ¿Se repite alguna frase de capítulos anteriores? Si sí, reescribirla.
+
+## Antes de una tanda larga, y en cada capítulo (Mauri, 2026-12-07)
+Cuando se escriben muchos capítulos seguidos, repasar esto antes de arrancar y otra vez al cerrar cada capítulo:
+- **El link.** Todo fluye en las dos direcciones y en el momento; no se cuenta después. Solo la vista se manda (ella sí, él casi nunca).
+- **Six Eyes.** Siempre ve. Los lentes bajan el volumen; se los quita para el detalle completo o cuando la patrona decide. Cuando no quiere atender algo, se mete en una sola cosa.
+- **Makima.** Encimosa y posesiva, sin esconderse desde Sumida. La comida es arriba; él baja solo a vigilar al equipo, y no todos los días. El miedo de perderlo crece, no se achica.
+- **El cuerpo de Mau.** Las cicatrices grandes nunca se quitan. Recuerda las peleas, solo; de Yoru, solo la cicatriz.
+- **Himeno** tiene los dos ojos.
+- **Sin repetir el mismo golpe** en un capítulo.
+- **Fechas y días de la semana** cotejados contra lo que ya existe.
+

@@ -731,6 +731,31 @@ Mauri lo encontró al leer la tina (V89 #74). La escena dejó fuera las cicatric
 ### La comida arriba, otra vez
 A Mauri todavía no le llega el cambio de Makima a empalagosa y posesiva. Siente que Mau sigue bajando demasiado al comedor. Entra en la misma reescritura: revisar todo el tramo, no solo las escenas que se tocaron en 7190a6c6.
 
+## Visión del regreso (Mauri, 2026-12-07; visión, no decisión cerrada)
+
+- **Solo hay una Makima.** A esta realidad entraron cuatro: Mau, Makima, Ciel y Noise. No hay otra.
+- **El primer regreso sale mal.**
+  - Al salir, Makima se da cuenta de que perdió su mundo y todo lo que quiere, e intenta regresar a la fuerza.
+  - Eso activa el contrato con Yuka: no interponerse en su matrimonio (V78 #15: "Yuka sobre todo"). El contrato la mata.
+- **Afuera pasaron diez años.** Llegan por casualidad el día del aniversario de su desaparición, cuando la casa fue a saludar a un amigo que se fue sin que supieran si murió.
+  - Mau llega con la realidad alterada. Makima dice algo y muere.
+  - Mau ve a todos y los reconoce, cambiados. Yuka sostiene con una mano a una niña chiquita, la hija de ella y de Cross, y con la otra a Cross.
+- **El Reality Devil.**
+  - Con una voz que la casa nunca le había oído, Mau le ordena que le entregue la realidad donde estaban, una esfera, y la habilidad de arreglarla.
+  - El Devil pregunta si lo perdonará. Mau: si le dice quién hizo el contrato, le dará una muerte rápida y sin sufrimiento.
+  - Pausas: Mau guarda la esfera en su inventario y luego mira a todos.
+  - El Devil señala a Cross y empieza a decir "Yukki…". Antes de que termine, Mau dice "bang". De Cross solo queda la mano que sostiene su hija.
+- **El borrado.** Cuando la casa intenta algo, Mau saca la motosierra y se come al Reality Devil. Regresa solo al momento antes de que el Reality Devil actúe, y es el único que recuerda todo: la vida en Reality y lo que pasó al regresar.
+- **Lo que esto resuelve:**
+  - Por qué solo Mau conserva los recuerdos: es el borrado de lo que se come.
+  - Cuánto tiempo pasa afuera: diez años, que luego se borran.
+  - La semilla de Cross y Yukki con el Hell Devil y el Reality Devil: ver S13_YORU_LAKE_WAR y S13_HELL_STRETCH.
+- **Por conversar con Mauri:**
+  - La niña deja de existir con el borrado, y Mau la recuerda.
+  - Qué hace Mau después con Cross y Yukki, sabiendo lo que sabe.
+  - Las últimas palabras de Makima.
+  - La voz de Yuka cuando él vuelva sabiendo todo esto.
+
 ## Decisiones que siguen abiertas
 
 - El contrato de Makima con el primer ministro y cómo se relaciona con la reconstrucción de Noise tras el tren.

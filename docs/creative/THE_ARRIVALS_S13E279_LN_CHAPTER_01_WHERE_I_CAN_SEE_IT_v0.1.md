@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 97 — Where I Can See It
+## Chapter 98 — Where I Can See It
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 97
+**Reading order:** 98
 **Source episode:** S13E279
 **Continuity state:** Thursday 7 August, day one hundred and sixty-five. The first day under the order. Morning: she wakes and finds the twenty-fourth photograph face up on his bedside table and pretends to be embarrassed about it and isn't. She sends him for breakfast from the shower. At lunch she buys a frame, plain wood, and doesn't take it home; she puts it on her desk, with the photograph of everybody in it, facing out, where anyone who comes in will see it. The Division lives under the order and finds out what it means: Power asks permission to go to the toilet, loudly, twice; Himeno tells Makima she's going down to the canteen, and then to the back stairs, and then back. At noon Denji knocks and says, very formally, that he's going to the café at the crossroads, west, and will be back by two. "Thank you for telling me." He feels strange all the way there: she knows where he is now. Mau has felt the city change since yesterday. Not Devils. People. New ones, careful ones, arriving: at the airport, at hotels in Akasaka, on a train from Osaka, at the embassy with the eagle on its letters. Like stones dropped into water, one after another, the rings spreading. "Watch," says Makima. "Don't touch. Not yet." He sends nothing. He watches. At four Kishibe comes up the back stairs with a folder under his arm and says, in the doorway, "I know who." At five Makima calls them all in. Aki, Himeno, Kobeni, Arai, Power, Denji back from the café smelling of coffee, Beam in the corridor with his head round the door, Kishibe by the desk. Mau beside her, her hand flat on his back. "Close the door," says Makima. Kishibe puts the folder on the desk, beside the framed photograph, and opens it. She finds the twenty-fourth photograph face up by the bed, then gives him the real one: over him, her hair falling round both their faces like in the picture, "You can have the real one"; at her desk at half past nine.
 

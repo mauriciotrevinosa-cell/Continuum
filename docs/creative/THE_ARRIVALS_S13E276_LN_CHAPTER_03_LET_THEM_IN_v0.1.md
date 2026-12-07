@@ -7,7 +7,7 @@
 **Source episode:** S13E276
 **Continuity state:** Thursday 31 July, day one hundred and fifty-eight, the last day of July. The third day she doesn't try the door. At five her hand believes him almost at once; she counts his breathing herself. She makes the tea badly and brings it to him. "Better?" "A bit": the first true answer since Monday. A day in the window seat doing nothing, which she finds strange; at noon it starts and she stops it herself with one raised hand. At a quarter to seven the bell: Kobeni and Himeno with custard fish. She decides not to put the top floor on: "Let them in." Beru opens the door and bows to Kobeni ("My lady." "H-hello. Again."); Himeno: "*My lady?*" They find her in the window seat in his shirt, three days on her face. Kobeni holds out the bag; sits on the floor so as not to stand over her; Himeno beside her. "The canteen thinks it took you." "He's the gardener." Himeno laughs till her eyes go. "I was frightened. Very badly. Of losing something. I'm better. I'm not finished." Kobeni sees the chain and the faint pink line and doesn't ask. Power undrained, nine lunches; Makima laughs, a real one. At the door she asks a favour for the first time anyone has heard: collect the Sumida prints tomorrow. "Thank you for coming." Night: "They came." "I'll go in on Monday, and the first thing I'm going to do is have Power drained." She sleeps until four, the longest yet.
 
-*When: Thursday, July 31, 1997, the last day of July. The flat, all day; at a quarter to seven, the doorbell.*
+*When: Thursday, July 31, 1997, the last day of July. The flat, all day; at a quarter to seven, the doorbell. At the same hours, Denji and Kishibe at a ramen counter (Chapter 93).*
 
 * * *
 

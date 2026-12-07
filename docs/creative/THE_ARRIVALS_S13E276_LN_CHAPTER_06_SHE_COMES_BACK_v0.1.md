@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 94 — She Comes Back
+## Chapter 95 — She Comes Back
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 94
+**Reading order:** 95
 **Source episode:** S13E276
 **Continuity state:** Monday 4 August, day one hundred and sixty-two. She comes back. She takes his arm at the front door and doesn't let go across the lobby (which hasn't seen her for a week), up the stairs at her pace, or at her own door; her legs still aren't sure, and nobody knows that. The Monday meeting, the first in a week, Power on the wall with longer horns; the sixth-floor summons for tomorrow moved aside unread; she gives the orders with her hand flat on his back; the last one: "Power. The clinic. This morning. I'll sign it myself." At ten: her bare ring finger; he said he wants to marry a Devil, so why hasn't he asked? He hears it and doesn't smile, nearly. The fear isn't smaller; it's bigger, and will grow every day she loves him. Denji brings a file and doesn't look at them; at his chest she feels only *that could take him*: the old pull was wanting, never love; she found one that stayed. At eleven he brings her tea and she smiles the whole smile in front of Aki, Himeno and Kobeni, and doesn't put it away; Himeno cries on the back stairs ("she didn't even try not to"). At six Denji goes west, lighter, to the café at the crossroads; at the window she watches him go: "Good."
 

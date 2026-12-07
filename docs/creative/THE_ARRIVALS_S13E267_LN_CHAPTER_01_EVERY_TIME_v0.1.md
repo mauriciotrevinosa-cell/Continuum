@@ -199,7 +199,7 @@ It's a wooden room built out over the rocks at the bottom of the garden, with th
 
 At five o'clock the women go down.
 
-Mau doesn't watch. He can't not see it; nothing ever stops the eyes, and the whole bath is there, through two walls and the length of the garden, whether he wants it or not. The glasses only turn it down. So he does what he always does when he wants the world to happen without him in it: he puts all of himself into one thing. The guidebook, at the open window, page forty, for the nineteenth time, every word of it, until everything else is weather at the edge of a room. It makes no difference to the part that matters. What she feels reaches him anyway. Nobody tells anybody anything any more; it comes up the link the moment it happens, the way you know where your own hand is in the dark. He doesn't go looking for it. He doesn't have to.
+Mau doesn't watch. He can't not see it; nothing ever stops the eyes, and the whole bath is there, through two walls and the length of the garden, whether he wants it or not. The glasses only turn it down. So he does what he always does when he wants the world to happen without him in it: he puts all of himself into one thing, and lets everything else be weather at the edge of a room. He's holding the guidebook, open at page forty, at the window. It isn't the guidebook. What she feels reaches him anyway, the moment it happens, the way you know where your own hand is in the dark. Nobody tells anybody anything any more.
 
 Himeno goes into the water like a woman who's been waiting for it all year, with a long sigh, up to her chin, and leans her head back on the cedar rim and shuts her eyes.
 
@@ -218,6 +218,18 @@ She doesn't take the necklace off. She never does. Nobody in this bath has ever 
 Himeno opens her eyes, and looks at it, and closes them again, smiling at nothing.
 
 Kobeni looks at it once. Then, very carefully, at the islands.
+
+**I know you can see them,** says Makima, down the link, with her eyes shut and her face perfectly pleasant. ᴹᵏ
+
+**I can see everything.** ᴹ
+
+**If you look at anybody else in this bath,** she says, **I'll kill you.** ᴹᵏ
+
+**Why do you think,** says Mau, at his window, with the guidebook open at page forty, **I'm looking at you this hard.** ᴹ
+
+There's a pause in the cedar room. On the outside of her, nothing moves. On the inside it goes warm all the way down, from her throat to her feet, and he has that too.
+
+**Good,** says Makima. **Don't look away. I'll know.** ᴹᵏ
 
 Nobody says anything for a minute.
 

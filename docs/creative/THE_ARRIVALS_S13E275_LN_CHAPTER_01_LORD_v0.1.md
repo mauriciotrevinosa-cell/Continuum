@@ -213,7 +213,7 @@ On the floor, Beam has gone completely still with his arms round Denji's ankles.
 
 He steps forward. Out of Beam's arms. Off the wall.
 
-“Everybody,” says Denji. “I've seen. I've been *watching*. Kishibe watches you like you're a bomb. Division Three asked for you and didn't even know your *name*. The Devils—” He points at Beam, on the floor. “*He* won't even come up the *stairs*. Himeno-senpai's mate in Division Two wrote in his book *what is he*. In *Itabashi*, the Devils *offered* you stuff, like you'd give a big dog meat so it won't bite. Nothing *touches* you. You don't *bleed*. You've got shadows that walk round on their own. You came from *nowhere*. In *February*. And you say *contracts* and she says *classified* and nobody ever says *anything*—” ᴰᵉ
+“Everybody,” says Denji. “I've seen. I've been *watching*. Kishibe watches you like you're a bomb. Division Three asked for you and didn't even know your *name*. The Devils—” He points at Beam, on the floor. “*He* won't even come up the *stairs*. Himeno-senpai's mate in Division Two wrote in his book *what is he*. In *Itabashi*, the Devils *offered* you stuff, like you'd give a big dog meat so it won't bite. Nothing *touches* you. And the ones that did—you *said*. In the *bath*. You beat them. Every *time*. So where are they now? You've got shadows that walk round on their own. You came from *nowhere*. In *February*. And you say *contracts* and she says *classified* and nobody ever says *anything*—” ᴰᵉ
 
 His voice is shaking. He doesn't stop.
 
@@ -259,7 +259,7 @@ She doesn't say anything.
 
 He's still looking at Makima. His voice has gone quiet again.
 
-“You said seven weeks. On the mat. Boyfriend and—” He can't say it. “Seven weeks. But that's not since when. Is it. You said *years*. A house. You said you went to the nearest one first.” ᴰᵉ
+“You said seven weeks. On the mat. Boyfriend and—” He can't say it. “Seven weeks. But that's not since when. Is it. *He* said *years*. He said you were one of the ones looking for him. That you *stayed*. And you said you went to the nearest one first.” ᴰᵉ
 
 Makima looks at him across her desk.
 
@@ -327,7 +327,7 @@ And he smiles. Not a nice one.
 
 He comes across the office. Three steps. Four. Until he's standing in front of the little table under the window, in front of the man in the dark glasses, a foot away, looking up at him.
 
-“Go on,” he says again. “Do it. You'll kill me in a blink. Won't you. That's what you do. In a *blink*. And then everybody'll *see*. They'll all see what you are. And I'll be *right*.” ᴰᵉ
+“Go on,” he says again. “Do it. You'll kill me in a blink. Won't you. Like the rest of them. That's what you do. In a *blink*. And then everybody'll *see*. They'll all see what you are. And I'll be *right*.” ᴰᵉ
 
 Mau doesn't move.
 

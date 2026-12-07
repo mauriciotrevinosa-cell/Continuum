@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 89
 **Source episode:** S13E275
-**Continuity state:** Monday 28 July, day one hundred and fifty-five, from about a quarter to ten until past noon. The third floor, the door shut. Runs alongside Chapter 88 (Denji, the same hours). She picks up her chair and sets it straight and stands behind it with her hands on its back and tries the top-floor voice, and it doesn't come. He doesn't shout; he isn't angry. He's hurt by the person he trusts most and spends the first part of the conversation trying to explain the order before he can name what it did to him. He goes through it point by point, the way he'd go through a report: you gave me an order, a real one, the first since February; I felt both our fears and heard the beginning of a thought, *if he can't*; everybody else here does what you say, and I'm the one you can't make, and I stay anyway, and this morning you tried; I wouldn't have lost; you didn't ask, you ordered. Then he hears himself, and what's under every point: *you hurt me*. "I didn't know you could do that. I didn't know anybody could." It goes down the link into her, not anger, which she could have stood behind a chair and waited out, but hurt, small and bewildered, from the one thing nothing touches. That is what breaks her. Then she turns on herself: that's what I am; the hand goes out when I'm afraid; it went to you, the one thing I was careful with; I'll do it again; you should go to Division One, I'll sign it; you'd be safer from me. It hurts him more: before she's explained anything, it feels like she's pushing him away. "That's not what I wanted. I didn't say I wanted to go. Don't send me away. Not because you're angry with yourself." She tries to explain and can't, and then can: it erases; if it took him she wouldn't even know there'd been anybody to lose. He listens, this time, without naming it, and understands: it was never *if he can't*; it was *if I lose him*. Her fear of losing him and his fear that she doubted him had gone through the link together. He'd taken both for hers. It hurts him to realise what he accused her of while she was trying to tell him why she'd been terrified. He goes down on the carpet and holds her and says sorry, he misunderstood. "You can't die," she says, into his shirt. "That's an order." "Okay," says Mau. "I'll try." She can't walk down a corridor like this. Somebody's on the stairs. He calls Beru, and Exchanges: the two of them are on the white sofa at home among eight dogs, and Beru is standing in her office, alone. Kishibe opens the door without knocking and finds a very tall man in gloves setting a fallen chair upright, who bows to him, and goes down into his own shadow, and is gone.
+**Continuity state:** Monday 28 July, day one hundred and fifty-five, from about a quarter to ten until past noon. The third floor, the door shut. Runs alongside Chapter 88 (Denji, the same hours). She picks up her chair and sets it straight and stands behind it with her hands on its back and tries the top-floor voice, and it doesn't come. He doesn't shout; he isn't angry. He's hurt by the person he trusts most and spends the first part of the conversation trying to explain the order before he can name what it did to him. He goes through it point by point, the way he'd go through a report: you gave me an order, a real one, the first since February; I felt both our fears and heard the beginning of a thought, *if he can't*; everybody else here does what you say, and I'm the one you can't make, and I stay anyway, and this morning you tried; I wouldn't have lost; you didn't ask, you ordered. Then he hears himself, and what's under every point: *you hurt me*. "I didn't know you could do that. I didn't know anybody could." It goes down the link into her, not anger, which she could have stood behind a chair and waited out, but hurt, small and bewildered, from the one thing nothing touches. That is what breaks her. Then she turns on herself, and what she folded up at Matsushima comes out: that's what I am; the hand goes out when I'm afraid; and before any of them, *you*: "Look at what I did to you"; she saw it at Matsushima, she put him in front of Sukuna, pushed him till somebody else fell, "you've got a hole in you with my voice in it"; *a Devil doesn't get to keep this*, said to herself every morning for nine days, at the fireworks too; nobody loves a Devil, she doesn't deserve a thing on the shelf, not *you*; when the boy drew his fist back she thought *that's how I lose him*, and grabbed; it went to him again; she'll do it again; you should go to Division One, I'll sign it; you'd be safer from me. It hurts him more: before she's explained anything, it feels like she's pushing him away. "That's not what I wanted. I didn't say I wanted to go. Don't send me away. Not because you're angry with yourself." She doesn't hear; she lets go of the chair, "Then I'll go. You keep the room", and gets as far as the corner of her desk, a yard from the door, before her legs nearly go. She tries to explain and can't, and then can: it erases; if it took him she wouldn't even know there'd been anybody to lose. He listens, this time, without naming it, and understands: it was never *if he can't*; it was *if I lose him*. Her fear of losing him and his fear that she doubted him had gone through the link together. He'd taken both for hers. It hurts him to realise what he accused her of while she was trying to tell him why she'd been terrified. Under it, nine days deep, he sees the rest: she'd been hurting herself with it since Matsushima, and he'd let her. He goes down on the carpet with her, between her and the door, and holds her and says sorry, he misunderstood. Then he doesn't stop there, the way he stopped at Matsushima: he heard *a Devil doesn't get to keep this*, let her fold it up, and is sorry for that too; he never blamed her, not for the hole, the voice, whoever fell, this morning, not once ("You *should*—" "I don't. You can't make me"); somebody loves a Devil, it's already happened, she can't give it back or sign it away or walk out of the room from it; "You deserve to be loved. Not because you've earned it. Nobody earns it." It goes into her, not all the way, enough that her next breath goes all the way in. "You can't die," she says, into his shirt. "That's an order." "Okay," says Mau. "I'll try." She can't walk down a corridor like this. Somebody's on the stairs. He calls Beru, and Exchanges: the two of them are on the white sofa at home among eight dogs, and Beru is standing in her office, alone. Kishibe opens the door without knocking and finds a very tall man in gloves setting a fallen chair upright, who bows to him, and goes down into his own shadow, and is gone.
 
 *When: Monday, July 28, 1997. The third floor, the door shut, from about a quarter to ten. At the same hours, Denji in the streets (Chapter 88).*
 
@@ -237,9 +237,29 @@ The boy's word. Again.
 
 “Don't—don't come. Don't be kind. I can't—” She's gasping. “That's what I *am*. Do you understand? That's what I *am*. It's not something I did this morning. It's not a mistake. It's the first thing. It's the *only* thing. When I'm frightened my hand goes out and takes hold of whatever's nearest and makes it do what I want, and I don't even—I don't *decide*. It just *goes*. It's gone to everybody. Every person in this building. Every dog. Everything I've ever—” ᴹᵏ
 
-She can't get her breath.
+She stops for air, and he knows where she's going before she gets there. He's known for nine days.
 
-“And today it went to you,” she says. “The one thing it never went to. The one thing I was careful with. The one thing I never—and it went anyway. In front of everybody. Because that's what I am. And I'll do it *again*. I know I will. Next time I'm frightened it'll go out and it'll take hold of you and it won't work and you'll sit at that table and look at your hands like that and you'll—” ᴹᵏ
+“And you,” she says. “Before any of them. *You*.” ᴹᵏ
+
+Her hand comes off the chair and points at him. At his chest. At the white shirt, over the place under his breastbone. It shakes so much she can't hold it there.
+
+“Look at what I did to you,” says Makima. ᴹᵏ
+
+“Makima—” ᴹ
+
+“I *saw* it. At Matsushima you let me see it. I put you in front of him. I pushed you, and pushed you, and when you wouldn't break I pushed you at something else, and somebody I can't even *see* fell down instead of you. I'm in every one of them. You've got a hole in you with my voice in it.” ᴹᵏ
+
+The crying takes her for a moment and she has to wait it out, holding the chair.
+
+“And I told myself,” she says. “That night. With my face on it. *A Devil doesn't get to keep this.* And you heard me, and you said *you do*, and I let you say it, and I didn't believe one word.” She laughs, or something shaped like a laugh, that comes out wrong. “I've said it every morning since. In the bath at the guest house, with my hand on you. On the train. At the fireworks, with everybody watching, when you kissed me at the top of the slope, I said it *then*. I've been waiting nine days for the thing that takes you away. Because that's what happens. A Devil doesn't get to *keep* anything. It only gets to *have*.” ᴹᵏ
+
+She's looking at him now. Straight at him, with her face in ruins.
+
+“Do you know what people do with Devils?” says Makima. “They're afraid of them. They make contracts with them, and pay, and hate them for it. That's all. That's the whole of it. Nobody *loves* one. Nobody's supposed to. I'm not—I'm not something you're meant to love. I don't get to. I don't deserve a single thing on that shelf. Not the rings. Not the cups. Not *you*.” ᴹᵏ
+
+“And this morning a boy drew his fist back with the one thing in the world in his chest that could take you, and I thought, *there*. *That's how.* That's how I lose him. And I grabbed.” ᴹᵏ
+
+“And today it went to you again,” she says. “The one thing I was careful with. The one thing I never—and it went anyway. In front of everybody. Because that's what I am. And I'll do it *again*. I know I will. Next time I'm frightened it'll go out and it'll take hold of you and it won't work and you'll sit at that table and look at your hands like that and you'll—” ᴹᵏ
 
 She stops.
 
@@ -293,13 +313,19 @@ He stops.
 
 She doesn't hear him.
 
-She's past hearing. She's holding on to the chair with her face gone and the crying coming out of her in waves, and the words go past her the way the rain went past him in the street.
+She's past hearing. The words go past her the way the rain went past him in the street. She lets go of the chair.
+
+“Then I'll go,” she says. “You keep the room. You keep the table. I'll—” ᴹᵏ
+
+She goes for the door. Not like the head of anything. Blind, with one hand out in front of her, the way you'd cross a room in the dark. She gets as far as the corner of her own desk before her legs nearly go, and catches hold of it, and stands there bent over it, a yard from the door, crying, unable to take another step towards it and unable to stop trying.
+
+It goes into him worse than *sign it*. Worse than anything this morning. She isn't sending him away now. She's taking herself away, out of the one room in the building that's theirs, because she's decided she's the thing that should leave.
 
 * * *
 
 “I don't—” she says. “I don't know how to *explain*. I want to explain and I can't, it won't—” ᴹᵏ
 
-She lets go of the chair with one hand and presses the back of her wrist against her mouth. Then takes it away.
+She lets go of the desk with one hand and presses the back of her wrist against her mouth. Then takes it away.
 
 “The thing,” she says. “In his chest. In the boy.” ᴹᵏ
 
@@ -319,7 +345,7 @@ She's shaking.
 
 “That thing doesn't kill. It *eats*. It takes a thing and it makes it—*never*. Never there. Never happened. No hole. Nothing to stand at the edge of. It's the only thing in this whole world, in *any* of it, every story I've ever heard, every—the only thing that does that.” ᴹᵏ
 
-Her knuckles on the back of the chair.
+Her knuckles on the edge of the desk.
 
 “If it touched you,” she says. ᴹᵏ
 
@@ -347,7 +373,11 @@ It was *I can't lose you*.
 
 It was always *I can't lose you*.
 
-She has spent her whole existence looking for one thing. One person. Somebody who wasn't beneath her. Somebody she couldn't make, who'd stay anyway. An equal. She chased it for longer than he can count, through something that never once looked back at her, that let her follow and never turned round, that never once treated her as anything but something behind it. And she found it. On a road, in February, half remembered, like a dream. It took her whole life. And it's real. And it sat at a little table under her window every day, and went to the fireworks with her in white, and kissed her on a slope in front of everybody.
+And under that, nine days deep, the other thing. The thing she'd folded up small at Matsushima and put somewhere he wasn't meant to look, and taken out every morning since to say over to herself: that she was going to lose him, because she should. Because a Devil doesn't get to keep anything. She'd been hurting herself with it for nine days, quietly, in the bath and on the train and on the bank under the fireworks, and he'd felt her do it, and fold it a little smaller each time, and he'd let her. When the boy drew back his fist she didn't only see the saws. She saw the thing she'd been promising herself would happen, arriving.
+
+Nobody did this to her this morning. Not him. Not the boy. She'd been doing it to herself since the night she put her hand on the hole.
+
+She has spent her whole existence looking for things to have. The thing in the boy's chest, that never once looked back at her, that let her follow and never turned round. And him. She came looking for him the same way, long ago, somewhere neither of them can see properly any more: to have him. To put him on a lead. And what she found at the end of the looking wasn't a thing to have. It was the one person she couldn't make, who stayed anyway. An equal. It took her whole life. And it's real. And it sat at a little table under her window every day, and went to the fireworks with her in white, and kissed her on a slope in front of everybody.
 
 And this morning she watched a boy draw his fist back with the one thing in the world that could make all of it never have happened sitting in his chest, a pull-cord away.
 
@@ -361,11 +391,11 @@ And he sat at his table and listed points.
 
 He crosses the office.
 
-He's beside his table, and then he's behind her desk, and she's still holding on to the chair with one hand and still crying, the whole of her. He takes her hand off the back of the chair. She lets him. He takes the other one. And her knees go.
+He's beside his table, and then he's at the corner of her desk, between her and the door, and she's still holding on to the desk with one hand and still crying, the whole of her. He takes her hand off the edge of it. She lets him. He takes the other one. And her knees go.
 
 He goes down with her.
 
-On to the carpet, behind her desk, on the floor of the head of the Special Division's office, with the morning light lying across the carpet beside them in a long square with the shape of the window in it. He's on his knees and she's in his arms and her face is in his shirt and she's holding on to the front of it with both hands, the way she held the front of his yukata at the top of the slope, only not like that at all.
+On to the carpet, at the corner of her desk, on the floor of the head of the Special Division's office, with the morning light lying across the carpet beside them in a long square with the shape of the window in it. He's on his knees and she's in his arms and her face is in his shirt and she's holding on to the front of it with both hands, the way she held the front of his yukata at the top of the slope, only not like that at all.
 
 He holds her. All of her. As hard as he can without hurting. His face in her hair. His hand on the back of her head.
 
@@ -396,6 +426,32 @@ A sound comes out of her that might, a long way under everything, be the beginni
 He holds her.
 
 “I'm here,” says Mau. ᴹ
+
+* * *
+
+He doesn't stop there. At Matsushima he stopped there, and let her pretend to be asleep, and she carried it alone for nine days. He isn't going to do that again.
+
+“I heard you,” he says, into her hair. “That night. *A Devil doesn't get to keep this.* I said *you do*, and then I let you fold it up. I felt you do it. Every morning since, I felt you take it out and say it to yourself, and I let you, because I thought you'd put it down on your own.” His arms tighten. “I'm sorry. I should have made you give it to me.” ᴹ
+
+She makes a sound into his shirt.
+
+“So I'll say the rest of it now,” says Mau. “And you don't have to believe it yet. You just have to hear it.” ᴹ
+
+He waits until her breathing lets him.
+
+“You're a Devil. I know what you are. I've known longer than either of us can remember. I knew it at Matsushima with your face on the hole you put there.” He puts his hand flat between her shoulder blades. “And I never blamed you. Not for that one. Not for the voice. Not for whoever it was that fell down instead of me. Not for this morning. Not once. Not for one second, in any of it.” ᴹ
+
+“You *should*—” ᴹᵏ
+
+“I don't. You can't make me. You know that better than anyone.” ᴹ
+
+That nearly gets the laugh out of her again. It doesn't quite.
+
+“And you're wrong about the other thing,” he says. “Nobody's supposed to love a Devil. Fine. Somebody does. It's already happened. You can't give it back, and you can't sign it away, and you can't walk out of the room from it, because it comes with me, and I'm not going anywhere.” He finds her face with his hand and doesn't make her lift it. “You deserve to be loved. Not because you've earned it. Nobody earns it. I didn't. Because you're you, and you're here, and I love you. That's all it takes. That's all it ever took.” ᴹ
+
+She doesn't answer.
+
+He doesn't need her to. He feels it go down into her, past the folded thing, and not get all the way. Not yet. Some of it. Enough that the next breath she takes goes all the way in.
 
 * * *
 
@@ -473,7 +529,7 @@ She looks at him.
 
 That's when she laughs.
 
-Really. Not the start of one, turning into crying. A laugh. Small, wet, cracked, on the floor behind her desk, with her face in ruins. Because he said *I'll try* to *you can't die*, as if she'd asked him to pick up milk on the way home.
+Really. Not the start of one, turning into crying. A laugh. Small, wet, cracked, on the floor by her desk, with her face in ruins. Because he said *I'll try* to *you can't die*, as if she'd asked him to pick up milk on the way home.
 
 “You'll *try*,” she says. ᴹᵏ
 
@@ -491,7 +547,7 @@ Very quietly.
 
 “It's the most anybody's ever promised me,” says Makima. ᴹᵏ
 
-She puts her forehead against his. On the floor. Behind the desk.
+She puts her forehead against his. On the floor. Beside the desk.
 
 They stay like that.
 
@@ -527,7 +583,7 @@ He feels Beru lift his head.
 
 **Here. Now. Take the room.** ᴹ
 
-He doesn't explain. He doesn't need to. He puts his arms round her properly, all the way, both of them, holding her against him on the carpet behind the desk, and she understands, and holds on.
+He doesn't explain. He doesn't need to. He puts his arms round her properly, all the way, both of them, holding her against him on the carpet by the desk, and she understands, and holds on.
 
 He Exchanges.
 

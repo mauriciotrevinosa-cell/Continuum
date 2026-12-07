@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 80
 **Source episode:** S13E272
-**Continuity state:** Thursday 24 and Friday 25 July, days one hundred and fifty-one and one hundred and fifty-two. Thursday she wakes him before it's light, with her mouth and not a word, and they make love in the grey; afterwards: "Two days." At work Division One's captain comes up to the third floor in person to ask for the attaché on Saturday night: a million people on the riverbank, and every hunter in Tokyo will be on call. Makima says no. The first request for him she has ever refused. "My division is off duty on Saturday. All of it." Down the link: "You've never said no to one before." "I want this Saturday with everyone." That night in the kitchen Mau gives Beru the orders for Saturday: from six until midnight, the legion covers the city quietly, so that no call reaches Special Division 4. Makima, in the doorway, lends him Kamish and Bellion for the night. "You're giving them the night." "I'm giving us the night." Friday, the last day: Himeno hands out the plan for Saturday on the back of a menu. Denji asks Mau, of all people, whether you can find one person in a million. "If they want to be found." At home Makima takes the silver camera from her bedside table and gives it to him: twenty left, and one of them is for all of them. Night, the eve: the yukata laid out on the bed in their paper, side by side. Her feet "hurt"; they don't; he takes them anyway, the arch, each toe, the hollow inside the ankle, and then his mouth there, and up, the calf, the back of her knee, the inside of her thigh, until she hooks her leg over his shoulder and keeps him exactly there: "Terribly." He goes down on her; afterwards her legs won't stop trembling. "Look what you did." They make love slowly with the window open. And at the end of it, in the dark, he asks her if she'll trust him with something tomorrow. She says yes without asking what. "It's for somebody," he says. She goes very still. She doesn't ask who. She knows who. After the orders to Beru she climbs into his lap on the kitchen chair: "Saturday's theirs... Tonight's mine"; he carries her to bed with her ankles locked round him. Thursday night, after the kitchen chair, they make love in the bedroom with the window open: "One more day."
+**Continuity state:** Thursday 24 and Friday 25 July, days one hundred and fifty-one and one hundred and fifty-two. Thursday she wakes him before it's light, with her mouth and not a word, and they make love in the grey; afterwards: "Two days." At work Division One's captain comes up to the third floor in person to ask for the attaché on Saturday night: a million people on the riverbank, and every hunter in Tokyo will be on call. The captain adds that his people say the attaché has been killed and got up again. Makima says no. The first request for him she has ever refused; *killed*, in her office, as a reason to borrow him, moves the thing she folded up at Matsushima. "My division is off duty on Saturday. All of it." Down the link: "You've never said no to one before." "I want this Saturday with everyone." That night in the kitchen Mau gives Beru the orders for Saturday: from six until midnight, the legion covers the city quietly, so that no call reaches Special Division 4. Makima, in the doorway, lends him Kamish and Bellion for the night. "You're giving them the night." "I'm giving us the night." Friday, the last day: Himeno hands out the plan for Saturday on the back of a menu; Mau's copy comes upstairs with Kobeni at the Friday lunch (eel, soba, omelette from the Shop): "Makima-san + the attaché: whenever"; Makima writes *Noted. M.* under it and sends it back. Power's NOT JUST MEAT is heard through the soldier under the bench. Denji asks Mau, of all people, whether you can find one person in a million. "If they want to be found." At home Makima takes the silver camera from her bedside table and gives it to him: twenty left, and one of them is for all of them. Night, the eve: the yukata laid out on the bed in their paper, side by side. Her feet "hurt"; they don't; he takes them anyway, the arch, each toe, the hollow inside the ankle, and then his mouth there, and up, the calf, the back of her knee, the inside of her thigh, until she hooks her leg over his shoulder and keeps him exactly there: "Terribly." He goes down on her; afterwards her legs won't stop trembling. "Look what you did." They make love slowly with the window open. And at the end of it, in the dark, he asks her if she'll trust him with something tomorrow. She says yes without asking what. "It's for somebody," he says. She goes very still. She doesn't ask who. She knows who. After the orders to Beru she climbs into his lap on the kitchen chair: "Saturday's theirs... Tonight's mine"; he carries her to bed with her ankles locked round him. Thursday night, after the kitchen chair, they make love in the bedroom with the window open: "One more day."
 
 *When: Thursday, July 24, and Friday, July 25, 1997. Home and Public Safety headquarters. The eve of Sumida.*
 
@@ -69,6 +69,10 @@ He comes in. He bows. He doesn't look at the little table under the window, wher
 
 “Saturday night,” says Division One's captain. “The fireworks. On the Sumida.” He clears his throat. “A million people on the riverbank. Both banks, from Asakusa to the bay. Every hunter in the city's on call; we've cancelled leave for every division but yours.” He pauses. “Last year two Devils came out of the river during the second show. We lost three people. Not hunters. People on the bank.” He looks at her. “I'd like to request the loan of your attaché. For Saturday night. Six till midnight. On the bank. Just to be there.” ᵈ¹
 
+He hesitates. Then, because he's a man who climbed three flights of stairs himself and has decided to spend it:
+
+“My people say he's been killed,” he says. “And got up again. They say it in the canteen. I don't care if it's true. I'd like him on that bank.” ᵈ¹
+
 Makima looks at him.
 
 She looks at him for a long time with her mild, pleasant face, with her hands folded on the desk in front of her.
@@ -118,6 +122,12 @@ She starts writing again.
 He doesn't say anything.
 
 **I just want it,** she says, **to be because you're there. Not because they asked.** ᴹᵏ
+
+A moment later, smaller, the pen still not moving:
+
+**And he said *killed*. In my office. As if it were a reason to borrow you.** ᴹᵏ
+
+He feels the thing she folded up at Matsushima move, once, where she put it, and lie still again.
 
 * * *
 
@@ -201,11 +211,15 @@ In the bedroom he doesn't put her down so much as lie down with her still wrappe
 
 * * *
 
-*Friday, a quarter to one. The canteen.*
+*Friday, half past twelve. The third floor.*
 
 On Friday, the last day, Himeno hands out the plan.
 
-On the back of the menu. She's copied it out six times, in pencil, and she goes round the long table putting one down in front of each of them like a teacher handing back homework. She's waited for him. When he comes down for his ten minutes she's sitting with the copies squared in front of her, and she doesn't start until he's sat down.
+She doesn't bring his up herself. Kobeni brings it, at half past twelve, when the door shuts and the Shop has put grilled eel and cold soba and a sweet omelette on the attaché's little table. Kobeni comes up for lunch on Fridays now; Makima allows it with the face of a woman allowing weather. She sits in the visitor's chair with her bowl on her knees, and before she starts, she takes a folded menu out of her pocket and holds it out to him.
+
+“Himeno-senpai said to give you this,” she says. “She said to watch your face.” ᴷᵒ
+
+It's on the back of a menu, in pencil. Himeno has copied it out six times and handed the other five round the long table downstairs like a teacher handing back homework.
 
 *Noon: Kobeni + Arai, mat, bank below Kototoi bridge, west side. Sit on it.*
 
@@ -223,19 +237,19 @@ At the bottom, in smaller letters:
 
 *Makima-san + the attaché: whenever.*
 
-Mau looks at his copy. At the last line.
+Mau looks at the last line.
 
-He looks up the table at Himeno. She's sitting at the head with her cigarette behind her ear, looking at nobody, with a completely innocent face.
+Makima, on the corner of his table with her shoes off, leans over his shoulder and reads it too.
 
-“*Whenever*,” he says. ᴹ
+“*Whenever*,” she says. ᴹᵏ
 
-“You're busy people,” says Himeno. “You've got eight dogs. Or *she* has.” She waves a hand. “Whenever.” ᴴⁱ
+“She said to tell you,” says Kobeni, to her soba, very fast, “that you're busy people. And you've got eight dogs.” She goes scarlet. “Or Makima-san has.” ᴷᵒ
 
-“NOT JUST MEAT,” says Power, reading hers out loud, outraged. “What does *not just meat* mean? What else is there?” ᴾᵒ
+Down in the canteen, through the soldier under the bench, Mau can hear Power reading hers out loud, outraged. *What does NOT JUST MEAT mean? What else is there?* And Aki: *Rice.* And Power: *Rice is the floor that meat stands on. It doesn't count.*
 
-“Rice,” says Aki. ᴬᵏⁱ
+Makima takes the pencil out of his shirt pocket, turns the menu round on his knee, and writes under Himeno's last line, in her small, perfect hand: *Noted. M.* She folds it and gives it back to Kobeni.
 
-“Rice is the floor that meat stands on,” says Power. “It doesn't count.” ᴾᵒ
+“Return it to Himeno,” she says. “Watch *her* face.” ᴹᵏ
 
 * * *
 

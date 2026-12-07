@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 79
 **Source episode:** S13E271
-**Continuity state:** Wednesday 23 July, day one hundred and fifty. This morning she brings him coffee in bed, "for practice" (terrible; he drinks all of it), then practises making him late: her hand at the back of his neck keeping him on the pillow, his hand put on her hip; forty minutes late; "I'm a very quick study." At lunch Himeno organises Sumida in the canteen with a pencil and the back of a menu. A million people go; you have to hold a place on the bank from the morning. Kobeni and Arai volunteer to take the mat down at noon, together, and nobody says anything, very loudly. Power will bring Meowy. Denji asks whether Makima-san is coming. "Everybody's coming," says Himeno. Then he asks how many people go, and hears *a million*, and goes quiet, thinking about one of them. At four Kishibe looks in: the American embassy has asked again. Different man, same question: the name of the man with the round glasses. "I said I didn't know it," says Kishibe, at the door. "Which isn't true any more." Night, the third floor. Mau tells Ciel and Noise he heard them on the roof. Then, with Construction, on the rug, he builds two small bodies, each the size of a hand: a pale, silvery one for Ciel, and a small dark one for Noise, like a shadow somebody cut out and stood up. They go into them. Ciel stands on the rug in a body of her own for the first time and turns round slowly, looking at the room, and the lamp, and Makima, and then up, at the one thing she has never been able to see in all the time she's existed: his face. Noise checks that he can hold Makima's body and his own small one at once ("She's light"). They walk on the rug. Makima lies on her stomach with her chin on her hands and watches them as if they were the fireworks. Then they go back inside until Saturday. "Saturday's the first time," says Ciel.
+**Continuity state:** Wednesday 23 July, day one hundred and fifty. This morning she brings him coffee in bed, "for practice" (terrible; he drinks all of it), then practises making him late: her hand at the back of his neck keeping him on the pillow, his hand put on her hip; forty minutes late; "I'm a very quick study." At lunch Himeno organises Sumida in the canteen with a pencil and the back of a menu. A million people go; you have to hold a place on the bank from the morning. Kobeni and Arai volunteer to take the mat down at noon, together, and nobody says anything, very loudly. Power will bring Meowy. Denji asks whether Makima-san is coming. "Everybody's coming," says Himeno. Then he asks how many people go, and hears *a million*, and goes quiet, thinking about one of them. Mau isn't there: Makima says "Not today" at a quarter to one and keeps him upstairs with her foot on his chair ("Since yesterday they look at you... Today they can't"); he hears it through the soldier in Kobeni's shadow. The Records table asks Power about the scars; Power tells the canteen: the guts, one at a time, and three days dead, and he laughed. The quiet casualty clerk writes it on her hand. At four Kishibe looks in: the American embassy has asked again. Different man, same question: the name of the man with the round glasses. "I said I didn't know it," says Kishibe, at the door. "Which isn't true any more." Then, looking at the little table for the first time: "Records says thirty-eight. And three days... I don't believe anything that Fiend says. I wrote it down anyway." Night, the third floor. Mau tells Ciel and Noise he heard them on the roof. Then, with Construction, on the rug, he builds two small bodies, each the size of a hand: a pale, silvery one for Ciel, and a small dark one for Noise, like a shadow somebody cut out and stood up. They go into them. Ciel stands on the rug in a body of her own for the first time and turns round slowly, looking at the room, and the lamp, and Makima, and then up, at the one thing she has never been able to see in all the time she's existed: his face. Noise checks that he can hold Makima's body and his own small one at once ("She's light"). They walk on the rug. Makima lies on her stomach with her chin on her hands and watches them as if they were the fireworks. Then they go back inside until Saturday. "Saturday's the first time," says Ciel.
 
 *When: Wednesday, July 23, 1997. Home, Public Safety headquarters, the third floor. Three days before Sumida.*
 
@@ -67,7 +67,13 @@ Himeno organises Sumida in the canteen.
 
 She has a pencil and the back of a menu, and she's sitting at the head of the long table with her cigarette behind her ear and her eyes narrowed, like a general.
 
-Mau, down for his ten minutes, has a cup of tea at the other end. Upstairs, Makima has the last of the peaches and all of this through him.
+Mau isn't down there. At a quarter to one he got up to go for his ten minutes and Makima said, “Not today,” without looking up from the report she was signing, and put her stockinged foot on the edge of his chair, and left it there. He sat back down. He hears Himeno's war council from the third floor, through the soldier in Kobeni's shadow, with Makima's ankle in his lap and her pen still moving, as if nothing at all had been decided.
+
+**They'll look at you,** she says. **Since yesterday they look at you.** ᴹᵏ
+
+**They can look.** ᴹ
+
+**I know they can,** says Makima. **Today they can't.** ᴹᵏ
 
 “A million people,” she says. ᴴⁱ
 
@@ -102,6 +108,26 @@ The table doesn't say anything so loudly that the Records table turns round to s
 “Meowy doesn't know that,” says Power, with total confidence. ᴾᵒ
 
 Himeno writes *Power + Meowy*.
+
+At the Records table, the woman who said *he sits at a little table* sees her chance. She leans right round in her chair.
+
+“Power-san,” she says. “Is it true about the attaché? The—” She draws a line in the air across her own chest. ᶜˡ²
+
+Power swells.
+
+“He put his guts back in,” she says, to the whole canteen. “With his *hands*. One at a time. Because they only go one way.” She holds up a finger. “And he died. For three days. And then he laughed about it.” ᴾᵒ
+
+The Records table goes perfectly silent.
+
+“*Power*,” says Himeno, without looking up from the menu. “Mat. Saturday. Focus.” ᴴⁱ
+
+“I am *focused*—” ᴾᵒ
+
+“Meowy,” says Himeno. ᴴⁱ
+
+Power is diverted. The Records table is not. Mau, upstairs, through a soldier under a bench, watches the quiet one at the end take a pencil out of her hair and write something on the back of her hand.
+
+Makima's foot presses down on his knee, once, and stays.
 
 Denji has been quiet. He's sitting at the end with his elbows on the table and his chin in his hands, listening.
 
@@ -152,6 +178,14 @@ Kishibe puts his hat back on.
 He stands in the doorway a moment longer. He still doesn't look at the little table under the window. He looks at Makima, with his flat, tired eyes.
 
 “Which isn't true any more,” says Kishibe. ᴷⁱ
+
+He turns to go. Then he stops, and for the first time looks at the little table under the window, and at the man at it, in long sleeves in July.
+
+“Records says thirty-eight,” he says. “And three days.” ᴷⁱ
+
+Nobody answers him.
+
+“I don't believe anything that Fiend says,” says Kishibe. “I wrote it down anyway.” ᴷⁱ
 
 He goes.
 

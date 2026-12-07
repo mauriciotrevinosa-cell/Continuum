@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 78
 **Source episode:** S13E270
-**Continuity state:** Tuesday 22 July, day one hundred and forty-nine. For once he sleeps past six and she doesn't; she lies and watches him for half an hour and then wakes him by reading both sides of the tag out loud. "You were found. That means you're returned": she pins his wrists to the pillow with one hand and decides what's done with him, stopping every time he moves a finger; then sends him for breakfast. At work the canteen has two new things to talk about. Power has told everybody that Makima-san has eight dogs, and the Records table is trying to work out who walks them. And Kobeni and Arai came back from the north holding hands on the platform at Tokyo station, where the clerk with the cousin's cousin saw them. Asked, Arai says "Private family matter," and the canteen gives up. Denji is the happiest anybody has seen him. In the evening, Asakusa: the yukata are ready. The old woman dresses Makima behind a screen, and when she comes out in white cotton with blue hydrangeas and one pink one at the hem, with her hair up, Mau forgets for a moment how to stand. Makima looks at herself in the long mirror for a long time without saying anything. She won't wear it home: "Saturday." But she asks the old woman to teach Mau the obi knot, so that on Saturday he can tie it for her. The old woman teaches him, three times, on Makima, with a look on her face. At home, at eleven, she puts it on again: "Practice. This doesn't count." He ties it. She checks it in the mirror. "Again." He unties it and ties it. The third time she doesn't let him finish. At twenty-five past twelve Himeno and Aki walk in on lunch: a salt-baked sea bream from the Shop, chestnut rice, white peaches, and Makima on the corner of his table with her shoes off. Makima tells them to sit ("I'm not sharing you. I'm feeding them."); she moves Himeno off his table ("That's mine"). Aki has no word for it; Himeno says he'll find it at eleven. Mau goes down with them for his ten minutes.
+**Continuity state:** Tuesday 22 July, day one hundred and forty-nine. For once he sleeps past six and she doesn't; she lies and watches him for half an hour and then wakes him by reading both sides of the tag out loud. "You were found. That means you're returned": she pins his wrists to the pillow with one hand and decides what's done with him, stopping every time he moves a finger; then sends him for breakfast. At work the canteen has two new things to talk about. Power has told everybody that Makima-san has eight dogs, and the Records table is trying to work out who walks them. And Kobeni and Arai came back from the north holding hands on the platform at Tokyo station, where the clerk with the cousin's cousin saw them. Asked, Arai says "Private family matter," and the canteen gives up. The third thing nobody says out loud yet: the quiet casualty clerk heard Power on the chair say *the attaché*, *scars* and thirty-eight; "He sits at a little table"; Makima, upstairs, puts down her peach. Denji has decided not to think about the man in the lamplight. Denji is the happiest anybody has seen him. In the evening, Asakusa: the yukata are ready. The old woman dresses Makima behind a screen, and when she comes out in white cotton with blue hydrangeas and one pink one at the hem, with her hair up, Mau forgets for a moment how to stand. Makima looks at herself in the long mirror for a long time without saying anything. She won't wear it home: "Saturday." But she asks the old woman to teach Mau the obi knot, so that on Saturday he can tie it for her. The old woman teaches him, three times, on Makima, with a look on her face. At home, at eleven, she puts it on again: "Practice. This doesn't count." He ties it. She checks it in the mirror. "Again." He unties it and ties it. The third time she doesn't let him finish. At twenty-five past twelve Himeno and Aki walk in on lunch: a salt-baked sea bream from the Shop, chestnut rice, white peaches, and Makima on the corner of his table with her shoes off. Makima tells them to sit ("I'm not sharing you. I'm feeding them."); she moves Himeno off his table ("That's mine"). Aki has no word for it; Himeno says he'll find it at eleven. Mau goes down with them for his ten minutes.
 
 *When: Tuesday, July 22, 1997. Home, Public Safety headquarters, and the yukata shop in Asakusa. Four days before Sumida.*
 
@@ -145,11 +145,11 @@ At a quarter to one Makima puts her shoes back on.
 
 *Tuesday, a quarter to one. The canteen.*
 
-The canteen has two new things to talk about.
+The canteen has three new things to talk about.
 
 The first is the dogs.
 
-Power has told everybody. Power told the canteen woman on Monday afternoon, by telephone, from Aki's, because she wanted to know if the canteen woman had a dog and whether it was as many as eight. Power told the man from Facilities who's still looking at the broken light on the back stairs. Power told the Records table, all of them, at once, this morning at ten, standing on a chair.
+Power has told everybody. Power told the canteen woman on Monday afternoon, by telephone, from Aki's, because she wanted to know if the canteen woman had a dog and whether it was as many as eight. Power told the man from Facilities who's still looking at the broken light on the back stairs. Power told the Records table, all of them, at once, this morning at ten, standing on a chair, along with a great many other things about the sea, most of which nobody listened to.
 
 “*Eight*,” says the clerk with the cousin, now, at the Records table, with deep feeling. ᶜˡ¹
 
@@ -225,11 +225,35 @@ She doesn't look at Arai. She doesn't look at anybody. But under the table, wher
 
 * * *
 
+The third thing is smaller, and nobody says it out loud yet.
+
+It's one word. It came off the chair at ten o'clock with all the rest, in the middle of the gulls and the islands and the eight dogs, and most of the Records table let it go past. One of them didn't. The quiet one at the end, who files the casualty returns and never says anything, heard Power say *the attaché* and *scars* and a number, and has been turning it over all morning, the way you'd turn over a coin you found in the street.
+
+Now she leans across to the woman beside her, under the noise of *private family matter*, and says it.
+
+“Scars?” says the woman beside her. “Him? He sits at a little table.” ᶜˡ²
+
+“Thirty-eight,” says the quiet one. “She said she counted.” ᶜˡ³
+
+“Power-san says she can count to a thousand.” ᶜˡ²
+
+“She said *more inside*.” ᶜˡ³
+
+They both look down the long table at the attaché, at the end, with his tea, in his long sleeves in July.
+
+Mau drinks his tea.
+
+Upstairs, down the link, Makima doesn't say anything. She doesn't say *Beru*, or *November*, or anything at all. He feels her put down the peach she was eating and not pick it up again.
+
+* * *
+
 Denji is the happiest anybody has ever seen him.
 
 He's not doing anything. He's eating his lunch. But he's doing it the way somebody eats when everything in the world is the right way up for the first time: slowly, tasting it, with his elbows on the table and his face open and his hand, every so often, resting on his chest.
 
 He went to the cinema with the most beautiful woman in the world. She cried at the old film, like him. She put her hand on his heart. He stood on top of a bridge in front of the whole of Tokyo and they gave him a name. He went to the sea. He found out she has eight dogs, which is why she had to go at ten, which doesn't mean anything. And a girl on a kerb in Shinjuku laughed at him like something going off and said *next time*.
+
+He doesn't think about the man in the lamplight with the hole in him. He's decided not to. It's the kind of thing that, if you start thinking about it, you'd have to think about everything else as well.
 
 He doesn't know what any of it means. He doesn't need to.
 

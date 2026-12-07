@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 80 — The First Time
+## Chapter 81 — The First Time
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 80
+**Reading order:** 81
 **Source episode:** S13E273
 **Continuity state:** Saturday 26 July, day one hundred and fifty-three: the Sumida river fireworks. Morning: she wakes with *today* in her mouth; he won't tell her what the thing is ("Tonight"). She sends him for breakfast from the shower, and the old woman at the bakery gives him three custard fish, one for luck, "the first time's always the best one". Custard, a kiss across the table, the kitchen counter, and Beru at the door with eight dogs, looking at the ceiling. "You're making me wait for everything." Also in the morning: on the third floor, two small figures on the windowsill wake, one silver, one dark, and Ciel looks out at the river she'll see tonight. Noon, from Kobeni's side: she and Arai carry the mat down to the bank below Kototoi bridge, west side, and sit on it for six hours among ten thousand other mats. She shares her lunch. He brings ice without being asked. They don't call it anything. At three she falls asleep with her head in his lap and he doesn't move for an hour; at four she puts her hair up three times at the mirror and he puts in the last pin; "the back's for after". At five Mau ties her obi for the first time that counts, slowly, as the old woman said, not letting her rush him; she tries to rush him; he doesn't let her. Two small figures ride down the stairs in his hands. The others arrive at the mat from six: Himeno in a dark yukata with morning glories, dragging Aki in grey; Power in red with goldfish, and Meowy in a cloth bag; Denji in a borrowed navy yukata of Aki's, looking along the bank at a million faces for one. Mau and Makima come last. They arrive "separately", four minutes apart, for the last time. Himeno sees Makima in white with blue hydrangeas and, for the first time anybody can remember, has nothing to say. Denji looks at her and forgets the bank. Power asks what the two little dolls are. "Prizes. From a stall." He can't tell them he built two bodies so that two things inside his head could have a date outside it. Kobeni looks at them for a long time and doesn't ask. The stone has left a small teardrop mark on his chest.
 

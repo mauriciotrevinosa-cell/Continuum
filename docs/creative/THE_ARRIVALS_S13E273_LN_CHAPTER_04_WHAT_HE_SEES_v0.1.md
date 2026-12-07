@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 83 — What He Sees
+## Chapter 84 — What He Sees
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 83
+**Reading order:** 84
 **Source episode:** S13E273
 **Continuity state:** Saturday 26 July into Sunday 27, day one hundred and fifty-three, late. Kobeni asks about the shadows: they moved during the fireworks, away and back. Mau, as if it were the most natural thing in the world: so the Division could have the night off, they've been covering everything since six. Makima: nobody here has the clearance. "An army?" says Power. "No. Contracts," says Mau. Denji, for the first time since *okay*: "Your contracts don't have drawbacks." "They do," says Mau, and offers to show them what he sees. His brain, he says, is always breaking and putting itself back together; it used to hurt, and now he doesn't notice. Himeno says show me. Kobeni says if Himeno-senpai does, she will. He makes a blindfold for one and gives his glasses to the other: "You'll understand afterwards." Ciel leaves her small silver body on his shoulder and goes back inside to set the time, the reach, and who it touches: a fraction of a second, two people, nobody else. "Domain Expansion. Unlimited Void." Nobody on the bank sees anything; everybody on the mat feels it, a pressure, like the air before thunder. Himeno and Kobeni see everything: the grass, the river, the atoms in the grass and the river, a million heartbeats at once. Kobeni is nearly sick. He ties the blindfold on Himeno and puts the glasses on Kobeni and closes it. "When you start reading the atoms in everything, you can go mad." Kobeni, behind his glasses, very quietly: then why do you take them off for her? "Because she's worth it." Denji watches all of it and says nothing, and remembers all of it. They walk to the station. Power holds Denji's sleeve and doesn't let go. At midnight the legion comes home: nothing reached Special Division 4; nobody in Tokyo died at the fireworks. At eleven, after all, the two of them walk home along the river, the plan that was cancelled, only late. At home, she stands with her back to him in the bedroom, and he unties the obi, slowly, and the old woman's *after, when you get home* turns out to be easy to work out.
 

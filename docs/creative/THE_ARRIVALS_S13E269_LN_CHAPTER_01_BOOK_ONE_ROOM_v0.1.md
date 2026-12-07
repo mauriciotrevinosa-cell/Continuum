@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 76 — Book One Room
+## Chapter 77 — Book One Room
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 76
+**Reading order:** 77
 **Source episode:** S13E269
 **Continuity state:** Monday 21 July, the Marine Day holiday, day one hundred and forty-eight. The last morning. The old woman comes up to air the rooms and finds one futon at the end of the corridor that nobody has slept in for two nights. She says nothing. At the gate, sweeping, as they leave, she says to Makima, not to anybody else: "Next time, book one room. It's less washing." Makima says "Yes," for the second time in a week, to an old woman she'll never see again. The train south: Power asleep across two seats with the cat on her head, Denji asleep against the window with his hand on his chest, Kobeni asleep on Arai's shoulder, and Arai not moving for two hours so as not to wake her. Across the aisle, Himeno with her hand in Aki's under the table, looking at Makima: "Good weekend, Makima-san?" "Very." "Me too." Mau looks at the six of them, asleep and not asleep, all the way from Sendai to Tokyo, and thinks that he knows now, not what, but who. Tokyo station: two taxis, four minutes apart, for the last time, though only he knows that yet. Home: eight dogs and Beru at the door. She stands in the hall and says, "Tomorrow, the yukata." They sleep early, the whole night through, for the first time in a week, with the window open and the city loud. On the train she hooks her ankle round his, leans her head on his shoulder in front of everyone, and sleeps with her hand on his thigh; about Utsunomiya he stops bending eyes off them.
 

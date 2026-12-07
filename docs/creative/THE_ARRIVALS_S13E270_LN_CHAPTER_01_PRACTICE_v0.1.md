@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 77 — Practice
+## Chapter 78 — Practice
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 77
+**Reading order:** 78
 **Source episode:** S13E270
 **Continuity state:** Tuesday 22 July, day one hundred and forty-nine. For once he sleeps past six and she doesn't; she lies and watches him for half an hour and then wakes him by reading both sides of the tag out loud. "You were found. That means you're returned": she pins his wrists to the pillow with one hand and decides what's done with him, stopping every time he moves a finger; then sends him for breakfast. At work the canteen has two new things to talk about. Power has told everybody that Makima-san has eight dogs, and the Records table is trying to work out who walks them. And Kobeni and Arai came back from the north holding hands on the platform at Tokyo station, where the clerk with the cousin's cousin saw them. Asked, Arai says "Private family matter," and the canteen gives up. Denji is the happiest anybody has seen him. In the evening, Asakusa: the yukata are ready. The old woman dresses Makima behind a screen, and when she comes out in white cotton with blue hydrangeas and one pink one at the hem, with her hair up, Mau forgets for a moment how to stand. Makima looks at herself in the long mirror for a long time without saying anything. She won't wear it home: "Saturday." But she asks the old woman to teach Mau the obi knot, so that on Saturday he can tie it for her. The old woman teaches him, three times, on Makima, with a look on her face. At home, at eleven, she puts it on again: "Practice. This doesn't count." He ties it. She checks it in the mirror. "Again." He unties it and ties it. The third time she doesn't let him finish. At twenty-five past twelve Himeno and Aki walk in on lunch: a salt-baked sea bream from the Shop, chestnut rice, white peaches, and Makima on the corner of his table with her shoes off. Makima tells them to sit ("I'm not sharing you. I'm feeding them."); she moves Himeno off his table ("That's mine"). Aki has no word for it; Himeno says he'll find it at eleven. Mau goes down with them for his ten minutes.
 

@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 74 — Two Rooms, One Door
+## Chapter 74 — Every Time
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
 **Reading order:** 74
 **Source episode:** S13E267
-**Continuity state:** Saturday 19 July, day one hundred and forty-six. The Marine Day weekend: the Division goes north. Tokyo station at eight; Kishibe signed for Denji and Power on Thursday with the words "if anything happens I'm not coming." Himeno in a sun hat, Kobeni with the biggest bag, Arai with the smallest, Power with Meowy smuggled in a cloth bag, Aki with the tickets. Mau and Makima arrive "separately", four minutes apart, from opposite ends of the concourse, and Himeno watches them do it with enormous satisfaction. The bullet train to Sendai, facing seats; her ankle against his under the table for two hours; Denji at the window, quiet, thinking about a girl on a kerb. The little line to the coast, and then Matsushima: the bay full of small pine-covered islands, and Power announcing that she owns all of them. The guest house from page forty of the guidebook, eleven rooms, an old couple who run it, a bath over the water. Mau's room and Makima's room share a sliding door. The bath takes turns. The women go first; in the water Power asks Makima, very loudly, whether it's true she has to go home to feed her dog at ten. "Eight," says Makima. Kobeni slides under the water and doesn't come up for some time. The men go second. Denji sees the scars on Mau's back and chest for the first time and asks who did them, and Mau says he doesn't remember most of them; he woke up in February with all of them. Denji looks at him differently for a whole minute. Dinner in the big room, sake, the sea going dark. At midnight the sliding door between two rooms opens, and nobody uses the other futon.
+**Continuity state:** Saturday 19 July, day one hundred and forty-six, until six in the evening. The Marine Day weekend: the Division goes north. Tokyo station at eight; Kishibe signed for Denji and Power on Thursday with the words "if anything happens I'm not coming." Himeno in a sun hat, Kobeni with the biggest bag, Arai with the smallest, Power with Meowy smuggled in a cloth bag, Aki with the tickets. Mau and Makima arrive "separately", four minutes apart. The bullet train to Sendai; her ankle against his under the table for two hours; Denji at the window thinking about a girl on a kerb. Matsushima: Power owns all the islands. The guest house from page forty of the guidebook; Mau's room and Makima's share a sliding door. The women's bath: Power asks Makima whether she has to go home at ten to feed her dog. "Eight." Kobeni goes under. The men's bath: Denji sees Mau's back, then his chest. The scars, as they are: the hole under the breastbone where Sukuna's hand went in, with its twin between the shoulder blades; the long straight cut from left shoulder to right hip; the crooked seam across the belly, hip to ribs, with a pucker where he passed out; Beru's bite on the left shoulder; two coin-sized holes high on the right; the burns and the fine Shrine cuts mostly gone from losing and regrowing skin; two fingers that don't close; the badly knit seam on the back. Mau doesn't say *I don't remember*. Fights, with people who wanted to see if they could take him, named: Sukuna ("he looked about your age; he wasn't"), the same man later cutting the air; the belly, which he put back in himself, one piece at a time, as if the trains ran late; Beru, who got hungry; Kamish's fire. "Did you win?" "Every time." Aki: "Where?" He doesn't know. He remembers every fight and nobody in them; the nearer to February the softer it goes; a lake, a war, a woman with a scar; a space behind him the size of a person; a voice that pushed him, which said *eight* an hour ago. Up the garden Makima stops. Denji, a quarter of an inch changed and mostly closed again: "I die about once a week. Nobody gives me a table."
 
 *When: Saturday, July 19, 1997. Tokyo station, the bullet train north, Matsushima. The first day of the Marine Day weekend.*
 
@@ -199,9 +199,9 @@ It's a wooden room built out over the rocks at the bottom of the garden, with th
 
 At five o'clock the women go down.
 
-Mau doesn't see this. He's in his room, at the open window, reading the guidebook for the nineteenth time. But a soldier sits in Kobeni's shadow, and one in Himeno's, and one in Power's, and the link is the link, and Makima is Makima, and he finds out later, that night, from her, in detail, laughing so hard into his shoulder that she has to stop twice.
+Mau doesn't see this. He's in his room, at the open window, reading the guidebook for the nineteenth time. But a soldier sits in Kobeni's shadow, and one in Himeno's, and one in Power's, and the link is the link, and Makima is Makima, and he gets most of it at the time, from inside Kobeni's shadow, and the rest at dinner, from her, down the link, in detail.
 
-Himeno goes into the water like a woman who's been waiting for it all year, with a long sigh, up to her chin, and leans her head back on the cedar rim and shuts her eye.
+Himeno goes into the water like a woman who's been waiting for it all year, with a long sigh, up to her chin, and leans her head back on the cedar rim and shuts her eyes.
 
 Kobeni goes in like somebody being lowered into a pan.
 
@@ -277,7 +277,19 @@ At his chest.
 
 He looks down at himself, the way you'd look down to see if you'd spilled something.
 
-The scars. He'd forgotten. That's the strange thing. He forgets, mostly, because he never sees them, because they're just there, the way the colour of his eyes is just there. But they're there. All of them. The big one, from his left shoulder down across his chest and his stomach to his right hip, long and pale and puckered, like something cut him in half and somebody sewed him back together in a hurry. Two round ones, in his chest, on the right side, the size of a coin, as if something went through him there. A lot of small ones. His hands. His fingers, two of them crooked. And on his back, which they saw first: a long seam, from one shoulder blade down towards his waist, as if somebody had opened him there and closed him again, and a scatter of smaller ones round it.
+The scars. He'd forgotten. He forgets, mostly, because he never sees them: he wears long sleeves, and the mirror in the flat is small, and the only person who ever looks at all of him is her. But they're there, and in the light off the bay there's nowhere for them to go.
+
+The hole first, because it's in the middle of him. A knot of ridged, gathered skin the size of a fist, just under his breastbone, where a hand went in. Its twin is on his back, between his shoulder blades. That's what Denji saw. That's where the hand came out.
+
+The long one, from his left shoulder down across his chest and his stomach to his right hip. Pale and flat and much too straight. Nothing with an edge cuts that straight. As if somebody had drawn a line through the world and he'd happened to be standing on it.
+
+Under that, low across his belly, from his left hip up to the bottom of his ribs, the ugly one. Raised and crooked, closed in short lengths, with a pucker in the middle where the two sides met a little wrong.
+
+On his left shoulder, a crescent of deep dents, a jaw's width across, where teeth went in, and came back to the same place, and stayed.
+
+Two small round ones high on the right side of his chest, the size of a coin.
+
+The burns are mostly gone. There were a great many once, the whole left side from his ribs to his hip, the back of his right hand, a shin; he lost that skin so many times, and grew it back so many times, that the new skin has nearly forgotten. What's left is a tightness, and a faint shine down his side when the light catches it, which it does now. The fine cuts that used to cover his forearms have gone the same way. A few are left, thin and pale, crossing each other like scratches on ice. Two fingers on his left hand that don't quite close. And round the hole in his back, a long seam that knit badly, and a scatter of small ones that nobody would look at twice, next to the rest.
 
 He gets into the water. He lets it touch him. He lets the heat in, and the wet, and the cedar smell, because it's a bath, and that's what baths are for.
 
@@ -291,19 +303,83 @@ It isn't rude. It's just a boy asking. A boy who has scars of his own, all over,
 
 Mau looks at the bay.
 
-“I don't remember most of them,” he says. ᴹ
+Since February, whenever anybody's asked him anything, he's said *I don't remember*. It's easy. It shuts a conversation like a door. It isn't true, and he finds he doesn't want to say it here, in the hot water, to these three.
+
+“Fights,” he says. ᴹ
+
+“*Fights*,” says Denji. “Who with?” ᴰᵉ
+
+“People who wanted to see if they could take me.” Under the water, Mau touches the knot below his breastbone. “This was a man called Sukuna. He looked about your age. He wasn't. He put his hand in here, and out through my back.” ᴹ
+
+In his corner, Arai makes a small sound.
+
+“Same man. A long time later.” His finger moves to the long straight one. “He'd got stronger by then. He cut the air to do this. The air, and the ground behind me, and me.” ᴹ
+
+“You can't cut *air*,” says Denji. ᴰᵉ
+
+“No,” says Mau. “That's what I thought.” ᴹ
+
+He moves his hand down to the crooked seam across his belly.
+
+“This one, I was a long way from anybody. Somebody opened me from here to here.” He shows them: hip to ribs. “And it all came out. So I put it back in.” ᴹ
 
 Denji stares at him.
 
-“How can you not *remember*?” ᴰᵉ
+“Put it—” ᴰᵉ
 
-“I woke up in February with all of them,” says Mau. “In the middle of nowhere. With these, and some clothes, and nothing else. I don't know where most of them came from.” He looks down at the long one, across his chest, under the water. “Some of them I can feel when it rains. That one. I don't know who did it. I think it was somebody who wanted to see if I'd come apart.” ᴹ
+“Back in. One piece at a time. They only go one way. If you get one wrong, the next one won't fit, and you have to take it out and start again.” He says it the way you'd tell somebody that the trains run late on Sundays. “I passed out twice. When I woke up my hands were still where I'd left them, so I kept going. Then I closed it. A finger's width at a time. That took a morning.” He touches the pucker in the middle. “That's where I passed out the second time.” ᴹ
 
-“Did you?” says Denji. ᴰᵉ
+Arai has gone a colour Mau has never seen on him.
 
-Mau thinks about it.
+“Why didn't you stop?” he says, very faintly. ᴬʳᵃⁱ
 
-“A bit,” he says. ᴹ
+Mau thinks about it. It's a fair question.
+
+“There wasn't anybody to stop for,” he says. “And I didn't want to die there. It was a stupid place to die.” ᴹ
+
+He touches his shoulder, the crescent of dents.
+
+“Beru. He was faster than me. Halfway through he got hungry, and there was nothing else to eat.” ᴹ
+
+“He *ate* you?” says Denji. ᴰᵉ
+
+“Some of me. Sukuna did it too, once. People do, when they're losing.” He looks at the faint shine down his side. “That's Kamish. Fire. And somebody before him. It's nearly gone. Skin forgets, if you lose enough of it.” He holds up his left hand and shows them the two fingers that don't close. “He did those as well.” ᴹ
+
+“Did you win?” says Denji. ᴰᵉ
+
+“Every time.” ᴹ
+
+It isn't a boast. It doesn't come out like one. It comes out like the answer to a sum.
+
+Aki speaks for the first time.
+
+“Where?” ᴬᵏⁱ
+
+* * *
+
+He doesn't know.
+
+That's the strange part, and the part he's never said out loud. He remembers every one of them. Not the places, not the days, not how he got there or who sent him. The fights. The cold of Sukuna's hand going in, and the second time, years after, when the air itself came apart. Beru's jaws working at his shoulder. Kamish's heat. A man who threw light like a spear. And further back, at the edges, where it goes soft: a lake, and a war on it, and a woman with a scar across her face whose name won't come.
+
+The nearer it gets to February, the softer it goes, as if something doesn't want him to join it up. More than once he's thought that he woke up in the middle of nowhere because of a fight he can't remember at all.
+
+And in all of it, he's alone.
+
+That's what has never sat right. Nobody holding a door. Nobody carrying him home. He can't have walked away from that belly on his own; nobody could have. When he stood in front of Sukuna the first time, he had his arms out, as if there was something behind him that mattered more than his chest. When he turns round in the memory, there's nothing there. A space about the size of a person.
+
+And there's a voice in it. In the oldest of it, behind him. *Further. You can do more than that.* Every time it pushed him at something, somebody else got hurt, somebody who wasn't him, and he can't see who. Only that they were there, and then they weren't standing up.
+
+He knows the voice. An hour ago, in this water, it said *eight* to Power.
+
+Up the garden, behind a paper door, he feels Makima stop in the middle of whatever she was doing, and stay stopped.
+
+“I don't know where,” he says. “I remember every one of them. I don't remember anybody being there.” ᴹ
+
+“Nobody?” says Aki. ᴬᵏⁱ
+
+“The first time, with Sukuna, I'd stepped in front of something. I had my arms out like this.” He doesn't lift them. “I don't know what was behind me.” ᴹ
+
+Aki looks at him. Then he looks at the water, and closes his eyes, and keeps them closed.
 
 * * *
 
@@ -315,9 +391,9 @@ He's looking at a man he's hated since February. Since the first week. Since he 
 
 And the man has a back like that.
 
-And doesn't know who did it.
+And got it on his own, with nobody.
 
-Woke up in February in the middle of nowhere with nothing.
+And woke up in February in the middle of nowhere with nothing.
 
 Like a dog somebody left by the road.
 
@@ -325,120 +401,10 @@ Mau watches it go through him. Watches it change something, a small thing, a qua
 
 Denji looks away. At the bay.
 
-“That's stupid,” he says. ᴰᵉ
+“So you won,” he says. “Every time. And now you've got a table by the window.” He sinks down until the water's at his chin. “I die about once a week. Nobody gives me a table.” ᴰᵉ
 
-“Probably,” says Mau. ᴹ
+He says it with tremendous seriousness, to the bay, as if it settles something. For him it does.
 
-“You should find out who it was,” says Denji. “And then you should go and *kill* them.” ᴰᵉ
-
-He says it with tremendous seriousness, to the bay, up to his chin in hot water.
+“No,” agrees Mau. ᴹ
 
 In his corner, Aki makes a sound that might be a laugh, or might be something else, and puts his wet hand over his face.
-
-* * *
-
-*Saturday, seven o'clock. The big room.*
-
-Dinner is in the big room on the ground floor, with the screens open on to the veranda and the bay going dark outside.
-
-The old woman's deaf husband cooks it, and it comes in on lacquer trays, a great many small dishes, one after another: raw fish from the bay that morning, and something in a little clay pot with a flame under it, and rice, and pickles, and a soup with clams, and grilled fish with salt on it, and things nobody can identify that Power eats anyway. There's sake in a big bottle. Himeno pours.
-
-They sit along both sides of a long low table on cushions. Mau at one end. Makima, by accident, at the other.
-
-Down the link the whole way through dinner, the length of the table between them, she's laughing.
-
-Not on her face. On her face she's talking to Arai about the islands, and to Aki about the train times on Monday, and listening to Himeno tell a story about a man in Division One who fell into a river. But down the link, all evening, steady, under everything, like the sea under the floor of the bath, she's laughing about the word *eight*.
-
-**Her face,** she says. ᴹᵏ
-
-**I know.** ᴹ
-
-**You weren't there.** ᴹᵏ
-
-**I was in Kobeni's shadow.** ᴹ
-
-**Her *face*,** says Makima again, and has to put her sake cup down and look out at the bay for a moment with her mouth pressed together, while Arai, who's been telling her about the fishing boats, politely waits. ᴹᵏ
-
-* * *
-
-After dinner they sit on the veranda in the dark.
-
-All of them. In a row, on the wooden boards, with their feet hanging over the edge and the bay in front of them black now, with the islands blacker against it, and a few lights on boats, and the stars coming out, more stars than you ever see in Tokyo. Himeno with her head on Aki's shoulder, and Aki letting her. Kobeni and Arai, a polite distance apart, and then less of one. Power asleep, flat on her back on the boards, with the cat on her stomach. Denji at the end, on his own, with his knees up, looking at the water.
-
-Mau and Makima, in the middle, a cushion's width apart.
-
-Under the cushion, where nobody can see, her little finger is hooked round his.
-
-Nobody says anything for a long time. It's the kind of quiet you only get with people who've been through things together. The kind you can't make on purpose.
-
-“It's nice,” says Kobeni, eventually, very quietly, to nobody. ᴷᵒ
-
-“It's nice,” agrees Himeno, with her eye closed. ᴴⁱ
-
-At the end of the veranda, Denji looks at the water and doesn't say anything.
-
-He's thinking about a girl on a kerb. Mau can see it in the set of his shoulders. *Next time.* And about a woman at a cinema, with her hand on his chest. And about a man in a bath, with a back like that, who doesn't remember.
-
-He's thinking about too many things. He's never had to think about this many things before. He doesn't know where to put them.
-
-He puts his hand on his chest.
-
-* * *
-
-*Sunday, July 20. Just after midnight. Upstairs.*
-
-At midnight the sliding door opens.
-
-He doesn't open it. She does. From her side. Very quietly, on its wooden runner, the paper with the waves on it going back into the frame without a sound, and she's standing in the gap in the dark in the guest house's cotton robe, with her hair down and her feet bare, and the window behind her open on to the bay.
-
-She steps through.
-
-She closes the door behind her. Not all the way. A hand's width open, so that her room is still there, with her futon laid out in it, unslept in, for anybody who looks in the morning.
-
-She comes and stands over him where he's lying on his futon in the dark by his own open window. He's not asleep. He hasn't been asleep. He's been lying there listening to the sea and feeling her on the other side of the paper, lying awake too, for an hour, waiting for the corridor to go quiet.
-
-She looks down at him.
-
-“Book two rooms,” she says. ᴹᵏ
-
-“Use one,” says Mau. ᴹ
-
-She undoes the belt of the robe.
-
-She does it slowly, with the bay behind her and the starlight on her and the sound of the water on the rocks below, and lets it go, and the robe goes, and she kneels down on the futon over him, and puts her hand on his chest, flat, on the long pale scar from his shoulder to his hip, and follows it down with her fingers, all the way, in the dark.
-
-“I know who did this,” she says, very quietly. ᴹᵏ
-
-He goes still.
-
-“Not the name,” says Makima. “I don't have the name either. Neither of us does. But I know it was before me. And I know I wasn't there.” Her hand stops at his hip. “And I know that if I ever find out, I won't need Denji to tell me what to do about it.” ᴹᵏ
-
-He reaches up and takes her face in his hands and pulls her down. She's astride him on the thin futon with her knees on the tatami either side of his hips, and the sea air comes in at the window and raises gooseflesh all down her arms, and he follows it with his palms, shoulders to wrists, and back up her sides, slowly, and she shivers, and it isn't the air.
-
-“Quietly,” she breathes against his mouth. “Himeno.” ᴹᵏ
-
-“Himeno has very good hearing.” ᴹ
-
-“Then you'll have to be very good,” says Makima, and rolls her hips against him, slow and deliberate, and watches him try. ᴹᵏ
-
-She brings his hand up to her cheek. “If I'm loud,” she whispers, and shows him where, lightly, with his palm across her mouth. ᴹᵏ
-
-He moves it aside to kiss her. She gets his lower lip between hers and he makes a small, surprised sound of his own. The look she gives him would have made him laugh anywhere else. Here she has to turn his face into the side of her neck and let him laugh there, where she can feel it but there's nobody else to hear.
-
-They make love on the futon by the open window. When she feels his back tighten she touches the scar again, without taking her eyes off him, and asks with a little tilt of her chin if it's all right. He puts his forehead to hers. Her hand stays there while the sea goes on below them and the pines move black against the stars.
-
-“I love you,” she whispers, so quietly the room next door can't possibly hear, and then, much louder, because she's decided she doesn't care if Himeno does: “I love you.” ᴹᵏ
-
-Afterwards she rests with her hand still spread on the scar. He pulls the quilt from where it's bunched at her feet, but she keeps one foot outside in the cool air. From down here she can see the last bit of light on the water through the open window. He draws the quilt up an inch more when she shivers.
-
-“Were you really worried I'd be loud?” he asks, right beside her ear. ᴹ
-
-She lifts her head to look at him. “I was worried *I'd* be loud.” ᴹᵏ
-
-“So was I.” ᴹ
-
-She has to put her face against his chest for a minute. He feels her laugh there. No sound at all this time.
-
-On the other side of the half-open paper door, her futon lies in the dark with the cover turned down, exactly as the old woman left it, all night.
-
-Nobody uses it.

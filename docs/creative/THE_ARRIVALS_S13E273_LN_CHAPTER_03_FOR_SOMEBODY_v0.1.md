@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 82 — For Somebody
+## Chapter 83 — For Somebody
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 82
+**Reading order:** 83
 **Source episode:** S13E273
 **Continuity state:** Saturday 26 July, day one hundred and fifty-three, after the fireworks. The bank empties slowly. They pack up the mat. On Himeno's plan it says *Makima-san + the attaché: whenever*, and whenever is now: they get up to go together, up the slope, not four minutes apart. Denji sees them go side by side and frowns. At the top of the slope Mau stops. "I don't want to hide it any more." "It's for somebody," says Makima, very quietly. "Yes." He kisses her there, in front of all of them, under the lamps of the bridge. Himeno: "FINALLY." Power: "I KNEW IT." Arai's hand goes over Kobeni's eyes by reflex; she takes it down: "I've known since March." Aki doesn't say anything; he looks at Denji. Denji's world goes out like a lamp. He doesn't shout. He asks, very normally, how long. "As boyfriend and girlfriend?" says Makima. "Seven weeks. Since the sixth of June." The word lands on him harder than anything else could. They cancel their plans and sit back down on the mat, and for the first time answer questions. How did you meet? The truth: they've known each other for years, from a house neither of them can place, half remembered, like a dream. Who started it? "She did," says Mau. "I did not," says Makima. "Who went to whose room? And who pulled me back when I got up?" Mau laughs. He woke up in February in the middle of nowhere. She remembers being in the car that night, the night she found Denji. Denji says nothing, and works it out. Then Mau asks Kobeni and Arai how long they've been together. Himeno tries to stop him, too late. "Just friends," they say, at exactly the same moment. "Very good friends." Kobeni calls Mau a traitor; Mau clutches his chest as if shot. Kobeni, in one of her very few moments of courage, says he owes her a dinner, a proper one, to talk. Makima is coming. Himeno looks like an abandoned puppy and is coming too. Arai asks what day and writes it in his notebook. Then Kobeni asks about the shadows.
 

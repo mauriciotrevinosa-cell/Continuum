@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 75 — The Meeting Bridge
+## Chapter 76 — The Meeting Bridge
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 75
+**Reading order:** 76
 **Source episode:** S13E268
 **Continuity state:** Sunday 20 July, Marine Day, day one hundred and forty-seven. At half past five the bath over the water is anybody's, and nobody else is up. They go down together and sit in the cedar tub with the bay going from grey to pink and the islands coming out of the mist one by one; she bickers with him about who took the blanket and who snores, and sends him up to beg the old woman for tea. At breakfast Power tells Denji, at the top of her voice, that Makima-san has EIGHT dogs, and Denji is so relieved that he eats three bowls of rice. The sightseeing boat among the islands: gulls take Power's prawn crackers out of her hand and she declares war on the sky. At the little temple hall on its rock, the bridge has gaps between the planks so you have to look where you're stepping; Kobeni can't make herself look down, and Arai holds out his hand without a word, and she takes it, and doesn't let go on the other side. In the afternoon, the long red bridge to Fukuura island, the one the old woman calls the meeting bridge, where couples cross together. Himeno drags Aki. Kobeni and Arai. Denji alone, with his hands in his pockets. Power at a run. Mau holds the lines of sight round the two of them, and they cross hand in hand where nobody can see. Halfway over he offers to let go: to let the strangers on the bridge see. She stops him. Not strangers. Not yet. "When it's for somebody." He puts it on the shelf. On the island, under the pines, Denji sits on a rock and tells Mau, of all people, that he met a girl; he doesn't know why he's telling him. That night, the second night through the paper door. In the dawn bath she repeats what he begs in bed ("Please. Again. Don't stop.") from his lap, rocking against him; Himeno's footsteps come down the path ("too early, why am I awake") and they freeze with hands over each other's mouths until she goes back; then he begs for tea. The necklace in the cedar tub.
 

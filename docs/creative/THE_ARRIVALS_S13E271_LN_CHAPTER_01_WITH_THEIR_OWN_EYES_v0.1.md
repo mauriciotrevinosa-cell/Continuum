@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 78 — With Their Own Eyes
+## Chapter 79 — With Their Own Eyes
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 78
+**Reading order:** 79
 **Source episode:** S13E271
 **Continuity state:** Wednesday 23 July, day one hundred and fifty. This morning she brings him coffee in bed, "for practice" (terrible; he drinks all of it), then practises making him late: her hand at the back of his neck keeping him on the pillow, his hand put on her hip; forty minutes late; "I'm a very quick study." At lunch Himeno organises Sumida in the canteen with a pencil and the back of a menu. A million people go; you have to hold a place on the bank from the morning. Kobeni and Arai volunteer to take the mat down at noon, together, and nobody says anything, very loudly. Power will bring Meowy. Denji asks whether Makima-san is coming. "Everybody's coming," says Himeno. Then he asks how many people go, and hears *a million*, and goes quiet, thinking about one of them. At four Kishibe looks in: the American embassy has asked again. Different man, same question: the name of the man with the round glasses. "I said I didn't know it," says Kishibe, at the door. "Which isn't true any more." Night, the third floor. Mau tells Ciel and Noise he heard them on the roof. Then, with Construction, on the rug, he builds two small bodies, each the size of a hand: a pale, silvery one for Ciel, and a small dark one for Noise, like a shadow somebody cut out and stood up. They go into them. Ciel stands on the rug in a body of her own for the first time and turns round slowly, looking at the room, and the lamp, and Makima, and then up, at the one thing she has never been able to see in all the time she's existed: his face. Noise checks that he can hold Makima's body and his own small one at once ("She's light"). They walk on the rug. Makima lies on her stomach with her chin on her hands and watches them as if they were the fireworks. Then they go back inside until Saturday. "Saturday's the first time," says Ciel.
 

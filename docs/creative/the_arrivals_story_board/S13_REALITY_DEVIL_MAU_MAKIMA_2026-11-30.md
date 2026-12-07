@@ -1,5 +1,7 @@
 # S13 — El Reality Devil y la vida de Mau y Makima
 
+> **Numeración (2026-12-07):** la tina de V89 #74 se partió en dos: #74 *Every Time* (la tina de los hombres) y #75 *Two Rooms, One Door* (la cena, el veranda, la noche). Desde ahí todo sube uno: lo que antes era V89 #75–#92 ahora es #76–#93. Las referencias más viejas de este documento a V89 #75 en adelante usan la numeración anterior.
+
 **Estado:** V88 #1–35 cubren el arranque hasta los ataques simultáneos durante el viaje a Kioto y en Tokio, con Mau y Makima como eje y [el traslado de Denji](../THE_ARRIVALS_S13E163_LN_CHAPTER_03_WHEN_THE_FOOD_COMES_v0.1.md) antes de [la noche de la llave](../THE_ARRIVALS_S13E163_LN_CHAPTER_02_THE_OTHER_KEY_v0.1.md). Mau ya se presentó como attaché, Denji vive con Aki y [Makima le asignó a Power](../THE_ARRIVALS_S13E165_LN_CHAPTER_01_TWO_FOR_PATROL_v0.1.md). El documento reúne las decisiones del resto del arco. Las condiciones finas de la trampa, el tiempo exterior y el orden de capítulos posteriores quedan abiertos.
 
 **Entrada:** [La guerra de Yoru en el lago](S13_YORU_LAKE_WAR_2026-11-30.md).

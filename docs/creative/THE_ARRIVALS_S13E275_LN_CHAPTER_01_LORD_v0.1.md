@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 86 — Lord
+## Chapter 87 — Lord
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 86
+**Reading order:** 87
 **Source episode:** S13E275
 **Continuity state:** Monday 28 July, day one hundred and fifty-five, morning. They drop the roll at the photo shop on the way: Thursday. They walk into Public Safety holding hands, through the front doors, past the desk, and the clerk with the cousin drops a tray. Denji sees them come in. The Monday meeting in Makima's office at nine, everybody on the wall, Mau at his little table. Makima explains: Power has drunk too much blood these last weeks and has to be drained, or she'll turn into something worse and much more pleased with itself; Denji needs a temporary partner. The partner is Beam, a shark Fiend, who has stayed away from this floor for months because of the man with the glasses, and who comes through the door anyway and throws himself at Denji's feet: "Lord Chainsaw!" Mau was braced for something like *Hero of Hell*. It's just *Lord*. He laughs out loud, helplessly, the laugh they all heard for the first time on Saturday about her, and Denji hears it as being about him. "Shut up." Then louder. Then all of it: the notebook's theory, out loud, in front of everybody. Everybody's afraid of you, even the Devils; what have you got on her; every *no* she's ever given me is because you're there. Makima: "Denji-kun." Denji: "Don't." "Since when?" "Since before I met you." Then he asks if they've been sleeping together, and makes it sound filthy, as if Mau used her like a thing, and that is what moves Mau. Denji: you'll kill me in a blink to prove I'm right. The first punch stops an inch from Mau's face. The second is meant to show her: down the link Makima says *don't take it off*; Mau doesn't answer; and Makima, in front of all of them, loses her face and shouts it: don't take it off, that's an order. He takes it off. The punch lands on his jaw and Denji's arm breaks from the knuckles to the shoulder, and Mau doesn't move. "Don't do that again. You'll hurt yourself." "Close your eyes. All of you." He heals it. Then he tells Denji the truth, quietly, all of it, and says sorry. Makima stops him. Then she tells Denji, with nobody else in the room mattering, that she cares about him and that she enjoyed the cinema, and nothing more. Go out on patrol, she says. I'll talk to Mau. Power, on her way to be drained, tries to hug him. He asks for air.
 
@@ -467,7 +467,7 @@ He doesn't say it to Denji. He says it to the room.
 
 “All of you,” says Mau. ᴹ
 
-Himeno closes her eye. Aki closes his. Kobeni, with a sob, squeezes hers shut. Arai closes his. Power, staring, doesn't, until Aki reaches over without opening his own eyes and puts his hand over hers. On the floor, Beam is already lying with his face in the carpet and his hands over his head, and doesn't need to be told.
+Himeno closes her eyes. Aki closes his. Kobeni, with a sob, squeezes hers shut. Arai closes his. Power, staring, doesn't, until Aki reaches over without opening his own eyes and puts his hand over hers. On the floor, Beam is already lying with his face in the carpet and his hands over his head, and doesn't need to be told.
 
 Makima, behind her desk, on her feet, closes hers.
 

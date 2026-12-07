@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 81 — One in a Million
+## Chapter 82 — One in a Million
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 81
+**Reading order:** 82
 **Source episode:** S13E273
 **Continuity state:** Saturday 26 July, day one hundred and fifty-three, the Sumida fireworks, from half past six to the end of the second show. Denji goes up to the stalls on the path for drinks and ice. She's at the shaved-ice stall in a dark yukata with small white flowers: "It's next time." He asks her name; she says next time is a different time. She came to the river with a plan for the noise of the fireworks, and from the bridge she saw the blue mat and the white yukata, and the plan was over before it started. Denji asks her to be in the photo. She can't say no. The weight is there again, behind her, all round; she still can't find where it comes from. Makima, pleasantly: "Hello again." The photo, in the last of the light: an old man from the next mat takes it with the silver camera, with the flash. Back row: Aki, Himeno, Mau, Makima. Front: Arai, Kobeni, Power with Meowy, Denji, and the girl. Mau lets the lens see him, the first photograph he has ever let see him, because she wanted to be in it with all of them. The fireworks a little after seven. Ciel, on his shoulder, sees her first one with her own eyes, and holds on to his collar with both hands. Noise, in Makima's palm, looks up. Makima watches the two small figures and not the sky. At the fourth, under the red, while a million people look up, Makima turns from the sky and kisses him, quickly, the last one that's only theirs; Ciel sees it from his shoulder and covers her face. Kobeni, during the third burst, takes Arai's hand herself; it's the first time she's been the one to do it. Himeno's head on Aki's shoulder. Twice, Kobeni sees the shadows along the bank move, like something leaving, and comes back. The girl's fingers go to her choker under the noise, and stop. Before the end of the second show she stands up and says she has to go. "Next time?" "Next time." Denji watches her go into the crowd.
 

@@ -719,6 +719,13 @@ Mauri lo encontró al leer la tina (V89 #74). La escena dejó fuera las cicatric
 - **Tres días.** Cuando alguien le pregunta si murió, Mau dice que sí, como tres días. Esto siembra lo bíblico, que Fujimoto usa mucho con Makima, para cuando Mau sea revelado al mundo.
 - **Alcance.** Releer todo el tramo, porque mucho de lo que ya está escrito puede pesar en la discusión. Son varias cosas por cambiar, no una sola.
 
+### Tercera ronda (Mauri, 2026-12-07)
+- **En Matsushima no hay pelea.** La noche solo siembra la culpa de Makima. La pelea del 28 de julio la expande: ahí es donde se echa la culpa del todo.
+- **Sukuna era "Meguna".** Continuum lo trajo justo después de vencer a Gojo, con la forma del cuerpo de Megumi. Por las reglas, Megumi no vino: no está ahí. No es seguro que Mau lo sepa. En su relato, la primera vez (la mano que lo atraviesa) es Sukuna con esa cara joven, y el corte después es Heian Sukuna, el de cuatro brazos.
+- **Sumida.** Mau puede dar a entender que se conocen desde hace mucho tiempo sin explicarlo. Se reacomoda un poco cómo lo cuentan: algo técnicamente verdadero que no menciona lo que hizo Makima.
+- **El link y la comida.** Se sintió como regresar al punto A después de estar ya en el punto D. Se revisan capítulo por capítulo.
+- **Forma.** Se pueden partir capítulos, hacer más o extenderlos: la historia dicta. Lo único que sobra es repetir el mismo golpe ("sintió algo pesado") tres o cuatro veces. Mauri se salta esas líneas.
+
 ### La comida arriba, otra vez
 A Mauri todavía no le llega el cambio de Makima a empalagosa y posesiva. Siente que Mau sigue bajando demasiado al comedor. Entra en la misma reescritura: revisar todo el tramo, no solo las escenas que se tocaron en 7190a6c6.
 

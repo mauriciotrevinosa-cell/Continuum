@@ -203,9 +203,9 @@ He doesn't say anything. He thinks about a train. A woman against a window. Two 
 
 The woman at the next table looks at him too long.
 
-He doesn't notice. Makima does. He feels her notice it, down the link, the small sharp pin again, the bakery one, only sharper. A woman in her thirties with sunglasses pushed up in her hair and a glass of white wine, at the next table under the striped awning, looking at the man in the round dark glasses with the foreign face, and not stopping looking.
+He sees her, the way he sees everything, and she means as much to him as the striped awning. Makima notices. He feels her notice it, down the link, the small sharp pin again, the bakery one, only sharper. A woman in her thirties with sunglasses pushed up in her hair and a glass of white wine, at the next table under the striped awning, looking at the man in the round dark glasses with the foreign face, and not stopping looking.
 
-He's telling Makima something about the piano. He doesn't see the woman.
+He's telling Makima something about the piano. He doesn't look at the woman once.
 
 Makima puts her coffee down.
 

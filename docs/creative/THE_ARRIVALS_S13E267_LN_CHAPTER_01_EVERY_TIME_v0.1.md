@@ -199,7 +199,7 @@ It's a wooden room built out over the rocks at the bottom of the garden, with th
 
 At five o'clock the women go down.
 
-Mau doesn't see this. He's in his room, at the open window, reading the guidebook for the nineteenth time. But a soldier sits in Kobeni's shadow, and one in Himeno's, and one in Power's, and the link is the link, and Makima is Makima, and he gets most of it at the time, from inside Kobeni's shadow, and the rest at dinner, from her, down the link, in detail.
+Mau doesn't look. He could. The eyes would give him the whole bath, through two walls and the length of the garden, without his even asking; they give him everything, always. So he turns them away on purpose, the way you'd shut a door, and keeps them on the guidebook, which he's reading for the nineteenth time at the open window. What he gets, he gets with his ears. A soldier sits in Kobeni's shadow, and one in Himeno's, and one in Power's, and the link is the link, and Makima is Makima, and the rest he has at dinner, from her, down the link, in detail, as she saw it.
 
 Himeno goes into the water like a woman who's been waiting for it all year, with a long sigh, up to her chin, and leans her head back on the cedar rim and shuts her eyes.
 

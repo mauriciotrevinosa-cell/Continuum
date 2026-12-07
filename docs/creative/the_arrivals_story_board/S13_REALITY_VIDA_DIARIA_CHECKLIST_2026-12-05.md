@@ -15,6 +15,7 @@
 ## Las cosas que vuelven
 - **Lo que aparece una vez tiene que volver.**
   - El reloj que ella le dio (V89 #11, "it isn't a present"). Lo trae en la muñeca a diario, y en la noche ella se lo quita junto con los lentes, como ritual.
+  - El collar de la piedra roja (V89 #27, hecho con Construction). Lo trae siempre: en la regadera, en el baño, en la cama. En el trabajo va debajo de la camisa; se lo mete en la puerta de la casa cada mañana y se lo saca en el recibidor cada noche (V89 #46). En los viajes lo trae por fuera (Francia, #55). Su gesto con él es darle vueltas en los dedos en la oscuridad; apretarlo cuando está nerviosa es de Reze con su choker, no de Makima. Mauri notó que se perdía entre #45 y #62 (2026-12-06).
   - El golf (#11, #20). Él pudo aprenderlo de una mirada y eligió quedarse malo con ella.
   - La F1, el kissaten, los discos, el cine, la placa de perro, las hortensias, la camisa azul que emigra a su lado.
 - **El bag y el kit en lo cotidiano:** ver la [hoja del bag](S13_MAU_BAG_COTIDIANO_2026-12-05.md). Rotar, no repetir siempre los mismos tres recursos.

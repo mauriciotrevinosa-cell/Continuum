@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 50
 **Source episode:** S13E247
-**Continuity state:** Monday 23 June, day one hundred and twenty. Morning: her bare finger where the ring was; she cooks, in his T-shirt, and he hums the enka song from Mrs. Okada's radio while he cooks. At ten he hums it down the link in the middle of her meeting, and she nearly loses her face in front of the Director's deputy. At lunch she pulls him into the back stairwell, the one with the broken light, and Himeno comes down for a smoke and finds them. "I want one too." Makima, not letting go of him: "He's mine." Himeno, lighting her cigarette, perfectly calm: "Who said I wanted it from him?" — and laughs at Mau's face until she has to sit on the step. Then she lets slip that Aki's watching the race in France on Sunday, and stops, and looks at Mau. Makima, serenely, on her way up the stairs: "I don't know anything about France." Himeno to Mau, delighted: "You're taking her to France." Night: Makima says Himeno doesn't want him; good; she's the only one who does. They make love; afterwards she says it again, *mine*, as if she's filing it. At night she pulls him into the bath in his T-shirt, for the song, and keeps the shirt.
+**Continuity state:** Monday 23 June, day one hundred and twenty. Morning: her bare finger where the ring was; she cooks, in his T-shirt, and he hums the enka song from Mrs. Okada's radio while he cooks. At ten he hums it down the link in the middle of her meeting, and she nearly loses her face in front of the Director's deputy. At lunch she pulls him into the back stairwell, the one with the broken light, and Himeno comes down for a smoke and finds them. "I want one too." Makima, not letting go of him: "He's mine." Himeno, lighting her cigarette, perfectly calm: "Who said I wanted it from him?" — and laughs at Mau's face until she has to sit on the step. Then she lets slip that Aki's watching the race in France on Sunday, and stops, and looks at Mau. Makima, serenely, on her way up the stairs: "I don't know anything about France." Himeno to Mau, delighted: "You're taking her to France." Night: Makima says Himeno doesn't want him; good; she's the only one who does. They make love; afterwards she says it again, *mine*, as if she's filing it. At night she pulls him into the bath in his T-shirt, for the song, and keeps the shirt. The stone swings out of his T-shirt over the pan; he tucks it back.
 
 *When: Monday, June 23, 1997. Home, then Public Safety headquarters. Rain in the morning, clearing.*
 
@@ -36,6 +36,12 @@ She points the rice paddle at him. “I will put you on the balcony with the dog
 “The dogs like that song.” ᴹ
 
 “The dogs have no taste.” He gets up and comes behind her at the stove, and takes a piece of the fish out of the pan with his fingers, and she slaps his hand and then eats it out of his fingers anyway, leaning back against him in his T-shirt, and he can feel her down the link trying very hard not to hear the tune in her head, and failing, and being furious about it in a way that's mostly delight. ᴹᵏ
+
+When she bends over the pan the red stone swings out of the neck of his T-shirt, over the fish. He catches it before it gets there and drops it back inside, against her skin.
+
+“It'll smell of fish all day,” he says. ᴹ
+
+“Then the sixth floor can talk about that,” says Makima, “instead of the platform at Shinjuku.” ᴹᵏ
 
 * * *
 

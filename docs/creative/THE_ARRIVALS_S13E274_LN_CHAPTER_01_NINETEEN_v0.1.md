@@ -505,7 +505,7 @@ Then she turns the camera round, and holds it out over his face, and puts her ot
 
 “Don't look,” she says. ᴹᵏ
 
-He doesn't look.
+Hands have never stopped the eyes. He sees her anyway, her face above him, close, doing the thing it's never done for a camera. He lets her think he can't. He keeps very still under her palm and gives her that.
 
 The shutter clicks.
 

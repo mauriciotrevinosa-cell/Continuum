@@ -287,7 +287,7 @@ The old woman nods at a folding screen in the corner, a tall one, painted with g
 
 He waits on the shop floor among the bolts of cotton.
 
-He doesn't look. He could. He could look through the screen and the grasses and the old woman's hands and see all of it, the way he sees everything. He doesn't. He stands with his hands in his pockets among the indigo and the goldfish and the fireworks printed on cotton, and looks at the wall, and listens: the rustle of the paper, and cotton, and the old woman saying *arms* and *turn* and *hold this*, in a voice like somebody who's said it ten thousand times. And Makima not saying anything at all.
+He doesn't watch. He can't not see it; the screen and the grasses and the old woman's hands are no more in the way of the eyes than air is, and all of it is there whether he wants it or not. So he gives it nothing. He puts all of himself into the wall in front of him, and the sounds, and lets the rest be weather. He stands with his hands in his pockets among the indigo and the goldfish and the fireworks printed on cotton, and looks at the wall, and listens: the rustle of the paper, and cotton, and the old woman saying *arms* and *turn* and *hold this*, in a voice like somebody who's said it ten thousand times. And Makima not saying anything at all.
 
 Down the link she's very quiet.
 

@@ -664,6 +664,52 @@ Mauri sigue leyendo y van a salir más; esto se pule cuando lleguemos.
 - Cuánto dura la visibilidad del primer voto. Propuesta de Claude: todo el bloqueo, para que se vea a Rika.
 - El final de Quanxi: aliada de Kishibe (Mauri) frente a la correa de Makima (propuesta de Claude).
 
+## Las cicatrices de Matsushima (Mauri, 2026-12-07)
+
+Mauri lo encontró al leer la tina (V89 #74). La escena dejó fuera las cicatrices grandes y hace que Mau diga "I don't remember most of them". Las dos cosas están mal. **Se corrige con una reescritura bien hecha, no con parches.** Esto incluye la tina, la noche y todo lo que viene después, hasta el último capítulo escrito. Quitar o reescribir secciones o capítulos está bien. Antes de escribir, Mauri y Claude lo hablan.
+
+### El cuerpo
+- **Las grandes nunca se quitan:**
+  - La mano que lo atravesó, de delante hacia atrás (S2E23; Sukuna en el cuerpo de Megumi).
+  - El corte largo del hombro a la cadera (el corte de Heian Sukuna, S9E47).
+  - El abdomen que abrió el dragón: se metió los órganos uno por uno y lo cerró él mismo (Final Trial).
+  - Las dos perforaciones del pecho.
+  - La costura mal soldada de la espalda.
+  - Las mordidas: Beru empezó a comérselo y le encajó la mandíbula (S5E49 #6, sobre la herida vieja del hombro), y Sukuna le hizo lo mismo.
+- **Las chicas se fueron borrando.** Los cortes de Shrine y las quemaduras (del Final Trial y de Kamish, las dos cosas) se redujeron mucho de tanto perder piel y sanar. Las manos sanaron. El "nudo en el costado" (E245, E264) y la de la clavícula (E251) pueden ser lo que queda de eso.
+- **Los dedos** de Kamish siguen igual. Es raro que nadie los haya mencionado en cinco o seis meses. O lo asumieron como normal, o alguien lo nota ahora.
+- **El pelo en Reality es café, sin el blanco.** Nadie lo ve.
+
+### Lo que recuerda
+- **Las peleas, todas.** Beru, Kamish, Dabura y las demás, con lo que le costó cada una. La diferencia es que en el recuerdo **está solo**: no recuerda la casa ni a nadie con él.
+- **Makima.** Recuerda que intentó conseguirlo y lo empujó. Cuando lo lanzó contra alguien, sabe que otra persona salió lastimada, pero no sabe quién.
+- **Lo borroso.** Entre más cerca del inicio de esta realidad, más borroso, como si algo no quisiera que conecte los puntos. Puede pensar que apareció en medio de la nada después de una pelea que no recuerda.
+- **Yoru queda como incógnita.** Una cicatriz en una cara; ni nombre ni nada más. Es una incongruencia que Mau **decide ignorar porque está con la mujer que ama.**
+
+### Cómo lo cuenta
+- **Con nombres.** Sukuna, Beru, Kamish aquí no significan nada. Si dijera "dragón" u "hormiga que habla, se mueve como rayo y sana sola", haría más daño que bien. Deja que crean que fueron peleas contra personas.
+- **La versión que da:** la gente siempre lo perseguía o quería ver si podía con él, y él peleaba protegiendo a otros. Ahí conoció a Makima, y por eso está aquí. (Cotejar con lo que se dijo en Sumida, V89 #80: "a house neither of them can place".)
+- **Bien contada.** Nada de resumen. Releer las escenas del canon antes de escribirla: el agujero de Megumi-Sukuna, el corte de Heian Sukuna, Beru comiendo y los órganos del Final Trial.
+- **El tono:** como si fuera un martes. Los órganos uno por uno, porque no podía detenerse y no quería morir.
+
+### Makima
+- **Ya lo sabía.** El link los va volviendo uno: ella puede ver sus recuerdos y él los de ella (regla 11a). Oírlo contado a otros le da el peso a la noche.
+- **Se siente de la chingada.** Ella lo puso contra Sukuna, lo torturó, intentó romperlo. Él ya aceptó de quién es y la ama con lo que le hizo. Ahora ella carga con eso.
+- **Esa noche no hacen el amor. Punto.** Lo emocional, no la escena íntima.
+- **Error del link que hay que arreglar en todo el tramo.** Desde #66, Makima le ordenó dejarlo abierto todo el día y él no lo cerró. Varios capítulos después el link vuelve a ser solo "un feeling", como antes. Revisar cada capítulo desde #66.
+
+### Los demás
+- **Denji sigue siendo un mocoso.** No lo ve como alguien que sufrió. Se justifica: él tiene la peor vida y por eso merece más que todos.
+- **Kobeni.** Esta vez pesa: entiende por qué la protege tanto. Él sabe lo que es sufrir y tuvo que no tener miedo nunca. Ella siempre tiene miedo, y él evita que algo la toque.
+- **Himeno.** Mau le dice que morir es fácil: sintió una paz y luego despertó con dolor. Y se ríe. Eso da más peso y abre la conversación.
+- **La gente pide verlas.** Que se sientan las reacciones.
+- **El rumor.** Alguien escuchó "cicatrices", y de ahí arranca en la oficina y crece.
+- **Kishibe.** Denji le cuenta cosas de Mau porque alguien tiene que anotarlas (ya se venía construyendo). Kishibe saca una esperanza: lo pueden tocar y no murió. Mau lleva cinco o seis meses aquí, no años. Esto sirve para el final del arco de los internacionales.
+- **Los internacionales.** La revelación de "por primera vez el mundo ve cada cicatriz" sigue siendo para el mundo. El grupo ya las vio en Matsushima.
+
+### La comida arriba, otra vez
+A Mauri todavía no le llega el cambio de Makima a empalagosa y posesiva. Siente que Mau sigue bajando demasiado al comedor. Entra en la misma reescritura: revisar todo el tramo, no solo las escenas que se tocaron en 7190a6c6.
+
 ## Decisiones que siguen abiertas
 
 - El contrato de Makima con el primer ministro y cómo se relaciona con la reconstrucción de Noise tras el tren.

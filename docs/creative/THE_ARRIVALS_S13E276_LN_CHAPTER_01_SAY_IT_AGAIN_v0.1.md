@@ -5,9 +5,9 @@
 **Volume:** 89
 **Reading order:** 90
 **Source episode:** S13E276
-**Continuity state:** Monday 28 July from midday, to Tuesday 29 July, days one hundred and fifty-five and one hundred and fifty-six. On the white sofa she keeps saying sorry, in pieces, and he keeps taking it off her: she was allowed to be afraid and to grab; he's the one who misread her in the moment, and he says sorry for it, and tells her to put her half down for today. She still feels bad. So he spoils her the way he would anybody he loves, all afternoon, the whole list, and then fixes everything in the flat while she holds the screwdriver, and cooks her the simmered fish she always saves for last, and re-cuts her spring onions when she isn't looking, and feeds the eight dogs the good beef he was saving for Saturday: the omelette she once sent back, made properly; the green-tea ice cream; her feet; her head in his lap; all eight dogs called up on to the sofa with her. Inside, Ciel tells him he was wrong; he knows. Noise, who has held her body since February without putting it down for a second, says today she's heavy. Hold her anyway. Always. Beru comes home through the hall and reports that Kishibe saw him. "Let him," says Makima, and doesn't care, and is surprised that she doesn't. At dusk, with her head in his lap, he says he loves her, plainly, not down the link, and she says again, and he says it again, and she counts, and makes him say it four times: each one a thing she's trying to let herself keep. Late, "A Devil doesn't—" out of nine days' habit; "Somebody does"; for the first time since Matsushima she doesn't finish it. In the evening he goes to the Shop and doesn't count the cost: a blanket from a world that doesn't exist, which he rolls her up in until only her face shows ("I can't move anything." "That's the idea."); hot chocolate she drinks out of his hands; with Construction, the window seat she's wanted since she moved in and never said. He brushes her hair past a hundred, feeds her dinner a bite at a time, washes the salt off her face. She doesn't do one thing all evening. "Nobody's ever wrapped me up." "Get used to it." Late, she touches his jaw where the fist landed and says sorry once more; they don't make love that night; he holds her from behind with his arms round her until she turns over to see his face, and she asks him not to let go, even asleep. Tuesday night, relaxed and spoiled, she comes for him. Tuesday: something has changed and everyone can see it. She takes his arm at the front door and doesn't let go across the lobby, up the stairs, or in the meeting, where she stands at her desk with her hand on his back while she gives the day's orders, pleasantly, exactly as always. When he comes in at eleven with her tea, she smiles before she can stop it, the whole smile, in front of the wall, and doesn't put it away. Himeno sees it and has to go out to the back stairs. Denji comes in with Beam smelling of coffee and doesn't look at them, and at six goes west, to a café at a crossroads. He washes round the chain and dries the stone. In the burrito: "You can't leave me. That's an order." "I wasn't planning to." They won't fight like that again: now he knows her orders are fear, and he'll ask first. "So it *was* your fault." She laughs. "I might do it again. Nobody's ever stayed long enough for me to find out." "I'll be here. With a blanket." "You've earned the blanket. For other occasions." Tuesday before five she wakes from a dream of the empty table, can't breathe, checks his face with her fingers; at six her legs won't hold her and he carries her to the bath; she goes in anyway ("If I don't go in today, they'll know"), on his arm in the lobby because her legs still aren't sure. Tuesday at ten: her bare ring finger; he said he wants to marry a Devil, so why hasn't he asked? She doesn't ask; he hears it and doesn't smile, nearly. The fear isn't smaller; it's bigger, and will grow every day she loves him. Looking at Denji's chest she feels only *that could take him*: the old pull to Pochita was never love, it was wanting; she found one that stayed. At three she wakes again, less badly, counts his breathing herself; he wraps her in the quilt without opening his eyes ("That's twice." "You said other occasions."). It'll be a week before she sleeps through; he's counting.
+**Continuity state:** Monday 28 July from midday to Tuesday night, 29 July, days one hundred and fifty-five and one hundred and fifty-six. On the white sofa, wrapped in the throw, she keeps saying sorry in pieces, and he keeps taking it off her: she was allowed to be afraid and to grab; he misread her in the moment, and says sorry; she puts her half down for today. She still feels bad, so he spoils her, the whole list: the omelette she sent back in June, made properly; green-tea ice cream; her feet; all eight dogs on the sofa; he fixes everything in the flat while she holds the screwdriver. Beru comes home with Kobeni's glasses and reports the alarm; "Let him... I don't care." At dusk: "I love you", four times; each one a thing she's letting herself keep. In the evening the Shop blanket (she unwraps from the throw into it), hot chocolate, the window seat, her hair brushed past a hundred, dinner a bite at a time. In the burrito: "You can't leave me. That's an order." "I wasn't planning to." They won't fight like that again; now he'll ask what she's frightened of. "So it *was* your fault." "I might do it again." "I'll be here. With a blanket." "You've earned the blanket. For other occasions." They don't make love; he holds her; "Don't let go. Not even when I'm asleep." "I'll still grab." Tuesday before five she wakes from a dream of the empty table and can't breathe; at six her legs won't hold her and he carries her to the bath. She means to go in ("they'll know") and can't get past the back of her kitchen chair. "Let them." "We're staying here." He calls nobody, at her asking: for the first time anybody can remember the head of the Special Division doesn't come in and doesn't call. Tuesday at home: soup, sleep, "I think I'm fine" in the afternoon; at dusk it comes back, on the living-room floor, an hour. At three she wakes again, less badly, counts his breathing herself; he wraps her in the quilt without opening his eyes ("Is this an occasion?" "You said other occasions."). A week before she sleeps through; he's counting.
 
-*When: Monday, July 28, 1997, from midday, to Tuesday, July 29. Home; then Public Safety headquarters. Power is away being drained. Prints of the roll on Thursday.*
+*When: Monday, July 28, 1997, from midday, to Tuesday night, July 29. Home. The third floor is empty both days.*
 
 * * *
 
@@ -357,7 +357,7 @@ Four.
 
 He knows why she counts. Each one is a thing she's trying to let herself keep, and four is as many as she can hold today without putting one back.
 
-She closes her eyes. She doesn't say *again* a fifth time. She lies there with her head in his lap and four in her, the way she's going to have four yeses in the bar with four stools on the sixth of August, and the pink goes out of the windows, and the room goes blue.
+She closes her eyes. She doesn't say *again* a fifth time. She lies there with her head in his lap and four in her, and the pink goes out of the windows, and the room goes blue.
 
 “I'm going to remember that,” she says. ᴹᵏ
 
@@ -603,311 +603,52 @@ He doesn't ask. He picks her up, the way he picked her up in the hall on Thursda
 
 * * *
 
-She's going in.
+She means to go in.
 
-He knows she is before she says it. He could tell her not to. He could ring Kishibe and say she has a cold, and nobody in the building would believe it, and nobody would dare say so.
+He knows she does before she says it. She has never once not gone in. Not with a fever, not the morning after the bridge, not in twenty years of mornings he can't count.
 
 “If I don't go in today,” she says, at the kitchen table, with both hands round a cup she isn't drinking, “they'll know.” ᴹᵏ
 
 “Know what?” ᴹ
 
-She doesn't answer. She doesn't need to. *That something in me broke. That I'm not the top floor.* It's the only thing she has ever known how to do, and this morning she needs to find out she can still do it.
+She doesn't answer. She doesn't need to. *That something in me broke. That I'm not the top floor.*
 
-“Then I'll be next to you,” says Mau. ᴹ
+She puts the cup down and stands up to go and dress.
 
-“You're always next to me.” ᴹᵏ
+She gets as far as the back of her chair. Her hand closes on it, the way it closed on the chair in her office, and stays there, and he watches her stand at her own kitchen table holding on to a chair, looking at the doorway to the hall as if it were a long way off. Her knees are shaking. She can feel them shaking, and she can feel him feel it, and that's the thing that does it: not the legs, but him seeing.
 
-“Closer than that.” ᴹ
+She sits down again. She puts her face in her hands.
 
-She looks at him over the cup for a long time.
+“They'll know,” she says, through her fingers. ᴹᵏ
 
-“Yes,” she says. ᴹᵏ
+“Let them,” says Mau. ᴹ
 
-* * *
+“You don't understand. I've never—not once—” ᴹᵏ
 
-*Tuesday, a quarter to nine. Public Safety headquarters.*
+“I know,” he says. “We're staying here.” ᴹ
 
-Something's changed. Everybody can see it.
-
-She takes his arm at the front door. Not his hand, this time. His arm, through hers, the way she held it all down the Ginza pavements on the day of the cinema with the boy, only not like that, not at all like that. Close. Her side against his.
-
-Her legs still aren't sure. Nobody in the lobby knows that. They see a woman who won't let go of a man's arm, and they aren't wrong. They're just not seeing all of it. He takes the stairs at her pace, one at a time, as if he always takes stairs like that.
-
-She doesn't let go across the lobby.
-
-The lobby has had a day to get used to it. Yesterday it stopped in a wave. Today it only half stops. People look, and look away, and look back. The clerk with the cousin, at the bottom of the stairs, sees them coming and puts her tray down on the reception desk very carefully, with both hands, before she looks again.
-
-Makima doesn't let go on the stairs.
-
-She doesn't let go on the landing, or in the corridor, or at the door of her own office, where she has let go of him every morning for five months and gone in alone.
-
-She walks in holding his arm.
+He doesn't ring anybody. She asks him not to, with her face still in her hands, and he doesn't. For the first time in all the years anybody on the third floor can remember, the head of the Special Division doesn't come in, and doesn't call, and nobody knows why.
 
 * * *
 
-*Tuesday, nine o'clock. The third floor.*
+*Tuesday. The flat.*
 
-The Monday meeting, a day late. Everybody on the wall, except Power, who is somewhere across the city with her blood being drained and, according to a telephone call at eight, complaining about it to everyone in the building.
+The day goes slowly.
 
-Aki. Himeno. Kobeni, with nothing in her breast pocket today. Arai. Denji, at the end, with a shark Fiend standing behind him, very close, looking at the little table under the window and then quickly away.
+She sleeps in the morning, on the sofa, under the throw, with the old dog on her feet, and wakes at eleven with a start and her hand going out, and finds him on the floor beside the sofa, reading, where he's been the whole time. She sleeps again. He makes soup, because it's the only thing she'll eat, and feeds it to her when her hands won't stay steady on the spoon.
 
-Makima stands at her desk.
+In the afternoon she's better. She sits up. She takes the spoon off him. She laughs at Tiramisu, who has got into the laundry basket and can't get out. She says, “I'm fine. I think I'm fine,” and he lets her think it.
 
-She gives the day's orders. Pleasantly. In the top-floor voice, which is back, which came back some time in the night and was there when she woke up, waiting, like a coat on a hook. Patrols. A report from Division Two. A call from Saitama. Who goes where.
+At dusk it comes back. Out of nowhere, the way it did on the sofa yesterday: the light goes, and the room goes blue, and she looks at the little gold ring on the shelf and her breath catches and doesn't come down, and she's on the floor of her own living room with her back against the sofa and her hand at her throat, at the chain, and he's there, and it's the carpet all over again.
 
-And all the time she gives them, her hand is on his back.
+He breathes with her. In. Hold it. Out.
 
-He's standing beside her desk. Not at his little table. Beside her. Because when she came in she didn't let go of his arm until she got to the desk, and then she let go of his arm and put her hand flat on his back instead, between his shoulder blades, the way she did on the warehouse roof at the bay, and left it there.
+It takes an hour.
 
-She gives the orders with her hand on his back.
-
-Nobody on the wall says anything.
-
-Himeno has stopped breathing. Kobeni is looking at the carpet. Aki is looking at the window with his face doing nothing at all, and Arai is looking at Kobeni. Beam is looking at the ceiling, the way Beru does, the way you look at a ceiling when the thing you'd be looking at is too large.
-
-Denji doesn't look.
-
-He stands at the end of the wall with his hands in his pockets, looking straight ahead at a point on the far wall just above the desk. Not at her. Not at the hand. He smells, faintly, of coffee.
-
-“That's all,” says Makima. ᴹᵏ
-
-They go.
-
-* * *
-
-*Tuesday, ten o'clock. The third floor.*
-
-At ten she looks at her left hand.
-
-She doesn't mean to. She's signing a Records memo, and her pen stops, and there's her hand on the paper, and the finger where the plain gold ring sat for one night in July, bare.
-
-*The only person I've ever wanted to marry is a Devil.*
-
-He said it. Out loud, on the sofa, with eight dogs listening. He described her. Red hair. Eyes. A look that kills. *Completely under control.* And the rings are on the shelf at home, side by side, where they've been since Tama, waiting until it's real.
-
-So why hasn't he asked?
-
-She doesn't ask it. Not out loud, not down the link. She thinks it, very quietly, at the bottom of herself, and goes back to the memo.
-
-At his little table under the window, with his tea, the attaché hears every word of it, and looks very hard at a report about drainage, and doesn't smile. Nearly.
-
-* * *
-
-It doesn't make the other thing smaller.
-
-She'd thought it would. All last night, held, wrapped, told and told again, she'd thought that when she woke up the fear would be less, the way a bruise is less in the morning.
-
-It isn't less. It's bigger. She can feel it this morning the way you feel a new tooth: every time she looks at him across the office, every time he laughs at something Himeno says in the doorway, every time he brings her tea and she smiles before she can stop it. The more of him there is to have, the more there is to lose. Yesterday she found out exactly how much that is. It doesn't get smaller. It's going to get bigger every day she loves him, and she's going to love him every day.
-
-At a quarter past, Denji knocks with a file from Aki, Beam behind him in the corridor, and puts it on the corner of her desk without looking at either of them.
-
-She looks at his chest.
-
-For as long as she can remember, when she looks at the boy's chest she has felt it pull: the thing inside, that never once looked back. Hungry and reverent. Something to follow. Something to have.
-
-This morning she looks at it and feels one thing only. *That could take him.*
-
-Nothing else. Not the pull. Not the old hunger. She looks for it, the way you'd feel for a step in the dark, and it's further down than it used to be, and smaller, and it's never been love. She knows that now. It was wanting. It was the only thing she'd ever seen that she couldn't make, and she's spent her whole life following it for that.
-
-And then she found one that stayed.
-
-She puts the boy's chest out of her mind and signs the memo.
-
-* * *
-
-*Tuesday, eleven o'clock. The third floor.*
-
-At eleven he comes up from the tea urn with her tea.
-
-He's done it every day since February. Down the stairs, the cup from the tray, the tea from the urn, up the stairs, through the door, across the office, the cup on the desk by her left hand. She doesn't look up. She never looks up. She says *thank you* to the report she's reading, and picks up the cup without looking at it, and he goes to his table.
-
-He opens the door.
-
-She's at her desk, reading. There are people in the office. Aki and Himeno, with a file, standing at the corner of the desk. Kobeni by the window, waiting for a signature.
-
-She looks up.
-
-Before he's got to the desk. Before he's put the cup down. Before she's decided to.
-
-And she smiles.
-
-Not the corner of the mouth. Not the thing she does that only he can see, the small one, the one that's been leaking out of her since March. The whole smile. All of it. Her whole face, at once, lit, at the sight of him coming through the door with a cup of tea, the way the bank lit at the first gold one over the river.
-
-In front of Aki. In front of Himeno. In front of Kobeni.
-
-She sees herself do it. He feels her see herself do it, down the link, the way you'd catch sight of yourself in a shop window doing something you didn't know you did.
-
-She doesn't put it away.
-
-She looks at him, smiling, the whole thing, while he crosses the office and puts the cup down by her left hand.
-
-“Thank you,” says Makima. ᴹᵏ
-
-To him. Not to the report.
-
-* * *
-
-Himeno puts the file down on the corner of the desk.
-
-Very carefully. With both hands. Then she turns round and walks out of the office without saying anything, without waiting for the signature, with her hand over her mouth, and Aki looks at the door she went out of, and at the file, and picks up the file, and follows her.
-
-Mau hears her, a minute later, on the back stairs. Under the broken light. Sitting down hard on a step. Crying, the way she cried in the bar with four stools, both eyes, the old one and the new one.
-
-Aki's voice. Low. Then nothing. Then Himeno's, muffled, into somebody's shoulder.
-
-*She smiled at him,* says Himeno, on the back stairs. *Aki-kun, she smiled at him. In front of us. She didn't even—she didn't even try not to.*
-
-Kobeni, by the window, is holding out a form for a signature and looking at the floor and has gone the colour of the third burst.
-
-Makima signs it. Still smiling.
-
-* * *
-
-*Tuesday, six o'clock. The street.*
-
-At six, Denji goes west.
-
-Mau feels him go. Out of the front doors, down the steps, fast, with his hands in his pockets, and a shark at a distance behind him. Not the way he went yesterday. Not twelve streets of swearing. A different walk. Quicker. Lighter. A boy going somewhere on purpose.
-
-West. Towards a crossroads. Towards a small café with a bell on the door and a flower in a glass of water by the till.
-
-The soldier in his shadow goes with him. Closer than ever.
-
-At the window of her office, on the third floor, with the light going gold, Makima stands with her hand in Mau's and watches the boy go down the street until he turns the corner.
-
-“He's going to her,” she says. ᴹᵏ
-
-“Yes.” ᴹ
-
-“The girl from the river.” ᴹᵏ
-
-“Yes.” ᴹ
-
-She's quiet for a long time.
-
-“Good,” says Makima. ᴹᵏ
-
-And he feels her mean it. Both things. The cold one, at the bottom, that knows exactly what the girl is and what she's for and lets her be. And the other one, newer, that's been growing in her since a cinema on the thirteenth, that watched a boy cry at an old film in the dark and put her hand on his heart, and wants, very simply, for somebody to be kind to him.
-
-Both. At once. The way everything is with her.
-
-He holds her hand.
 
 * * *
 
 *Tuesday night. Home.*
-
-She's waiting for him in the hall.
-
-Not with the dogs. On her own. In his shirt, the white one from Saturday, with the sleeves rolled up and nothing under it, leaning in the doorway of the bedroom with her arms folded and her bare feet crossed at the ankle, as if she's been there a while and has opinions about how long he took on the stairs.
-
-He stops at the top of them.
-
-Two days. Two days of her lying in his lap and saying sorry and him making omelettes and calling the dogs up on to the sofa and saying *I love you* four times in the pink light, and holding her all night with his arms round her and his knees behind hers. Two days of her being somebody who needed to be carried.
-
-She doesn't look like somebody who needs to be carried tonight.
-
-She looks at him across the hall, from his glasses to his shoes and back, slowly. Down the link the sorry has gone quiet. Not gone; quiet, under everything, with the other thing beside it, the thing that woke her at five and made her check his face with her fingers. She's put both of them down for an hour. She's decided she's allowed to. What's there instead is warm and lazy and very sure of itself and has been thinking about him since about four o'clock this afternoon, and has decided something.
-
-“Your tie,” says Makima. ᴹᵏ
-
-He puts his hand up to it.
-
-“No,” she says. “Come here.” ᴹᵏ
-
-He comes. She doesn't uncross her arms until he's in front of her. Then she takes the end of his tie in one hand and pulls, very slowly, until the knot comes undone and the silk slides out from under his collar, and she keeps hold of it, and walks backwards into the bedroom with him on the other end of it, the way you'd lead something you'd caught.
-
-“You've been very good,” she says. “Two days. Omelettes.” ᴹᵏ
-
-“You sent the first one back.” ᴹ
-
-“In *June*.” ᴹᵏ
-
-The backs of her legs meet the bed. She sits on the edge of it and lets go of the tie and puts both hands flat on his stomach, and looks up at him.
-
-“Glasses,” she says. ᴹᵏ
-
-He takes them off.
-
-And there she is. All of it. The warmth already high in her face. Her pulse going in her throat, fast, faster than she's letting her voice go. The rings in her eyes. He's never been able to describe them; nobody could. Gold, and then gold inside the gold, and in the middle of them, looking up at him, wanting.
-
-He looks at her eyes for a long time.
-
-“What,” says Makima. ᴹᵏ
-
-“Your eyes,” says Mau. ᴹ
-
-She goes a little pink. She, who has been told by ministers that her eyes are frightening.
-
-“They're just eyes.” ᴹᵏ
-
-“They're not,” says Mau, and kneels down in front of her on the floor. ᴹ
-
-* * *
-
-He starts at her ankle. The one that was crossed over the other in the doorway. His mouth on the bone of it, and then the inside of her calf, slowly, and she leans back on her hands on the bed and watches him with those eyes, and her breath goes uneven, and then her knee, the inside of it, and then the inside of her thigh, above the hem of his shirt, where the skin is softest, and he stays there, his mouth and then his cheek against her, warm, for long enough that she says his name in a voice that has no top floor in it at all.
-
-She takes him by the hair. Not hard. Enough.
-
-“Up,” says Makima. ᴹᵏ
-
-He comes up. She pulls him down on to the bed by the hair and the shoulders and turns them both over, so that she's on top of him, astride, with his shirt still on her and her hands pinning his wrists to the sheet on either side of his head. She doesn't need to pin them. He lets her. She knows he lets her. That's the game.
-
-She leans down and kisses him, slow and deep, her tongue against his, and then not slow, and the shirt falls open, and her hair falls down round both their faces, and she sits back on him, deliberately, and feels exactly how much he's been thinking about her since about four o'clock this afternoon too.
-
-“Two days,” she says. ᴹᵏ
-
-“Two days,” he agrees. ᴹ
-
-“You can make up for them,” says Makima, and lets go of his wrists. ᴹᵏ
-
-Mau touches her where his shirt has ridden up past the edge of her hip. The little tug of cotton there changes when her stomach tightens, and she looks down at where he's found her. He keeps his hand still until she draws it up and puts it inside the shirt, against warm skin.
-
-“Say what you want,” he says. ᴹ
-
-She has both knees either side of him. The one closer to the edge of the bed slips a little when she leans down. His other hand steadies it, and she takes the new balance as permission to get as close as she's been thinking about getting all day.
-
-“I want this off.” ᴹᵏ
-
-He slips the shirt up over her elbows. The last bit of cotton catches in her hair and she has to dip her head to let him free it. He takes the opportunity to kiss her breast, right where the fabric brushed it going up. Her nipple tightens under his mouth. She gets a hand to the back of his head while he moves his tongue, and when he looks up she can feel his breath on the spot he just left.
-
-“Other side,” she says, without moving the hand. ᴹᵏ
-
-He kisses the other side. She lets him have as long as he wants before she cups his face and guides his mouth up to hers. Both of them are smiling, and when their mouths reach the smile is still in their way. She has to kiss the corner of it first. Then she takes his lower lip between hers and lets go just to feel him lean up to ask for it back. He kisses her deeper this time, with her hair slipping through the hand he put at the back of her neck. Her tongue catches against his and she can feel when he has to break away for a breath. She gives him room for half of one. Then she moves her hips and feels him hard against the inside of her thigh. It's his turn to close his eyes. She puts a hand there to feel exactly how much of him she just got to move.
-
-They make love with her on top. At one point she laughs, out loud, because he goes to ask her a question at precisely the moment he becomes incapable of finishing it. She braces herself on his chest to look. “It can wait,” she tells him, and his answering laugh goes through her hand. ᴹᵏ
-
-* * *
-
-He remembers what he was going to ask when she has her head against his arm and her hair stuck to her neck.
-
-“Water?” he says. ᴹ
-
-She looks up at him. “*That* was your question?” ᴹᵏ
-
-“No. My question was where you'd put the shirt. I thought I might need it to get the water.” ᴹ
-
-She pulls one sleeve out from under her hip and wraps it around his fingers. “There. You're dressed.” ᴹᵏ
-
-He takes the sleeve with him. The rest of the shirt drops to the floor as he crosses to the door, which makes her laugh again. By the time he gets back with a glass and a cool washcloth she's sitting up against the headboard with the sheet around her waist. He lets her have the first drink. She holds the glass while he brushes the wet hair off her neck. Then he puts the cloth there, gently enough that she can lean back against it for as long as she likes.
-
-When she hands him the water, she pushes the cloth down to his chest instead. He winces at the cold and she feels it go through him and into the palm that was so warm a minute ago. She moves the cloth to one side and warms the spot with her hand. When he's finished drinking, he puts the glass down and comes back under the sheet. She makes room for his leg and then stretches one of hers across it. They're both still a little damp. The bed has room on either side for a dry spot if either of them wants to look for it.
-
-She props her chin on his chest and looks at him.
-
-“Better?” he says. ᴹ
-
-She thinks about it.
-
-“I'm still sorry,” says Makima. ᴹᵏ
-
-“I know.” ᴹ
-
-“But I've stopped being sorry *at* you,” she says. “Now I'm just sorry next to you.” She puts her cheek down on his chest. “That's different.” ᴹᵏ
-
-“It is,” says Mau, and puts his arms round her, and she doesn't ask him not to let go. She doesn't need to.
-
-* * *
 
 At three she wakes again.
 
@@ -915,7 +656,7 @@ Not as badly. The breath catches, and her hand goes out across the sheet, and fi
 
 He's awake. He doesn't say so. He reaches down without opening his eyes, and gets the edge of the quilt, and wraps it round her, all the way, tucked in, until she's a shape in the dark with one hand out on his chest.
 
-“That's twice,” she whispers. ᴹᵏ
+“Is this an occasion?” she whispers. ᴹᵏ
 
 “You said other occasions.” ᴹ
 

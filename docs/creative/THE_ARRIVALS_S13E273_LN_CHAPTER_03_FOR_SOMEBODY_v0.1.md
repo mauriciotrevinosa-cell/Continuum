@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 83
 **Source episode:** S13E273
-**Continuity state:** Saturday 26 July, day one hundred and fifty-three, after the fireworks. The bank empties slowly. They pack up the mat. On Himeno's plan it says *Makima-san + the attaché: whenever*, and whenever is now: they get up to go together, up the slope, not four minutes apart. Denji sees them go side by side and frowns. At the top of the slope Mau stops. "I don't want to hide it any more." "It's for somebody," says Makima, very quietly. "Yes." He kisses her there, in front of all of them, under the lamps of the bridge. Himeno: "FINALLY." Power: "I KNEW IT." Arai's hand goes over Kobeni's eyes by reflex; she takes it down: "I've known since March." Aki doesn't say anything; he looks at Denji. Denji's world goes out like a lamp. He doesn't shout. He asks, very normally, how long. "As boyfriend and girlfriend?" says Makima. "Seven weeks. Since the sixth of June." The word lands on him harder than anything else could. They cancel their plans and sit back down on the mat, and for the first time answer questions. How did you meet? The truth: they've known each other for years, from a house neither of them can place, half remembered, like a dream. Who started it? "She did," says Mau. "I did not," says Makima. "Who went to whose room? And who pulled me back when I got up?" Mau laughs. He woke up in February in the middle of nowhere. She remembers being in the car that night, the night she found Denji. Denji says nothing, and works it out. Then Mau asks Kobeni and Arai how long they've been together. Himeno tries to stop him, too late. "Just friends," they say, at exactly the same moment. "Very good friends." Kobeni calls Mau a traitor; Mau clutches his chest as if shot. Kobeni, in one of her very few moments of courage, says he owes her a dinner, a proper one, to talk. Makima is coming. Himeno looks like an abandoned puppy and is coming too. Arai asks what day and writes it in his notebook. Then Kobeni asks about the shadows.
+**Continuity state:** Saturday 26 July, day one hundred and fifty-three, after the fireworks. The bank empties slowly. They pack up the mat. On Himeno's plan it says *Makima-san + the attaché: whenever*, and whenever is now: they get up to go together, up the slope, not four minutes apart. Denji sees them go side by side and frowns. At the top of the slope Mau stops. "I don't want to hide it any more." "It's for somebody," says Makima, very quietly. "Yes." He kisses her there, in front of all of them, under the lamps of the bridge. Himeno: "FINALLY." Power: "I KNEW IT." Arai's hand goes over Kobeni's eyes by reflex; she takes it down: "I've known since March." Aki doesn't say anything; he looks at Denji. Denji's world goes out like a lamp. He doesn't shout. He asks, very normally, how long. "As boyfriend and girlfriend?" says Makima. "Seven weeks. Since the sixth of June." The word lands on him harder than anything else could. They cancel their plans and sit back down on the mat, and for the first time answer questions. How did you meet? The truth, as much as Mau will tell: they've known each other for years; where he was before, people came looking for him, a lot of them, to see if they could have him; she was one of them, and she's the one who stayed. Himeno asks Makima why she was looking for him. "I wanted him." The mat hears romance; Mau hears what she meant, and holds her hand where the lamplight doesn't reach. Who started it? "She did," says Mau. "I did not," says Makima. "Who went to whose room? And who pulled me back when I got up?" Mau laughs. He woke up in February in the middle of nowhere. She remembers being in the car that night, the night she found Denji. Denji says nothing, and works it out. Then Mau asks Kobeni and Arai how long they've been together. Himeno tries to stop him, too late. "Just friends," they say, at exactly the same moment. "Very good friends." Kobeni calls Mau a traitor; Mau clutches his chest as if shot. Kobeni, in one of her very few moments of courage, says he owes her a dinner, a proper one, to talk. Makima is coming. Himeno looks like an abandoned puppy and is coming too. Arai asks what day and writes it in his notebook. Then Kobeni asks about the shadows.
 
 *When: Saturday, July 26, 1997, from the end of the fireworks, a little after half past eight. The bank below Kototoi bridge, emptying.*
 
@@ -269,25 +269,35 @@ The mat goes quiet.
 
 “Before that,” says Mau. ᴹ
 
-He thinks about how to say it. He's never tried to say it out loud. He's never needed to; she's the only one who knows, and she knows the same way he does, which is not very well.
+He thinks about how to say it. He's never tried to say it out loud. He's never needed to; she's the only one who knows, and since Matsushima she knows it the way he does, from the inside.
 
-“There was a house,” he says. “A long time ago. Somewhere. Neither of us can—” He stops. “It's like a dream. You know when you wake up, and you remember you were somewhere, and somebody was there, and it was important, and you can't remember where, or who, or why. You just remember how it felt.” ᴹ
+“Where I was before,” he says, “people came looking for me. A lot of them. For a long time. To see if they could have me.” ᴹ
 
-“A house,” says Himeno, slowly. ᴴⁱ
+Himeno's eyes go to his chest, to where the robe came down on the veranda a week ago, and back to his face. She doesn't say anything. Aki, beside her, doesn't either.
 
-“A house,” says Makima. “With a lot of people in it. We lived there. Both of us. For a long time.” She's quiet a moment. “I can't see their faces. I can't remember any of their names. I remember there were a lot of them. I remember the kitchen.” ᴹᵏ
+“She was one of them,” says Mau. ᴹ
 
-Nobody says anything.
+Down the link something in Makima flinches, the way a hand comes off a stove before the rest of you knows why.
 
-The river goes past in the dark.
+“And?” says Power. ᴾᵒ
 
-“That's so sad,” says Kobeni, very quietly. ᴷᵒ
+“And she's the one who stayed.” ᴹ
 
-“It's not sad,” says Makima. ᴹᵏ
+It's true. Every word of it is true, and it's all he's going to say, and he says it to the river so that nobody on the mat has to look at her while he does.
 
-She looks at Mau. At the side of his face, in the lamplight. And something goes through her, down the link, that he's felt before: on the third floor, with the cup on the air. On a red bridge over the sea. *I always forget she lives.*
+Himeno can't help herself. She never can. She turns to Makima, with the grin coming back, because this, at last, is a story she understands.
 
-“I remember him,” she says. ᴹᵏ
+“Why were you looking for him?” ᴴⁱ
+
+Makima looks at the river for a long moment.
+
+“I wanted him,” she says. ᴹᵏ
+
+The mat hears exactly what it wants to hear. Himeno puts both hands over her heart. Kobeni goes scarlet. Power says “*Ohhh*,” very loudly, and Aki tells her to be quiet, and she isn't.
+
+Mau hears the other thing. The way she meant it. The way it came out of her, level and true, in the voice she uses for reports.
+
+On the mat, where the lamplight doesn't reach, he finds her hand and holds it, and doesn't let go.
 
 * * *
 
@@ -335,7 +345,7 @@ Nobody on it has ever heard him laugh.
 
 Denji, on the edge of the mat, doesn't move.
 
-But Mau feels him go still. The way he went still in the bath at Matsushima. *I woke up in February with all of them. In the middle of nowhere.*
+But Mau feels him go still. The way he went still in the bath at Matsushima. *I remember every one of them. I don't remember anybody being there.* Nobody, in all of it. Just her.
 
 “And you?” says Himeno, to Makima. ᴴⁱ
 

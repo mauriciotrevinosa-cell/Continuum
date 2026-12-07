@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 86
 **Source episode:** S13E274
-**Continuity state:** Sunday 27 July, day one hundred and fifty-four, from Denji's side. Runs alongside Chapter 85 (the same hours). He wakes on the futon at Aki's still in the navy yukata with the hem pinned, with his hand on his chest. Power puts her pudding on his pillow, the whole thing, which she has never done; he doesn't eat it; she eats half and puts the other half back. Aki makes breakfast. "Did you know?" "Since April." Himeno: since May. Kobeni: since March. "Everybody." "Not Power." "I KNEW IT." "You guessed." "Why didn't anybody tell me?" "It wasn't ours to tell." He goes out. He walks to Yurakucho, to the place under the railway where she put her hand on his chest. He walks to Ginza, and stands outside the old cinema with the posters, and doesn't know who's inside it. He buys a notebook at a stationery shop, a cheap one with a cartoon dog on the cover, and sits on a bench by the river, and writes down everything he knows about the man with the glasses, in bad handwriting, very slowly: February. The shadows. *Contracts.* No drawbacks, he says they have them, LIE? The brain. Nothing touches him. Devils offer him things. The car. *Two places.* Second. Kissed first. And he works out what it means, all by himself, and gets it exactly backwards: everybody is afraid of him, even the Devils; she must be too; *do you think I have a heart* was her asking for help. He writes KISHIBE at the bottom and circles it. He practises what he'll say in a shop window. In the evening Himeno comes to Aki's and he won't look at her. On the balcony she tells Aki it's her fault: in March she told him Makima liked films. At night he lies on the futon with the notebook under his pillow and his hand on his chest. Tomorrow he's going to talk to them.
+**Continuity state:** Sunday 27 July, day one hundred and fifty-four, from Denji's side. Runs alongside Chapter 85 (the same hours). He wakes on the futon at Aki's still in the navy yukata with the hem pinned, with his hand on his chest. Power puts her pudding on his pillow, the whole thing, which she has never done; he doesn't eat it; she eats half and puts the other half back. Aki makes breakfast. "Did you know?" "Since April." Himeno: since May. Kobeni: since March. "Everybody." "Not Power." "I KNEW IT." "You guessed." "Why didn't anybody tell me?" "It wasn't ours to tell." He goes out. He walks to Yurakucho, to the place under the railway where she put her hand on his chest. He walks to Ginza, and stands outside the old cinema with the posters, and doesn't know who's inside it. He buys a notebook at a stationery shop, a cheap one with a cartoon dog on the cover, and sits on a bench by the river, and writes down everything he knows about the man with the glasses, in bad handwriting, very slowly: February. The shadows. *Contracts.* No drawbacks, he says they have them, LIE? The brain. Nothing touches him; BUT scars, 38, the hole that goes through, the guts, 3 days, LAUGHED; fights, won EVERY TIME, nobody with him ("So what. I die every week"). People came looking for him and she was one; she stayed. Devils offer him things. The car. *Two places.* Second. Kissed first. And he works out what it means, all by himself, and gets it exactly backwards: everybody is afraid of him, even the Devils; whoever touched him is gone; she must be too, and she *stayed* the way you stay when that's in the door; *do you think I have a heart* was her asking for help. He writes KISHIBE at the bottom and circles it. He practises what he'll say in a shop window. In the evening Himeno comes to Aki's and he won't look at her. On the balcony she tells Aki it's her fault: in March she told him Makima liked films. At night he lies on the futon with the notebook under his pillow and his hand on his chest. Tomorrow he's going to talk to them.
 
 *When: Sunday, July 27, 1997. Aki's flat, Yurakucho, Ginza, the river. At the same hours, Mau and Makima's Sunday (Chapter 85).*
 
@@ -251,6 +251,8 @@ He writes everything. Everything he knows. Everything he's seen. Everything he's
 
 *NOTHING TOUCHES HIM. Rain. Mud. Nothing. I seen it. At the bay he was dry.*
 
+*BUT. Scars.*
+
 *Shadows. HIS. They move. Kobeni saw. "So we could have the night off." Covering the whole city.*
 
 *Says CONTRACTS. Says they have drawbacks. LIE??*
@@ -263,9 +265,23 @@ He writes everything. Everything he knows. Everything he's seen. Everything he's
 
 *Makima-san says "classified". Every time.*
 
-*Scars. All over. Doesnt know who. Woke up in Febuary in the middle of nowere.*
+*Scars. 38. Power counted. (She says more but shes Power.)*
 
-*"A house" they both lived in. Years. Cant remember.*
+*A hole in the middle. Goes all the way THROUGH. Sukuna. Looked my age. WASNT.*
+
+*Put his own guts back in. One at a time. They only go one way.*
+
+*Died 3 days. LAUGHED.*
+
+*Says FIGHTS. People who wanted to see if they could take him. Says he won EVERY TIME.*
+
+*Nobody with him. He said. NOBODY.*
+
+*So what. I die every week.*
+
+*Years. Before Febuary. People came looking for him and SHE WAS ONE. "I wanted him."*
+
+*She stayed.*
 
 *THE CAR. She was in the car. "Two places." She went to the nearest one first.*
 
@@ -297,7 +313,9 @@ But he works this out.
 
 Everybody's afraid of the guy with the glasses.
 
-Everybody. The Devils are afraid of him; they offer him things, like you'd offer a big dog meat so it doesn't bite you. Kishibe watches him like he's a bomb. Division Three asked for him and didn't even know his name. The bus didn't slide. Nothing touches him. Nothing. Not rain, not mud, not anything. He came from nowhere and he has shadows that move by themselves and he doesn't bleed and he doesn't pay for anything and he says *contracts* and Makima-san says *classified*.
+Everybody. The Devils are afraid of him; they offer him things, like you'd offer a big dog meat so it doesn't bite you. Kishibe watches him like he's a bomb. Division Three asked for him and didn't even know his name. The bus didn't slide. Nothing touches him. Nothing. Not rain, not mud, not anything. He came from nowhere and he has shadows that move by themselves and he doesn't pay for anything and he says *contracts* and Makima-san says *classified*. And the things that did touch him, once, the ones who put a hole through him and cut him in half, he beat. Every time. He said so, in the bath, like it was the weather. So where are they now?
+
+Nowhere. That's where.
 
 And Makima-san is with him.
 
@@ -327,7 +345,7 @@ He writes, under everything, in capitals, pressing so hard the paper tears a lit
 
 He looks at it.
 
-It feels true. It feels more true than anything he's ever written, which isn't much. It explains everything. Everything on the page. The *classified*. The *two places*. The car. Her hand. *Do you think I have a heart.* The way she's never once, in five months, said *no* to the guy with the glasses, about anything, not in the office, not ever, but she's said no to *Denji* a hundred times—
+It feels true. It feels more true than anything he's ever written, which isn't much. It explains everything. Everything on the page. The *classified*. The *two places*. The car. *She was one of them. She stayed.* Stayed, the way you stay when the thing that won every time is standing in the door. Her hand. *Do you think I have a heart.* The way she's never once, in five months, said *no* to the guy with the glasses, about anything, not in the office, not ever, but she's said no to *Denji* a hundred times—
 
 Because she *can* say no to Denji.
 

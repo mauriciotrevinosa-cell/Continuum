@@ -747,6 +747,13 @@ A Mauri todavía no le llega el cambio de Makima a empalagosa y posesiva. Siente
   - El Devil señala a Cross y empieza a decir "Yukki…". Antes de que termine, Mau dice "bang". De Cross solo queda la mano que sostiene su hija.
 - **Mau y Yuka (Mauri, mismo día).** Mau le dice cosas fuertes a Yuka: cómo pudo tener una hija con él. Ella: porque él sí estaba. Y eso pega. Cuando el Devil señala a Cross, Yuka hasta lo defiende, pero Mau ya no escucha: tiene a Makima muerta en las manos y un mundo de recuerdos.
 - **El borrado.** Cuando la casa intenta algo, Mau saca la motosierra y se come al Reality Devil. Regresa solo al momento antes de que el Reality Devil actúe, y es el único que recuerda todo: la vida en Reality y lo que pasó al regresar.
+- **Más de Mauri (mismo día):**
+  - **La niña.** Ese es el plan. Si Mau no está, Yuka se va con Cross y hace con él todo lo que le había prometido a Mau. Mau le pregunta cuánto tiempo pasó antes de que anduviera con él, mira a la niña y se da cuenta de que tiene como nueve años: fue casi en cuanto él desapareció.
+  - **Las últimas palabras de Makima:** "Te amo." Y muere.
+  - **Lo último que oye Mau antes de la motosierra:** el llanto de la niña, como un zumbido.
+  - **Después del borrado, dos caminos (sin decidir):** Mau va por Cross y tiene que explicar lo que borró, o lo juega callado, como si lo fuera descubriendo.
+  - **Mau y Yuka después.** Él la ve y tiene esa imagen de ella con Cross. El miedo que tuvo en el Final Trial (que ella ya no lo quiera cerca) se vuelve real si él se va. Eso da un arco: Mau distante, más frío y calculador, y la casa sin saber qué le pasa. Ni Ciel ni Noise lo recuerdan, así que lo carga completamente solo.
+  - **Escala.** Para Mauri no es "demasiado grande".
 - **Lo que esto resuelve:**
   - Por qué solo Mau conserva los recuerdos: es el borrado de lo que se come.
   - Cuánto tiempo pasa afuera: diez años, que luego se borran.

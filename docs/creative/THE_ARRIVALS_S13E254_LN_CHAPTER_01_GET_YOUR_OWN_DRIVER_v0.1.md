@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 59
 **Source episode:** S13E254
-**Continuity state:** Tuesday 1 July, day one hundred and twenty-eight. Back at work at half past nine with Burgundy on his knees and France in her socks. Kishibe, passing the office door: "How was the weather?" Makima: "It rained at the end." Kishibe stops, and keeps walking. Himeno says *bon retour* to Mau on the back stairs without breaking stride. Kobeni has had a very quiet three days. At lunch Denji tells the whole canteen about the race: the red one won, but *his* driver, the blue and white one, held off the light blue one at the last corner by the width of a wheel, and he didn't let him through. Mau, at the next table, says: "Villeneuve." Denji stares: you know him? "He's my driver." Denji is outraged. Get your own driver. Makima, two floors up, has to put her face in a file. Evening: jet lag. They fall asleep at seven and wake at three, wide awake, and make love in the dark because there's nothing else to do at three; then she puts on the tape she set before they left, and they watch the race they were at, looking for themselves in the crowd. They aren't in it. He bent every camera. "Even the one where I kissed you?" "Especially that one." At eleven, "the receipts from France": she locks the door (Kobeni's note), sits him in her chair, sits on the desk and kisses him for each receipt, his hand held on her thigh above the stocking; "Busy" to the knock; "I'll count the rest at home." The necklace goes back under the shirt; she nearly forgets on the stairs.
+**Continuity state:** Tuesday 1 July, day one hundred and twenty-eight. Back at work at half past nine with Burgundy on his knees and France in her socks. Kishibe, passing the office door: "How was the weather?" Makima: "It rained at the end." Kishibe stops, and keeps walking. Himeno says *bon retour* to Mau on the back stairs without breaking stride. Kobeni has had a very quiet three days. At lunch Denji tells the whole canteen about the race: the red one won, but *his* driver, the blue and white one, held off the light blue one at the last corner by the width of a wheel, and he didn't let him through. Mau, at the next table, says: "Villeneuve." Denji stares: you know him? "He's my driver." Denji is outraged. Get your own driver. Makima, two floors up, has to put her face in a file. Evening: jet lag. They fall asleep at seven and wake at three, wide awake, and make love in the dark because there's nothing else to do at three; then she puts on the tape she set before they left, and they watch the race they were at, looking for themselves in the crowd. They aren't in it. He bent every camera. "Even the one where I kissed you?" "Especially that one." At eleven, "the receipts from France": she locks the door (Kobeni's note), sits him in her chair, sits on the desk and kisses him for each receipt, his hand held on her thigh above the stocking; "Busy" to the knock; "I'll count the rest at home." The necklace goes back under the shirt; she nearly forgets on the stairs. From this Tuesday, the first workday after France, lunch is upstairs: at half past twelve she shuts the door and lunch comes out of the Shop onto her desk; at one she sends him down to the canteen for ten minutes to keep an eye on them, and counts them. Today he's over by one.
 
 *When: Tuesday, July 1, 1997. Public Safety headquarters, then home.*
 
@@ -133,6 +133,8 @@ She opens her eyes and looks down at him. She takes his hand out from under her 
 
 *One o'clock. The canteen.*
 
+He's eaten already. From today she won't let him eat anywhere but upstairs. She decided it on the dragon coming home, somewhere over Siberia, and told him at the front door this morning as if it were a memo. At half past twelve she shuts the office door and lunch comes out of the Shop onto her desk: today a lacquered box of eel over rice from somewhere the eel is better than anywhere in Japan, and a white peach she makes him peel for her, and she eats half of his eel as well as all of hers. At one she sends him down to the canteen for ten minutes. *To keep an eye on them,* she says. He knows she counts the ten.
+
 Denji is telling everybody.
 
 He's been telling everybody since nine o'clock, Mau gathers; he heard it start on the stairs, and in the corridor, and at the tea urn, where Denji told the woman from dispatch, who didn't understand a word of it and said *how nice*. But in the canteen at one he has an audience: Power, who was there and slept through most of it, and Kobeni, who wasn't, and Arai, who is too polite to stop him, and Aki and Himeno at the end of the table, who were there too and are letting him.
@@ -155,13 +157,13 @@ He sits down. He's breathing hard. He's very pleased with himself.
 
 Kobeni, who doesn't know anything about cars and has never watched a race in her life, says, “Oh,” in a small voice, as if she's understood something important. Arai nods gravely. Himeno, at the end of the table, has her hand over her mouth.
 
-At the next table, with a bowl of curry and his glasses on, Mau says:
+At the next table, with a cup of tea and his glasses on, Mau says:
 
 “Villeneuve.” ᴹ
 
 Denji turns round.
 
-He looks at Mau. At the attaché, sitting on his own at the next table, eating curry, in his round dark glasses, who has never once in four months spoken to Denji at lunch unless Denji spoke first.
+He looks at Mau. At the attaché, sitting on his own at the next table with a cup of tea, in his round dark glasses, who has never once in four months spoken to Denji at lunch unless Denji spoke first.
 
 “What?” says Denji. ᴰᵉ
 
@@ -205,7 +207,7 @@ Denji sits down. He glares at Mau over the back of his chair.
 
 “Which one's *yours*, then,” says Denji. “If he's mine. Pick another one.” ᴰᵉ
 
-Mau thinks about it seriously. He takes his time. He eats a spoonful of curry.
+Mau thinks about it seriously. He takes his time. He drinks some of his tea.
 
 “No,” he says. ᴹ
 
@@ -220,6 +222,8 @@ Denji opens his mouth. He shuts it. He looks at Mau for a long moment with an ex
 “You've liked him for two days.” ᴹ
 
 “*More*,” says Denji, and turns his back, and eats. ᴰᵉ
+
+**Eleven minutes,** says Makima, upstairs. **Come back up. You can tell me about the driver.** ᴹᵏ
 
 * * *
 

@@ -489,7 +489,7 @@ Denji doesn't make any sound at all.
 
 Himeno lets go of Aki's arm.
 
-She looks at Makima for a long moment from the doorway, with her one eye. Then she nods.
+She looks at Makima for a long moment from the doorway. Then she nods.
 
 “Not yet,” she says. ᴴⁱ
 
@@ -553,7 +553,7 @@ A blue mat. The bank of the Sumida river at dusk, with the bridge behind, lit, a
 
 At the front, kneeling: Arai, very straight. Kobeni, pink, with her hands in her lap. Power, in red, holding up a struggling cat at the camera like a trophy. Denji, in navy, with his hair coming up at the back. And beside him, close, with her shoulder against his, a girl in a dark yukata with white flowers on it, smiling the good smile.
 
-At the back, standing: Aki, in grey, very handsome, not knowing. Himeno, in dark blue with morning glories, with her arm through his and her eyepatch black. Makima, in white with blue hydrangeas, with a small dark figure held against her chest in one hand.
+At the back, standing: Aki, in grey, very handsome, not knowing. Himeno, in dark blue with morning glories, with her arm through his and a black ribbon in her hair. Makima, in white with blue hydrangeas, with a small dark figure held against her chest in one hand.
 
 And beside her, in indigo, with a small silver figure on his shoulder, in round dark glasses, looking straight at the camera: him.
 

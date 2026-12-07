@@ -225,7 +225,7 @@ She puts the cigarette out on the iron rail and drops it in the tin somebody's w
 
 “A little,” says Mau. ᴹ
 
-“Do I.” She looks at him. Not with the teeth. Just looks. For a moment he thinks she's going to say something else, something real, and he waits for it, and she looks at him with her one eye and her mouth a bit open, and then she doesn't. She hits him on the arm instead, lightly. “Well. She's very persuasive. I spent three days on your sofa. It rubs off.” ᴴⁱ
+“Do I.” She looks at him. Not with the teeth. Just looks. For a moment he thinks she's going to say something else, something real, and he waits for it, and she looks at him with both eyes and her mouth a bit open, and then she doesn't. She hits him on the arm instead, lightly. “Well. She's very persuasive. I spent three days on your sofa. It rubs off.” ᴴⁱ
 
 “It does,” he says. ᴹ
 

@@ -89,7 +89,7 @@ They're sitting side by side facing Mau and Makima across the little table. Hime
 
 Mau can see. Mau can always see. He doesn't say anything.
 
-Himeno looks across the table at Makima. Not at Mau. At Makima. For a long time, with her one eye, with an expression Mau has never seen on her face when she's looking at her boss. Not careful. Not amused. Just looking. One woman at another, on a train, after a weekend.
+Himeno looks across the table at Makima. Not at Mau. At Makima. For a long time, with an expression Mau has never seen on her face when she's looking at her boss. Not careful. Not amused. Just looking. One woman at another, on a train, after a weekend.
 
 “Good weekend, Makima-san?” says Himeno. ᴴⁱ
 

@@ -151,7 +151,7 @@ She knew. Of course she knew. She's felt it, down the link, every day since Febr
 
 Everybody turns.
 
-She's sitting up, on the mat, with her hair half down and her eyepatch crooked and Aki's arm still round her. Her one eye very bright. Her chin up.
+She's sitting up, on the mat, with her hair half down and her ribbon crooked and Aki's arm still round her. Her eyes very bright. Her chin up.
 
 “Himeno—” says Aki. ᴬᵏⁱ
 
@@ -285,7 +285,7 @@ He's in front of her.
 
 He was beside Himeno. He was on his knees on the mat between them. Now he's in front of Kobeni, with his hands on either side of her face, and he's put his glasses on her. Gently. Pushed them up her nose. The round dark lenses.
 
-And beside her, Himeno, with the black cloth tied round her eyes, round her head, over her one eye and her eyepatch both. Tied. By him. In the same twentieth of a second.
+And beside her, Himeno, with the black cloth tied round her eyes, round her head, over both her eyes, the old one and the new one. Tied. By him. In the same twentieth of a second.
 
 And it's closed.
 

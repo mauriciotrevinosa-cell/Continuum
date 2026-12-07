@@ -83,7 +83,7 @@ His hand is flat on his shirt. On the notebook.
 
 The Monday meeting.
 
-Everybody on the wall under the window, the way it always is. Aki at the end, with his hands behind his back. Himeno beside him, who came in at five to nine with her one eye on Denji and hasn't taken it off him. Kobeni, very pale, with a pair of round dark glasses folded in her breast pocket that she still hasn't given back. Arai beside her. Power, swaying, with Meowy in her arms and a strange flushed look on her face, as if she's had too much of something. Denji, at the other end from Aki. Standing very straight. With his hands at his sides.
+Everybody on the wall under the window, the way it always is. Aki at the end, with his hands behind his back. Himeno beside him, who came in at five to nine with her eyes on Denji and hasn't taken them off him. Kobeni, very pale, with a pair of round dark glasses folded in her breast pocket that she still hasn't given back. Arai beside her. Power, swaying, with Meowy in her arms and a strange flushed look on her face, as if she's had too much of something. Denji, at the other end from Aki. Standing very straight. With his hands at his sides.
 
 Mau at his little table under the window, with his back to the glass, in the dark glasses.
 

@@ -103,7 +103,7 @@ She'd come at five. She'd walked along the river from the north, through the cro
 
 She found the mat.
 
-She stood on the bridge with her hands on the rail and looked down at it. At a small woman and a man with a square face, sitting on it, eating rice balls. At the others coming, one by one, at six. The woman with the eyepatch. The man in grey. The girl with horns. The boy.
+She stood on the bridge with her hands on the rail and looked down at it. At a small woman and a man with a square face, sitting on it, eating rice balls. At the others coming, one by one, at six. The woman with the cigarette. The man in grey. The girl with horns. The boy.
 
 And then, along the path, through the crowd, a woman in white with blue flowers on it and her hair up and the rings in her eyes.
 
@@ -171,7 +171,7 @@ She doesn't look at the eyes. She doesn't need to. She can feel them on her the 
 
 “She's in the photo,” says Denji, to the mat in general, very loudly, before anybody can say anything. “I said. She came to the meat. So.” ᴰᵉ
 
-Himeno looks at him. Then at the girl. Then at Makima. Then back at Denji, with her one eye very bright and her mouth doing something complicated.
+Himeno looks at him. Then at the girl. Then at Makima. Then back at Denji, with her eyes very bright and her mouth doing something complicated.
 
 “*Next time*,” says Himeno, softly, with tremendous satisfaction. ᴴⁱ
 
@@ -415,7 +415,7 @@ Denji looks up at her. In the light of a red one. With his mouth still open from
 
 “Now?” ᴰᵉ
 
-“I have to be up early.” She smooths the dark yukata. She looks round the mat. At all of them. At the woman with the eyepatch on the man's shoulder, at the small woman holding the square man's hand, at the girl with horns and the cat. She doesn't look at the woman in white. She doesn't look at the back row at all. “Thank you,” she says. “For the photo.” ʳᶻ
+“I have to be up early.” She smooths the dark yukata. She looks round the mat. At all of them. At the woman with the cigarette, her head on the man's shoulder, at the small woman holding the square man's hand, at the girl with horns and the cat. She doesn't look at the woman in white. She doesn't look at the back row at all. “Thank you,” she says. “For the photo.” ʳᶻ
 
 “You didn't tell me your name,” says Denji. ᴰᵉ
 

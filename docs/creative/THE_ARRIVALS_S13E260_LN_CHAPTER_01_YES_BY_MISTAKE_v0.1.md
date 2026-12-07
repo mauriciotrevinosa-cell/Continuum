@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 66
 **Source episode:** S13E260
-**Continuity state:** Thursday 10 July, day one hundred and thirty-seven. The rain stops for the first time in five days. Division Three's captain sends a written request for "the attaché" for a nest under the fish market at Tsukiji, because Division Two told him about Itabashi; Makima signs it with a face like a closed drawer. Mau goes. All morning in the tunnels, they talk down the link: about the race on Sunday night, about the cinema in the afternoon before it, which he's planned as a surprise and lets slip. At half past eleven, in Makima's office, Denji comes in to ask her out. He's been working up to it since Monday, on *you've improved* and *it was work*, and on what Himeno told him in March about Makima liking films. He asks her to the cinema on Sunday at the exact moment Mau asks her the same thing down the link. She says "Yes" out loud, to Mau. Denji hears it. He's out of the door before she can say another word. In the tunnels under the fish market, a Devil the size of a lorry wonders for one second why the man in front of it has stopped moving. Nobody in Division Three gets hurt. Himeno hears it from Denji in the corridor and goes white. At home, Makima can't take it back without breaking him, and won't break her word; she's never broken her word. Mau, who planned the same afternoon, tells her to go. She'll leave at ten for the race. "I'll be fine," he says. "I'll be here. With the dogs. They love me." She can feel that he's joking, and that he isn't, quite. They don't make love that night. They lie on the third-floor rug in the dark, holding on, and she says sorry four times, the way she'll say yes next month. On the rug in the dark he takes her six hairpins out one by one and goes on through her hair until the knot at her neck loosens; she lets him take her coat and shoes off and lets herself be held. On the rug his hand stays over the stone through her shirt.
+**Continuity state:** Thursday 10 July, day one hundred and thirty-seven. The rain stops for the first time in five days. Division Three's captain sends a written request for "the attaché" for a nest under the fish market at Tsukiji, because Division Two told him about Itabashi; Makima signs it with a face like a closed drawer: she said a week after Itabashi and meant never, and she makes him leave the link open all day. At the shaft the captain's handshake goes on too long and she says so. Six Eyes read the nest exactly from the top of the shaft: the Drowning Devil, forty-one mouths, and eleven smaller ones. Mau goes. All morning in the tunnels, they talk down the link: about the race on Sunday night, about the cinema in the afternoon before it, which he's planned as a surprise and lets slip. At half past eleven, in Makima's office, Denji comes in to ask her out. He's been working up to it since Monday, on *you've improved* and *it was work*, and on what Himeno told him in March about Makima liking films. He asks her to the cinema on Sunday at the exact moment Mau asks her the same thing down the link. She says "Yes" out loud, to Mau. Denji hears it. He's out of the door before she can say another word. In the tunnels under the fish market, a Devil the size of a lorry wonders for one second why the man in front of it has stopped moving. Nobody in Division Three gets hurt. Himeno hears it from Denji in the corridor and goes white. At home, Makima can't take it back without breaking him, and won't break her word; she's never broken her word. Mau, who planned the same afternoon, tells her to go. She'll leave at ten for the race. "I'll be fine," he says. "I'll be here. With the dogs. They love me." She can feel that he's joking, and that he isn't, quite. They don't make love that night. They lie on the third-floor rug in the dark, holding on, and she says sorry four times, the way she'll say yes next month. On the rug in the dark he takes her six hairpins out one by one and goes on through her hair until the knot at her neck loosens; she lets him take her coat and shoes off and lets herself be held. On the rug his hand stays over the stone through her shirt.
 
 *When: Thursday, July 10, 1997. Public Safety headquarters, and the tunnels under the Tsukiji fish market. Himeno is in the corridor outside Makima's office at half past eleven, on her way to the back stairs.*
 
@@ -43,19 +43,29 @@ She reads it twice. Then she puts it down on the desk and looks at it as if it's
 
 She signs it. She signs it the way she signs everything, quickly, without looking, but there's something in the set of her mouth while she does it. Down the link it comes up at him like a draught under a door: *they want you*. Not *they want the attaché*. Not *they need a specialist*. *They want you, and they're going to keep wanting you, and every time somebody gives you back to me there'll be another envelope.*
 
+“I said a week,” she says, to the envelope. “After Itabashi. I meant a month.” She doesn't look up. “I meant never.” ᴹᵏ
+
+It's been fifteen days. He doesn't say so. He can feel exactly how little she cares about the arithmetic.
+
 “You can say no,” says Mau. ᴹ
 
-“I can't. It's a fish market. There are three hundred people working above that nest from four in the morning.” She puts the request in her out-tray. “Go. Come back at five. Don't let anybody die.” ᴹᵏ
+“I can't. It's a fish market. There are three hundred people working above that nest from four in the morning.” She puts the request in her out-tray. “Go. Leave the link open, all of it, all day; I want to hear every step. Come back at five. Don't let anybody die.” ᴹᵏ
 
-“That's two orders.” ᴹ
+“That's three orders.” ᴹ
 
-“It's one order,” says Makima, “and a please.” ᴹᵏ
+“It's one order,” says Makima, “and two pleases.” She catches his sleeve as he passes the desk, and holds it a second longer than an order needs. “And you're mine at five past.” ᴹᵏ
 
 * * *
 
 *Thursday morning. Under the Tsukiji fish market.*
 
-The tunnels under the fish market are old and wet and smell of the sea and of a hundred years of ice melting. Division Three's captain is a big man with a moustache and a voice like a door, who shakes Mau's hand at the top of the access shaft and doesn't let go of it for slightly too long.
+The tunnels under the fish market are old and wet and smell of the sea and of a hundred years of ice melting. Division Three's captain is a big man with a moustache and a voice like a door, who shakes Mau's hand at the top of the access shaft the way hunters do with somebody they've heard stories about: hard, testing the grip, holding on to it while he looks him over.
+
+**He's still holding your hand,** says Makima, three miles away, at her desk. ᴹᵏ
+
+**He's weighing me.** ᴹ
+
+**He can weigh you without holding it.** ᴹᵏ
 
 “The attaché,” he says. ᵈ³
 
@@ -69,7 +79,7 @@ The tunnels under the fish market are old and wet and smell of the sea and of a 
 
 Mau looks down the shaft.
 
-Down at the bottom, sixty feet under the market, under the ice and the stone and the sea-smelling dark, he can see it. Not with eyes. With the other thing. A mass of cursed energy, no, not cursed, the other kind, the kind this world has instead: fear, condensed, gone solid, curled up in the deepest tunnel like a dog in a basket. And round it, smaller, a dozen others, the way there are always others.
+Down at the bottom, sixty feet under the market, under the ice and the stone and the sea-smelling dark, he can see it. The Six Eyes don't stop at stone, or at sixty feet, or at the dark; he sees it the way he'd see a cup on a table, and reads it the way he'd read a label. Not cursed energy. The other kind, the kind this world has instead: fear, condensed, gone solid. The Drowning Devil, old, fed for a hundred years on men who work at the edge of black water before dawn, curled up asleep in the deepest tunnel like a dog in a basket. Forty-one mouths. And between it and the shaft, eleven smaller ones, awake, every one of them as plain to him as the captain's moustache: what each one is, where it's lying, which way it'll jump.
 
 “It's big,” he agrees. ᴹ
 
@@ -79,7 +89,7 @@ He goes down first.
 
 **Is it big?** says Makima, at ten o'clock, from her desk. ᴹᵏ
 
-**Lorry-sized.** He's walking down a tunnel with water up to the ankle of six men from Division Three. It doesn't come up to his. It stops an inch below the soles of his shoes, as if the tunnel floor were somehow higher there. Behind him the six men are trying very hard not to notice that. **Something with a lot of mouths. It's asleep.** ᴹ
+**Lorry-sized.** He's walking down a tunnel with water up to the ankle of six men from Division Three. It doesn't come up to his. It stops an inch below the soles of his shoes, as if the tunnel floor were somehow higher there. Behind him the six men are trying very hard not to notice that. **The Drowning Devil. Forty-one mouths. It's asleep.** ᴹ
 
 **Kill it while it's asleep.** ᴹᵏ
 
@@ -283,7 +293,7 @@ Himeno stands in the corridor with the cigarette in her hand.
 
 She doesn't light it.
 
-Mau, coming up the main stairs at half past five with Tsukiji still on his shoes, except that it isn't, because nothing is, finds her still there. Or there again. Sitting on the top step of the back stairs, under the broken light, with the unlit cigarette between her fingers and her one eye on the wall.
+Mau, coming up the main stairs at half past five with Tsukiji still on his shoes, except that it isn't, because nothing is, finds her still there. Or there again. Sitting on the top step of the back stairs, under the broken light, with the unlit cigarette between her fingers and her eyes on the wall.
 
 He sits down two steps below her. Like Tuesday.
 

@@ -597,7 +597,7 @@ Himeno puts the file down on the corner of the desk.
 
 Very carefully. With both hands. Then she turns round and walks out of the office without saying anything, without waiting for the signature, with her hand over her mouth, and Aki looks at the door she went out of, and at the file, and picks up the file, and follows her.
 
-Mau hears her, a minute later, on the back stairs. Under the broken light. Sitting down hard on a step. Crying, the way she cried in the bar with four stools, both eyes, the one that sees and the one that doesn't.
+Mau hears her, a minute later, on the back stairs. Under the broken light. Sitting down hard on a step. Crying, the way she cried in the bar with four stools, both eyes, the old one and the new one.
 
 Aki's voice. Low. Then nothing. Then Himeno's, muffled, into somebody's shoulder.
 

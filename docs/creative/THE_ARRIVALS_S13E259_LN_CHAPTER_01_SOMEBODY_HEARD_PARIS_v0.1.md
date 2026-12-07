@@ -73,7 +73,7 @@ She smokes for a while without saying anything. He waits. It's been like that wi
 
 “Asked what?” ᴹ
 
-She looks at him sideways through the smoke. Her one eye very bright.
+She looks at him sideways through the smoke. Her eyes very bright.
 
 “France,” says Himeno. ᴴⁱ
 
@@ -97,7 +97,7 @@ Himeno has stopped smoking. The cigarette's burning down between her fingers.
 
 Himeno puts her hand over her mouth.
 
-She sits there on the step with her hand over her mouth and the cigarette burning down to her knuckles and her one eye going bright and wet, and doesn't say anything at all for a moment.
+She sits there on the step with her hand over her mouth and the cigarette burning down to her knuckles and both eyes going bright and wet, the old one and the new one, and doesn't say anything at all for a moment.
 
 “God,” she says, behind her hand. “God, look at her.” ᴴⁱ
 
@@ -139,11 +139,11 @@ He thinks about what she'd have heard, from two turns down, with the rain and th
 
 * * *
 
-*Wednesday, half past twelve. The canteen.*
+*Wednesday, a quarter to one. The canteen.*
 
 By Wednesday lunch the canteen has it.
 
-It's had it since about ten, actually. He could feel it moving round the building all morning, the way you feel weather: a thing being said low on the second floor and lower on the first and then not low at all by the tea urn. By the time he comes in with his tray it's sitting at every table like a centrepiece.
+It's had it since about ten, actually. He could feel it moving round the building all morning, the way you feel weather: a thing being said low on the second floor and lower on the first and then not low at all by the tea urn. By the time he comes down for his ten minutes it's sitting at every table like a centrepiece.
 
 Himeno and the attaché.
 
@@ -187,11 +187,11 @@ Upstairs, the pen starts moving again.
 
 * * *
 
-Himeno comes in at twenty to one.
+Himeno comes in at five to one.
 
 The whole canteen goes quiet.
 
-She stops in the doorway with her tray. She looks round at all of them, one after another, with her one eye. She's not stupid; she's never been stupid. She knows what a canteen sounds like when it's just stopped talking about you.
+She stops in the doorway with her tray. She looks round at all of them, one after another. She's not stupid; she's never been stupid. She knows what a canteen sounds like when it's just stopped talking about you.
 
 “What,” says Himeno. ᴴⁱ
 

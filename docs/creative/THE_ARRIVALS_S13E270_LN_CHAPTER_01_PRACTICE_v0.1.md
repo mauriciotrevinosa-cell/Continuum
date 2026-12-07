@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 77
 **Source episode:** S13E270
-**Continuity state:** Tuesday 22 July, day one hundred and forty-nine. For once he sleeps past six and she doesn't; she lies and watches him for half an hour and then wakes him by reading both sides of the tag out loud. "You were found. That means you're returned": she pins his wrists to the pillow with one hand and decides what's done with him, stopping every time he moves a finger; then sends him for breakfast. At work the canteen has two new things to talk about. Power has told everybody that Makima-san has eight dogs, and the Records table is trying to work out who walks them. And Kobeni and Arai came back from the north holding hands on the platform at Tokyo station, where the clerk with the cousin's cousin saw them. Asked, Arai says "Private family matter," and the canteen gives up. Denji is the happiest anybody has seen him. In the evening, Asakusa: the yukata are ready. The old woman dresses Makima behind a screen, and when she comes out in white cotton with blue hydrangeas and one pink one at the hem, with her hair up, Mau forgets for a moment how to stand. Makima looks at herself in the long mirror for a long time without saying anything. She won't wear it home: "Saturday." But she asks the old woman to teach Mau the obi knot, so that on Saturday he can tie it for her. The old woman teaches him, three times, on Makima, with a look on her face. At home, at eleven, she puts it on again: "Practice. This doesn't count." He ties it. She checks it in the mirror. "Again." He unties it and ties it. The third time she doesn't let him finish.
+**Continuity state:** Tuesday 22 July, day one hundred and forty-nine. For once he sleeps past six and she doesn't; she lies and watches him for half an hour and then wakes him by reading both sides of the tag out loud. "You were found. That means you're returned": she pins his wrists to the pillow with one hand and decides what's done with him, stopping every time he moves a finger; then sends him for breakfast. At work the canteen has two new things to talk about. Power has told everybody that Makima-san has eight dogs, and the Records table is trying to work out who walks them. And Kobeni and Arai came back from the north holding hands on the platform at Tokyo station, where the clerk with the cousin's cousin saw them. Asked, Arai says "Private family matter," and the canteen gives up. Denji is the happiest anybody has seen him. In the evening, Asakusa: the yukata are ready. The old woman dresses Makima behind a screen, and when she comes out in white cotton with blue hydrangeas and one pink one at the hem, with her hair up, Mau forgets for a moment how to stand. Makima looks at herself in the long mirror for a long time without saying anything. She won't wear it home: "Saturday." But she asks the old woman to teach Mau the obi knot, so that on Saturday he can tie it for her. The old woman teaches him, three times, on Makima, with a look on her face. At home, at eleven, she puts it on again: "Practice. This doesn't count." He ties it. She checks it in the mirror. "Again." He unties it and ties it. The third time she doesn't let him finish. At twenty-five past twelve Himeno and Aki walk in on lunch: a salt-baked sea bream from the Shop, chestnut rice, white peaches, and Makima on the corner of his table with her shoes off. Makima tells them to sit ("I'm not sharing you. I'm feeding them."); she moves Himeno off his table ("That's mine"). Aki has no word for it; Himeno says he'll find it at eleven. Mau goes down with them for his ten minutes.
 
 *When: Tuesday, July 22, 1997. Home, Public Safety headquarters, and the yukata shop in Asakusa. Four days before Sumida.*
 
@@ -83,7 +83,67 @@ Afterwards she gets up. She goes to the door. She stops in the doorway, without 
 
 * * *
 
-*Tuesday, half past twelve. The canteen.*
+*Tuesday, twenty-five past twelve. The third floor.*
+
+Himeno doesn't knock properly. She never has. She knocks and opens the door in the same movement, with the Matsushima receipts in one hand and Aki behind her with the Saitama roster, saying “Makima-san, the inn wants—” and stops.
+
+Lunch is out. A sea bream baked whole in a crust of salt, from somewhere the sea is cleaner, already cracked open with the back of a spoon. Rice cooked with chestnuts, though it isn't autumn anywhere in Japan. A bowl of white peaches. And Makima, not at her desk, sitting on the corner of the attaché's little table under the window with her shoes off, eating a peach over his plate, while he holds the plate.
+
+Nobody moves.
+
+Aki looks at the ceiling. Himeno looks at the fish, and at the peach, and at her boss's stockinged feet, and her mouth starts to go at one corner.
+
+Makima doesn't get down off the table.
+
+“Shut the door, Himeno,” she says. ᴹᵏ
+
+Himeno shuts the door.
+
+“Sit down. Both of you.” Makima wipes her fingers on his napkin. “There's too much.” ᴹᵏ
+
+**You invited them,** says Mau, down the link. ᴹ
+
+**I did.** ᴹᵏ
+
+**Two weeks ago lunch was the only hour you didn't have to share me.** ᴹ
+
+**I'm not sharing you,** says Makima. **I'm feeding them. It's different.** ᴹᵏ
+
+Himeno takes the visitor's chair. Aki stands until Mau pulls the spare chair out from the wall for him, and then sits on the front half of it, very straight, as if this were a briefing, and accepts a plate of sea bream as if it were a file.
+
+Himeno doesn't eat straight away. She looks round the office. At the plates, the bowl of peaches, the lacquer, all of it laid out on a desk that has had nothing on it at lunch, as far as anybody in this building knows, for years.
+
+“Where do you *get* this?” she says. ᴴⁱ
+
+“Classified,” says Makima. ᴹᵏ
+
+“Of course it is,” says Himeno, and eats, and closes her eyes, and says something into the rice that might be a prayer.
+
+Halfway through the fish she puts her plate down and goes to perch on the end of the attaché's table, beside the peaches, the way she'd perch on any table in the building.
+
+“Not there,” says Makima pleasantly. ᴹᵏ
+
+Himeno looks at her. At the corner of the table Makima's sitting on. At the end Himeno's sitting on, which is the same table.
+
+“That's mine,” says Makima. ᴹᵏ
+
+Himeno gets up off the table and goes back to the visitor's chair with her plate, and her face does the thing it did on the train on Monday, one woman at another, and she doesn't say a word, and her shoulders don't stop shaking until the peaches.
+
+Aki eats everything on his plate. When he's finished he puts his chopsticks together, and stands, and bows to Makima, correctly.
+
+“Thank you, Makima-san. That was—” He stops. He doesn't have a word for it. He's a man who eats off a canteen tray. ᴬᵏⁱ
+
+“He'll find the word at about eleven o'clock tonight,” says Himeno, at the door. “On the sofa. *It was nice, though.*” ᴴⁱ
+
+Aki does the face. The cat with the cucumber.
+
+At a quarter to one Makima puts her shoes back on.
+
+“Go with them,” she says to Mau. “Ten minutes. Then I want to hear about the canteen.” ᴹᵏ
+
+* * *
+
+*Tuesday, a quarter to one. The canteen.*
 
 The canteen has two new things to talk about.
 
@@ -107,7 +167,7 @@ There's a pause at the Records table while everybody thinks about who Makima-san
 
 **Beru,** says Makima, upstairs. Very level. ᴹᵏ
 
-**Beru,** says Mau, at the end of the long table, eating his rice. ᴹ
+**Beru,** says Mau, at the end of the long table, with his tea. ᴹ
 
 **Her cousin has been talking to Beru.** ᴹᵏ
 

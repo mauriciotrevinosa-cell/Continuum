@@ -201,11 +201,11 @@ In the bedroom he doesn't put her down so much as lie down with her still wrappe
 
 * * *
 
-*Friday, half past twelve. The canteen.*
+*Friday, a quarter to one. The canteen.*
 
 On Friday, the last day, Himeno hands out the plan.
 
-On the back of the menu. She's copied it out six times, in pencil, and she goes round the long table putting one down in front of each of them like a teacher handing back homework.
+On the back of the menu. She's copied it out six times, in pencil, and she goes round the long table putting one down in front of each of them like a teacher handing back homework. She's waited for him. When he comes down for his ten minutes she's sitting with the copies squared in front of her, and she doesn't start until he's sat down.
 
 *Noon: Kobeni + Arai, mat, bank below Kototoi bridge, west side. Sit on it.*
 

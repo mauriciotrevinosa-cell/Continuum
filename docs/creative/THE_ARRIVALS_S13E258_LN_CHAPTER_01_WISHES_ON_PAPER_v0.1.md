@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 64
 **Source episode:** S13E258
-**Continuity state:** Monday 7 July, Tanabata, day one hundred and thirty-four. Still raining. She oversleeps for the first time he's known her and blames the tag. Back at work after Kyoto. Kobeni finds the postcard from Paris in her letterbox before work: the tower on the front; on the back, unsigned, eight dogs, round glasses, a red cap. She puts it in her breast pocket and touches it all day. At the tea urn she says thank you to the floor, to her own shadow, and the shadow doesn't answer. Kishibe's debrief in Makima's office, with Mau against the wall: he goes through the exercise without once mentioning a hand, and at the end, to Denji, "You've improved." Denji doesn't hear another word all day. Makima fixes the team dinner for Friday the eighteenth; Denji hears "Friday". Over the link, all through the debrief, she teases him about last night. Later that morning they lock her office and make love. Mau straightens the room in a blink when Denji comes by, and Denji leaves pleased with himself because he thinks he made Makima laugh. Himeno guesses from Mau's face on the stairs and teases him in private. The canteen woman puts up bamboo for Tanabata, and everyone writes a wish on a strip of coloured paper. Denji: DATE WITH MAKIMA-SAN, and underneath, smaller, *and jam*. Power: a list. Arai: *socks*. Kobeni: *I want to stay.* Aki: *Nobody on this team dies this year.* Himeno reads it and her hand goes to the back of her own neck; she folds hers so nobody can read it and ties it on the top branch. Mau: *Ten past four.* Kishibe reads it and asks what it means, and Mau says it's a time. Makima writes hers last, when the canteen is empty: *Again.* At home she hears the story of the weaver and the herdsman, allowed to cross the river of stars once a year, and is outraged. If it rains on Tanabata they can't cross at all. It's raining. In the shower she takes his watch, reads it (eight minutes left), puts it by the soap: "You did a Devil in four. You can have four of mine." At headquarters at nine exactly; only Kobeni can tell. Her chain has caught in his tag chain overnight; he unhooks them.
+**Continuity state:** Monday 7 July, Tanabata, day one hundred and thirty-four. Still raining. She oversleeps for the first time he's known her and blames the tag. Back at work after Kyoto. Kobeni finds the postcard from Paris in her letterbox before work: the tower on the front; on the back, unsigned, eight dogs, round glasses, a red cap. She puts it in her breast pocket and touches it all day. At the tea urn she says thank you to the floor, to her own shadow, and the shadow doesn't answer. Kishibe's debrief in Makima's office, with Mau against the wall: he goes through the exercise without once mentioning a hand, and at the end, to Denji, "You've improved." Denji doesn't hear another word all day. Makima fixes the team dinner for Friday the eighteenth; Denji hears "Friday". Over the link, all through the debrief, she teases him about last night. Later that morning they lock her office and make love. Mau straightens the room in a blink when Denji comes by, and Denji leaves pleased with himself because he thinks he made Makima laugh. Himeno guesses from Mau's face on the stairs and teases him in private. The canteen woman puts up bamboo for Tanabata, and everyone writes a wish on a strip of coloured paper. Denji: DATE WITH MAKIMA-SAN, and underneath, smaller, *and jam*. Power: a list. Arai: *socks*. Kobeni: *I want to stay.* Aki: *Nobody on this team dies this year.* Himeno reads it and her hand goes to the back of her own neck; she folds hers so nobody can read it and ties it on the top branch. Mau: *Ten past four.* Kishibe reads it and asks what it means, and Mau says it's a time. Makima writes hers last, when the canteen is empty: *Again.* At home she hears the story of the weaver and the herdsman, allowed to cross the river of stars once a year, and is outraged. If it rains on Tanabata they can't cross at all. It's raining. In the shower she takes his watch, reads it (eight minutes left), puts it by the soap: "You did a Devil in four. You can have four of mine." At headquarters at nine exactly; only Kobeni can tell. Her chain has caught in his tag chain overnight; he unhooks them. At the tea urn Mau asks Kobeni up to lunch. Makima minds ("Don't you want to eat with only me?"), allows one hour and the visitor's chair, and makes him say whose he is ("I'm Makima's"). Kobeni eats the Shop's eel and soba; Makima pushes the June strawberries an inch towards her, and wraps the last slice of sweet omelette for Arai. Mau goes down for his ten minutes after.
 
 *When: Monday, July 7, 1997. Tanabata. Home, then Public Safety headquarters, then home. In Kobeni's building, the post comes at half past seven.*
 
@@ -371,7 +371,21 @@ She looks at Mau, then. Just once. Sideways. Her face is red. Her hand is on her
 
 “Dogs are good.” ᴹ
 
-“There's eight,” says Kobeni, and goes red to the ears, and picks up her cup, and goes, very fast, without spilling any of it, and at the canteen door she stops and says without turning round: “The cap's coloured in. It must have taken ages.” ᴷᵒ
+“There's eight,” says Kobeni, and goes red to the ears, and picks up her cup. ᴷᵒ
+
+“Come and have lunch,” says Mau. ᴹ
+
+She stops with the cup halfway to the door.
+
+“Upstairs. Half past twelve.” He fills Makima's cup. “There's always too much.” ᴹ
+
+Kobeni looks at him. Then up, at the ceiling, through two floors, as if she could see the desk on the third from here, and who's sitting at it.
+
+“With—” ᴷᵒ
+
+“With us.” ᴹ
+
+She doesn't say yes. She doesn't say no. She goes, very fast, without spilling any of it, and at the canteen door she stops and says without turning round: “The cap's coloured in. It must have taken ages.” ᴷᵒ
 
 Then she's gone.
 
@@ -382,6 +396,14 @@ He stands at the urn with Makima's cup in his hand.
 **It was the cap.** ᴹ
 
 **I told you she'd notice the cap,** says Makima, very satisfied. **The pen was running out. I went over it four times.** ᴹᵏ
+
+A pause.
+
+**And you've asked her to lunch,** says Makima. Very level. ᴹᵏ
+
+**I have.** ᴹ
+
+**We'll discuss it.** ᴹᵏ
 
 He's still got that smile on the first turn of the stairs when he comes round the corner into Himeno. She's on her way down with a cigarette behind her ear. She takes one look at him and stops.
 
@@ -407,9 +429,115 @@ He makes the mistake of looking back. She's smiling into her cup now. He tries t
 
 * * *
 
-*Monday afternoon. The canteen.*
+*Monday, twenty past twelve. The third floor.*
 
-At lunch there's bamboo in the canteen.
+She waits until the door's shut.
+
+“You asked her,” says Makima. ᴹᵏ
+
+She's at her desk, with her pen still moving, not looking up. He's at the little table under the window, where he's been thinking since eleven about what Kobeni could eat without being frightened of it.
+
+“She thanked her shadow,” says Mau. ᴹ
+
+The pen stops.
+
+“That's not a reason.” ᴹᵏ
+
+“She's eaten at the far end of that table on her own every day since March.” ᴹ
+
+“So did I,” says Makima. “At this desk. Until you.” She puts the pen down. She still doesn't look at him. “Lunch is the only hour in this building when I don't have to share you with anybody. Not the Division. Not Kishibe. Not the sixth floor. Not a train.” A pause. “Don't you want to eat with only me?” ᴹᵏ
+
+Down the link it isn't a question. It's something sitting with its arms folded.
+
+He gets up. He goes round the desk, and turns her chair, and crouches in front of it so that his face is lower than hers.
+
+“Every other day,” he says. “And every day after. Today she said thank you to a shadow, and nobody heard it but me.” ᴹ
+
+She looks at him for a long time.
+
+“One hour,” says Makima. ᴹᵏ
+
+“One hour.” ᴹ
+
+“And she sits in the visitor's chair. Not at your table.” ᴹᵏ
+
+“The visitor's chair.” ᴹ
+
+“Fine.” She picks the pen back up, and puts it down again, because she hasn't finished. She takes hold of his tie, the way she does. “Whose are you?” ᴹᵏ
+
+“Yours.” ᴹ
+
+“Properly.” ᴹᵏ
+
+“I'm yours,” says Mau. “I'm Makima's.” ᴹ
+
+She lets go of the tie and smooths it flat with the side of her hand, carefully, as if she's putting it back where it lives.
+
+“Open the Shop,” she says. ᴹᵏ
+
+* * *
+
+Kobeni knocks at half past twelve exactly. Two small knocks.
+
+She comes in as if the carpet might be mined. She's brushed her hair since eleven. She's holding a paper bag from the bakery by the station with one bun in it, in case, Mau understands, this turns out to be a mistake and she has to eat something afterwards on the back stairs.
+
+Then she sees the desk.
+
+He's put it all on Makima's desk, because it's the biggest thing in the room. A lacquered box of eel over rice, from somewhere the eel is better than anywhere in Japan, still steaming under the lid. Cold soba on a bamboo tray, with the dipping sauce in three little blue cups. Rolled omelette, cut in thick slices, the sweet kind, the kind you'd have had in a school lunchbox if somebody at home had loved you. And a white dish of tiny wild strawberries, from somewhere it's always June, which Makima has already moved to her own side of the desk.
+
+Kobeni stands in the doorway with her bun.
+
+“Sit down, Kobeni,” says Makima. The top-floor voice, but only just. “The visitor's chair.” ᴹᵏ
+
+Kobeni sits on the very edge of the visitor's chair with the bag on her knees.
+
+Nobody says much. Kobeni eats the soba as if somebody's going to take it away, very quietly, with her elbows in. Then the eel. Halfway through the eel she stops, with the chopsticks in the air, and looks at the box.
+
+“Where's this *from*?” she says, very small. ᴷᵒ
+
+“Classified,” says Makima. ᴹᵏ
+
+Kobeni nods, as if that's a perfectly normal answer to a question about eel, and eats the rest of it.
+
+Makima puts a slice of omelette on her plate without asking. Then another. Kobeni looks at it, and at Makima, and goes red, and eats it.
+
+At twenty to one Makima pushes the strawberries an inch across the desk. Not all the way. An inch.
+
+Kobeni takes one. Mau watches her decide whether it's allowed, and eat it, and go completely still with her eyes shut.
+
+“They're from June,” says Makima. ᴹᵏ
+
+“It's July,” says Kobeni. ᴷᵒ
+
+“Not where they're from.” ᴹᵏ
+
+At a quarter to one Kobeni stands up and bows, too low, and thanks Makima, and thanks the attaché, and very nearly thanks the desk. At the door she stops, with the empty bakery bag in her hand.
+
+“Could I—” She looks at the last slice of omelette. “For Arai-san. He's never had the sweet kind.” ᴷᵒ
+
+Makima wraps it herself, in a napkin, folded at the corners, and holds it out across the desk.
+
+“For Arai-san,” says Makima. ᴹᵏ
+
+Kobeni goes red from her collar to her hair, takes it in both hands, and goes.
+
+Makima waits until the footsteps are on the stairs.
+
+“The visitor's chair,” she says, “was the right decision.” ᴹᵏ
+
+“It was.” ᴹ
+
+“She ate all the eel.” ᴹᵏ
+
+“She did.” ᴹ
+
+“Go and keep an eye on them,” says Makima, and pulls the strawberries back to the middle of her desk. “Ten minutes. I'm counting.” ᴹᵏ
+
+* * *
+
+*Monday, a quarter to one. The canteen.*
+
+When he comes down, a minute behind Kobeni, there's bamboo in the canteen.
 
 The canteen woman has put it up in the corner by the window, in a bucket of stones: a long green branch nearly to the ceiling, with leaves, dripping a little from the rain it came in out of. On the table beside it there's a tin of pens and a stack of paper strips, red and blue and yellow and green and white, each one with a hole punched in the top and a loop of thread through the hole.
 
@@ -445,7 +573,7 @@ He ties it on at the very top of the bamboo, standing on a chair, with the cante
 
 At the table, Himeno looks at the yellow strip. She doesn't say anything. She picks up her chopsticks and puts them down again.
 
-**She's going to say something,** says Mau, down the link. He's at the end of the table with his tray, beside Arai. Makima isn't in the canteen; Makima is upstairs, at her desk, eating nothing, the way she does, and listening to all of it through him. ᴹ
+**She's going to say something,** says Mau, down the link. He's at the end of the table with a cup of tea, beside Arai, for his ten minutes. Makima is upstairs at her desk with the last of the strawberries, listening to all of it through him. ᴹ
 
 **She won't,** says Makima. **She told Aki on the stairs, the day of the gossip. "We're going to have to be better at this." She meant herself.** ᴹᵏ
 
@@ -519,7 +647,7 @@ Then the one beside Aki's.
 
 “*Ten past four*,” Kishibe reads, out loud. ᴷⁱ
 
-He turns round. The attaché is at the end of the table with his tray.
+He turns round. The attaché is at the end of the table with his cup.
 
 “What's ten past four?” says Kishibe. ᴷⁱ
 
@@ -543,7 +671,7 @@ Upstairs, at her desk, Makima laughs.
 
 Not out loud. Down the link. All of it, the whole of it, like a bell.
 
-**Both,** she says. **Oh, I'm going to keep you.** ᴹᵏ
+**Both,** she says. **Oh, I'm going to keep you.** A pause. **Upstairs. You're four minutes over.** ᴹᵏ
 
 * * *
 

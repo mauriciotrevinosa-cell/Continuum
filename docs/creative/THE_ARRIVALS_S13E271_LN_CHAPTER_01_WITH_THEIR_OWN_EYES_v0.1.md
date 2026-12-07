@@ -61,11 +61,13 @@ By ten the first floor knows: the chief was forty minutes late, the third time t
 
 * * *
 
-*Wednesday, half past twelve. The canteen.*
+*Wednesday, a quarter to one. The canteen.*
 
 Himeno organises Sumida in the canteen.
 
-She has a pencil and the back of a menu, and she's sitting at the head of the long table with her cigarette behind her ear and her one eye narrowed, like a general.
+She has a pencil and the back of a menu, and she's sitting at the head of the long table with her cigarette behind her ear and her eyes narrowed, like a general.
+
+Mau, down for his ten minutes, has a cup of tea at the other end. Upstairs, Makima has the last of the peaches and all of this through him.
 
 “A million people,” she says. ᴴⁱ
 

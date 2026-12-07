@@ -365,7 +365,7 @@ She turns round and leans against the door and looks at him.
 
 “Lunch,” says Makima. ᴹᵏ
 
-“I'll go down and—” ᴹ
+“I'll open the—” ᴹ
 
 “No,” she says. ᴹᵏ
 

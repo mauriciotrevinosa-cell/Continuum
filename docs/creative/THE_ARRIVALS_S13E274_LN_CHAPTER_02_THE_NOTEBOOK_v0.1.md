@@ -401,7 +401,7 @@ The boy in the glass doesn't say anything back.
 
 Himeno comes at seven.
 
-She comes up the stairs with a bag of beer and a bag of snacks and her one eye bright and her mouth already open to say something loud, and she comes in, and sees Denji on the sofa, and shuts it.
+She comes up the stairs with a bag of beer and a bag of snacks and her eyes bright and her mouth already open to say something loud, and she comes in, and sees Denji on the sofa, and shuts it.
 
 He doesn't look at her.
 

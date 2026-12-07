@@ -227,7 +227,7 @@ Makima opens her eyes.
 
 On the other side of the tub, Kobeni goes rigid.
 
-Himeno opens her one eye.
+Himeno opens one eye.
 
 “Denji says,” says Power, “that you had to be somewhere at ten o'clock on Sunday. After the cinema. And nobody knew where. And I said it is your dog. Because dogs must be fed at ten or they die. And everybody laughed.” She looks at Makima, fiercely, from about six inches away, with her wet hair in her face and her horns dripping. “But I am right. Am I right? Do you have a dog?” ᴾᵒ
 

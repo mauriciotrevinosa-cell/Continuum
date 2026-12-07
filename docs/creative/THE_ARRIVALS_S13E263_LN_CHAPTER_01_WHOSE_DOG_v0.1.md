@@ -45,6 +45,8 @@ She hits him with a pillow. Then she gets out of bed and stands in the grey ligh
 
 Denji tells the canteen about the date in pieces.
 
+Today she sends Mau down at half past twelve, with lunch half eaten on the desk upstairs and his tea in his hand. She went to the cinema with Denji yesterday. She wants to hear what he tells them, and she wants to hear it through Mau.
+
 He doesn't tell it all at once. He can't. It comes out of him in bits all through lunch, as if he's got too much of it inside him to get it out of any one door. Power asks about the films, so he tells her about the building that blew up in the first one, and then the second building. The canteen woman asks him what he ate, so he tells her about the melon soda, which was green, with a cherry, and he takes the cherry stalk out of his shirt pocket to show her. He's still got it. He's going to keep it.
 
 “We both cried,” he says. ᴰᵉ

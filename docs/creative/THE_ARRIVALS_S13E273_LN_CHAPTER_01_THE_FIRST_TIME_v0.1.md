@@ -359,7 +359,7 @@ Her voice isn't steady.
 
 The others come to the mat from six.
 
-Himeno first. In a yukata so dark blue it's almost black, with morning glories on it, white and pale purple, climbing up from the hem, and an obi the colour of a plum. Her hair up. Her eyepatch, tonight, black silk to match. She's dragging Aki by the sleeve.
+Himeno first. In a yukata so dark blue it's almost black, with morning glories on it, white and pale purple, climbing up from the hem, and an obi the colour of a plum. Her hair up, with a black silk ribbon in it to match. She's dragging Aki by the sleeve.
 
 Aki's in grey. Plain grey, with a darker grey obi, the kind of yukata a man wears who's been told he has to wear a yukata and has chosen the one least likely to be noticed. He looks very handsome in it and doesn't know, and Himeno knows, and keeps looking at him sideways, and he keeps not noticing.
 
@@ -423,7 +423,7 @@ And has nothing to say.
 
 Nothing at all. For the first time anybody on that mat can remember.
 
-She just looks. And her one eye goes bright. And she puts her hand, very slowly, without deciding to, over her mouth.
+She just looks. And her eyes go bright. And she puts her hand, very slowly, without deciding to, over her mouth.
 
 “Good evening, Himeno,” says Makima. ᴹᵏ
 

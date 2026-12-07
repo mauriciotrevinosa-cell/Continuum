@@ -489,11 +489,11 @@ Kobeni looks at her.
 
 On the other side of the mat, Himeno has sat up.
 
-She's sitting on the mat with Aki's arm round her and her hair coming down and her eyepatch a little crooked, looking at Kobeni, and at Makima, and at Mau, with her one eye.
+She's sitting on the mat with Aki's arm round her and her hair coming down and her ribbon a little crooked, looking at Kobeni, and at Makima, and at Mau, with both eyes.
 
 It's the face of a dog that's been left outside a shop.
 
-She doesn't say anything. She just looks at them. With her mouth turned down at the corners. With her one eye enormous.
+She doesn't say anything. She just looks at them. With her mouth turned down at the corners. With her eyes enormous.
 
 Makima looks at her for a long moment.
 

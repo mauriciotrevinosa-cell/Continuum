@@ -43,7 +43,7 @@ He comes up the narrow stairs of the yakiniku place in Shinjuku at eight o'clock
 
 And stops.
 
-It's a long room with a low table, and a grill set into the middle of the table, already hot, already smoking a little, and round it on cushions, the whole Special Division. Aki at one end, with a beer. Himeno beside him, with a beer and a cigarette and her one eye very bright. Kobeni and Arai, side by side, Kobeni already pink from the heat of the grill. Power, with her elbows on the table and Meowy in her lap and her mouth slightly open at the plate of raw beef in front of her as if it were a religious experience.
+It's a long room with a low table, and a grill set into the middle of the table, already hot, already smoking a little, and round it on cushions, the whole Special Division. Aki at one end, with a beer. Himeno beside him, with a beer and a cigarette and her eyes very bright. Kobeni and Arai, side by side, Kobeni already pink from the heat of the grill. Power, with her elbows on the table and Meowy in her lap and her mouth slightly open at the plate of raw beef in front of her as if it were a religious experience.
 
 The attaché, at the other end, in his dark glasses, sitting very straight.
 
@@ -337,7 +337,7 @@ She steps into the doorway.
 
 And the room looks at her.
 
-All of them. A man with a ponytail and a beer. A woman with an eyepatch and a cigarette. A small woman with brown hair, very pink. A man with a kind, square face. A girl with horns, which she notes, and files, and doesn't let reach her face. All of them turning on their cushions round the grill to look at the girl in the doorway.
+All of them. A man with a ponytail and a beer. A woman with a cigarette behind her ear and a beer. A small woman with brown hair, very pink. A man with a kind, square face. A girl with horns, which she notes, and files, and doesn't let reach her face. All of them turning on their cushions round the grill to look at the girl in the doorway.
 
 And at the far end of the table, by the window, a woman with red hair, in a plain white shirt, with her hands folded on the table.
 
@@ -357,7 +357,7 @@ Then she can. She smiles at the room. The good smile.
 
 “Hello,” she says. “Sorry. He said there was too much meat.” ʳᶻ
 
-“There's always too much meat,” says the woman with the eyepatch. “Sit down, sit down. Next to Denji-kun. Denji-kun, move up. Power, give her your cushion.” ᴴⁱ
+“There's always too much meat,” says the woman with the cigarette. “Sit down, sit down. Next to Denji-kun. Denji-kun, move up. Power, give her your cushion.” ᴴⁱ
 
 “No,” says the girl with horns. ᴾᵒ
 
@@ -397,7 +397,7 @@ Under the table, in the shadow of her own body on the tatami, something she can'
 
 The girl is charming.
 
-She's charming to everybody. She's very good at it. She laughs at the woman with the eyepatch's jokes, the big laugh, the one like something going off. She asks the man with the square face what he does, and listens, and asks another question. She tells the girl with horns that her cat is beautiful, which is the right thing, and the girl with horns stops growling for nearly a minute. She lets the boy put meat on her plate. She eats it. She says it's the best thing she's ever tasted, and it might be.
+She's charming to everybody. She's very good at it. She laughs at the woman with the cigarette's jokes, the big laugh, the one like something going off. She asks the man with the square face what he does, and listens, and asks another question. She tells the girl with horns that her cat is beautiful, which is the right thing, and the girl with horns stops growling for nearly a minute. She lets the boy put meat on her plate. She eats it. She says it's the best thing she's ever tasted, and it might be.
 
 She doesn't look at the woman at the end of the table.
 
@@ -459,7 +459,7 @@ Just stops. Like a hand being taken off the back of her neck.
 
 She stands on the corner and breathes.
 
-She looks back. Up the lane. At the lit window of the yakiniku place, with the steam on the glass and the shapes behind it. She can see the boy's shape, back at the table. The woman with the eyepatch. The girl with horns. At the far end, the woman with the red hair. And, beside the window, a tall shape in dark glasses, eating, not looking at anything.
+She looks back. Up the lane. At the lit window of the yakiniku place, with the steam on the glass and the shapes behind it. She can see the boy's shape, back at the table. The woman with the cigarette. The girl with horns. At the far end, the woman with the red hair. And, beside the window, a tall shape in dark glasses, eating, not looking at anything.
 
 Nobody.
 

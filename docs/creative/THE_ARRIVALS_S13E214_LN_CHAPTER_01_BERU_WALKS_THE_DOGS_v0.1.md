@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 11
 **Source episode:** S13E214
-**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday: Aki rings about the bench and Mau answers; Mau says Aki must know; Makima: most likely, but he won't say anything; then "my floor": Mau plays offended ("I see how it is, I'm just your attaché who answers the phone") and takes Tiramisu for a walk to think; her revenge with the forgotten wet towel (my bed, my blanket, all of it, for four minutes); her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Nights together on Wednesday (the gardener), Friday (she takes the watch off him with the glasses), Saturday and Sunday (the bath).
+**Continuity state:** Monday 7 to Sunday 13 April, days forty-three to forty-nine, a vignette for every day. Tuesday: I love you during a call with Kyoto; she answers by ordering lunch and eating the eel off the top. Thursday morning: a paper bag from the ironmonger's at Beru's place; Makima, to her tea: "Gardeners wear gloves... Monsters don't wear gloves." Beru works his claws into them, kneels to her, "My lady"; she says she'll find bigger ones and never does; he never takes them off (Mau mends them in June). Thursday night: Aki rings about the bench and Mau answers; Mau says Aki must know; Makima: most likely, but he won't say anything; then "my floor": Mau plays offended ("I see how it is, I'm just your attaché who answers the phone") and takes Tiramisu for a walk to think; her revenge with the forgotten wet towel (my bed, my blanket, all of it, for four minutes); her mock-offence arrives in him as his own and he apologises before she speaks. Friday: she gives him a watch and insists it isn't a present. Saturday: rain and drivers. Monday: Kobeni is commended for taking Sawatari; she doesn't know where to put her face; Mau leaves a box of the good sweets on her desk with no note. Wednesday: with the Devil-heart cover filed upstairs, Makima lets one of the shadows be seen. Beru takes the eight dogs out at six in the morning, the street wakes up, and Makima has to explain to a neighbour and then to a patrolman. Sunday: golf for the first time (Mau is terrible at it and delighted), then the Argentine Grand Prix on tape. Nights together on Wednesday (the gardener), Friday (she takes the watch off him with the glasses), Saturday and Sunday (the bath).
 
 *When: Monday, April 7, 1997. Public Safety headquarters.*
 
@@ -169,7 +169,47 @@ Afterwards, asleep, he can feel her still laughing about it in her dreams.
 
 * * *
 
-*Thursday, April 10. Home.*
+*Thursday, April 10. Home. Seven in the morning.*
+
+Beru is waiting in the kitchen when they come in for breakfast, the way he waits every morning now, very straight, by the table, with the eight leads coiled over one forearm.
+
+On the table, in front of his place, there's a paper bag from the ironmonger's on the corner.
+
+Makima doesn't say anything about it. She pours the tea. She sits down. She looks at the bag, and then at Beru, and waits.
+
+Beru looks at Mau.
+
+“It's not from me,” says Mau. ᴹ
+
+Beru opens the bag. Carefully, with the tips of his claws, the way he picked up the rolls in the street. Inside, folded together, there's a pair of gardening gloves. Thick dark cloth, with leather on the palms, the biggest size the ironmonger had, which he had to go into the back to find.
+
+Beru holds them up. They hang from his claws like something very small.
+
+“Gardeners wear gloves,” says Makima, to her tea. ᴹᵏ
+
+Nobody says anything.
+
+“So nobody else asks,” she says. “A child at a gate. Anybody.” She drinks. “Monsters don't wear gloves.” ᴹᵏ
+
+Beru looks at the gloves for a long time.
+
+Then he puts them on. Slowly. One, and then the other, working his claws into the fingers, which are much too short, so that the cloth stretches tight across the black of him and the leather palms creak. When he's done he holds both hands out in front of him and looks at them. Two dark gloved hands, at the ends of a long black carapace, that could belong, if you didn't look up, to a very tall man who spends a great deal of time in the earth.
+
+He goes down on one knee on the kitchen floor.
+
+Not to Mau. To her. The low bow, the one he gives to nobody else.
+
+“My lady,” says Beru. ᴮᵉ
+
+Makima looks at him over the top of her cup. Her face is the top floor. Down the link it isn't anything like the top floor.
+
+“They're a little small,” she says. “I'll find bigger ones.” ᴹᵏ
+
+She never does. He wears those. He takes them off for nothing, not for the dogs, not for the rain, not even when they go through at the fingertips in June and she offers again and he declines, gravely, on one knee, and Mau mends them in the palm of his hand while Beru stands perfectly still and watches every stitch.
+
+* * *
+
+*Thursday, April 10. Home. Evening.*
 
 He leaves a wet towel on the bed.
 

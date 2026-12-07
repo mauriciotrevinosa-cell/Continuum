@@ -728,6 +728,14 @@ Mauri lo encontró al leer la tina (V89 #74). La escena dejó fuera las cicatric
 - **El link y la comida.** Se sintió como regresar al punto A después de estar ya en el punto D. Se revisan capítulo por capítulo.
 - **Forma.** Se pueden partir capítulos, hacer más o extenderlos: la historia dicta. Lo único que sobra es repetir el mismo golpe ("sintió algo pesado") tres o cuatro veces. Mauri se salta esas líneas.
 
+### Después de la pelea del 28 (Mauri, 2026-12-07)
+- **La pelea.** Mau se queja por miedo y por malentender lo que le llegó por el link. Makima es la que se rompe, y él le demuestra que está equivocada. Él entiende todo en la oficina en cuanto ella se lo explica. Llevársela a casa es para calmarla, chiflarla, consentirla y demostrarle que no se va a ir.
+- **El miedo de perderlo no se achica: crece.** Entre más lo ama, más miedo tiene. Ese nudo lo carga hasta los internacionales y ahí explota: Mau con una hemorragia, la gente queriendo matarlo, él que derrotó a Pochita.
+- **Pochita se le va quedando atrás.** Nunca fue amor: era una obsesión por conseguir lo que deseaba. En Mau encontró lo que siempre quiso: alguien a su nivel (él es más fuerte), que no puede controlar y que aun así decidió quedarse, a pesar de su lado feo y de lo que le hizo. La vio en un cuarto meses atrás y le dio el mundo.
+- **Después de este arco: encimosa, cariñosa y posesiva, a niveles cabrones.** Ya no esconde nada ni se guarda nada, porque él le dijo que se quiere casar con ella y la describió. Hasta que deje de ser solo por la cobertura.
+- **Su duda nueva:** si ya se quiere casar con ella, ¿por qué no le pide matrimonio?
+- **Lo que se dicen.** Él promete que no van a volver a pelear así, porque ya entiende algo que no había entendido. Ella: "ves, fue tu culpa", y se ríe; tal vez lo vuelva a hacer, porque no sabe nada de esto. Él: aquí va a estar, haciéndola burrito y diciéndole que es una tonta si cree que la va a dejar. Ella: se ganó hacerla burrito en otras ocasiones.
+
 ### La comida arriba, otra vez
 A Mauri todavía no le llega el cambio de Makima a empalagosa y posesiva. Siente que Mau sigue bajando demasiado al comedor. Entra en la misma reescritura: revisar todo el tramo, no solo las escenas que se tocaron en 7190a6c6.
 

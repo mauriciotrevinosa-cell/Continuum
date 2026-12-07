@@ -745,6 +745,7 @@ A Mauri todavía no le llega el cambio de Makima a empalagosa y posesiva. Siente
   - El Devil pregunta si lo perdonará. Mau: si le dice quién hizo el contrato, le dará una muerte rápida y sin sufrimiento.
   - Pausas: Mau guarda la esfera en su inventario y luego mira a todos.
   - El Devil señala a Cross y empieza a decir "Yukki…". Antes de que termine, Mau dice "bang". De Cross solo queda la mano que sostiene su hija.
+- **Mau y Yuka (Mauri, mismo día).** Mau le dice cosas fuertes a Yuka: cómo pudo tener una hija con él. Ella: porque él sí estaba. Y eso pega. Cuando el Devil señala a Cross, Yuka hasta lo defiende, pero Mau ya no escucha: tiene a Makima muerta en las manos y un mundo de recuerdos.
 - **El borrado.** Cuando la casa intenta algo, Mau saca la motosierra y se come al Reality Devil. Regresa solo al momento antes de que el Reality Devil actúe, y es el único que recuerda todo: la vida en Reality y lo que pasó al regresar.
 - **Lo que esto resuelve:**
   - Por qué solo Mau conserva los recuerdos: es el borrado de lo que se come.

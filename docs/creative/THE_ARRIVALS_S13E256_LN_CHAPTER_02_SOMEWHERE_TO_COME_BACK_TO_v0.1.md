@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 62
 **Source episode:** S13E256
-**Continuity state:** Friday 4 and Saturday 5 July, days one hundred and thirty-one and one hundred and thirty-two. Runs alongside Chapter 61 (Kyoto, the same hours). Friday: nobody in Tokyo. She sleeps till nine, sends him for breakfast from the shower, and wears his shirt all day. On the third floor she practises with the chipped cup and fails, closer each time. He checks the six soldiers on the train to Kyoto every hour without meaning to; she teases him that he's checking on them the way he checked on her in March. Afternoon on the rolled-out rug under the arched windows, the rain on the glass, the first time the room is used for what it's going to be for. At eleven at night, one last try. And Mau goes: down the link she feels all of him go four hundred kilometres west into a dark ravine, into Kobeni's shadow, into a hand. The room goes thin without him. She lets go of the cup without thinking, the way she let go of the vase, and it stands on the air. It stays there as long as he's gone. When he comes back it's still there, and she keeps it there on purpose, five seconds, ten, and sets it down. A drop of blood on her lip; he wipes it off with his thumb. A hand, one second, Kobeni didn't scream; nobody died; he didn't go to Kyoto. Both orders. Ciel, inside: it answers when she's holding something up for somebody else. "You were holding them," says Makima. "I was holding the room. So you'd have somewhere to come back to." Saturday: she does it again, on purpose, thinking of him at the door. Kishibe telephones at seven: eleven to nine. And then, after a pause: "Tell him thanks." She says she'll tell him. At midday she puts on an old French record and teaches him to dance; he watches her feet once and leads; on every turn a button of the shirt she's wearing comes undone, and she dances the rest of the record in nothing, until they end up on the rug with the needle going round in the last groove.
+**Continuity state:** Friday 4 and Saturday 5 July, days one hundred and thirty-one and one hundred and thirty-two. Runs alongside Chapter 61 (Kyoto, the same hours). Friday: nobody in Tokyo. She sleeps till nine, sends him for breakfast from the shower, and wears his shirt all day. On the third floor she practises with the chipped cup and fails, closer each time. He checks the six soldiers on the train to Kyoto every hour without meaning to; she teases him that he's checking on them the way he checked on her in March. Afternoon on the rolled-out rug under the arched windows, the rain on the glass, the first time the room is used for what it's going to be for. At eleven at night, one last try. And Mau goes: down the link she feels all of him go four hundred kilometres west into a dark ravine, into Kobeni's shadow, into a hand. The room goes thin without him. She lets go of the cup without thinking, the way she let go of the vase, and it stands on the air. It stays there as long as he's gone. When he comes back it's still there, and she keeps it there on purpose, five seconds, ten, and sets it down. A drop of blood on her lip; he wipes it off with his thumb. A hand, one second, Kobeni didn't scream; nobody died; he didn't go to Kyoto. Both orders. Ciel, inside: it answers when she's holding something up for somebody else. "You were holding them," says Makima. "I was holding the room. So you'd have somewhere to come back to." Saturday: she does it again, on purpose, thinking of him at the door. Kishibe telephones at seven: eleven to nine. And then, after a pause: "Tell him thanks." She says she'll tell him. At midday she puts on an old French record and teaches him to dance; he watches her feet once and leads; on every turn a button of the shirt she's wearing comes undone, and she dances the rest of the record in nothing, until they end up on the rug with the needle going round in the last groove. After the dance they make love on the living-room rug with the needle in the last groove; she puts on his white shirt afterwards (the one she wears on the third floor).
 
 *When: Friday, July 4, 1997. Home. At the same hours, on a hillside north of Kyoto, the Tokyo team are in the woods (Chapter 61).*
 
@@ -99,6 +99,12 @@ She dances the rest of the record with nothing on at all, in the grey light, bar
 
 The song ends. The needle runs on into the last groove and goes round, and round, crackling, for a very long time before either of them notices, because by then they're on the rug as well, and she's taken his shirt back, and his trousers, and everything, and the dogs have gone to the kitchen.
 
+They make love there with the needle still going round in the last groove, slowly, the way they danced, her hands on his face the whole time so he can't look anywhere else. Afterwards she lies on him with her ear on his chest and lets the record crackle. When she finally gets up to lift the needle she takes his other shirt off the back of the chair on the way, the white one, and buttons it to the middle, and comes back and lies down on him again in it.
+
+“That one's mine as well,” he says. ᴹ
+
+“Everything's mine on a Friday,” says Makima. ᴹᵏ
+
 * * *
 
 *Afternoon. The third floor.*
@@ -169,8 +175,6 @@ Then she has him on his back, with her thighs braced either side and a hand flat
 
 They make love on the rug. Later he goes looking for the shirt and finds it half under the cup. He gets the cloth free without tipping it. Makima gets up onto one elbow long enough to use the clean sleeve to wipe her hand and then holds it in front of him.
 
-She falls asleep saying it. She gets as far as *I love* and then she's gone, mid-word, and he finishes it for her, quietly, into her hair.
-
 “Which of us has to do the laundry?” ᴹᵏ
 
 “You said this room was ours.” ᴹ
@@ -184,6 +188,8 @@ He puts it out of reach and lies back down on the wrong end of the rug, where th
 “The room?” ᴹ
 
 “The room.” She looks at the arched windows. “I didn't know. All those years. I came up once and stood here and couldn't think of anything.” She's quiet. “It was for this. I just didn't have it yet.” ᴹᵏ
+
+She falls asleep saying it. She gets as far as *I love* and then she's gone, mid-word, and he finishes it for her, quietly, into her hair.
 
 * * *
 

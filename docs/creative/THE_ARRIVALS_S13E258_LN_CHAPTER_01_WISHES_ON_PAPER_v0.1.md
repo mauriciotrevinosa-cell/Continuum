@@ -271,7 +271,7 @@ Makima turns the watch over. “Finished.” ᴹᵏ
 
 They make love with the latch in.
 
-Later she writes it on his chest with her finger, slowly, in the dark, one stroke at a time, and makes him guess. He guesses on the first stroke. She does the whole thing anyway.
+Before either of them moves she writes it on his chest with her finger, under the open shirt, one stroke at a time, and makes him guess. He guesses on the first stroke. She does the whole thing anyway.
 
 Afterwards Makima has a hand on his back and the other one on the edge of the desk, where the wood has pressed a line into the side of her leg. Mau lays his thumb in it and feels her thigh twitch under his hand.
 

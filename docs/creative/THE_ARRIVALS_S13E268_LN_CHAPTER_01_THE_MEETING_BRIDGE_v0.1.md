@@ -429,7 +429,7 @@ He pulls her back up when she asks him to. His face is very near hers then. She 
 
 They make love quietly, with the sea going on underneath the window. Afterward she draws the quilt up over him. His shoulders are cold. She presses the heel of her hand against the one he was lying on and holds it still while he gets warmer. Then she remembers the paper door and looks at it herself. It has stayed closed. She can whisper what she wants to say without stopping to see if anybody else heard.
 
-Up in the room after the bath, still warm from the cedar, she says it with her mouth against his wet hair: *I love you, you terrible man, you beg beautifully.*
+She says it first with her mouth against his hair, where nobody could hear it if they tried: *I love you, you terrible man.*
 
 “For somebody,” she says, so softly that the paper walls don't hear it and Himeno doesn't and nobody does but him. ᴹᵏ
 

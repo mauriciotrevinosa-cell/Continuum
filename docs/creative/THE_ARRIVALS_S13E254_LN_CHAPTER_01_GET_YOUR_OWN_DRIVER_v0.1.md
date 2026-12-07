@@ -325,7 +325,7 @@ She puts a finger in his waistband. “It can wait.” ᴹᵏ
 
 He gives her a little lift by the waist to get her back up beside him. The pillow is so much wider than the one in Paris that she can settle on her side and find his mouth without either of them having to move an elbow. His thumb is still on her waist when she takes it and draws it forward. He feels her go quiet as she finds exactly the right pressure. They make love in their own bed in Tokyo, at three in the morning with her body sure it's still in Paris.
 
-“Say it,” she says, afterwards, at three in the morning. He says it. “Again.” He says it again. He can feel her counting. At seven she's satisfied, and falls asleep at eight. ᴹᵏ
+“Say it,” she says, while she's still out of breath. He says it. “Again.” He says it again. He can feel her counting. At seven she's satisfied, for now. ᴹᵏ
 
 Afterwards she lies there wide awake on his chest. The clock in the kitchen hasn't got any louder. They just have time to listen to it again. He strokes the side of her face twice, putting the same piece of hair back twice, and she catches his hand on the third pass so she can turn her mouth into it. His stomach goes again.
 

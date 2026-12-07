@@ -423,7 +423,7 @@ He kisses her neck again, from in front this time, where she can turn into it an
 
 They make love. She says *again* once more, and then laughs a little when he lifts his head, because they both know what she means this time.
 
-“*If found*,” she says, and then finishes it differently, very low, looking down at him: “I love you. Return to me.” ᴹᵏ
+“*If found*,” she says, and then finishes it differently, very low, looking up at him: “I love you. Return to me.” ᴹᵏ
 
 * * *
 

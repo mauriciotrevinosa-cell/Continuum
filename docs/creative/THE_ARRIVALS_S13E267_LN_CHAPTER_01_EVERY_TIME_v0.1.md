@@ -213,6 +213,12 @@ She's never done this. Not with anybody. Not with people from work, in a bath, w
 
 Then she steps in. Sits down. Up to her shoulders. And closes her eyes.
 
+She doesn't take the necklace off. She never does. Nobody in this bath has ever seen her in anything but a high collar, and now they see it: a thin chain, and a red stone the shape of a drop, lying wet in the hollow of her throat, the only colour in the whole cedar room that isn't the light.
+
+Himeno opens her eyes, and looks at it, and closes them again, smiling at nothing.
+
+Kobeni looks at it once. Then, very carefully, at the islands.
+
 Nobody says anything for a minute.
 
 The bay. The light. The water lapping at the rocks under the floor.

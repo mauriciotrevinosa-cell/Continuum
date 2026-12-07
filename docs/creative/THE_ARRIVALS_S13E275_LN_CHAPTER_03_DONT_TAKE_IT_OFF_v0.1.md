@@ -513,7 +513,7 @@ Not the crying. Under it. Short and high and fast, catching at the top every tim
 
 To the chain under her collar.
 
-She pulls it out. The red stone, warm from her skin, the one he made for her because she looked at it for two seconds at a gala and stopped. She hasn't taken it off since June. Not to sleep, not in the bath at Matsushima, not once. Now her fingers are at the back of her neck, at the clasp, shaking so hard they can't find it. She finds it. She loses it. She finds it again and pulls, and the chain cuts into the side of her neck, and she doesn't stop.
+She pulls it out. The red stone, warm from her skin, the one he made for her because she looked at it for two seconds at a gala and stopped. She hasn't taken it off since May. Not to sleep, not in the bath at Matsushima, not once. Now her fingers are at the back of her neck, at the clasp, shaking so hard they can't find it. She finds it. She loses it. She finds it again and pulls, and the chain cuts into the side of her neck, and she doesn't stop.
 
 She's trying to give it back.
 

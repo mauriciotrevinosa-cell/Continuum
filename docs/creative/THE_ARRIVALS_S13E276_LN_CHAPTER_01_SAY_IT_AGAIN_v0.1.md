@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 90
 **Source episode:** S13E276
-**Continuity state:** Monday 28 July from midday, to Tuesday 29 July, days one hundred and fifty-five and one hundred and fifty-six. On the white sofa she keeps saying sorry, in pieces, and he keeps taking it off her: she was allowed to be afraid and to grab; he's the one who misread her in the moment, and he says sorry for it, and tells her to put her half down for today. It doesn't stay down. "You can't leave me. That's an order." "I wasn't planning to." "Yes, you were": he took it off with the chainsaw a foot from his face, to prove something to a boy. "Sorry", the first one all day that's only his. He understands where her fear comes from: nothing she's had ever stayed on its own, and she tried to give him away and then to walk out, because losing it on purpose hurt less than waiting. "I came to stay... You can't leave me. That one I'll keep. Because I wasn't going to anyway." Something clenched since before February lets go by one finger. She still feels bad. So he spoils her the way he would anybody he loves, all afternoon, the whole list, and then fixes everything in the flat while she holds the screwdriver, and cooks her the simmered fish she always saves for last, and re-cuts her spring onions when she isn't looking, and feeds the eight dogs the good beef he was saving for Saturday: the omelette she once sent back, made properly; the green-tea ice cream; her feet; her head in his lap; all eight dogs called up on to the sofa with her. Inside, Ciel tells him he was wrong; he knows. Noise, who has held her body since February without putting it down for a second, says today she's heavy. Hold her anyway. Always. Beru comes home through the hall and reports that Kishibe saw him. "Let him," says Makima, and doesn't care, and is surprised that she doesn't. At dusk, with her head in his lap, he says he loves her, plainly, not down the link, and she says again, and he says it again, and she counts, and makes him say it four times: each one a thing she's trying to let herself keep. Late, "A Devil doesn't—" out of nine days' habit; "Somebody does"; for the first time since Matsushima she doesn't finish it. In the evening he goes to the Shop and doesn't count the cost: a blanket from a world that doesn't exist, which he rolls her up in until only her face shows ("I can't move anything." "That's the idea."); hot chocolate she drinks out of his hands; with Construction, the window seat she's wanted since she moved in and never said. He brushes her hair past a hundred, feeds her dinner a bite at a time, washes the salt off her face. She doesn't do one thing all evening. "Nobody's ever wrapped me up." "Get used to it." Late, she touches his jaw where the fist landed and says sorry once more; they don't make love that night; he holds her from behind with his arms round her until she turns over to see his face, and she asks him not to let go, even asleep. Tuesday night, relaxed and spoiled, she comes for him. Tuesday: something has changed and everyone can see it. She takes his arm at the front door and doesn't let go across the lobby, up the stairs, or in the meeting, where she stands at her desk with her hand on his back while she gives the day's orders, pleasantly, exactly as always. When he comes in at eleven with her tea, she smiles before she can stop it, the whole smile, in front of the wall, and doesn't put it away. Himeno sees it and has to go out to the back stairs. Denji comes in with Beam smelling of coffee and doesn't look at them, and at six goes west, to a café at a crossroads. He washes round the chain and dries the stone.
+**Continuity state:** Monday 28 July from midday, to Tuesday 29 July, days one hundred and fifty-five and one hundred and fifty-six. On the white sofa she keeps saying sorry, in pieces, and he keeps taking it off her: she was allowed to be afraid and to grab; he's the one who misread her in the moment, and he says sorry for it, and tells her to put her half down for today. It doesn't stay down. "You can't leave me. That's an order." "I wasn't planning to." "You'd already gone": at his table, when he said she'd hurt him, he felt a river away; she thought she'd lost him right there, so everything after (sign it, I'll go) was tidying up after the worst thing. It wasn't true, but she didn't know. "I went somewhere to be hurt in... Next time I'm hurt I'll be hurt where you can reach me." Their first fight; people who stay fight more than once; "We'll be bad at it together." "I came to stay... You can't leave me. That one I'll keep. Because I wasn't going to anyway." Something clenched since before February lets go by one finger. She still feels bad. So he spoils her the way he would anybody he loves, all afternoon, the whole list, and then fixes everything in the flat while she holds the screwdriver, and cooks her the simmered fish she always saves for last, and re-cuts her spring onions when she isn't looking, and feeds the eight dogs the good beef he was saving for Saturday: the omelette she once sent back, made properly; the green-tea ice cream; her feet; her head in his lap; all eight dogs called up on to the sofa with her. Inside, Ciel tells him he was wrong; he knows. Noise, who has held her body since February without putting it down for a second, says today she's heavy. Hold her anyway. Always. Beru comes home through the hall and reports that Kishibe saw him. "Let him," says Makima, and doesn't care, and is surprised that she doesn't. At dusk, with her head in his lap, he says he loves her, plainly, not down the link, and she says again, and he says it again, and she counts, and makes him say it four times: each one a thing she's trying to let herself keep. Late, "A Devil doesn't—" out of nine days' habit; "Somebody does"; for the first time since Matsushima she doesn't finish it. In the evening he goes to the Shop and doesn't count the cost: a blanket from a world that doesn't exist, which he rolls her up in until only her face shows ("I can't move anything." "That's the idea."); hot chocolate she drinks out of his hands; with Construction, the window seat she's wanted since she moved in and never said. He brushes her hair past a hundred, feeds her dinner a bite at a time, washes the salt off her face. She doesn't do one thing all evening. "Nobody's ever wrapped me up." "Get used to it." Late, she touches his jaw where the fist landed and says sorry once more; they don't make love that night; he holds her from behind with his arms round her until she turns over to see his face, and she asks him not to let go, even asleep. Tuesday night, relaxed and spoiled, she comes for him. Tuesday: something has changed and everyone can see it. She takes his arm at the front door and doesn't let go across the lobby, up the stairs, or in the meeting, where she stands at her desk with her hand on his back while she gives the day's orders, pleasantly, exactly as always. When he comes in at eleven with her tea, she smiles before she can stop it, the whole smile, in front of the wall, and doesn't put it away. Himeno sees it and has to go out to the back stairs. Denji comes in with Beam smelling of coffee and doesn't look at them, and at six goes west, to a café at a crossroads. He washes round the chain and dries the stone.
 
 *When: Monday, July 28, 1997, from midday, to Tuesday, July 29. Home; then Public Safety headquarters. Power is away being drained. Prints of the roll on Thursday.*
 
@@ -95,55 +95,43 @@ He waits.
 
 “I wasn't planning to,” says Mau. ᴹ
 
-She lifts her head out of his neck.
+“You'd already gone,” she says. ᴹᵏ
 
-“Yes, you were,” she says. ᴹᵏ
+He looks down at her.
 
-He looks at her.
+“Not *gone*.” She can't find it. She tries again. “At your table. When you said I'd hurt you. You were sitting six feet away and you were further off than you've ever been. I could feel you, down the link, and you were somewhere I couldn't reach. Like a light in a house across a river.” ᴹᵏ
 
-“This morning.” Her voice is very steady and her eyes aren't. “You took it off. You stood up from your table and took it off, with that thing a foot from your face. The only thing in the world that could make you never have been here. You put your jaw in front of it to prove something to a boy.” She swallows. “You didn't leave me. You *tried* to. You just didn't know that's what you were doing.” ᴹᵏ
+She stops.
 
-He opens his mouth to say that the boy couldn't have pulled the cord, that he'd have known, that he was watching.
+“And I thought, that's it,” says Makima. “I did that. I hurt the one thing nothing touches, and now he's over there, and he's not coming back. I thought I'd lost you. Right there. While you were still talking.” ᴹᵏ
 
-He shuts it.
+He understands it then. Not the order; he understood the order on the carpet. This. Why she broke the way she did, all at once, when he said *you hurt me*, and not before. Why everything after it went the way it went. *Sign it. Somewhere I'm not. I'll go.* She wasn't sending him away. In her head he was already gone. She was only tidying up after it, the way she'd set the chair straight, because that's what you do when the worst thing has already happened and there's nothing left to do but put things back where they go.
 
-Because he's been angry all morning about an order, and hurt, and sorry, and sorry again, and in all of it he never once turned round to look at what he did first. He took it off. In front of her. He chose to stand with nothing between himself and the only thing she's afraid of, so that Denji would see he wasn't what Denji said. He made it about the boy. It was never about the boy. Not for her.
+It wasn't true. He was at his table the whole time, hurt and slow and stupid, and he'd have been there all afternoon and all his life. But she didn't know that. She's never once had anybody to know it about.
 
-She watched him do it.
+“I was right there,” he says. ᴹ
 
-“Sorry,” says Mau. ᴹ
+“I know that *now*.” ᴹᵏ
 
-Not to take something off her. His own. It's the first one all day that's only his.
+“I went somewhere to be hurt in,” says Mau, slowly, finding it as he says it. “I didn't know I'd done it. I thought if I sat very still and said it properly it wouldn't come out as anything worse. And it took me away from you.” He holds her tighter. “I'm sorry. Next time I'm hurt I'll be hurt where you can reach me.” ᴹ
 
-“I'm sorry,” he says again. “You're right. I didn't think of it like that. I was so busy being what he said I wasn't, I forgot what you were looking at.” ᴹ
+She lifts her head.
 
-She doesn't say anything. She puts her forehead against his chin and leaves it there.
+“Next time,” she says. ᴹᵏ
 
-* * *
+“There'll be a next time,” says Mau. “This is the first one. The first time we've ever fought. People who stay fight more than once.” ᴹ
 
-And then he understands the rest of it.
+She thinks about that for a long time. He can feel her turning it over, the way Denji turns things over, slowly and then all at once: that there can be a second one, and a third, and he'll still be at the table after each of them. That a fight isn't the end of something. Nobody ever stayed long enough to teach her that.
 
-Not the order. The order he understood on the carpet. Where it *comes from*. Why the hand goes out first and the thought comes after.
+“I don't know how to do that,” she says. ᴹᵏ
 
-He's felt it from inside since Matsushima, and he's never put it together. Everything she has ever had, she had because she made it be there. Every person in that building. Every dog in this flat. Nothing in her whole long life has ever stayed on its own. So she holds things. Hard. And she's learned, a long way down, under the top floor and the pleasant face, that a thing you have to hold can be taken, and a thing that's taken by the boy's chainsaw doesn't even leave a hole. She's been waiting to lose things for longer than he's been alive. A Devil only ever gets to *have*. She told him so.
-
-And this morning, to stop it happening, she tried to give him away. And when he wouldn't go, she tried to go herself. The only thing she's ever wanted, and she tried to take it off herself with her own hands, because losing it on purpose hurt less than waiting for it.
-
-“You tried to sign me away,” he says, quietly. “And then you tried to walk out.” ᴹ
-
-“I know.” ᴹᵏ
-
-“Why?” ᴹ
-
-She thinks about it. He feels her do it honestly, all the way down, the way she never does with anybody else.
-
-“Because I was going to lose you anyway,” says Makima. “That's what happens. I thought if I did it, at least I'd know where you were.” ᴹᵏ
+“Neither do I,” says Mau. “We'll be bad at it together.” ᴹ
 
 * * *
 
 He takes her face in his hands, blanket and all.
 
-“Listen to me,” he says. “I didn't come for a week. I didn't come until it got hard, or until somebody frightened you, or until you shouted. I didn't come to be held on to, either. You don't have to hold me. I'm not the kind of thing you have to hold.” ᴹ
+“Listen to me,” he says. “I didn't come for a week. I didn't come until it got hard, or until somebody frightened you, or until you shouted. You don't have to hold on to me. I'm not the kind of thing you have to hold.” ᴹ
 
 She looks at him.
 
@@ -151,7 +139,7 @@ She looks at him.
 
 That one gets her. Not a laugh. The thing just before one.
 
-“So you don't need to give the order,” he says. “But you can keep it, if you want. *You can't leave me.* That one I'll keep. Not because you said it.” ᴹ
+“So you don't need the order,” he says. “But you can keep it, if you want. *You can't leave me.* That one I'll keep. Not because you said it.” ᴹ
 
 “Because?” ᴹᵏ
 

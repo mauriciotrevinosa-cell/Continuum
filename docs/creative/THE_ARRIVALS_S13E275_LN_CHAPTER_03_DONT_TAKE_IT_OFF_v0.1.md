@@ -315,11 +315,13 @@ She doesn't hear him.
 
 She's past hearing. The words go past her the way the rain went past him in the street. She lets go of the chair.
 
-“Then I'll go,” she says. “You keep the room. You keep the table. I'll—” ᴹᵏ
+“Then I'll go,” she says. “I can't—I can't be in here. Next to you. Not when you're—not if I've—” ᴹᵏ
+
+She can't breathe in this room. She can't be a yard from him and not be with him, and she's sure, all the way down, that she isn't any more. That she's already lost him, at his table, the moment he said *you hurt me*.
 
 She goes for the door. Not like the head of anything. Blind, with one hand out in front of her, the way you'd cross a room in the dark. She gets as far as the corner of her own desk before her legs nearly go, and catches hold of it, and stands there bent over it, a yard from the door, crying, unable to take another step towards it and unable to stop trying.
 
-It goes into him worse than *sign it*. Worse than anything this morning. She isn't sending him away now. She's taking herself away, out of the one room in the building that's theirs, because she's decided she's the thing that should leave.
+It goes into him worse than *sign it*. Worse than anything this morning. She isn't sending him away now. She's taking herself away, out of the one room in the building that's theirs, because she thinks he's already gone and she can't stand in the same room as that.
 
 * * *
 
@@ -574,6 +576,20 @@ He thinks it's over. It isn't.
 He's got her breathing. He's taken the throw off the back of the sofa and wrapped her in it, all the way round, tucked in, until the head of the Special Division is a face looking out of a roll of grey wool, with one hand left out, the one on his chest, and he's got his hand in her hair, and the dogs have come in one by one and arranged themselves round the sofa in a ring, and for a minute she's quiet against him. Then the old dog sighs, the way he sighs every evening, the most ordinary sound in the flat, and it comes back. From nowhere. From the bottom. Because this is home, and this morning she nearly walked out of it, and some part of her still thinks she should have.
 
 He doesn't say *shh*. He doesn't tell her to stop. He holds her through it, and when it eases he holds her through the next one, and the one after that. He isn't going anywhere. It's the only thing he has to show her, and he shows her it every time it comes back.
+
+In the third one she says it. Into the wool, so muffled he nearly misses it.
+
+“That's why I've never had anybody.” ᴹᵏ
+
+He waits.
+
+“I ruin it. Whatever it is. I hold it too hard, or I make it, or I—” The crying takes the rest and gives it back. “That's why. That's why there's never been anybody. Because I'm *this*.” ᴹᵏ
+
+He doesn't argue with her. Arguing would be another list. He just tells her the truth, plainly, the way you'd tell somebody the time.
+
+“You've never had anybody because you never let anybody stay long enough to find out you don't ruin it,” says Mau. “I stayed. I found out.” ᴹ
+
+She doesn't believe him. He can feel her not believing him. He says it again anyway, later, and again after that, and he'll go on saying it, every time it comes back, for as long as it takes.
 
 Somewhere in the fourth one he says, into her hair:
 

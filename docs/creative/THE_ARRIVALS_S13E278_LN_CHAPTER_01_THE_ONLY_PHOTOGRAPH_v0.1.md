@@ -1,13 +1,13 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 92 — The Only Photograph
+## Chapter 96 — The Only Photograph
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 92
+**Reading order:** 96
 **Source episode:** S13E278
-**Continuity state:** Thursday 31 July, day one hundred and fifty-eight, the last day of July. Power comes back from being drained with smaller horns and a terrible temper and eats three people's breakfasts in the canteen. At a quarter to nine Denji is alone in Makima's office, waiting, and while Mau is down at the urn he tells her, very seriously, why he'd be better: he can't fly and things don't bounce off him, but he'd never make her frightened; and also there's a girl, she works at a café, she's called Reze, she says he's a child. Makima listens to all of it, and asks about Reze, and is kind. Mau comes in with the tea and, with Aki, Himeno, Kobeni and a newly drained Power coming through the door behind him, asks Makima the thing he's been wondering since last night, out loud, without thinking: does Power need a passport for New Zealand? Silence. Then the Division goes off like the second show at Sumida. Himeno grabs Kobeni: they deserve it, they *deserve* it, and so does Aki. Denji and Power scream the scream of the century. "It isn't booked yet," says Makima, far too late. Then Kishibe comes in without knocking, with a stack of newspapers, three of them foreign. The bridge is on the front of two. The third has a page of photographs: Special Division 4, the division where nobody dies, in Kyoto, at Tsukiji, at the foot of the bridge, on the bank at Sumida. Everybody's in them. Somebody notices who isn't. "Why aren't you in any of these?" Kobeni already knows; she watched him do it. Makima: "Classified." Mau: "If people saw me, they'd be afraid of me. And then there'd be another Devil." That settles it for nearly everybody. Denji takes a notebook with a dog on the cover out of his shirt and writes it down, in front of all of them, and Mau lets him. Kishibe says, at the door, that the Americans weren't the only ones asking, and the room goes cold, and Makima says the snow will have to wait, and gives an order, a real one, the kind that's her job: until they know what's coming, nobody goes anywhere without telling her, and if she calls and they're not in the building, they come back at once. In the evening the prints are ready. The photograph of everybody on the blue mat: and in the back row, for the only time in any photograph that exists of him anywhere, Mau. The nineteen of Sunday. And the last frame, the twenty-fourth: her own face, close, looking down at him with her hand over his eyes, the face she has never let any camera see. "So you'd have one," she says, "where I'm looking at you." They put the photograph of everybody on the shelf beside the vase and the rings. After dinner she brings out a guidebook to New Zealand she bought at lunch and sells him the whole trip: the snow, a fjord in the rain, a glacier, boiling mud and hot springs, whales, penguins, and a lake with one of the darkest skies in the world and a river of stars nobody has to wait a year to cross. Some of it's for everybody. "The rest is for after." "After what?" She doesn't look at the rings. The guidebook goes on the shelf beside them. They make love with the window open on the last night of July.
+**Continuity state:** Wednesday 6 August, day one hundred and sixty-four. Power comes back from being drained with smaller horns and a terrible temper and eats three people's breakfasts in the canteen. At a quarter to nine Denji is alone in Makima's office, waiting, and while Mau is down at the urn he tells her, very seriously, why he'd be better: he can't fly and things don't bounce off him, but he'd never make her frightened; and also there's a girl, she works at a café, she's called Reze, she says he's a child. Makima listens to all of it, and asks about Reze, and is kind. Mau comes in with the tea and, with Aki, Himeno, Kobeni and a newly drained Power coming through the door behind him, asks Makima the thing he's been wondering since last night, out loud, without thinking: does Power need a passport for New Zealand? Silence. Then the Division goes off like the second show at Sumida. Himeno grabs Kobeni: they deserve it, they *deserve* it, and so does Aki. Denji and Power scream the scream of the century. "It isn't booked yet," says Makima, far too late. Then Kishibe comes in without knocking, with a stack of newspapers, three of them foreign. The bridge is on the front of two. The third has a page of photographs: Special Division 4, the division where nobody dies, in Kyoto, at Tsukiji, at the foot of the bridge, on the bank at Sumida. Everybody's in them. Somebody notices who isn't. "Why aren't you in any of these?" Kobeni already knows; she watched him do it. Makima: "Classified." Mau: "If people saw me, they'd be afraid of me. And then there'd be another Devil." That settles it for nearly everybody. Denji takes a notebook with a dog on the cover out of his shirt and writes it down, in front of all of them, and Mau lets him. Kishibe says, at the door, that the Americans weren't the only ones asking, and the room goes cold, and Makima says the snow will have to wait, and gives an order, a real one, the kind that's her job: until they know what's coming, nobody goes anywhere without telling her, and if she calls and they're not in the building, they come back at once. (The prints came on Friday, with Himeno and Kobeni; the photograph of everybody is already on the shelf.) After dinner she brings out a guidebook to New Zealand she bought at lunch and sells him the whole trip: the snow, a fjord in the rain, a glacier, boiling mud and hot springs, whales, penguins, and a lake with one of the darkest skies in the world and a river of stars nobody has to wait a year to cross. Some of it's for everybody. "The rest is for after." "After what?" She doesn't look at the rings. The guidebook goes on the shelf beside them. They make love with the window open on a Wednesday night in August.
 
-*When: Thursday, July 31, 1997. Public Safety headquarters; the photo shop; home.*
+*When: Wednesday, August 6, 1997. Public Safety headquarters; home.*
 
 * * *
 
@@ -31,7 +31,7 @@ Meowy, on her lap, has never looked so relieved.
 
 * * *
 
-*Thursday, a quarter to nine. The third floor.*
+*Wednesday, a quarter to nine. The third floor.*
 
 Denji is in Makima's office.
 
@@ -51,7 +51,7 @@ Telling her something very seriously.
 
 Makima looks at him across her desk.
 
-He's standing where he stood on Monday. In the same place on the carpet, in front of the desk. He came up the stairs three at a time and knocked and came in and stood there, and then didn't say anything for nearly a minute, and then said it all at once, the way he said *Sunday* on the tenth of July.
+He's standing where he stood the Monday before last. In the same place on the carpet, in front of the desk. He came up the stairs three at a time and knocked and came in and stood there, and then didn't say anything for nearly a minute, and then said it all at once, the way he said *Sunday* on the tenth of July.
 
 “Than him,” he says. “I'd be better. I know I'm not—I can't fly, or whatever he does. I can't do the shadows. Things don't bounce off me. I get cut in half all the time. I've been cut in half like five times.” ᴰᵉ
 
@@ -517,148 +517,6 @@ And Mau, beside her, feels it go out of her: not grabbing. Not the hand. Somethi
 
 * * *
 
-*Thursday, six o'clock. The photo shop.*
-
-The prints are ready.
-
-The man with the magnifying glass on his head gives them over the counter in a paper wallet, thick, with the negatives in a strip in the front pocket. He looks at her, and then at Mau, and then at the wallet in her hands, and doesn't say anything, and his face does the thing the old man's face does at the kissaten under the tracks.
-
-She doesn't open it in the shop.
-
-She doesn't open it on the street. She carries it home with both hands, against her chest, the way she carried the hydrangeas home in June, up the stone stairs, past the eight dogs, into the living room. She sits down on the white sofa. She puts the wallet on the glass-topped table in front of her.
-
-She looks at it.
-
-He sits down beside her.
-
-“You open it,” she says. ᴹᵏ
-
-“It's yours.” ᴹ
-
-“I can't,” says Makima. “My hands won't.” ᴹᵏ
-
-He opens it.
-
-* * *
-
-The first five.
-
-Her, in the bed, on the eighth of June, in the morning, with her hair all over the pillow. Her, with the dogs, all eight, in the hall, in a heap. Him, asleep, in the room under the roof in Paris, with the tower lit gold in the window behind him. He didn't know about that one. He did. Her, in the red cap, at Magny-Cours, in the rain, laughing.
-
-And the fifth.
-
-He takes it out of the wallet and holds it.
-
-A blue mat. The bank of the Sumida river at dusk, with the bridge behind, lit, and the sky gone deep blue. The flash has caught all of them, white-faced and bright-eyed, the way a flash does.
-
-At the front, kneeling: Arai, very straight. Kobeni, pink, with her hands in her lap. Power, in red, holding up a struggling cat at the camera like a trophy. Denji, in navy, with his hair coming up at the back. And beside him, close, with her shoulder against his, a girl in a dark yukata with white flowers on it, smiling the good smile.
-
-At the back, standing: Aki, in grey, very handsome, not knowing. Himeno, in dark blue with morning glories, with her arm through his and a black ribbon in her hair. Makima, in white with blue hydrangeas, with a small dark figure held against her chest in one hand.
-
-And beside her, in indigo, with a small silver figure on his shoulder, in round dark glasses, looking straight at the camera: him.
-
-* * *
-
-She doesn't say anything for a long time.
-
-She takes it out of his hand. She holds it in both of hers. She looks at it.
-
-At him. In it.
-
-“You're there,” she says. ᴹᵏ
-
-“I'm there.” ᴹ
-
-“You let it.” ᴹᵏ
-
-“You wanted to be in it with all of them,” says Mau. “So did I.” ᴹ
-
-She looks at the photograph.
-
-She thinks about the magazine on her desk this morning. Two pages of photographs. Kyoto, Tsukiji, the bridge, the bank. Everybody in all of them. Everybody except him. Her own hand held out sideways on the mat, palm up, round nothing.
-
-And this. The one with him in it.
-
-“This is the only one,” she says. ᴹᵏ
-
-He doesn't say anything.
-
-“Isn't it,” says Makima. “In the world. In the whole world. There isn't another photograph of you anywhere. Not one where it's *you*. A blur in a magazine, in something dark, under a bridge, kissing somebody in white. That's all the world's got.” She looks at it. “Except this.” ᴹᵏ
-
-“Except this,” he agrees. ᴹ
-
-She holds it against her chest. In both hands. The way she held the wallet on the way home.
-
-* * *
-
-Then the nineteen.
-
-Sunday. All of it. The kitchen table, and her in his shirt with a bite out of a bun. The woman across the street, laughing, with her watering can. The baker, not looking at the camera, looking at their hands. The bridge, the one she took, at arm's length, terrible, wonderful: the two of them squinting into the sun with four dogs' heads in the bottom of it and the river behind. The kissaten. The old man. Three slices on one plate. The cinema. The ticket. The dogs on the stairs. Beru, looking at the ceiling, bowing. The sofa with the dent. The shelf. The clock. Her at the window. Her hands.
-
-Two small figures on a windowsill, silver and dark.
-
-Two terrible ones on the rug in the dusk. One of them laughing because she pulled a face.
-
-And the last one.
-
-The twenty-fourth.
-
-He takes it out of the wallet.
-
-* * *
-
-It's her.
-
-Close. So close the edges of her face go out of the frame. Looking down. Into the lens. From above. The way you'd look down at somebody lying on a rug with your hand over their eyes. Her hair falling forward round her face, dark, wild from the evening. The dusk behind her, blue, through the long windows of the third floor.
-
-And her face.
-
-Not the top floor. Not the pleasant face. Not the face from the fireworks, lit, or the face from the bank, or the face in the doorway of the roof yesterday, smiling the whole smile.
-
-Something else. Something under all of them.
-
-The face she has when she looks at him. When he isn't looking. When she thinks nobody can see. The one he's felt down the link a thousand times and never once seen, because when he looks, she sees him look, and it goes somewhere.
-
-She held the camera over him with her hand over his eyes, so that he couldn't see, so that she could make that face, and took it.
-
-He looks at it for a very long time.
-
-“You took one of yourself,” he says. ᴹ
-
-His voice isn't steady.
-
-“I've never taken a picture of myself,” says Makima. “I've never let anybody take one I didn't decide on. Not once. Not in my whole life.” She's looking at it too. Over his shoulder. “I decided on that one.” ᴹᵏ
-
-“Why?” ᴹ
-
-She takes his hand. The one that isn't holding the photograph.
-
-“So you'd have one,” she says, “where I'm looking at you.” ᴹᵏ
-
-* * *
-
-They put the photograph of everybody on the shelf.
-
-Not in a frame. They haven't got a frame; she says she'll buy one, a proper one, plain, wood, and he knows she will, tomorrow, at lunch. For tonight she just stands it on the shelf, leaning against the books, between the grey-blue vase with the flaw at the bottom and the rings. There are new flowers today, two pale green heads going to yellow at their edges. She leaves a space to one side for the lopsided one in the tissue and slides the photograph over a little so she can see the bottle from Volnay on the other side.
-
-All of them. On the blue mat. Under the bridge.
-
-And him, in the back row. In the only photograph.
-
-The twenty-fourth she doesn't put on the shelf. She puts it in his hand and closes his fingers round it.
-
-“That one's yours,” she says. ᴹᵏ
-
-“Where do I keep it?” ᴹ
-
-She thinks about it.
-
-She reaches up and takes the chain of the tag out of his collar. She looks at it. At the small steel bone. MAU, and IF FOUND RETURN TO MAKIMA. Then she looks at the photograph in his hand. Too big. It'd never fit.
-
-“Somewhere you'll see it,” she says. ᴹᵏ
-
-* * *
-
 *Thursday night. The sofa.*
 
 She eats dinner in his lap now. She's stopped pretending there's a reason, the way she pretended in June that the light was better on his side of the office. She sits sideways across his knees on the sofa with the bowl in her hand and the dogs arranged round them in a ring, and feeds him every third mouthful without asking, and when he tries to take the bowl to wash it she says *no* and keeps it, and him.
@@ -819,7 +677,7 @@ She takes his hand and brings it across her to the lamp. He thinks she wants him
 
 He brings his hand back up to her face. The hair there is caught in the corner of her mouth. He puts it behind her ear, then takes a little more of it up so she can lean over him without having to touch it again. She likes how much of his face she can see from here. When he kisses her she can feel the softness of the second kiss coming, because the first one was all for getting her to open her mouth.
 
-They make love on the last night of July with the lamp exactly where it is. In the other room the photograph of everybody is on the shelf. This one can stay where the two of them can see it.
+They make love on a Wednesday night in August with the lamp exactly where it is. In the other room the photograph of everybody is on the shelf. This one can stay where the two of them can see it.
 
 “I love you,” she says, with the blindfold in her fist. “I'm saying it out loud. You told me to ask out loud.” ᴹᵏ
 
@@ -865,7 +723,7 @@ She falls asleep like that.
 
 He lies awake for a while. Looking at the bedside table. At the photograph on it, face up, in the light from the street. A woman looking down at him in the dusk with her hair falling round her face and something in it he'd never seen.
 
-Out in the city, somewhere, it's the first of August.
+Out in the city, somewhere, it's the seventh of August.
 
 Something's coming.
 

@@ -1,13 +1,13 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 93 — Where I Can See It
+## Chapter 97 — Where I Can See It
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 93
+**Reading order:** 97
 **Source episode:** S13E279
-**Continuity state:** Friday 1 August, day one hundred and fifty-nine. The first day of August, and the first day under the order. Morning: she wakes and finds the twenty-fourth photograph face up on his bedside table and pretends to be embarrassed about it and isn't. She sends him for breakfast from the shower. At lunch she buys a frame, plain wood, and doesn't take it home; she puts it on her desk, with the photograph of everybody in it, facing out, where anyone who comes in will see it. The Division lives under the order and finds out what it means: Power asks permission to go to the toilet, loudly, twice; Himeno tells Makima she's going down to the canteen, and then to the back stairs, and then back. At noon Denji knocks and says, very formally, that he's going to the café at the crossroads, west, and will be back by two. "Thank you for telling me." He feels strange all the way there: she knows where he is now. Mau has felt the city change since yesterday. Not Devils. People. New ones, careful ones, arriving: at the airport, at hotels in Akasaka, on a train from Osaka, at the embassy with the eagle on its letters. Like stones dropped into water, one after another, the rings spreading. "Watch," says Makima. "Don't touch. Not yet." He sends nothing. He watches. At four Kishibe comes up the back stairs with a folder under his arm and says, in the doorway, "I know who." At five Makima calls them all in. Aki, Himeno, Kobeni, Arai, Power, Denji back from the café smelling of coffee, Beam in the corridor with his head round the door, Kishibe by the desk. Mau beside her, her hand flat on his back. "Close the door," says Makima. Kishibe puts the folder on the desk, beside the framed photograph, and opens it. She finds the twenty-fourth photograph face up by the bed, then gives him the real one: over him, her hair falling round both their faces like in the picture, "You can have the real one"; at her desk at half past nine.
+**Continuity state:** Thursday 7 August, day one hundred and sixty-five. The first day under the order. Morning: she wakes and finds the twenty-fourth photograph face up on his bedside table and pretends to be embarrassed about it and isn't. She sends him for breakfast from the shower. At lunch she buys a frame, plain wood, and doesn't take it home; she puts it on her desk, with the photograph of everybody in it, facing out, where anyone who comes in will see it. The Division lives under the order and finds out what it means: Power asks permission to go to the toilet, loudly, twice; Himeno tells Makima she's going down to the canteen, and then to the back stairs, and then back. At noon Denji knocks and says, very formally, that he's going to the café at the crossroads, west, and will be back by two. "Thank you for telling me." He feels strange all the way there: she knows where he is now. Mau has felt the city change since yesterday. Not Devils. People. New ones, careful ones, arriving: at the airport, at hotels in Akasaka, on a train from Osaka, at the embassy with the eagle on its letters. Like stones dropped into water, one after another, the rings spreading. "Watch," says Makima. "Don't touch. Not yet." He sends nothing. He watches. At four Kishibe comes up the back stairs with a folder under his arm and says, in the doorway, "I know who." At five Makima calls them all in. Aki, Himeno, Kobeni, Arai, Power, Denji back from the café smelling of coffee, Beam in the corridor with his head round the door, Kishibe by the desk. Mau beside her, her hand flat on his back. "Close the door," says Makima. Kishibe puts the folder on the desk, beside the framed photograph, and opens it. She finds the twenty-fourth photograph face up by the bed, then gives him the real one: over him, her hair falling round both their faces like in the picture, "You can have the real one"; at her desk at half past nine.
 
-*When: Friday, August 1, 1997. Home, then Public Safety headquarters. The first day of the order: nobody goes anywhere without telling her.*
+*When: Thursday, August 7, 1997. Home, then Public Safety headquarters. The first day of the order: nobody goes anywhere without telling her.*
 
 * * *
 
@@ -55,11 +55,11 @@ She turns at her office door, with the whole corridor behind him, and says it, n
 
 * * *
 
-*Friday, half past twelve. Ginza.*
+*Thursday, half past twelve. Ginza.*
 
 At lunch she buys a frame.
 
-She said she would. On Thursday night, standing the photograph against the books on the shelf, between the vase and the rings, she said *a proper one, plain, wood*, and he knew she'd go at lunch the next day, and she does. To the big department store in Ginza, to the floor with the frames, and stands in front of them for a quarter of an hour the way she stood in front of the guidebooks, and the bolts of cotton, and comes away with one.
+She said she would. On the Friday the prints came, standing the photograph against the books on the shelf, between the vase and the rings, she said *a proper one, plain, wood*, the first lunch she was back. On Monday she didn't trust her legs as far as Ginza. On Tuesday there was the sixth floor, and on Wednesday the newspapers. Today she does. To the big department store in Ginza, to the floor with the frames, and stands in front of them for a quarter of an hour the way she stood in front of the guidebooks, and the bolts of cotton, and comes away with one.
 
 Plain. Pale wood. No glass, because she doesn't like the way glass catches the light from the window. Just the wood, and a stand at the back.
 
@@ -99,7 +99,7 @@ He doesn't say anything. He looks at the photograph on the corner of her desk, f
 
 * * *
 
-*Friday. Public Safety headquarters.*
+*Thursday. Public Safety headquarters.*
 
 The Division lives under the order and finds out what it means.
 
@@ -163,7 +163,7 @@ He walks a little faster.
 
 * * *
 
-*Friday, all day. The city.*
+*Thursday, all day. The city.*
 
 Mau has felt the city change since yesterday.
 
@@ -241,7 +241,7 @@ The soldier in Denji's shadow, twelve streets west, at a café at a crossroads, 
 
 * * *
 
-*Friday, four o'clock. The third floor.*
+*Thursday, four o'clock. The third floor.*
 
 Kishibe comes up the back stairs at four.
 
@@ -265,7 +265,7 @@ Then Kishibe looks at Makima.
 
 * * *
 
-*Friday, five o'clock. The third floor.*
+*Thursday, five o'clock. The third floor.*
 
 At five she calls them in.
 

@@ -1,21 +1,21 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 91 — This Wasn't Fun
+## Chapter 95 — This Wasn't Fun
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
-**Reading order:** 91
+**Reading order:** 95
 **Source episode:** S13E277
-**Continuity state:** Wednesday 30 July, day one hundred and fifty-seven. The summons comes at nine: the sixth floor, ten o'clock, Makima-san and the attaché. Round the long table: the Director, the man from the Ministry in the good grey suit, Division One's captain, and Kishibe at the end with his hat on the table. On the table: a photograph from a weekly magazine of two people kissing at the top of a slope under the lamps of Kototoi bridge, too blurred to swear to. A Records memo about a Fiend's evidence and a broken arm that isn't broken. A letter from the American embassy, the third. A file with nothing in it before 24 February. And Division One's own report: on the night of the fireworks, from six until midnight, not a single incident in the whole city, which has never happened, and which nobody did. They want to separate them. Division One, or the American liaison desk, "for the good of the Bureau"; and, if not, they have ways to make a man without a past have a harder present. Makima says no, quietly, and takes his hand on the table where everybody can see. The Ministry man asks for the attaché's file. Kishibe, who has a beer mat with *Where's February?* and *10:10* and *Gardener?* on it at home, says: "I've read it. It's in order." Mau will owe him for that. Then Mau speaks, without raising his voice: the only person he listens to is Makima; he is her attaché; divisions may request him and it is her decision whether he goes; his job is not to do theirs; his job is that the people he works with don't die. He stops. "And if we don't agree?" says the Ministry man. "Then you'll try to stop me," says Mau. They blink, and he is beside the Ministry man's chair. Very calmly: if anything is done to her, he won't kill any of them; that would be easy; their families would pay, because they're trying to take his, so that's fair. They blink, and he's at the door. "This wasn't fun." He goes. Makima finds him an hour later on the roof of the building, sitting cross-legged on the air a foot above the leads in the sun, talking to Kobeni, Himeno and Aki about Saitama tomorrow. At night, on the sofa, she says the word he used upstairs. "Family." She says it again. And from there, between the two of them, a trip is born: somewhere it's winter in August.
+**Continuity state:** Tuesday 5 August, day one hundred and sixty-three, the day after she comes back. The summons comes again at nine (the first has waited in her drawer since Kishibe told the sixth floor she was on an assignment): the sixth floor, ten o'clock, Makima-san and the attaché. Round the long table: the Director, the man from the Ministry in the good grey suit, Division One's captain, and Kishibe at the end with his hat on the table. On the table: a photograph from a weekly magazine of two people kissing at the top of a slope under the lamps of Kototoi bridge, too blurred to swear to. A Records memo about a Fiend's evidence and a broken arm that isn't broken. A letter from the American embassy, the third. A file with nothing in it before 24 February. And Division One's own report: on the night of the fireworks, from six until midnight, not a single incident in the whole city, which has never happened, and which nobody did. They want to separate them. Division One, or the American liaison desk, "for the good of the Bureau"; and, if not, they have ways to make a man without a past have a harder present. Makima says no, quietly, and takes his hand on the table where everybody can see. The Ministry man asks for the attaché's file. Kishibe, who has a beer mat with *Where's February?* and *10:10* and *Gardener?* on it at home, says: "I've read it. It's in order." Mau will owe him for that. Then Mau speaks, without raising his voice: the only person he listens to is Makima; he is her attaché; divisions may request him and it is her decision whether he goes; his job is not to do theirs; his job is that the people he works with don't die. He stops. "And if we don't agree?" says the Ministry man. "Then you'll try to stop me," says Mau. They blink, and he is beside the Ministry man's chair. Very calmly: if anything is done to her, he won't kill any of them; that would be easy; their families would pay, because they're trying to take his, so that's fair. They blink, and he's at the door. "This wasn't fun." He goes. Makima finds him an hour later on the roof of the building, sitting cross-legged on the air a foot above the leads in the sun, talking to Kobeni, Himeno and Aki about Saitama tomorrow. At night, on the sofa, she says the word he used upstairs. "Family." She says it again. And from there, between the two of them, a trip is born: somewhere it's winter in August.
 
-*When: Wednesday, July 30, 1997. Public Safety headquarters, the sixth floor, ten o'clock; the roof; home. Power is still away being drained.*
+*When: Tuesday, August 5, 1997. Public Safety headquarters, the sixth floor, ten o'clock; the roof; home. Power is away being drained, signed for yesterday.*
 
 * * *
 
-The summons comes at nine.
+The summons comes again at nine.
 
-The Director's secretary brings it herself. Not on the internal post. In person, up the stairs, in her good shoes, with a folded card on a little tray, the way they do it when they want you to know they've done it on purpose. She stands in the doorway of Makima's office and holds it out.
+The first one has been in her drawer since yesterday morning, where Kishibe left it, *next Tuesday, ten o'clock*. This one is to make sure. The Director's secretary brings it herself. Not on the internal post. In person, up the stairs, in her good shoes, with a folded card on a little tray, the way they do it when they want you to know they've done it on purpose. She stands in the doorway of Makima's office and holds it out.
 
-“The sixth floor,” she says. “Ten o'clock. Makima-san.” She looks past Makima. At the little table under the window. “And the attaché.” ˢᵉ
+“The sixth floor,” she says. “Ten o'clock. Makima-san. As arranged last week.” She looks past Makima. At the little table under the window. “And the attaché.” ˢᵉ
 
 Makima takes the card. She doesn't open it.
 
@@ -37,13 +37,13 @@ She opens the card. She reads it. She folds it again, very precisely, and puts i
 
 **I know,** says Mau. **I told the boy they would.** ᴹ
 
-She looks at him across the office. Her face is the top floor again. It came back in the night on Monday and it's been there ever since. But under it, down the link, steady, very quiet, he can feel her deciding something. Not cold. The opposite of cold.
+She looks at him across the office. Her face is the top floor again. It came back slowly, over a week, and since yesterday it's been there again. But under it, down the link, steady, very quiet, he can feel her deciding something. Not cold. The opposite of cold.
 
 **Then let them,** says Makima. ᴹᵏ
 
 * * *
 
-*Wednesday, ten o'clock. The sixth floor.*
+*Tuesday, ten o'clock. The sixth floor.*
 
 The room on the sixth floor has a long table and very good chairs.
 
@@ -113,7 +113,7 @@ The Director doesn't say anything. The Director never says anything. He looks at
 
 She doesn't raise her voice.
 
-She doesn't move. She says it the way she said it to Division One's captain on Thursday, pleasantly, finally, the word that ends meetings.
+She doesn't move. She says it the way she said it to Division One's captain the Thursday before Sumida, pleasantly, finally, the word that ends meetings.
 
 And then she does something nobody in that room has ever seen her do.
 
@@ -327,7 +327,7 @@ Go on down.
 
 * * *
 
-*Wednesday, eleven o'clock. The roof.*
+*Tuesday, eleven o'clock. The roof.*
 
 She finds him on the roof an hour later.
 
@@ -371,7 +371,7 @@ And she smiles. The whole thing. In the doorway of the roof, in front of all of 
 
 * * *
 
-*Wednesday night. Home.*
+*Tuesday night. Home.*
 
 On the sofa, with her head in his lap and the old dog on her feet, she says it.
 

@@ -1,6 +1,6 @@
 # Reality (S13): reglas por capítulo e hilos abiertos
 
-> **Numeración (2026-12-07):** la tina de V89 #74 se partió en dos: #74 *Every Time* (la tina de los hombres) y #75 *Two Rooms, One Door* (la cena, el veranda, la noche). Desde ahí todo sube uno: lo que antes era V89 #75–#92 ahora es #76–#93. Las referencias más viejas de este documento a V89 #75 en adelante usan la numeración anterior.
+> **Numeración (2026-12-07):** la tina de V89 #74 se partió en dos: #74 *Every Time* (la tina de los hombres) y #75 *Two Rooms, One Door* (la cena, el veranda, la noche). Desde ahí todo sube uno: lo que antes era V89 #75–#92 ahora es #76–#93. Las referencias más viejas de este documento a V89 #75 en adelante usan la numeración anterior. **Segundo ajuste (mismo día):** después de la pelea, Makima desaparece días. Se agregaron #91 *The Empty Floor* (29–30 jul), #92 *Let Them In* (31 jul, Kobeni y Himeno van a su casa), #93 *Outside* (1–3 ago) y #94 *She Comes Back* (4 ago). El sexto piso, Nueva Zelanda y la orden pasan a #95–#97 (5–7 ago). Los internacionales arrancan después del 7 de agosto.
 
 Mauri pidió (2026-12-03) que al empezar cada capítulo se repasen las reglas y que se lleve una lista de hilos abiertos, con cuándo se planea cerrar cada uno, tachándolos al completarlos. Este archivo es esa lista. Se actualiza en cada lote.
 

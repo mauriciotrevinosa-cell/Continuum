@@ -29,7 +29,7 @@ She's doing it on purpose. He can tell. She's holding on to it the way you'd hol
 
 **You weren't there.** ᴹᵏ
 
-**I was in Kobeni's shadow.** ᴹ
+**I was. I had it when you did.** ᴹ
 
 **Her *face*,** says Makima, and puts her sake cup down, and looks out at the bay for a moment with her mouth pressed together, while Arai, who's been telling her about the fishing boats, politely waits. ᴹᵏ
 

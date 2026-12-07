@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 75
 **Source episode:** S13E267
-**Continuity state:** Saturday 19 July, day one hundred and forty-six, from seven in the evening, to just after midnight. Dinner in the big room: down the link Makima holds on to the word *eight*, keeping something very still underneath. At the grilled fish Denji says it to the table: "He put his own guts back in." The laughing stops like a tap. Power wants to see; Himeno asks, quietly. On the veranda, in the lamplight, Mau lets the robe down to his waist and says nothing. Power counts to thirty-eight and has more *inside*. Arai asks about the rain. Kobeni, white, works it out, in here, out there, and asks if that's why he always stands in front of her: "I know what it's like when nobody does." Himeno, who died and came back: "Did you die?" "For three days. About." What it was like: easy, peaceful, a warm stone; then everything hurt; he laughs, and only Himeno laughs with him ("It's the coming back"); Aki holds her hand. Makima doesn't look at the scars once; her hands stay in her lap. At midnight she comes through the paper door and doesn't undo her robe; she starts with the hole, not the long one. The link has had no wall in it since Tsukiji: she is there for the memory, and hears the voice, and knows it. "That was me." "Yes." "I put you in front of him." "Yes." What came through without her sending it: she went looking for him the way she looks for the thing in Denji's chest, to have it, and found something that wasn't a thing. "Which ones are mine?" "None of them are on the skin." She cries without a sound; she gets up to sleep in her own room; he catches her wrist: "That's not what I want." "It should be." "I never blamed you. Not once." She doesn't believe him and lets him pull her down, face on the hole, hand on its twin. They don't make love. Before she sleeps, unsent: *A Devil doesn't get to keep this.* "You do." She folds it up and keeps it (it comes out again on the twenty-eighth). Later the lake and the woman with the scar come back at the edge; he could pull on it; he lets it go, because she's asleep on him. Her futon next door, unslept in.
+**Continuity state:** Saturday 19 July, day one hundred and forty-six, from seven in the evening, to just after midnight. Dinner in the big room: down the link Makima holds on to the word *eight*, keeping something very still underneath. At the grilled fish Denji says it to the table: "He put his own guts back in." The laughing stops like a tap. Power wants to see; Himeno asks, quietly. On the veranda, in the lamplight, Mau lets the robe down to his waist and says nothing. Power counts to thirty-eight, has more *inside*, and makes him tell the guts one again. Himeno listens to all of it with her hand on her own side without knowing; asks how long he was on his own ("I stopped counting the days"). Arai asks about the rain. Kobeni, white, works it out, in here, out there, and asks if that's why he always stands in front of her: "I know what it's like when nobody does." Himeno's joke ("when *I* died it took about a second; you're showing off"); Mau doesn't laugh: "I know. I understand." "Did you die?" "The first time, for three days. About." "The *first* time." He can't give her a number he'd swear to, and she sees it. What it's like: easy, peaceful, a warm stone; then everything hurts; he laughs, and only Himeno laughs with him ("It's the coming back"); Aki holds her hand. At eleven, in the corridor, for anybody listening: "Good night, Makima-san." Two doors, two clicks. Makima doesn't look at the scars once; her hands stay in her lap. At midnight she comes through the paper door and doesn't undo her robe; she starts with the hole, not the long one. The link has had no wall in it since Tsukiji: she is there for the memory, and hears the voice, and knows it. "That was me." "Yes." "I put you in front of him." "Yes." What came through without her sending it: she went looking for him the way she looks for the thing in Denji's chest, to have it, and found something that wasn't a thing. "Which ones are mine?" "None of them are on the skin." She cries without a sound; she gets up to sleep in her own room; he catches her wrist: "That's not what I want." "It should be." "I never blamed you. Not once." She doesn't believe him and lets him pull her down, face on the hole, hand on its twin; then her cold feet on his shins, her knee over his, his wrist held in both her hands: how they always sleep. They don't make love. Before she sleeps, unsent: *A Devil doesn't get to keep this.* "You do." She folds it up and keeps it (it comes out again on the twenty-eighth). Later the lake and the woman with the scar come back at the edge; he could pull on it; he lets it go, because she's asleep on him. Her futon next door, unslept in.
 
 *When: Saturday, July 19, 1997, from seven in the evening, to just after midnight. The guest house at Matsushima: the big room, the veranda, two rooms upstairs with one door between them.*
 
@@ -89,7 +89,25 @@ Power looks first, because Power doesn't know how not to. She comes round in fro
 
 “I have more *inside*.” ᴾᵒ
 
-Nobody argues with her. She goes back to counting.
+Nobody argues with her. She sits back on her heels and points at the crooked seam across his belly.
+
+“Tell the guts one,” she says. “Denji told it wrong. I can tell.” ᴾᵒ
+
+So he tells it again. The same way as in the bath, because he doesn't know another way to tell it: from here to here; it all came out; they only go back one way; he passed out twice and woke up with his hands where he'd left them; a finger's width at a time; a morning.
+
+Himeno doesn't move while he tells it. She's sitting against the post at the end of the veranda with Aki beside her, and she listens to the whole thing with her face perfectly still, the way she listens on a job when somebody's telling her where the bodies are. When he gets to *a finger's width at a time*, her hand goes to her own side, under her ribs, and stays there. She doesn't seem to know she's done it.
+
+“How long were you on your own?” she says. ᴴⁱ
+
+Not *did it hurt*. Nobody who's been hurt properly asks that.
+
+“A long time,” says Mau. “I stopped counting the days.” ᴹ
+
+“Why?” ᴴⁱ
+
+“They stopped being useful.” ᴹ
+
+Himeno looks at him. Then she looks at the hole under his breastbone, and at the long straight line that crosses it, and at the bite on his shoulder, one at a time, the way you'd read a list of names on a wall.
 
 Arai asks if it hurts when it rains. Mau says that one does, and shows him which. Arai nods, as if he's writing it down somewhere.
 
@@ -105,41 +123,71 @@ Mau thinks about the space in the memory, the size of a person, with nobody in i
 
 Kobeni puts her face down on her knees. She stays like that. After a while Arai moves over, an inch at a time, until his shoulder is against hers, and she lets it stay.
 
-Himeno is the one who looks longest.
+Himeno breathes out through her nose, the way she does before a joke, because somebody has to make one or they'll all still be sitting here at dawn.
 
-She doesn't count. She looks at the hole under his breastbone the way you'd look at a door you've been through yourself.
+“Well,” she says, “when *I* died it took about a second. You're showing off.” ᴴⁱ
 
-“Did you die?” she says. ᴴⁱ
+It's a good joke. It's exactly the right size. Power laughs. Arai nearly does.
 
-“For three days,” says Mau. “About.” ᴹ
+Mau doesn't laugh. He looks at her along the veranda, at the hand still pressed to her side without her knowing, and says, quite gently:
+
+“I know. I understand.” ᴹ
+
+Himeno's face does something.
+
+She heard it. Everybody heard it, but she's the only one who knows what she heard. Not *I'm sorry*. Not *that must have been terrible*. The thing one person says to another when they've both been somewhere and come back, and nobody else on the veranda has.
+
+“Did you die?” she says. The joke has gone out of her voice. ᴴⁱ
+
+“The first time, for three days,” says Mau. “About.” ᴹ
 
 “You can't die for three days,” says Power. “You're dead or you're not.” ᴾᵒ
 
-“That's what it felt like,” says Mau. ᴹ
+Himeno doesn't hear Power.
 
-Himeno doesn't take her eyes off the scar.
+“The *first* time,” she says. ᴴⁱ
 
-“What was it like?” ᴴⁱ
+Mau looks at the bay.
 
-She asks it the way nobody else on this veranda could ask it. Aki hears that, and turns his head to look at her.
+He doesn't answer, and he doesn't mean anything by not answering; he's thinking about it, honestly, the way he thinks about anything he's asked, and he finds that he can't give her a number he'd swear to. That's the answer. She sees him not find it.
 
-“Easy,” says Mau. “It was peaceful. Like lying down on a warm stone in the sun, and somebody a long way off saying something over and over, and you don't have to answer.” He thinks about it. “Then I woke up and everything hurt.” ᴹ
+Aki has turned his head to look at Himeno. Then at Mau. Then at Himeno again.
+
+“What was it like?” says Himeno, very quietly. ᴴⁱ
+
+“Easy,” says Mau. “It's peaceful. Like lying down on a warm stone in the sun, and somebody a long way off saying something over and over, and you don't have to answer.” He thinks about it. “Then you wake up and everything hurts.” ᴹ
 
 And he laughs. Not much. Just once, because it's true, and because it's a little bit funny, the way the worst things sometimes are, afterwards.
 
 Himeno laughs too.
 
-She's the only one who does. She puts her head back against the post of the veranda and laughs at the stars with both her eyes shut, and when she's done she says, “It is easy, isn't it. It's the coming back,” and Aki's hand finds hers on the boards and holds on to it hard enough to hurt. ᴴⁱ
+She's the only one who does. She puts her head back against the post and laughs at the stars with both her eyes shut, and when she's done she says, “It is easy, isn't it. It's the coming back,” and Aki's hand finds hers on the boards and holds on to it hard enough to hurt. ᴴⁱ
 
 Nobody says anything for a long time after that.
 
-Makima is at the other end of the row. A cushion's width from where he'd be if he wasn't sitting in the light. She hasn't looked at the scars once. She doesn't need to; she knows every one of them, by hand, in the dark. She's looking at the bay. Her hands are in her lap.
+Makima is at the other end of the row, a cushion's width from where he'd be if he wasn't sitting in the light. She hasn't looked at the scars once. She doesn't need to; she knows every one of them, by hand, in the dark. She's looking at the bay. Her hands are in her lap.
 
 On the train this morning, and every evening before it, under a cushion or a table or a coat, some part of her has found some part of him. Tonight her hands stay in her lap, and he notices, and doesn't say so.
 
 At the end of the veranda Denji sits on his own with his knees up and his chin on them, and looks at the water, and doesn't count anything. He's got too many things to think about. A girl on a kerb. A woman at a cinema, with her hand on his chest. A man in the lamplight with a hole in him, who laughed about it.
 
 He puts his hand on his chest.
+
+* * *
+
+*Saturday, eleven o'clock. The corridor upstairs.*
+
+They go up in ones and twos. Power carried by Aki, asleep, with the cat. Kobeni and Arai, saying good night at their two doors for slightly too long. Himeno, who stops at the top of the stairs and looks back at Mau as if she's going to say something more, and then just touches his arm, once, and goes.
+
+That leaves the two of them in the corridor, outside two doors, under the one weak bulb.
+
+“Good night, Makima-san,” says Mau, for anybody who might be listening. ᴹ
+
+“Good night,” says Makima. ᴹᵏ
+
+She slides her door open and goes in and slides it shut. He goes into his. Two doors, two clicks, the whole guest house hearing it if it wants to.
+
+Down the link she doesn't say anything at all. That's how he knows she's coming.
 
 * * *
 
@@ -212,6 +260,8 @@ She stands there with her wrist in his hand. He can feel her not believing him. 
 Then she lets him pull her down.
 
 She lies against him with her face on the hole under his breastbone and her hand spread on his back over its twin, as if she could hold both ends of it shut. He puts the quilt over both of them. She doesn't cry any more. She breathes, and he breathes, and the sea goes on below the window.
+
+After a while she shifts, and fits her cold feet against his shins without asking, the way she does at home, and hooks one knee over his, and settles. He gets an arm under her neck. She takes hold of his wrist with both hands and keeps it, as if he might take it back in the night. It's badly arranged and much too close and exactly how they always sleep, and in a minute it's warm.
 
 Just before she sleeps, something comes down the link that she doesn't send. A small thing, said very quietly, to herself, in the voice she uses for orders. *A Devil doesn't get to keep this.*
 

@@ -707,6 +707,18 @@ Mauri lo encontró al leer la tina (V89 #74). La escena dejó fuera las cicatric
 - **Kishibe.** Denji le cuenta cosas de Mau porque alguien tiene que anotarlas (ya se venía construyendo). Kishibe saca una esperanza: lo pueden tocar y no murió. Mau lleva cinco o seis meses aquí, no años. Esto sirve para el final del arco de los internacionales.
 - **Los internacionales.** La revelación de "por primera vez el mundo ve cada cicatriz" sigue siendo para el mundo. El grupo ya las vio en Matsushima.
 
+### La noche y la culpa (Mauri, 2026-12-07, segunda ronda)
+- **Por qué lo buscó Makima.** Lo buscó por lo mismo que busca a Pochita: para tenerlo. En vez de lo que creía querer, encontró a su igual y al amor de su vida. La versión de Mau ("me perseguían, querían ver si podían conmigo, ahí conocí a Makima") le pega justo ahí.
+- **La noche es la discusión.**
+  - A Makima se le sale todo e intenta irse. Mau le dice que eso no es lo que él quiere.
+  - Ella: "mira lo que te hice". Que es un Devil, que no debe ser amada, que no merece nada.
+  - Mau: que nunca la culpó, y que sí merece que la amen.
+  - Ella puede llorar y él la sostiene. No hacen el amor.
+- **Makima se lastima sola, no físicamente.** Esa culpa y esas cosas que se dice para hacerse daño las carga hasta la pelea de ellos. Así la pelea duele más, porque no fue solo Mau quien la lastimó: ella ya se andaba lastimando.
+- **Denji, de nuevo.** No es un hijo de puta: lo hace por ignorancia, por el rencor que le tiene al mundo y por su pasado reprimido. Esa dualidad lo humaniza sin volverlo el malo.
+- **Tres días.** Cuando alguien le pregunta si murió, Mau dice que sí, como tres días. Esto siembra lo bíblico, que Fujimoto usa mucho con Makima, para cuando Mau sea revelado al mundo.
+- **Alcance.** Releer todo el tramo, porque mucho de lo que ya está escrito puede pesar en la discusión. Son varias cosas por cambiar, no una sola.
+
 ### La comida arriba, otra vez
 A Mauri todavía no le llega el cambio de Makima a empalagosa y posesiva. Siente que Mau sigue bajando demasiado al comedor. Entra en la misma reescritura: revisar todo el tramo, no solo las escenas que se tocaron en 7190a6c6.
 

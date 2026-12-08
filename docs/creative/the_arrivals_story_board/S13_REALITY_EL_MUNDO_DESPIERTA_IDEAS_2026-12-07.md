@@ -58,3 +58,11 @@
   - Quizá ya estaban comprometidos, o es entonces cuando Makima por fin es libre de lo que fue hecha para ser, y es lo que siempre quiso: la igual de alguien. Y ahora se va a casar.
 - *Nota de Claude:* que Makima suelte a Pochita es la culminación del hilo sembrado en #95 (ve el pecho de Denji y solo siente "eso me lo podría quitar"; lo de Pochita era querer tener, nunca amor).
 
+## Cuarta ronda (Mauri, mismo día)
+- **Maldiciones de alta inteligencia** como Mahito sí existen. Serían híbridos entre cursed spirits y Devils.
+- **Los tres Monarcas de las Sombras.** En papel, como el empate a cuatro de Sendai: cualquiera de los tres podría hacer algo con la muerte, pero cada uno está en un terreno distinto.
+  - **Jin-Woo** sacrificó poder para tener paz en otro mundo con su familia, que Mau cuida.
+  - **Ashborn** está harto de la guerra, prácticamente retirado, disfrutando un cuartito en el inn y queriendo morir.
+  - **Mau** construyó su desmadre, y la muerte no la puede conseguir: todo lo que tiene la impide.
+- Esto da materia para el Death Devil.
+

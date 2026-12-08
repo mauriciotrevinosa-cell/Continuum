@@ -111,3 +111,16 @@
   - Solo hay una Makima, y la que salió con él no recuerda. La esfera congela a todos los demás. Volver a esa vida sin ella no sería volver a esa vida; volver con ella exigiría devolverle la memoria.
   - Esconderlo de la Makima de la casa también cuesta: el contrato los une en la línea principal. Hace falta una pared, como la del ladrón de memorias.
 
+## El giro de la copa (Mauri, mismo día; idea grande, por discutir)
+- **La navaja.** Si Mau escoge a Yuka, a Makima le duele como navaja, porque no la escogió a ella por ser la única: la escogió porque allá no estaba Yuka. En realidad Yuka se metió entre ellos. Si Mau nunca conoce a Yuka, su destino siempre fue Makima. Pero Yuka sí existe.
+- **El trato lo hace Makima.** No Mau ni Yuka. Makima acepta una oferta de los Rulers para regresar el tiempo con la Copa. Mau conserva todo lo que ha conseguido, pero en vez de diez años la Copa regresa justo antes de que Mau empiece con Yuka. Para Makima es una carrera contra el reloj: tiene que cambiar el pasado para que él decida regresar a la esfera. Mau despierta con más poder y con las cosas que recuerda. Es un paralelo cabrón.
+- **Mau puede recordar todo de la segunda línea** y decidir como decidió con Frieren: dejar ir.
+- **Los Rulers le muestran la verdad.** Si DIO no hubiera intervenido en los sentimientos de Frieren en la línea uno, Mau habría terminado con Makima. Si en la línea dos el amor de Yuka no hubiera quedado pegado en el Black Heart, Mau tendría colores, habría hecho a Yuka su mejor amiga y habría terminado con Makima.
+- **Todos han intervenido** en la vida de Mau para mantenerlos separados, y la que causó todo fue DIO. Mau tiene que tomarse un tiempo, y cuando se toma un día para pensar, a Makima se le reabre la herida.
+- **La pared** para esconder la otra vida de la Makima de la casa (ver arriba): sí, con énfasis en lo que propone Mauri.
+- **Pregunta de Mauri:** ¿por qué DIO quiso intervenir para que Mau y Makima no se enamoraran?
+- *Notas de Claude:*
+  - Canon: en la línea actual DIO no alteró los sentimientos de Frieren (CANON_TRAPS, V60 #17). Lo hizo en la línea original.
+  - Para no volver fabricado lo de Yuka: su amor es real; lo que DIO impuso fue que quedara clavado en el Black Heart, que no pudiera cambiar.
+  - El paralelo: lo que Mau no hizo con los anillos, Makima lo hace con la Copa. Ella decide por todos, Yuka incluida.
+

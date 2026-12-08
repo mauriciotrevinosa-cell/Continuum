@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 86
 **Source episode:** S13E274
-**Continuity state:** Sunday 27 July, day one hundred and fifty-four, from Denji's side. Runs alongside Chapter 85 (the same hours). He wakes on the futon at Aki's still in the navy yukata with the hem pinned, with his hand on his chest. Power puts her pudding on his pillow, the whole thing, which she has never done; he doesn't eat it; she eats half and puts the other half back. Aki makes breakfast. "Did you know?" "Since April." Himeno: since May. Kobeni: since March. "Everybody." "Not Power." "I KNEW IT." "You guessed." "Why didn't anybody tell me?" "It wasn't ours to tell." He goes out. He walks to Yurakucho, to the place under the railway where she put her hand on his chest. He walks to Ginza, and stands outside the old cinema with the posters, and doesn't know who's inside it. He buys a notebook at a stationery shop, a cheap one with a cartoon dog on the cover, and sits on a bench by the river, and writes down everything he knows about the man with the glasses, in bad handwriting, very slowly: February. The shadows. *Contracts.* No drawbacks, he says they have them, LIE? The brain. Nothing touches him; BUT scars, 38, the hole that goes through, the guts, 3 days, LAUGHED; fights, won EVERY TIME, nobody with him ("So what. I die every week"). People came looking for him and she was one; she stayed. Devils offer him things. The car. *Two places.* Second. Kissed first. And he works out what it means, all by himself, and gets it exactly backwards: everybody is afraid of him, even the Devils; whoever touched him is gone; she must be too, and she *stayed* the way you stay when that's in the door; *do you think I have a heart* was her asking for help. He writes KISHIBE at the bottom and circles it. He practises what he'll say in a shop window. In the evening Himeno comes to Aki's and he won't look at her. On the balcony she tells Aki it's her fault: in March she told him Makima liked films. At night he lies on the futon with the notebook under his pillow and his hand on his chest. Tomorrow he's going to talk to them.
+**Continuity state:** Sunday 27 July, day one hundred and fifty-four, from Denji's side. Runs alongside Chapter 85 (the same hours). He wakes on the futon at Aki's still in the navy yukata with the hem pinned, with his hand on his chest. Power puts her pudding on his pillow, the whole thing, which she has never done; he doesn't eat it; she eats half and puts the other half back. Aki makes breakfast. "Did you know?" "Since April." Himeno: since May. Kobeni: since March. "Everybody." "Not Power." "I KNEW IT." "You guessed." "Why didn't anybody tell me?" "It wasn't ours to tell." He goes out. He walks to Yurakucho, to the place under the railway where she put her hand on his chest. He walks to Ginza, and stands outside the old cinema with the posters, and doesn't know who's inside it. He buys a notebook at a stationery shop, a cheap one with a cartoon dog on the cover, and sits on a bench by the river, and writes down everything he knows about the man with the glasses, in bad handwriting, very slowly: February. The shadows. *Contracts.* No drawbacks, he says they have them, LIE? The brain. Nothing touches him; BUT scars, 38, the hole that goes through, the guts, 3 days, LAUGHED; fights, won EVERY TIME, nobody with him ("So what. I die every week"). People came looking for him and she was one; she stayed. Devils offer him things. The car. *Two places.* Second. Kissed first. And he works out what it means, all by himself, and gets it exactly backwards: everybody is afraid of him, even the Devils; whoever touched him is gone; she must be too, and she *stayed* the way you stay when that's in the door; *do you think I have a heart* was her asking for help. He writes KISHIBE at the bottom and circles it. He practises what he'll say in a shop window. Himeno slept at Aki's after the river, blindfolded, and Aki walked her home at six; in the evening she comes back and he won't look at her. On the balcony she tells Aki it's her fault: in March she told him Makima liked films. At night he lies on the futon with the notebook under his pillow and his hand on his chest. Tomorrow he's going to talk to them.
 
 *When: Sunday, July 27, 1997. Aki's flat, Yurakucho, Ginza, the river. At the same hours, Mau and Makima's Sunday (Chapter 85).*
 
@@ -13,7 +13,7 @@
 
 He wakes up in the yukata.
 
-He doesn't remember lying down in it. He remembers the train. Power holding his sleeve. Aki's hand on the back of his neck at the barrier. The stairs up to the flat. And then nothing, and then this: grey light on the ceiling, and the futon, and the navy cotton twisted round his legs with Himeno's pins still in the hem, sticking into his ankle.
+He doesn't remember lying down in it. He remembers the train. Power holding his sleeve. Aki's hand on the back of his neck at the barrier. Himeno on Aki's other arm, with the black cloth over her eyes, all the way home, and Aki telling her the stairs one at a time. The stairs up to the flat. Aki's door, shutting. And then nothing, and then this: grey light on the ceiling, and the futon, and the navy cotton twisted round his legs with Himeno's pins still in the hem, sticking into his ankle.
 
 His hand's on his chest.
 
@@ -71,7 +71,7 @@ He doesn't eat it. But he doesn't move it, either.
 
 Aki makes breakfast.
 
-He always makes breakfast. Rice and soup and fish and pickles, at the same time every morning, Sunday or not, the way he does everything. He doesn't say anything when Denji comes in, still in the yukata. He puts a bowl in front of him. He sits down opposite with his own.
+He always makes breakfast. Rice and soup and fish and pickles, at the same time every morning, Sunday or not, the way he does everything. Himeno's sandals are gone from the step. There's a second cup drying on the rack. Aki walked her home at six, when she could take the cloth off and look at the morning without holding on to the wall; he doesn't say so, and Denji doesn't ask. He doesn't say anything when Denji comes in, still in the yukata. He puts a bowl in front of him. He sits down opposite with his own.
 
 They eat. Or Aki eats.
 
@@ -417,7 +417,7 @@ The boy in the glass doesn't say anything back.
 
 *Sunday evening. Aki's flat.*
 
-Himeno comes at seven.
+Himeno comes back at seven.
 
 She comes up the stairs with a bag of beer and a bag of snacks and her eyes bright and her mouth already open to say something loud, and she comes in, and sees Denji on the sofa, and shuts it.
 

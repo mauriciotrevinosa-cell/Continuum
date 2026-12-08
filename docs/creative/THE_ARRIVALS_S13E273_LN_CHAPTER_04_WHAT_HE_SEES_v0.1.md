@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 84
 **Source episode:** S13E273
-**Continuity state:** Saturday 26 July into Sunday 27, day one hundred and fifty-three, late. Kobeni asks about the shadows: they moved during the fireworks, away and back. Mau, as if it were the most natural thing in the world: so the Division could have the night off, they've been covering everything since six. Makima: nobody here has the clearance. "An army?" says Power. "No. Contracts," says Mau. Denji, for the first time since *okay*: "Your contracts don't have drawbacks." "They do," says Mau, and offers to show them what he sees. His brain, he says, is always breaking and putting itself back together; it used to hurt, and now he doesn't notice. Himeno says show me. Kobeni says if Himeno-senpai does, she will. He makes a blindfold for one and gives his glasses to the other: "You'll understand afterwards." Ciel leaves her small silver body on his shoulder and goes back inside to set the time, the reach, and who it touches: a fraction of a second, two people, nobody else. "Domain Expansion. Unlimited Void." Nobody on the bank sees anything; everybody on the mat feels it, a pressure, like the air before thunder. Himeno and Kobeni see everything: the grass, the river, the atoms in the grass and the river, a million heartbeats at once. Kobeni is nearly sick. He ties the blindfold on Himeno and puts the glasses on Kobeni and closes it. "When you start reading the atoms in everything, you can go mad." Kobeni, behind his glasses, very quietly: then why do you take them off for her? "Because she's worth it." Denji watches all of it and says nothing, and remembers all of it. They walk to the station. Power holds Denji's sleeve and doesn't let go. At midnight the legion comes home: nothing reached Special Division 4; nobody in Tokyo died at the fireworks. At eleven, after all, the two of them walk home along the river, the plan that was cancelled, only late. At home, she stands with her back to him in the bedroom, and he unties the obi, slowly, and the old woman's *after, when you get home* turns out to be easy to work out.
+**Continuity state:** Saturday 26 July into Sunday 27, day one hundred and fifty-three, late. Kobeni asks about the shadows: they moved during the fireworks, away and back. Mau, as if it were the most natural thing in the world: so the Division could have the night off, they've been covering everything since six. Makima: nobody here has the clearance. "An army?" says Power. "No. Contracts," says Mau. Denji, for the first time since *okay*: "Your contracts don't have drawbacks." "They do," says Mau, and offers to show them what he sees. His brain, he says, is always breaking and putting itself back together; it used to hurt, and now he doesn't notice. Himeno says show me. Kobeni says if Himeno-senpai does, she will. He makes a blindfold for one and gives his glasses to the other: "You'll understand afterwards." Ciel lets her small silver body rest on his shoulder so that all of her can go into the measuring; Makima holds it, with Noise's. Mau makes a binding vow: no sure hit, and nobody perceives the domain unless he allows it. "Domain Expansion. Unlimited Void." The bank sees nothing. The mat sees a smooth black ball take Mau, Himeno and Kobeni, and feels a pressure like the air before thunder. Inside nothing is shown; everything is given at once, through every sense, and with only the sliver he lets in they can't move for one second (two tenths of a second, open, would have put them in bed for two months). He puts the glasses on Kobeni and ties the cloth on Himeno: through them it's completely dark. "When you start reading the atoms in everything, you can go mad." Kobeni, blind behind his glasses: then why do you take them off for her? "Because she's worth it." Denji watches all of it and says nothing, and remembers all of it. Kobeni tries to give the glasses back and can't take them off: "Keep them. Give them to me on Monday." He makes a spare pair with Construction. Himeno won't take the cloth off; she's staying at Aki's. Mau Exchanges Kobeni home to her own futon. They walk to the station; Power holds Denji's sleeve and doesn't let go; at the barrier Himeno, blindfolded: "Thank you. For the dark." At midnight the legion comes home: nothing reached Special Division 4; nobody in Tokyo died at the fireworks. At eleven, after all, the two of them walk home along the river, the plan that was cancelled, only late; she notices the spare glasses (she bought him his, and tonight they're on another woman), and he laughs: Monday. At home, she stands with her back to him in the bedroom, and he unties the obi, slowly, and the old woman's *after, when you get home* turns out to be easy to work out.
 
 *When: Saturday, July 26, 1997, from about nine at night, to the small hours of Sunday. The bank below Kototoi bridge, the river, home.*
 
@@ -213,15 +213,31 @@ She puts out the hand that isn't holding Noise and very gently takes the small s
 
 * * *
 
-**Time,** says Ciel, inside. **A twentieth of a second. No more. Less is better.** ᶜ
+**Time,** says Ciel. **As short as you can make it. Two tenths of a second, open, all of it, and they don't get up for two months. Some people never get up right.** ᶜ
 
-**Reach.** ᴹ
+**It won't be open.** ᴹ
 
-**Two. Himeno and Kobeni. Nobody else. Not the mat. Not the bank. Not Denji. Not her.** A pause. **Especially not her.** ᶜ
+**Then make the vow.** ᶜ
 
-**Distance.** ᴹ
+He makes it. Inside, to himself and to the domain he hasn't opened yet, the way you'd put a hand on a dog's head before you open the door. *No sure hit. It lands on nobody by itself. Nobody perceives it unless I let them. Not the bank. Not the bridge. A million people, and not one of them.* What it costs, he'll pay. The domain gives up the thing that makes it a domain. It won't strike anybody. It will only hold.
 
-**Arm's length. I'll hold the edge. If it goes one inch past Kobeni's left shoulder I'll close it myself.** ᶜ
+**Who sees the outside?** ᶜ
+
+**The mat.** ᴹ
+
+**And inside?** ᶜ
+
+**Himeno and Kobeni. Me. Nobody else.** ᴹ
+
+**Not her,** says Ciel. **Especially not her.** ᶜ
+
+**Not her.** ᴹ
+
+**How much do you let in?** ᶜ
+
+**A sliver. Enough that they can't move. One second of that. Not one more.** ᴹ
+
+**I'll count it,** says Ciel. **If it gets to a second and one hair, I'll shut it on your hand.** ᶜ
 
 **Ready?** ᴹ
 
@@ -237,63 +253,73 @@ Out loud. Quietly. On a blue mat on the bank of the Sumida, at nine o'clock at n
 
 * * *
 
-Nobody on the bank sees anything.
+On the bank, nobody sees anything.
 
-There's nothing to see. Not here. Not in this world, where nobody but him has ever had the thing that would let them see it. The people still rolling up their mats on the path above don't look round. The old man with the fan and his wife, walking away up the slope, don't stop.
+The people still rolling up their mats on the path above don't look round. The old man with the fan and his wife, walking away up the slope, don't stop. For them there's nothing there, because he's said so.
 
-But everybody on the mat feels it.
+The mat sees.
 
-Aki feels it. A pressure. All at once, all round, the way the air goes before thunder, heavy and close and wrong, so that the hair stands up on his arms. Arai feels it and puts his hand flat on the mat. Power feels it and her horns go up and she growls, deep, without meaning to, and Meowy in her arms goes stiff as a board. Denji feels it on the edge of the mat and his hand on his chest closes into a fist round the cord that isn't there yet.
+Black. All at once, out of nothing, in the middle of the blue mat: a ball of it, perfectly round, perfectly smooth, the size of a small room, where the man with the glasses and Himeno and Kobeni were sitting a breath ago. It doesn't shine. The lamps on the bridge don't show in it. It sits on the grass like a hole somebody has cut in the night, and its edge goes straight down through the blue mat as if the mat simply went on somewhere else.
 
-Makima feels it, and doesn't move, and holds two small still figures in her hands.
+Aki's arm, which was round Himeno, is round nothing. The black is an inch from his sleeve.
 
-And Himeno and Kobeni see.
+And everybody on the mat feels it. A pressure. All at once, all round, the way the air goes before thunder, heavy and close and wrong, so that the hair stands up on their arms. Arai has his hand flat on the mat beside the place where Kobeni was, and doesn't move it. Power's horns go up and she growls, deep, without meaning to, and Meowy in her arms goes stiff as a board. Denji, on the edge of the mat, stares at the black with his hand on his chest, closed into a fist round the cord that isn't there yet.
+
+Makima looks at it, and doesn't move, and holds two small still figures in her hands.
 
 * * *
+
+Inside, Himeno and Kobeni don't see anything.
+
+It isn't seeing. There's nothing in front of them to look at. It comes in.
 
 Everything.
 
 That's all they'll be able to say about it afterwards. Either of them. For years. *Everything.*
 
-Not the bank. Not the river. Not the bridge, or the lamps, or the smoke. What they're made of. The grass under the mat, every blade of it, and every cell in every blade, and the water moving in every cell, and the light going into the water, and what the light is. The river, all of it, every drop, every particle in every drop, moving, all at once, millions of millions of them, each one going its own way. The smoke, the air, the dust in the air. The lamps on the bridge and the electricity in the lamps and the copper in the wires and what copper is.
+Not a picture of the bank. The bank. All of it, given to them, at once, through everything they have. The cold of the grass, and every cell in every blade of it. The weight of the river, every drop and everything in every drop, moving. The taste of the smoke and what the smoke is. The hum in the wires on the bridge, and the copper in the wires, and what copper is. A million hearts on both banks, out of time with each other, every one of them inside her own chest at once. Heat going out of bare skin through the weave of a yukata. The pressure under a heel on the slope, and the charge in that person's calf before the foot moves. How the atoms sit in a filling behind somebody's teeth. Somebody shifts a bag to the other shoulder, and the whole of it shifts with the weight.
 
-And the people.
+No order. No edge. Nothing in front and nothing behind. Nothing sorted, nothing put down. All of it already in, and more coming, and no room left in either of them for anything else. Not a thought. Not a word. Not *move*.
 
-A million people on both banks of the Sumida. Every one. Their hearts. All of them, beating, a million hearts at once, out of time with each other. Who's standing and who's about to get up. Heat leaving bare skin through the weave of a yukata. They can feel the pressure change under a heel up on the slope and see the charge reach that same person's calf before the foot moves. A million sets of nerves lighting and going quiet, each going about its own business. Behind their teeth they can tell how the atoms sit in a filling. Out on the bank somebody shifts a bag to the other shoulder, and the whole enormous picture changes with the weight.
+They can't move.
 
-All of it. At once. With no edge on it. Nothing held back. Nothing sorted.
+Kobeni's hand, on its way to her mouth, stops halfway. Himeno's eyes stay open. Neither of them blinks. Neither of them breathes. There's no room in them for the order to do it.
 
-Coming in.
+And that's the sliver. He's holding the rest back with the whole of himself, the way you'd hold a door shut against the sea.
+
+One second.
+
+**Now,** says Ciel. ᶜ
 
 * * *
 
-It lasts a twentieth of a second.
+The black goes.
 
-To Kobeni it lasts a year.
+Not with a sound. It's there, and then it isn't, and the lamps on the bridge are on the mat again, and the smoke is going over the river, and Aki's arm is round Himeno, and Himeno is sitting exactly where she was with her eyes open and nothing in them at all.
 
-She doesn't know what she's seeing. There's no *what*. There's too much what. Her mind reaches for something to hold on to, a shape, a face, a word, and there's nothing, there's only *more*, and more under that, and more under that, and it keeps coming, and her stomach turns over, all of it, all at once, and she's going to be sick, she's going to be sick on the mat in front of everybody, she's—
+One heartbeat. Two.
+
+Then Kobeni breathes in, so hard it's nearly a scream, and everything in her turns over at once, and she's going to be sick, she's going to be sick on the mat in front of everybody, she's—
 
 Something goes over her eyes.
 
 Dark. Round. Cool. Glass.
 
-And it stops.
+And it's dark. All of it. Lenses made for what his eyes do let nothing through for anybody else's: not the lamps, not the bridge, not the smoke on the river. Black. Nothing coming in at all.
+
+She puts both hands up and holds them there.
 
 * * *
 
 He's in front of her.
 
-He was beside Himeno. He was on his knees on the mat between them. Now he's in front of Kobeni, with his hands on either side of her face, and he's put his glasses on her. Gently. Pushed them up her nose. The round dark lenses.
+He was on his knees on the mat between them. Now he's in front of Kobeni, with his hands on either side of her face, and he's put his glasses on her. Gently. Pushed them up her nose. The round dark lenses.
 
-And beside her, Himeno, with the black cloth tied round her eyes, round her head, over both her eyes, the old one and the new one. Tied. By him. In the same twentieth of a second.
-
-And it's closed.
-
-Ciel closed it. Inside. The moment the glasses landed.
+And beside her, Himeno, with the black cloth tied round her eyes, round her head, over both of them. Tied. By him. In the same breath.
 
 The pressure goes off the mat like a door opening. Aki breathes out. Power stops growling. The hair goes down on everybody's arms.
 
-Kobeni sits on the mat with his glasses on and her hands in her lap and her whole body shaking.
+Kobeni sits on the mat with his glasses on and her hands over them and her whole body shaking.
 
 Beside her, Himeno has put both her hands flat on the mat, on either side of her, with the black cloth over her eyes, and is breathing very slowly, in and out, as if she's just been under water for a very long time.
 
@@ -309,19 +335,17 @@ Her voice has gone very small. Not Himeno's voice at all.
 
 He sits back on his heels on the mat.
 
-“When you start reading the atoms in everything,” he says, “you can go mad. You have to sort it. You have to put most of it down. The glasses help. The cloth helps.” He looks at the two of them. “That's what they were for. So you'd know what they're for.” ᴹ
+“When you start reading the atoms in everything,” he says, “you can go mad. You have to sort it. You have to put most of it down. The glasses help. The cloth helps.” He looks at the two of them. “That's what they were for. So you'd have somewhere dark to come back to.” ᴹ
 
 * * *
 
 Nobody says anything for a long time.
 
-Then Kobeni lifts her head. She's still wearing his glasses. Her face behind them is white, and wet, and her mouth is shaking.
+Then Kobeni lifts her head. She's still wearing his glasses. Her face under them is white, and wet, and her mouth is shaking. She can't see him. She turns her face to where his voice was.
 
-She looks at him.
+And then, slowly, she turns her head towards where she knows Makima is sitting. On the mat beside him, in white, with two small still figures in her hands. She can't see her either. She doesn't need to.
 
-And then, slowly, she turns her head, and looks at Makima. Sitting on the mat beside him in white, with two small still figures in her hands.
-
-And then back at him.
+And then back to him.
 
 “At the top of the slope,” says Kobeni. ᴷᵒ
 
@@ -331,13 +355,13 @@ He waits.
 
 Nobody on the mat moves.
 
-“You took them off,” says Kobeni, “and you saw—*that*. All of it. The whole bank. A million people. Everything.” Her voice is shaking so much she can hardly get it out. “On purpose. To look at her.” ᴷᵒ
+“You took them off,” says Kobeni, “and you had—*that*. All of it. The whole bank. A million people. Everything.” Her voice is shaking so much she can hardly get it out. “On purpose. To look at her.” ᴷᵒ
 
 Mau doesn't say anything.
 
 “*Why?*” says Kobeni. ᴷᵒ
 
-He looks at her. At the small woman on the mat with his glasses on her face, who was nearly sick from a twentieth of a second of what he chose, at the top of a slope, to stand in for as long as it took.
+He looks at her. At the small woman on the mat with his glasses over her eyes, who couldn't move for one second of a sliver of what he chose, at the top of a slope, to stand in for as long as it took.
 
 “Because she's worth it,” says Mau. ᴹ
 
@@ -357,7 +381,7 @@ She doesn't need to.
 
 On the edge of the mat, Denji is watching.
 
-He's been watching all of it. The shadows. The contracts. The cloth and the glasses. The pressure that made his hand close on his chest. Himeno, breathing like somebody who's been drowned. Kobeni, shaking. And the man with the glasses, without his glasses, saying *because she's worth it*.
+He's been watching all of it. The shadows. The contracts. The cloth and the glasses. The black ball on the mat with three people inside it, and the pressure that made his hand close on his chest. Himeno, breathing like somebody who's been drowned. Kobeni, shaking. And the man with the glasses, without his glasses, saying *because she's worth it*.
 
 He doesn't say anything.
 
@@ -369,17 +393,89 @@ He looks at the river.
 
 * * *
 
-On his shoulder, after a minute, there's a small weight.
+On his shoulder, after a minute, the small silver figure lifts its head.
 
-Ciel's back. Out. In the small silver body that Makima has put back on his collar, very gently, without saying anything. She sits there and holds on to the indigo with one hand.
+Makima has put it back on his collar, very gently, without saying anything. Ciel has room for it again. She sits there and holds on to the indigo with one hand.
 
-**Did I miss anything?** she says. ᶜ
+**Did I miss anything?** she says. She counted every hundredth of it. ᶜ
 
 He thinks about Kobeni, with his glasses on, asking *why*.
 
 **No,** he says. **Nothing.** ᴹ
 
-**Liar,** says Ciel, very fondly, and looks at the river.
+**Liar,** says Ciel, very fondly, and looks at the river. ᶜ
+
+* * *
+
+Kobeni reaches up for the glasses.
+
+Her hands are still shaking. She gets them by the arms and starts to lift them off, to give them back, and the bank comes in under the rims, one lamp, the shine on the water, and she makes a small sound and pushes them straight back down.
+
+“Sorry,” she says. “Sorry. I'll—just a—here—” ᴷᵒ
+
+She's trying again.
+
+“Keep them,” says Mau. ᴹ
+
+“They're yours. You need them, you said, you—” ᴷᵒ
+
+“Give them to me on Monday.” ᴹ
+
+He holds out his left hand, palm up. Construction. Round, dark, the same pair, to the hair. He puts them on.
+
+“I've got some,” he says. “Monday.” ᴹ
+
+Kobeni can't see them. She nods anyway, at the dark.
+
+Himeno hasn't touched the cloth. Her hands are still flat on the mat.
+
+“Himeno,” says Aki. Carefully. ᴬᵏⁱ
+
+“Not yet,” says Himeno. “I'm not taking it off yet. Not tonight.” ᴴⁱ
+
+Aki looks at the cloth. At her hands. Up the hill, at the station, a long way off through the crowds.
+
+“You're staying at mine,” he says. It isn't a question. ᴬᵏⁱ
+
+“Okay,” says Himeno, very small. ᴴⁱ
+
+Arai has got up on his knees beside Kobeni.
+
+“I'll take her home,” he says. ᴬʳᵃⁱ
+
+It's two trains and a walk. In the crowds, in the dark, with her holding his sleeve and seeing nothing, and taking the glasses off and putting them back every time the noise gets too much. Mau can see all of it, the whole hour of it, already.
+
+“I'll take her,” says Mau. ᴹ
+
+The legion has been covering the whole city since six. One of them is three streets from Kobeni's building. **Her door,** he says, down the other line, and something long and dark goes through the shadows of a street on the far side of Tokyo and stands in a small room with the curtains drawn.
+
+“Kobeni. Hold on to me.” ᴹ
+
+She finds his sleeve. Both hands.
+
+He Exchanges.
+
+* * *
+
+A small room. One window, curtains drawn. A kettle. A futon, folded. The smell of her own soap.
+
+He sits her down on the folded futon. She puts out a hand and touches her own wall, flat, and leaves it there.
+
+“You're home,” he says. ᴹ
+
+“Arai-kun's going to worry.” ᴷᵒ
+
+“I'll tell him.” ᴹ
+
+“Mau-san—” ᴷᵒ
+
+“Monday,” says Mau. ᴹ
+
+And he's on the mat again, and Arai is staring at the place on the blue plastic where she was sitting three seconds ago.
+
+“She's home,” says Mau. “On her futon. She said to tell you.” ᴹ
+
+Arai sits back on his heels. After a moment he takes his notebook out of his breast pocket and looks at it, the page with *Saturday* on it, underlined twice, and puts it back.
 
 * * *
 
@@ -387,7 +483,7 @@ He thinks about Kobeni, with his glasses on, asking *why*.
 
 They walk to the station together.
 
-All of them. Through the last of the crowds, along the river path and up through the streets of Asakusa with the lanterns still lit and the stalls shutting and the smoke still hanging in the air under the streetlamps. Himeno has her blindfold in her hand, the black cloth; she won't give it back. Kobeni still has his glasses on. She forgot. Nobody tells her. Arai walks beside her with his notebook in his breast pocket, with *Saturday* in it, underlined twice.
+All of them who are left. Through the last of the crowds, along the river path and up through the streets of Asakusa with the lanterns still lit and the stalls shutting and the smoke still hanging in the air under the streetlamps. Himeno on Aki's arm, with the black cloth over her eyes; she won't take it off, and she won't give it back. Aki walks her up the hill a step at a time and tells her the kerbs. Arai walks on her other side with his hands in his pockets.
 
 Power walks beside Denji.
 
@@ -397,15 +493,19 @@ She doesn't let go of it. Not up the hill, not through the barrier, not on the p
 
 Denji doesn't tell her to.
 
-At the barrier, Kobeni reaches up to push the glasses higher on her nose and finally remembers whose they are. She takes them off and holds them back to Mau in both hands.
+At the barrier, Himeno stops. She turns her blindfolded face back down the hill, towards the river, towards where the mat was.
 
-“Thank you,” she says. He puts them on before she turns away. ᴷᵒ
+“Attaché?” ᴴⁱ
+
+“Here,” says Mau. ᴹ
+
+“Thank you,” says Himeno. “For the dark.” ᴴⁱ
 
 Aki looks back at Mau.
 
 Just once. Over the heads of the crowd. With his face doing nothing at all.
 
-Then he puts his hand on the back of Denji's neck, the way you would with a dog, or a brother, and steers him through.
+Then he puts his other hand, the one that isn't holding Himeno, on the back of Denji's neck, the way you would with a dog, or a brother, and steers him through.
 
 * * *
 
@@ -441,6 +541,24 @@ She's holding his hand. Out loud. There's nobody to see it, and she's holding it
 
 Ciel's on his shoulder. Noise is in her other hand. Both of them awake, both of them looking at the river.
 
+Under the next lamp she looks up at his face. At the glasses.
+
+“Those aren't mine,” she says. ᴹᵏ
+
+“They're the same.” ᴹ
+
+“They are not the same. I bought you yours. In Ginza.” She looks at the river. “And tonight they're on another woman.” ᴹᵏ
+
+He laughs. Out loud, on the river path, in the dark.
+
+“Kobeni,” he says. ᴹ
+
+“Another woman,” says Makima, perfectly serious. Down the link she isn't serious at all. ᴹᵏ
+
+“I'll get them back on Monday.” ᴹ
+
+“Monday,” she says, as if she's writing it down. ᴹᵏ
+
 “They saw,” says Makima. ᴹᵏ
 
 “They saw.” ᴹ
@@ -469,13 +587,13 @@ She doesn't say anything else. She takes his face in her free hand, the one with
 
 *Sunday, July 27. One in the morning. Home.*
 
-Ciel and Noise go back to the windowsill of the long room on the third floor.
+The small bodies go back to the windowsill of the long room on the third floor.
 
 He carries them up. He puts them down, side by side, the silver one and the dark one, facing out, towards the city, towards the river, the way they were this morning.
 
-Ciel doesn't go in straight away.
+Ciel doesn't let hers rest straight away.
 
-She stands on the windowsill in her own small body and looks out at the city. At the dark where the river is. Where the fireworks were.
+She stands on the windowsill in her small body and looks out at the city. At the dark where the river is. Where the fireworks were.
 
 Then she turns round and looks up at him. At his face. For a long time. The way she did on Wednesday, the first time.
 
@@ -487,7 +605,7 @@ Beside her, the small dark shape turns his head, very slightly, towards Mau. Tow
 
 **She's light,** says Noise. ᴺ
 
-And they go in. Both of them. And two small figures stand still on a windowsill, silver and dark, facing the river.
+And they let the small bodies rest. Both of them. Two small figures stand still on a windowsill, silver and dark, facing the river. Still them. Only quiet.
 
 * * *
 

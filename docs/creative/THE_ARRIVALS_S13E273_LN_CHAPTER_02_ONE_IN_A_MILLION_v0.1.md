@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 82
 **Source episode:** S13E273
-**Continuity state:** Saturday 26 July, day one hundred and fifty-three, the Sumida fireworks, from half past six to the end of the second show. Denji goes up to the stalls on the path for drinks and ice. She's at the shaved-ice stall in a dark yukata with small white flowers: "It's next time." He asks her name; she says next time is a different time. She came to the river with a plan for the noise of the fireworks, and from the bridge she saw the blue mat and the white yukata, and the plan was over before it started. Denji asks her to be in the photo. She can't say no. The weight is there again, behind her, all round; she still can't find where it comes from. Makima, pleasantly: "Hello again." The photo, in the last of the light: an old man from the next mat takes it with the silver camera, with the flash. Back row: Aki, Himeno, Mau, Makima. Front: Arai, Kobeni, Power with Meowy, Denji, and the girl. Mau lets the lens see him, the first photograph he has ever let see him, because she wanted to be in it with all of them. The fireworks a little after seven. Ciel, on his shoulder, sees her first one with her own eyes, and holds on to his collar with both hands. Noise, in Makima's palm, looks up. Makima watches the two small figures and not the sky. At the fourth, under the red, while a million people look up, Makima turns from the sky and kisses him, quickly, the last one that's only theirs; Ciel sees it from his shoulder and covers her face. Kobeni, during the third burst, takes Arai's hand herself; it's the first time she's been the one to do it. Himeno's head on Aki's shoulder. Twice, Kobeni sees the shadows along the bank move, like something leaving, and comes back. The girl's fingers go to her choker under the noise, and stop. Before the end of the second show she stands up and says she has to go. "Next time?" "Next time." Denji watches her go into the crowd.
+**Continuity state:** Saturday 26 July, day one hundred and fifty-three, the Sumida fireworks, from half past six to the end of the second show. Denji goes up to the stalls on the path for drinks and ice. She's at the shaved-ice stall in a dark yukata with small white flowers: "It's next time." He asks her name; she says next time is a different time. She came to the river with a plan for the noise of the fireworks, and from the bridge she saw the blue mat and the white yukata, and the plan was over before it started. Denji asks her to be in the photo. She can't say no. The weight is there again, behind her, all round; she still can't find where it comes from. Makima, pleasantly: "Hello again." The photo, in the last of the light: an old man from the next mat takes it with the silver camera, with the flash. Back row: Aki, Himeno, Mau, Makima. Front: Arai, Kobeni, Power with Meowy, Denji, and the girl. Mau lets the lens see him, the first photograph he has ever let see him, because she wanted to be in it with all of them. The fireworks a little after seven. Ciel, on his shoulder, is somewhere for her first fireworks, one sky from one place, and holds on to his collar with both hands ("Don't talk. I'm here."). Noise, in Makima's palm, looks up. Makima watches the two small figures and not the sky. At the fourth, under the red, while a million people look up, Makima turns from the sky and kisses him, quickly, the last one that's only theirs; Ciel sees it from his shoulder and covers her face. Kobeni, during the third burst, takes Arai's hand herself; it's the first time she's been the one to do it. Himeno's head on Aki's shoulder. Twice, Kobeni sees the shadows along the bank move, like something leaving, and comes back. The girl's fingers go to her choker under the noise, and stop. Before the end of the second show she stands up and says she has to go. "Next time?" "Next time." Denji watches her go into the crowd.
 
 *When: Saturday, July 26, 1997, from half past six. The bank below Kototoi bridge. Twenty thousand fireworks over the Sumida, in two places, upstream and down.*
 
@@ -273,21 +273,21 @@ Gold. A great slow chrysanthemum of gold, high over the river, so big it seems t
 
 On Mau's shoulder, Ciel holds on to his collar with both hands.
 
-He feels her. Not inside; she's not inside. Out here, on his shoulder, in her own small silver body, with her own small face turned up to the sky and her own eyes. He feels it the way you feel somebody sitting on your shoulder go rigid.
+She isn't everywhere tonight. For the first time she's somewhere: on his shoulder, in the small silver body, with the noise going through her and the air off the river moving her hair and the sky above her, one sky, from one place on a blue mat. He knows it the way he knows where his own hand is: she's gone rigid.
 
 Then another one. Red. And another, silver, falling slowly like willow branches all the way down to the water. And another, and another, and the booms rolling down the river like a storm, and the light going over everybody's faces, gold and red and green and silver.
 
 She doesn't say anything.
 
-She can't. He can feel that she can't. She's sitting on his shoulder with both hands in his collar and her face turned up and the light going over it, and she doesn't make a sound, and she's shaking.
+She can't. She's sitting on his shoulder with both hands in his collar and her face turned up and the light going over it, and she doesn't make a sound, and she's shaking.
 
 He doesn't look up at the sky.
 
-He turns his head, a little, and looks at her. At the small silver face on his shoulder. At the light from the fireworks in her eyes, her own eyes, gold, and red, and green.
+He turns his head, a little, and looks at her. At the small silver face on his shoulder. At the light from the fireworks going over her small face, gold, and red, and green.
 
 **Ciel,** he says, inside. ᴹ
 
-**Don't,** she says. **Don't talk. I'm looking.** ᶜ
+**Don't,** she says. **Don't talk. I'm here.** ᶜ
 
 He doesn't talk.
 
@@ -307,7 +307,7 @@ She's seen the Sumida fireworks every year for longer than she can count. From r
 
 She's never seen them like this.
 
-**Look at the two of them,** she says, down the link. **They get to decide where to look now.** ᴹᵏ
+**Look at the two of them,** she says, down the link. **They get to be somewhere now.** ᴹᵏ
 
 **No.** ᴹ
 
@@ -351,7 +351,7 @@ A million people, and nobody sees, because a million people are looking up.
 
 She turns back to the sky before the red's gone. Her face is perfectly composed. Her hand finds his again on the mat between them.
 
-On his shoulder, six inches away, a small silver figure has stopped looking at the fireworks. She's looking at the two of them. With her own eyes. And then she puts both small hands over her small face, and keeps them there, and through the gaps between her fingers goes on watching the sky.
+On his shoulder, six inches away, a small silver figure has stopped looking at the fireworks. She's turned round to face the two of them, from six inches away, from her own place on his shoulder. And then she puts both small hands over her small face, and keeps them there, and through the gaps between her fingers goes on watching the sky.
 
 **One more,** says Makima, down the link. **Just one. Before they know.** ᴹᵏ
 

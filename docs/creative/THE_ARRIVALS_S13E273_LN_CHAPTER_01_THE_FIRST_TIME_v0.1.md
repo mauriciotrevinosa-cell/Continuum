@@ -483,7 +483,7 @@ The small silver figure stares back.
 
 He looks at her.
 
-He can't tell her. He can't tell any of them. *I built two bodies with my hands on the floor of a room on the third floor on Wednesday night so that two things that live inside my head, who've only had my view of Tokyo until now, could come to the fireworks and see them with their own. It's a date. They're on a date. One of them is sitting on my shoulder and has never seen my face from the outside before Wednesday and is trying very hard not to look at you because you're very loud. The other one built the body of the woman whose hand he's standing in. He can see her hold him up to see the fireworks for himself.*
+He can't tell her. He can't tell any of them. *I built two bodies with my hands on the floor of a room on the third floor on Wednesday night so that two things that live inside my head, who've had all of Tokyo at once and never one place in it, could come to the fireworks and be somewhere for them. It's a date. They're on a date. One of them is sitting on my shoulder, in a place of her own for only the second night of her life, and is trying very hard not to turn towards you because you're very loud. The other one built the body of the woman whose hand he's standing in. He can see her hold him up to see the fireworks for himself.*
 
 “Throwing rings,” says Mau. ᴹ
 

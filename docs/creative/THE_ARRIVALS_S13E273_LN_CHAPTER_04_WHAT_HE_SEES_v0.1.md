@@ -195,15 +195,15 @@ On his shoulder, Ciel is very still.
 
 **I know,** says Ciel. ᶜ
 
-She doesn't want to. He can feel that she doesn't want to. She's been sitting on his shoulder in her own small body all night with her own eyes, and she's seen the fireworks, and she's seen the river, and she's seen his face in the light, and she's seen him kiss Makima from six inches away. And now he needs her inside. Not out here. Inside, where the filter is, where the measuring is. Where she's always been.
+She doesn't want to. It's all over her, and so all over him. She's been sitting on his shoulder in her own small body all night, somewhere, at the fireworks, by the river, six inches from his face in the light, six inches from him kissing Makima. And now he needs all of her on the filter and the measuring, every part, with nothing left over for the small silver figure. Not gone. Just not there.
 
-**Only for a moment,** he says. **Then you come back out.** ᴹ
+**Only for a moment,** he says. **Then you're back on my shoulder.** ᴹ
 
 **I know,** says Ciel again. ᶜ
 
 And she goes.
 
-He feels her go. Out of the small silver body on his shoulder, back in, to the place she's always been. The small silver figure goes still. It sits on his shoulder with its hands in its lap and its own small face, the face she made, still on it, turned towards the river. Just a doll.
+She lets go of the reach. She doesn't go anywhere; all of her is still right there, joined, the way a hand is still yours while you're busy with the other one. She just needs every part of herself for this. The small silver figure goes still on his shoulder, at rest, with its hands in its lap and the face she made, turned towards the river.
 
 Makima looks at it.
 

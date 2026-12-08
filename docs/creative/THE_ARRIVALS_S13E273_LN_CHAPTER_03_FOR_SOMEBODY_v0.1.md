@@ -71,7 +71,7 @@ He's looked at it so many times this week that he doesn't need to look at it now
 
 All of it the same shape. Somebody he loves, behind glass, wanting to be seen.
 
-Ciel's seen. Ciel is sitting on his shoulder with her own eyes still full of fireworks.
+Ciel's seen. Ciel is sitting on his shoulder with her small face still full of fireworks.
 
 The photograph's taken. Her, in it, with all of them.
 

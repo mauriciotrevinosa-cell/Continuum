@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 89
-## Chapter 79 — With Their Own Eyes
+## Chapter 79 — Somewhere to Stand
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 89
 **Reading order:** 79
 **Source episode:** S13E271
-**Continuity state:** Wednesday 23 July, day one hundred and fifty. This morning she brings him coffee in bed, "for practice" (terrible; he drinks all of it), then practises making him late: her hand at the back of his neck keeping him on the pillow, his hand put on her hip; forty minutes late; "I'm a very quick study." At lunch Himeno organises Sumida in the canteen with a pencil and the back of a menu. A million people go; you have to hold a place on the bank from the morning. Kobeni and Arai volunteer to take the mat down at noon, together, and nobody says anything, very loudly. Power will bring Meowy. Denji asks whether Makima-san is coming. "Everybody's coming," says Himeno. Then he asks how many people go, and hears *a million*, and goes quiet, thinking about one of them. Mau isn't there: Makima says "Not today" at a quarter to one and keeps him upstairs with her foot on his chair ("Since yesterday they look at you... Today they can't"); he hears it through the soldier in Kobeni's shadow. The Records table asks Power about the scars; Power tells the canteen: the guts, one at a time, and three days dead, and he laughed. The quiet casualty clerk writes it on her hand. At four Kishibe looks in: the American embassy has asked again. Different man, same question: the name of the man with the round glasses. "I said I didn't know it," says Kishibe, at the door. "Which isn't true any more." Then, looking at the little table for the first time: "Records says thirty-eight. And three days... I don't believe anything that Fiend says. I wrote it down anyway." Night, the third floor. Mau tells Ciel and Noise he heard them on the roof. Then, with Construction, on the rug, he builds two small bodies, each the size of a hand: a pale, silvery one for Ciel, and a small dark one for Noise, like a shadow somebody cut out and stood up. They go into them. Ciel stands on the rug in a body of her own for the first time and turns round slowly, looking at the room, and the lamp, and Makima, and then up, at the one thing she has never been able to see in all the time she's existed: his face. Noise checks that he can hold Makima's body and his own small one at once ("She's light"). They walk on the rug. Makima lies on her stomach with her chin on her hands and watches them as if they were the fireworks. Then they go back inside until Saturday. "Saturday's the first time," says Ciel.
+**Continuity state:** Wednesday 23 July, day one hundred and fifty. This morning she brings him coffee in bed, "for practice" (terrible; he drinks all of it), then practises making him late: her hand at the back of his neck keeping him on the pillow, his hand put on her hip; forty minutes late; "I'm a very quick study." At lunch Himeno organises Sumida in the canteen with a pencil and the back of a menu. A million people go; you have to hold a place on the bank from the morning. Kobeni and Arai volunteer to take the mat down at noon, together, and nobody says anything, very loudly. Power will bring Meowy. Denji asks whether Makima-san is coming. "Everybody's coming," says Himeno. Then he asks how many people go, and hears *a million*, and goes quiet, thinking about one of them. Mau isn't there: Makima says "Not today" at a quarter to one and keeps him upstairs with her foot on his chair ("Since yesterday they look at you... Today they can't"); he hears it through the soldier in Kobeni's shadow. The Records table asks Power about the scars; Power tells the canteen: the guts, one at a time, and three days dead, and he laughed. The quiet casualty clerk writes it on her hand. At four Kishibe looks in: the American embassy has asked again. Different man, same question: the name of the man with the round glasses. "I said I didn't know it," says Kishibe, at the door. "Which isn't true any more." Then, looking at the little table for the first time: "Records says thirty-eight. And three days... I don't believe anything that Fiend says. I wrote it down anyway." Night, the third floor. Mau tells Ciel and Noise he heard them on the roof. Then, with Construction, on the rug, he builds two small bodies, each the size of a hand: a pale, silvery one for Ciel, and a small dark one for Noise, like a shadow somebody cut out and stood up. They go into them. The bodies are an extension of them, like a finger of a hand: Ciel reaches into hers without leaving him, still joined. She has always had everything at once through the Six Eyes, his face included, every pore; she has never been *somewhere*. She stands on the rug in one place for the first time and looks up at him, and for the first time he looks at her from outside: "Oh." Makima hears them, as she always can; to Noise: "Thank you. For holding me." At eleven they rest, still them, joined; nobody goes back in, because nobody left. "They've had all of it. Always." "And never one place." Noise checks that he can hold Makima's body and his own small one at once ("She's light"). They walk on the rug. Makima lies on her stomach with her chin on her hands and watches them as if they were the fireworks. Then they go back inside until Saturday. "Saturday's the first time," says Ciel.
 
 *When: Wednesday, July 23, 1997. Home, Public Safety headquarters, the third floor. Three days before Sumida.*
 
@@ -227,7 +227,7 @@ Not the ordinary silence. The other kind. The kind in a kitchen when somebody's 
 
 Nobody says anything for a long time.
 
-**Everything I've ever seen,** he says, **I've seen through me. That's what you said.** ᴹ
+**Everything you've ever been,** he says, **you've been inside me. Never anywhere. That's what you said.** ᴹ
 
 **Yes,** says Ciel, very small. ᶜ
 
@@ -263,13 +263,13 @@ He takes his hands away.
 
 Nobody moves for a long time.
 
-On the rug, a little way off, Makima has stopped breathing. He can feel her, down the link, absolutely still, with her chin on her hands, looking at the two small empty figures on the rug in the lamplight.
+On the rug, a little way off, Makima has stopped breathing. She's absolutely still, with her chin on her hands, looking at the two small empty figures on the rug in the lamplight, and all of it is in him too, the stillness and what's under it.
 
 Inside him, nobody says anything at all.
 
-Then Ciel goes.
+Then Ciel reaches.
 
-He feels her go. Out of him. Not far. Out of the place in him where she's always been, where she's sat since before anything, keeping the filter on his eyes and the books in order and the thousand things running, and into the small silver figure on the rug. Like somebody stepping out of a house into the garden for the first time and finding that the garden is real.
+She doesn't leave. She doesn't go anywhere. There's nowhere for her to go out of; she's him, the way his hand is him. She reaches, the way his hand reaches when he puts it out across a table, and the small silver figure on the rug is the end of the reach. Still her. Still him. Still joined all the way back, the way a finger is joined to the arm, so that when it moves he knows it moved without having to look.
 
 The figure moves.
 
@@ -279,9 +279,13 @@ Then the face comes.
 
 He didn't make the face. He left it. She makes it. It comes up out of the silver, slowly, the way the islands came up out of the mist on Sunday morning: a forehead, and a nose, and a mouth, and eyes. Small. Pale. Very bright. Her own.
 
-She looks round.
+She turns, very slowly, on the rug, all the way round.
 
-She turns, very slowly, on the rug, all the way round, looking. At the long room. At the lamp, with its light. At the windows, open, with the night in them and the city lights beyond. At the green stairs going down. At the rug under her feet, faded blue and cream. At Makima, lying on her stomach a little way off, looking back at her with her chin on her hands and her eyes enormous.
+She isn't looking. She has never once needed to look at anything; the eyes give her all of it, always, every atom in the room, the lamp and the rug and the night and the street below and every heartbeat in the building, the way they give it to him. She knows this room better than the people who built it.
+
+She's never been *in* it.
+
+Never anywhere. Never at one place in a room, with a floor under her feet and a lamp on one side of her and a window on the other, and the air from the window on her. Never small enough to have a near and a far. Everything, all at once, from nowhere: that's all she's ever had.
 
 Then she stops.
 
@@ -289,17 +293,13 @@ She tips her head back. All the way. And looks up.
 
 At him.
 
-At his face.
+She's seen his face every day of her existence. Every pore of it. The eyes don't leave anything out, not even the man they belong to. She could draw it from the inside of the bone outwards.
 
-He's sitting there cross-legged over her on the rug with his glasses off, looking down at her. And she's looking up at him. And he understands, then, all at once, the way you understand something that should have been obvious, why her voice on the roof had been so small.
+She's never been looked at by it.
 
-She has never seen his face.
+He's sitting there cross-legged over her on the rug with his glasses off, looking down at her. At *her*. At something on the rug in front of him, the size of his hand, that is somewhere, that he can see the way he sees anybody: from outside. And she's looking back up at him from a place of her own, and for the first time in all the time she's existed there's a distance between them, a little one, a hand's length of lamplit air, and she can feel him looking across it.
 
-Not once. In all the time she's existed. Everything she's ever seen, she's seen through his eyes, and his eyes don't look at his face. She's seen the world. She's seen Makima, ten thousand times. She's seen the tower in Paris and the bay at Matsushima and the islands coming out of the mist. She's seen every person he's ever looked at.
-
-She's never seen him.
-
-She looks up at him for a long, long time, on the rug, in the lamplight, with her small new face, very still.
+She looks up at him for a long, long time, on the rug, with her small new face, very still.
 
 **Oh,** says Ciel. ᶜ
 
@@ -309,23 +309,25 @@ That's all.
 
 The dark one moves second.
 
-Noise doesn't make a face. Noise doesn't need a face. The small shadow on the rug just becomes, all at once, a little more there, the way a shadow becomes more there when somebody turns on a light behind it. He doesn't turn round to look at the room. He doesn't look at his hands. He stands quite still beside Ciel and looks at one thing only.
+Noise doesn't make a face. Noise doesn't need a face. The small shadow on the rug just becomes, all at once, a little more there, the way a shadow becomes more there when somebody turns on a light behind it. He doesn't turn round to see the room. He stands quite still beside Ciel and turns to one thing only.
 
-At Makima.
+Makima.
 
-Then he turns his head, very slightly, as if listening for something a long way off. Checking.
+Then he tips his head, very slightly, as if listening for something a long way off. Checking.
 
-**I can do both,** he says, inside. To Mau. ᴺ
+**I can do both,** he says. ᴺ
 
-He knows what it means. Noise holds her. Has held her since February. Her body out here, the one Noise built for her so she can walk away from him across a room, across a city, to the bay at Matsushima and back. Noise has never put that down. Not for a second. Not even now. Standing on the rug in a body of his own for the first time, the first thing Noise does is check that he's still holding her.
+Mau knows what it means. Noise holds her. Has held her since February. Her body out here, the one Noise built for her so she can walk away from him across a room, across a city, to the bay at Matsushima and back. Noise has never put that down. Not for a second. Standing on the rug in a body of his own for the first time, the first thing Noise does is make sure he's still holding her.
 
 **She's light,** says Noise. ᴺ
 
-On the rug, Makima doesn't hear it. She can't. But she's looking at the small dark shape that's looking at her, and down the link he feels something go through her that he's never felt from her before, towards anything that isn't him or the dogs.
+Makima hears it. She's always been able to hear them; it comes to her the way everything of his comes to her now. But she's never heard it from *there*, from a small dark shape on the rug a foot from her hand, and something goes through her at that, towards something that isn't him or the dogs, that Mau has never had from her before.
+
+“Thank you,” says Makima, to the shadow. Very quietly. Out loud. “For holding me.” ᴹᵏ
 
 She lifts one hand off the rug. Slowly. And holds it out. Palm up. Flat on the rug. A few inches from the small dark figure.
 
-Noise looks at it.
+Noise considers it.
 
 Then the small dark figure walks across the faded blue-and-cream rug, three steps, and stands in the palm of her hand.
 
@@ -333,37 +335,35 @@ Then the small dark figure walks across the faded blue-and-cream rug, three step
 
 They walk.
 
-That's all they do, for nearly an hour. They walk on the rug. Ciel goes to the edge of it, and puts one small silver foot off on to the bare boards, and back, and off again, as if testing whether the floor is real. She goes to the window, a long way for her, across half the room, and climbs the leg of the low table that stands under it, and stands on the table and looks out at the city. At the lights. At the windows. At the sky, orange underneath from Tokyo, with three stars in it.
+That's all they do, for nearly an hour. Ciel goes to the edge of the rug, and puts one small silver foot off on to the bare boards, and back, and off again, as if testing whether the floor is real. She knows exactly what the boards are made of, to the grain; it isn't the same as standing on them. She goes to the window, a long way for her, across half the room, and climbs the leg of the low table that stands under it, and stands on the table, in the air that comes in, and looks out at the city from there. From one place. With her hair moving.
 
 She stays there a long time.
 
 Noise doesn't go anywhere. Noise stays in Makima's hand.
 
-Makima lies on her stomach on the rug with her chin on her other hand and a small shadow standing in her palm, and doesn't move, and watches Ciel at the window, and watches Mau, and watches the shadow in her hand. Her face in the lamplight looks the way it looked on the warehouse roof at the bay, watching the boy on the tower, only it isn't that. It's the opposite of that. It isn't something old and hungry looking up. It's something new, looking down at something small in its hand, and being careful.
+Makima lies on her stomach on the rug with her chin on her other hand and a small shadow standing in her palm, and doesn't move, and watches Ciel at the window, and watches Mau, and watches the shadow in her hand. Her face in the lamplight looks the way it looked on the warehouse roof at the bay, watching the boy on the tower, only it isn't that. It's the opposite of that. It isn't something old and hungry looking up at something it wants. It's something looking at something small, that's somewhere for the first time, and wanting nothing from it at all.
 
 She looks at them as if they were the fireworks.
 
-**Saturday,** says Mau, inside, to both of them. ᴹ
+**Saturday,** says Mau, to both of them. ᴹ
 
 Ciel turns round on the table at the window.
 
-**At Sumida,** he says. **On the river. You can come. Like this. On my shoulder, or in my hand. You can see them. The real ones. With your own eyes. Not through mine.** He looks at the small silver figure at the window. **You and Noise. Like a—** ᴹ
+**At Sumida,** he says. **On the river. You can come. Like this. On my shoulder, or in my hand. Not everywhere at once. There. On the bank, in the noise, with the air going off round you. You and Noise. Like a—** ᴹ
 
 He stops.
 
-**Like a date,** says Makima, out loud, from the rug. ᴹᵏ
-
-She can't hear them. She doesn't need to. She heard him.
+**Like a date,** says Makima, down the link, from the rug, to all three of them. ᴹᵏ
 
 Ciel, on the table, puts both her small silver hands over her small new face.
 
 * * *
 
-They go back in at eleven.
+At eleven they rest.
 
-Not because they have to. He'd let them stay all night if they wanted. Ciel walks back across the rug from the window, the whole long way, on her own feet, and stands in front of him, and looks up at his face one more time, for a long time, as if memorising it. Then she goes. Back in. Back to the place she's always been. And the small silver figure on the rug stands empty, with her face still on it.
+Nobody goes anywhere. There's nowhere to go back to; they never left. Ciel walks back across the rug from the window, the whole long way, on her own feet, and stands in front of him, and looks up at him one more time, for a long time, from her place. Then she lets go of the reach, the way you let a hand lie open on a table, and the small silver figure sits down on the rug, still her, at rest, with her face on it, waiting to be used again.
 
-Noise goes from Makima's hand. The small dark figure goes still in her palm. Just a shape.
+In Makima's palm, the small dark one sits down too.
 
 He doesn't unmake them.
 
@@ -371,23 +371,23 @@ He picks them up, both of them, very carefully, and puts them on the windowsill 
 
 “Saturday,” he says, out loud. ᴹ
 
-**Saturday's the first time,** says Ciel, inside, very quietly. ᶜ
+**Saturday's the first time,** says Ciel, very quietly. ᶜ
 
-He hears it go through Makima, the shape of it, though not the words. *Saturday's the first time.* The same thing she said on Tuesday night with her face in his chest, in the dark, after the obi.
+It goes through Makima, whole, the way everything does now. *Saturday's the first time.* The same thing she said on Tuesday night with her face in his chest, in the dark, after the obi.
 
 She's sitting up on the rug now, with her knees up and her arms round them, looking at the two small figures on the windowsill.
 
-“They've only got your view of the city,” she says. ᴹᵏ
+“They've had all of it,” she says. “Always. Everything at once.” ᴹᵏ
 
-“No.” ᴹ
+“Yes.” ᴹ
 
-“Not with their own—” ᴹᵏ
+“And never one place.” ᴹᵏ
 
 “No.” ᴹ
 
 She's quiet for a long time.
 
-“And you heard them,” she says. “On the roof. And you didn't say anything. For nine days. And then you made them—” She looks at the windowsill. “You made them *bodies*. So they could see the fireworks.” ᴹᵏ
+“And you heard them,” she says. “On the roof. And you didn't say anything. For nine days. And then you made them—” She looks at the windowsill. “You made them somewhere to *stand*. So they could be at the fireworks.” ᴹᵏ
 
 “They asked,” says Mau. ᴹ
 

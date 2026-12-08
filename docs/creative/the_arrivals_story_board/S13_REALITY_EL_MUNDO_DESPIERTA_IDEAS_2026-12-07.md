@@ -85,3 +85,10 @@
 - **El submundo es el vientre del mundo.** Usa tráfico de drogas, armas y todo lo ilícito para controlarse, y aun así mata a otros para mantener el monopolio del crimen. Mau y Makima se meten para controlarlo o destruirlo, y ese es su arco mientras arriba sigue todo lo de Devils y maldiciones. Al final lo convierten en la capa del 1 %.
 - **El arco del regreso es una dualidad.** Está el Mau que recuerda todo lo de la casa y el que recuerda una vida retorcida y hermosa con Makima. Tiene que hacer las paces con que ya no es ninguno de los dos y es ambos. La casa lo ve e intenta, y él tiene que pensar qué decir.
 
+## Octava ronda (Mauri, mismo día)
+- **La segunda generación** no crea una tercera, pero sí puede renacer y reencarnar.
+- **Su juego.** Hay precedente: Mau puede crear cuerpos, y ellos pueden usarlos o ser ellos mismos. La guerra sucede mientras están en su casa viendo la carrera, y luego revisan los recuerdos de todo lo que pasó. Esto va hacia el final: después del Gun Devil, el acomodo de todo, la luna de miel, y entonces llega Yoru.
+- **Beru en el Continental.** Alguien toca la planta que por fin logró que no se muriera. Está a punto de matarlo, se contiene por las reglas y le dice amablemente que no le eche líquidos a las plantas, o lo mata cuando salga. Mau y Makima, muertos de risa; Beru, orgullosísimo de salvar su planta. Además impone orden: ¿quién rompería las reglas con la cabra observándote?
+- **Años después.** Cuando la mayoría de la casa haya muerto, Mau decide reabrir ese mundo y quedarse en él (la esfera que guardó en el inventario en la visión del regreso). Eso puede darnos lo que queremos y más.
+- **El dolor del regreso.** Mau tiene dos promesas encima y ahora ama a dos personas. Va a doler más porque no pudo mantener su amor por Frieren: ese amor fue el sacrificio que hizo el Black Heart al resetear la línea del tiempo. (Mauri: "ya quiero llorar".)
+

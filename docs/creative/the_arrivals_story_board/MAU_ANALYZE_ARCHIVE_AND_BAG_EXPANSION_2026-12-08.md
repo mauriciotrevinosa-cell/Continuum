@@ -131,3 +131,11 @@ Esta tabla es el recorrido de la auditoría. Las entradas ya localizadas están 
 - **Recuperar primero lo que ya funciona.** Ten Shadows completo por invocación, combinaciones de técnica ya mostradas, percepción de Maki, hechizos de maná de uso cotidiano y Authority/Exchange. Dar a las habilidades una función real en escena para que la siguiente pelea o día de casa no vuelva siempre a los mismos dos recursos.
 - **Primera apertura que pidió Mauri:** Monarch's Domain. Registrar estructura retenida, construcción de Mau, tolerancia del cuerpo y el efecto real en sus soldados cuando se produzca la escena. La bonificación del source es referencia para discutir la adaptación, no una cifra demostrada para Mau.
 - **Barrido inicial:** búsqueda de términos, alias y posibles escenas en 2.578 archivos de capítulos de Continuum. Cotejo directo de los hitos indicados y cruce con el kit, decisiones del creador y referencias de franquicia. La [primera catalogación de Rimuru y Sukuna](MAU_RIMURU_SUKUNA_AND_BODY_INVENTORY_2026-12-08.md) ya está desglosada por habilidades y acontecimientos. La [pasada por los Devils y la Casa](MAU_CASA_DEVILS_BAG_SCENE_REVIEW_2026-12-08.md) amplía el índice con los encuentros identificados y las vías que todavía hay que cotejar. Sigue pendiente verificar los casos secundarios y las apariciones con nombres implícitos. Añadirlas cuando se localice evidencia; conservar también las que sólo se vieron una vez.
+
+## Faltantes que señaló Mauri (2026-12-08)
+
+Técnicas que deberían estar en el bag y no aparecen todavía en este archivo. Se completan antes de planear los internacionales ([dirección](S13_REALITY_BAG_AND_FULL_MONARCH_DIRECTION_2026-12-08.md)).
+
+- **Hollow Wicker Basket** (JJK, anti-dominio).
+- **Simple Domain** (JJK).
+- "Todo eso": revisar el resto de las técnicas de barrera y anti-dominio de JJK (Domain Amplification, Falling Blossom Emotion, cortinas/veils) y lo equivalente de las otras franquicias.

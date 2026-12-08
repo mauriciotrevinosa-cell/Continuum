@@ -28,3 +28,19 @@
 - **Borrar recuerdos con contratos.** Muy fuerte; debe tener un precio claro.
 - **Mini Ciel.** Quitarlo por completo puede ser un evento con costo, no un interruptor.
 - **Por preguntar:** qué es "konage"; qué habilidades de Jin-Woo entran y cuáles no; cuándo "muere" Mau en público; cuándo se adelanta la boda.
+
+## Respuestas de Mauri (mismo día)
+- **Juntos.** Mau en las sombras y Makima de cara, o se ve a los dos juntos. Se decide en la sesión.
+- **Yoru** está en el Infierno. La fuerza le viene de las armas que se crean para contraatacar lo nuevo. Después de que Mau vence al Gun Devil vuelve la carrera de armamento nuclear, y revive un miedo que había sido borrado (la regla del borrado de Pochita).
+- **La energía maldita sí, como JJK pero sin JJK.** Nace de las emociones negativas. Se ve cómo se construye el sistema aquí, combinado con todo lo demás. La División Especial 4 ya no sería solo de Devils: Devils, cursed spirits, yokais. Un mundo que evoluciona, algo que Continuum no dio porque DIO lo controlaba y metía los sistemas con gente para mantener el orden. Hay quien puede ver las maldiciones y quien no, y eso ya es un terror: un Devil que guarda rencor crea una maldición, en un círculo vicioso.
+- **La escala.** El costo en otros puede llevar a Mau a donde queremos.
+- **Mau asesino.** Se puede tocar la pregunta: ¿lo sigue haciendo por el bien de los suyos o porque descubrió que facilita todo?
+- **El bag de Jin-Woo: el cierre completo.** Mau consiguió esa madre, el Arquitecto la mejoró, lleva meses conviviendo con Jin-Woo y Noise ya la leyó. Ahora que todo eso acabó es buen momento para intentarlo. Su cuerpo ya está al nivel de Jin-Woo antes del awakening, así que tal vez soporte la mejora. Lo haría un poco como Solo Leveling: necesita que lo protejan un par de minutos, en un lugar seguro que nadie conozca. Queda bien buffeado, y eso da más miedo. Con ese buff el mundo empieza a desencadenarse poco a poco hasta lo del Gun Devil, y de ahí en adelante se ve crecer el mundo nuevo. El Gun Devil era, de cierta manera, la esperanza del mundo de detenerlo; cuando no puede, el mundo tiene que evolucionar.
+- **Mau y Makima juntos son imparables.** La pregunta nunca ha sido si los pueden vencer. Ella es uno de los cuatro jinetes y del otro lado está Mau. Siempre ha sido un juego para conseguir lo que quieren: Makima quiere controlar el mundo y Mau quiere a su patrona, y ya se están poniendo de acuerdo. Después de los internacionales, Mau está fully committed, y es él quien propone el cambio: en vez de borrar los miedos, usarlos.
+- **Pregunta abierta de Mauri:** si Mau mata a un Devil o a un cursed spirit, o encuentra uno muerto, ¿puede hacer Arise? Y si sí, ¿qué pasa? ¿Desaparece, porque está en su sombra? ¿Renace, porque los miedos y los malos sentimientos reencarnan y nunca están muertos? ¿El que renace es más débil? ¿O Mau simplemente no puede?
+- **Six Eyes sin Mini Ciel.** Llegan al potencial que da su cuerpo, y el problema es la sobrecarga. A estas alturas ve continentes, si no el mundo entero. Aun con RCT, horas sin lentes dan dolor de cabeza y hasta la posibilidad de una hemorragia constante; tiene que descansar y seguir con el RCT para que cierre.
+- **"Konage"** es el kagune de Tokyo Ghoul, y Mau ya lo tiene.
+- **Qué de Jin-Woo entra:** está por ver.
+- **La muerte pública de Mau** es una opción. También se puede dejar vivo.
+- **La boda** no va dentro de este arco; Mauri la quiere armar bien. Aquí sí puede nacer la pregunta de Makima: ¿por qué no le ha propuesto?
+

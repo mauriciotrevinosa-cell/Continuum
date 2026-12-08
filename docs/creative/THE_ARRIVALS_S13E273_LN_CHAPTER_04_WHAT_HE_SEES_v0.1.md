@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 84
 **Source episode:** S13E273
-**Continuity state:** Saturday 26 July into Sunday 27, day one hundred and fifty-three, late. Kobeni asks about the shadows: they moved during the fireworks, away and back. Mau, as if it were the most natural thing in the world: so the Division could have the night off, they've been covering everything since six. Makima: nobody here has the clearance. "An army?" says Power. "No. Contracts," says Mau. Denji, for the first time since *okay*: "Your contracts don't have drawbacks." "They do," says Mau, and offers to show them what he sees. His brain, he says, is always breaking and putting itself back together; it used to hurt, and now he doesn't notice. Himeno says show me. Kobeni says if Himeno-senpai does, she will. He makes a blindfold for one and gives his glasses to the other: "You'll understand afterwards." Ciel lets her small silver body rest on his shoulder so that all of her can go into the measuring; Makima holds it, with Noise's. Mau makes a binding vow: no sure hit, and nobody perceives the domain unless he allows it. "Domain Expansion. Unlimited Void." The bank sees nothing. The mat sees a smooth black ball take Mau, Himeno and Kobeni, and feels a pressure like the air before thunder. Inside nothing is shown; everything is given at once, through every sense, and with only the sliver he lets in they can't move for one second (two tenths of a second, open, would have put them in bed for two months). He puts the glasses on Kobeni and ties the cloth on Himeno: through them it's completely dark. "When you start reading the atoms in everything, you can go mad." Kobeni, blind behind his glasses: then why do you take them off for her? "Because she's worth it." Denji watches all of it and says nothing, and remembers all of it. Kobeni tries to give the glasses back and can't take them off: "Keep them. Give them to me on Monday." He makes a spare pair with Construction. Himeno won't take the cloth off; she's staying at Aki's. Mau Exchanges Kobeni home to her own futon. They walk to the station; Power holds Denji's sleeve and doesn't let go; at the barrier Himeno, blindfolded: "Thank you. For the dark." At midnight the legion comes home: nothing reached Special Division 4; nobody in Tokyo died at the fireworks. At eleven, after all, the two of them walk home along the river, the plan that was cancelled, only late; she notices the spare glasses (she bought him his, and tonight they're on another woman), and he laughs: Monday. At home, she stands with her back to him in the bedroom, and he unties the obi, slowly, and the old woman's *after, when you get home* turns out to be easy to work out.
+**Continuity state:** Saturday 26 July into Sunday 27, day one hundred and fifty-three, late. Kobeni asks about the shadows: they moved during the fireworks, away and back. Mau, as if it were the most natural thing in the world: so the Division could have the night off, they've been covering everything since six. Makima: nobody here has the clearance. "An army?" says Power. "No. Contracts," says Mau. Denji, for the first time since *okay*: "Your contracts don't have drawbacks." "They do," says Mau, and offers to show them what he sees. His brain, he says, is always breaking and putting itself back together; it used to hurt, and now he doesn't notice. Himeno says show me. Kobeni says if Himeno-senpai does, she will. He makes a blindfold for one and gives his glasses to the other: "You'll understand afterwards." Ciel lets her small silver body rest on his shoulder so that all of her can go into the measuring; Makima holds it, with Noise's. He builds the domain without a sure hit (a barrier is what its maker makes it, and the Six Eyes see every joint), and makes a binding vow for the rest: whoever he chooses sees it, with cursed energy or without, and nobody else. "Domain Expansion. Unlimited Void." The bank sees nothing. The mat sees a smooth black ball take Mau, Himeno and Kobeni, and feels a pressure like the air before thunder. Inside nothing is shown; everything is given at once, through every sense, and with only the sliver he lets in they can't move for one second (two tenths of a second, open, would have put them in bed for two months). He puts the glasses on Kobeni and ties the cloth on Himeno: through them it's completely dark. "When you start reading the atoms in everything, you can go mad." Kobeni, blind behind his glasses: then why do you take them off for her? "Because she's worth it." Denji watches all of it and says nothing, and remembers all of it. Kobeni tries to give the glasses back and can't take them off: "Keep them. Give them to me on Monday." He makes a spare pair with Construction. Himeno won't take the cloth off; she's staying at Aki's. Mau Exchanges Kobeni home to her own futon (a soldier kneels in his place on the mat for three seconds, then stands guard at her door all night). They walk to the station; Power holds Denji's sleeve and doesn't let go; at the barrier Himeno, blindfolded: "Thank you. For the dark." At midnight the legion comes home: nothing reached Special Division 4; nobody in Tokyo died at the fireworks. At eleven, after all, the two of them walk home along the river, the plan that was cancelled, only late; she notices the spare glasses (she bought him his, and tonight they're on another woman), and he laughs: Monday. At home, she stands with her back to him in the bedroom, and he unties the obi, slowly, and the old woman's *after, when you get home* turns out to be easy to work out.
 
 *When: Saturday, July 26, 1997, from about nine at night, to the small hours of Sunday. The bank below Kototoi bridge, the river, home.*
 
@@ -217,13 +217,17 @@ She puts out the hand that isn't holding Noise and very gently takes the small s
 
 **It won't be open.** ᴹ
 
-**Then make the vow.** ᶜ
+He's already building it. A domain is a barrier with his technique poured into it, and a barrier is whatever its maker says it is; with these eyes he can see every joint of it while he lays it down. So he leaves the sure hit out. It won't strike anybody. Nothing in it lands on anyone by itself. It will only hold, and give what he lets it give.
 
-He makes it. Inside, to himself and to the domain he hasn't opened yet, the way you'd put a hand on a dog's head before you open the door. *No sure hit. It lands on nobody by itself. Nobody perceives it unless I let them. Not the bank. Not the bridge. A million people, and not one of them.* What it costs, he'll pay. The domain gives up the thing that makes it a domain. It won't strike anybody. It will only hold.
+**And who sees it?** ᶜ
 
-**Who sees the outside?** ᶜ
+That part a barrier can't do on its own. That part needs a vow.
 
-**The mat.** ᴹ
+He makes it. Inside, to himself and to the domain he hasn't opened yet, the way you'd put a hand on a dog's head before you open the door. *Whoever I choose sees it. With cursed energy or without. Nobody else. Not the bank. Not the bridge. A million people, and not one of them.* What it costs, he'll pay.
+
+**Who, then?** ᶜ
+
+**The mat. From outside.** ᴹ
 
 **And inside?** ᶜ
 
@@ -455,6 +459,8 @@ She finds his sleeve. Both hands.
 
 He Exchanges.
 
+On the mat, where he was kneeling, something tall and dark is kneeling instead, with its hands on its knees, looking politely at nobody.
+
 * * *
 
 A small room. One window, curtains drawn. A kettle. A futon, folded. The smell of her own soap.
@@ -471,7 +477,7 @@ He sits her down on the folded futon. She puts out a hand and touches her own wa
 
 “Monday,” says Mau. ᴹ
 
-And he's on the mat again, and Arai is staring at the place on the blue plastic where she was sitting three seconds ago.
+And he's on the mat again, where the tall dark thing was, and the tall dark thing is standing by Kobeni's door on the far side of Tokyo, where it'll stay all night. Arai is staring at the place on the blue plastic where she was sitting three seconds ago, and then at Mau, and then at the place again.
 
 “She's home,” says Mau. “On her futon. She said to tell you.” ᴹ
 

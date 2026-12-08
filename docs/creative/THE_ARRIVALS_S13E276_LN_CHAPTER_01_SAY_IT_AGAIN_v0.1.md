@@ -197,7 +197,7 @@ Not the dry food from the sack in the hall. He looks at the eight of them sittin
 
 He opens the Shop.
 
-It's grown since spring. Every time he looks, the lists go further down than they did, and today he goes down past all of it, past the dog food and the ordinary butchers and the good ones, until he gets to the end of the meat, where the prices stop looking like prices. The most expensive piece on it. Beef from a herd that's never stood in a field in this world, marbled white all the way through like frost on a window, and a price beside it that would feed the whole of Division Four for a month.
+It's grown since spring. Noise has been reading this world the whole time, with the Shop open beside him: every market and kitchen and butcher's window the eyes have passed over, every recipe on every menu, and putting what he finds on the lists. Every time Mau looks, they go further down than they did, and today he goes down past all of it, past the dog food and the ordinary butchers and the good ones, until he gets to the end of the meat, where the prices stop looking like prices. The most expensive piece on it. Beef from a herd that's never stood in a field in this world, marbled white all the way through like frost on a window, and a price beside it that would feed the whole of Division Four for a month.
 
 He buys it. It comes out of the air into his hand, cold and heavy and wrapped in paper.
 

@@ -62,7 +62,13 @@
 - **Maldiciones de alta inteligencia** como Mahito sí existen. Serían híbridos entre cursed spirits y Devils.
 - **Los tres Monarcas de las Sombras.** En papel, como el empate a cuatro de Sendai: cualquiera de los tres podría hacer algo con la muerte, pero cada uno está en un terreno distinto.
   - **Jin-Woo** sacrificó poder para tener paz en otro mundo con su familia, que Mau cuida.
-  - **Ashborn** está harto de la guerra, prácticamente retirado, disfrutando un cuartito en el inn y queriendo morir.
+  - **Ashborn** está harto de la guerra, prácticamente retirado, disfrutando un cuartito en el inn, esperando morir.
   - **Mau** construyó su desmadre, y la muerte no la puede conseguir: todo lo que tiene la impide.
 - Esto da materia para el Death Devil.
+
+## Quinta ronda (Mauri, mismo día)
+- **Nuevas ramas.** Los originales nacen de los humanos. Luego hay Devils nacidos del miedo de las maldiciones y, al revés, maldiciones nacidas de las malas emociones de los Devils. Esos no son originales: son segunda generación, híbridos, porque nacen de lo que nació de los humanos. Serán más fuertes, más imponentes, y nadie lo sabe.
+- **El orden de entrada.** Primero la energía maldita, con su espacio, y vistazos de lo otro. Cuando eso esté más o menos controlado, agarran vuelo el maná y los dungeons (o algo parecido). No es solo Mau: es el mundo entero adaptándose y recibiendo los putazos. Va a morir gente, eso queda claro, y les da a Mau y Makima más motivo para controlar el mundo.
+- **La teoría de Matrix.** El mundo "en línea" es para el 90 o el 99 % de la humanidad: se mueven como si tuvieran libre albedrío. Pueden escoger, pero el mundo está diseñado por Makima y Mau, cumpliendo el sueño de ella. Está ese 1 % que por naturaleza no lo acepta; lo ve muy realista, falso, y busca escapar y rebelarse. Como hicieron las máquinas: se les crea un mundo distópico donde, los que decían que el mundo 1 era falso, ahora sí creen estar en el real. Pero no: es otra ilusión de libertad. Por eso en las películas dicen que la guerra es un ciclo y siempre los encuentran.
+- *Nota de Claude:* el submundo de asesinos estilo John Wick puede ser justo esa segunda capa: el "mundo real" del 1 %, también diseñado, con Mau en las sombras. Así las dos ideas se vuelven una.
 

@@ -26,7 +26,7 @@ El Vault (`C:/ContinuumVault`) es de sólo lectura: el source son páginas en im
 
 | Personaje | Quién es | Notas fijas | Dónde está escrito |
 |---|---|---|---|
-| **Mau** | Protagonista. No recuerda nada de antes del claro; especie, origen y esperanza de vida desconocidos. | Nunca "humano". Sudadera negra y naranja. Six Eyes construidos, Noise, Construction, préstamos copiados. | CANON_TRAPS §Mau; MAU_CURRENT_KIT |
+| **Mau** | Protagonista. No recuerda nada de antes del claro; especie, origen y esperanza de vida desconocidos. | Nunca "humano". Sudadera negra y naranja. Six Eyes construidos, Noise, Construction, préstamos copiados. **Shop e Inventory accesibles donde sea** (también en Reality): lo cotidiano sale de ahí. | CANON_TRAPS §Mau; MAU_CURRENT_KIT |
 | **Ori** | Hija de Frieren y de Mau por familia elegida. Hecha poco después de la batalla con Sukuna en S2. | Aparenta 16–17 y puede portarse como niña (DH-070). DIO tuvo papel en su origen sin desplazar a Frieren. A Yuka le dice "Yuka". | CURRENT_HOUSEHOLD_ROSTER; V81 #7 |
 | **Noise** | La primera construcción de Mau (Observe, Analyze, Understand, Construct), que se volvió alguien. | Silueta de sombra. Sólo habla con Mau (y Makima por dentro); si alguien más debe saberlo, Mau lo repite. No es un segundo alma ni la voz de la rueda. | CANON_TRAPS §Noise; MAU_CURRENT_KIT |
 | **La Diosa / DIO** | Hizo el Trial. Se oye, nunca se ve. **DIO es la misma Diosa, ahora en un cuerpo vulnerable.** | Mujer. Vive dentro de Mau, como Ciel, y sale con su propio cuerpo; cuarto adentro y cuarto en el Guest Inn. | DECISION_HISTORY; CANON_TRAPS |

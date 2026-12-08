@@ -87,6 +87,10 @@ Himeno.
 
 Makima takes her hand off his mouth. He takes his off hers. She puts her forehead on his shoulder and shakes, silently, the whole length of her, and he holds her and shakes too, and the bath slops over the rim onto the boards again, and the gulls start up over the bay.
 
+They don't finish. Himeno's footsteps have taken it out of both of them, and the laughing has taken the rest.
+
+**Tonight,** she says, down the link, with her forehead still on his shoulder. **It'll keep.** ᴹᵏ
+
 “Now,” she whispers, when she can, “go and beg for tea.” ᴹᵏ
 
 He gets out of the bath. He gets out of it the way he got in, letting the water go, letting it run off him, and dries himself, and puts the robe on, and doesn't say anything at all, and she doesn't open her eyes, and down the link she's laughing so hard the tub ripples.

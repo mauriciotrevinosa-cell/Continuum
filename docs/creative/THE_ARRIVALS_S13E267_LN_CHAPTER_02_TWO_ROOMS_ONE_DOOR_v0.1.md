@@ -259,6 +259,8 @@ She stands there with her wrist in his hand. He can feel her not believing him. 
 
 Then she lets him pull her down.
 
+They don't make love. Neither of them wants to. Tonight isn't for that.
+
 She lies against him with her face on the hole under his breastbone and her hand spread on his back over its twin, as if she could hold both ends of it shut. He puts the quilt over both of them. She doesn't cry any more. She breathes, and he breathes, and the sea goes on below the window.
 
 After a while she shifts, and fits her cold feet against his shins without asking, the way she does at home, and hooks one knee over his, and settles. He gets an arm under her neck. She takes hold of his wrist with both hands and keeps it, as if he might take it back in the night. It's badly arranged and much too close and exactly how they always sleep, and in a minute it's warm.

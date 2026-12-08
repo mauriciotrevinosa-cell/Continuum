@@ -53,6 +53,8 @@ She takes the empty cup out of his hands and puts it on the floor with hers.
 
 He can't answer. She can feel exactly why down the link, and it's the most satisfying thing she's learned all week.
 
+It is how it's done. She does all of it herself, at her own speed, which stays slow, with her hand at the back of his neck keeping him on the pillow and his shirt still on her. They make love in the morning light with the terrible coffee going cold on the floor beside the bed, and she watches his face the whole way through, the way she'd watch a demonstration, learning, and when it gets too much for her to keep watching she puts her forehead down on his and lets it.
+
 They're forty minutes late. On the stairs at headquarters she looks at her watch, and then at him, and says, perfectly pleasantly, “I'm a very quick study,” and goes up ahead of him, and he has to stop on the landing for a moment and look at the wall.
 
 **I love you,** she says, down the link, from the top of the stairs, without looking back. **You were very good at being late.** ᴹᵏ

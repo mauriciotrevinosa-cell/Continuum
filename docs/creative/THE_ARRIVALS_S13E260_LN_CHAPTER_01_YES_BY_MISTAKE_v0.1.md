@@ -25,7 +25,11 @@ He feels it stop before he hears it. A change in the air through the arched wind
 
 **It does if I say it does,** says Makima, and opens one eye, and looks at him with it, and then rolls off him and gets up and goes to the shower, and from the hall: **Breakfast. Not the bean-jam. Something with egg in it. Please. And you've got a request on my desk from Division Three.** ᴹᵏ
 
-He gets it out of the Shop before the shower's even warm. Eggs, from a kitchen with three stars on its door: done slowly in butter, the way only that kitchen does them, with toast cut into fingers, on the plate as if they'd come off the stove a minute ago. Not the bean-jam.
+He doesn't go to the kitchen. He goes after her.
+
+Not to wash. The water doesn't touch him; he hasn't said it can. He stands in the steam with his back to the tiles, dry, and she leans on him with her eyes shut while she does her hair, and tells him what she's going to say to Division Three's captain, and he holds the soap for her and doesn't say anything at all.
+
+Afterwards, at the kitchen table, in a towel, with her hair dripping on the floor, she gets her eggs. Out of the Shop, from a kitchen with three stars on its door: done slowly in butter, the way only that kitchen does them, with toast cut into fingers, on the plate as if they'd come off the stove a minute ago. Not the bean-jam.
 
 * * *
 

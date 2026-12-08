@@ -27,7 +27,11 @@ He feels it stop before he hears it. A change in the air through the arched wind
 
 He doesn't go to the kitchen. He goes after her.
 
-Not to wash. The water doesn't touch him; he hasn't said it can. He stands in the steam with his back to the tiles, dry, and she leans on him with her eyes shut while she does her hair, and tells him what she's going to say to Division Three's captain, and he holds the soap for her and doesn't say anything at all.
+Not to wash.
+
+She hears the door and doesn't turn round. She only puts one hand back, without looking, and finds his wrist, and pulls him in under the water with her, clothes and all, and laughs into his mouth when the shirt goes dark and heavy on him. He lets the water through for her. They make love against the tiles with the shower running, slowly and then not slowly, her wet hair stuck to both of them and her hand flat on the glass, and down the link she isn't thinking about Division Three at all.
+
+They're nearly late. She has to do her hair twice.
 
 Afterwards, at the kitchen table, in a towel, with her hair dripping on the floor, she gets her eggs. Out of the Shop, from a kitchen with three stars on its door: done slowly in butter, the way only that kitchen does them, with toast cut into fingers, on the plate as if they'd come off the stove a minute ago. Not the bean-jam.
 

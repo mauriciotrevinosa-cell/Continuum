@@ -92,3 +92,15 @@
 - **Años después.** Cuando la mayoría de la casa haya muerto, Mau decide reabrir ese mundo y quedarse en él (la esfera que guardó en el inventario en la visión del regreso). Eso puede darnos lo que queremos y más.
 - **El dolor del regreso.** Mau tiene dos promesas encima y ahora ama a dos personas. Va a doler más porque no pudo mantener su amor por Frieren: ese amor fue el sacrificio que hizo el Black Heart al resetear la línea del tiempo. (Mauri: "ya quiero llorar".)
 
+## El dilema del final (Mauri, mismo día; abierto, no se amarra)
+- **El problema de la esfera.** Si Mau la reabre años después, Makima podría guardarle rencor a él o a la casa cuando recupere la memoria de ese mundo.
+- **De fondo:** o Mau rompe con Yuka y se va por lo que consiguió, o esconde lo de Makima y la hace plato de segunda. Mauri quiere que ahí entre lo de los recuerdos.
+- **Las dos salidas que ve Mauri:**
+  - **A. La motosierra en los anillos.** Mau se come con Chainsaw los anillos suyos y de Yuka. Él conserva todo, pero la relación nunca existió.
+  - **B. Bittersweet.** Lo de Makima se queda agridulce.
+- *Notas de Claude para decidir:*
+  - A choca con dos cosas ya establecidas: "Mau ya no decide por los demás" (CANON_TRAPS) y la voz propia de Yuka en lo que Mau recuerde y decida contar. También traiciona lo que él mismo le propone a Makima en Reality: usar, no borrar.
+  - A sí puede existir como tentación. Mau con la motosierra sobre los anillos, sin hacerlo.
+  - B deja abierta la pregunta de si le devuelve a la Makima de la casa sus recuerdos de esa vida, por ejemplo por el link. Eso tampoco lo decidiría solo.
+  - Recordar: no forzar el final (lo de How I Met Your Mother). S6 ya decidió que Mau termina con Yuka.
+

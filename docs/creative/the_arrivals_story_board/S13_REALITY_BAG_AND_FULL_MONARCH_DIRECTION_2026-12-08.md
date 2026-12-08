@@ -62,8 +62,20 @@ El True Dragon de presión lo construyó Noise a partir de la memoria de Rimuru 
 2. **Combinar las dos cosas:** lo de Veldora y el True Dragon de presión que hizo Noise, sacado del cuerpo de Mau y puesto en la sombra.
 3. **Dos dragones para dos True Dragons:** los dos dragones de sombra que tiene Mau (el jefe de la Red Gate y el dragón del piso 100, el de la referencia de Jin-Woo; ver [S5_RED_GATE_AND_100_FLOORS](S5_RED_GATE_AND_100_FLOORS_CREATOR_FULL_PROPOSAL_2026-10-16.md)) cargan los dos True Dragons que vio, y el de presión va en el gigante.
 
+## Decisión: el cierre de los dragones (Mauri, mismo día)
+
+> no en una gate peleo contra dos dragones al mismo tiempo ahi le puede meter los modelos de true dragons que ya vio la que hace de maid a guy que la vio en el wrpig antes de que el fall devil inteviniera y veldora ahi quedan y dejamos su true dragond e presion para ese gigante que lo destripo asi le damos a los tres dragones mas pq en total mau tiene 6, Kamish, lantern, los dos que peleo, el destirpador y kaisel entonces con eso le damos un cierre a los dragones que se quedaron guardados a nunca salir
+
+- **Los dragones de Mau son seis:** Kamish, Lantern, Kaisel, los dos de la gate y el destripador.
+- **Los dos de la gate** son las calamidades en pareja que peleó al mismo tiempo en el gran dungeon de V43 ([S8E10, *Two Skies of Fire*](../THE_ARRIVALS_S8E10_LN_CHAPTER_02_TWO_SKIES_OF_FIRE_v0.1.md); [S8E11, *Let Him Turn*](../THE_ARRIVALS_S8E11_LN_CHAPTER_02_LET_HIM_TURN_v0.1.md); Arise de los dos por corrección del creador, 19 nov). Reciben los **modelos de los dos True Dragons que Mau ya vio**:
+  - **Velzard**, la que hace de maid de Guy. Mau la vio en la Walpurgis antes de que interviniera el Falling Devil (S10E25–E27).
+  - **Veldora.**
+- **El destripador** (el dragón del Arquitecto que le abrió el abdomen en S11E63, levantado en S11E64 con "Later") recibe **el True Dragon de presión** que Noise construyó para la pelea contra Kamish. Sale del cuerpo de Mau y queda en la sombra.
+- **Por qué:** así se cierran los dragones que se quedaron guardados sin salir nunca. Como las sombras son parte de Mau, las formas se quedan y le quitan presión a las paredes.
+- **Por cotejar:** en la prosa de la Walpurgis (S10E25–E27) Velzard no aparece nombrada ni descrita. Hay que decidir si se agrega un momento donde Mau la ve, o si la vio de otra forma.
+
 ## Preguntas abiertas
 
-1. True Dragon: ¿cuál de las tres opciones, o una mezcla? Y para la tercera: ¿cuáles son los dos True Dragons que vio (Veldora y cuál más), y "el gigante" es Kamish?
+1. ~~True Dragon~~: decidido arriba.
 2. "Que no use a sus sombras" (primer mensaje): queda por aclarar qué parte del bag de las sombras usa Mau él mismo.
 3. La lista completa de promesas a la Casa, para saber cuáles rompe en Reality.

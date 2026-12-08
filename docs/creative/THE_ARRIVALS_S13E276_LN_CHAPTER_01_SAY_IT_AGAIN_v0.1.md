@@ -195,7 +195,11 @@ He feeds the dogs last.
 
 Not the dry food from the sack in the hall. He looks at the eight of them sitting in a row in the kitchen doorway with their eyes on the stove, and the old one at the front with his chin on his paws, and he thinks about the day they've had too. Eight dogs who watched their person come home through a shadow in the middle of the morning, crying, and lay round the sofa in a ring all afternoon without being asked.
 
-He gets the beef out. The good beef, the piece from the shop by the station, the one he was saving for the weekend.
+He opens the Shop.
+
+It's grown since spring. Every time he looks, the lists go further down than they did, and today he goes down past all of it, past the dog food and the ordinary butchers and the good ones, until he gets to the end of the meat, where the prices stop looking like prices. The most expensive piece on it. Beef from a herd that's never stood in a field in this world, marbled white all the way through like frost on a window, and a price beside it that would feed the whole of Division Four for a month.
+
+He buys it. It comes out of the air into his hand, cold and heavy and wrapped in paper.
 
 He cooks it for them.
 
@@ -207,11 +211,11 @@ Makima sits at the kitchen table in his shirt with her chin on her hand and watc
 
 Beru, in the doorway, looks at the ceiling.
 
-“That was the good beef,” says Makima. ᴹᵏ
+“That was the most expensive thing in the Shop,” says Makima. She felt him find it, down the link, and felt him not even blink at the price. ᴹᵏ
 
 “It was.” ᴹ
 
-“That was for Saturday.” ᴹᵏ
+“On *dogs*.” ᴹᵏ
 
 “They had a bad day too,” says Mau. ᴹ
 

@@ -25,6 +25,8 @@ He feels it stop before he hears it. A change in the air through the arched wind
 
 **It does if I say it does,** says Makima, and opens one eye, and looks at him with it, and then rolls off him and gets up and goes to the shower, and from the hall: **Breakfast. Not the bean-jam. Something with egg in it. Please. And you've got a request on my desk from Division Three.** ᴹᵏ
 
+He gets it out of the Shop before the shower's even warm. Eggs, from a kitchen with three stars on its door: done slowly in butter, the way only that kitchen does them, with toast cut into fingers, on the plate as if they'd come off the stove a minute ago. Not the bean-jam.
+
 * * *
 
 *Thursday, nine o'clock. The third floor.*

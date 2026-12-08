@@ -79,6 +79,8 @@ She looks at him. Then she looks at the window. Then she looks at him again.
 
 “Breakfast,” she says. “I'm going to have a shower. Quickly. Something I can eat on the way.” She gets up. She stops at the top of the green stairs, with nothing on, and looks back at him on the rug. “Please,” she says, “and thank you,” and goes down. ᴹᵏ
 
+He doesn't go anywhere. He opens the Shop on the rug, the long lists of it, and finds breakfast in a kitchen with three stars over its door, somewhere a long way from Tokyo: an omelette folded soft round crab, a brioche still warm from the oven, cut and filled so she can eat it with one hand, in a box that fits in her bag. It comes out of the air as if somebody had set it down on the pass a second ago. It's on the table by the door before the water stops.
+
 * * *
 
 *Friday. Public Safety headquarters.*

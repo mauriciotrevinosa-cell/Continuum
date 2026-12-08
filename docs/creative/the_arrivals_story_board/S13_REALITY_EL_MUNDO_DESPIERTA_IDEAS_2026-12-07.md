@@ -44,3 +44,17 @@
 - **La muerte pública de Mau** es una opción. También se puede dejar vivo.
 - **La boda** no va dentro de este arco; Mauri la quiere armar bien. Aquí sí puede nacer la pregunta de Makima: ¿por qué no le ha propuesto?
 
+## Tercera ronda (Mauri, mismo día)
+- **Yoru.** Como ya está recuperando lo que perdió, puede convivir con Chainsaw. Su motivación pasa a ser la guerra constante.
+- **La energía maldita** nace de las emociones negativas en general (tristeza, enojo, asco, miedo: todo lo que no es felicidad), no del rencor de un Devil. El miedo a los Devils los hace más fuertes y genera más emociones negativas, que hacen maldiciones más fuertes. Ahí se forma la reserva de energía maldita, como la explica JJK.
+- **El análisis completo de Mau, juntos.** Revisar todo lo que en teoría puede y lo que lo mataría. Ejemplo: Ten Shadows lo tiene, pero siempre desaparecen; un True Dragon está fuera de su nivel, por eso sigue detrás de la pared, como parte del océano de Dios. Aquí no recuerda la promesa de Ashborn, así que hace sentido que se vuelva el Monarca de las Sombras completo, porque tenía los planos. "Van a haber tres" (por aclarar). Como encarnación de la muerte, da algo para el Death Devil.
+- **El hilo moral** (¿mata por los suyos o porque le facilita todo?) es para cuando regrese.
+- **Los Devils levantados.** Coexisten los dos, el de su sombra y el nuevo. Ver bajo sus órdenes a un Devil que él mató da más miedo. La gente puede creer que su segundo corazón es un contrato con el Death Devil mismo. Y el Devil de Mau, el que nace del miedo a Mau, se vuelve más poderoso.
+- **La boda y Pochita.**
+  - Mau dice la verdad primero: la quería suya, sí lo pensó, y luego se dio cuenta de que la cagó al no pedirle ser su novia. Tampoco se lo decían al mundo por miedo a perder a Pochita. Después del final del arco, Pochita ya no importa.
+  - Hay una carrera contra el reloj, pero a Mau no le importa: nadie está cerca de él, y el matrimonio sucede.
+  - Lo de Aki rompe a Denji. Denji se entera de la verdad, ata cabos y decide pelear contra Mau. Mau se lo deja a Makima y solo evita que alguien más se meta.
+  - Makima, con Pochita en la mano, decide de una vez por todas dejarlo ir: desde los internacionales su corazón y su obsesión son una sola persona.
+  - Quizá ya estaban comprometidos, o es entonces cuando Makima por fin es libre de lo que fue hecha para ser, y es lo que siempre quiso: la igual de alguien. Y ahora se va a casar.
+- *Nota de Claude:* que Makima suelte a Pochita es la culminación del hilo sembrado en #95 (ve el pecho de Denji y solo siente "eso me lo podría quitar"; lo de Pochita era querer tener, nunca amor).
+

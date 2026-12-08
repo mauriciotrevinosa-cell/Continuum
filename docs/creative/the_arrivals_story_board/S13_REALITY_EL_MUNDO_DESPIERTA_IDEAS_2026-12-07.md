@@ -1,6 +1,6 @@
 # Reality después de los internacionales: el mundo despierta (ideas de Mauri, 2026-12-07)
 
-**Estado:** ideas sobre la mesa, no decisiones. No se toca nada de lo ya escrito hasta platicarlo completo. Esto afecta todo lo que sigue en Reality y también el regreso.
+**Estado:** ideas sobre la mesa, no decisiones. **Va junto con todo lo ya hablado del arco de los internacionales** (Mauri): la sección "Arco de los internacionales" de [S13_REALITY_DEVIL_MAU_MAKIMA_2026-11-30.md](S13_REALITY_DEVIL_MAU_MAKIMA_2026-11-30.md), [S13_INTERNACIONALES_PARA_CHAT_2026-12-04.md](S13_INTERNACIONALES_PARA_CHAT_2026-12-04.md) y el buff de Mau en [S13_INTERNACIONALES_MAU_BUFF_INTAKE_2026-12-07.md](S13_INTERNACIONALES_MAU_BUFF_INTAKE_2026-12-07.md). La sesión de planeación junta todo esto. No se toca nada de lo ya escrito hasta platicarlo completo. Esto afecta todo lo que sigue en Reality y también el regreso.
 
 ## Las ideas de Mauri (resumen fiel)
 

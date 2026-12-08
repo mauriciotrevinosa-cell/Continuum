@@ -132,3 +132,11 @@
 - **DIO no es villana.** Es alguien que tenía mucho poder y no entendía muchas cosas. Esa plática va a ser muy dura.
 - *Corrige la nota anterior de Claude* (que el amor de Yuka era real y solo lo impuesto era que quedara clavado): el amor nació de recuerdos falsos, se volvió real al reencontrarla y el reset construyó el mundo alrededor de eso.
 
+## El sentido de los tres amores (Mauri, mismo día)
+- **Frieren** fue el amor inicial. Le mostró que el mundo va a usar ese amor y manipularlo, al grado de quitárselo. Le duele porque sabe que fue real y a la vez fue una manipulación de los sentimientos de Frieren. Por eso la deja ir: para que ella, sin nada que la modifique, pueda escoger. Le dio su libre albedrío para amar como habría amado en su mundo.
+- **Yuka** es un amor que nace de una mentira, la manipulación del cambio de memoria, y luego de un mundo hecho con base en ese amor. Es hermoso, es de familia y es real. Le mostró lo que es una familia y la importancia de la verdad y de ser honesto. Pero fue apresurado. Y está la herida que es verdad: Yuka solo anduvo con Mau porque no estaba Cross.
+- **Makima** fue, de cierta forma, el único amor real. Lo único que le quitó fue la relación con Yuka; se encontraron como el destino debía ser. Solo que al crearse Reality sí se manipuló el inicio, para quitarle cualquier cosa que le hubiera dicho que estaba mal. Eso pesa cuando Makima hace lo de la Copa: regresa sabiendo todo lo que intentó interponerse entre ellos.
+- **La pregunta final** es si Mau la va a escoger después de todo, y eso será lo más difícil para Makima. Ella le puso todo desde el inicio, le dijo la verdad y lo dejó escoger, cuando nadie lo había dejado escoger a quién amar. Pero ella ya quitó al resto del mundo de la ecuación.
+- **Además:** lo de DIO, y qué será de Satella.
+- *Nota de Claude:* son tres lecciones. Frieren, la libertad (dejar ir); Yuka, la verdad; Makima, la elección. La paradoja: Makima es la única que lo deja escoger, después de quitar todo lo demás del tablero. ¿Es libre esa elección?
+

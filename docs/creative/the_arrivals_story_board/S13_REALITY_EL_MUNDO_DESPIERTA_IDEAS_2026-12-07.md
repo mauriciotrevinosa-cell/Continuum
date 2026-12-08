@@ -159,4 +159,9 @@ Canon de base: Satella ya es cercana a Mau. Su "I love you" se lo paró porque s
   - Un arco de despedidas, una por una: la más dura, Ori. Satella, la única que sabía, puede ser la que lo despida.
   - Si escoge la casa y a Yuka, la navaja es para Makima, que recuerda todo. Las dos salidas tienen que costar.
   - No se amarra ahora (no forzar el final); se decide cuando el arco lo gane.
+- **Más salidas (Mauri):**
+  - Mau consigue abrir portales a otras dimensiones (la creación de gates de Jin-Woo) y le da a la gente la oportunidad de regresar a sus mundos. Es el fin de Continuum por un tiempo, y puede ser algo bonito.
+  - O la casa escoge. Ori podría querer ir con ellos; Gojo escucha de un mundo donde puede pelear todo el tiempo; Shoko lo podría seguir, y Yuta. Makima y los demás, no se sabe.
+  - O se invierte: el que queda congelado es el mundo de The Arrivals, y el otro corre.
+- *Nota de Claude:* que la casa escoja cierra el tema de los tres amores. El que aprendió que todos decidían por él les da a todos la elección: regresar a su mundo, quedarse o seguirlo. Yuka también escoge. Congelar la casa sirve más como consecuencia que como comodidad: si la puede descongelar cuando quiera, la despedida pierde peso.
 

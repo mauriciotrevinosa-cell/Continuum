@@ -25,6 +25,14 @@ He feels it stop before he hears it. A change in the air through the arched wind
 
 **It does if I say it does,** says Makima, and opens one eye, and looks at him with it, and then rolls off him and gets up and goes to the shower, and from the hall: **Breakfast. Not the bean-jam. Something with egg in it. Please. And you've got a request on my desk from Division Three.** ᴹᵏ
 
+**Which ones?** ᴹ
+
+A pause from the hall.
+
+**The ones from a hen,** says Makima, perfectly level. **Behave.** ᴹᵏ
+
+Down the link, under the level, she's laughing so hard she has to put a hand flat on the wall.
+
 He doesn't go to the kitchen. He goes after her.
 
 Not to wash.

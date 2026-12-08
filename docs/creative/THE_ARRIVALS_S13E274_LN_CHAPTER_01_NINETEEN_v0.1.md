@@ -139,7 +139,7 @@ She doesn't move. She doesn't pose. She looks at him over the top of it.
 
 They take the dogs themselves.
 
-Beru stands in the hall with the eight leads in his gloved hand and looks at Makima when she holds out her own hand for them. He looks at her for a long moment. Then he gives her four. And Mau four. And bows, and goes back into the flat, and Mau feels him, behind the door, doing something that, on anybody with a face, would be smiling.
+Beru stands in the hall with the eight leads in his gloved hand and looks at Makima when she holds out her own hand for them. He looks at her for a long moment. Then he gives her four. And Mau four. And bows, and goes back into the flat, and Mau feels him, behind the door, doing something that, on a face that could move, would be smiling.
 
 They go down the stone stairs. Eight dogs, two people. Out into the street.
 

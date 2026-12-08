@@ -77,7 +77,7 @@ Then he bows. The low one.
 
 “H-hello,” says Kobeni. “Again.” ᴷᵒ
 
-Himeno looks from the tall faceless thing bowing in the doorway, to Kobeni, to the tall faceless thing, and says, very slowly, “*My lady?*” and then eight dogs come round Beru's legs like water round a rock and take the decision out of everybody's hands. ᴴⁱ
+Himeno looks from the giant ant bowing in the doorway, to Kobeni, to the giant ant, and says, very slowly, “*My lady?*” and then eight dogs come round Beru's legs like water round a rock and take the decision out of everybody's hands. ᴴⁱ
 
 * * *
 

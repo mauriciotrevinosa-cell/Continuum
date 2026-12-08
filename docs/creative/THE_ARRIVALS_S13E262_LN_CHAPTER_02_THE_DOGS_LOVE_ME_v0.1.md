@@ -59,7 +59,7 @@ He stops at the river.
 
 He makes himself think about the dogs.
 
-He comes home. He reads the paper. He doesn't understand most of it. He washes the floor in the kitchen, which doesn't need it. Beru stands in the doorway and watches him do it with an expression that, on anybody with a face, would be pity.
+He comes home. He reads the paper. He doesn't understand most of it. He washes the floor in the kitchen, which doesn't need it. Beru stands in the doorway and watches him do it with an expression that, on a face that could move, would be pity.
 
 “Don't,” says Mau. ᴹ
 

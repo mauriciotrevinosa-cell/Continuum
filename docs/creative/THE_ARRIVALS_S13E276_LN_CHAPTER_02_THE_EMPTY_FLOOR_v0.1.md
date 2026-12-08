@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 91
 **Source episode:** S13E276
-**Continuity state:** Tuesday 29 and Wednesday 30 July, days one hundred and fifty-six and one hundred and fifty-seven, mostly without her. Tuesday: her door stays shut; no meeting; Himeno and Kobeni hungover from being brave in Shinbashi (Arai paid); the telephone on her desk rings twelve times and nobody can walk round the desk to answer it. The canteen decides the faceless thing took her; Kobeni, who has never spoken to the Records table, says "He's *ours*." Power goes to be drained and isn't: the clinic needs Makima-san's signature on the day; she comes back with longer horns, declared too magnificent, and eats everybody's lunch. Kishibe to Aki: if the sixth floor asks, an assignment out of the city, arranged Sunday, classified ("Did she?" "No."). At six Denji goes west anyway, after standing at the bottom of the steps thinking about *don't*. Wednesday at home: she wakes sure she's fine, dresses, tie perfect, top floor on, and at her own front door, hand on the handle, it comes back; she slides down the door among eight dogs; "I thought I was fine." "You were. And now you're not. That's allowed." He takes off her tie. At ten the sixth floor summons her; Kishibe goes up alone with the assignment story; the Ministry man: "Next Tuesday. Ten o'clock. Both of them." That night Kobeni tells Himeno she knows where Makima lives (since March; walked past twice); "Tomorrow. You and me."
+**Continuity state:** Tuesday 29 and Wednesday 30 July, days one hundred and fifty-six and one hundred and fifty-seven, mostly without her. Tuesday: her door stays shut; no meeting; Himeno and Kobeni hungover from being brave in Shinbashi (Arai paid); the telephone on her desk rings twelve times and nobody can walk round the desk to answer it. The canteen decides the giant ant took her; Kobeni, who has never spoken to the Records table, says "He's *ours*." Power goes to be drained and isn't: the clinic needs Makima-san's signature on the day; she comes back with longer horns, declared too magnificent, and eats everybody's lunch. Kishibe to Aki: if the sixth floor asks, an assignment out of the city, arranged Sunday, classified ("Did she?" "No."). At six Denji goes west anyway, after standing at the bottom of the steps thinking about *don't*. Wednesday at home: she wakes sure she's fine, dresses, tie perfect, top floor on, and at her own front door, hand on the handle, it comes back; she slides down the door among eight dogs; "I thought I was fine." "You were. And now you're not. That's allowed." He takes off her tie. At ten the sixth floor summons her; Kishibe goes up alone with the assignment story; the Ministry man: "Next Tuesday. Ten o'clock. Both of them." That night Kobeni tells Himeno she knows where Makima lives (since March; walked past twice); "Tomorrow. You and me."
 
 *When: Tuesday, July 29, and Wednesday, July 30, 1997. Public Safety headquarters, the third floor, without her. Home, on Wednesday morning.*
 
@@ -169,7 +169,7 @@ The man from the Ministry looks at him for a long time.
 
 “I'll tell her,” says Kishibe. ᴷⁱ
 
-He goes back down. He doesn't hurry. On the third floor he puts the summons in the middle of her empty desk, square, the way the tall man in gloves set the chair.
+He goes back down. He doesn't hurry. On the third floor he puts the summons in the middle of her empty desk, square, the way the ant in gloves set the chair.
 
 * * *
 

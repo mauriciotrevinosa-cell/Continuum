@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 93
 **Source episode:** S13E276
-**Continuity state:** Thursday 31 July, day one hundred and fifty-eight, from half past five, from Denji's side. Runs alongside Chapter 92 (Kobeni and Himeno at her door). Denji doesn't go west; he sits on the bottom step for the third night with the notebook on his knee, Beam on the step above, thinking *don't* is why the door's been shut three days. Kishibe: "Hungry?" A ramen counter near Kanda; Denji eats both bowls. "You've been sitting on those steps three nights." "Is it my fault?" "She's at home. She's not hurt. Nobody took her. The tall one in gloves is his... Whatever that was on Monday, a boy saying *don't* wasn't big enough to do it." Denji gives him the notebook. Kishibe reads all of it at the counter; on the scars page (38, the hole through, the guts, 3 days LAUGHED, nobody with him, *So what. I die every week*) his hand goes still. Six months of beer mats about something nobody can reach; now a child's page that says it bleeds, and gets up. He finds something worth putting his money on, and doesn't let it reach his face. He gives the notebook back: "Keep writing... And spell *February* properly." He inclines his head to Beam at the window. Denji writes under *So what. I die every week*: *He laughed though.* He goes west, late, to the café.
+**Continuity state:** Thursday 31 July, day one hundred and fifty-eight, from half past five, from Denji's side. Runs alongside Chapter 92 (Kobeni and Himeno at her door). Denji doesn't go west; he sits on the bottom step for the third night with the notebook on his knee, Beam on the step above, thinking *don't* is why the door's been shut three days. Kishibe: "Hungry?" A ramen counter near Kanda; Denji eats both bowls. "You've been sitting on those steps three nights." "Is it my fault?" "She's at home. She's not hurt. Nobody took her. The ant in gloves is his... Whatever that was on Monday, a boy saying *don't* wasn't big enough to do it." Denji gives him the notebook. Kishibe reads all of it at the counter; on the scars page (38, the hole through, the guts, 3 days LAUGHED, nobody with him, *So what. I die every week*) his hand goes still. Six months of beer mats about something nobody can reach; now a child's page that says it bleeds, and gets up. He finds something worth putting his money on, and doesn't let it reach his face. He gives the notebook back: "Keep writing... And spell *February* properly." He inclines his head to Beam at the window. Denji writes under *So what. I die every week*: *He laughed though.* He goes west, late, to the café.
 
 *When: Thursday, July 31, 1997, from half past five. The front steps of Public Safety; a ramen counter near Kanda station. At the same hours, Kobeni and Himeno at a door across the city (Chapter 92).*
 
@@ -99,7 +99,7 @@ He stops. He's breathing hard. The old man behind the counter doesn't look up.
 
 Denji stares at him.
 
-“She's at home,” says Kishibe again. “She's not hurt. Nobody took her. The tall one in gloves is his. Kobeni said so, and Kobeni doesn't lie, she hasn't got the face for it.” He drinks. “She had a bad Monday. People do. Even her. It wasn't you.” ᴷⁱ
+“She's at home,” says Kishibe again. “She's not hurt. Nobody took her. The ant in gloves is his. Kobeni said so, and Kobeni doesn't lie, she hasn't got the face for it.” He drinks. “She had a bad Monday. People do. Even her. It wasn't you.” ᴷⁱ
 
 “How do you *know*?” ᴰᵉ
 
@@ -207,7 +207,7 @@ Denji looks at it.
 
 “Then look it up,” says Kishibe. ᴷⁱ
 
-He goes out. Beam flattens himself against the window to let him by, and Kishibe looks at the shark Fiend pressed to the glass for a moment, the way he looked at the tall man in gloves on Monday, and inclines his head to him, very slightly, and walks off towards the station without hurrying.
+He goes out. Beam flattens himself against the window to let him by, and Kishibe looks at the shark Fiend pressed to the glass for a moment, the way he looked at the ant in gloves on Monday, and inclines his head to him, very slightly, and walks off towards the station without hurrying.
 
 Denji sits at the counter with the notebook.
 

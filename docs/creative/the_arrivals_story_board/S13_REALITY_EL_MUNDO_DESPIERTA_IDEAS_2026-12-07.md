@@ -151,3 +151,12 @@ Canon de base: Satella ya es cercana a Mau. Su "I love you" se lo paró porque s
 - **El "I love you" que se vuelve verdad.** Lo que antes no era cierto, con los años sí lo es. Cuando por fin se lo dice en serio, él no se lo puede devolver. Algo con la tarjeta ALWAYS cierra el arco (por ejemplo, él le escribe algo en ella).
 - **Envidia y control.** Con Makima, rivalidad y luego respeto: las dos lo aman a su modo; ninguna lo comparte.
 
+## Si escoge a Makima, escoge Reality (Mauri, mismo día; abierto)
+- Escoger a Makima es escoger Reality. Eso permite una decisión muy cabrona: que Mau se despida de la casa. O ver qué hacemos.
+- *Notas de Claude:*
+  - La elección deja de ser Makima o Yuka y pasa a ser qué mundo y qué Mau. En Reality, Makima y él rehicieron el mundo; en la casa, todos son libres. Es la dualidad del regreso llevada al final.
+  - Para que pese, la despedida tiene que ser de verdad. Si la puerta queda abierta para ir y venir, no hay elección. Reabrir la esfera puede traer de vuelta al Reality Devil (ya está en la idea); ese puede ser el precio de no poder volver.
+  - Un arco de despedidas, una por una: la más dura, Ori. Satella, la única que sabía, puede ser la que lo despida.
+  - Si escoge la casa y a Yuka, la navaja es para Makima, que recuerda todo. Las dos salidas tienen que costar.
+  - No se amarra ahora (no forzar el final); se decide cuando el arco lo gane.
+

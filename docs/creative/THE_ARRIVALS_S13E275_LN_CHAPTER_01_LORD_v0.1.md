@@ -589,7 +589,13 @@ That's all. She doesn't say anything else. She doesn't say *but*. She doesn't sa
 
 Mau feels her leave it. Feels her stand at the edge of everything else she could say and choose not to.
 
-It's the kindest thing he's ever seen her do.
+And he sees who she's saying it to.
+
+The cinema is the boy's. That was his, the whole afternoon, the third film, and she means it. But *very much*, and *always*, and *since the alley*: in the alley she knelt down in front of a Devil asleep in a boy's chest, and the boy came with it. Half of what she's saying goes past his face to what's under his ribs, low and careful, the way you'd talk in a room where something enormous is sleeping. Mau has it with her, down the link, what's in her when she says it. There's almost no fondness left in it. Not since the warehouse roof. What's there now is what you feel at the foot of a mountain. Admiration. And fear.
+
+The boy hears all of it. He thinks all of it's for him.
+
+And she's left out the one thing that would tell him what she feels. So he can't know. Whatever goes in that space, he'll be the one who puts it there.
 
 * * *
 

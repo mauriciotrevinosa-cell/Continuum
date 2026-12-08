@@ -173,11 +173,21 @@ He puts his face on his knees.
 
 *And that's all.*
 
-She stopped there. She stood in front of him in the office and said *I care about you* and *I enjoyed the cinema* and then she stopped. She didn't say anything else. She didn't need to. He heard the shape of everything she didn't say, the way you hear a door closing in another room.
+She stopped there. She stood in front of him in the office and said *I care about you* and *I enjoyed the cinema* and then she stopped. She didn't say *but*. She didn't say anything about him.
 
-*It means she saw somebody who needed help. That's all. That's a lot. It's not that.*
+He doesn't know what that means. He goes round it and round it, on the floor of the phone box, and it doesn't come out anywhere.
 
-He cries into his knees on the floor of the phone box.
+*Since the alley.* Since before him. Denji was first. She found Denji first, and cared about Denji first, and then a man came from nowhere that everybody's scared of and sat down at the little table under her window, and—
+
+*She didn't say she loves him.*
+
+She could have. It would have taken a second. Everybody was standing right there. She didn't.
+
+*It means she saw somebody who needed help,* the man said. *That's all.* Well, he would say that. He's the one who's got her.
+
+*So maybe—*
+
+He doesn't know. He doesn't know anything. He's never known anything. He cries into his knees on the floor of the phone box.
 
 The door opens.
 

@@ -73,7 +73,7 @@ He stands there in front of her desk with his hands at his sides and his face re
 
 Makima looks at him for a long time.
 
-And Mau, at the tea urn, two floors down, with his hand on the cup, feels what she feels, looking at him. Not the cold thing. Not the practical thing that weighs what the boy's worth. Something he's only felt from her twice before about the boy: once on a street in Yurakucho, and once on Monday, when she stood in front of him in the middle of the office and said *I care about you*.
+And Mau, at the tea urn, two floors down, with his hand on the cup, feels what she feels, looking at him. Not the cold thing. Not the practical thing that weighs what the boy's worth. Something he's only felt from her twice before about the boy: once on a street in Yurakucho, and once on Monday, when she stood in front of him in the middle of the office and said *I care about you*, under everything else she was saying to what's asleep in his chest. Today there's nothing over it. Today it's only for the boy.
 
 “I know you would,” says Makima. ᴹᵏ
 

@@ -651,6 +651,7 @@ Mauri sigue leyendo y van a salir más; esto se pule cuando lleguemos.
   - Llega con un frío. Dice "stop" y todo se detiene.
   - La camisa viene rota y se la quita. Por primera vez el mundo ve cada cicatriz: siempre usa camisas de manga larga, y Makima ya las conocía. En el kit: la zona del ojo dañada, los dedos alterados, las perforaciones del pecho, la herida del corte de Sukuna, la costura de la última Red Gate, la pantorrilla mordida. Mauri añade las mordidas de Beru y de Sukuna.
   - Eso da un terror nuevo. Si algo lo tocó, lo cortó, lo quemó y lo mordió, la pregunta deja de ser qué es Mau y pasa a ser qué le hizo eso.
+- **La bitácora de Ciel (Mauri, 2026-12-08; chiste para los internacionales).** En algún momento sale que Ciel y Noise han estado ahí todo el tiempo, llevando la cuenta ("Sujeto reporta 'estoy bien'. El sujeto no está bien."), con el historial del Shop de proteína y jugo de piña. Mau y Makima se ponen a reír.
 - **El modelo del cuerpo de Sukuna.** Que lo saque y pelee así, por el amor al juego. Por cotejar: el kit registra los modelos de Makima, de Reze y la luz de Dabura, no uno de Sukuna, y está el límite de dos técnicas.
 
 ### Lo que no se toca en este arco

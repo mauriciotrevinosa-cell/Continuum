@@ -139,4 +139,8 @@
 - **La pregunta final** es si Mau la va a escoger después de todo, y eso será lo más difícil para Makima. Ella le puso todo desde el inicio, le dijo la verdad y lo dejó escoger, cuando nadie lo había dejado escoger a quién amar. Pero ella ya quitó al resto del mundo de la ecuación.
 - **Además:** lo de DIO, y qué será de Satella.
 - *Nota de Claude:* son tres lecciones. Frieren, la libertad (dejar ir); Yuka, la verdad; Makima, la elección. La paradoja: Makima es la única que lo deja escoger, después de quitar todo lo demás del tablero. ¿Es libre esa elección?
+- **Yuka y Cross** es una posibilidad. También está que ese amor causó mucho daño en la casa y en la familia, y casi se vuelve lo que rompe la casa.
+- **Makima no rompe su personaje.** Desde el primer día no puede controlarlo, y aprendió que dejarlo decidir era la única manera de acercarse y conseguirlo.
+- **El mecanismo de la Copa.** Al escuchar la plática con DIO, Makima entiende que todo el mundo intentó controlar a Mau. Entonces quita todo del tablero y le da a escoger. Mau recuerda todo, pero hasta llegar a cierto punto del tiempo, igual que en el reset: cuando la línea alcanza ese punto, le regresa todo. Tendrán que rehacer el contrato, y ahí Mau puede darle su respuesta.
+- **Satella.** La envidia y el control no se llevan bien. (Harem: Mauri lo pregunta en broma.)
 

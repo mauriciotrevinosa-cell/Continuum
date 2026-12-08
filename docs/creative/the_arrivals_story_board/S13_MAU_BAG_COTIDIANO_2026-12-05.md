@@ -100,6 +100,8 @@
 
 ## Lo que está detrás de la pared (Mauri, 2026-12-05)
 
+El [archivo de Analyze y ampliación del bag](MAU_ANALYZE_ARCHIVE_AND_BAG_EXPANSION_2026-12-08.md) sigue lo observado en toda la historia y lo que vuelve a tener uso en escena.
+
 - **Mau tiene todo lo que ha visto:** lo de Rimuru, Gojo, Yuta, Frieren y todos los demás. Mucho sigue detrás de la pared para que no lo mate mientras el cuerpo crece. Eso está bien y se respeta.
 - **Lo que ya salió de la pared no es de una sola vez.** Una vez que algo se usó en escena, queda en la rotación y vuelve, aunque sea en chico. El problema es mover cosas al bag y que se vuelvan un one-off. Ejemplo: el combo del Purple con el modelo de Reze es reciente (V87) y tiene que poder volver a salir.
 - **Al escribir un día,** preguntarse qué de lo ya desbloqueado lleva mucho sin aparecer y si cabe aquí.

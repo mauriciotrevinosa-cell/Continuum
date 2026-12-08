@@ -124,3 +124,11 @@
   - Para no volver fabricado lo de Yuka: su amor es real; lo que DIO impuso fue que quedara clavado en el Black Heart, que no pudiera cambiar.
   - El paralelo: lo que Mau no hizo con los anillos, Makima lo hace con la Copa. Ella decide por todos, Yuka incluida.
 
+## Cómo fue de verdad lo de Yuka y el Black Heart (Mauri, mismo día)
+- **El primer reset.** Mau había perdido la memoria y se enamoró de Yuka por los recuerdos falsos que tenía. La oferta de DIO era meter un amor en un corazón y el otro en el otro. Cuando el amor de Yuka entró al Black Heart, se activó el reset.
+- **Por eso ve gris:** el Black Heart detectó que solo ama a Yuka. Cuando ella llega, él se vuelve a enamorar, y por eso solo ella tiene color. No es falso; el reset moldeó gran parte del mundo en base a eso.
+- **La mayor mentira de DIO.** Ella dijo que no sabía por qué pasó. Sí sabía. Como diosa plena era omnisciente y sabía perfectamente lo que iba a suceder.
+- **Lo que la tomó desprevenida:** otros seres omniscientes fueron por el trono. Ella no sabe pelear, y ellos ya habían matado a un dios; otro no les sería problema. Así que huyó a la única persona a la que se había acercado: Mau.
+- **DIO no es villana.** Es alguien que tenía mucho poder y no entendía muchas cosas. Esa plática va a ser muy dura.
+- *Corrige la nota anterior de Claude* (que el amor de Yuka era real y solo lo impuesto era que quedara clavado): el amor nació de recuerdos falsos, se volvió real al reencontrarla y el reset construyó el mundo alrededor de eso.
+

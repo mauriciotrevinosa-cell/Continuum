@@ -72,3 +72,9 @@
 - **La teoría de Matrix.** El mundo "en línea" es para el 90 o el 99 % de la humanidad: se mueven como si tuvieran libre albedrío. Pueden escoger, pero el mundo está diseñado por Makima y Mau, cumpliendo el sueño de ella. Está ese 1 % que por naturaleza no lo acepta; lo ve muy realista, falso, y busca escapar y rebelarse. Como hicieron las máquinas: se les crea un mundo distópico donde, los que decían que el mundo 1 era falso, ahora sí creen estar en el real. Pero no: es otra ilusión de libertad. Por eso en las películas dicen que la guerra es un ciclo y siempre los encuentran.
 - *Nota de Claude:* el submundo de asesinos estilo John Wick puede ser justo esa segunda capa: el "mundo real" del 1 %, también diseñado, con Mau en las sombras. Así las dos ideas se vuelven una.
 
+## Sexta ronda (Mauri, mismo día)
+- **Solo dos generaciones.** Originales y segunda generación, y ahí se para. Si no, el ciclo se nos va de las manos.
+- **El submundo entra antes, como una rama nueva.** Se crea, y meten ahí a Mau y a Makima. Luego se usa como el resurgimiento contra los que controlan el mundo, sin que sepan que también los están controlando. Como ninguno de los dos puede morir, pueden vender el cuento, o hacer lo de Iron Man 3: dejar una cabeza nueva al frente y vivir su vida juntos sin soltar el control.
+- **Los dos controlan las dos partes.** Ninguno se queda con una sola. Ambos controlan la luz y la sombra, y ambos pueden jugar en las dos. Mauri quiere ver eso bien.
+- **El arco del regreso.** El choque existencial de Mau (¿qué hace el que diseñó la cárcel de los que buscaban escapar al volver a una casa donde todos son libres?) será el siguiente arco.
+

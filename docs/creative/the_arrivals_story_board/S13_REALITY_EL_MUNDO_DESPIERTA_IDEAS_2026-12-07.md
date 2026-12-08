@@ -78,3 +78,10 @@
 - **Los dos controlan las dos partes.** Ninguno se queda con una sola. Ambos controlan la luz y la sombra, y ambos pueden jugar en las dos. Mauri quiere ver eso bien.
 - **El arco del regreso.** El choque existencial de Mau (¿qué hace el que diseñó la cárcel de los que buscaban escapar al volver a una casa donde todos son libres?) será el siguiente arco.
 
+## Séptima ronda (Mauri, mismo día)
+- **La segunda generación no se reproduce.** Se vuelven mucho más fuertes, pero pierden la capacidad de crear una tercera.
+- **Lo toman como juego.** Ambos juegan en ambas capas, y en algún punto pueden volverse los líderes de la resistencia para derrotarse "a ellos mismos".
+- **Cómo nace el submundo.** Según ellos, se crea para todo: matar gente por dinero, porque ya están matando gente. Se mantiene el sistema de John Wick tal cual, y se ve a Mau y Makima meterse y evolucionar ahí. Hasta pueden hacer que una sombra que habla sea uno de los Continentales. Tiene mucho potencial (Mauri: "lo voy a sufrir porque se quedará a medias").
+- **El submundo es el vientre del mundo.** Usa tráfico de drogas, armas y todo lo ilícito para controlarse, y aun así mata a otros para mantener el monopolio del crimen. Mau y Makima se meten para controlarlo o destruirlo, y ese es su arco mientras arriba sigue todo lo de Devils y maldiciones. Al final lo convierten en la capa del 1 %.
+- **El arco del regreso es una dualidad.** Está el Mau que recuerda todo lo de la casa y el que recuerda una vida retorcida y hermosa con Makima. Tiene que hacer las paces con que ya no es ninguno de los dos y es ambos. La casa lo ve e intenta, y él tiene que pensar qué decir.
+

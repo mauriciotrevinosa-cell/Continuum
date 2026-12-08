@@ -166,4 +166,10 @@ Canon de base: Satella ya es cercana a Mau. Su "I love you" se lo paró porque s
 - *Nota de Claude:* que la casa escoja cierra el tema de los tres amores. El que aprendió que todos decidían por él les da a todos la elección: regresar a su mundo, quedarse o seguirlo. Yuka también escoge. Congelar la casa sirve más como consecuencia que como comodidad: si la puede descongelar cuando quiera, la despedida pierde peso.
 - **¿Llegamos al final por accidente? (Mauri).** O regresan a esa esfera por años y deciden volver al otro mundo décadas después, cuando ya no están, por ejemplo, los de Dandadan ni los de Apothecary: regresaron a sus mundos. La casa fue una buena historia que tuvo que acabar en algún punto, y se ve quiénes se quedan. Frieren podría ir con Mau, con Himmel, Fern y Stark, para darle una vida a Ori. Los demás regresan con Rimuru a su mundo. Eso puede pesar mucho.
 - *Nota de Claude:* no es un final por accidente; es un horizonte. La casa termina como termina una etapa de la vida, no como termina The Arrivals. Antes de llegar ahí quedan años de historia: los internacionales, el despertar del mundo, el Gun Devil, la luna de miel, Yoru, el WCS, el regreso, la dualidad, DIO y la Copa. Y después hay una segunda vida posible: décadas en la esfera y el regreso a un mundo donde la casa ya es memoria.
+- **O algo más triste (Mauri):** Mau le borra a Ori el recuerdo de que él es su papá, para que Frieren regrese a su mundo con ella.
+- *Notas de Claude:*
+  - Es hacerle a su hija lo que DIO le hizo a él: decidir por ella, borrando, "por su bien". Es el ciclo completo.
+  - Puede ser su peor pecado a propósito, o algo que Frieren le pide, o algo que Ori escoge.
+  - El espejo: si se lo borra, que Ori crezca con un hueco del tamaño de una persona, igual al que Mau trae de la casa en Reality. Le pasa el mismo hueco que carga él.
+  - Riesgo: es la decisión que más puede hacer que los lectores que aman a Ori dejen de perdonar a Mau.
 

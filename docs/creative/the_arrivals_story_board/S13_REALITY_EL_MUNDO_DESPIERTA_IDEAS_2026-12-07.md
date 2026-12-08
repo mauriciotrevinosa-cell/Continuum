@@ -144,3 +144,10 @@
 - **El mecanismo de la Copa.** Al escuchar la plática con DIO, Makima entiende que todo el mundo intentó controlar a Mau. Entonces quita todo del tablero y le da a escoger. Mau recuerda todo, pero hasta llegar a cierto punto del tiempo, igual que en el reset: cuando la línea alcanza ese punto, le regresa todo. Tendrán que rehacer el contrato, y ahí Mau puede darle su respuesta.
 - **Satella.** La envidia y el control no se llevan bien. (Harem: Mauri lo pregunta en broma.)
 
+## Satella: un final agridulce (Mauri pide inventarle algo; propuesta de Claude, por discutir)
+Canon de base: Satella ya es cercana a Mau. Su "I love you" se lo paró porque sabía que no era cierto; tiene la tarjeta ALWAYS y le envidia a Makima el cuarto y acompañarlo por dentro (CANON_TRAPS, FLOATING_IDEAS).
+- **La envidia ve lo que otros tienen.** Satella es la única de la casa que nota la pared en Mau: hay algo que él guarda y que nadie más tiene. Lo descubre por envidia.
+- **Se vuelve la guardiana del secreto.** Mau no se lo cuenta a nadie, ni a Ciel, ni a Noise, ni a Makima, pero ella ya lo sabe, y él termina hablándolo con ella. Satella obtiene lo que envidiaba (un cuarto adentro de él, algo solo de los dos), pero no su amor.
+- **El "I love you" que se vuelve verdad.** Lo que antes no era cierto, con los años sí lo es. Cuando por fin se lo dice en serio, él no se lo puede devolver. Algo con la tarjeta ALWAYS cierra el arco (por ejemplo, él le escribe algo en ella).
+- **Envidia y control.** Con Makima, rivalidad y luego respeto: las dos lo aman a su modo; ninguna lo comparte.
+

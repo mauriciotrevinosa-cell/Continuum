@@ -103,4 +103,11 @@
   - A sí puede existir como tentación. Mau con la motosierra sobre los anillos, sin hacerlo.
   - B deja abierta la pregunta de si le devuelve a la Makima de la casa sus recuerdos de esa vida, por ejemplo por el link. Eso tampoco lo decidiría solo.
   - Recordar: no forzar el final (lo de How I Met Your Mother). S6 ya decidió que Mau termina con Yuka.
+- **Respuesta de Mauri.** Ese era el Mau de antes; el de ahora es otro. Lo de borrar sería una hipocresía que va a tener que cargar. Pesa tanto justamente por eso: otra vida lo cambió y arruinó todo lo que había aprendido para recuperar lo que perdió. Cambió para no perderlo, y aun así ya perdió algo. Mauri tiene el corazón dividido.
+- **Propuesta de Mauri: se lo queda.** Ni Yuka ni nadie se entera. Quizá Ciel, Noise o Makima lo cuenten algún día, pero Mauri quiere vivirlo un rato con Mau escondiéndolo hasta de Ciel, Noise y Makima.
+- **La esfera congelada.** Al conseguir el poder del Reality Devil para arreglar la ruptura y que el WCS no vuelva a afectar la esfera, Mau congela todo adentro. Allá tiene una vida y gente que quiere, detenida en el tiempo. Es una tentación: tiene todo para regresar. Pero si regresa, también puede regresar el Reality Devil, y abandonaría todo lo que construyó con sufrimiento para vivir una vida recordando, o no, la casa.
+- **Se decide al acercarnos.** Con Yuka lleva como año y medio, si no más; cuando regrese, ya llevará más tiempo con Makima.
+- *Notas de Claude:*
+  - Solo hay una Makima, y la que salió con él no recuerda. La esfera congela a todos los demás. Volver a esa vida sin ella no sería volver a esa vida; volver con ella exigiría devolverle la memoria.
+  - Esconderlo de la Makima de la casa también cuesta: el contrato los une en la línea principal. Hace falta una pared, como la del ladrón de memorias.
 

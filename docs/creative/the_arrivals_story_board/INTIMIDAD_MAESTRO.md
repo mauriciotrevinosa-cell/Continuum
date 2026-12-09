@@ -2798,3 +2798,12 @@ She falls asleep in the middle of the sentence, with him inside her and her fing
 He doesn't let go. Not for one second. Not all night.
 
 In the morning, when she wakes, he's still there.
+
+---
+
+## 7. Usado en capítulos (registro)
+
+- **V90 #10 *Stay There* (jue 14 ago):** las calcetas negras compradas en mayo, que se pone delante de él; los pies en su regazo toda la mañana; él bajo el escritorio con los muslos de ella alrededor durante la junta con Aki ("stay there").
+- **V90 #11 *Three Hands* (jue 14 → vie 15):** el pasillo a oscuras (de rodillas, zapatos, pies, corvas, muslos, su boca de pie contra la pared; ella encima en el piso); la regadera (ella de rodillas lo pone duro en su boca y se lo traga; él por detrás contra el azulejo); **la mano prestada**: ella le pide una de las manos psicoquinéticas (como a Himeno) y la aprende en un minuto; le sujeta las muñecas con ella mientras lo monta, tres manos a la vez; luego la usa en sí misma mientras él le dice qué hacer; el desayuno: ella sentada en su cara agarrada de la cabecera, el vecino golpea la pared; se queda la mano "just for today".
+- Ideas aún sin usar en capítulos: "Bark" completo, la regadera extrema con el espejo, las calcetas de Ginza (tres veces al borde), "Ni un segundo" (domingo), la corbata, la venda con los ojos de él, el teléfono con Aki, el balcón, el jersey con calcetas negras.
+

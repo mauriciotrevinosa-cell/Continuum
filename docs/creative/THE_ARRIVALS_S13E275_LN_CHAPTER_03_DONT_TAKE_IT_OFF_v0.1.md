@@ -239,7 +239,7 @@ The boy's word. Again.
 
 She can't find it. The words she needs are under the fear, and the fear is on top of everything, and every time she reaches for them she comes up with the wrong thing.
 
-“I give orders,” she says instead. “That's what I do. I've given them to you since February. And you laugh, and you say no, or you say yes because you feel like it, and you do it anyway because you *want* to, and that's—that's ours. That's the best thing I've got.” ᴹᵏ
+“I give orders,” she says instead. “That's what I do. I've given them to you since February. And you laugh, and you do them. Every one. Not because it works; it never works. Because you *want* to. You could say no whenever you liked, and you never have. That's—that's ours. That's the best thing I've got.” ᴹᵏ
 
 Her hand comes off the chair and points at him. At his chest. At the white shirt, over the place under his breastbone. It shakes so much she can't hold it there.
 
@@ -425,11 +425,19 @@ A sound comes out of her that might, a long way under everything, be the beginni
 
 He holds her tighter.
 
-“And you're going to grab again,” he says. “I know you are. Give me orders. Every day. Tomorrow. I'll say no when I want to and yes when I want to, and most days I'll want to say yes. That was never what hurt.” ᴹ
+“And you're going to grab again,” he says. “I know you are. Give me orders. Every day. Tomorrow. I'll do them, the way I always have, because I want to. That was never what hurt.” ᴹ
 
 She goes still in his arms, listening.
 
 “What hurt was I thought you'd looked at me and stopped believing in me,” says Mau. “And you hadn't. You were scared of losing me. That's not the same thing. I mixed them up.” ᴹ
+
+He's quiet a moment, with his face in her hair.
+
+“And I said no,” he says. ᴹ
+
+She goes very still.
+
+“The only time I ever have,” says Mau. “You said *don't take it off*, and I took it off. Not because I'd thought about it. Because of what I thought you thought of me, and I wanted to show you.” His arms tighten round her. “That no was mine. I'm sorry for it.” ᴹ
 
 He holds her.
 

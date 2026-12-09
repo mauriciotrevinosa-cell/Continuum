@@ -380,3 +380,21 @@ Mauri: "muévete a los pechos". Ideas propias del pecho, sin repetir los mecanis
 - **El hielo.** Agosto. Un hielo del Shop, y la orden de no usar las manos. Él lo lleva con la boca, despacio, y ella le dice por dónde. El hielo se acaba antes que el juego.
 - **El collar.** El collar le descansa entre los pechos. Ella lo acomoda con un dedo, despacio, mirándolo, para que él siga el collar con los ojos. Lo hace en la oficina, con Kobeni en la puerta. Kobeni no entiende por qué el attaché se le cayó la pluma.
 - **Su almohada, el día malo.** Después de un día feo (las convulsiones en la celda, por ejemplo), ella le acomoda la cabeza en su pecho y no lo deja ir hasta que respira normal. No es juego. Es lo único que sabe hacer cuando a él le duele, y lo hace hasta el fondo.
+
+**Mauri sobre el pecho:**
+- **"Here", con la cara:** o le pone la cara en su pecho y no lo deja ir. Él no se mueve. Se duermen así: las piernas de ella abiertas, la cara de él en su pecho, desnudos, y así se quedan. Ninguno se mueve; ella no lo deja irse. (Se junta con la noche al revés.)
+- **El hielo:** termina en un beso, con la lengua helada y el hielo en la boca de ella.
+- **La almohada del día malo:** le gusta, como el *let go*.
+- Las demás del pecho, guardadas.
+
+#### La cara (Claude, 2026-12-09, pendientes)
+
+Además de las que ya estaban (los anillos, entre sus manos, sin lentes, los besos con lista, el labial, frente con frente):
+
+- **La navaja.** En la mañana ella lo rasura. Una Devil con una navaja en el cuello de él. Él baja Infinity para eso, y sólo para eso, y se queda quieto con los ojos cerrados. Ella va despacio, muy seria. Es lo que más confianza pide de todo lo que hacen, y ninguno de los dos lo dice.
+- **Las caras que no le enseña a nadie.** La cara de Makima es el piso de arriba para el mundo. A él le regala una cara nueva cada tanto, sólo en casa: un puchero, una sonrisa chueca, la cara de enojada de verdad. Él les pone nombre. Ella finge que no sabe de qué le habla cuando él dice "la de los martes".
+- **El maquillaje.** Le ordena que la maquille. Con los Six Eyes, él lo hace perfecto, simétrico al milímetro. Ella se enoja porque quedó mejor que cuando lo hace ella. Al día siguiente se lo vuelve a pedir.
+- **Mírame.** El juego de quién aparta la vista primero. Él nunca pierde. Ella hace trampa: lo besa, y él cierra los ojos. Ella dice que ganó.
+- **Apretarle las mejillas.** Le aprieta las mejillas con una mano y le ordena decir "yes, Makima" con la cara aplastada. Él lo dice. Ella se ríe como no se ríe con nadie; no tuvo infancia, y esto es lo más cerca.
+- **Verlo dormir.** Él duerme poco. Cuando por fin se duerme, ella le recorre la cicatriz del ojo con la yema del dedo, muy despacio, para no despertarlo. Él está despierto desde el primer toque y no se lo dice.
+- **El beso en la frente, al irse.** Antes de que él salga a una misión sin ella, ella le baja la cabeza y le besa la frente, una vez, como sellando una carta. No dice nada. Él regresa en el tiempo que dijo.

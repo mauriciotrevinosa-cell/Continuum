@@ -41,6 +41,18 @@ Sistema para la revisión del bag antes de los internacionales ([dirección](S13
 - **Las memorias de Sukuna son los mil años, pero vividos son unos 70–100**, en la era Heian y en su forma verdadera (puede haber un **"Maukuna"**: Mau en esa forma). Después fue objeto maldito y, según las notas de Gege, estuvo ausente casi todo el tiempo. Volvió con el primer episodio de JJK. Para entonces Mau ya tiene Limitless y Ten Shadows, así que esa parte importa poco. Pero vio a Jogo, a Mahito, a Hanami, a Uraume y demás. Ni Yuji ni Sukuna tienen Six Eyes, así que **Mau decide si invierte tiempo en hacerles reverse engineering o las deja en el océano.**
 - **La guerra (el lago, Hell, los Devils de antes de Reality) sigue borrosa.** Mau la tiene, pero el Reality Devil la dejó borrosa, o es algo que ya descartó sin pensarlo dos veces.
 
+## Formas, tamaño del océano y la guerra (Mauri, 2026-12-09, segunda ronda)
+
+> osea es que ya habian varias elfo ghoul y asi el chiste es que esas intentan ocupar el mismo espacio a la ves y lo que me gusta es que ahorita sean varias pero aqui entraria cbrn lod e combinar y que mau sacrifique su build para darselo a una sombra lo podria recuperar si le sirve en el no entonces le da un uso nuevo entonces imaginate beru dragonoid osea beru el pinche rey hormiga que solo esta debajo de el monarca de las sombras y bellion ahora con un boost a ser un cuarto dragon y un cuarto humano fakkkkkkkk
+
+> exacto y esto dimensiona pq el "oceano" pq la lista sin pedo alguno creo que esta en 500 approx y algunos de ellso al estar icnompleto o son una tecnica que como aun no esta acomodada en el cuerpo se dispara adentro y ahi hace mas sentido el peligro y pq casi a muerto varias veces
+
+> es que en si lo unico nuevo de la guerra fue el combo bomb devil limitless todo loq ue uso ahi es cosas que ya domina como shrine loq ue propongo es lo que analizo y toda la guerra la recuerde borroso que fue a ver a alguien en un lago y no recuerda bien que pedo y en ves de buscar decide ignorar pq buscar algo cuando tiene todo lo que quiere
+
+- **Las formas compiten por el mismo espacio.** Ya había varias (elfo, ghoul y otras) y tratan de ocupar el mismo lugar a la vez. Que sean varias está bien: ahí entra combinarlas, y que **Mau sacrifique parte de su build para dársela a una sombra**. Si le sirve a él la puede recuperar; si no, le da un uso nuevo. Ejemplos de Mauri: **Beru Dragonoid** (el Rey Hormiga, justo debajo del Monarca de las Sombras) y **Bellion** con un boost a un cuarto dragón y un cuarto humano.
+- **El océano son unas 500 entradas.** Algunas están incompletas, o son técnicas que todavía no se acomodan en el cuerpo y **se disparan por dentro**. Eso explica el peligro del océano y por qué casi se ha muerto varias veces.
+- **La guerra:** lo único nuevo fue el combo Bomb Devil + Limitless; lo demás (Shrine y compañía) ya lo dominaba. Lo que analizó en la guerra queda borroso, y toda la guerra la recuerda borrosa: fue a ver a alguien a un lago y no recuerda bien qué pasó. En vez de buscar, decide ignorarlo: para qué buscar algo, si tiene todo lo que quiere.
+
 ## Construction (la de Mau, no la de Mai)
 
 "Construction" aquí es lo que hace Mau: analizar, construir, evolucionar.

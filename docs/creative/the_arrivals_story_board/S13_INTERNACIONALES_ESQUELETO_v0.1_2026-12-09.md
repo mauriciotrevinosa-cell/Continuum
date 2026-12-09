@@ -103,6 +103,15 @@ Un domingo entero en que no se sueltan ni un segundo (regla de ella). Muestra es
 - **Oleada 3:** el plan es usar a la División de carnada, como en el manga, para limpiar a los que quedan. De ahí sale el Hell Devil: Mau los mueve (se pone en su lugar) y se lo llevan a él.
 - **Dónde termina este tramo:** justo cuando Mau, de regreso, ya recuperó los lentes y le pregunta a Kishibe si quiere saber lo que es.
 
+## La propuesta, después de la celda (Mauri, 2026-12-09)
+
+> yo diría que mau ni lo recuerde osea cree que fue un dream o algo o como que sintió pero no sabe si makima sabe y él continúa enfocado en el problema de ahora y luego en cómo proponerle a alguien que sabe todo lo que haces
+
+- Mau no recuerda bien que se lo pidió en la celda: cree que fue un sueño, o lo sintió pero no sabe si Makima lo sabe. Sigue enfocado en el problema del momento.
+- Más adelante, el problema de él: cómo proponerle matrimonio a alguien que sabe todo lo que haces (el vínculo, los animales de ella).
+- Makima sí lo sabe todo: el lago, "Ask me there", los tres "yes". No se lo dice. Espera.
+- V90 #9 ajustado: al abrirse el vínculo, el lago le llega como el final de un sueño que se le escapa. El sueño del lago de pudín (#21) es eco de eso.
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

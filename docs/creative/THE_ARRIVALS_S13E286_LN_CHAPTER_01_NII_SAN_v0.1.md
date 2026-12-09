@@ -61,7 +61,7 @@ It isn't like closing it. Closing it was like shutting a door on the sea. Openin
 
 Everything comes back both ways at once.
 
-Her, first. All of her, the two days of her, held on the other side of the door like water behind a dam: the white of Monday when he shut it, and the dark after, and the not knowing. Holding him and not being able to tell whether the next beat would come. Ciel's voice, *he isn't dying*, and not believing it. Counting. The lake. *Ask me there.* The *yes*, the second one, said fast so he'd hear it before he went. Kishibe at the glass. Aki's voice on the third floor. The tray of food by the door. Counting. Counting. Falling asleep counting and hating herself for it, in the last second before she went.
+Her, first. All of her, the two days of her, held on the other side of the door like water behind a dam: the white of Monday when he shut it, and the dark after, and the not knowing. Holding him and not being able to tell whether the next beat would come. Ciel's voice, *he isn't dying*, and not believing it. Counting. Something warm in the middle of it all that he can't get hold of, that slides away when he reaches for it, like the end of a dream: snow, and water, and her voice saying a word he can't hear. Kishibe at the glass. Aki's voice on the third floor. The tray of food by the door. Counting. Counting. Falling asleep counting and hating herself for it, in the last second before she went.
 
 And going the other way, into her, everything he's been since Monday. Not all of it; he holds the worst back. But enough.
 

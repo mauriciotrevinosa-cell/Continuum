@@ -161,5 +161,32 @@ Maná infinito (ya lo tenía) · Creación de ítems (ya; lo que no puede hacer 
 - **El fuego:** las técnicas de fuego (Ifrit con lo de Shizue, Black Flame, Hell Flare, las llamas de Jogo) **se crean por separado y luego se unen en una CT nueva**, sin individualismo. **Fuga queda fuera:** es de Shrine.
 - **Hielo de Uraume:** entra. Beru sólo usa hielo una vez; es lo más inútil que tiene. Uraume + Jogo voltean el campo: hielo imbuido con energía positiva se vuelve lava, y el fuego de Jogo invertido se vuelve hielo (precedente: cuando Mau invirtió Fuga). Que Beru también lo tenga sirve de engaño: creen que sólo la hormiga puede.
 
-**Pendientes:** manipulación de edad y apariencia (propuesta de Claude, sin respuesta) · cuerpo Dragonoid (¿para Mau o como ejemplo para Beru?) · Chaos Dragon (¿para qué en Mau?) · Degenerate (¿sí o gasto?).
+### Los últimos cuatro
+
+> yo diria que lo arma como maukuna que lo use con la posibilidad del choque de cuerpos es lo que lo hace peligroso en loq eu vemos lo tiene ahi en un rincon · si me gusta que lo tengamos se lo puede dar a lantern o a otro · va lo puede usar nosie tal ves apra mejorar pero es algo que es para nosie el decide como lo construye y lo integra · pues como mau ya es hibrido no va a envejecer · o como un buff sobre las dagas · y lo de beru me recuerda mucho a la pelea de megumi con reggie que finge que tenia que ciclar con los shikigamis y lo saca a ultimo minuto
+
+- **Cuerpo Dragonoid:** lo arma como el Maukuna: una forma que tiene guardada en un rincón. Lo peligroso es el choque de cuerpos (las formas peleando por el mismo espacio).
+- **Chaos Dragon:** entra, para dárselo a Lantern u otro dragón.
+- **Degenerate:** es de Noise; él decide cómo construirlo e integrarlo, quizá para mejorar.
+- **Edad y apariencia:** fuera. Mau es híbrido y no va a envejecer.
+- **Quicksilver:** además del truco sin dagas, también como buff sobre las dagas.
+- **El hielo de Beru como engaño:** inspiración de Megumi contra Reggie, cuando finge que tiene que ciclar shikigamis y saca el bueno al último minuto.
+
+## El bag queda cerrado (2026-12-09)
+
+**Jin-Woo:** Monarch's Domain · Umbrakinesis · armadura de sombras · inmortalidad y autorresurrección (nerfeada; puede fallar; él no sabe que existe) · Power Inheritance (para mover construcciones a las sombras y usarlas sin strain) · Stealth · Bloodlust (con el intent de Dabura, según la situación) · Quicksilver (sin dagas como engaño, o como buff sobre ellas) · dagas avanzadas y Dagger Rush, con la katana · Mutilation · Will to Recover, detox e inmunidad total · comprensión de idiomas · manipulación de memoria e hipnosis (limitada) · creación de gates (limitada, para cuando aparezcan gates) · dimensión propia (se construye poco a poco).
+
+**Sukuna / JJK:** Simple Domain · Hollow Wicker Basket · Falling Blossom Emotion · dominio comprimido · Black Flash (a voluntad o con el retraso de CE) · Divergent Fist · Cleave en red · Kamutoke y Hiten · Boogie Woogie · Straw Doll · Blood Manipulation · sangre corrosiva (a voluntad) · hielo de Uraume · Jacob's Ladder · velos, cánticos y hand signs.
+
+**Fuego:** Ifrit con lo de Shizue, Black Flame, Hell Flare y las llamas de Jogo, creadas por separado y fundidas en una CT nueva. Fuga sigue en Shrine.
+
+**Rimuru / Tensura:** Uriel e Infinity Prison · Spatial Motion completo (con Exchange) · Mana Manipulation (trampas) · Sticky Thread (en forma slime) · barrera anti-magia · magia sagrada (cuando lo idolatren) · espada de Shion y Master Chef · presencia Primordial · espada Truth (sólo en la katana) · cuerpo Dragonoid (en un rincón, como el Maukuna).
+
+**A las sombras:** Veldora y Velzard a los dos dragones de V43 · True Dragon de presión al destripador · Chaos Dragon a Lantern u otro · Degenerate a Noise.
+
+**Solo Leveling, Cha:** todo su bag.
+
+**Fuera:** técnicas de recipiente · Body Double · edad y apariencia · Ratio · Merciless · Predator / Beelzebuth · velocidad completa de Okarun · tinta.
+
+Lo siguiente es el arco de los internacionales.
 

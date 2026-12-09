@@ -213,7 +213,7 @@ Mau puede llegar al patrón por la técnica que Beru heredó, por la demostraci�
 
 | Personaje | Source (anclas) | Cambios nuestros | Estado |
 |---|---|---|---|
-| **Makima** (villana) | Control Devil. Ojos de anillos, trenza roja. Jefa de la División 4 de Public Safety. Controla a quien considera inferior. Quiere a Chainsaw Man / Pochita. | Pareja de Mau en Reality. Con Denji: la verdad que también es correa, nunca redención. Suave con Kobeni por Mau y con Himeno en cierto grado. Habla con Ciel y Noise. | ◐ |
+| **Makima** (villana) | Control Devil. Ojos de anillos, trenza roja. En su forma de Devil, un halo de carne (como vísceras) sobre la cabeza: una de las imágenes más famosas del manga (✔ cotejado con la página que mandó Mauri, 2026-12-09). Jefa de la División 4 de Public Safety. Controla a quien considera inferior. Quiere a Chainsaw Man / Pochita. | Pareja de Mau en Reality. Con Denji: la verdad que también es correa, nunca redención. Suave con Kobeni por Mau y con Himeno en cierto grado. Habla con Ciel y Noise. | ◐ |
 | **Denji** | Chico con Pochita en el pecho; quiere una vida normal. | — | ◐ |
 | **Pochita** | Chainsaw Devil, el héroe de los devils. | Makima ya casi no le tiene afecto: admiración y miedo. | ◐ |
 | **Power** | Blood Fiend, cuernos, mentirosa, su gato Meowy. | — | ◐ |

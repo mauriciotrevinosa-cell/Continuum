@@ -191,3 +191,44 @@ Mauri: Chat se enfocó mucho en lo íntimo y el durante; faltan ideas para la Ma
 - **"Did you dream?"** Le hace prometer que la despierte si sueña algo. Cualquier cosa. Él la despierta a las tres de la mañana para contarle que soñó con el pudín de Power, y ella lo escucha completo, seria, y le hace preguntas.
 - **Los que lo estudian.** Cuando los de afuera empiezan a estudiar a Mau, a ella le molesta como le molestaría a una niña que alguien le mire su juguete: no por peligro, sino porque es suyo. Lo dice en voz alta en una junta, con su voz de oficina, y nadie sabe si es broma.
 
+
+### Segunda respuesta de Mauri (2026-12-09)
+
+> y ella ni en su escritorio encima de mau pq habia mucho espacio entre las sillas · y pura comida del shop · nadie sabe de la placa podemos continuar ya tiene reloj lentes placa le pone perfume casi casi ya hasta le pone sus panties · y se le falta uno amikam por si lo le al reves · mientars lo bes y al reves y asi · y que ella se ponga como perro reganado o no amado y ahora el resto del dia es de ella (ya lo era pero ahora ella manda (ya mandaba )) · [a caballito, el charco, el sueño, los que lo estudian: aprobados]
+> me gustaron pero muchos involucran externos guardalos pero agrega mas y si quieres foreplay o after tmb de lo hablado y hasta un dia que ya ni se pueden separar despierta ella encima de el lo hacen se levanta para banarse el la sigue y lo hacen se cambian y lo vuelven hacer se tienen que banar y lo vuelven a ahcer y tienen que desayunar y paran y lo hacen en la cocina en el carro ella encima de el y lo hacen, lelgan y apenas si se pueden contener y lo ahcen en la oficina, durante juntas se aguantan se salen ella encima de el haciendo el resto se aguantan y luego no y lo hacen y ni se separan lo ahcen todo el rato ientras trabajan no trabajaron nada, de camino de regreos lo hacen llegan y lo hacen en el pasillo lo hacen en la entrad ene el sofa en la cocina en la cama y nunca se soltaron en el dia
+
+- **Todas aprobadas y guardadas**, con estos ajustes:
+  - **La mesita:** al final ella ni está en su escritorio. Está encima de Mau, porque había mucho espacio entre las sillas.
+  - **La comida de arriba:** pura comida del Shop.
+  - **La placa no la sabe nadie.** El chiste sigue por dentro: reloj, lentes, placa, perfume… "casi casi ya hasta le pone sus panties".
+  - **El contacto de emergencia:** si falta uno, "Amikam", por si lo leen al revés.
+  - **La cuota de "I love you":** mientras lo besa, y al revés.
+  - **Los perros primero:** ella se pone como perro regañado, o no amado, y el resto del día es de ella (ya lo era; ahora manda, que ya mandaba).
+- **Muchas involucran a otros.** Se guardan, pero hacen falta más que sean sólo de ellos dos, y también foreplay y después.
+
+### El día que no se pueden separar (Mauri, aprobado como escena)
+
+Un día entero sin soltarse, contado de principio a fin:
+1. Ella despierta encima de él, y hacen el amor.
+2. Se levanta para bañarse; él la sigue, y otra vez.
+3. Se cambian, y otra vez. Se tienen que volver a bañar, y otra vez.
+4. Tienen que desayunar y paran. Y luego en la cocina.
+5. En el carro, ella encima de él.
+6. Llegan a Public Safety y apenas se pueden contener. En la oficina.
+7. Las juntas se las aguantan. Se salen, ella encima de él. El resto del día, se aguantan, y luego no. No se separan; no trabajan nada.
+8. De regreso, en el camino. Al llegar: en el pasillo, en la entrada, en el sofá, en la cocina, en la cama.
+9. En todo el día nunca se soltaron.
+
+*Al escribirlo: cada vez cuenta como "they made love" claro (regla de la guía), con un detalle distinto cada vez; que no se sienta repetido (lo que cambia es dónde, quién empieza y qué se dicen).*
+
+### Sólo de ellos dos (propuestas de Claude, pendientes)
+
+**Antes:**
+- **"Find me."** Ella se esconde en el departamento y le ordena encontrarla. Él la ve a través de tres paredes. Ella le ordena fingir que no, y él finge, mal, a propósito, abriendo los clósets equivocados hasta que ella se ríe y sale sola.
+- **El informe en voz alta.** Se le sienta en las piernas y le lee su propio informe con la voz de oficina, corrigiéndole la gramática con un beso por cada error. Él empieza a escribir mal a propósito.
+- **La mano mientras cocina.** No le suelta la mano mientras él cocina. Él cocina con una sola mano, mal, y ella lo critica sin soltarlo.
+
+**Después:**
+- **El inventario de cicatrices.** En la bañera le lava el pelo y le revisa las cicatrices una por una, como quien revisa un registro, para asegurarse de que no hay ninguna nueva. Si encuentra una que no conocía, se enoja con quien se la hizo.
+- **"Report", después.** Le exige el reporte de lo que vio con los Six Eyes mientras hacían el amor, en formato de junta. Él lo da completo. Ella lo escucha con la cara perfectamente seria y la piel subiéndole de color.
+- **Contarle de nuevo.** Al despertar, antes de abrir los ojos, le cuenta las costillas con los dedos, para asegurarse de que sigue siendo él. Él la deja terminar.

@@ -155,9 +155,9 @@ His eyes start to bleed.
 
 He sees it happen.
 
-That's the thing nobody else in the building will ever understand, and that he'll never be able to tell them. He doesn't feel his eyes bleed. He *sees* it. From outside and from inside at once, the way he sees everything now: the vessels behind his eyes, thousands of them, each one taking more than it was built for, swelling, and then one going, and then the next, and the blood finding the way out along the inside of the lid, warm, and over, and down his face. He sees the exact moment each one gives. He counts them without wanting to. He can't stop counting.
+That's the thing nobody else in the building will ever understand, and that he'll never be able to tell them. He feels it, and he *sees* it, both, at once, and the seeing makes the feeling worse. From outside and from inside at once, the way he sees everything now: the vessels behind his eyes, thousands of them, each one taking more than it was built for, swelling, and then one going, and then the next, and the blood finding the way out along the inside of the lid, warm, and over, and down his face. He sees the exact moment each one gives. He counts them without wanting to. He can't stop counting.
 
-Then his nose. Then his ears, slower, thick, warm down his neck.
+And it hurts. Behind the eyes, a pressure like thumbs pushing out from inside the skull, and then the hot sting of each one going, a hundred small burns at once. Then his nose. Then his ears, slower, thick, warm down his neck, with a ringing in them so high it's nearly a light.
 
 He opens his mouth to tell her it's all right.
 
@@ -177,7 +177,7 @@ He sees his skin stretch. He sees it thin. He sees exactly where it's going to t
 
 It tears.
 
-The sound comes a hair after he's seen it: wet, loud, like cloth ripped slowly in a small room. Then the muscle. Then a sound under the sound, which is his ribs. Two of them, on the left, at the back. He sees the bone go white at the edges and then crack, a fine line first, then all the way through.
+The pain comes first, white, from the base of his spine to the back of his skull, so complete there's no room in him for anything else. The sound comes a hair after: wet, loud, like cloth ripped slowly in a small room. Then the muscle. Then a sound under the sound, which is his ribs. Two of them, on the left, at the back. He sees the bone go white at the edges and then crack, a fine line first, then all the way through.
 
 The kagune come out of his back.
 
@@ -207,7 +207,7 @@ He'll never find the words for it. Later, when Ciel asks him, he'll say *it was 
 
 He's being taken apart and put back together in the same second, over and over, and he can see all of it.
 
-The bones in his back where the kagune come out break, one at a time, each one with a sound he hears in his teeth, and while they're still breaking they start to knit, not the way they were, but round the things coming out of him, so the things can stay. He sees the new bone come. Grey, then white, growing like frost on a window, closing round the root of each red thing, making a place for it. He sees the nerves follow, white threads feeling for somewhere to go and finding it, and every one of them that finds it fires at once.
+The bones in his back where the kagune come out break, one at a time, each one with a sound he hears in his teeth, and while they're still breaking they start to knit, not the way they were, but round the things coming out of him, so the things can stay. He feels every break go off in him like a shot, and he sees the new bone come. Grey, then white, growing like frost on a window, closing round the root of each red thing, making a place for it. He sees the nerves follow, white threads feeling for somewhere to go and finding it, and every one of them that finds it fires at once.
 
 Then it starts on the rest of him.
 
@@ -215,9 +215,9 @@ Something reaches down into him from the shadows. Not one of them; all of them. 
 
 He sees what it does.
 
-It goes into the long bones first. His arms. His legs. It breaks them from the inside. Not snapping: dissolving, the bone going soft and dark and losing its shape, and then, while he's still screaming about that, setting again in the dark's shape. Denser. Heavier. With something in the marrow that wasn't there before and that he can see moving. It goes into his ribs and does it again. Into his skull. He sees the plates of his skull loosen along their seams, a hair, all of them at once, and the brain under them swell into the space, and then the plates close again, harder, and he feels the pressure of that the way you'd feel a vice.
+It goes into the long bones first. His arms. His legs. It breaks them from the inside, and the pain of it is slow and deep and everywhere, like being filled up with cold lead. Not snapping: dissolving, the bone going soft and dark and losing its shape, and then, while he's still screaming about that, setting again in the dark's shape. Denser. Heavier. With something in the marrow that wasn't there before and that he can see moving. It goes into his ribs and does it again. Into his skull. He feels his head split, and he sees the plates of his skull loosen along their seams, a hair, all of them at once, and the brain under them swell into the space, and then the plates close again, harder, and he feels the pressure of that the way you'd feel a vice.
 
-And his brain. He can see his brain. He can see a line go across it, behind the eyes, slow, like the crack that goes across a frozen river in spring, from one bank to the other, all the way, with a sound only he can hear. He sees the light in the line. He sees the heal come up into it, the way it always does, the way he's never once stopped it, and close it. He sees the line go again.
+And his brain. He can feel it, which nobody should ever be able to do, a heat behind his eyes like a hand closing. And he can see it. He can see a line go across it, behind the eyes, slow, like the crack that goes across a frozen river in spring, from one bank to the other, all the way, with a sound only he can hear. He sees the light in the line. He sees the heal come up into it, the way it always does, the way he's never once stopped it, and close it. He sees the line go again.
 
 Every time it closes, something breaks it.
 

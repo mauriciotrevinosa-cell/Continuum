@@ -165,3 +165,29 @@ Mauri: Chat se enfocó mucho en lo íntimo y el durante; faltan ideas para la Ma
 - **Su olor en él.** Le pone su perfume en el cuello de la camisa antes de que salga a una misión sin ella, para que quien se le acerque sepa de quién es.
 - **El que se levanta después.** Una orden de la noche anterior: "You get up after me." Si él despierta primero, se tiene que quedar. Ella se tarda a propósito.
 - **Los formularios.** En el papeleo de la tapadera (Mr. y Mrs. Tanaka), en contacto de emergencia, llena el de él con su letra antes de que él lo vea.
+
+### Respuesta de Mauri y ajustes
+
+> cada hora jajajajjaa [la mesita] · aqui rompes nuestra regla de mau y makima y ya que ni lo djee bajar a la cantina y mau no protesta · placa perfume que mas le falta al nene · como se v a amover si la tiene encima y que tal ves le cambie una noche y le dice un one of le poen la cara en su pecho piernas en los lados y el encima y duermen asi y sin nada y ella no lo suelta · jajajja los americanos piden quien es su contacto de emergencia makima tienen otro si makima un tercero makima familia makima y 11 perros (ear lso ocho kobeni y himeno) y asi jajajajajajja
+> si peor ten cuidado que mau no baja el infinity lo ah bajado con himeno y kebeni y si y amntener el terror inato de los devils hacia mau y makima
+> y me encnataron y puedes irte mas el extremo pq ya venimos sembrando como es su primera igual / amistad / amor y mas no obstante que no tuvo infancia en si puede chiflarse de mas con mau y mau el hace casoa a cada periquito hasta los mas torpe
+
+- **Aprobadas, todas**, con estos ajustes:
+  - **La mesita se acerca cada hora**, no cada semana.
+  - **Nada de cantina:** ya no lo deja bajar a la cantina y él no protesta. Darle de comer va arriba, en su oficina, delante de quien entre.
+  - **Placa, perfume… "¿qué más le falta al nene?"** Va como chiste de alguien del equipo.
+  - **"You get up after me":** ¿cómo se va a mover, si la tiene encima? Variante de una sola noche: ella lo cambia. Le pone la cara en su pecho, las piernas a los lados, él encima, y duermen así, sin nada, y ella no lo suelta.
+  - **El contacto de emergencia, con los americanos:** contacto de emergencia, Makima. ¿Otro? Makima. ¿Un tercero? Makima. ¿Familia? Makima y once perros: Ear, los ocho, Kobeni y Himeno.
+- **Cuidado con Infinity:** Mau no lo baja. Sólo lo ha bajado con Himeno y Kobeni. Power y los demás no lo tocan; reclamar lo que tocaron aplica a ellas dos.
+- **El terror innato:** los Devils (Power incluida) les tienen un miedo innato a Mau y a Makima. Se mantiene.
+- **Más al extremo.** Ya venimos sembrando que Mau es su primer igual, su primera amistad, su primer amor, y que no tuvo infancia. Puede chiflarse de más con él, y Mau le hace caso en cada capricho, hasta los más torpes.
+
+### Más al extremo (propuestas de Claude, pendientes)
+
+- **El "I love you" con cuota.** Antes de dormir ella pide el total del día. Si van cortos, él tiene que completarlos ahí, uno por uno, y ella los cuenta en voz alta.
+- **Los perros primero, no.** Si al llegar a casa Mau acaricia a los perros antes que a ella, Makima les ordena esperar, y los ocho se sientan en fila mientras él la saluda a ella primero. Luego los suelta.
+- **Llevarla en la espalda.** En el pasillo del edificio, sin nadie, le pide que la lleve a caballito tres pisos que podría subir sola. Él la lleva. Ella le tapa los ojos con las manos un piso entero, porque sabe que no los necesita.
+- **El charco.** Hay un charco que Infinity le apartaría a ella también. Ella le ordena no apartarlo y cargarla encima. Él lo hace, despacio. Ella se queja de que lo hizo demasiado rápido y le pide que se regrese.
+- **"Did you dream?"** Le hace prometer que la despierte si sueña algo. Cualquier cosa. Él la despierta a las tres de la mañana para contarle que soñó con el pudín de Power, y ella lo escucha completo, seria, y le hace preguntas.
+- **Los que lo estudian.** Cuando los de afuera empiezan a estudiar a Mau, a ella le molesta como le molestaría a una niña que alguien le mire su juguete: no por peligro, sino porque es suyo. Lo dice en voz alta en una junta, con su voz de oficina, y nadie sabe si es broma.
+

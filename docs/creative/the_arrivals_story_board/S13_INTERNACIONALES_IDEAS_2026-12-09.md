@@ -1,0 +1,33 @@
+# Internacionales: ideas de Mauri (2026-12-09)
+
+Ideas para planear el arco. **No es esqueleto todavía**: el esqueleto se arma cuando Mauri termine de leer V89. Antecedentes: [intake del buff](S13_INTERNACIONALES_MAU_BUFF_INTAKE_2026-12-07.md), [bag final](MAU_BAG_FINAL_2026-12-09.md), [dirección del Monarca entero](S13_REALITY_BAG_AND_FULL_MONARCH_DIRECTION_2026-12-08.md).
+
+## Sus palabras
+
+> okay las dos que se me vienen como mau aun es solo un rumor y acaba de amenazar a los head de public safety puede ser que forcen una reunion con los americanos y asi y de ahi nace la dualidad la gente intentando conseguir el cora de chainsaw y la investigacion de quien es mau.
+>
+> me gustaria que tal ves aqui comience la separacion de div cuatro especial con el resto (ya sabemso que makima tiene otras div especiales como contigencias. Esto nos da inicio a lo que propuse cuando lo del gun devil del despues. LO que aqui sucede es que en una idea tactica revelmos a mau que salga la verdad KObeni himeno aki arai denji y power y hacer un contract con power y de pendejada puddinilimitado si no dice nad ay es del shop lo prueba y casi casi sacrifica a denji por el puddin. Aqui es dodne arrancamos a que mau explique mucho que es o mejor dicho que puede hacer. HAts puede revelar que tiene dos corazones. Aqui arrancamos el mini arco de mau upgraes (esot da mucho pq denji toma notas y se las pasa a kishibe esto mau y makima pueden saber y siguen el juego le dieron un enemigo mau le dieron familia y ahora lo dejan sembrando apra futuro lo de l 99% y el 1% y aun manipulan a denji ahciendolo creer que esta escogiendo o arreglando todo. PEro bueno aqui metemos y puede salir de ellos las ideas y que expliquen osea ponemos el bag de mau que ya tiene y lo escirben luego mau comienza a dictar uno por uno cad auna que ah leido y en el estaod que tiene. leugo comeinzan comoq ue hacerlo un juego sacan alchol botana y todo y se ponen aqui me gustaria que sea algo como cuando en how i met your mother intentan descubrir quien es al que esta evitando que abrney consiga nuevos hookups y hacen un torneo podemos ahcer algo similar un momento de convivencia. Entonces tal ves ay se escogieron ahora sigue lo dificil quitar amini ciel y dejar pues literalmente un continente sino es que mas al tope y aqui podemos ver el damage fiisico y mau batallando en adpatarse (esto compra tiempo en que lleguen todos in que mau pueda adivinar pq esta acostumbrandose a poder ver los atomosd e un continente. leugo sigue la adpatacion y aqui es donde mau puede sufrir demasiado su cuerpo anda adaptandose y atcandose al mismo tiempo y si esto lo ve en el equipo puede darles algo me gusta que lo tnegan que meter ene una celda pq esta teniendo seizures y todo.
+> y uan ves que estoa cabe ya estan todas las piezas en japon y de ahi comenzamos bien lod e los intenracionales osea una semana de prep de lelgadas yd e mau llevandose al limite
+
+## Las piezas, en el orden que las dijo
+
+1. **El detonante.** Mau sigue siendo sólo un rumor y acaba de amenazar a los jefes de Public Safety. Eso puede forzar una reunión con los americanos. De ahí nace la dualidad del arco: **la gente intentando conseguir el corazón de Chainsaw**, y **la investigación de quién es Mau**.
+2. **La División 4 especial se separa del resto.** Makima ya tiene otras divisiones especiales como contingencia. Esto arranca lo que Mauri propuso para después del Gun Devil.
+3. **Revelar a Mau al equipo**, como decisión táctica: que salga la verdad a Kobeni, Himeno, Aki, Arai, Denji y Power.
+4. **Contrato con Power: pudín ilimitado.** Si no dice nada, es del Shop. Lo prueba, y casi sacrifica a Denji por el pudín.
+5. **Mau explica qué es, o mejor, qué puede hacer.** Puede revelar que tiene dos corazones.
+6. **Mini arco de los upgrades de Mau.**
+   - **Denji toma notas y se las pasa a Kishibe.** Mau y Makima lo saben y le siguen el juego: le dieron un enemigo, le dieron familia a Mau, y ahora lo dejan sembrar para el futuro (lo del 99 % y el 1 %). Siguen manipulando a Denji, haciéndole creer que él escoge o arregla todo.
+   - **El equipo ve el bag de Mau.** Lo escriben, y Mau dicta una por una cada habilidad que ha leído y en qué estado está.
+   - **Lo vuelven un juego:** sacan alcohol, botana, y se ponen a escoger. Como en *How I Met Your Mother* cuando hacen un torneo para descubrir quién le está bloqueando los ligues a Barney. Un momento de convivencia.
+7. **Lo difícil: quitar Mini Ciel** y dejar los ojos al tope, literalmente un continente, si no es que más. Daño físico; Mau batallando para adaptarse. Esto compra tiempo para que lleguen todos sin que Mau pueda adivinar, porque se está acostumbrando a ver los átomos de un continente.
+8. **La adaptación.** Su cuerpo se adapta y se ataca al mismo tiempo. Si el equipo lo ve, puede darles algo. **Lo tienen que meter en una celda porque tiene convulsiones.**
+9. **Ya con todas las piezas en Japón, empiezan los internacionales:** una semana de preparación, de llegadas, y de Mau llevándose al límite.
+
+## Notas de Claude para cuando armemos el esqueleto
+
+- **El torneo del bag es la revisión que acabamos de hacer, pero dentro de la historia.** El equipo hace en escena lo que Mauri y Claude hicimos en el story board. El [bag final](MAU_BAG_FINAL_2026-12-09.md) ya dice qué sale; la escena es de quién lo propone y por qué.
+- **El link en la celda.** Por la regla del link, Makima siente cada convulsión en el momento. Esa escena es tan suya como de él.
+- **Mini Ciel:** confirmar en qué estado está en Reality antes de "quitarlo" (en la línea de la casa se rompió en V87 #12 bajo Halloween).
+- **Seis Ojos y Denji:** Mau ve a Denji pasarle las notas a Kishibe, siempre. Seguirle el juego tiene que leerse como elección, no como que no se dio cuenta.
+- **Escribir con build-up**, no como dictado ([seeds, not dialogue]).

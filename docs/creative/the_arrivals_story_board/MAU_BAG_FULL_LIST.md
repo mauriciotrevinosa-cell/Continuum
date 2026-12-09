@@ -8,7 +8,7 @@
 
 **Estado:** *Construida* (Mau la ejecuta) · *En memoria* (completa en una memoria que cuenta; falta construirla) · *Vista, reverse engineering* (la vio en escena o en una memoria mostrada por alguien sin Six Eyes; hay que reconstruirla y eso cuesta tiempo) · *Se dispara por dentro* (construida a medias y no acomodada en el cuerpo) · *Sólo en forma X* · *Inestable* · *Borrosa* (lo de la guerra del lago).
 
-**Avance:** Jin-Woo ✔ · Sukuna ✔ · Rimuru ✔ · lo visto en escena, por franquicia, pendiente.
+**Avance:** completa (2026-12-09). Sigue el documento de propuestas.
 
 ---
 
@@ -206,7 +206,7 @@
 | Hechizo de fuego | Fuego sin combustible mientras le dé maná | Enseñado por Frieren en la línea gris (fuera de página) | Construida | Hechizo de niños; lo sostiene una hora | ✔ |
 | Flores | Hechizo de flores con su propio maná | S1, pruebas de la ruta élfica, *The Fifth Flower* | Construida | Muy poco maná propio | ✔ |
 | Zoltraak | Rayo de maná | Visto; usado con maná en el duelo de V59 | Construida | Depende del maná disponible | ✔ |
-| Agujero negro | Atracción destructiva en ráfagas | Visto cuando llegó Diablo; usado contra Gojo en una ruptura (DH-081) | Construida bajo ruptura | Uso peligroso; Red lo interrumpió | ◐ |
+| Agujero negro | Atracción destructiva en ráfagas | Visto cuando llegó Diablo; usado contra Gojo (DH-081) | Construida | Maná infinito (Corazón Negro): el límite es carga mental y control, no veces | ✔ |
 | Barreras al estilo Tensura | Barreras con el sistema de Tensura, a su gusto | Visto en la pelea con Sukuna (una lo atravesó) y en la revancha (Frieren ayudó a construirla); entendido con los Six Eyes | Construida | — | ✔ |
 | Resto del repertorio de Frieren | — | Por cotejar escena por escena: sólo cuenta lo que Mau vio | Pendiente | — | — |
 
@@ -221,7 +221,7 @@
 
 | Habilidad | Qué hace | Vía y dónde | Estado | Condiciones | Bag |
 |---|---|---|---|---|---|
-| Velocidad de Okarun (poder de Turbo Granny) | Velocidad extrema | Visto; patrón que probó en la torre | Construida a medias | — | ◐ |
+| Velocidad de Okarun (poder de Turbo Granny) | Velocidad extrema | La usó contra Beru en la torre y le tronaron las piernas | Construida a medias: sólo el movimiento | Respetarla como transformación completa; Mau no hizo el cambio, por eso está a medias | ◐ |
 | Psychokinesis (manos de Momo Ayase) | Manos psíquicas sobre objetos, cuerpos y espíritus; no empuja aire vacío | S5E49, S5E62, V68 | Construida | Gasta resistencia y atención | ✔ |
 | Lo de Vamola · Evil Eye de Jiji | — | No los vio | — | — | — |
 
@@ -235,4 +235,23 @@ Todo lo de los Devils está en **fase de planeación: es luz, no está completo*
 - **Beru:** lo de Beru se queda en Beru (Gluttony, hielo, curación, tamaño, vuelo). Mau tiene RCT; la curación es de Beru. Bag ✗ por decisión.
 
 *Faltan:* el resto de franquicias (Tensura fuera de la memoria de Rimuru, JJK fuera de la de Sukuna: Yuta, Maki, Mai, Gojo directo, Kenjaku; Apothecary, Dr. Stone, Re:Zero y demás).
+
+### Más decisiones de Mauri (2026-12-09)
+
+> el agujero si tiene un chek es un spell que usa mana cualquier spell son externos son un reucerdo un libro que tiene en su mente que usa su mana para moldearlo al spell entonces si esta ya en el bag desde que lo hizo solo que dime cuantas veces puede usar ese spell
+
+> digo stas no quedan como te lo imagians pq solo hay personajes y solo vio a los personajes y no tiene acceso a sus memorias entonces en estos los de la casa y asi y puede haber aprendido como analiza y ya lo tiene grabado como acordado entocnes al ver a shoko y a maomao y asi aprendio como tratar a gente y asi pero la neta no veo el casod e desperdiciar tiempo en estp
+
+> mau solo ah visto poco y volvemos es mucha basura la neta entonces los puede emncionar y nosie le dice que no los a terminado y aqui entra un chiste mau el dice pq si son faciles y dice busy como queriendo a dar a entender que se enfoco en los dificiles peor amu sabe mejor sabe que estos dos andan igual de romanticos que el y makima y le dice sure sure busy ciel is a full hands on deck y ciel se hace la ofendida
+
+> ya tiene todo de maki · ya tiene lo de mai lit tiene hasta un contrato con ella · ya tiene todo de el [Gojo] · eso seria por sukuna [Kenjaku] · pues mau no ah ido a jjk world entonces solo la memoria es lo que falta · y asi no tenemos que romper lo ya escirto pq si cambiamos algo de s1 tendriamos que revisar todo
+
+- **Los hechizos son externos.** Cualquier hechizo de maná es un recuerdo, un libro que Mau tiene en la mente, y usa su maná para moldearlo. En cuanto lo hizo una vez, está en el bag. Como el Corazón Negro da maná infinito (lock del 20 nov), el límite no es cuántas veces sino la carga mental y el control.
+- **JJK:** Maki, Mai (hasta tiene contrato con ella) y Gojo: ya tiene todo ✔. Kenjaku entra por Sukuna. Mau nunca fue al mundo de JJK, así que lo único que falta de JJK es la memoria de Sukuna (sección 2).
+- **Apothecary, Dr. Stone, Re:Zero y demás:** sólo vio a los personajes, sin acceso a sus memorias. Lo que pudo grabarse es cómo analizan; por ejemplo, de Shoko y Maomao aprendió a tratar a la gente. No vale la pena gastar tiempo en listarlos.
+- **Tensura fuera de la memoria de Rimuru:** vio poco y casi todo es basura. Puede mencionarlos, y Noise le dice que no los ha terminado.
+  - **Chiste para escena:** Mau: "¿Por qué? Si son fáciles." Noise: "Busy", dando a entender que se enfocó en los difíciles. Pero Mau sabe que esos dos andan igual de románticos que él y Makima: "Sure, sure. Busy. Ciel is a full hands on deck." Ciel se hace la ofendida.
+- **No romper lo escrito:** si se cambia algo de S1 habría que revisar todo. Las soluciones van fuera de página o en las líneas con saltos.
+
+**Con esto la lista de todo queda completa para la revisión.** Lo que sigue son las propuestas.
 

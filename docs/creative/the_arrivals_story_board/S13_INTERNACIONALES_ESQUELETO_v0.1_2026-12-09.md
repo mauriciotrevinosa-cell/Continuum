@@ -95,6 +95,14 @@ Denji ahora es el informante de Kishibe, quizá porque son compas; pero Kishibe 
 
 Un domingo entero en que no se sueltan ni un segundo (regla de ella). Muestra escrita: "Ni un segundo" en [INTIMIDAD_MAESTRO.md](INTIMIDAD_MAESTRO.md). Sin límite de largo. Ponerlo en un domingo tranquilo entre oleadas.
 
+## Oleada 3 y dónde paramos (Mauri, 2026-12-09)
+
+> dale continua solo dime cuando ya avancemos en el plan osea de oleada 1 a dos y así que respiros hay y todo y recuerda lo de oleada tres el plan es usarlos de carnada como en el manga para limpiar pero de ahí sale el hell devil el los mueve se lo llevan y así y paramos justo cuando ya recuperó los lentes y preguntándole a Kishibe que si quiere saber lo que es
+
+- **Avisar a Mauri** cada vez que se pase de una parte del plan a otra (oleada 1 → 2 → 3, y los respiros entre ellas).
+- **Oleada 3:** el plan es usar a la División de carnada, como en el manga, para limpiar a los que quedan. De ahí sale el Hell Devil: Mau los mueve (se pone en su lugar) y se lo llevan a él.
+- **Dónde termina este tramo:** justo cuando Mau, de regreso, ya recuperó los lentes y le pregunta a Kishibe si quiere saber lo que es.
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

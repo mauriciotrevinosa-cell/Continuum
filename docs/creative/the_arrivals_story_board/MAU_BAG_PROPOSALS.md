@@ -49,6 +49,88 @@ Sistema en [MAU_BAG_SYSTEM_2026-12-09.md](MAU_BAG_SYSTEM_2026-12-09.md); inventa
 | CT de otros de JJK (Jogo, Mahito, Choso, Ratio, Inverse, Higuruma, Yorozu, Uraume, Jacob's Ladder) | Lo que hacen ya lo cubre algo suyo; el hielo es de Beru. |
 | Velocidad completa de Okarun, tinta, Devils | Lo decidiste: transformación que no hizo, problema del océano, luz en planeación. |
 
-## Propuestas de Mauri
+## Propuestas de Mauri (2026-12-09, en sus palabras)
 
-*(Pendiente: las primeras doce llegaron antes por accidente; las pega aquí completas.)*
+> * monarchs domain
+> * Umbrakinesis
+> * Manifestación del cuerpo espiritual (si pero como en la pelea de antares es una armadura no como que un kaiju)
+> * imortalidad autoresurrecion (si pero lo haria con cuidado porque pues sino ya no hay nada sino puede costar puede haber una chance de que falle y nos da pie para lo de los culling games que propuese hace rato pero si lo nerfearia y que ni el sepa que existe pq peus si)
+> * power inheritance (si me gusta pero lo modifcaria un poco para que entre lo de mover el poder de otro para meter sus construcciones y asi y luego el puede hacer lo de usas sus habilidades sin el strain en su cuerpo)
+> * stealth (queda perfecto para este arco y nos da dos cosas cuando el se meuve solo stealth simple elegante y lo de limitless y de sky cuando sean varios)
+> * bloodlust (si lo podemos combinar con el intent de dabura. osea la diferencia podria funcionar dependiendo de la situacion)
+> * quicksilver (funciona y aparte ya tenemos los buffs en las dagas entonces ese extra umff puede hacer la diferencia)
+> * Advanced dagger techqniuqes (si me gusta y que ahora que no tiene a woo lo saque del mapa desbloqueando su maximo y para que lo integre y meteria tmb la kataa aqui)
+> * mutilation (si si si mutilation con shrine estaria duro aparte lo puede usar contra otras cosas y puede dar la clave contra pochita )
+> * dagger rush (me agrad ay lo mismo que advance dagger techiques de meter katana)
+> * will to recover (si eso hace que loq ue limitless no puede osea lo que come mau inhala y asi ya sea una barrera 100% inpenetrable
+> * mana infinito ya lo tenia
+> * creacion de gates me agrada pero que esten limitadas osea que pueda crearlas si pero que relaity tal ves aun no lo deje que el mundo no este listo o para que hacerlas y ya cuando gates randoms comiencen a aparecer el puede crear las suyas para entreanr
+> * dimension propi (si pero la definimos bien la puede tener por el mapa pero tal ves aun no la toca puede ser algo que vaya construyendo poco a poco o donde puede guardar reality y detener el tiempo solo pq esta dentro de ahi.)
+> * manipualcion de memoria e hipnosis (makima se va a mojar con esto pero si lo pondria pero que el se limite a usarlo o que no lo volvamos en un win siempre)
+> * creacion de items (pues ya lo ahce la dif es que no los puede hacer y tenerlos los tiene que comprar en el shop ya lo vimos)
+> * inmunidad total aq ue te refiers osea le cortan y nada?
+> * compresiond e idiomas (si ahorita de la nada llegan americanos y hablan ingles creyendo que no entiende y mocos que escuho todo )
+> * cleave en red (si me gusta que sea el avance cambia el terreno de juego y asi
+> * Hollow wicker basket (si me gusta que lo tenga lo tiene in case pq ahorita es el unico que los tiene y no maat tenerlo)
+> * tecnicas de recipiente ( no entendi bien)
+> * ten shadows (si ya lo tenemos completo mau usa la rueda en ves de mahoraga tiene todas als shadows plus 2 extras de noisgoat entocnes no gastaria queriendo vender que es una tecnica diferente)
+> * kamutoke y hiten (puede tenerlos pero entre las dagas kaatan y eso le da un buen repetua y podria usarlos si vienen in handy)
+> Aqui si no pongo una racion pq diria es jjk sorcery basics y no matan tenerlos
+> * simple domain
+> * falling blossom emotion
+> * dominio comprimid(Mau ya combian varios dominios en uno entonces el ya entiend como amnipular un domain o usar un binding vow para cambiarlo en un microsegundo
+> * blak flas (Mau ya lo ah hecho puede tal ves crear algo para que tal ves lo pued hacer a will uno normal o ahcer como los delay ce punches de yuji)
+> * lo de gojo ( puede ser y le da mejor ya uso fuga y puede ser bueno pero es mucho desmadre)
+> * ratio puede ser pero creo que es forzar mucho la neta no me facina
+> * boogie woogie ( con ciel y mau imbuding stuff con ce o personas apra moverlas o movers epuede hacer algo interesante)
+> * straw doll (si
+> * divergent fist (si es lo de ce retrasado si ya habia propuesto algo con el blackflash)
+> * blood maipulation (Si si si)
+> * sangre corrosiva (si si solo el puede decidir si activarlo o no si no no)
+> * lod e uraume si
+> * si el bag de angel valdria la pena reverse engeneer
+> * ya tiene lo de maki ya lo habiamos hablado
+> * mau tiene su construction el contrato es para que mai use su ce y el cuerpo de mau apgue el precio no al reves
+> * Predator / Beelzebuth (...) ( de este tal ves lo unico que valga la pena es beelzebuth pero no me termina de encantar
+> * merciless puede ser muy interesante pero ya tiene arise que es similar
+> * ya tiene a ciel y a noise que es exactamente rapahel que se recosntruyo despues de lod e mau dentro de rimuru
+> * degenerate si nos da la herramienta d enosie (Pero esta eleimina al original pero tenemos los planos entonces puede que si sino lo que mau ya tiene lo puede hacer y seria un gasto)
+> * uriel me agrada si y lo puede tener pero lit no hay mucho que le gane a mau entonces si hace las barreras es para cacth this hands bimbo
+> * velodra entra a lo de meterlo a los dragones
+> * presion de true dragon o en otras palabras true dragon de pressure ese va en el destripador
+> * como dices ya lo tenemos y no le moveria
+> * termianr lo de shadow manipulation 0 spatial motion - spatial doomination (Mi duda es que si funciona con exhange y las sombras
+> * mana manipulation (si ya tiene infinito y lo podria manipular como trampas y asi )
+> * sticky em gusta con tu condicion
+> * fuego ifrit
+> * lo de los dragones ya lo habiamos hablado y si
+> * lo del cuerpo dragonoid
+> * chaos dragon
+> * lo de shizue e ifrit puede ser buen combo con lo otro de fuego
+> * barrera anti magia
+> * blak flame hell fire
+> * magia sagrada quedaria perfecto cuando lo comiencen a idolatrar pq si lo idolatran sus seguidores pueden usar un pedazo de su poder
+> * espada master chef me encanta la patrona lo va apedir personalmente
+> * barrera traslado tempter ya tiene lo del blink ya si lo saco de diablo sino me lo saque del culo y no me disgusta jajajaj
+> * magia sagrada (entra cuando los idolatren o algo
+> * presencia primordial
+> * espada truth (en la katana estaria tocho osea limitarlo a solo la katana sino shrine se vuelve imposible de defender mas de lo que ya estaba
+> * mau sabe como dibujar pero no tiene la tinta en este mundo
+> * okarun turbo granny bien hecho
+
+**Correcciones de Mauri a la lista:** Ten Shadows ya está completo: Mau usa la rueda en vez de Mahoraga, tiene todos los shikigami más dos extra de Noise. El contrato con Mai es para que Mai use su CE y el cuerpo de Mau pague el precio, no al revés. Ciel y Noise son exactamente Raphael reconstruido después de que Mau estuvo dentro de Rimuru.
+
+## Comparación
+
+### Coincidimos: entran al bag
+
+Monarch's Domain · Umbrakinesis · Cuerpo espiritual (armadura, no kaiju) · Power Inheritance (modificada: mover construcciones y usarlas sin strain) · Stealth (solo: Stealth; en grupo: Sky + Limitless) · Mutilation · Dagas avanzadas y Dagger Rush, con la katana · Will to Recover / detox · Comprensión de idiomas · Manipulación de memoria e hipnosis (limitada, nunca un win automático) · Simple Domain · Hollow Wicker Basket · Black Flash (a voluntad o con el retraso de CE de Yuji) · Cleave en red · Boogie Woogie · Uriel / Infinity Prison · Spatial Motion completo.
+
+### Sólo Claude
+Manipulación de edad y apariencia · Cortinas de JJK · Body Double completo · Mana Smell.
+
+### Sólo Mauri
+Inmortalidad nerfeada (y que ni él sepa) · Bloodlust con el intent de Dabura · Quicksilver · Creación de gates (limitada, para después) · Dimensión propia (se construye poco a poco) · Kamutoke y Hiten · Falling Blossom Emotion · Dominio comprimido · Llamas de Jogo (quizá) · Straw Doll · Divergent Fist · Blood Manipulation · Sangre corrosiva (a voluntad) · Hielo de Uraume · Jacob's Ladder · Degenerate (quizá) · Mana Manipulation (trampas) · Sticky Thread (en forma slime) · Fuego de Ifrit con lo de Shizue · Cuerpo Dragonoid · Chaos Dragon · Barrera anti-magia · Black Flame / Hell Flare · Magia sagrada (cuando lo idolatren) · Espada y Master Chef de Shion · Presencia Primordial · Espada Truth (sólo en la katana).
+
+### No entra (los dos)
+Maná infinito (ya lo tenía) · Creación de ítems (ya; lo que no puede hacer lo compra en el Shop) · Raphael (son Ciel y Noise) · Merciless (Arise ya es parecido) · Ratio · Predator / Beelzebuth · Velocidad completa de Okarun · Tinta.

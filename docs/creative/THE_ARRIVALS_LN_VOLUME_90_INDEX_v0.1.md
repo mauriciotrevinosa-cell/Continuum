@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 8
+**Chapter files:** 9
 
 ## Reading order
 
@@ -18,3 +18,4 @@
 | 6 | S13E283 | Find Me | `THE_ARRIVALS_S13E283_LN_CHAPTER_01_FIND_ME_v0.1.md` |
 | 7 | S13E284 | The Cell | `THE_ARRIVALS_S13E284_LN_CHAPTER_01_THE_CELL_v0.1.md` |
 | 8 | S13E285 | Ask Me There | `THE_ARRIVALS_S13E285_LN_CHAPTER_01_ASK_ME_THERE_v0.1.md` |
+| 9 | S13E286 | Nii-san | `THE_ARRIVALS_S13E286_LN_CHAPTER_01_NII_SAN_v0.1.md` |

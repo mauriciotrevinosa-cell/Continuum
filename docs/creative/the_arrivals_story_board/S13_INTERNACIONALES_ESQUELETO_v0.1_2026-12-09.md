@@ -77,6 +77,7 @@ Denji ahora es el informante de Kishibe, quizá porque son compas; pero Kishibe 
 > bueno ya tiene toda la panaderia jajajajajajaj / osea lo quiero leer pero no se si ay me degrade
 
 - El "ladra": tierno y juguetón, los dos encantados, nunca humillante. Mauri lo quiere leer; si se pasa, se ajusta.
+- Remate (Mauri: "y la que se va a poner en 4 es ella"): él se arrastra hasta sus pies, pero al final la que termina en cuatro es ella. El juego se voltea; ella manda y aun así acaba así, encantada.
 
 > tal ves mantenemos lo de sky limitless pq lo piden directamente y a veces no y ahi usames el nuevo stealth asi uno es para que nadie nadie lo vea y otro e spara los que quiere que lo vean y otros no y algo que me mamaria es que cuando active el monarchs domain sus ojos se vyayan a un violeta brillante ose abrilla como los ojos de los soldados tal ves no como fuego pero me entiendes de un azul como el oceano a un violeta
 

@@ -150,3 +150,18 @@ Pensadas desde lo que sólo ellos tienen: los Six Eyes, Infinity, el vínculo, l
 - **Algo que no existe aquí.** Ella le pide que le busque en el Shop una tela de un mundo que no es este, para ponérsela una sola noche. Él tarda en escoger; ella lo apura porque quiere ver qué escogió para ella.
 - **La puerta del cuarto y los perros.** Una sola palabra de ella a Beru ("Walk") y los ocho perros salen con él a las once de la noche. Beru ya sabe qué significa, y mira al techo mientras les pone las correas. Ciel y Noise, en el alféizar, también lo saben.
 
+
+## Makima encimosa, fuera de la cama (propuestas de Claude, 2026-12-09, pendientes)
+
+Mauri: Chat se enfocó mucho en lo íntimo y el durante; faltan ideas para la Makima encimosa del día a día, manteniendo el personaje: posesiva, empalagosa con Mau, fría con el mundo. Regla de fondo: lo encimoso de Makima siempre tiene forma de control. No se vuelve dulce en general; se vuelve dueña.
+
+- **Reclamar lo que tocaron.** Power lo abraza, o Himeno le pone la mano en el hombro. Makima no dice nada en el momento. Más tarde, a solas, pone la mano exactamente donde estuvo la otra, como quien vuelve a poner su sello.
+- **La primera taza.** Si Mau le sirve té a alguien de la división, ella quiere la primera, siempre. Si se le adelantan, pide otra aunque no la quiera, y la deja intacta en su escritorio todo el día, a la vista.
+- **El teléfono a tres metros.** Desde su escritorio marca la extensión de la mesita de Mau, que está al otro lado del cuarto. "Attaché. My desk." Lo hace por el protocolo: le gusta que él tenga que levantarse y cruzar el cuarto porque ella lo llamó.
+- **La mesita que se acerca.** Cada semana, la mesita de Mau amanece unos centímetros más cerca del escritorio de ella. Nadie lo nota, salvo Kishibe, que un día la mide con la mirada y no dice nada.
+- **Las horas que son de ella.** En la agenda de Mau aparecen bloques escritos con la letra de ella: "No disponible". No dicen para qué; son suyos. Cuando otra división lo pide en esas horas, la respuesta es no, con su firma.
+- **"Still here?"** En una junta larga, por el vínculo, cada tanto: *Still here?* Él contesta que sí. Ella ya lo sabía: lo ve, lo siente. Le gusta oírselo decir.
+- **Darle de comer delante de Kishibe.** No le roba el postre: le da un bocado del suyo, en la cantina, mirando a Kishibe. El mensaje no es para Mau.
+- **Su olor en él.** Le pone su perfume en el cuello de la camisa antes de que salga a una misión sin ella, para que quien se le acerque sepa de quién es.
+- **El que se levanta después.** Una orden de la noche anterior: "You get up after me." Si él despierta primero, se tiene que quedar. Ella se tarda a propósito.
+- **Los formularios.** En el papeleo de la tapadera (Mr. y Mrs. Tanaka), en contacto de emergencia, llena el de él con su letra antes de que él lo vea.

@@ -77,4 +77,5 @@ El medio y el final ya existen: [Arco de los internacionales, armado con Mauri 2
 - **Orden de entrada:** primero la reunión con los americanos, que dimensiona. Luego, poco a poco, se van uniendo todos; hasta Japón podría unirse.
 - **Mau se revela al final** con el techo falso, como estaba.
 - **Mini Ciel:** se lo quita para tener los Six Eyes a todo su potencial. El problema es que ya no tiene filtro.
+- **El final tiene forma, pero no está completo** (Mauri): la secuencia del Infierno a Pochita y la recuperación se vuelve a armar con cuidado.
 - **Lo que de verdad falta es el medio completo.** El canon da unos tres días; queremos dos meses, veinte veces más. Se arma con estrategia, trucos y todo. El final queda: pelea en la barrera, 1 vs 1 contra Pochita, colapso, recuperación, y el arco acaba cuando Mau ya se puede mover.

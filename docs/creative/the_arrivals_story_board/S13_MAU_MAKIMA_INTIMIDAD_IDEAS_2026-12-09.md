@@ -437,3 +437,6 @@ Mauri: "mucho de esto entra en su convivencia. ¿Hay algo más de ellos, ya no �
 - **Los perros:** terminan acordando un empate y consintiendo a los cachorros. Mau es absurdamente rico en el Shop: necesitaría miles de días comprando mucho y sin matar nada para quedarse pobre, porque gana dinero matando.
 - **El álbum:** sí, pero una sola vez.
 - **El domingo:** ya está establecido: de sábado a lunes en la mañana nadie sabe nada de ellos, hasta el tercer piso.
+- **La propuesta, ajuste:** cada vez que Mau esté lúcido entre convulsiones, vuelve a decírselo.
+- **Los cachorros y la patrona:** Mau, rico sin remedio, consiente a los cachorros… y a la patrona.
+

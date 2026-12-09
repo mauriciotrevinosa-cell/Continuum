@@ -11,6 +11,31 @@ Makima dirige, toma la iniciativa, reclama a Mau y también decide cómo quiere 
 
 La intimidad es lo más abierto que una persona puede hacer con otra. Por eso nunca se usa para quitar una tristeza o un enojo: primero se habla y se cuida, y el deseo viene cuando ya están del mismo lado. Las escenas más valiosas son las que desnudan algo además del cuerpo. Por ejemplo, después de que Makima le muestra su lado feo, se desnuda como diciendo "esto es lo que soy", y Mau, en vez de irse, la abraza más cerca. Eso dice más que un "te amo". Mauri es muy exigente con el romance y la intimidad: que sean descriptivos, físicos y bien contados dentro de la historia.
 
+## Lo que Mau le está quitando de la cabeza (Mauri, 2026-12-09)
+
+> ni que merecia ella es el control devil y debe controlar por el bien de los humanos y un devil nos e merece anda pro eso ella lo dice y es lo que mau desde matsushima lelva quitandole de su cabeza no con brain wash sino estando ahi cada dia demostrandole lo que le dijeron toda su vida que esta mal que alguien si es su igual no arriba no abajo igual no es una obsecione s un amor y por eso duele tanto cuandoella lo intenta alejar pq es ella creyendo todo loq ue le dijeron que es verdad
+
+- Toda su vida le dijeron que no merecía nada: es el Control Devil, tiene que controlar por el bien de los humanos, y un Devil no merece nada. El gobierno la trató como arma. Ella misma lo dice.
+- Desde Matsushima, Mau le está quitando eso de la cabeza. No con un lavado de cerebro: estando ahí cada día y demostrándole que lo que le dijeron está mal. Que alguien sí es su igual, ni arriba ni abajo. Que no es una obsesión: es amor.
+- Por eso duele tanto cuando ella intenta alejarlo: es ella creyendo que todo lo que le dijeron es verdad.
+- Como no tuvo infancia y nadie la quiso, no sabe cómo sentir. Por eso se chifla, hace berrinches y pucheros: está descubriendo algo que le dijeron que no tenía. Los dos lo están descubriendo y les encanta.
+
+## En público, ya sin esconder (Mauri, 2026-12-09)
+
+Ya no esconde la sonrisa cuando ve a Mau. Le agarra la mano en público y lo besa en público. Con el resto sigue igual: si alguien respira mal, muere.
+
+## Mau obedece por elección (Mauri, 2026-12-09)
+
+Mau obedece porque quiere, y le entretiene el juego. Puede cambiarlo, provocar o tomar la iniciativa, pero la patrona es la patrona. A veces ella disfruta dar la orden a secas, y él sabe que también es su manera de decir gracias y por favor.
+
+## La amenaza y la patrona (Mauri, 2026-12-09)
+
+En serio, ¿qué le van a hacer a Mau? El peligro es para los demás. Que Mau esté ocupado con la patrona puede emputar a Denji en vez de protegerlo: le dejó una sombra por si de verdad lo necesitan. Siempre está pendiente, pero la patrona tiene sus necesidades.
+
+## Prosa: show, don't tell (Mauri, 2026-12-09)
+
+No todo tiene que ser "lo más grande", "la única vez" o "la primera vez" para darle efecto. Si se usa siempre, cuando de verdad sea grande o sea la primera vez, ya perdió el peso.
+
 ## Ritmo y formas del encuentro
 
 - Casi cada otro día, con rachas y días dobles. Besos y cercanía siempre, además de los "I love you".

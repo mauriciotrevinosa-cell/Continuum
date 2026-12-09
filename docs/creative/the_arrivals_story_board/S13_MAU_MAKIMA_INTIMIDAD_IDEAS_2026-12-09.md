@@ -351,3 +351,16 @@ Mauri: "lo que hicimos con los pies, similar con los muslos; uno por uno, muslos
 **Sentarse en su muslo.** Ella no se sienta en la silla de al lado: se sienta en el muslo de él, en su oficina, a firmar. Él no se mueve, por orden, durante una pila entera de papeles. Ella cambia de lado a la mitad sin avisar.
 
 **Que lleve a más.** Las piernas de ella alrededor de él, y la orden de siempre: no la suelta, y él no se mueve hasta que ella lo suelte. En el día que no se pueden separar, eso es literal.
+
+**Mauri:** los muslos le gustaron; pidió más que no se parezcan a los calcetines (nada de reglas de mirar, premios ni centímetros).
+
+#### Los muslos, otras (Claude, 2026-12-09, pendientes)
+
+- **El aire acondicionado.** Agosto en Tokio, sin aire en el departamento. Mau tiene Infinity, y alrededor de él el aire se puede quedar fresco si él quiere. Ella lo descubre y lo usa: se sienta pegada a él con los muslos contra sus piernas, porque es lo único fresco de la ciudad. No lo hace por cariño, dice. Lo hace por el calor. No se separa en todo agosto.
+- **La lista del día.** En la mañana escribe con pluma, en su muslo, lo que él tiene que hacer ese día, y se baja la falda encima. Si él quiere saber qué sigue, tiene que pedirle permiso para leer. Ella se la sube un poco, lo deja leer una línea, y la vuelve a bajar.
+- **Su nombre, escrito al revés de lo que él espera.** Él cree que lo posesivo siempre va de ella hacia él. Una noche encuentra en la cara interior de su muslo, en tinta, su propio nombre: *Mau*. Ella no le explica. Él no pregunta. Al día siguiente ya no está, y la siguiente semana vuelve a estar.
+- **El baile en la cocina.** Un radio, una canción lenta, y ella le sube una pierna a la cadera a mitad del baile, para no dejarlo ir. Él se queda bailando así, medio cargándola, hasta que se acaba la canción, y la que sigue, y la que sigue.
+- **La fuerza.** Ella es un Devil. Un día le aprieta la cintura con los muslos de verdad, con la fuerza que tiene, para enseñarle. Él baja Infinity para ella y se deja, y se le escapa la risa porque sí le duele un poquito. A ella le encanta que le haya dolido, porque es la primera cosa del mundo que puede hacerle eso.
+- **El abanico de Asakusa.** El abanico que les dieron en la fiesta. En la tarde, ella con las piernas estiradas en el sofá, y él abanicándola, los muslos primero. Ella le dice dónde, con un dedo. Se queda dormida y él sigue.
+- **Dormir en los de él.** Al revés de siempre: en la oficina, en el sillón, ella se acuesta con la cabeza en los muslos de él y se duerme quince minutos exactos entre dos juntas. Nadie puede entrar. Él no se mueve, no por orden, porque no quiere despertarla.
+- **La bañera.** Él le lava los muslos con la esponja, despacio, y ella le cuenta en voz alta cuánto tarda, como si lo estuviera cronometrando. Él tarda más a propósito. Ella deja de contar.

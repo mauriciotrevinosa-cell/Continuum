@@ -21,6 +21,23 @@
 
 Día a día con Mau y Makima. La División, la cacería y el rumor se cuentan desde ellos dos (los Six Eyes, el vínculo, los animales de ella). Otro POV sólo cuando de verdad lo amerite, y breve: por ejemplo, la cámara de un cazador para el terror.
 
+## Para escribir (Mauri, 2026-12-09, luz verde)
+
+> y me gustaria que mau se efuerce a que makima no sienta loq ue esta sintiendo esta cerrandoe l link para que ella nos ufra y makima queire estar ahi apra el pero si anda sufriendo quien lo ayduara no lo cierra pq no la ama lo cierra pq la ama durante las convulcione sy makima solo lo puede sostener
+> ya 90 y si lo rompes no pasa nada
+> mira lelvo sin dormir una buenas 36 horas por proyectos tu date solo que si velos subiendo a github de ves enc uando pero no subas por subir los caps tienen que ser su mejor posible si te tardas 20 misn haciendo uno que quedo bien sin errores sin nada prefiero eso a que 100 caps en 5 mins mal hechos y corrigiendo cada apgina
+> con los cmabios aprobados por mi con chat y asi
+> y no veo lsoo i love you y las otras y date 90 son un approx no tienes que lelgar ni detenerte antes y cada cap tiene que contar la historia sin comprimir nada
+
+- **La celda y el vínculo:** Mau se esfuerza en que Makima no sienta lo que él siente: cierra el vínculo para que ella no sufra. Ella quiere estar ahí para él; pero si ella está sufriendo, ¿quién lo va a ayudar? No lo cierra porque no la ame; lo cierra porque la ama. Durante las convulsiones, Makima sólo lo puede sostener.
+- **Las órdenes:** con *please* y *thank you* a veces, no siempre.
+- **V90.** Si algo se rompe, no pasa nada.
+- **Calidad sobre cantidad.** Sin lotes fijos; subir a GitHub de vez en cuando, nunca por subir. Mejor veinte minutos en un capítulo sin errores que cien mal hechos.
+- **El arranque** va con los cambios que Mauri aprobó (con Chat y aquí).
+- **Los "I love you", los besos, la cercanía de todos los días** siguen en cada capítulo.
+- **90 es aproximado:** ni hay que llegar ni detenerse antes. Cada capítulo cuenta la historia sin comprimir nada.
+- **Role play:** se vale ("ya hacen role play").
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

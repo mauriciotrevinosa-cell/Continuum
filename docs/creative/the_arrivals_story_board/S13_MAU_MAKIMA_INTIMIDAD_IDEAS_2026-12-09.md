@@ -255,3 +255,23 @@ Makima ya sabe que los calcetines rojos excitan a Mau, y a ella le da placer sab
 - El premio: ella comió algo, lo besa y con la lengua le hace adivinar el sabor. Se quedan así un buen rato. Él, mega obediente y feliz.
 
 *Nota de Claude:* esta idea absorbe las versiones repetidas de zapatos, medias y tacones del banco. Puede quedar como la principal del hilo de los pies, y las otras como variaciones si hacen falta.
+
+#### Los calcetines, desarrollado (Claude, 2026-12-09, a partir de la idea de Mauri)
+
+Mauri: "resumiste mucho lo de las calcetas". Desarrollo completo, sin quitarle nada a su idea.
+
+**De dónde viene.** Magny-Cours ([S13E252](../THE_ARRIVALS_S13E252_LN_CHAPTER_01_MAGNY_COURS_v0.1.md)): los calcetines rojos, "los mejores calcetines de Francia", que ella se dejó puestos a propósito cuando él le quitó todo lo demás, y con los que se quedó dormida encima de él. Él le sostuvo el talón a través del calcetín. Ella lo sintió por el vínculo: lo que le hizo a él ese rojo. Y a ella le gustó más saber eso que los calcetines mismos.
+
+**La colección.** De regreso en Tokio se compra más. No uno: varios. Rojo primero, porque ya sabe lo que hace. Luego negro, blanco, gris perla, verde botella, uno color vino casi idéntico al rojo para ver si él nota la diferencia (la nota). Los combina: uno de cada color, a propósito, para que él no sepa cuál mirar. Los escoge ajustados, para que la tela no esconda nada y sólo deje la silueta del pie: el arco, el talón, los dedos marcados bajo la tela.
+
+**Lo que hacen los Six Eyes.** Mau podría ver a través de la tela; ve a través de paredes. No lo hace. Se queda con la silueta, porque eso es lo que ella escogió enseñarle, y porque así le gusta más. Ella lo sabe por el vínculo: él tiene el poder de verlo todo y elige mirar sólo lo que ella le da. Eso la tiene encantada.
+
+**En la oficina.** Makima se quita los zapatos debajo del escritorio, en plena mañana, sin decir nada. Él, en su mesita (que ya está pegada al escritorio de ella), ve qué color le tocó hoy antes de que ella abra la boca. El calcetín ya es la orden: desde ese momento no hay poder humano que le diga que no a Makima. Si le dice que se siente, se sienta. Si le dice que se acerque, se acerca. Ella firma papeles con una mano y con el pie le marca dónde quiere que esté.
+
+**Bajo su pie.** Le puede poner el pie en la cara y decirle que no se mueva, y él no se mueve. Ella sigue trabajando así, un rato, para que quede claro quién manda. Mau debajo de su pie, en sentido figurado y en sentido literal, y feliz de estar ahí. Lo dominante y el control son de ella; la obediencia es de él porque quiere.
+
+**El premio.** A veces lo usa como recompensa con condición. Le enseña el calcetín del día, le dice que para ganárselo tiene que matar a todos esos Devils (los del informe que tiene en la mano), y vuelve a ponerse el zapato. Él se va. Exactamente diez minutos. Los mata a todos y regresa, sin una gota de nada encima, y se para frente al escritorio. Ella mira el reloj, asiente, y se vuelve a quitar el zapato.
+
+**El sabor.** El premio a veces es otra cosa: ella comió algo mientras él no estaba. Lo besa, y con la lengua le hace adivinar qué fue. Él falla a propósito para que lo vuelva a besar, o le atina a la primera y ella se lo concede igual. Se quedan así un buen rato. Él, mega obediente y feliz.
+
+**Variaciones guardadas.** El tono vino que casi es rojo (¿lo nota?). Uno de cada color el día de una junta con el sexto piso. Uno roto en el dedo gordo que ella no ha notado y él no le dice, porque le encanta. El día que él le compra uno a ella, del Shop, de un color que no existe en este mundo.

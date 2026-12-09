@@ -38,6 +38,13 @@ Día a día con Mau y Makima. La División, la cacería y el rumor se cuentan de
 - **90 es aproximado:** ni hay que llegar ni detenerse antes. Cada capítulo cuenta la historia sin comprimir nada.
 - **Role play:** se vale ("ya hacen role play").
 
+## La intimidad en este arco (Mauri, 2026-12-09)
+
+> osea vas a meter todo lo itnimo que acordamso en este arco? y mira propongo algo en el de intimidad hay mucho para meter el contenido tu puedes deciidr si usarlo buscar en linea o tu base de datos si dices que no estas comoda se lo dejamos a sangptino y con la regla de que el md de intimidad es la base. SI quieres puede copy y paste cosas del intimidad para explicar mejor agregar palabras etc.
+
+- Lo íntimo acordado entra en este arco, repartido. La [guía](S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md) y el [banco de ideas](S13_MAU_MAKIMA_INTIMIDAD_IDEAS_2026-12-09.md) son la base; se puede copiar y adaptar de ahí.
+- Lo que Claude no esté cómoda escribiendo se deja para Chat.
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

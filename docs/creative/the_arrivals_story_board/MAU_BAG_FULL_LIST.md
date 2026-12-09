@@ -122,7 +122,7 @@
 | Degenerate (Synthesis, Separation) | Fusionar y separar habilidades | En memoria | — | ✗ |
 | Uriel: Infinity Prison, Universal Barrier, Spatial Domination, Law Manipulation | Prisión del espacio, barrera absoluta, dominio espacial | En memoria | Mau tiene barreras y espacio propios (ver sección 4) | ◐ |
 | Veldora (habilidad): Storm Dragon Summon/Release, Restoration, Storm Magic | Guardar y liberar a Veldora; magia de tormenta | En memoria | El corredor y la restauración piden evidencia propia | ✗ |
-| Presión de True Dragon | Cuerpo de presión de dragón alrededor de Mau | Construida, acotada (40 s contra Kamish la casi lo mata; vuelve acotada en V59) | **Decidido:** sale del cuerpo y la carga el destripador | ◐ |
+| Presión de True Dragon | Cuerpo de presión de dragón alrededor de Mau | Construida, acotada (40 s contra Kamish que casi lo matan; vuelve acotada en V59) | **Decidido:** sale del cuerpo y la carga el destripador | ◐ |
 | Body Double → Enhanced Body Double | Dobles del cuerpo | Construida a medias (doble inspirado en Souei, V69) | La distancia tensa un límite interno | ◐ |
 | Shadow Motion → Spatial Motion → Spatial Domination | Moverse por sombras y por el espacio | Construida a medias (fugas y escape en V14; salto híbrido con Diablo) | — | ◐ |
 | Mana Manipulation, Mana Jamming, Molecular Manipulation | Control de maná, interferirlo, mover moléculas | En memoria | — | ✗ |

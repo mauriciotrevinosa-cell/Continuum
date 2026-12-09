@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 11
+**Chapter files:** 14
 
 ## Reading order
 
@@ -21,3 +21,6 @@
 | 9 | S13E286 | Nii-san | `THE_ARRIVALS_S13E286_LN_CHAPTER_01_NII_SAN_v0.1.md` |
 | 10 | S13E287 | Stay There | `THE_ARRIVALS_S13E287_LN_CHAPTER_01_STAY_THERE_v0.1.md` |
 | 11 | S13E287 | Three Hands | `THE_ARRIVALS_S13E287_LN_CHAPTER_02_THREE_HANDS_v0.1.md` |
+| 12 | S13E288 | At My Desk | `THE_ARRIVALS_S13E288_LN_CHAPTER_01_AT_MY_DESK_v0.1.md` |
+| 13 | S13E288 | Again | `THE_ARRIVALS_S13E288_LN_CHAPTER_02_AGAIN_v0.1.md` |
+| 14 | S13E288 | The Shirt from Magny-Cours | `THE_ARRIVALS_S13E288_LN_CHAPTER_03_THE_SHIRT_FROM_MAGNY_COURS_v0.1.md` |

@@ -685,5 +685,7 @@ Cuando Mau activa el Monarch's Domain, sus ojos pasan del azul océano a un viol
 
 > no sé de dónde salió ese sofá del piso 3
 
-En la oficina de Makima, Mau se sienta en la mesita bajo la ventana; ella en su escritorio, y él puede jalar una silla junto a la de ella. No hay sofá (V90 #10, #12, #13 corregidos). El sofá blanco es el de casa. Y los planes de Makima no se explican en la narración: se ven por lo que hace.
+En la oficina de Makima, Mau se sienta en la mesita bajo la ventana; ella en su escritorio, y él puede jalar una silla junto a la de ella. No hay sofá (V90 #10, #12, #13 corregidos). El sofá blanco es el de casa.
+
+**Actualización (Mauri, mismo día):** "si Makima lo puso ahí fue por una razón y quiénes somos para decir que no". El sofá llega: Makima lo encarga por teléfono el domingo 17 de agosto (V90 #17) y lo entregan en su oficina el lunes 18 a las ocho. No explica para qué. Desde el lunes 18 hay sofá en su oficina; antes, no. Y los planes de Makima no se explican en la narración: se ven por lo que hace.
 

@@ -30,6 +30,11 @@
 - **El vínculo** es la capa que ninguna otra pareja tiene: cada uno siente al otro, en el momento.
 - **"I love you" y el después** en cada escena.
 - **Cuando ella llora, es bueno** (Mauri, 2026-12-09): de lo mucho que siente, de felicidad, nunca de dolor. Dejarlo claro en la página la primera vez que pase en una escena.
+- **Autoevaluación y respuesta de Mauri (2026-12-09, después de V90 #23):**
+  - Que él casi nunca mande, que se repitan frases, que el vínculo se use más para sentir que para jugar, que queden hilos colgados (la cinta, el "next Sunday"): **"y el pedo"**. No son problema. Pero sí meterle sazón al lenguaje, inventar con el vínculo ("invente, Roman, invente"), y los hilos regresan cuando regresen: encuentran algo diferente y la patrona dicta.
+  - **Las mañanas: "mal mal mal".** Siempre antes, entre medio y después. Nunca brincar la mañana siguiente.
+  - **El nivel:** Mau (y Mauri) esperan que se lleve al extremo, con curvas, lo que ya tenemos y más. "Si crees que ya llegaste a tu 100%, estás en tu 30%." Solo hay un límite de Mauri (nada en el trasero de Mau); el de Claude sigue igual (sin vocabulario gráfico de genitales ni mecánica anatómica paso a paso), y todo lo demás se empuja.
+  - **Más juego oral:** lengua, lengua y todo. **Los chocolates** (el premio: ella come algo y con la lengua, besándolo, le hace adivinar el sabor; que lleve a más) todavía no ha salido: usarlo.
 - **No repetir el mismo golpe:** variar lugar, ritmo, quién lleva, qué ronda.
 
 ---

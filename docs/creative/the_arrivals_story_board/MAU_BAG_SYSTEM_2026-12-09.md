@@ -29,6 +29,18 @@ Sistema para la revisión del bag antes de los internacionales ([dirección](S13
   - **Barreras al estilo Tensura.** Las vio en la pelea contra Sukuna, cuando una lo atravesó, y en la revancha Frieren ayudó a construir la barrera. Con los Six Eyes entendió cómo funcionan y cómo crearlas a su gusto.
   - **Los agujeros negros de Frieren.** Los vio.
 
+## Respuestas de Mauri antes de arrancar (2026-12-09)
+
+> si asi consiguio limitless y tmb pq despues de shinjuku limitless quedo grbado en el cerebro de yuta pero si. ka diferencia es que como yuta no tiene los six eyes entocnes no pueden leer la tecnique de golpe pueden ver y mau tiene que reverse engineer todo
+
+> sukuna es todo los mil yrs peroooooooo son como 70-100 yrs de su vida en la heian y su forma (osea puede haber un maukuna) y luego se convirtio en cursed objects y en las notas de gege se dice que basicamente he zoned out por la mayoria entonces en si luego regreso cuando el primer ep de jjk y mau ya tiene limitless y ten shadows entonces eso es medio irrelevante pero vio a jogo a mahito a la planta ya asi pero yuji ni sukuna tienen los six eyes entonces mau puede decidir si meter el tiempo en reverse enginneer las techniques o dejar las en el oceano y uraume
+
+> yo diria que lod e la guerra siga borroso osea lo tiene pero reality devil lo tiene borroso o como algo que ya descarto y ni lo penso dos veces
+
+- **Memorias que le mostraron otros cuentan como vistas.** Así consiguió Limitless: después de Shinjuku, Limitless quedó grabado en el cerebro de Yuta. Pero quien le muestra la memoria no tiene Six Eyes, así que Mau no puede leer la técnica de golpe: la ve y tiene que hacerle **reverse engineering** a todo. Eso cuesta tiempo.
+- **Las memorias de Sukuna son los mil años, pero vividos son unos 70–100**, en la era Heian y en su forma verdadera (puede haber un **"Maukuna"**: Mau en esa forma). Después fue objeto maldito y, según las notas de Gege, estuvo ausente casi todo el tiempo. Volvió con el primer episodio de JJK. Para entonces Mau ya tiene Limitless y Ten Shadows, así que esa parte importa poco. Pero vio a Jogo, a Mahito, a Hanami, a Uraume y demás. Ni Yuji ni Sukuna tienen Six Eyes, así que **Mau decide si invierte tiempo en hacerles reverse engineering o las deja en el océano.**
+- **La guerra (el lago, Hell, los Devils de antes de Reality) sigue borrosa.** Mau la tiene, pero el Reality Devil la dejó borrosa, o es algo que ya descartó sin pensarlo dos veces.
+
 ## Construction (la de Mau, no la de Mai)
 
 "Construction" aquí es lo que hace Mau: analizar, construir, evolucionar.

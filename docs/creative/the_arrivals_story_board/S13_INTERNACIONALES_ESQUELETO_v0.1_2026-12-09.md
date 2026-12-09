@@ -1,0 +1,75 @@
+# Internacionales — esqueleto v0.1, de V89 #98 al regreso del Infierno
+
+**2026-12-09. Propuesta de Claude para revisar con Mauri; no es ley.** Sale de las ideas de Mauri ([ideas](S13_INTERNACIONALES_IDEAS_2026-12-09.md), [conversación con Chat](S13_INTERNACIONALES_CHAT_2026-12-09.md)) y de la columna del canon (caps. 53–70 del manga: llegan los asesinos, el trato con Hell, Darkness). La cuenta de capítulos es una estimación (Mauri: unos 90 hasta que Mau regresa del Infierno); la historia manda, no el número. La pelea, Pochita y la recuperación se arman después.
+
+## Lo que Mauri fijó para este tramo (2026-12-09)
+
+> si yo propuse eso soea es un terror si te pones a pensarlo [el POV de los cazadores]
+> exacto y en medio de estos dos el wey ams poderoso tiene un calcetin de color en su cara ajajjajajajaja
+> si estos dos de conejos y alguien intentando sacarle el corazon hasta se detienen uns egundo pensando que tiene que ir y luego dice no ya lo tiene y continuan y lelga un denji emperrrado con jsuta razon pq makima le dijo que el de cuatro ojos lo iba cuidar y el es de que si te hubieran alcanzado el corazon hubiera intervendio
+> que parezca que amataron a reze eso lo emte en un estado catatonico y al msimo tiempo un devil ve amau y grito ayuda
+> yo croe que armemos priemro de aqui a mau regresandod el infierno y le damos su sabor a al pelea yo le estimo unos que seran 90 caps approx
+
+- **El POV de los cazadores** es idea de Mauri: si lo piensas, es puro terror.
+- **El contraste:** entre la cacería y la convivencia, el más poderoso del mundo con un calcetín de color en la cara.
+- **Los conejos y el corazón:** alguien intenta sacarle el corazón a Denji mientras ellos dos están en lo suyo. Se detienen un segundo, pensando que tiene que ir; él dice "no, ya lo tiene" (la sombra), y siguen. Llega Denji emperrado, con justa razón: Makima le dijo que el de cuatro ojos lo iba a cuidar. Mau: si hubieran alcanzado el corazón, habría intervenido.
+- **Reze y Pochita (para la pelea, más adelante):** que parezca que mataron a Reze. Eso deja a Denji catatónico, y al mismo tiempo un Devil ve a Mau y grita "ayuda".
+
+## Lo que corre debajo de todo el tramo
+
+- **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.
+- **Mau y Makima suben:** intimidad, empalagamiento, posesividad, a la vista de todos ([banco de ideas](S13_MAU_MAKIMA_INTIMIDAD_IDEAS_2026-12-09.md)). Se alterna con la cacería para que el contraste funcione.
+- **Makima y la División:** Kobeni y Himeno, los perritos que Mau adoptó; Aki, un peón; Denji, manipulación. Mau sí los quiere.
+- **Denji y Reze**, por debajo: el café, las visitas, la libreta para Kishibe (que Mau y Makima dejan correr).
+- **Los tres botines:** el legal (gobiernos y sus Devils), el ilegal (el mundo de abajo) y la información sobre el rumor. Quanxi juega en los dos primeros.
+- **Mau, en las sombras.** Para el mundo es un rumor hasta el Infierno.
+
+## A. El arranque (unos 15 capítulos; del 7 de agosto a mediados de mes)
+
+1. **La reunión con los americanos.** Mau acaba de amenazar a los jefes de Public Safety; eso fuerza la reunión. Dimensiona el arco: los americanos son los únicos que saben del attaché. Nace el botín por información.
+2. **La División 4 especial se separa del resto.** Makima tiene otras divisiones especiales como contingencia.
+3. **La revelación al equipo**, como decisión táctica: Kobeni, Himeno, Aki, Arai, Denji y Power. Mau explica qué puede hacer. Dos corazones.
+4. **El contrato con Power:** pudín ilimitado, del Shop. Casi sacrifica a Denji por el pudín.
+5. **El torneo del bag**, con alcohol y botana, al estilo HIMYM. Denji anota todo para Kishibe; Mau y Makima lo dejan.
+6. **Mini Ciel fuera.** Los ojos al tope: un continente. Daño físico; el cuerpo se adapta y se ataca. **La celda**, por las convulsiones. Makima lo siente todo por el vínculo. Cada vez que está lúcido, le dice que sí se quiere casar, que había pensado pedírselo en el lago de Nueva Zelanda, y vuelve a convulsionar. Ciel y Noise la calman; alrededor tiembla.
+7. **Ya adaptado.** La primera pista del underground: en la carpeta de Kishibe, un nombre limpio en el informe oficial que él conoce por un favor cobrado fuera de la División.
+
+## B. Llegadas y oleada 1 (unos 20 capítulos)
+
+- **Llegan todos:** los del canon (los tres hermanos de EE. UU., Tolka y la Santa de verdad, Quanxi y sus chicas) y más, de los tres botines.
+- **Los invencibles se avientan y mueren en dos patadas:** a manos de la División (Power y Kobeni con el carro y el hermano de EE. UU.), de Mau (fuera de cuadro: en cámara están a un segundo de agarrar a alguien y la cabeza vuela, o aparecen a los pies de Makima), o Makima los vuelve sus peones.
+- **El POV de los cazadores:** una pareja que habla normal, y uno ya es una mancha en la pared; la cámara sólo guardó oscuridad. Makima recibe a otro y le pregunta quién lo contrató.
+- **El que se va:** ve a Beru arrancarle la cabeza a su compañero y comérsela, mientras Mau sólo está pendiente de dónde quedó Himeno. Lo que cuenta sube los precios.
+- **Los conejos y el corazón**, y Denji emperrado.
+
+## C. Oleada 2 (unos 25 capítulos)
+
+- **Los que sí lo pensaron.** Alguien entiende que el rumor interviene cuando la División corre peligro y arma su jugada alrededor. Lo tumba Aki, Power o un peón de Makima: tuvo una lectura razonable y perdió porque creyó que todo dependía de un solo hombre.
+- **El underground, por lo que hace:** el mismo nombre en dos tratos distintos; gente que cobra una oferta que ningún país admite; algunos que vinieron por Denji cambian de objetivo.
+- **Quanxi espera y lee el terreno**; cualquier excusa para retrasarse y quedarse con sus chicas le sirve.
+- **Santa mueve sus muñecos.** Mau habla con la Santa de verdad; ella nunca lo toca.
+- **Por decidir:** quién es el "inteligente que cree que leyó el juego" (el que Mau convierte de gato en ajedrez); si aparece el Continental y su neutralidad puesta a prueba (Chat); los observadores (Yor y Twilight, sólo mirando).
+
+## D. Oleada 3 (unos 25 capítulos)
+
+- **Los que esperaron** dejaron que los demás pagaran por la información. Saben que algo cuida a la División, qué protege, que lleva semanas sosteniéndolo. Algunos se retiran, otros llegan tarde, otros se guardan.
+- **Japón podría unirse.**
+- **Preparan el trato con Hell** para sacar a Mau a la vista.
+- **Alguien de la División se precipita**, y el trato está a punto de tragárselos a todos. **Mau se pone en su lugar y se lo llevan a él.** La última vez que la División lo ve, se metió para que ellos se quedaran arriba.
+- Los de afuera creen que les salió. Empiezan a actuar sobre eso.
+
+## E. El Infierno (unos 5 capítulos; veinte minutos)
+
+- Mau en el Infierno unos 20 minutos, encabronado.
+- **Darkness** no le hace nada; recuerda algo, un feeling, de la otra vida.
+- Mau deja los lentes. Con Limitless abre un hoyo entre el Infierno y el mundo. Sale con el pelo blanco.
+- **El Hell Devil** le trae a los que firmaron el contrato; Mau los mata. Le pide una puerta para ir por sus lentes. Darkness se los estaba probando: lo ve, finge limpiarlos y se los devuelve.
+- Arriba ya hay decisiones en marcha que nadie puede deshacer. Sigue la mega pelea (se arma después).
+
+## Preguntas abiertas
+
+1. ¿El arranque (A) va todo antes de la oleada 1, o algo ya con la cacería empezada?
+2. ¿Quién es el inteligente de la oleada 2?
+3. ¿Entra el Continental en este tramo, o sólo después, cuando se explore el underground?
+4. ¿Yor y Twilight, como observadores, sí o no?
+5. Fechas: ¿el regreso del Infierno cae a finales de septiembre, o lo que dé la historia?

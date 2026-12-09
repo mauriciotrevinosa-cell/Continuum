@@ -323,3 +323,31 @@ Mauri: "ahorita fue sólo los pies y les dimos mucho; siguen los otros: el muslo
 - **Besarle la cara por partes.** Ella decide el orden: frente, párpado izquierdo, párpado derecho, la cicatriz del ojo, la comisura. Él no puede besarla de regreso hasta que ella termine la lista. Si se adelanta, ella empieza de nuevo desde la frente.
 - **El lápiz labial.** Ya está la marca en el cuello. Esta es la cara: un beso en la mejilla con el lápiz labial, antes de que él baje con Kishibe, y la orden de no limpiárselo. Kishibe lo ve y no dice nada. Mau regresa con la marca intacta y ella le da otra en la otra mejilla.
 - **Su cara en la de él.** Ella le apoya la frente en la frente, los ojos abiertos, a un dedo, y le ordena no moverse. Se quedan así. Él le ve los anillos de cerca; ella le ve los ojos sin lentes. Ninguno de los dos dice nada. Es lo más íntimo que hacen ese día, y es antes de todo lo demás.
+
+#### Los muslos, desarrollados (Claude, 2026-12-09, pendientes)
+
+Mauri: "lo que hicimos con los pies, similar con los muslos; uno por uno, muslos primero." (Después: el pecho, todo, y la cara.)
+
+**De dónde viene.** El carro, en *Get Your Own Driver*: la mano de él en su muslo, ella sosteniéndola, y luego soltándola, que quería decir *muévela*. Ahí aprendió que el muslo es un sitio donde ella decide cuánto avanza él, centímetro por centímetro. Y Mau, que lo ve todo, aprendió que con ella el muslo es una pregunta que sólo ella contesta.
+
+**La regla de la mano.** La mano de Mau sube por su muslo sólo cuando ella la suelta. Si la sostiene, se queda quieta, aunque pase una hora, aunque sea en el carro, en la oficina o en el sofá. Si ella la suelta un poco, sube un poco. Ella maneja la velocidad con los dedos sobre los nudillos de él.
+
+**La regla de los ojos.** Por orden, él sólo puede mirar hasta el borde de la falda. Lo de arriba no existe hasta que ella lo diga. Ella sabe por el vínculo si mira. Si mira, no hay premio. Ella decide dónde está el borde ese día: a veces lo sube un dedo, de puro gusto, y se queda viéndolo obedecer.
+
+**De los calcetines a las medias.** El hilo de los pies sube. Un día los calcetines ya no se acaban en el tobillo: son medias que llegan a medio muslo, del color del día, y él sólo ve hasta donde terminan. El borde de la media se vuelve el nuevo borde. Lo de arriba sigue siendo una orden.
+
+**Las ligas.** Unas ligas del color de las medias, y la orden de quitárselas sin usar las manos. Le toma su tiempo. Ella lo mira desde arriba todo el rato, con la cara perfectamente seria.
+
+**El premio por centímetros.** El sistema del premio de los calcetines, en muslo: por cada Devil del informe que mata, ella le concede un centímetro más arriba en su muslo, con la boca. Regresa en diez minutos con el número exacto. Ella hace la cuenta en voz alta, despacio, y lo cobra en ese momento, en la oficina, con la puerta cerrada.
+
+**La almohada y la jaula.** Ella le acomoda la cabeza en sus muslos para leer, y él sube un centímetro por página. Pero otro día los muslos se cierran: le atrapa la cabeza entre ellos y le ordena no moverse mientras termina el capítulo. Él no se mueve. Lo que lo tiene ahí no es la fuerza; es la orden.
+
+**El trono.** Ella sentada en la orilla del escritorio, él de rodillas entre sus muslos, recitándole el informe. Le corrige los datos apretándole las rodillas un poco cuando se equivoca. Él empieza a equivocarse a propósito. Ella se da cuenta y le aprieta más, y no le dice que se dio cuenta.
+
+**La marca.** Una mordida chiquita en la cara interior del muslo, la que deja marca. Ella la busca en el espejo de la oficina al día siguiente, entre dos juntas, con la puerta cerrada, sólo para verla. Si ya se borró, le pide otra.
+
+**En casa, en verano.** Agosto en Tokio: en casa anda en shorts o en la camisa de él, nada más. Se sienta en el sofá con las piernas encima de él y se las deja ahí toda la tarde. Él se las masajea porque sabe que ella lo quiere, y ella no lo pide; le pone los muslos donde están sus manos y espera.
+
+**Sentarse en su muslo.** Ella no se sienta en la silla de al lado: se sienta en el muslo de él, en su oficina, a firmar. Él no se mueve, por orden, durante una pila entera de papeles. Ella cambia de lado a la mitad sin avisar.
+
+**Que lleve a más.** Las piernas de ella alrededor de él, y la orden de siempre: no la suelta, y él no se mueve hasta que ella lo suelte. En el día que no se pueden separar, eso es literal.

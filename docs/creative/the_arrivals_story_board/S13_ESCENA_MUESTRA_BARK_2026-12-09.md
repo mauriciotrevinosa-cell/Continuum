@@ -58,7 +58,7 @@ He barks.
 
 She laughs, the small one, the home one, the one nobody on the third floor has ever heard, and goes back down.
 
-Her tongue touches him first. Just the tip of it, slow, and he goes harder against it, and she moans around nothing, low in her throat, as if that were exactly what she'd ordered. She does it again to make sure. Then she takes him into her mouth, slow, deeper, her hand on his hip holding him where she wants him, so that he can't move and doesn't want to.
+Her tongue touches him first. Just the tip of it, slow, and he goes harder against it, and she moans, low in her throat, as if that were exactly what she'd ordered. She does it again to make sure. Then she takes him into her mouth, slow, deeper, her hand on his hip holding him where she wants him, so that he can't move and doesn't want to.
 
 Down the link it comes up into him from her side. The weight of him on her tongue. The heat. The taste. How much she's enjoying it, which is a great deal, and which she isn't hiding, and which she wants him to feel. She isn't doing it for him. She's doing it because she wants to, because he's hers and this is one of the ways she has him, and she wants him to know that the whole time.
 

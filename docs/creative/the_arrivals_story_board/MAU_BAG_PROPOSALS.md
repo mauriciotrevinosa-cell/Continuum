@@ -134,3 +134,32 @@ Inmortalidad nerfeada (y que ni él sepa) · Bloodlust con el intent de Dabura �
 
 ### No entra (los dos)
 Maná infinito (ya lo tenía) · Creación de ítems (ya; lo que no puede hacer lo compra en el Shop) · Raphael (son Ciel y Noise) · Merciless (Arise ya es parecido) · Ratio · Predator / Beelzebuth · Velocidad completa de Okarun · Tinta.
+
+## Resolución de diferencias (Mauri, 2026-12-09)
+
+> va entonce si [inmunidad total] · no entonces [técnicas de recipiente] · va me agrad asi [Spatial Motion con Exchange]
+
+> si es que no vi en una tabla lo de cha pero si me agarda todo el bag de cha pq es un plus en su juego con la katana
+
+> no pq ya constuimos que noise los hace y divide una parte de el para amntener entocnes siento que le quitamos al peso [Body Double]
+
+> los vails si de hecho en el plan de la pelea propuse qu emau puede hacer un vail pq son un tipo de barrera lo unico que nos falat son los canticos que dan el boost de todo lo que tien y los hand signs
+
+> si o usa quicksliver cuando no tiene las dagas entocnes cambia el campo ahciendo creer que puede ser mas rapido con las dagas
+
+> si que las cree separadas y leugo las uno en una cursed techinque nueva y pues quita el individualismo la unica que dejo afuera de esto seria fuga pq eso es de shrine
+
+> beru solo usa una ves el hielo creo que es lo mas inutil que tiene tiene un chingo de cosas mas y lo de uraume con lo de jogo esta volteando el campo luego puede hacer hielo lo imbude con positive cursed energy y lo convierte en lava y al reves lo de jogo lo vuelve en hielo ya tenemos la muestra con cuando mau invirtio fuga y que beru lo tenga pued hacer que creanq ue solo la hormiga puede y no le da un buen convo
+
+- **Inmunidad total:** entra (inmune a venenos, maldiciones, estados alterados y debilitamientos; no al daño físico).
+- **Técnicas de recipiente:** no.
+- **Spatial Motion + Exchange:** entran juntas. Exchange llega al instante a donde hay sombra; Spatial Motion, a donde no la hay.
+- **Todo el bag de Cha** (Mana Smell, Sword Dance, Sword of Light, Quake of Provocation, esgrima): entra. Es un plus para su juego con la katana.
+- **Body Double:** no. Ya establecimos que Noise hace los dobles dividiendo una parte de sí; sería quitarle peso a eso.
+- **Velos (cortinas) de JJK:** entran; Mauri ya los había propuesto en el plan de la pelea, son un tipo de barrera. **Faltan y entran también: los cánticos (encantamientos que potencian todo lo que tiene) y los hand signs.**
+- **Quicksilver:** entra, con un truco: lo usa cuando no trae las dagas, y el rival cree que las dagas son las que lo hacen rápido.
+- **El fuego:** las técnicas de fuego (Ifrit con lo de Shizue, Black Flame, Hell Flare, las llamas de Jogo) **se crean por separado y luego se unen en una CT nueva**, sin individualismo. **Fuga queda fuera:** es de Shrine.
+- **Hielo de Uraume:** entra. Beru sólo usa hielo una vez; es lo más inútil que tiene. Uraume + Jogo voltean el campo: hielo imbuido con energía positiva se vuelve lava, y el fuego de Jogo invertido se vuelve hielo (precedente: cuando Mau invirtió Fuga). Que Beru también lo tenga sirve de engaño: creen que sólo la hormiga puede.
+
+**Pendientes:** manipulación de edad y apariencia (propuesta de Claude, sin respuesta) · cuerpo Dragonoid (¿para Mau o como ejemplo para Beru?) · Chaos Dragon (¿para qué en Mau?) · Degenerate (¿sí o gasto?).
+

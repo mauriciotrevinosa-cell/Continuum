@@ -319,9 +319,9 @@ He puts his hand over hers under the table.
 
 **I know,** he says. ᴹ
 
-**I love you,** says Makima, down the link, with her face perfectly pleasant above the table and Aki still looking at her. **That's an order too.** ᴹᵏ
+**You love me,** says Makima, down the link, with her face perfectly pleasant above the table and Aki still looking at her. **That's an order.** ᴹᵏ
 
-**I love you.** ᴹ
+**I love you,** says Mau. ᴹ
 
 * * *
 

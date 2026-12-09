@@ -275,3 +275,21 @@ Mauri: "resumiste mucho lo de las calcetas". Desarrollo completo, sin quitarle n
 **El sabor.** El premio a veces es otra cosa: ella comió algo mientras él no estaba. Lo besa, y con la lengua le hace adivinar qué fue. Él falla a propósito para que lo vuelva a besar, o le atina a la primera y ella se lo concede igual. Se quedan así un buen rato. Él, mega obediente y feliz.
 
 **Variaciones guardadas.** El tono vino que casi es rojo (¿lo nota?). Uno de cada color el día de una junta con el sexto piso. Uno roto en el dedo gordo que ella no ha notado y él no le dice, porque le encanta. El día que él le compra uno a ella, del Shop, de un color que no existe en este mundo.
+
+#### Los calcetines, segunda vuelta (Mauri y Claude, 2026-12-09)
+
+> ordenes de la patrona obedecerla y si ella dice que solo puede ver el calcetin y no lo de abajo no puede y ella sabra si ve y si ve no premio · y lleva apra ams · amarillos y varios colores un verde aguacate hasta se puede poenr fancy y unos con cosas y asi hasta se puede comprar ropa interior del mismo colo par amatching y asi inventa ams cosas y asi
+
+- **Ver sólo el calcetín es una orden.** No es que él escoja no mirar: la patrona dice que sólo puede ver el calcetín y no lo de abajo, y entonces no puede. Ella sabrá por el vínculo si mira. Si mira, no hay premio.
+- **El premio lleva a más.**
+- **Más colores:** amarillo, verde aguacate y los que vengan. Fancy, y con dibujitos. Y ropa interior del mismo color, a juego.
+
+**Más ideas (Claude):**
+- **Adivinar el color.** Antes de que se quite el zapato, ella le pregunta de qué color es el de hoy. Él no puede ver a través del zapato tampoco, por orden. Si falla, espera hasta la tarde. Si atina, ella se lo quita en ese momento.
+- **El juego completo de un color.** El día amarillo, él sólo sabe del calcetín. Lo de abajo, a juego, lo descubre en la noche. A partir de ahí, cada color de calcetín es una pregunta: ¿y lo demás?
+- **Los de dibujitos.** Unos con gatitos (Power diría que son de Meowy). Unos con ocho perritos en fila. Unos de Navidad, en agosto, porque le dieron risa. Unos con una palabra bordada en la planta, *Wait*, que se pone los días en que quiere que él espere hasta que ella se los quite.
+- **Los fancy.** De seda. Con un borde de encaje. Uno con un listón en el tobillo que ella le ordena desatar sin usar las manos.
+- **Los de cinco dedos.** Un día, uno de esos, por curiosidad. Él se ríe tanto que ella se ofende, y lo castiga sin premio todo el día. Al día siguiente se los vuelve a poner, porque la risa de él le gustó más que el castigo.
+- **El cambio a media jornada.** Si a mediodía se cambia de calcetines en su oficina, cuenta como una orden nueva y todo vuelve a empezar.
+- **El cajón.** En casa, Mau le ordena el cajón de calcetines por color con Construction, perfecto. Ella lo desordena cada noche para ver cuánto tarda él en volver a ordenarlo. Él tarda cada vez menos. Ella lo desordena cada vez más.
+- **Himeno lo nota.** Un día Himeno ve un calcetín verde aguacate debajo del escritorio de la jefa y abre la boca. Makima la mira. Himeno cierra la boca y sale de la oficina sin el papel que vino a dejar.

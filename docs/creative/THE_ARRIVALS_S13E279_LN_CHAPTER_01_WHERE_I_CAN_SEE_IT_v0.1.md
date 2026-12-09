@@ -5,7 +5,7 @@
 **Volume:** 89
 **Reading order:** 98
 **Source episode:** S13E279
-**Continuity state:** Thursday 7 August, day one hundred and sixty-five. The first day under the order. Morning: she wakes and finds the twenty-fourth photograph face up on his bedside table and pretends to be embarrassed about it and isn't. She sends him for breakfast from the shower. At lunch she buys a frame, plain wood, and doesn't take it home; she puts it on her desk, with the photograph of everybody in it, facing out, where anyone who comes in will see it. The Division lives under the order and finds out what it means: Power asks permission to go to the toilet, loudly, twice; Himeno tells Makima she's going down to the canteen, and then to the back stairs, and then back. At noon Denji knocks and says, very formally, that he's going to the café at the crossroads, west, and will be back by two. "Thank you for telling me." He feels strange all the way there: she knows where he is now. Mau has felt the city change since yesterday. Not Devils. People. New ones, careful ones, arriving: at the airport, at hotels in Akasaka, on a train from Osaka, at the embassy with the eagle on its letters. Like stones dropped into water, one after another, the rings spreading. "Watch," says Makima. "Don't touch. Not yet." He sends nothing. He watches. At four Kishibe comes up the back stairs with a folder under his arm and says, in the doorway, "I know who." At five Makima calls them all in. Aki, Himeno, Kobeni, Arai, Power, Denji back from the café smelling of coffee, Beam in the corridor with his head round the door, Kishibe by the desk. Mau beside her, her hand flat on his back. "Close the door," says Makima. Kishibe puts the folder on the desk, beside the framed photograph, and opens it. She finds the twenty-fourth photograph face up by the bed, then gives him the real one: over him, her hair falling round both their faces like in the picture, "You can have the real one"; at her desk at half past nine.
+**Continuity state:** Thursday 7 August, day one hundred and sixty-five. The first day under the order. Morning: she wakes and finds the twenty-fourth photograph face up on his bedside table and pretends to be embarrassed about it and isn't. She sends him for breakfast from the shower. At lunch she buys a frame, plain wood, and doesn't take it home; she puts it on her desk, with the photograph of everybody in it, facing out, where anyone who comes in will see it. The Division lives under the order and finds out what it means: Power asks permission to go to the toilet, loudly, twice; Himeno tells Makima she's going down to the canteen, and then to the back stairs, and then back. At noon Denji knocks and says, very formally, that he's going to the café at the crossroads, west, and will be back by two. "Thank you for telling me." He feels strange all the way there: she knows where he is now. Mau has watched the city change since yesterday. Not Devils. People. New ones, careful ones, arriving: at the airport, at hotels in Akasaka, on a train from Osaka, at the embassy with the eagle on its letters. Like stones dropped into water, one after another, the rings spreading. "Watch," says Makima. "Don't touch. Not yet." He sends nothing. He watches. At four Kishibe comes up the back stairs with a folder under his arm and says, in the doorway, "I know who." At five Makima calls them all in. Aki, Himeno, Kobeni, Arai, Power, Denji back from the café smelling of coffee, Beam in the corridor with his head round the door, Kishibe by the desk. Mau beside her, her hand flat on his back. "Close the door," says Makima. Kishibe puts the folder on the desk, beside the framed photograph, and opens it. She finds the twenty-fourth photograph face up by the bed, then gives him the real one: over him, her hair falling round both their faces like in the picture, "You can have the real one"; at her desk at half past nine.
 
 *When: Thursday, August 7, 1997. Home, then Public Safety headquarters. The first day of the order: nobody goes anywhere without telling her.*
 
@@ -165,15 +165,15 @@ He walks a little faster.
 
 *Thursday, all day. The city.*
 
-Mau has felt the city change since yesterday.
+Mau has watched the city change since yesterday.
 
-Since Kishibe stood in the doorway with the foreign newspapers and said *they weren't the only ones*. He felt it then, and hasn't stopped feeling it. Not Devils. He knows what Devils feel like coming into a city; they come up out of the ground or the water or the dark, out of fear, like bubbles. This isn't that.
+Since Kishibe stood in the doorway with the foreign newspapers and said *they weren't the only ones*. He started looking then, and hasn't stopped. Not for Devils. He knows what Devils look like coming into a city; they come up out of the ground or the water or the dark, out of fear, like bubbles. This isn't that.
 
 This is people.
 
 New ones. Careful ones. Arriving.
 
-He sits at his little table under the window with a report in front of him that he's been reading for an hour without turning the page, and he feels them come. Not all of them. He can't feel all of them; the city's too big and there are too many people in it, eleven million, coming and going. But some. The ones that are different. The ones that come in the way you'd come into a room you knew had something asleep in it.
+He sits at his little table under the window with a report in front of him that he's been reading for an hour without turning the page, and he watches them come. The eyes see the whole city; they always do. Eleven million people, and every one of them there for him to look at. And the legion is in the city's shadows, all of it, since the night at Sumida. What takes him the hour isn't seeing. It's sorting: going through eleven million for the ones that are different. The ones that come in the way you'd come into a room you knew had something asleep in it.
 
 At the airport, in the morning: two. Off a plane from the west. Walking through the hall with their bags like everybody else and their attention not like everybody else's at all.
 
@@ -183,7 +183,7 @@ On a train from Osaka: a woman. On her own. Very still in her seat. Very aware o
 
 At the embassy with the eagle on its letters, the third, a man who has been there since Monday, standing at a window, waiting for something.
 
-And others. Fainter. Further. Like stones dropped into a pond one after another, at the far edges of it, and the rings spreading, and spreading, and crossing each other, and all of them, if you follow them back the way they're spreading from, pointing at the same place.
+And past the city, where the eyes stop and the shadows thin out, others. On planes still in the air. In other cities, packing. He can't see those yet. He can only see where they're all looking: like stones dropped into a pond one after another, at the far edges of it, and the rings spreading, and spreading, and crossing each other, and all of them, if you follow them back the way they're spreading from, pointing at the same place.
 
 At the bridge.
 
@@ -199,7 +199,7 @@ She doesn't look up from her own report. She's reading it. Really reading it. Tu
 
 **How many?** ᴹᵏ
 
-**I don't know. I can feel some. Seven. Eight. More, further out.** He looks at his page. **They're not Devils. They're people. They've come a long way, and they know what they're looking for, and they're being very careful.** ᴹ
+**In the city, eight. I've counted. Past the city, I can't see. More coming; I can tell from where they're all looking.** He looks at his page. **They're not Devils. They're people. They've come a long way, and they know what they're looking for, and they're being very careful.** ᴹ
 
 **Where?** ᴹᵏ
 

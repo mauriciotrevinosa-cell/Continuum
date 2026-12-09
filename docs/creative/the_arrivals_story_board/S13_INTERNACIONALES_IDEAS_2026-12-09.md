@@ -1,5 +1,7 @@
 # Internacionales: ideas de Mauri (2026-12-09)
 
+> **Dirección vigente (2026-12-09, con Chat):** [S13_INTERNACIONALES_CHAT_2026-12-09.md](S13_INTERNACIONALES_CHAT_2026-12-09.md): tres botines, las tres oleadas, el underground visto por lo que hace y explorado después, Mau tomando el lugar de la División en el Infierno, el final al 15/10 y los cuarenta segundos contra Pochita. Lo de abajo (incluido el Plan A) queda como banco de ideas.
+
 Ideas para planear el arco. **No es esqueleto todavía**: el esqueleto se arma cuando Mauri termine de leer V89. Antecedentes: [intake del buff](S13_INTERNACIONALES_MAU_BUFF_INTAKE_2026-12-07.md), [bag final](MAU_BAG_FINAL_2026-12-09.md), [dirección del Monarca entero](S13_REALITY_BAG_AND_FULL_MONARCH_DIRECTION_2026-12-08.md).
 
 ## Sus palabras

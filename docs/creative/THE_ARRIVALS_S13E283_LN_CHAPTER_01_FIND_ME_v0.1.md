@@ -1,0 +1,254 @@
+# The Arrivals — Light Novel — Volume 90
+## Chapter 6 — Find Me
+
+**Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
+**Volume:** 90
+**Reading order:** 6
+**Source episode:** S13E283
+**Continuity state:** Sunday 10 August, day one hundred and sixty-eight. Their day. She wakes and hides: "Find me." He sees her through three walls, in the linen cupboard, and is ordered not to; he opens the wrong doors on purpose, badly, and in the end opens the cutlery drawer, where she can't possibly be, and she gives up and comes out laughing. In the bath she goes over his scars like an inventory and finds a "new" one, very cross with whoever did it; it's one she's known since March, and she knew it, and wanted an excuse. In the afternoon the chair is him: he holds her and doesn't let go through a whole film. At two in the morning one of the shadows dies. Not in the city: at Narita, in Chiba, past the edge, where he'd posted it on the road in from the airport. He can't see what did it. Through the shadow's last moment, before the thread goes: cold, and a great many hands, all the same, and strings. He sits up. She wakes because he did. He tells her. "Something past the edge can take my shadows apart and I can't see it." She's quiet for a long time, with her hand on the cold heart. Then: "When?" "Tomorrow." "Where?" Not at home. Somewhere that can hold him, if it has to. "The cells under the building," says Makima. "I'll have one emptied." She doesn't say yes. She says, "I'm holding you. The whole time." He doesn't tell her yet what he's going to do with the link.
+
+*When: Sunday, August 10, 1997. Home, all day. Narita, in Chiba, at two in the morning.*
+
+* * *
+
+She's gone when he wakes up.
+
+Not gone. He knows where she is before he's opened his eyes; he always does. But her side of the bed is empty and still warm, and the sheet's been pulled back over it, neatly, the way you'd cover something up, and on his pillow beside his face there's a page torn out of the notepad by the telephone.
+
+Two words. In the office hand. Very straight.
+
+*Find me.*
+
+* * *
+
+She's in the linen cupboard in the corridor.
+
+He can see her through the bedroom wall and the corridor wall and the cupboard door, which is three, sitting on the floor of the cupboard with her knees up under his shirt and a towel over her head, very still, holding her breath. Her pulse is going like a sparrow's. She's trying not to laugh.
+
+Down the link, before he's even sat up: **You don't know where I am.** ᴹᵏ
+
+It isn't a question. It's an order.
+
+**I don't know where you are,** he agrees. ᴹ
+
+**Good. Find me.** ᴹᵏ
+
+* * *
+
+He looks in the bathroom first.
+
+He doesn't need to. He does it properly: he stands in the bathroom door and looks round it slowly, at the bath and the basin and the window, and says, out loud, “Not here,” in a voice so obviously disappointed that he hears her, through three walls, put her hand over her mouth.
+
+He looks in the kitchen. Behind the door. Under the table, getting down on his knees to do it, while the old dog watches him from the rug with an expression of deep concern. He looks in the oven.
+
+**The oven,** says Makima, down the link. Very level. **You looked in the oven.** ᴹᵏ
+
+**You might have been in the oven.** ᴹ
+
+**I'm not a loaf.** ᴹᵏ
+
+He looks in the bedroom wardrobe. On the balcony. Behind the sofa, where Tiramisu is asleep and is very offended to be looked behind. He opens the shoe cupboard in the hall and looks inside it for a long time, gravely, and closes it again.
+
+Every door but one.
+
+He goes back to the kitchen.
+
+He opens the cutlery drawer.
+
+He looks into it. Forks. Spoons. The good knives. He looks at them for a long time, very carefully, as if a whole woman might be folded up behind the teaspoons, and says, out loud, thoughtfully, “Hm.” ᴹ
+
+In the linen cupboard the towel comes off her head.
+
+She comes out laughing. Not the start of it; all of it. She comes down the corridor with the towel in her hand and her hair everywhere and his shirt half off one shoulder, laughing so much she has to lean on the wall, and stands in the kitchen doorway and looks at him standing at the open drawer with a spoon in his hand.
+
+“The *spoons*,” says Makima. ᴹᵏ
+
+“You're very small,” says Mau. ᴹ
+
+She throws the towel at him. It goes through the air and stops an inch from his face, the way everything does, and hangs there, and drops.
+
+Then she crosses the kitchen and walks into him, and it doesn't stop her, because nothing of his has ever stopped her, and she puts her arms round his neck and her face in his shoulder and goes on laughing into it.
+
+“Found you,” says Mau. ᴹ
+
+“You cheated,” says Makima. ᴹᵏ
+
+“I looked in the oven.” ᴹ
+
+“You cheated *magnificently*,” she says, and bites his shoulder, not hard. ᴹᵏ
+
+* * *
+
+In the bath she does the inventory.
+
+She does it most Sundays. She sits behind him in the water with her knees on either side of him and goes over his back with her fingers, slowly, one by one, the way she'd go down a list of names. The long one, from the shoulder to the hip, she follows the whole length of, every time, as if checking that it's still the same length. Beru's teeth in the meat of his shoulder: she puts her thumb in each mark, in order. The place on his side where a blade went in at an angle. The small round ones low on his back that he's never been able to explain.
+
+Today she stops halfway down.
+
+“This one's new,” says Makima. ᴹᵏ
+
+Her voice has gone cold. Properly cold, the voice that makes Division Two take back budget requests.
+
+“Who did this,” she says. ᴹᵏ
+
+He doesn't need to look. He knows which one her finger's on. A short white line, two inches, below his left shoulder blade.
+
+“That one's old,” he says. ᴹ
+
+“It's new.” ᴹᵏ
+
+“You've known it since March.” ᴹ
+
+She doesn't say anything for a moment. Her finger stays on it. Down the link, under the cold voice, there's something else entirely, and she knows he can feel it, and she isn't hiding it.
+
+“Then I'm very angry,” she says, “with whoever did it in March.” ᴹᵏ
+
+She puts her mouth on it.
+
+She's known it since March. She found it the first week. She wanted an excuse. Down the link it's all there, plain as water: *I just wanted to.*
+
+He leans back against her and lets her.
+
+* * *
+
+In the afternoon the chair is him.
+
+They watch a film on the little television in the main room, something French she chose, where people in coats walk along a river and say things to each other that he can't follow and she can. He sits on the sofa. She sits on him. Sideways, with her legs over the arm and her head on his shoulder, and his arms round her.
+
+He goes to move once. Halfway through. To get her a drink.
+
+“No,” says Makima, without taking her eyes off the screen. ᴹᵏ
+
+He stays.
+
+He holds her through the whole of the rest of it, while the people in coats walk along the river and fall in love and out of it and one of them, at the end, gets on a train. She cries a little at the train, the way she does, with her face perfectly still and the tears coming down it, turned so he can see. He holds her a little tighter. She lets him.
+
+When it's finished she doesn't get up.
+
+“Again,” she says. ᴹᵏ
+
+“The film?” ᴹ
+
+“No,” says Makima, and turns round in his lap to face him. ᴹᵏ
+
+* * *
+
+At two in the morning one of the shadows dies.
+
+He's asleep. He doesn't sleep much, but she's made it an order on Sundays, and tonight he's under, properly, with her on him and her hand round the stone on his chain, when it goes.
+
+He feels it the way you'd feel a tooth come out.
+
+A thread. One of the thousands. Gone.
+
+He's sitting up before he knows he's awake.
+
+* * *
+
+Not in the city.
+
+That's the first thing. He knows where all of them are, all the time; it's the one thing that never goes quiet. This one wasn't in the city. It was at Narita, in Chiba, past the edge of what the eyes can see, where he put it on Thursday on the road in from the airport, to watch who came in.
+
+It's not there now.
+
+He reaches for what it last saw. The shadows hold things; that's what they're for; when one goes, there's a moment, the last one, left on the thread like a smell on a coat. He reaches for it and gets it.
+
+Cold. Not winter. A cold like a cellar, like the inside of something.
+
+Hands. A great many hands. All of them reaching at once, from all sides, out of the dark under the road. And every hand the same. The same size, the same shape, the same way of closing. As if somebody had made one hand and then made it again, and again, and again, a hundred times.
+
+And strings. Thin ones. Running back from every wrist, into the dark, the same way. Towards something he can't see, because it's past the edge, and the eyes stop at the edge, because something in his head holds them there.
+
+Then nothing. The thread's gone.
+
+* * *
+
+She's awake.
+
+She woke because he did. She's sitting up beside him in the dark with the sheet round her and her hair down, and she doesn't ask. She doesn't need to. She felt the tooth come out the same moment he did, and she felt him reach for the last thing on the thread, and she felt the hands.
+
+“The old man on the bench,” she says. ᴹᵏ
+
+“Somebody put his hands there,” says Mau. “I said. On Thursday.” ᴹ
+
+“Somebody with a great many hands.” ᴹᵏ
+
+“All the same.” ᴹ
+
+She's quiet for a moment. He watches her think. The third floor, at two in the morning, in his shirt, in the dark: the photograph of the old man in Munich, and the pigeons all facing the camera, and the boy in the fur hat, and the teacher he travels with.
+
+“How many shadows have you got outside the city?” ᴹᵏ
+
+“Eleven.” ᴹ
+
+“And you can't see any of what happens to them.” ᴹᵏ
+
+“Only the last thing. After.” ᴹ
+
+* * *
+
+He tells her.
+
+There isn't another way to say it, so he says it the plain way.
+
+“Something past the edge can take my shadows apart,” he says, “and I can't see it.” ᴹ
+
+He doesn't say the rest. He doesn't need to. It's there, laid out flat between them down the link, the way everything is now: the café, and the bench, and the boy on the pavement in the glass. The shadow under the bench that had one order and kept it. If the thing with the hands comes into the city, he'll see it. But it won't come into the city first. Careful ones don't. It'll stay past the edge and send its hands in, and pull the strings from somewhere he can't see, and he'll be standing in the middle of eleven million people watching hands come at the boy and not knowing whose they are.
+
+And the Domain. The thing that won the tournament on Friday at midnight, with Kobeni's hand all the way up. He can't build it without seeing further. He can't build half of what he'd need without seeing further.
+
+She's quiet for a long time.
+
+Then she puts her hand on his chest. Flat. On the left. Over the cold heart. The way she did yesterday on the sofa, when she said *she stays*.
+
+He feels her not say it.
+
+* * *
+
+“When?” says Makima. ᴹᵏ
+
+That's all.
+
+“Tomorrow,” he says. ᴹ
+
+She doesn't argue. He can feel how much she wants to. It's all there, under the hand on his chest: the drawer full of knives with no handles, the *through me*, the blood in his mouth from somewhere he can't remember. She wants to say *not yet* so badly it's almost a sound.
+
+She doesn't.
+
+“Where?” ᴹᵏ
+
+“Not here,” says Mau. “Not the flat. Not with the dogs.” ᴹ
+
+He thinks about it. About what's in the drawer. About what happened the last time something went off in him the wrong way round.
+
+“Somewhere that can hold me,” he says. “If it has to.” ᴹ
+
+She looks at him.
+
+“The cells under the building,” says Makima. “Under the fourth floor down. There's one they built in 1971 for something that didn't stay in it.” She takes her hand off his chest and puts it on his face instead. “I'll have it emptied.” ᴹᵏ
+
+She doesn't say yes.
+
+She says something else, very quietly, with her thumb on his cheekbone.
+
+“I'm holding you,” says Makima. “The whole time.” ᴹᵏ
+
+* * *
+
+He doesn't tell her yet.
+
+He lies back down, and she lies down on him, and puts her ear over the two hearts and her hand round the stone, and holds on to it so hard he can feel the edges of it through her fingers. He puts his hand on her back.
+
+Behind his eyes Mini Ciel sits at the edge of the city, holding it, small and quiet, and he feels her know. Feels her go very still and then, slowly, not still. Getting ready. Folding up what she can.
+
+He doesn't tell Makima what he's going to do with the link tomorrow.
+
+He knows already. He knew the moment she said *the whole time*. He knows what it's going to be like, in the cell, when the drawer opens and everything in it comes out through him; and he knows that whatever he feels, she'll feel, because there's no longer a difference in whose it is.
+
+And if she's feeling it, who's holding him.
+
+He lies there in the dark and holds her, and keeps count. Ten, outside the city now. Eight, in it. One of them on a bench at a crossroads that isn't there any more, because the boy killed him yesterday in front of a pharmacy.
+
+Seven, then. In the city.
+
+And something past the edge with a great many hands, all the same.

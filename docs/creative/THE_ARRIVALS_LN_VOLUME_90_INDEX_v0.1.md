@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 6
+**Chapter files:** 7
 
 ## Reading order
 
@@ -16,3 +16,4 @@
 | 4 | S13E282 | The Tournament | `THE_ARRIVALS_S13E282_LN_CHAPTER_01_THE_TOURNAMENT_v0.1.md` |
 | 5 | S13E282 | He Has It | `THE_ARRIVALS_S13E282_LN_CHAPTER_02_HE_HAS_IT_v0.1.md` |
 | 6 | S13E283 | Find Me | `THE_ARRIVALS_S13E283_LN_CHAPTER_01_FIND_ME_v0.1.md` |
+| 7 | S13E284 | The Cell | `THE_ARRIVALS_S13E284_LN_CHAPTER_01_THE_CELL_v0.1.md` |

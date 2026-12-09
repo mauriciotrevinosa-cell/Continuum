@@ -699,3 +699,7 @@ En este arco Mau ayuda siempre **sin ser visto** (el Stealth nuevo), aunque se l
 
 Dentro de Public Safety es *el attaché*: la gente lo conoce, lo ve en el tercer piso, le dice así. Afuera es un rumor, por los espías. Siempre se esconde de las cámaras: es imposible que aparezca en una foto o un video; si algo lo capta, sale como un borrón que parece una sombra (como el contorno vacío detrás del espejo de la embajada en V90 #2).
 
+**Las únicas fotos de Mau (Mauri, 9 dic 2026):** > las únicas fotos de él fueron con su camarita: una durmiendo, una en grupo, una de ellos y no sé cuáles otras, y la última mientras lo hacían
+
+Las únicas fotos que existen de Mau son las de la camarita de Makima (dormido, en grupo, de los dos, alguna más, y la última mientras hacían el amor). Ninguna cámara de afuera lo ha captado ni lo captará: ahí sale como un borrón de sombra.
+

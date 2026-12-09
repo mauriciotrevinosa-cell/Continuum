@@ -58,13 +58,13 @@ He barks.
 
 She laughs, the small one, the home one, the one nobody on the third floor has ever heard, and goes back down.
 
-Her tongue touches him first. Just the tip of it, slow, and he goes harder against it, and she makes a sound in her throat as if that were exactly what she'd ordered. She does it again to make sure. Then she takes him into her mouth, slow, deeper, her hand on his hip holding him where she wants him, so that he can't move and doesn't want to.
+Her tongue touches him first. Just the tip of it, slow, and he goes harder against it, and she moans around nothing, low in her throat, as if that were exactly what she'd ordered. She does it again to make sure. Then she takes him into her mouth, slow, deeper, her hand on his hip holding him where she wants him, so that he can't move and doesn't want to.
 
 Down the link it comes up into him from her side. The weight of him on her tongue. The heat. The taste. How much she's enjoying it, which is a great deal, and which she isn't hiding, and which she wants him to feel. She isn't doing it for him. She's doing it because she wants to, because he's hers and this is one of the ways she has him, and she wants him to know that the whole time.
 
 His hand goes into her hair. She lets it. She lets him hold her head there, lightly, and hums, because she can feel what that does to him from both sides at once.
 
-He says her name. Out loud. She takes him deeper.
+He says her name. Out loud. It comes out as half a groan. She takes him deeper, and moans around him, and feels him twitch at that.
 
 When he comes she doesn't stop, and she doesn't look away. She looks up at his face the whole time, watching what it does, with her eyes very steady and her mouth on him, and she swallows. All of it. Slowly. And down the link he feels her file it, the way she files everything she means to keep:
 
@@ -128,7 +128,7 @@ He goes slower.
 
 “Not that slow,” she says, and her heel thumps his back, and he can feel her trying not to laugh and losing. ᴹᵏ
 
-He finds the pace she wants by feeling her want it, and keeps it. Her hand comes off the counter and into his hair. Her other hand knocks the tea caddy over and she doesn't notice. Her hips start moving against his mouth, small, then not small, and he puts both hands under her thighs and holds her there, the way she held him in the hall, so she can't move and doesn't want to.
+He finds the pace she wants by feeling her want it, and keeps it. Her hand comes off the counter and into his hair. Her other hand knocks the tea caddy over and she doesn't notice. She's moaning now, not trying to be quiet, the dogs and the neighbours be damned. Her hips start moving against his mouth, small, then not small, and he puts both hands under her thighs and holds her there, the way she held him in the hall, so she can't move and doesn't want to.
 
 She comes with her hand fisted in his hair and her legs locked round him, shaking, saying something that isn't a word. He feels her thighs tremble against his ears. He feels it go through her down the link, long, rolling, coming up from where his mouth is and going all the way out to her fingers and her toes in the yellow socks, which curl.
 
@@ -142,7 +142,7 @@ Her voice is rough. Her eyes are shut.
 
 “Again,” she says. “I didn't say you could stop.” ᴹᵏ
 
-He doesn't stand. He reaches up instead. He gets his hand under her blouse, under the white shirt she wore to three meetings today, and up, flat on her breast, and feels her breathe out under his palm, all at once, as if she'd been holding it. Her nipple's hard against his hand. He rolls it under his thumb and she makes the sound again.
+He doesn't stand. He reaches up instead. He gets his hand under her blouse, under the white shirt she wore to three meetings today, and up, flat on her breast, and feels her breathe out under his palm, all at once, as if she'd been holding it. Her nipple's hard against his hand. He rolls it under his thumb and she moans, soft and broken, and arches into his hand.
 
 And he goes again.
 
@@ -186,7 +186,7 @@ She can feel him pulsing inside her. He can feel her feel it. Neither of them sa
 
 Then she kisses him, and tastes herself on his mouth, and pulls him in deeper with her legs, and he starts to move.
 
-It's slow, at first, because the counter's at exactly the right height and he wants to feel every inch of it from both sides. Her arms round his neck. Her forehead against his. Her blouse open, her breasts against his chest, her tie caught between them. Every stroke he feels going into her, and feels her feel it, full and slow and deep, and she makes a small sound each time, against his mouth, like a word she keeps starting and not finishing.
+It's slow, at first, because the counter's at exactly the right height and he wants to feel every inch of it from both sides. Her arms round his neck. Her forehead against his. Her blouse open, her breasts against his chest, her tie caught between them. Every stroke he feels going into her, and feels her feel it, full and slow and deep, and she moans each time, softly, against his mouth, like a word she keeps starting and not finishing.
 
 “Harder,” she says, after a while. ᴹᵏ
 
@@ -256,7 +256,7 @@ He kneels up behind her. He puts both hands on her hips, and she pushes back int
 
 He goes into her slowly. Inch by inch.
 
-She makes a sound into the pillow he's never heard from her. Low. Long. Surprised.
+She moans into the pillow, a sound he's never heard from her. Low. Long. Surprised.
 
 “*Deeper*,” she says. ᴹᵏ
 
@@ -268,7 +268,7 @@ She reaches back again and finds his wrist and puts his hand flat on the small o
 
 He doesn't.
 
-It isn't slow this time. She doesn't want it slow, and he can feel that she doesn't, and he gives her what she wants. Her hands in the sheet. Her face in the pillow. Her back arching under his palm. The sound of it in the room, and her breath, and the bed. She pushes back to meet him every time and says his name into the pillow, over and over, and then just *yes*, and then nothing at all.
+It isn't slow this time. She doesn't want it slow, and he can feel that she doesn't, and he gives her what she wants. Her hands in the sheet. Her face in the pillow. Her back arching under his palm. Her moans in the room, getting higher, and his breath, and the bed. She pushes back to meet him every time and says his name into the pillow, over and over, and then just *yes*, and then nothing at all.
 
 He leans down over her, chest to her back, and puts his mouth on the back of her neck where the chain is, and his other hand round in front of her, down, between her legs, and touches her there while he moves. She goes up off the pillow on her hands. Her whole body goes tight.
 

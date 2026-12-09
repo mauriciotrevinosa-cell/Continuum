@@ -190,3 +190,5 @@ Siempre dejar la pose clara para que se pueda imaginar: dónde está cada uno (c
 > yo digo que no medio siempre al tope y eso tmb va para el foreplay con todo lo descriptivo que puedas he gets harder she gets wet she feels him in his mouth twitch y asi
 
 Cada escena íntima va al tope de la línea acordada, nunca a medias, y el foreplay igual de descriptivo que el acto: cuerpo, sudor, sonidos, ritmo, pose clara, actos dichos sin rodeos (oral, pies, pezones, lengua), señales de excitación dichas claras ("he gets harder", "she's wet", "she feels him twitch in her mouth"), "inch by inch", "deeper", "pulsing inside her", varias rondas, órdenes de ella. Fuera: vocabulario gráfico de genitales (cock, clit, etc.) y la mecánica anatómica paso a paso; eso, si se quiere, va con Chat.
+
+Gemidos (Mauri, 2026-12-09): moan, groan, gasp, whimper, dichos así, sin esconderlos tras "makes a sound". Los dos.

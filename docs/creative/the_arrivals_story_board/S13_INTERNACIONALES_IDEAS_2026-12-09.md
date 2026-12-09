@@ -79,3 +79,18 @@ El medio y el final ya existen: [Arco de los internacionales, armado con Mauri 2
 - **Mini Ciel:** se lo quita para tener los Six Eyes a todo su potencial. El problema es que ya no tiene filtro.
 - **El final tiene forma, pero no está completo** (Mauri): la secuencia del Infierno a Pochita y la recuperación se vuelve a armar con cuidado.
 - **Lo que de verdad falta es el medio completo.** El canon da unos tres días; queremos dos meses, veinte veces más. Se arma con estrategia, trucos y todo. El final queda: pelea en la barrera, 1 vs 1 contra Pochita, colapso, recuperación, y el arco acaba cuando Mau ya se puede mover.
+
+## Tercera ronda (Mauri, 2026-12-09)
+
+> No con franquicias me refiero que podemos meter a john wick solo le ponemos Agustín o una cosa así vaya
+> Meter a soy x family oye pero eso significa que Mau mataría a yor pero me gusta
+> Fak una asociación de asesinos peor como la meteríamos o pq solo hemos vivido en el mundo de devils y aparte nos permite aún tener el underground
+> Ósea pq la has según esto está regida por gobiernos entonces hay dos botines
+> No lo sé los pedazos es cuando sale para la mega pelea la carrera del gun devil es después de este arco hacia yr 2
+> Y estás metiendo una semana en el infierno nonono osea el está ahí de que por 20 mins se emouta darkness no le hace nada hace la ruptura y luego está la pelaea
+
+- **Franquicias = personajes prestados con otro nombre.** Por ejemplo, un John Wick que aquí se llama Agustín, o algo así.
+- **SPY x FAMILY:** le gusta, aunque significa que Mau mataría a Yor.
+- **Una asociación de asesinos:** le gusta, porque nos deja tener el underground. Falta resolver cómo meterla, si hasta ahora sólo hemos vivido en el mundo de los Devils. Si la asociación está regida por gobiernos, **hay dos botines**.
+- **Los pedazos del Gun Devil** salen cuando viene la mega pelea, no a media semana. **La carrera por el Gun Devil es después de este arco, hacia el año 2.**
+- **El Infierno no es una semana.** Mau está ahí unos 20 minutos y se encabrona. Darkness no le hace nada. Hace la ruptura y luego viene la pelea.

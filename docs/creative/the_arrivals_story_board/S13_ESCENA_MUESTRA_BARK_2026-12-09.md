@@ -32,7 +32,7 @@ She takes his glasses off first. Folds them. Puts them on the shelf by the door,
 
 “You had your foot on me at lunch.” ᴹ
 
-“I know.” She strokes him once, slowly, base to tip. “I wanted to see if you'd say anything.” ᴹᵏ
+“I know.” She strokes him once, slowly, all the way. “I wanted to see if you'd say anything.” ᴹᵏ
 
 “I didn't.” ᴹ
 

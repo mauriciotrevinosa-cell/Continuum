@@ -16,7 +16,7 @@ La intimidad es lo más abierto que una persona puede hacer con otra. Por eso nu
 > ni que merecia ella es el control devil y debe controlar por el bien de los humanos y un devil nos e merece anda pro eso ella lo dice y es lo que mau desde matsushima lelva quitandole de su cabeza no con brain wash sino estando ahi cada dia demostrandole lo que le dijeron toda su vida que esta mal que alguien si es su igual no arriba no abajo igual no es una obsecione s un amor y por eso duele tanto cuandoella lo intenta alejar pq es ella creyendo todo loq ue le dijeron que es verdad
 
 - Toda su vida le dijeron que no merecía nada: es el Control Devil, tiene que controlar por el bien de los humanos, y un Devil no merece nada. El gobierno la trató como arma. Ella misma lo dice.
-- Desde Matsushima, Mau le está quitando eso de la cabeza. No con un lavado de cerebro: estando ahí cada día y demostrándole que lo que le dijeron está mal. Que alguien sí es su igual, ni arriba ni abajo. Que no es una obsesión: es amor.
+- Mau le está quitando eso de la cabeza desde antes de febrero, desde el principio. (Matsushima es donde ella se echó la culpa, no donde empezó.) No con un lavado de cerebro: estando ahí cada día y demostrándole que lo que le dijeron está mal. Que alguien sí es su igual, ni arriba ni abajo. Que no es una obsesión: es amor.
 - Por eso duele tanto cuando ella intenta alejarlo: es ella creyendo que todo lo que le dijeron es verdad.
 - Como no tuvo infancia y nadie la quiso, no sabe cómo sentir. Por eso se chifla, hace berrinches y pucheros: está descubriendo algo que le dijeron que no tenía. Los dos lo están descubriendo y les encanta.
 

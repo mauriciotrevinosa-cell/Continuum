@@ -72,7 +72,7 @@ El True Dragon de presión lo construyó Noise a partir de la memoria de Rimuru 
   - **Veldora.**
 - **El destripador** (el dragón del Arquitecto que le abrió el abdomen en S11E63, levantado en S11E64 con "Later") recibe **el True Dragon de presión** que Noise construyó para la pelea contra Kamish. Sale del cuerpo de Mau y queda en la sombra.
 - **Por qué:** así se cierran los dragones que se quedaron guardados sin salir nunca. Como las sombras son parte de Mau, las formas se quedan y le quitan presión a las paredes.
-- **Por cotejar:** en la prosa de la Walpurgis (S10E25–E27) Velzard no aparece nombrada ni descrita. Hay que decidir si se agrega un momento donde Mau la ve, o si la vio de otra forma.
+- **Velzard en la Walpurgis:** sí estaba (Mauri: "eso es un error nuestro"). Agregada en [S10E26, *The Empty Line*](../THE_ARRIVALS_S10E26_LN_CHAPTER_01_THE_EMPTY_LINE_v0.1.md): maid de Guy que le sirve el vino con escarcha; los ojos de Mau ven al True Dragon bajo la forma, Ciel le dice que no la mire y Noise ya guarda el modelo.
 
 ## Preguntas abiertas
 

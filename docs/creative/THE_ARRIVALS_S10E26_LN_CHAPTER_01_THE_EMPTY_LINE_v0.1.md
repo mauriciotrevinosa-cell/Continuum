@@ -5,11 +5,19 @@
 **Volume:** 63
 **Reading order:** 15
 **Source episode:** S10E26
-**Continuity state:** B+171 morning. Walpurgis asks about responsibility for use of Mau's name. He distinguishes actual road safety from accepting office.
+**Continuity state:** B+171 morning. Walpurgis asks about responsibility for use of Mau's name. Velzard is at the table as Guy's maid; Mau's eyes see the True Dragon under the shape and Noise keeps the model. He distinguishes actual road safety from accepting office.
 
 *When: Rimuru sits down, the chair on his left has a name in front of it and the chair on his right has a clean piece of paper.*
 
 Mau takes the one on the right. Guy looks at him over the rim of his glass. Nobody asks him to move.
+
+Somebody fills the glass before it's empty. A maid, standing behind Guy's chair in black and white, with her hands folded at her waist and hair so pale it's nearly blue. She doesn't look at the map. She doesn't look at anybody. The wine she pours has a skin of frost on it by the time it settles, and the air round Guy's chair is the air of a winter morning.
+
+Mau's eyes go past the apron and the folded hands before he can stop them, and find what's under them: something enormous, coiled down tight into the shape of a woman the way you'd pour a glacier into a teacup. Old. Older than anyone at the table, except perhaps the man she's pouring for.
+
+**Dragon,** says Ciel, very quietly. **A true one. Don't stare.** ᶜ
+
+He doesn't. He looks at the map. But Noise has already started keeping it.
 
 The map has been weighted at its corners with whatever was at hand. One corner is held down by a brass seal. On the road that goes east from the quarry, a line stops at a fork. Mau knows the fork. If you go too far left there, you end up at a mill where a woman dries washing right across the road.
 

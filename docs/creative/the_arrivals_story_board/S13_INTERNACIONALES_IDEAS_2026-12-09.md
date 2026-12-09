@@ -31,3 +31,14 @@ Ideas para planear el arco. **No es esqueleto todavía**: el esqueleto se arma c
 - **Mini Ciel:** confirmar en qué estado está en Reality antes de "quitarlo" (en la línea de la casa se rompió en V87 #12 bajo Halloween).
 - **Seis Ojos y Denji:** Mau ve a Denji pasarle las notas a Kishibe, siempre. Seguirle el juego tiene que leerse como elección, no como que no se dio cuenta.
 - **Escribir con build-up**, no como dictado ([seeds, not dialogue]).
+
+## Cómo se une con lo que ya estaba armado
+
+El medio y el final ya existen: [Arco de los internacionales, armado con Mauri 2026-12-03/04](S13_REALITY_DEVIL_MAU_MAKIMA_2026-11-30.md#arco-de-los-internacionales-armado-con-mauri-2026-12-0304) (oleadas, tres bandos, Santa, el Infierno, los dos votos, Pochita, el después). Estas ideas son **el arranque** que va antes. Puntos de unión por revisar al armar el esqueleto:
+
+- **Punto de partida:** el plan viejo arrancaba en V89 #92 (Kishibe abre la carpeta el 1 de agosto). Ahora el texto llega a #98 (7 de agosto), y el detonante es la amenaza de Mau a los jefes (*This Wasn't Fun*, 5 de agosto) → reunión forzada con los americanos.
+- **"Mau es un rumor" sigue para el mundo.** La revelación es sólo al equipo (Kobeni, Himeno, Aki, Arai, Denji, Power). El foco del medio sigue siendo Denji y Reze, y la pelea de Mau es el cierre.
+- **El bag nuevo contra el límite de dos técnicas.** El plan dice Limitless + Shrine y que con tres le revienta el cerebro, y la masterclass contra Pochita va al ~10 %. El bag crece, pero ese límite y esa decisión siguen.
+- **Quitar Mini Ciel antes de las oleadas.** Encaja: compra tiempo en la semana de preparación. Revisar cómo cambia los "24/7 sin dormir" del medio.
+- **Ya estaban guardados para este arco:** la bitácora de Ciel ("el sujeto no está bien") y el chiste de Noise "busy".
+

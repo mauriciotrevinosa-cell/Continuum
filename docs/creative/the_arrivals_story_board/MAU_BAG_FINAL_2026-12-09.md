@@ -109,8 +109,8 @@ Junta lo que ya tenía (✔ en la [lista de todo](MAU_BAG_FULL_LIST.md)) con lo 
 | Dragón de V43 n.º 2 | Modelo de **Velzard** (hielo, deceleración) |
 | El destripador (dragón del Arquitecto, S11E63–64) | **True Dragon de presión**, que sale del cuerpo de Mau |
 | Kamish | **El poder de destrucción propio de los otros tres dragones** (los dos de V43 y el destripador). Mau se lo mueve a Kamish **para hacerles espacio a los True Dragons** en esos tres. Kamish pasa de poder arrasar una costa a poder destruir un país entero: un monstruo (Mauri, 2026-12-09) |
-| Kaisel | Sin cambios: el chiquito y veloz |
-| Lantern | Sin cambios: Lantern es Lantern |
+| Kaisel | Sin cambios: el veloz. Chico comparado con Kamish, los dos de V43 y el destripador |
+| Lantern | Sin cambios: Lantern es Lantern. También chica comparada con ellos |
 | Beru | Su propio bag, curación incluida; también tiene hielo, como engaño |
 | Noise | **Degenerate**: él decide cómo integrarlo |
 

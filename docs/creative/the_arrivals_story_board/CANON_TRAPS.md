@@ -677,3 +677,6 @@ Mau conserva el entorno en grises; Yuka sigue siendo la excepción en color. V35
 - **Mau y Makima nunca se han enojado (Mauri, 2026-12-09).** El 28 de julio fue una confusión y salieron lastimados; enojo, nunca. No escribirlos enojados uno con el otro.
 - **Lo que le dijeron a Makima (Mauri, 2026-12-09).** Toda su vida: que es el Control Devil, que controla por el bien de los humanos, que un Devil no merece nada; el gobierno la trató como arma. Mau se lo quita de la cabeza desde antes de febrero (Matsushima es donde ella se echó la culpa), estando ahí cada día, no con lavado de cerebro: es su igual, ni arriba ni abajo; amor, no obsesión. Cuando ella lo intenta alejar, es ella creyendo que lo que le dijeron es verdad. Detalle en la [guía de intimidad](S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md).
 
+## Ojos en el Monarch's Domain (Mauri, 9 dic 2026)
+
+Cuando Mau activa el Monarch's Domain, sus ojos pasan del azul océano a un violeta brillante, con luz propia como los ojos de los soldados de sombra (brillo, no fuego). Fuera del Domain, azul. Ayudar sin ser visto: velo de cielo cuando se lo piden (lo ven solo los que él elige); Stealth cuando nadie lo pidió (no lo ve nadie).

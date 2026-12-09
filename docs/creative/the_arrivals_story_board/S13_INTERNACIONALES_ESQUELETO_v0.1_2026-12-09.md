@@ -62,6 +62,22 @@ Día a día con Mau y Makima. La División, la cacería y el rumor se cuentan de
 
 Denji ahora es el informante de Kishibe, quizá porque son compas; pero Kishibe tiene otros planes. La libreta va a Kishibe; Mau y Makima lo saben y lo dejan correr.
 
+## Después de la celda (Mauri, 2026-12-09)
+
+> me gusta que lit parece que no esta haciendo nada pero con los six eyes anda moldeando el dominio y eso y parece un loco en metafetamina diciendo canticos ahciendo simbolos jajajajajaj pero no me gusta que los practique tantito antes del full dominio de llos por su habilidad
+
+- Construir el Dominio y el bag: por fuera parece que no hace nada; por dentro, con los Six Eyes, lo está moldeando. Y a ratos parece un loco en metanfetamina: cánticos en voz alta, sellos con las manos, en la oficina, en la cocina. Comedia.
+- Duda abierta sobre "no me gusta que los practique tantito antes del full dominio": preguntado a Mauri si quiere que los domine casi de inmediato (por su habilidad de ver una vez) o que sí practique un poco antes.
+
+> tal ves mantenemos lo de sky limitless pq lo piden directamente y a veces no y ahi usames el nuevo stealth asi uno es para que nadie nadie lo vea y otro e spara los que quiere que lo vean y otros no y algo que me mamaria es que cuando active el monarchs domain sus ojos se vyayan a un violeta brillante ose abrilla como los ojos de los soldados tal ves no como fuego pero me entiendes de un azul como el oceano a un violeta
+
+- Ayudar a otras divisiones: dos modos. El velo de cielo (Limitless) cuando se lo piden directamente: lo ven los que él quiere, los demás no. El Stealth nuevo cuando nadie lo pidió: nadie, nadie lo ve.
+- Monarch's Domain activo: sus ojos pasan del azul de océano a un violeta brillante, con luz propia como los ojos de los soldados; no fuego, brillo.
+
+> uffff woof woof que me diga ladre y yo me arrastro
+
+- Intimidad: Makima le dice "ladra" y él se arrastra. Juego de ella mandando (dice por favor, pero manda), cariñoso, de los dos; él lo pide tanto como ella.
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

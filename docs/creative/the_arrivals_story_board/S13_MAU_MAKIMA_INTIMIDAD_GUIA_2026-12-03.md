@@ -1,7 +1,11 @@
 # Mau y Makima: guía de intimidad (Reality)
 
-**Fecha:** 2026-12-03. **Para:** Claude y Chat, antes de escribir cualquier escena íntima de Mau y Makima en Reality. **Actualizada:** 2026-12-04.
+**Fecha:** 2026-12-03. **Para:** Claude y Chat, antes de escribir cualquier escena íntima de Mau y Makima en Reality. **Actualizada:** 2026-12-09.
 **Origen:** Mauri pidió más picante y menos vainilla ("son dos adultos, no hay necesidad de tenerlo vainilla"). Chat señaló que el foreplay de Claude se repetía. Se midió V89 y se confirmó: "slowly, the..." aparece 23 veces, "with the window open" 17, "tag in her fist" 8, "ear on his heart" 7, y "la jala de la cadena" sale en ocho capítulos.
+
+## Dirección de pareja y escenas guardadas (Mauri, 2026-12-09)
+
+Makima dirige, toma la iniciativa, reclama a Mau y también decide cómo quiere consentirlo. Mau le sigue el juego por gusto y la chifla. Esta etapa admite juegos que duren un rato, encuentros que se centren en un solo gusto y ratos largos en los que vuelvan a buscarse. En el [banco de ideas de intimidad](S13_MAU_MAKIMA_INTIMIDAD_IDEAS_2026-12-09.md) quedan guardados los ejemplos aprobados de esta conversación y las variantes nuevas. Es material para su relación y se puede usar donde encaje.
 
 ## Qué es la intimidad aquí (Mauri, 2026-12-03)
 
@@ -38,7 +42,7 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
 
 **Makima**
 - **Marcar el paso.** Le gusta empezar y decidir el ritmo, "como si corrigiera su trabajo". Pero lo que la desarma es cuando él toma la iniciativa y ella decide seguirle el juego.
-- **Las órdenes como juego.** En la cama sus "órdenes" son pedidos ("Closer", "Again", "Don't stop", "Tell me where you want me"). Después del 28 de julio sabe la diferencia entre ordenar y pedir, y pedir la excita más.
+- **Las órdenes como juego.** Ordena siempre, en la cama también ("Closer", "Again", "Don't stop", "Tell me where you want me"). Con Mau nunca funcionan como Control; él las cumple porque quiere, y sólo le ha dicho que no una vez (el 28 de julio). Ese es el juego, y el 28 de julio no lo cambió (Mauri, 2026-12-09; ver CANON_TRAPS).
 - **Provocar su calma.** Le encanta romperle la compostura: sentarse en él y sentir cómo responde su cuerpo, y decírselo ("Somebody's happy", "Someone liked that"). Ganarle.
 - **Posesiva.** "Mine", la marca, revisar que es suyo. Celos que se vuelven deseo.
 - **Lugares establecidos.** La nuca (es "para después"), el cabello suelto, que le desabroche el cierre o el obi, que la cargue.

@@ -107,3 +107,17 @@ El medio y el final ya existen: [Arco de los internacionales, armado con Mauri 2
 - **Nada de la JAA:** es gubernamental. Va el modelo del Continental, **independiente**.
 - **La duración no se fuerza.** Si tiene que ser más corto que dos meses, que lo sea.
 - **"Otras franquicias" quería decir fuera del anime:** películas, libros, juegos. Prestados y con otro nombre.
+
+## Plan A (propuesta de Claude, guardada; no decidida)
+
+Mauri (2026-12-09): "guarda esto como plan A y arrancamos mañana con lo que te di; son buenas ideas, pero siento que ya te enjuagaste y perdimos el hilo." Se guarda tal cual para consultarlo. **Mañana se arma el medio desde las ideas de Mauri y el canon**, no desde aquí.
+
+**El Continental, independiente.** No lo rige ningún gobierno. Reglas: nadie trabaja dentro; se paga con monedas de oro; hay markers (deudas que no se pueden romper sin castigo, parecidas a votos vinculantes); existe el excomulgado. Se paga por dos cosas: el corazón de Chainsaw y la información sobre Mau. Escena posible: Mau entra un día a tomarse un café y todo el lugar se congela, porque nadie sabe si las reglas aplican a algo como él. Kishibe lo conoce de sus años de cazador y se lo explica al equipo.
+
+**Arquetipos fuera del anime, prestados y con otro nombre** (ningún nombre real; nada de "Agustín"):
+- Por Denji: el retirado que vuelve obligado por un marker (John Wick); el de la moneda que no negocia (Chigurh); la novia de la venganza que viene por otra persona de la lista (*Kill Bill*); el del código de barras que nadie ve llegar (Agente 47).
+- Por Mau, sólo a observar: el agente que sospecha que algo del mundo no cuadra (Bourne; encaja con las costuras del Reality Devil); el espía elegante que se toma un trago con Mau para medirlo (Bond).
+
+**SPY x FAMILY, si entra:** Yor y Twilight sólo observan, cada uno por su lado, sin saber del otro. Nadie muere.
+
+**Orden tentativo, sin duración fija:** arranque (los americanos, la División 4, la revelación, el pudín, el torneo, Mini Ciel, convulsiones) → llegadas y muerte de los invencibles → el que cree que leyó el juego → el underground (el Continental, el precio por Denji, Quanxi esperando) → Santa y sus muñecos; Mau con la de verdad → los que llegaron tarde; Japón se une → oleada 3, los que esperaron → el Infierno (20 minutos), los dos votos, la barrera, los pedazos del Gun Devil, Pochita, colapso y recuperación.

@@ -277,7 +277,7 @@ It misses again.
 
 “*Mau*.” ᴹᵏ
 
-She's never once in five months not known where he is. Not across the city, not across the sea, not in the next room. She's been inside him since July. And now there's a door shut where he used to be, and on the other side of it his heart is missing beats, and she can't tell, she can't *tell*, whether the next one is going to come.
+She has known where he is every minute since July. Across the city, across the sea, in the next room. She's been inside him. And now there's a door shut where he used to be, and on the other side of it his heart is missing beats, and she can't tell, she can't *tell*, whether the next one is going to come.
 
 He sees her face, sideways, against his neck. White. Her mouth moving.
 

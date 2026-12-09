@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 10
 **Source episode:** S13E287
-**Continuity state:** Thursday 14 August, day one hundred and seventy-two. The first day back. He wakes at five to her already awake, watching him breathe, with her hand on his chest counting; she won't let him get up until she's counted a hundred. She dresses in front of him on purpose: a skirt, not trousers, for the first time at work since March, and black knee socks, thin, from a drawer he's never seen her open; "So I can feel you through them." No glasses: they're still on the floor of the cell. Kobeni is waiting at the lift at eight with them in both hands, cleaned, in a handkerchief; she went down at seven to fetch them and didn't tell anyone. The third floor with its cracked windows. Makima keeps her feet in his lap under the desk all morning while she signs nine days of paper; he rubs them through the socks, and she doesn't look at him once. The Domain: he sits on the sofa apparently doing nothing for two hours, building it behind his eyes, and then, without noticing, starts muttering in a language nobody knows and making signs with his hands, and Himeno asks Makima if he's all right, and Makima says, "He's working." He hands Himeno a coffee from across the room with a hand that isn't there; she goes white and says "like Ghost," and then laughs, and then has to go to the toilet for a while; he lends her one of the hands for the afternoon, to hold her cigarette. A meeting with Aki at two: Makima makes Mau sit on the floor under her desk, out of sight, with her feet in his lap and his hands on her calves, and runs the whole meeting with her thighs pressed round his shoulders. Aki never knows. Division 2 in Nerima, a school, three hunters cornered: nobody asks, so he uses the new Stealth and sends shadows, which save all three and terrify them; one of them quits by evening. Denji gives Kishibe the notebook at the bus stop; Mau watches Kishibe read the page about the cell and not turn it for a long time. Lunch upstairs, door locked, his head in her lap. "I love you." At six she says, "Home. Now." In the car she keeps her feet in his lap and doesn't say a word, and down the link she's been thinking about one thing since five in the morning.
+**Continuity state:** Thursday 14 August, day one hundred and seventy-two. The first day back. He wakes at five to her already awake, watching him breathe, with her hand on his chest counting; she won't let him get up until she's counted a hundred. She dresses in front of him on purpose: a skirt, not trousers, for the first time at work since March, and black knee socks, thin, from a drawer he's never seen her open; "So I can feel you through them." No glasses: they're still on the floor of the cell. Kobeni is waiting at the lift at eight with them in both hands, cleaned, in a handkerchief; she went down at seven to fetch them and didn't tell anyone. The third floor with its cracked windows. Makima keeps her feet in his lap under the desk all morning while she signs nine days of paper; he rubs them through the socks, and she doesn't look at him once. The Domain: he sits at the little table under the window apparently doing nothing for two hours, building it behind his eyes, and then, without noticing, starts muttering in a language nobody knows and making signs with his hands, and Himeno asks Makima if he's all right, and Makima says, "He's working." He hands Himeno a coffee from across the room with a hand that isn't there; she goes white and says "like Ghost," and then laughs, and then has to go to the toilet for a while; he lends her one of the hands for the afternoon, to hold her cigarette. A meeting with Aki at two: Makima makes Mau sit on the floor under her desk, out of sight, with her feet in his lap and his hands on her calves, and runs the whole meeting with her thighs pressed round his shoulders. Aki never knows. Division 2 in Nerima, a school, three hunters cornered: nobody asks, so he uses the new Stealth and sends shadows, which save all three and terrify them; one of them quits by evening. Denji gives Kishibe the notebook at the bus stop; Mau watches Kishibe read the page about the cell and not turn it for a long time. Lunch upstairs, door locked, she falls asleep curled in his lap in his chair. "I love you." At six she says, "Home. Now." In the car she keeps her feet in his lap and doesn't say a word, and down the link she's been thinking about one thing since five in the morning.
 
 *When: Thursday, August 14, 1997. Home, then the third floor all day. Two weeks into the hunt; nobody has made a second move since Saturday.*
 
@@ -177,7 +177,7 @@ Makima reads the note. Then she puts it in her drawer.
 
 She sits down and picks up her pen and starts on *Urgent*.
 
-He sits on the sofa by the window, where he always sits, with a report on his knee.
+He sits at the little table under the window, where he always sits, with a report in front of him.
 
 She doesn't look up.
 
@@ -291,11 +291,11 @@ She signs something.
 
 Lunch is upstairs.
 
-She locks the door at half past twelve, which is to say at one, because of the chanting. She doesn't let him go down. He doesn't ask to. The food comes out of the Shop, on the low table by the sofa: cold soba from a place in Kanda that the Shop learned about on Tuesday, when Noise read the menu on the wall through the window of a taxi on the way to the hospital to fetch Arai's shirt; and grilled eel, and a peach, cut.
+She locks the door at half past twelve, which is to say at one, because of the chanting. She doesn't let him go down. He doesn't ask to. The food comes out of the Shop, on the little table under the window: cold soba from a place in Kanda that the Shop learned about on Tuesday, when Noise read the menu on the wall through the window of a taxi on the way to the hospital to fetch Arai's shirt; and grilled eel, and a peach, cut.
 
 She eats half of it.
 
-Then she lies down on the sofa with her head in his lap, which she has never done at the office, and puts her stockinged feet up on the arm, and looks up at him.
+Then she gets up, and comes round the little table, and sits down in his lap. Sideways, in his chair, curled, with her stockinged feet tucked up on the edge of the table and her head on his shoulder, and looks up at him.
 
 He looks down at her.
 
@@ -303,13 +303,13 @@ He looks down at her.
 
 “You held me.” ᴹ
 
-“I held you,” she agrees. “I couldn't lie down on you. I couldn't put my head here and have you look at me.” She reaches up and takes his glasses off, and folds them, and puts them on her own chest. “There. Like that. Look at me.” ᴹᵏ
+“I held you,” she agrees. “I couldn't sit on you. I couldn't put my head here and have you look at me.” She reaches up and takes his glasses off, and folds them, and puts them on her own chest. “There. Like that. Look at me.” ᴹᵏ
 
 He looks at her.
 
 Without the glasses he sees all of her. Every lash. The pulse under her jaw. The rings in her eyes, so close he can count them. Her breath going in and out. Her heart, under the white blouse, under his glasses, beating a little fast.
 
-She can feel him see her. She lies there and lets it go through her.
+She can feel him see her. She stays there and lets it go through her.
 
 “I love you,” says Makima. ᴹᵏ
 
@@ -319,9 +319,9 @@ She can feel him see her. She lies there and lets it go through her.
 
 He says it again. She closes her eyes.
 
-He puts his hand on her hair. She turns her face into his thigh, into the cloth of his trousers, and breathes, and stays there, and down the link it's all the way down to the floor of her: the two days, the dark, the counting, and under it now, finally, settling, like silt after a flood. *He's here. He's here.*
+He puts his hand on her hair. She turns her face into his neck, into his collar, and breathes, and stays there, and down the link it's all the way down to the floor of her: the two days, the dark, the counting, and under it now, finally, settling, like silt after a flood. *He's here. He's here.*
 
-She falls asleep. In the office. At a quarter past one on a Thursday, with the door locked and a Deputy Director's file unread on her desk, and her head in his lap and his glasses on her chest.
+She falls asleep. In the office. At a quarter past one on a Thursday, with the door locked and a Deputy Director's file unread on her desk, and her head on his shoulder and his glasses on her chest.
 
 He doesn't move for forty minutes.
 
@@ -373,13 +373,13 @@ He watches all three of them walk out of the school into the sunlight, very slow
 
 He didn't mean to frighten them. He doesn't know how not to, yet. That's another thing for the list.
 
-On his lap Makima sighs in her sleep and turns her face further into his leg.
+In his lap Makima sighs in her sleep and turns her face further into his neck.
 
 * * *
 
 She wakes at two and knows at once.
 
-She opens her eyes and lies still with her cheek on his thigh and doesn't say anything, and he feels her go through it in the link: Nerima, the school, the gym, the three on the gallery, the shadows standing up. She takes it out of him the way she takes everything, without asking, all at once, and lies there with it.
+She opens her eyes and stays still with her cheek on his shoulder and doesn't say anything, and he feels her go through it in the link: Nerima, the school, the gym, the three on the gallery, the shadows standing up. She takes it out of him the way she takes everything, without asking, all at once, and lies there with it.
 
 “You didn't wake me,” she says. ᴹᵏ
 
@@ -501,7 +501,7 @@ He has to close his eyes. That does nothing. He sees it anyway.
 
 “Thank you.” ᴹᵏ
 
-Aki stands. Picks up the file. Goes to the door. Stops, with his hand on it, and looks back across the room, at the desk, at the empty chair beside hers, at the sofa by the window where the attaché always sits, empty too.
+Aki stands. Picks up the file. Goes to the door. Stops, with his hand on it, and looks back across the room, at the desk, at the empty chair beside hers, at the little table under the window where the attaché always sits, empty too.
 
 “Where's—” ᴬᵏⁱ
 
@@ -509,7 +509,7 @@ Aki stands. Picks up the file. Goes to the door. Stops, with his hand on it, and
 
 Aki looks at her for a moment longer.
 
-He doesn't see anything. There's nothing to see. A desk, a woman at it, a chair, a sofa.
+He doesn't see anything. There's nothing to see. A desk, a woman at it, a chair, a little table under the window.
 
 “Right,” he says, and goes. ᴬᵏⁱ
 
@@ -527,7 +527,7 @@ She sits there for a long minute with her thighs round his head and her eyes shu
 
 She lets go. She lets him out. He comes up from under the desk with his glasses crooked and his face hot and she looks at him and straightens his glasses with one finger, perfectly composed, except for the colour high on her cheeks and the way her breath is going.
 
-“Go and sit on the sofa,” she says. “Don't come near me. I've got the Deputy Director's assurance to write.” ᴹᵏ
+“Go and sit at your table,” she says. “Don't come near me. I've got the Deputy Director's assurance to write.” ᴹᵏ
 
 * * *
 
@@ -623,7 +623,7 @@ Mau watches him read it. Watches him stand on the corner by the bus stop in the 
 
 Then Kishibe closes the notebook and puts it back in his pocket and takes out his flask, and doesn't drink from it. He just holds it.
 
-On the third floor, on the sofa, Mau takes his eyes off the corner.
+On the third floor, at the little table, Mau takes his eyes off the corner.
 
 “He's got it,” he says. ᴹ
 
@@ -651,7 +651,7 @@ Down the link she's been thinking about one thing since five in the morning. Sin
 
 She's been holding it all day. In the top-floor voice. Behind the face that gives orders. She's held it so well that nobody on the third floor has any idea, and now she's stopped holding it, and it comes down the link into him all at once, like a dam opening.
 
-He gets up off the sofa.
+He gets up from the little table.
 
 “Home,” says Makima. ᴹᵏ
 

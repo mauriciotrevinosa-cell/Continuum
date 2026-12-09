@@ -680,3 +680,10 @@ Mau conserva el entorno en grises; Yuka sigue siendo la excepción en color. V35
 ## Ojos en el Monarch's Domain (Mauri, 9 dic 2026)
 
 Cuando Mau activa el Monarch's Domain, sus ojos pasan del azul océano a un violeta brillante, con luz propia como los ojos de los soldados de sombra (brillo, no fuego). Fuera del Domain, azul. Ayudar sin ser visto: velo de cielo cuando se lo piden (lo ven solo los que él elige); Stealth cuando nadie lo pidió (no lo ve nadie).
+
+## La oficina de Makima no tiene sofá (Mauri, 9 dic 2026)
+
+> no sé de dónde salió ese sofá del piso 3
+
+En la oficina de Makima, Mau se sienta en la mesita bajo la ventana; ella en su escritorio, y él puede jalar una silla junto a la de ella. No hay sofá (V90 #10, #12, #13 corregidos). El sofá blanco es el de casa. Y los planes de Makima no se explican en la narración: se ven por lo que hace.
+

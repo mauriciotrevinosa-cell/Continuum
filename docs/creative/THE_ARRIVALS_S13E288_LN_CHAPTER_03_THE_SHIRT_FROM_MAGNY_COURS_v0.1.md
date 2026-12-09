@@ -157,7 +157,7 @@ She stops.
 
 He lifts his head and looks at her.
 
-She's looking down at him, at his face between her knees, with her feet still on his shoulders, and her eyes are bright and strange, and down the link what's in her is the thing he felt on the sofa on the third floor, when the car hit the man the third time. The thing she feels about him. That she doesn't often feel about anybody else.
+She's looking down at him, at his face between her knees, with her feet still on his shoulders, and her eyes are bright and strange, and down the link what's in her is the thing he felt at the little table on the third floor, when the car hit the man the third time. The thing she feels about him. That she doesn't often feel about anybody else.
 
 “I was proud of her,” says Makima. ᴹᵏ
 

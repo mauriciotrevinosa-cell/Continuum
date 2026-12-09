@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 12
 **Source episode:** S13E288
-**Continuity state:** Friday 15 August, day one hundred and seventy-three, from twenty to ten to six in the evening. Forty minutes late. She lowers herself into her chair very carefully and smiles at the blotter. Division 2's three reports are waiting: the woman's one page and her transfer request, which Makima signs without comment; the man's four pages, most of them about the eyes. The floor has a name for the thing in the gym by lunchtime: the attaché's dark. Makima keeps the borrowed hand all day and uses it across the office, while Kobeni is in the room, while she's on the phone to the Ministry: his collar button, his tie, the back of his neck, the inside of his knee under the report. He can't do anything about it. She doesn't look up once. The Domain's second line goes down between eleven and one; nobody comes to the door this time. Lunch: she sits on him, her chair, and eats from his plate, and the hand feeds him. At four Kishibe comes up. He doesn't mention the notebook. He says the two Americans who are left checked out of their hotel in Roppongi on Thursday night and bought a second-hand car for cash, and that the car has been parked on Kobeni's street since six this morning. "You'll be watching." "Always." "Then let her do it." He wants his people to stand on their own; he says so. He asks one question before he goes, to Mau, not to her: "Was it on purpose?" "Yes." "For them?" "Yes." He looks at Makima for a long moment and leaves. Makima, after: "He's deciding something." At half past five Power announces she's going home with Kobeni because Kobeni has a new rice cooker; Kobeni didn't know she'd invited her. They leave together at six. Mau watches the car on Kobeni's street. So does Makima, through him.
+**Continuity state:** Friday 15 August, day one hundred and seventy-three, from twenty to ten to six in the evening. Forty minutes late. She lowers herself into her chair very carefully and smiles at the blotter. Division 2's three reports are waiting: the woman's one page and her transfer request, which Makima signs without comment; the man's four pages, most of them about the eyes. The floor has a name for the thing in the gym by lunchtime: the attaché's dark. Makima keeps the borrowed hand all day and uses it across the office, while Kobeni is in the room, while she's on the phone to the Ministry: his collar button, his tie, the back of his neck, the inside of his knee under the report. He can't do anything about it. She doesn't look up once. The Domain's second line goes down between eleven and one; nobody comes to the door this time. Lunch: she sits on the little table in front of him with her feet in his lap and eats from his tier, and the hand feeds him. At four Kishibe comes up. He doesn't mention the notebook. He says the two Americans who are left checked out of their hotel in Roppongi on Thursday night and bought a second-hand car for cash, and that the car has been parked on Kobeni's street since six this morning. "You'll be watching." "Always." "Then let her do it." He wants his people to stand on their own; he says so. He asks one question before he goes, to Mau, not to her: "Was it on purpose?" "Yes." "For them?" "Yes." He looks at Makima for a long moment and leaves. Makima, after: "He's deciding something." At half past five Power announces she's going home with Kobeni because Kobeni has a new rice cooker; Kobeni didn't know she'd invited her. They leave together at six. Mau watches the car on Kobeni's street. So does Makima, through him.
 
 *When: Friday, August 15, 1997. The third floor. The day the floor learns what to call it.*
 
@@ -21,13 +21,13 @@ Then she looks at the blotter and smiles.
 
 Down the link it comes to him, warm and smug and private: *sore*. Exactly as ordered. Exactly as she asked for it, last night, against the tile, with the water hammering down. She sits at her desk at twenty to ten on a Friday and feels him in every move she makes, and she's delighted with herself.
 
-He goes to the sofa. He doesn't trust his face.
+He goes to the little table under the window. He doesn't trust his face.
 
 * * *
 
 There are three reports from Division 2 on top of the pile.
 
-She reads them in order. He reads them too, from the sofa, through the back of the paper, because he can't help it.
+She reads them in order. He reads them too, from his table, through the back of the paper, because he can't help it.
 
 The first is the man with the broken leg. Four pages, handwritten, very neat at the start and less neat by the end. Most of the third page and all of the fourth are about the eyes. *Small. Like lamps seen from far away. Cold. They didn't blink. I don't believe they had anything to blink with. When the one that fixed my leg knelt down beside me I could see the floor of the gymnasium through the place where its body was, as though it were made of shadow stood up on end, but I could not see through the eyes. The eyes were solid. They were the only solid thing about it.* At the very end, smaller, squeezed in above his signature: *I would like it on record that it was gentle.*
 
@@ -67,7 +67,7 @@ Nobody says *the attaché's shadows*. That would be a thing you could understand
 
 “That's what he says. *It*. He won't say *he*.”
 
-Mau sits on the sofa with a report on his knee and listens to the building learn his name and decide it isn't one.
+Mau sits at the little table with a report in front of him and listens to the building learn his name and decide it isn't one.
 
 * * *
 
@@ -95,7 +95,7 @@ Makima is looking at Kobeni's clipboard.
 
 The fingers move. Up the side of his throat. Behind his ear. Into his hair, at the back of his neck, and stay there, stroking, very lightly, the way she does in bed when he's nearly asleep.
 
-He can't do anything. Kobeni's three feet away. If he moves, she'll look; if she looks, she'll see him sitting very straight on the sofa with his collar open and his face doing something, and nothing touching him at all.
+He can't do anything. Kobeni's three feet away. If he moves, she'll look; if she looks, she'll see him sitting very straight at the little table with his collar open and his face doing something, and nothing touching him at all.
 
 He doesn't move.
 
@@ -139,7 +139,7 @@ Stays there.
 
 **I know,** says Makima. **I'm the one who called it.** ᴹᵏ
 
-She puts the telephone down. She looks up, finally, across the office, at him on the sofa, with his collar open and his tie crooked and his report held very carefully in his lap.
+She puts the telephone down. She looks up, finally, across the office, at him at his table, with his collar open and his tie crooked and his report held very carefully in his lap.
 
 Her face doesn't change at all.
 
@@ -177,23 +177,23 @@ It goes down at a quarter to one. He comes up out of it with his hand in the air
 
 She locks the door at one.
 
-Lunch comes out of the Shop on the low table: a bento from a ryokan in Hakone that the Shop has only had since Wednesday, when Noise read the label on a box on a delivery bicycle going past the hospital; lacquered, three tiers, the top one all small grilled fish and the bottom one rice with chestnuts that shouldn't be in season for another month.
+Lunch comes out of the Shop on the little table under the window: a bento from a ryokan in Hakone that the Shop has only had since Wednesday, when Noise read the label on a box on a delivery bicycle going past the hospital; lacquered, three tiers, the top one all small grilled fish and the bottom one rice with chestnuts that shouldn't be in season for another month.
 
-She doesn't sit on the sofa.
+She doesn't take a chair.
 
-She sits on him.
+She sits on the table.
 
-She comes round the table and turns, and sits down sideways in his lap, carefully, slowly, the way she sat in her chair this morning, with her legs over the arm of the sofa and her back against his arm. She settles. She lets out a breath. The chair's warm and it holds her and it doesn't let go, which is what a chair is for.
+On the edge of it, in front of him, facing him, with the bento beside her hip and her skirt pulled tight over her knees. She kicks her shoes off under his chair. She puts her feet up on his knees, in the black socks, and crosses her ankles there, and picks up her chopsticks.
 
-She picks up her chopsticks and eats from his tier.
+She eats from his tier.
 
-He doesn't eat. He can't; she's on his arm. She feeds him instead, sometimes, a piece of fish, a chestnut, held up to his mouth without looking. And sometimes she doesn't feed him, and something else does: the hand, lifting a piece of grilled fish off the top tier on its own and holding it in front of his mouth, very patiently, until he takes it.
+He doesn't get to eat much. She feeds him instead, sometimes, a piece of fish, a chestnut, leaning down to hold it up to his mouth. And sometimes she doesn't, and something else does: the hand, lifting a piece of grilled fish off the top tier on its own and holding it in front of his mouth, very patiently, until he takes it. His own hands are busy. They're on her feet in his lap, because she put them there, thumbs moving in the arches, and she presses her soles down into his palms every time the fish arrives, to remind him whose they are.
 
 “You're enjoying this,” he says. ᴹ
 
 “Enormously,” says Makima. ᴹᵏ
 
-She eats a chestnut. She leans her head back on his shoulder.
+She eats a chestnut. She looks down at him from the table.
 
 “Do you know what I like best?” ᴹᵏ
 
@@ -201,15 +201,15 @@ She eats a chestnut. She leans her head back on his shoulder.
 
 “That I can do anything,” says Makima. “All day. To the most dangerous thing in this country. And nobody on this floor would ever believe it. And you let me.” ᴹᵏ
 
-She turns her face into his neck. The hand comes round and lies flat on his chest, over the warm heart, next to her own.
+She slides her feet up from his knees, slowly, to his thighs, and hooks them round behind him, and pulls him and his chair in against the table, between her knees. She puts her arms round his neck. The hand comes round and lies flat on his chest, over the warm heart, next to her own.
 
-“I love you,” she says, into his collar. ᴹᵏ
+“I love you,” she says, into his hair. ᴹᵏ
 
-He puts his arms round her. The chair holds her.
+He puts his arms round her waist, and his face against her blouse, and holds on.
 
 “I love you.” ᴹ
 
-They finish the bento like that, slowly, her in his lap and the hand feeding him, until the door handle rattles at a quarter to two and it's Arai with a file, and she says *in a minute* in the top-floor voice without moving at all, and Arai says *yes, Makima-san* through the door and waits outside for fifteen.
+They finish the bento like that, slowly, her on the table and him in her arms and the hand feeding them both, until the door handle rattles at a quarter to two and it's Arai with a file, and she says *in a minute* in the top-floor voice without moving at all, and Arai says *yes, Makima-san* through the door and waits outside for fifteen.
 
 * * *
 
@@ -217,7 +217,7 @@ At four Kishibe comes up.
 
 He doesn't knock. He never has. He comes in with his hat in his hand and his old jacket over his arm, because it's thirty-four degrees outside and even Kishibe has limits, and sits down in the chair across Makima's desk without being asked.
 
-He looks at her. He looks at Mau, on the sofa.
+He looks at her. He looks at Mau, at the little table under the window.
 
 He doesn't mention the notebook.
 
@@ -363,6 +363,6 @@ He doesn't send it anything.
 
 “In a minute,” says Mau. ᴹ
 
-She comes and sits down on the sofa next to him, in her jacket, with her bag on her knees, and puts her hand in his.
+She pulls a chair round and sits down at the little table next to him, in her jacket, with her bag on her knees, and puts her hand in his.
 
 And they watch.

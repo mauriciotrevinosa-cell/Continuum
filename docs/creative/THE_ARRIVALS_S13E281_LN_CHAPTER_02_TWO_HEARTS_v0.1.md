@@ -69,7 +69,7 @@ So he starts with the thing they've all wondered about.
 
 That lands. He watches it land. On Himeno most; she's sat on a veranda at Matsushima and counted his scars and never once asked, and he watches her realise that she didn't ask because she was afraid he didn't know either.
 
-“I'm not human,” says Mau. “I know that much. I don't know what the other part is. I don't remember being anything else.” He looks at his hands on the table. “But I know what I can do. That part I can tell you.” ᴹ
+“I might be human,” says Mau. “I might not be. I don't remember being anything else. What I know is this: most of what I can do, I got after seeing somebody do it once.” He looks at his hands on the table. “That part I can tell you.” ᴹ
 
 * * *
 

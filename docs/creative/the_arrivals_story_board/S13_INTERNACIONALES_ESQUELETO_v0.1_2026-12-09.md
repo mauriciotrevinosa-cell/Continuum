@@ -45,6 +45,17 @@ Día a día con Mau y Makima. La División, la cacería y el rumor se cuentan de
 - Lo íntimo acordado entra en este arco, repartido. La [guía](S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md) y el [banco de ideas](S13_MAU_MAKIMA_INTIMIDAD_IDEAS_2026-12-09.md) son la base; se puede copiar y adaptar de ahí.
 - Lo que Claude no esté cómoda escribiendo se deja para Chat.
 
+## Correcciones de Mauri al leer el resumen (2026-12-09)
+
+> puede ser pero no me encanta tanto la idea es mas terror de el mismo y de lo que siente y con los six eyes y todo lo vive completito y las conscuencias osea el terror en makima es que parece que se esta muriendo y nosie y ciel le tienen que explicar que parece pero como estan basicamente transformandolo en un full monarch el cuerpo esta siendo obligaod a hacerlo sin morir
+> si me gustaria que si este feo de telol no nivel terrifier pero que neta aqui sis e denc uenta lo que mau sufre si es que los demas lo ven
+> i may be human i might not be I only know that i got this after seeing someon once o algo por el estilo pq ahi confirmamos que no es humano cuando aun no sabemos que show
+> nombre por eso te dije estilo torneo de que estaban ahi conversando pueden hacerlo en un parte pero el chiste era meter el bag completo ahi y que la gente opine como le hicimos primero la lista completa leugo cada quien opina escogen cuando haya debate lo ahcen a votacion y asi y queda en nuestra bag pueden ahcer un torneo pero me gusta mas la idea que aqui se vea todo lo que nosotros hicmios lo que ya tiene lo que esta a medias etc.
+
+- **The Cell (#7), reescribir:** el terror es de él, de lo que siente; con los Six Eyes lo vive completito, con sus consecuencias. Feo, no nivel Terrifier, pero que de verdad se note lo que sufre y que los demás lo vean. El terror de Makima: parece que se está muriendo. Noise y Ciel le tienen que explicar que parece, pero que lo están transformando en un Monarca completo y el cuerpo está siendo obligado a hacerlo sin morir.
+- **Two Hearts (#3), corregido:** no confirmar que no es humano. "I might be human. I might not be." Lo que sabe es que casi todo lo que puede hacer lo consiguió después de ver a alguien hacerlo una vez.
+- **The Tournament (#4), reescribir:** el chiste era meter el bag completo ahí: la lista completa primero, cada quien opina, escogen, y cuando hay debate, votación, y queda como nuestro bag final. Puede haber torneo en una parte, pero que se vea todo lo que hicimos nosotros: lo que ya tiene, lo que está a medias, etc.
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

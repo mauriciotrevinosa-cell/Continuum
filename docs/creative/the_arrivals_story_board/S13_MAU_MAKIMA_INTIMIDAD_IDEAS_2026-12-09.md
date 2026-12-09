@@ -418,3 +418,22 @@ Mauri: "mucho de esto entra en su convivencia. ¿Hay algo más de ellos, ya no �
 - **Los perros como hijos.** Ella les habla a los perros como habla en las juntas. Los perros la obedecen a ella y lo adoran a él. Discuten quién es el favorito del perro viejo.
 - **Los dos en la misma silla.** En casa hay dos sillas en la cocina y siempre usan una.
 - **Dormir.** Él duerme poco y ella lo obliga a dormir; es la única orden que a él le cuesta cumplir, y la cumple por ella.
+
+### Mauri sobre la convivencia (2026-12-09)
+
+> uuuu ahi puede ser que se lo haga mientras makima lo cuida y el dice que si quiere y que habia pensado en el lago en nueva zelanda pedirle y comienza a convulcionar donde todo loq ue se metio y makima casi infartada pero ciel y nosie la tranqulizan y que mau cree temblores y asi
+> y amu chef le hace el mejor pastel de la historia y lo que quiere la pumplaniera es que se igual su amor su mejor amigo su todo le haga mas caso de lo usal y terminan haciendo todo lo que aman juntos movie golf comida paseos los perros la f1 y claro ellos cada dos minutos jajajajajaja
+> mas me refiero a que como no tuvo infancia nos abe como sentir por eso nadie nunca y asi aun sabiendo que mau lelva meses tratandola como nadie y por eso se chifla puede hacer berrinche pucheros y asi pq esta descubriendo algo que toa su vida le dijeron que no tenia por eso el amor de mau es muy importante sus cercani lo fisico y lo juegueton es ambos descubrienod y les encanta todo eso y ella esta descubriendo que no es solo una herrmaienta con su igual el resto los ve por debajo
+> ya lo hemos hecho siempre caes ene sto comienzans y escribes nunca en su vida esto es lo ams grande comoq ueriendo darle un umf pero lo ahces con todo y lo repites 20 veces y pierde la magia mejor un show dont tell y aqui creo que es mejor que se enfoquen en el tercer psio
+> ya le hizo cafe y si me agrada · no ya lo ahcen estas forzando soea en ela rco no duerme y ahi lo entiendo pero no lo vendas de mas · la silla es mau y el la abraz y no la suelta · nombre termianan acordando en un empate y concintiendo a los cachorros pq recuerda mau ya es absurdamente rico een el shop que lit necesitaria miles de dias comprando mucho y no matando nada para quedarse pobre pq gana dinero por matar · si pero es como de una ves · ya habian dicho nadie sabe nada de ellos desde sabado a lunes en al morning antes del trabajo el tercer piso
+
+- **La propuesta, durante la adaptación.** Mientras Makima lo cuida (Mini Ciel fuera, las convulsiones), él le dice que sí quiere casarse, y que había pensado pedírselo en el lago de Nueva Zelanda. Y empieza a convulsionar por todo lo que se le metió. Makima casi se infarta; Ciel y Noise la tranquilizan. Mau provoca temblores alrededor.
+- **El cumpleaños.** Mau, ya con Master Chef, le hace el mejor pastel de la historia. Lo que quiere la cumpleañera es que su igual, su amor, su mejor amigo, su todo, le haga más caso de lo usual. Terminan haciendo todo lo que aman juntos: película, golf, comida, paseos, los perros, la F1… y ellos, cada dos minutos.
+- **Lo de la infancia, bien entendido.** No son actividades de niña. Como no tuvo infancia, no sabe cómo sentir, porque nadie nunca la quiso, aun sabiendo que Mau lleva meses tratándola como nadie. Por eso se chifla: puede hacer berrinches, pucheros, porque está descubriendo algo que toda su vida le dijeron que no tenía. Por eso el amor de Mau, la cercanía, lo físico y lo juguetón importan tanto: los dos lo están descubriendo y les encanta. Ella descubre que no es sólo una herramienta, con su igual. Al resto lo sigue viendo por debajo.
+- **"Home": ya se hizo.** Y la lección: siempre caigo en "nunca en su vida, esto es lo más grande", y lo repito hasta que pierde la magia. Show, don't tell. Mejor que se enfoquen en el tercer piso.
+- **Cocinar:** ya le hizo café; la idea le agrada.
+- **Dormir:** ya lo hacen; en el arco no duerme y eso se entiende, pero no venderlo de más.
+- **La silla:** la silla es Mau. Él la abraza y no la suelta.
+- **Los perros:** terminan acordando un empate y consintiendo a los cachorros. Mau es absurdamente rico en el Shop: necesitaría miles de días comprando mucho y sin matar nada para quedarse pobre, porque gana dinero matando.
+- **El álbum:** sí, pero una sola vez.
+- **El domingo:** ya está establecido: de sábado a lunes en la mañana nadie sabe nada de ellos, hasta el tercer piso.

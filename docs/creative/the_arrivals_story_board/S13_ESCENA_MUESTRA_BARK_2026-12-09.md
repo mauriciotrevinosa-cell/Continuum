@@ -262,6 +262,14 @@ She moans into the pillow, a sound he's never heard from her. Low. Long. Surpris
 
 He gives her that. She feels him deeper inside her than he's ever been, and down the link he feels her feel it, the new angle of it, full, held, and her fingers close in the sheet.
 
+She moans his name into the pillow. *Mau.* Long, low, the whole of it.
+
+He goes deeper still.
+
+And the sound that comes out of her then isn't his name or anything else. It's loud. Loud enough to go through the wall. Loud enough that in the living room, behind the shut door, all eight dogs stop scratching at once, and somewhere down the corridor of the building a door that was opening closes again, very quietly.
+
+She doesn't care. She pushes back into him and does it again.
+
 She reaches back again and finds his wrist and puts his hand flat on the small of her back. There. Pressing her down. She wants it there.
 
 “Don't stop,” she says. “That's an order.” ᴹᵏ
@@ -291,3 +299,11 @@ He laughs. She feels it go through his chest into her back.
 She turns her face on the pillow until he can see one eye, with the rings in it, and her mouth, smiling.
 
 “Tomorrow,” she says, “I'm wearing the red ones.” ᴹᵏ
+
+* * *
+
+In the morning the woman from the flat across the corridor is coming out of her door as they're going out of theirs. She looks at Makima. She looks at Mau. She looks at the floor.
+
+“Good morning,” says Makima, pleasantly, in her red socks. ᴹᵏ
+
+The woman goes back inside and waits for the next lift.

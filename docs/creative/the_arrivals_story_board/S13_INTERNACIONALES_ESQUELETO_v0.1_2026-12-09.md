@@ -31,15 +31,15 @@
 3. **La revelación al equipo**, como decisión táctica: Kobeni, Himeno, Aki, Arai, Denji y Power. Mau explica qué puede hacer. Dos corazones.
 4. **El contrato con Power:** pudín ilimitado, del Shop. Casi sacrifica a Denji por el pudín.
 5. **El torneo del bag**, con alcohol y botana, al estilo HIMYM. Denji anota todo para Kishibe; Mau y Makima lo dejan.
-6. **Mini Ciel fuera.** Los ojos al tope: un continente. Daño físico; el cuerpo se adapta y se ataca. **La celda**, por las convulsiones. Makima lo siente todo por el vínculo. Cada vez que está lúcido, le dice que sí se quiere casar, que había pensado pedírselo en el lago de Nueva Zelanda, y vuelve a convulsionar. Ciel y Noise la calman; alrededor tiembla.
-7. **Ya adaptado.** La primera pista del underground: en la carpeta de Kishibe, un nombre limpio en el informe oficial que él conoce por un favor cobrado fuera de la División.
+6. **Mini Ciel fuera.** Los ojos al tope: un continente. Daño físico; el cuerpo se adapta y se ataca. **La celda**, por las convulsiones. **Tiene que durar y pesarle (Mauri):** que sangre, que quede inconsciente, que sienta cada hueso romperse y volver a soldarse, que sienta el cerebro quebrarse. Un sacrificio de verdad. Makima lo siente todo por el vínculo. Cada vez que está lúcido, le dice que sí se quiere casar, que había pensado pedírselo en el lago de Nueva Zelanda, y vuelve a convulsionar. Ciel y Noise la calman; alrededor tiembla.
+7. **Ya adaptado.** El underground no se descubre por la carpeta (los "otros" de Kishibe ya existen): **se va descubriendo con los que Mau trae** vivos. Además Mau tiene que ayudar a las otras divisiones mientras cuida todavía más a la División 4 especial, sin que nadie lo vea. Sus sombras ayudan, pero asustan, o se vuelven terrores completos.
 
 ## B. Llegadas y oleada 1 (unos 20 capítulos)
 
 - **Llegan todos:** los del canon (los tres hermanos de EE. UU., Tolka y la Santa de verdad, Quanxi y sus chicas) y más, de los tres botines.
-- **Los invencibles se avientan y mueren en dos patadas:** a manos de la División (Power y Kobeni con el carro y el hermano de EE. UU.), de Mau (fuera de cuadro: en cámara están a un segundo de agarrar a alguien y la cabeza vuela, o aparecen a los pies de Makima), o Makima los vuelve sus peones.
+- **Los invencibles se avientan y mueren en dos patadas:** a manos de la División (Power y Kobeni con el carro y el hermano de EE. UU.), de Mau (sin salir: se cuenta desde el POV de otros, de vez en cuando, y eso es terror; en cámara están a un segundo de agarrar a alguien y la cabeza vuela, o aparecen a los pies de Makima. Así crece el rumor), o Makima los vuelve sus peones.
 - **El POV de los cazadores:** una pareja que habla normal, y uno ya es una mancha en la pared; la cámara sólo guardó oscuridad. Makima recibe a otro y le pregunta quién lo contrató.
-- **El que se va:** ve a Beru arrancarle la cabeza a su compañero y comérsela, mientras Mau sólo está pendiente de dónde quedó Himeno. Lo que cuenta sube los precios.
+- **El que intenta huir:** ve a Beru arrancarle la cabeza a su compañero y comérsela, mientras Mau sólo está pendiente de dónde quedó Himeno. Intenta huir y Beru ya está enfrente de él. Lo único que queda es lo que grabó la cámara, y eso es lo que sube los precios.
 - **Los conejos y el corazón**, y Denji emperrado.
 
 ## C. Oleada 2 (unos 25 capítulos)

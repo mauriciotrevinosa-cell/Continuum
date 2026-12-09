@@ -46,6 +46,8 @@ Reglas de Mauri para esas notas:
 - Después de la isla son inseparables: Yuka encimosa, Mau su lugar seguro; Mau no esconde nada. Nunca escribirlos separados.
 - En el POV de Mau, todo es gris salvo Yuka.
 
+**Mauri, 2026-12-09:** "es para que todo esté en uno solo; lo vamos a cambiar, esas ahora son de Makima ya no de Yuka". Lo de Yuka está aquí para que todo viva en un solo archivo, y su material de cercanía se adapta a Makima en Reality.
+
 Los dos documentos de Mauri para Yuka, completos:
 
 

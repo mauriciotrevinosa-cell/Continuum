@@ -130,14 +130,14 @@ Mauri aprobó las primeras cinco ideas y pidió ajustar el gesto del choke. Esta
 
 **Cosas que chocan con el canon o con decisiones de hoy:**
 - **"Décadas de equipo"** (en *Décadas de equipo y cinco minutos enteros para mirarse*): en Reality se conocen desde febrero de 1997, unos seis meses. Cambiar a "meses".
-- **"La voz en otro idioma" (español):** Mau no recuerda nada de su mundo (CANON_TRAPS). Que le salga el español sugiere un origen. ¿Lo queremos así? Si no, que sea un idioma que aprendió aquí (inglés o francés, por París).
-- **El halo de vísceras:** en el source Makima no tiene ese halo; Mauri lo aprobó, así que queda como cambio a propósito.
+- **"La voz en otro idioma" (español): resuelto por Mauri.** Al revés: Makima, que sabe idiomas, le dice algo en español, y Mau intenta repetirlo. Todavía no tiene el traductor universal.
+- **El halo:** Claude dijo que no era del source sin verificarlo. Mauri: es una de las imágenes más famosas de Chainsaw Man. Es del source.
 - **"La llave… como la primera noche, en la palma":** no encontré esa escena en Reality. Verificar antes de usarla como recuerdo.
 - **La guía decía que después del 28 de julio "pedir la excita más" que ordenar.** Ya está corregido: ordena siempre; ese es el juego.
 
 **Repeticiones que conviene juntar:** zapatos y tacones salen cinco veces (tobillera, zapatos, dos zapatos, el tacón, las botas); muñequeras tres; el arnés dos; el choke escenificado tres; las medias tres. Cada objeto se puede quedar con su mejor versión, para no gastarlo.
 
-## Propuestas de Claude (pendientes de Mauri)
+## Propuestas de Claude (aprobadas por Mauri, 2026-12-09)
 
 Pensadas desde lo que sólo ellos tienen: los Six Eyes, Infinity, el vínculo, la oficina y la casa.
 

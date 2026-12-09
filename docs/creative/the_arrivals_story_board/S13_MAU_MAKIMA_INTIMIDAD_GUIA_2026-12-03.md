@@ -192,3 +192,9 @@ Siempre dejar la pose clara para que se pueda imaginar: dónde está cada uno (c
 Cada escena íntima va al tope de la línea acordada, nunca a medias, y el foreplay igual de descriptivo que el acto: cuerpo, sudor, sonidos, ritmo, pose clara, actos dichos sin rodeos (oral, pies, pezones, lengua), señales de excitación dichas claras ("he gets harder", "she's wet", "she feels him twitch in her mouth"), "inch by inch", "deeper", "pulsing inside her", varias rondas, órdenes de ella. Fuera: vocabulario gráfico de genitales (cock, clit, etc.) y la mecánica anatómica paso a paso; eso, si se quiere, va con Chat.
 
 Gemidos (Mauri, 2026-12-09): moan, groan, gasp, whimper, dichos así, sin esconderlos tras "makes a sound". Los dos.
+
+## El lugar dicta la escena (Mauri, 2026-12-09)
+
+> me estoy dando cuenta de algo el lugar dicta como escribes y como sienten y me gusta esa diferencia
+
+Cada lugar cambia el ritmo, la prosa y lo que sienten: la oficina es tensión, control y riesgo; la regadera es agua, vapor, eco, azulejo, cuerpos resbalando, intensidad (la favorita de Mauri: "tiene mucho potencial"); la cama a las cuatro es lenta, callada, marea. Escribir cada escena desde su lugar, no con la misma plantilla. Y no saltarse el despertar: si se duermen así, en la mañana lo vuelven a hacer.

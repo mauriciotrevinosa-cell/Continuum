@@ -132,6 +132,38 @@ She comes first, quietly, with a long shiver and his name breathed into the pill
 
 He stays. Inside her, wrapped round her, until she falls asleep again, and a while after.
 
-In the morning she doesn't remember whether she dreamed it. She checks the link. It's all there.
+She sleeps like that. With him still inside her.
+
+* * *
+
+She wakes at seven and he's still there.
+
+Not hard any more, not quite, but there, inside her, warm, and his arm still under her neck and his hand still on her breast, and his breath slow and even on her shoulder. He fell asleep too. She can feel it in the link: the long flat calm of him sleeping, the eyes seeing everything and him not minding.
+
+She doesn't remember, at first, whether she dreamed it. She checks the link. It's all there. Four o'clock. The slow tide of it. *Stay.*
+
+She smiles into the pillow.
+
+Then she moves her hips. Just once. Slowly. Squeezing.
+
+She feels him wake inside her before he wakes anywhere else. He gets harder in her, slowly, filling her again, and she bites her lip and does it again to feel it happen, and in the link his sleep breaks open into warmth and surprise and *oh*.
+
+“Good morning,” says Makima. ᴹᵏ
+
+His hand tightens on her breast. His mouth finds the back of her neck.
+
+“How long—” ᴹ
+
+“All night,” she says. “You never left.” ᴹᵏ
+
+He groans into her neck, and she laughs, and rolls her hips back against him, and they do it again, like that, on their sides in the morning light. Not slow this time. She's had three hours of him inside her and she wants it now, and she reaches back and grips his hip and pulls him into her, harder, deeper, and says *yes* every time, out loud, not caring about the window. He puts his hand between her legs and touches her while he moves, and she comes fast, with a sharp cry and her whole body arching back against him, and drags him over with her.
+
+The dogs, at the foot of the bed, sigh and get up and go and lie down in the kitchen.
+
+Afterwards she lies on her back, with the sheet off, with her arms over her head, flushed to the collarbones, and looks at the ceiling.
+
+“We're late,” says Mau. ᴹ
+
+“I'm the boss,” says Makima. ᴹᵏ
 
 She looks very pleased with herself all through breakfast.

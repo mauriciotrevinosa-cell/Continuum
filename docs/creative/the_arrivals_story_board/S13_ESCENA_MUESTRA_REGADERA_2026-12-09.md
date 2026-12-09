@@ -108,17 +108,69 @@ They slide down the wall together.
 
 * * *
 
+They don't get up. They sit in the bottom of the tub under the falling water, her in his lap, both of them breathing like they've run up the stairs, and she lifts her head off his shoulder and looks at him through the water running down her face.
+
+Then she slides down his body.
+
+“Makima—” ᴹ
+
+“Hush,” she says. ᴹᵏ
+
+She kneels between his legs in the shallow water with the shower beating down on her back and her hair plastered down it, and takes him in her mouth. He's soft, still, after that, and she doesn't care. She wants to feel it happen. She keeps him in her mouth, warm, her tongue slow, the water running over her face and his belly and pooling round them, and looks up at him through it, and waits.
+
+He gets hard again in her mouth. Slowly. She feels every second of it on her tongue and moans around him, and the moan comes back off the walls, and he groans and his head goes back against the tile.
+
+Down the link she's smug. Tremendously. *Look what I can do.*
+
+She takes him deeper, and he twitches against her tongue, and she hums, and he says her name in a voice he doesn't recognise.
+
+Then she lets him go, all at once, and stands up, and holds out her hand.
+
+“Up,” says Makima. “I want to watch.” ᴹᵏ
+
+* * *
+
+She pulls him out of the tub, dripping, onto the bath mat, and takes him to the sink.
+
+The mirror's blind with steam. She wipes it with her forearm, one long stroke, and there they are in the clean stripe of it: her, flushed to the collarbones, hair dark and soaked, mouth swollen, and him behind her, taller, wet, with her neck right there under his mouth.
+
+She bends over the sink. Both hands on the edge of the basin. Her eyes on his, in the mirror.
+
+“Like this,” she says. “And don't look anywhere but my face.” ᴹᵏ
+
+He takes her from behind, standing, his hands on her hips, slowly. Inch by inch. Watching her face in the mirror the whole way in. She watches him watch her, and he sees her mouth fall open as he fills her, sees her eyes go unfocused and then come back to his, sees the exact moment she feels him all the way inside.
+
+It's different, seeing it. She's seen herself through his eyes before, in the link; she's never seen herself *and* felt it at once. Her face in the glass, and the feeling inside her, and his eyes on her face in the glass, and his feeling of her, all of it folding together, and she moans and watches herself moan and that undoes her a little more.
+
+The steam starts to take the mirror back. Slowly, from the edges in.
+
+“Faster,” she says. “Before it goes. I want to see it before it goes.” ᴹᵏ
+
+He goes faster. The basin rattles. Her hands slip on its wet edge and she grips harder. Her breasts move with every stroke and she watches that too, and watches his hand come round and cover one, and watches his other hand slide down her belly and between her legs, and watches her own face when he touches her there.
+
+“*Look at me*,” she says, though he's never stopped. ᴹᵏ
+
+She comes watching her own face in the last clear inch of the mirror, and his behind it, and she sees what it looks like. What he sees. Every time. She sees her mouth open and her eyes go and her whole face come apart, and she sees his face watching it, and she understands, for the first time, the thing he thinks about her when she does that. It goes through her twice.
+
+He follows her, deep inside her, with his forehead dropped against the back of her neck, and when they look up the mirror's gone white again.
+
+She laughs, weakly, against the basin.
+
+“Next time,” she says, “I'm buying a bigger mirror.” ᴹᵏ
+
+* * *
+
 They end up in the tub.
 
 He doesn't remember deciding. The shower's still running and the plug's in and the water's been rising round their feet the whole time, and at some point he's sitting in it, in the deep square tub, with the water up to his chest and her in his lap, facing him, her knees either side of his hips, her arms round his neck, her forehead on his.
 
 The shower's off. The room's quiet except for the drip and the two of them breathing. The steam hangs in the air like a curtain. Everything's soft.
 
-“I've never,” says Makima, and stops. ᴹᵏ
+“Three,” says Makima. ᴹᵏ
 
 He waits.
 
-“Three,” she says. “Four. I lost count. Nobody's ever—I didn't know I could.” ᴹᵏ
+“Four,” she says. “Five. I lost count. Since February I keep finding out things I didn't know I could do.” ᴹᵏ
 
 “You can,” he says. ᴹ
 

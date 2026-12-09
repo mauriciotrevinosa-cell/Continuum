@@ -8,7 +8,7 @@
 
 **Estado:** *Construida* (Mau la ejecuta) · *En memoria* (completa en una memoria que cuenta; falta construirla) · *Vista, reverse engineering* (la vio en escena o en una memoria mostrada por alguien sin Six Eyes; hay que reconstruirla y eso cuesta tiempo) · *Se dispara por dentro* (construida a medias y no acomodada en el cuerpo) · *Sólo en forma X* · *Inestable* · *Borrosa* (lo de la guerra del lago).
 
-**Avance:** Jin-Woo ✔ · Sukuna ✔ · Rimuru pendiente · lo visto en escena, por franquicia, pendiente.
+**Avance:** Jin-Woo ✔ · Sukuna ✔ · Rimuru ✔ · lo visto en escena, por franquicia, pendiente.
 
 ---
 
@@ -107,7 +107,77 @@
 
 ## 3. Rimuru (memoria completa)
 
-*Pendiente.* Corte: final del arco de Chloe en el anime (DH-020). Fuente: [inventario de Chat, sección Rimuru](MAU_RIMURU_SUKUNA_AND_BODY_INVENTORY_2026-12-08.md#rimuru--repertorio-propio).
+**Cómo la tiene:** Mau leyó las memorias de Rimuru y el archivo de Raphael durante la contención de S3 (V13, [From the Inside](../THE_ARRIVALS_S3E15_LN_CHAPTER_11_FROM_THE_INSIDE_v0.2.md)); se selló con el resto del inventario y hubo fugas en V14. **Corte:** final del arco de Chloe en el anime (DH-020), más lo que Raphael observó en Continuum hasta V13. Lo posterior (Azathoth, Shub-Niggurath, Ultimate Slime, Velgrynd integrada) no entra. **Compatibilidad (Mauri):** lo que depende de un cuerpo de slime no lo absorbe un cuerpo humano; Mau tiene que pasar a forma slime para usarlo. Detalle por escena en [el inventario de Chat](MAU_RIMURU_SUKUNA_AND_BODY_INVENTORY_2026-12-08.md#rimuru--repertorio-propio).
+
+### 3a. Lo propio de Rimuru
+
+| Habilidad | Qué hace | Estado | Condiciones | Bag |
+|---|---|---|---|---|
+| Forma slime | Cuerpo de slime; Absorption, Dissolve, Self-Regeneration | Construida | Usada aislada (V36, V67), por reflejo y a propósito | ✔ |
+| Predator / Beelzebuth (Predation, Stomach, Mimicry, Isolation, Corrosion, Soul Consumption, Food Chain) | Comer, analizar, guardar, imitar formas, aislar; repartir habilidades a aliados | Se dispara por dentro (el hambre de la contención, sellada) | Sólo en forma slime | ✗ |
+| Mimicry de formas | Tomar la forma de lo que comió (lobo, serpiente, ciempiés, araña, murciélago, lagarto) | En memoria | Sólo en forma slime | ✗ |
+| Gluttony / Starved (de Geld) | Hambre distribuida, asimilación y regeneración en la manada | En memoria | Sólo en forma slime | ✗ |
+| Merciless | Toma almas de quien deja de resistir | En memoria | — | ✗ |
+| Great Sage → Raphael (Thought Acceleration, Analytical Appraisal, Parallel Operation, Chant Annulment, All of Creation, Alteration, Future Attack Prediction) | Mente acelerada, análisis, cálculo sin conjuro, separar y combinar habilidades | En memoria | Mau tiene su propio Analyze con Ciel y Noise (otro origen) | ◐ |
+| Degenerate (Synthesis, Separation) | Fusionar y separar habilidades | En memoria | — | ✗ |
+| Uriel: Infinity Prison, Universal Barrier, Spatial Domination, Law Manipulation | Prisión del espacio, barrera absoluta, dominio espacial | En memoria | Mau tiene barreras y espacio propios (ver sección 4) | ◐ |
+| Veldora (habilidad): Storm Dragon Summon/Release, Restoration, Storm Magic | Guardar y liberar a Veldora; magia de tormenta | En memoria | El corredor y la restauración piden evidencia propia | ✗ |
+| Presión de True Dragon | Cuerpo de presión de dragón alrededor de Mau | Construida, acotada (40 s contra Kamish la casi lo mata; vuelve acotada en V59) | **Decidido:** sale del cuerpo y la carga el destripador | ◐ |
+| Body Double → Enhanced Body Double | Dobles del cuerpo | Construida a medias (doble inspirado en Souei, V69) | La distancia tensa un límite interno | ◐ |
+| Shadow Motion → Spatial Motion → Spatial Domination | Moverse por sombras y por el espacio | Construida a medias (fugas y escape en V14; salto híbrido con Diablo) | — | ◐ |
+| Mana Manipulation, Mana Jamming, Molecular Manipulation | Control de maná, interferirlo, mover moléculas | En memoria | — | ✗ |
+| Magic Sense, percepción de calor y sonido, olfato, Universal Perception | Sentidos | En memoria | Mau ya tiene los Six Eyes | ✗ |
+| Refuerzo, regeneración acelerada, Infinite Regeneration | Cuerpo | En memoria | Mau tiene RCT propio | ✗ |
+| Resistencias (físicas, espirituales, sagradas, de dolor y elementos) | — | En memoria | — | ✗ |
+| Sticky Thread, Steel Thread, Universal Thread | Hilos | En memoria | Sólo en forma slime (origen: araña) | ✗ |
+| Ultrasonido y vuelo (murciélago), Body Armor (lagarto), niebla venenosa y percepción térmica (serpiente), aliento paralizante (ciempiés) | Rasgos de los monstruos de la cueva | En memoria | Sólo en forma slime | ✗ |
+| Rasgos de lobo (Ranga): Haki, transmisión de pensamiento, olfato, viaje por sombras, rayo negro | — | En memoria | — | ✗ |
+| Fuego de Ifrit: Body Double, Ranged Barrier, Heat Wave, Explosive Flames → Black Flame, Black Thunder, Black Flame-Thunder | Fuego y rayo negros | En memoria | — | ✗ |
+| Agua a presión, Water Blade, agua/hielo | — | En memoria | — | ✗ |
+| Megiddo | Agua y luz solar concentrada | En memoria | — | ✗ |
+| Magia de transporte y barreras (traslado individual, puerta grupal) | — | Construida a medias (puerta inventada de V14, con Diablo, Witch Hat y una capa de Unlimited Void) | — | ◐ |
+| Cuerpo humano (de Shizue), cambios de talla | — | En memoria | Compite con las otras formas | ✗ |
+| Esgrima de Hakurou | — | En memoria | — | ✗ |
+| Pociones y magia de espíritus | — | En memoria | — | ✗ |
+| Resurrección del Harvest Festival, invocación de Diablo, recuperación de almas con barrera | — | En memoria | — | ✗ |
+
+### 3b. Lo que Rimuru vio de otros
+
+| Habilidad | De quién | Estado | Bag |
+|---|---|---|---|
+| Cuerpo, presión, magia y Faust de Veldora | Veldora | En memoria; el modelo de Veldora lo cargará uno de los dragones de V43 | ✗ |
+| Frost Dragon, deceleración, Dragon Spirit Haki | Velzard | En memoria; Mau además la vio en la Walpurgis (S10E26); su modelo lo cargará uno de los dragones de V43 | ✗ |
+| Cuerpo Dragonoid, vuelo, Dragon Eye, Drago Buster, magia dracónica | Milim | En memoria | ✗ |
+| Chaos Dragon (Gaia) | Milim / Gaia | En memoria | ✗ |
+| Jamming, escamas, regeneración | Charybdis | En memoria | ✗ |
+| Posesión, clones de fuego, campo ígneo | Shizue e Ifrit | En memoria | ✗ |
+| Holy Field, Dead End Rainbow, Usurper, Disintegration, Melt Slash, Mathematician | Hinata | En memoria | ✗ |
+| Demon Marionette, hilos | Clayman | En memoria | ✗ |
+| Barrera anti-magia | Myulan | En memoria | ✗ |
+| Black Flame, Hell Flare | Benimaru | En memoria | ✗ |
+| Hilos, doble, sombras | Souei | En memoria; Mau ya ensayó el doble | ◐ |
+| Evaluación, magia sagrada, barrera | Shuna | En memoria | ✗ |
+| Espada, Master Chef | Shion | En memoria | ✗ |
+| Shadow Motion | Gobta | En memoria | ✗ |
+| Tridente, vuelo | Gabil | En memoria | ✗ |
+| Esgrima, lectura de intención | Gazel Dwargo | En memoria | ✗ |
+| Forja con aura | Kurobe, Kaijin | En memoria | ✗ |
+| Barrera, traslado, Tempter | Diablo | En memoria; salto híbrido usado | ◐ |
+| Toma de cuerpo, regeneración, All Seeing Eye, Bewilder | Razen, Shogo, Kyoya, Kirara | En memoria | ✗ |
+| Transformación bestial; vuelo | Carrion; Frey | En memoria | ✗ |
+| Laberinto, accesos, brazaletes de resurrección, gólem | Ramiris, Beretta | En memoria; el brazalete no da la autoridad de Ramiris | ✗ |
+| Chosen One | Masayuki | En memoria | ✗ |
+| Magia de no muertos | Adalmann | En memoria | ✗ |
+| Magia sagrada, vida y muerte, Lust | Luminous | En memoria | ✗ |
+| Greed, Death Wish | Mariabell | En memoria | ✗ |
+| Anti-Skill | Yuuki | En memoria | ✗ |
+| Títeres, evasión | Kagali, Laplace, Tear, Footman | En memoria | ✗ |
+| Presencia Primordial | Testarossa, Carrera, Ultima | En memoria | ✗ |
+| Espada Truth, cortes sagrados | Granbell | En memoria | ✗ |
+| Exoesqueleto | Razul | En memoria | ✗ |
+| Espiritismo, Metatron | Leon | En memoria | ✗ |
+| Time Traveler, Absolute End, Yog-Sothoth | Chloe, Chronoa | En memoria; el acceso de Mau al tiempo no se deriva de aquí | ✗ |
+| Cuerpo espiritual, enlace con el bosque | Treyni y las dríadas | En memoria | ✗ |
 
 ## 4. Visto en escena, por franquicia
 

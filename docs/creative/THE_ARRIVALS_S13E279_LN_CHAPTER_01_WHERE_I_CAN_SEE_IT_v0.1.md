@@ -173,7 +173,7 @@ This is people.
 
 New ones. Careful ones. Arriving.
 
-He sits at his little table under the window with a report in front of him that he's been reading for an hour without turning the page, and he watches them come. The eyes see the whole city; they always do. Eleven million people, and every one of them there for him to look at. And the legion is in the city's shadows, all of it, since the night at Sumida. What takes him the hour isn't seeing. It's sorting: going through eleven million for the ones that are different. The ones that come in the way you'd come into a room you knew had something asleep in it.
+He sits at his little table under the window with a report in front of him that he's been reading for an hour without turning the page, and he watches them come. The eyes see the whole city; they always do. The city, and not further, because of Mini Ciel: she holds the edge there, so that what comes in is a city and not a continent, and he can still think. Eleven million people, and every one of them there for him to look at. And the legion is in the city's shadows, all of it, since the night at Sumida. What takes him the hour isn't seeing. It's sorting: going through eleven million for the ones that are different. The ones that come in the way you'd come into a room you knew had something asleep in it.
 
 At the airport, in the morning: two. Off a plane from the west. Walking through the hall with their bags like everybody else and their attention not like everybody else's at all.
 
@@ -183,7 +183,7 @@ On a train from Osaka: a woman. On her own. Very still in her seat. Very aware o
 
 At the embassy with the eagle on its letters, the third, a man who has been there since Monday, standing at a window, waiting for something.
 
-And past the city, where the eyes stop and the shadows thin out, others. On planes still in the air. In other cities, packing. He can't see those yet. He can only see where they're all looking: like stones dropped into a pond one after another, at the far edges of it, and the rings spreading, and spreading, and crossing each other, and all of them, if you follow them back the way they're spreading from, pointing at the same place.
+And past the city, where Mini Ciel draws the line and the shadows thin out, others. On planes still in the air. In other cities, packing. He can't see those yet. He can only see where they're all looking: like stones dropped into a pond one after another, at the far edges of it, and the rings spreading, and spreading, and crossing each other, and all of them, if you follow them back the way they're spreading from, pointing at the same place.
 
 At the bridge.
 
@@ -199,7 +199,7 @@ She doesn't look up from her own report. She's reading it. Really reading it. Tu
 
 **How many?** ᴹᵏ
 
-**In the city, eight. I've counted. Past the city, I can't see. More coming; I can tell from where they're all looking.** He looks at his page. **They're not Devils. They're people. They've come a long way, and they know what they're looking for, and they're being very careful.** ᴹ
+**In the city, eight. I've counted. Past the city, Mini Ciel won't let me. More coming; I can tell from where they're all looking.** He looks at his page. **They're not Devils. They're people. They've come a long way, and they know what they're looking for, and they're being very careful.** ᴹ
 
 **Where?** ᴹᵏ
 

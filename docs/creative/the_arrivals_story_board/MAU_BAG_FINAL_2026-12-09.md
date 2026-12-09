@@ -108,11 +108,10 @@ Junta lo que ya tenía (✔ en la [lista de todo](MAU_BAG_FULL_LIST.md)) con lo 
 | Dragón de V43 n.º 1 | Modelo de **Veldora** (tormenta) |
 | Dragón de V43 n.º 2 | Modelo de **Velzard** (hielo, deceleración) |
 | El destripador (dragón del Arquitecto, S11E63–64) | **True Dragon de presión**, que sale del cuerpo de Mau |
-| Lantern (u otro dragón) | **Chaos Dragon** |
 | Kamish y Kaisel | Sin cambios |
 | Beru | Su propio bag, curación incluida; también tiene hielo, como engaño |
 | Noise | **Degenerate**: él decide cómo integrarlo |
 
 ## Fuera
 
-Técnicas de recipiente · Body Double (los dobles los hace Noise) · edad y apariencia (es híbrido, no envejece) · Ratio · Merciless · Predator / Beelzebuth · la transformación completa de Okarun · la tinta (devuelta al océano).
+Chaos Dragon (probablemente fuera del corte de la memoria de Rimuru; si resulta que sí estaba, se mete después) · Técnicas de recipiente · Body Double (los dobles los hace Noise) · edad y apariencia (es híbrido, no envejece) · Ratio · Merciless · Predator / Beelzebuth · la transformación completa de Okarun · la tinta (devuelta al océano).

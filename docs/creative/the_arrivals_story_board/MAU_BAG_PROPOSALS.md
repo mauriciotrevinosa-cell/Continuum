@@ -166,7 +166,7 @@ Maná infinito (ya lo tenía) · Creación de ítems (ya; lo que no puede hacer 
 > yo diria que lo arma como maukuna que lo use con la posibilidad del choque de cuerpos es lo que lo hace peligroso en loq eu vemos lo tiene ahi en un rincon · si me gusta que lo tengamos se lo puede dar a lantern o a otro · va lo puede usar nosie tal ves apra mejorar pero es algo que es para nosie el decide como lo construye y lo integra · pues como mau ya es hibrido no va a envejecer · o como un buff sobre las dagas · y lo de beru me recuerda mucho a la pelea de megumi con reggie que finge que tenia que ciclar con los shikigamis y lo saca a ultimo minuto
 
 - **Cuerpo Dragonoid:** lo arma como el Maukuna: una forma que tiene guardada en un rincón. Lo peligroso es el choque de cuerpos (las formas peleando por el mismo espacio).
-- **Chaos Dragon:** entra, para dárselo a Lantern u otro dragón.
+- **Chaos Dragon:** ~~entra, para Lantern u otro~~. **Fuera por ahora** (Mauri, mismo día): probablemente está después del corte de la memoria de Rimuru (final del arco de Chloe en el anime). Si resulta que sí estaba, se mete después. Nunca a Lantern: es la guardiana de Ori.
 - **Degenerate:** es de Noise; él decide cómo construirlo e integrarlo, quizá para mejorar.
 - **Edad y apariencia:** fuera. Mau es híbrido y no va a envejecer.
 - **Quicksilver:** además del truco sin dagas, también como buff sobre las dagas.
@@ -182,7 +182,7 @@ Maná infinito (ya lo tenía) · Creación de ítems (ya; lo que no puede hacer 
 
 **Rimuru / Tensura:** Uriel e Infinity Prison · Spatial Motion completo (con Exchange) · Mana Manipulation (trampas) · Sticky Thread (en forma slime) · barrera anti-magia · magia sagrada (cuando lo idolatren) · espada de Shion y Master Chef · presencia Primordial · espada Truth (sólo en la katana) · cuerpo Dragonoid (en un rincón, como el Maukuna).
 
-**A las sombras:** Veldora y Velzard a los dos dragones de V43 · True Dragon de presión al destripador · Chaos Dragon a Lantern u otro · Degenerate a Noise.
+**A las sombras:** Veldora y Velzard a los dos dragones de V43 · True Dragon de presión al destripador · Degenerate a Noise.
 
 **Solo Leveling, Cha:** todo su bag.
 

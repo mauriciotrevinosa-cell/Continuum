@@ -206,7 +206,7 @@
 | Hechizo de fuego | Fuego sin combustible mientras le dé maná | Enseñado por Frieren en la línea gris (fuera de página) | Construida | Hechizo de niños; lo sostiene una hora | ✔ |
 | Flores | Hechizo de flores con su propio maná | S1, pruebas de la ruta élfica, *The Fifth Flower* | Construida | Muy poco maná propio | ✔ |
 | Zoltraak | Rayo de maná | Visto; usado con maná en el duelo de V59 | Construida | Depende del maná disponible | ✔ |
-| Agujero negro | Atracción destructiva en ráfagas | Visto cuando llegó Diablo; usado contra Gojo (DH-081) | Construida | Maná infinito: en sí está roto. **Mau se limita él mismo**, no sólo por carga mental: cuatro agujeros negros sacan a la Tierra de órbita, destruyen el planeta o se tragan una ciudad con todos adentro (Mauri: "si no, qué queda") | ✔ |
+| Agujero negro | Atracción destructiva en ráfagas | Visto cuando llegó Diablo; usado contra Gojo (DH-081) | Construida | Maná infinito: en sí está roto. Los hechizos no son carga mental sino conceptualización y maná. **Mau se limita él mismo**: cuatro agujeros negros sacan a la Tierra de órbita, destruyen el planeta o se tragan una ciudad con todos adentro (Mauri: "si no, qué queda") | ✔ |
 | Barreras al estilo Tensura | Barreras con el sistema de Tensura, a su gusto | Visto en la pelea con Sukuna (una lo atravesó) y en la revancha (Frieren ayudó a construirla); entendido con los Six Eyes | Construida | — | ✔ |
 | Resto del repertorio de Frieren | — | Por cotejar escena por escena: sólo cuenta lo que Mau vio | Pendiente | — | — |
 
@@ -246,11 +246,15 @@ Todo lo de los Devils está en **fase de planeación: es luz, no está completo*
 
 > ya tiene todo de maki · ya tiene lo de mai lit tiene hasta un contrato con ella · ya tiene todo de el [Gojo] · eso seria por sukuna [Kenjaku] · pues mau no ah ido a jjk world entonces solo la memoria es lo que falta · y asi no tenemos que romper lo ya escirto pq si cambiamos algo de s1 tendriamos que revisar todo
 
+- **Su maná siempre ha estado suprimido.** Desde que tiene memoria Mau suprime su cantidad de maná (se dijo en la pelea contra Dabura, donde la abre). Tiene tanta que no puede esconderla toda, y además corre varios sistemas a la vez: eso es la presión, el temor que siente la gente a su alrededor. Puede comprimirla más, como en la comida con Reze. Si la soltara, sería una locura.
 - **Los hechizos son externos.** Cualquier hechizo de maná es un recuerdo, un libro que Mau tiene en la mente, y usa su maná para moldearlo. En cuanto lo hizo una vez, está en el bag. Como el Corazón Negro da maná infinito (lock del 20 nov), el límite no es cuántas veces sino la carga mental y el control.
 - **JJK:** Maki, Mai (hasta tiene contrato con ella) y Gojo: ya tiene todo ✔. Kenjaku entra por Sukuna. Mau nunca fue al mundo de JJK, así que lo único que falta de JJK es la memoria de Sukuna (sección 2).
 - **Apothecary, Dr. Stone, Re:Zero y demás:** sólo vio a los personajes, sin acceso a sus memorias. Lo que pudo grabarse es cómo analizan; por ejemplo, de Shoko y Maomao aprendió a tratar a la gente. No vale la pena gastar tiempo en listarlos.
 - **Tensura fuera de la memoria de Rimuru:** vio poco y casi todo es basura. Puede mencionarlos, y Noise le dice que no los ha terminado.
   - **Chiste para escena** (Mauri: escribirlo con build-up dentro de una escena real, no tal cual como lo dictó; así se siente forzado): Mau: "¿Por qué? Si son fáciles." Noise: "Busy", dando a entender que se enfocó en los difíciles. Pero Mau sabe que esos dos andan igual de románticos que él y Makima: "Sure, sure. Busy. Ciel is a full hands on deck." Ciel se hace la ofendida.
+- **Monarch's Domain:** es una habilidad de Jin-Woo; entra con su mapa (sección 1), sin diseño aparte.
+- **Promesas a la Casa:** se ven cuando la historia llegue ahí.
+- **Niveles:** la última vez estaba en 5, con todo asignado. El mundo de Chainsaw Man es simple; por eso no ha subido mucho.
 - **No romper lo escrito:** si se cambia algo de S1 habría que revisar todo. Las soluciones van fuera de página o en las líneas con saltos.
 
 - **Shikigami dracónico de Ten Shadows** (Noise lo completó en V81, el de la plataforma del viaje a la isla): ✔ en el bag. Mide una ciudad entera, así que no lo puede sacar en casi ningún lado. No es sombra ni Arise; no cuenta entre los seis dragones.

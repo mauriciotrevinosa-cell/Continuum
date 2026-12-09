@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 9
+**Chapter files:** 11
 
 ## Reading order
 
@@ -19,3 +19,5 @@
 | 7 | S13E284 | The Cell | `THE_ARRIVALS_S13E284_LN_CHAPTER_01_THE_CELL_v0.1.md` |
 | 8 | S13E285 | Ask Me There | `THE_ARRIVALS_S13E285_LN_CHAPTER_01_ASK_ME_THERE_v0.1.md` |
 | 9 | S13E286 | Nii-san | `THE_ARRIVALS_S13E286_LN_CHAPTER_01_NII_SAN_v0.1.md` |
+| 10 | S13E287 | Stay There | `THE_ARRIVALS_S13E287_LN_CHAPTER_01_STAY_THERE_v0.1.md` |
+| 11 | S13E287 | Three Hands | `THE_ARRIVALS_S13E287_LN_CHAPTER_02_THREE_HANDS_v0.1.md` |

@@ -347,4 +347,4 @@ She doesn't want to and he couldn't. She holds him in the water with her arms ro
 
 He says it again. Out loud. She listens to it go in.
 
-They're asleep by eight. In the bed, with the window open and the dogs in a heap at the foot of it, and his watch on her wrist, and his chain round her neck, and his glasses still in the inside pocket of a ruined jacket on the floor of a cell four floors under Public Safety, where nobody will think to look for them until morning.
+They're asleep by eight. In the bed, with the window open and the dogs in a heap at the foot of it, and his watch on her wrist, and his chain round her neck, and his glasses, which slipped out of her shirt pocket some time on Monday night while she held him, still lying in the dust of a cell four floors under Public Safety, where nobody will think to look for them until morning.

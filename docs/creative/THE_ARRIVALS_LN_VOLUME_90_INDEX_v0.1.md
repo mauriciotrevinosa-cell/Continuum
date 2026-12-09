@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 19
+**Chapter files:** 21
 
 ## Reading order
 
@@ -29,3 +29,5 @@
 | 17 | S13E290 | Not One Second | `THE_ARRIVALS_S13E290_LN_CHAPTER_01_NOT_ONE_SECOND_v0.1.md` |
 | 18 | S13E291 | Eight O'Clock | `THE_ARRIVALS_S13E291_LN_CHAPTER_01_EIGHT_OCLOCK_v0.1.md` |
 | 19 | S13E291 | What It's For | `THE_ARRIVALS_S13E291_LN_CHAPTER_02_WHAT_ITS_FOR_v0.1.md` |
+| 20 | S13E292 | Back by Half Past Twelve | `THE_ARRIVALS_S13E292_LN_CHAPTER_01_BACK_BY_HALF_PAST_TWELVE_v0.1.md` |
+| 21 | S13E292 | The Bed | `THE_ARRIVALS_S13E292_LN_CHAPTER_02_THE_BED_v0.1.md` |

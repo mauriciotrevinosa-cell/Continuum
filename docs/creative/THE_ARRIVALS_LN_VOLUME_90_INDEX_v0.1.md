@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 21
+**Chapter files:** 23
 
 ## Reading order
 
@@ -31,3 +31,5 @@
 | 19 | S13E291 | What It's For | `THE_ARRIVALS_S13E291_LN_CHAPTER_02_WHAT_ITS_FOR_v0.1.md` |
 | 20 | S13E292 | Back by Half Past Twelve | `THE_ARRIVALS_S13E292_LN_CHAPTER_01_BACK_BY_HALF_PAST_TWELVE_v0.1.md` |
 | 21 | S13E292 | The Bed | `THE_ARRIVALS_S13E292_LN_CHAPTER_02_THE_BED_v0.1.md` |
+| 22 | S13E293 | Sleep | `THE_ARRIVALS_S13E293_LN_CHAPTER_01_SLEEP_v0.1.md` |
+| 23 | S13E293 | The Tape | `THE_ARRIVALS_S13E293_LN_CHAPTER_02_THE_TAPE_v0.1.md` |

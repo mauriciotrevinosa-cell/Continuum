@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 3
+**Chapter files:** 4
 
 ## Reading order
 
@@ -13,3 +13,4 @@
 | 1 | S13E280 | The Folder | `THE_ARRIVALS_S13E280_LN_CHAPTER_01_THE_FOLDER_v0.1.md` |
 | 2 | S13E281 | Ten O'Clock | `THE_ARRIVALS_S13E281_LN_CHAPTER_01_TEN_OCLOCK_v0.1.md` |
 | 3 | S13E281 | Two Hearts | `THE_ARRIVALS_S13E281_LN_CHAPTER_02_TWO_HEARTS_v0.1.md` |
+| 4 | S13E282 | The Tournament | `THE_ARRIVALS_S13E282_LN_CHAPTER_01_THE_TOURNAMENT_v0.1.md` |

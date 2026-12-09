@@ -15,6 +15,12 @@
 - **Los conejos y el corazón:** alguien intenta sacarle el corazón a Denji mientras ellos dos están en lo suyo. Se detienen un segundo, pensando que tiene que ir; él dice "no, ya lo tiene" (la sombra), y siguen. Llega Denji emperrado, con justa razón: Makima le dijo que el de cuatro ojos lo iba a cuidar. Mau: si hubieran alcanzado el corazón, habría intervenido.
 - **Reze y Pochita (para la pelea, más adelante):** que parezca que mataron a Reze. Eso deja a Denji catatónico, y al mismo tiempo un Devil ve a Mau y grita "ayuda".
 
+## El punto de vista (Mauri, 2026-12-09)
+
+> y la verdad si me aburro un pcoo si no es mau y makima osea dia a dia con ellos y el resto desde el punto de vista de mau y makima la menos que amerite el otro
+
+Día a día con Mau y Makima. La División, la cacería y el rumor se cuentan desde ellos dos (los Six Eyes, el vínculo, los animales de ella). Otro POV sólo cuando de verdad lo amerite, y breve: por ejemplo, la cámara de un cazador para el terror.
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

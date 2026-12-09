@@ -69,6 +69,15 @@ Denji ahora es el informante de Kishibe, quizá porque son compas; pero Kishibe 
 - Construir el Dominio y el bag: por fuera parece que no hace nada; por dentro, con los Six Eyes, lo está moldeando. Y a ratos parece un loco en metanfetamina: cánticos en voz alta, sellos con las manos, en la oficina, en la cocina. Comedia.
 - Duda abierta sobre "no me gusta que los practique tantito antes del full dominio": preguntado a Mauri si quiere que los domine casi de inmediato (por su habilidad de ver una vez) o que sí practique un poco antes.
 
+> ah ya ves que mau al ver tantito puede entender todo y dominarlo osea me gusta que sea el mas que nada jugando y explorando con su bag y que practique tantito para acostumbrarse y aparte cuando anuncia que tiene dos brzaos psicoquineticos y authority himeno le dice que como la mano de ghost que ella tenia (pq ya no tiene contratos ella no?
+
+- **Resuelto:** al verlo un poco ya lo entiende y lo domina. Lo que se ve es sobre todo juego y exploración con su bag; practica un poco solo para acostumbrarse, no para aprender.
+- Cuando cuenta que tiene dos brazos psicoquinéticos y Authority, Himeno dice: como la mano de Ghost que ella tenía. Ya no tiene contratos: Ghost murió (Snake se lo tragó en marzo; volvió sin Ghost, con los dos ojos). Momento agridulce y bonito para ella.
+
+> bueno ya tiene toda la panaderia jajajajajajaj / osea lo quiero leer pero no se si ay me degrade
+
+- El "ladra": tierno y juguetón, los dos encantados, nunca humillante. Mauri lo quiere leer; si se pasa, se ajusta.
+
 > tal ves mantenemos lo de sky limitless pq lo piden directamente y a veces no y ahi usames el nuevo stealth asi uno es para que nadie nadie lo vea y otro e spara los que quiere que lo vean y otros no y algo que me mamaria es que cuando active el monarchs domain sus ojos se vyayan a un violeta brillante ose abrilla como los ojos de los soldados tal ves no como fuego pero me entiendes de un azul como el oceano a un violeta
 
 - Ayudar a otras divisiones: dos modos. El velo de cielo (Limitless) cuando se lo piden directamente: lo ven los que él quiere, los demás no. El Stealth nuevo cuando nadie lo pidió: nadie, nadie lo ve.

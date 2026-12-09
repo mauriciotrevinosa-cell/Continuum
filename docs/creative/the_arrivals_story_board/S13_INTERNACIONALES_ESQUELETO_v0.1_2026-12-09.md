@@ -56,6 +56,12 @@ Día a día con Mau y Makima. La División, la cacería y el rumor se cuentan de
 - **Two Hearts (#3), corregido:** no confirmar que no es humano. "I might be human. I might not be." Lo que sabe es que casi todo lo que puede hacer lo consiguió después de ver a alguien hacerlo una vez.
 - **The Tournament (#4), reescribir:** el chiste era meter el bag completo ahí: la lista completa primero, cada quien opina, escogen, y cuando hay debate, votación, y queda como nuestro bag final. Puede haber torneo en una parte, pero que se vea todo lo que hicimos nosotros: lo que ya tiene, lo que está a medias, etc.
 
+## La libreta de Denji (Mauri, 2026-12-09)
+
+> y la libreta d edenji nos e te olvide que denji es ahora el informante de kishibe tal ves pq son compas pero el tiene otros planes
+
+Denji ahora es el informante de Kishibe, quizá porque son compas; pero Kishibe tiene otros planes. La libreta va a Kishibe; Mau y Makima lo saben y lo dejan correr.
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

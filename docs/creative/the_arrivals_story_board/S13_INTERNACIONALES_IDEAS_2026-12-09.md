@@ -42,3 +42,39 @@ El medio y el final ya existen: [Arco de los internacionales, armado con Mauri 2
 - **Quitar Mini Ciel antes de las oleadas.** Encaja: compra tiempo en la semana de preparación. Revisar cómo cambia los "24/7 sin dormir" del medio.
 - **Ya estaban guardados para este arco:** la bitácora de Ciel ("el sujeto no está bien") y el chiste de Noise "busy".
 
+
+## Correcciones y el medio (Mauri, 2026-12-09, segunda ronda)
+
+> Es que más que el foco sea denji y reze es que los asesinos vienen por denji y los del ministerio y de otras naciones aprovechan para ver que es Mau y Mau se mueve en las sombras hasta el final
+>
+> Y no los tres hermanos yolks Santa y quanxi y sus chicas i vienen pero no son los únicos para que la historia dure y si se sienta como un manhunt dijimos meter a más gente (Aquí puede nacer lo de estilo john wick) del hunters de otros países gente con contratos y otros devils que quieran el corazón
+> Y son 4 independientes falto quanxi es independiente pero fue pagada
+>
+> Las oleadas si pero no tenemos suficiente ose a me sigue gustando que los invencibles sean los primeros en morir mete el mood a oldeada uno y así y aquí dirá algo combinaría oldeada uno y dos osea alguien inteligente cree que ya leyó el juego entonces se avienta pero no osea no fue estúpido como los invencibles sino que Mau kit de jugar tick tack toe te mueve a ajedrez en un parpadeo y luego en oldeada dos y tres pueden haber pendejos que llegaron tarde y así pq oldeada tres son los que esperaron al final a ver que sucede y luego todo se va ala mierda cuando Mau regresa del infierno
+>
+> Y si se topa con darkness darkness recuerda algo o un feeling y me gusta que Mau deje los lentes mata a los del contract y le dice al hell devil que si le abre una puerta para recogerlos y darkness ya se los estaba probando lo ve finge limpiarlos y los devuelve
+> Lo de los dos votos si pero tenemos que armar bien esa escena osea desde que Mau entra al infierno sale avisa su desmadre y hasta que colapsa
+>
+> Y algo que estaría poca madre Mau le dice a los devils que si tienen un pedazo del gin devil que se lo coman sino no tendrán chance y aquí pueden conseguir 15 pedazos y nos da algo d eso de arrancar la carrera por el gin devil
+>
+> Y me gusta que primero sea la reunión con los americanos dimensionan y de ahí podemos ver como poco a poco se van uniendo todos hasta Japón podría unirse
+> Si y Mau se revela al final y da un falso techo y así como platicamos
+> Si ósea se la quita a mini ciel para poder tener los six eyes a su full potencial el pedo es que ya no tiene filtro
+>
+> En verdad falta el medio por completo no tenemos más de lo que nos da el cañón y el cañón dura que tres días y queremos 2 meses es 20x más largo entonces lo armamos bien estrategia no estrategia trucos y todo y el final pelea en la barrera y luego el 1 v Juan contra pochita colapso recuperación y luego d e ahí podemos acabar el arco cuando Mau ya pueda moverse y de ahí nos movemos a lo sig
+
+- **El foco, corregido:** los asesinos vienen por Denji. El Ministerio y las otras naciones aprovechan para ver qué es Mau. Mau se mueve en las sombras hasta el final.
+- **No son sólo los del canon.** Los tres hermanos, Tolka, Santa y Quanxi con sus chicas vienen, pero hace falta más gente para que dure y se sienta como un **manhunt**: cazadores de otros países, gente con contratos y otros Devils que quieren el corazón. **Aquí puede nacer lo estilo John Wick.**
+- **Cuatro bandos:** los países, los Devils por su cuenta, los Devils con contrato, y los independientes pagados (Quanxi es independiente, pero le pagaron).
+- **Las oleadas:**
+  - **Oleada 1:** los invencibles mueren primero y ponen el mood.
+  - **Oleada 1–2, combinadas:** alguien inteligente cree que ya leyó el juego y se avienta. No es estúpido como los invencibles: Mau le cambia el gato por ajedrez en un parpadeo.
+  - **Oleadas 2 y 3:** también pendejos que llegaron tarde.
+  - **Oleada 3:** los que esperaron al final a ver qué pasaba. Todo se va a la mierda cuando Mau regresa del Infierno.
+- **Darkness en el Infierno:** recuerda algo, o un feeling (de la otra vida). Mau deja los lentes, mata a los del contrato y le pide al Hell Devil que le abra una puerta para ir por ellos. Darkness ya se los estaba probando; lo ve, finge limpiarlos y se los devuelve.
+- **Los dos votos:** armar bien toda la secuencia, desde que Mau entra al Infierno, sale, avisa su desmadre, hasta que colapsa.
+- **El Gun Devil:** Mau les dice a los Devils que si tienen un pedazo del Gun Devil, se lo coman, porque si no no tienen chance. Consiguen unos 15 pedazos, y eso arranca la carrera por el Gun Devil.
+- **Orden de entrada:** primero la reunión con los americanos, que dimensiona. Luego, poco a poco, se van uniendo todos; hasta Japón podría unirse.
+- **Mau se revela al final** con el techo falso, como estaba.
+- **Mini Ciel:** se lo quita para tener los Six Eyes a todo su potencial. El problema es que ya no tiene filtro.
+- **Lo que de verdad falta es el medio completo.** El canon da unos tres días; queremos dos meses, veinte veces más. Se arma con estrategia, trucos y todo. El final queda: pelea en la barrera, 1 vs 1 contra Pochita, colapso, recuperación, y el arco acaba cuando Mau ya se puede mover.

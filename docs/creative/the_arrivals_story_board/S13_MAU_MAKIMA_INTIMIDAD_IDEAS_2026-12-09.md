@@ -293,3 +293,33 @@ Mauri: "resumiste mucho lo de las calcetas". Desarrollo completo, sin quitarle n
 - **El cambio a media jornada.** Si a mediodía se cambia de calcetines en su oficina, cuenta como una orden nueva y todo vuelve a empezar.
 - **El cajón.** En casa, Mau le ordena el cajón de calcetines por color con Construction, perfecto. Ella lo desordena cada noche para ver cuánto tarda él en volver a ordenarlo. Él tarda cada vez menos. Ella lo desordena cada vez más.
 - **Himeno lo nota.** Un día Himeno ve un calcetín verde aguacate debajo del escritorio de la jefa y abre la boca. Makima la mira. Himeno cierra la boca y sale de la oficina sin el papel que vino a dejar.
+
+**Mauri:** "me gusta, guarda todo eso; pero las reglas y todo eso llevan a más, ¿no?" Sí: cada juego de los calcetines es la puerta. Las reglas, el premio, adivinar el color, el cajón… todo termina en que hacen el amor, en la oficina o en casa. Al escribirlo, el juego es el antes y no se corta en el premio.
+
+## Los muslos, el pecho y la cara (propuestas de Claude, 2026-12-09, pendientes)
+
+Mauri: "ahorita fue sólo los pies y les dimos mucho; siguen los otros: el muslo, el pecho, la cara." Mismo trato que los calcetines: de dónde viene, las reglas de ella, la oficina, la casa, y que lleve a más. Recordatorio: los muslos y los ojos son los gustos de Mauri; Makima manda siempre; Mau obedece porque quiere.
+
+### Los muslos
+
+- **El asiento.** Ya hay antecedente: la mano de él en su muslo en el carro, y ella soltándola, que quiere decir *muévela* (*Get Your Own Driver*). De ahí sale la regla: la mano de Mau sólo sube por su muslo cuando ella la suelta. Si la sostiene, se queda quieta, aunque pase una hora.
+- **La falda de la oficina.** Ella sabe cuánto se le sube la falda al cruzar la pierna, al milímetro. Cruza la pierna en la junta del sexto piso, una sola vez, mirando al Director, y por el vínculo le dice a Mau: *Don't look.* Él no mira. Ella lo premia esa noche por no haber mirado.
+- **La almohada.** Ella le ordena acostarse con la cabeza en sus muslos mientras lee. Cada página que pasa, él sube un centímetro. Si ella deja de pasar páginas, él se queda donde va. Ella lee muy despacio a propósito y después muy rápido.
+- **Morderle el muslo.** Una mordida chiquita en la cara interior del muslo, la que deja marca, y ella la revisa en el espejo de la oficina al día siguiente, entre dos juntas, con la puerta cerrada, sólo para verla.
+- **Entre sus muslos, como trono.** Se sienta en la orilla del escritorio y le ordena arrodillarse entre sus muslos. No para nada todavía: para que le recite el informe de la mañana desde ahí. Ella le corrige los datos con las rodillas, apretando un poco cuando se equivoca.
+
+### El pecho
+
+- **El oído en su pecho, al revés.** Siempre es ella la que escucha el corazón de él. Un día le ordena que él escuche el de ella, y que le diga cuánto le sube cada vez que ella piensa en algo que no le va a contar. Él lo lee con los Six Eyes. Ella se ríe cuando él le atina.
+- **Las manos que no pueden subir.** Ella le pone las manos en su cintura y le da la orden: de ahí no suben hasta que ella diga. Lo besa mucho rato así. Él se queda en la cintura. Cuando por fin le dice que sí, le toma las muñecas y lo sube ella misma.
+- **El botón de en medio.** En la oficina se desabrocha un solo botón de la blusa, el de en medio, para que nadie lo note más que él. Lo deja así toda la mañana. Al mediodía le pregunta si lo notó. Él le dice cuál botón y a qué hora, al minuto.
+- **Dormir en su pecho.** Ya está la idea de la noche al revés. Esta otra es de siesta: en el sofá, ella le acomoda la cabeza en su pecho y le ordena dormirse, como quien manda a un perro a su lugar. Él se duerme de verdad. Ella no se mueve en dos horas aunque se le duerma el brazo.
+
+### La cara
+
+- **Contar los anillos.** Ya está: él cuenta los anillos de sus ojos, de cerca, y ella parpadea para que pierda la cuenta.
+- **La cara entre sus manos.** Ella le sostiene la cara con las dos manos y lo inspecciona, como revisa un informe. Le gira la cara a la izquierda, a la derecha. Le encuentra una pestaña en la mejilla. Le ordena pedir un deseo, y él pide uno en voz alta, y siempre es ella.
+- **Sin lentes, por orden.** Le quita los lentes ella misma y le ordena mirarla con todo, con los Six Eyes abiertos, sin filtro de nada más que ella. Desde Sumida eso le gusta: que la vea entera. Le pregunta qué ve, y él tiene que decírselo, todo, y ella no lo deja parar.
+- **Besarle la cara por partes.** Ella decide el orden: frente, párpado izquierdo, párpado derecho, la cicatriz del ojo, la comisura. Él no puede besarla de regreso hasta que ella termine la lista. Si se adelanta, ella empieza de nuevo desde la frente.
+- **El lápiz labial.** Ya está la marca en el cuello. Esta es la cara: un beso en la mejilla con el lápiz labial, antes de que él baje con Kishibe, y la orden de no limpiárselo. Kishibe lo ve y no dice nada. Mau regresa con la marca intacta y ella le da otra en la otra mejilla.
+- **Su cara en la de él.** Ella le apoya la frente en la frente, los ojos abiertos, a un dedo, y le ordena no moverse. Se quedan así. Él le ve los anillos de cerca; ella le ve los ojos sin lentes. Ninguno de los dos dice nada. Es lo más íntimo que hacen ese día, y es antes de todo lo demás.

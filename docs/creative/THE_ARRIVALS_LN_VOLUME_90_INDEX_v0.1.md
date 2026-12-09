@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 15
+**Chapter files:** 16
 
 ## Reading order
 
@@ -25,3 +25,4 @@
 | 13 | S13E288 | Again | `THE_ARRIVALS_S13E288_LN_CHAPTER_02_AGAIN_v0.1.md` |
 | 14 | S13E288 | The Shirt from Magny-Cours | `THE_ARRIVALS_S13E288_LN_CHAPTER_03_THE_SHIRT_FROM_MAGNY_COURS_v0.1.md` |
 | 15 | S13E289 | The Last Lap | `THE_ARRIVALS_S13E289_LN_CHAPTER_01_THE_LAST_LAP_v0.1.md` |
+| 16 | S13E289 | My King | `THE_ARRIVALS_S13E289_LN_CHAPTER_02_MY_KING_v0.1.md` |

@@ -695,3 +695,7 @@ En la oficina de Makima, Mau se sienta en la mesita bajo la ventana; ella en su 
 
 En este arco Mau ayuda siempre **sin ser visto** (el Stealth nuevo), aunque se lo pidan directamente: nadie le ve la cara, ni los cazadores de otras divisiones. Para el mundo sigue siendo un rumor hasta el Infierno. El velo del cielo (que lo vean los que él elija) queda guardado para cuando de verdad pese. Descartado: usar el velo y que nadie de adentro salga vivo (eso ya sería un Domain Expansion). V90 #20 corregido: el túnel de Akasaka con Stealth.
 
+**Aclaración (Mauri, mismo día):** > osea bueno en public safety es el attache afuera es un rumor por los espias y que siempre ande escondiendose de camaras lo hace imposible que aparezca y es un blurr parece un shadow
+
+Dentro de Public Safety es *el attaché*: la gente lo conoce, lo ve en el tercer piso, le dice así. Afuera es un rumor, por los espías. Siempre se esconde de las cámaras: es imposible que aparezca en una foto o un video; si algo lo capta, sale como un borrón que parece una sombra (como el contorno vacío detrás del espejo de la embajada en V90 #2).
+

@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 17
+**Chapter files:** 19
 
 ## Reading order
 
@@ -27,3 +27,5 @@
 | 15 | S13E289 | The Last Lap | `THE_ARRIVALS_S13E289_LN_CHAPTER_01_THE_LAST_LAP_v0.1.md` |
 | 16 | S13E289 | My King | `THE_ARRIVALS_S13E289_LN_CHAPTER_02_MY_KING_v0.1.md` |
 | 17 | S13E290 | Not One Second | `THE_ARRIVALS_S13E290_LN_CHAPTER_01_NOT_ONE_SECOND_v0.1.md` |
+| 18 | S13E291 | Eight O'Clock | `THE_ARRIVALS_S13E291_LN_CHAPTER_01_EIGHT_OCLOCK_v0.1.md` |
+| 19 | S13E291 | What It's For | `THE_ARRIVALS_S13E291_LN_CHAPTER_02_WHAT_ITS_FOR_v0.1.md` |

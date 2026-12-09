@@ -177,8 +177,8 @@ She's quiet for a long time.
 
 “Good,” says Makima. ᴹᵏ
 
-And he feels her mean it. Both things. The cold one, at the bottom, that knows exactly what the girl is and what she's for and lets her be. And the other one, newer, that's been growing in her since a cinema on the thirteenth, that watched a boy cry at an old film in the dark and put her hand on his heart, and wants, very simply, for somebody to be kind to him.
+And he feels what she means by it. She knows exactly what the girl is and what she's for, and she lets her be. A boy with somewhere to go at six o'clock isn't standing outside this office with his hands in his pockets. And whatever the girl is, when she comes for what's under his ribs, it will answer, and Makima wants to see how.
 
-Both. At once. The way everything is with her.
+There's nothing in it for the boy. Not even the cinema on the thirteenth: when she put her hand on his chest in the dark, it was what's under the ribs she was touching.
 
 He holds her hand.

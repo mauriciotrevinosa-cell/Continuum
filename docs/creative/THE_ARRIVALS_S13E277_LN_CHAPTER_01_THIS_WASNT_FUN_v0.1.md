@@ -125,7 +125,7 @@ On the table. In the room on the sixth floor. In front of the Director and the m
 
 The room goes very still.
 
-Mau feels her do it. Feels what it costs her: nothing. That's the strange part. It costs her nothing at all. Two days ago she shouted across her own office and broke on the carpet behind her desk and he carried her home through a shadow. And now she's sitting on the sixth floor holding his hand on the table in front of the Director of Public Safety, and her face is perfectly pleasant, and down the link she's calm. All the way down. Calmer than he's ever felt her in any meeting.
+Mau feels her do it. Feels what it costs her: nothing. That's the strange part. It costs her nothing at all. A week ago yesterday she shouted across her own office and broke on the carpet behind her desk and he carried her home through a shadow. And now she's sitting on the sixth floor holding his hand on the table in front of the Director of Public Safety, and her face is perfectly pleasant, and down the link she's calm. All the way down. Calmer than he's ever felt her in any meeting.
 
 *Let them,* she said.
 
@@ -511,7 +511,7 @@ He doesn't answer straight away.
 
 He lies in the dark and thinks about it. Properly. The way she'd want him to. About the Ministry man's face, white, and his pen on the table. About wives and children and parents he's never seen. About a bus on a bridge, and a man in a boat, and a girl on a balcony who leaned out too far.
 
-About her, on the carpet behind her desk on Monday.
+About her, on the carpet behind her desk, the Monday before.
 
 “I don't know,” says Mau. ᴹ
 

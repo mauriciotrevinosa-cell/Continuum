@@ -89,6 +89,8 @@ Himeno's bag of bakery things slides an inch in her hands.
 
 Nobody says anything.
 
+He feels what they are to her, down the link, under the top floor she hasn't put on. Two strays he brought home. They sit where they're put. They don't make a mess. She doesn't mind having them, and she'll be kind to them for as long as they're his. Today, with her face the way it is, she's glad of them, the way you're glad of the dogs round the sofa.
+
 Then Kobeni does the bravest thing she's done since Monday, which was the bravest thing she'd ever done. She crosses the room, past the white sofa and the vase and the shelf with the rings on it, and stops in front of the window seat, and doesn't know what to do with her hands, and in the end just holds out the paper bag.
 
 “We brought custard fish,” she says. “From the place by the station. Himeno-senpai said you like the custard ones.” ᴷᵒ

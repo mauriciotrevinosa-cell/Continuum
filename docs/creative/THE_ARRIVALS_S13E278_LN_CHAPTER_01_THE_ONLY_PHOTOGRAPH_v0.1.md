@@ -65,7 +65,7 @@ He takes a breath.
 
 Makima doesn't say anything.
 
-“On Monday,” he says. “You shouted. At him. *Don't take it off.* I've never heard you shout. Nobody has. And your face—” He stops. “I'd never make your face do that. Not ever. That's all. That's the thing. I'd be better because I'd never—” ᴰᵉ
+“That Monday,” he says. “The week before last. You shouted. At him. *Don't take it off.* I've never heard you shout. Nobody has. And your face—” He stops. “I'd never make your face do that. Not ever. That's all. That's the thing. I'd be better because I'd never—” ᴰᵉ
 
 He runs out.
 
@@ -73,7 +73,7 @@ He stands there in front of her desk with his hands at his sides and his face re
 
 Makima looks at him for a long time.
 
-And Mau, at the tea urn, two floors down, with his hand on the cup, feels what she feels, looking at him. Not the cold thing. Not the practical thing that weighs what the boy's worth. Something he's only felt from her twice before about the boy: once on a street in Yurakucho, and once on Monday, when she stood in front of him in the middle of the office and said *I care about you*, under everything else she was saying to what's asleep in his chest. Today there's nothing over it. Today it's only for the boy.
+And Mau, at the tea urn, two floors down, with his hand on the cup, feels what she feels, looking at him. The cold thing is there, the one that weighs what the boy's worth; it always is. What's on top of it today is only true. He would never frighten her. She knows it the way you know a good dog won't bite: not as something that moves her, as a fact about the dog. And she knows what it does to a boy like this to be told he's understood.
 
 “I know you would,” says Makima. ᴹᵏ
 
@@ -629,7 +629,7 @@ Her voice has gone small.
 
 She goes still.
 
-“You said,” he says. “On Monday. After you grab, you ask. So ask. Not orders. Not *closer*. Tell me what you want. Out loud. And I'll tell you what I see.” ᴹ
+“You said,” he says. “That Monday. After you grab, you ask. So ask. Not orders. Not *closer*. Tell me what you want. Out loud. And I'll tell you what I see.” ᴹ
 
 For a long moment she doesn't say anything. He can feel her, under the cloth, reaching for an order out of habit, and finding it, and putting it down.
 

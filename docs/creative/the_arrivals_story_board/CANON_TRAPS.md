@@ -668,3 +668,6 @@ Mau conserva el entorno en grises; Yuka sigue siendo la excepción en color. V35
 
 - **Los seis dragones de Mau (Mauri, 2026-12-08):** Kamish, Lantern, Kaisel, las dos calamidades de V43 (S8E10–11, ambas con Arise) y el destripador del Arquitecto (S11E63–64). Las dos de V43 cargan los modelos de Velzard y Veldora; el destripador carga el True Dragon de presión de Noise, que ya no vive en el cuerpo de Mau. Ver [dirección](S13_REALITY_BAG_AND_FULL_MONARCH_DIRECTION_2026-12-08.md). Todavía no está en prosa.
 - **Bag completo, nunca resumido (Mauri, 2026-12-08):** si pide el bag de alguien, va completo, cada habilidad con lo que hace; una sección sólo si la pide.
+- **Kobeni y Himeno son los perritos que Mau adoptó (Mauri, 2026-12-09).** Makima las soporta por Mau, su igual. Puede considerarlas cercanas, ser amable con ellas y tratarlas como amigas, pero por dentro las ve como perritos que Mau adoptó y no le molesta tenerlas. No es que las quiera. Y a Denji no le desea que alguien lo trate bien: lo que siente por él es la correa y el hecho útil, nunca ternura propia (*She Comes Back*, *The Only Photograph*).
+- **El derrumbe de Makima fue el lunes 28 de julio** (*Don't Take It Off*). Volvió a la oficina el lunes 4 de agosto. Desde el martes 5, "el lunes" a secas es el 4; para el derrumbe, "the Monday before" / "that Monday" / "a week ago yesterday".
+

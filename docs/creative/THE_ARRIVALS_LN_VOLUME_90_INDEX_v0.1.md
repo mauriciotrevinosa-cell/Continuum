@@ -4,10 +4,11 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 1
+**Chapter files:** 2
 
 ## Reading order
 
 | # | Episode | Title | File |
 |---|---|---|---|
 | 1 | S13E280 | The Folder | `THE_ARRIVALS_S13E280_LN_CHAPTER_01_THE_FOLDER_v0.1.md` |
+| 2 | S13E281 | Ten O'Clock | `THE_ARRIVALS_S13E281_LN_CHAPTER_01_TEN_OCLOCK_v0.1.md` |

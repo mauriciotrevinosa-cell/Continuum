@@ -42,7 +42,7 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
 
 **Makima**
 - **Marcar el paso.** Le gusta empezar y decidir el ritmo, "como si corrigiera su trabajo". Pero lo que la desarma es cuando él toma la iniciativa y ella decide seguirle el juego.
-- **Las órdenes como juego.** Ella es control: es orden. Le gusta decir *please*, pero ella manda (Mauri, 2026-12-09). Ordena siempre, en la cama también ("Closer", "Again", "Don't stop", "Tell me where you want me"). Con Mau nunca funcionan como Control; él las cumple porque quiere, y sólo le ha dicho que no una vez (el 28 de julio). Ese es el juego, y el 28 de julio no lo cambió (Mauri, 2026-12-09; ver CANON_TRAPS).
+- **Las órdenes como juego.** Ella es control: es orden. Le gusta ponerle *please* y *thank you* a sus órdenes, pero ella manda: siguen siendo órdenes (Mauri, 2026-12-09). Ordena siempre, en la cama también ("Closer", "Again", "Don't stop", "Tell me where you want me"). Con Mau nunca funcionan como Control; él las cumple porque quiere, y sólo le ha dicho que no una vez (el 28 de julio). Ese es el juego, y el 28 de julio no lo cambió (Mauri, 2026-12-09; ver CANON_TRAPS).
 - **Provocar su calma.** Le encanta romperle la compostura: sentarse en él y sentir cómo responde su cuerpo, y decírselo ("Somebody's happy", "Someone liked that"). Ganarle.
 - **Posesiva.** "Mine", la marca, revisar que es suyo. Celos que se vuelven deseo.
 - **Lugares establecidos.** La nuca (es "para después"), el cabello suelto, que le desabroche el cierre o el obi, que la cargue.

@@ -198,3 +198,5 @@ Gemidos (Mauri, 2026-12-09): moan, groan, gasp, whimper, dichos así, sin escond
 > me estoy dando cuenta de algo el lugar dicta como escribes y como sienten y me gusta esa diferencia
 
 Cada lugar cambia el ritmo, la prosa y lo que sienten: la oficina es tensión, control y riesgo; la regadera es agua, vapor, eco, azulejo, cuerpos resbalando, intensidad (la favorita de Mauri: "tiene mucho potencial"); la cama a las cuatro es lenta, callada, marea. Escribir cada escena desde su lugar, no con la misma plantilla. Y no saltarse el despertar: si se duermen así, en la mañana lo vuelven a hacer.
+
+Solo él (Mauri, 2026-12-09): Makima solo ha estado con Mau. Nunca "nobody's ever" ni nada que insinúe a otros; en vez de eso, "since February I keep finding out things I didn't know I could do".

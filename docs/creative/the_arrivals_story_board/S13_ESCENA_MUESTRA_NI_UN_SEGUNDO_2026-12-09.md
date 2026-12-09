@@ -276,7 +276,7 @@ He doesn't stop. She doesn't ask him to.
 
 The second time is slower and goes on longer, rolling up through her, and down the link she's seeing herself come through his eyes, watching her own face go, her mouth open, her back arching, and it tips her straight into a third before the second has finished. She sobs. She says his name, over and over, and *don't stop*, and *I can see it*, and then nothing that's words.
 
-When he finally lifts his head she's shaking all over and laughing and crying at the same time.
+When he finally lifts his head she's shaking all over and laughing and crying at the same time. Not from pain; nothing hurts. From too much. From happiness so big it has to come out of her somewhere.
 
 He comes up beside her and pulls her against him, and she turns blind into his chest and holds on.
 

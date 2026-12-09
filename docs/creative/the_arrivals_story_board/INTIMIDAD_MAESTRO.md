@@ -29,6 +29,7 @@
 - **Ella manda** (dice por favor, pero manda), pero no siempre: a veces le pide que él mande.
 - **El vínculo** es la capa que ninguna otra pareja tiene: cada uno siente al otro, en el momento.
 - **"I love you" y el después** en cada escena.
+- **Cuando ella llora, es bueno** (Mauri, 2026-12-09): de lo mucho que siente, de felicidad, nunca de dolor. Dejarlo claro en la página la primera vez que pase en una escena.
 - **No repetir el mismo golpe:** variar lugar, ritmo, quién lleva, qué ronda.
 
 ---
@@ -2716,7 +2717,7 @@ He doesn't stop. She doesn't ask him to.
 
 The second time is slower and goes on longer, rolling up through her, and down the link she's seeing herself come through his eyes, watching her own face go, her mouth open, her back arching, and it tips her straight into a third before the second has finished. She sobs. She says his name, over and over, and *don't stop*, and *I can see it*, and then nothing that's words.
 
-When he finally lifts his head she's shaking all over and laughing and crying at the same time.
+When he finally lifts his head she's shaking all over and laughing and crying at the same time. Not from pain; nothing hurts. From too much. From happiness so big it has to come out of her somewhere.
 
 He comes up beside her and pulls her against him, and she turns blind into his chest and holds on.
 

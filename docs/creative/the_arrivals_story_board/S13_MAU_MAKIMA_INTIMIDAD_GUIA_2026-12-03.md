@@ -184,3 +184,9 @@ Adultos y consenso claro. Con cariño y deseo, sin crueldad. En duelo o en crisi
 > si porfavor todo lo que puedas de detalle y contexto pq luego me los imagino y andan en unas posiciones de yoga bien raras
 
 Siempre dejar la pose clara para que se pueda imaginar: dónde está cada uno (cama, sofá, pasillo, escritorio), quién arriba, de frente o por detrás, en cuatro, de lado; dónde van las manos, las piernas, el pelo, hacia dónde mira cada quien, qué tocan. Sin mecánica genital paso a paso ni lenguaje gráfico. Hasta el 9 dic en Reality solo ha habido ella arriba y de frente; por detrás / en cuatro todavía no ha pasado (la primera será tras el juego del "ladra", y la que termina en cuatro es ella).
+
+## Siempre al tope (Mauri, 2026-12-09)
+
+> yo digo que no medio siempre al tope y eso tmb va para el foreplay con todo lo descriptivo que puedas he gets harder she gets wet she feels him in his mouth twitch y asi
+
+Cada escena íntima va al tope de la línea acordada, nunca a medias, y el foreplay igual de descriptivo que el acto: cuerpo, sudor, sonidos, ritmo, pose clara, actos dichos sin rodeos (oral, pies, pezones, lengua), señales de excitación dichas claras ("he gets harder", "she's wet", "she feels him twitch in her mouth"), "inch by inch", "deeper", "pulsing inside her", varias rondas, órdenes de ella. Fuera: vocabulario gráfico de genitales (cock, clit, etc.) y la mecánica anatómica paso a paso; eso, si se quiere, va con Chat.

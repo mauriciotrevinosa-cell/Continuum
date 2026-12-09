@@ -1,3 +1,5 @@
+> **Desde 2026-12-09 todo esto está unido en [INTIMIDAD_MAESTRO.md](INTIMIDAD_MAESTRO.md), que es el que manda y el que se actualiza.**
+
 # Mau y Makima: guía de intimidad (Reality)
 
 **Fecha:** 2026-12-03. **Para:** Claude y Chat, antes de escribir cualquier escena íntima de Mau y Makima en Reality. **Actualizada:** 2026-12-09.

@@ -1,3 +1,5 @@
+> **Desde 2026-12-09 todo esto está unido en [INTIMIDAD_MAESTRO.md](INTIMIDAD_MAESTRO.md), que es el que manda y el que se actualiza.**
+
 # Mau y Makima · muestras de intimidad de Reality
 
 Archivo de 23 fragmentos del chat, con sus variantes y la edición de Mauri del sofá. Son referencias, no inserciones en los capítulos. La [guía vigente](S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md) marca el mínimo y cuándo aplicar cada enfoque.
@@ -757,4 +759,3 @@ Mau follows her toward the stairs.
 She slips her hand through his arm before they reach the first step.
 
 **And you were very good about it. Now help me up the stairs.** ᴹᵏ
-

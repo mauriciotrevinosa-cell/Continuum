@@ -88,6 +88,12 @@ Denji ahora es el informante de Kishibe, quizá porque son compas; pero Kishibe 
 
 - Intimidad: Makima le dice "ladra" y él se arrastra. Juego de ella mandando (dice por favor, pero manda), cariñoso, de los dos; él lo pide tanto como ella.
 
+## El día que no se sueltan (Mauri, 2026-12-09)
+
+> no puedo esperar que hace le dia que no se sueltan ningun segundo no me interesa si ese cap es mil apginas si es asi lo quiero
+
+Un domingo entero en que no se sueltan ni un segundo (regla de ella). Muestra escrita: "Ni un segundo" en [INTIMIDAD_MAESTRO.md](INTIMIDAD_MAESTRO.md). Sin límite de largo. Ponerlo en un domingo tranquilo entre oleadas.
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

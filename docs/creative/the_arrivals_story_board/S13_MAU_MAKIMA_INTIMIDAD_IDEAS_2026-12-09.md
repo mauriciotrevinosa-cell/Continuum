@@ -1,3 +1,5 @@
+> **Desde 2026-12-09 todo esto está unido en [INTIMIDAD_MAESTRO.md](INTIMIDAD_MAESTRO.md), que es el que manda y el que se actualiza.**
+
 # Mau y Makima — ideas de intimidad para guardar
 
 **9 de diciembre de 2026.** Ideas de pareja para Reality. Mauri aprobó el último bloque de juegos y pidió conservar también las ideas de esta conversación y seguir inventando. Son escenas, detalles y combinaciones disponibles para cuando encajen. La intimidad puede ocupar ratos breves, un encuentro largo o varias ocasiones cerca una de otra. El arco y el calendario quedan abiertos. [Guía de intimidad](S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md) · [Muestras](S13_MAU_MAKIMA_INTIMIDAD_MUESTRAS_2026-12-04.md)
@@ -445,3 +447,9 @@ Mauri: "mucho de esto entra en su convivencia. ¿Hay algo más de ellos, ya no �
 > y lo de when she ask to stop he stops but she can feel it pulsing inside her?
 
 Ella dice "wait" a medias y él se detiene al instante, sin salir; ella se queda quieta sintiéndolo latir dentro de ella, por el vínculo él siente lo que ella siente, y es ella quien decide cuándo sigue. Nivel: una línea de sensación, no más (tope acordado; más anatomía va con Chat).
+
+## Jersey y calcetas negras (Mauri, 2026-12-09)
+
+> osea solo le falta un jersey calcetas negras y ya el piso me queda corto
+
+Makima en un jersey de Mau, grande, que le tapa hasta los muslos, y calcetas negras, nada más. Para él (y para Mauri) es el atuendo que lo acaba: "el piso me queda corto" para arrastrarse. Usar en una escena de casa (sofá, cocina, tarde de domingo), y que se vea de dónde salió el jersey.

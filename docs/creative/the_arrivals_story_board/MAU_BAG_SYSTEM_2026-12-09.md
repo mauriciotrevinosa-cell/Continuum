@@ -53,6 +53,21 @@ Sistema para la revisión del bag antes de los internacionales ([dirección](S13
 - **El océano son unas 500 entradas.** Algunas están incompletas, o son técnicas que todavía no se acomodan en el cuerpo y **se disparan por dentro**. Eso explica el peligro del océano y por qué casi se ha muerto varias veces.
 - **La guerra:** lo único nuevo fue el combo Bomb Devil + Limitless; lo demás (Shrine y compañía) ya lo dominaba. Lo que analizó en la guerra queda borroso, y toda la guerra la recuerda borrosa: fue a ver a alguien a un lago y no recuerda bien qué pasó. En vez de buscar, decide ignorarlo: para qué buscar algo, si tiene todo lo que quiere.
 
+## Correcciones de Mauri (tercera ronda)
+
+> osea si pero no el plano sigue ahi pero la construccion que hizo que estaba a medias o completa en el oceano ya esta en otro lugar y eso es lo que quita la presion y solo funciona pq las sombras son parte de el osea si no fueran parte de el seria imposible quitarse las construcciones por eso los shikigamis serian imposibles el unico que tal ves podria es rika como almacen pero amu ya es eso y mejor y rika me gusta ams que la dejemos como es que convertirla en una segunda bag
+
+> milim no tenia escamas solo que todo su ser es demasiado poderoso pero es un ejemplo
+
+> noooooooo bellion no se vuelve un cuarto nada en solo leveling el mas fuerte de las sombras es bellion (claro no estaba kamish entonces el big three) 1 y 2 es kamish y bellion y 3 es beru pero beru es beru. beru es el que se volveria si lo combinamos con el dragonoid osea como un dragonoid es 50 y 50 humano dragon entonces si tenemos 100 rey hormiga esos 50 y 50 se vuelven a dividir en dos dando 25 y 25 humano dragon y 50 % ant king
+
+> lo d ela canica siempre ah podido limitless no tiene un fijo que tan grande o que tan small puede el hacer la diferencia que tiene que hacer el blue y el red y combinarlso grande chico como quieras y con lo de reze y el chasquido sacrifica hacer los purples mas grande sy pdoerosos pero logra hacer chicos rapidamente un dedo es el rojo otro el azul el chasquido los une y se lanza un purple con una explosion de el bomb devil de camuflaje y al lanzarlo puede hacer que se convinen en cualquier punto desde los dedos o despues entonces los ahce impredecibles pero sacrififca el size y todo pero siguen siendo super fuertes
+
+- **Dárselo a una sombra no le quita el plano a Mau.** El plano sigue en él. Lo que se va es la construcción (a medias o completa) que estaba en el océano: pasa a otro lugar, y eso es lo que quita la presión. **Sólo funciona porque las sombras son parte de él.** Con shikigamis sería imposible. Rika podría servir de almacén, pero Mau ya es eso y mejor; Rika se queda como es, no se vuelve un segundo bag.
+- **Dragonoid no es escamas.** Milim no tenía escamas: todo su ser es demasiado poderoso.
+- **Bellion no cambia.** El big three de las sombras: 1 y 2 son Kamish y Bellion, 3 es Beru ("pero Beru es Beru"). **El que se combina con el Dragonoid es Beru:** un Dragonoid es 50 % humano y 50 % dragón, así que Beru queda **50 % Rey Hormiga, 25 % humano y 25 % dragón**.
+- **La canica de Purple no es nueva.** Limitless no tiene un tamaño fijo: Mau siempre ha podido hacer Blue, Red y Purple del tamaño que quiera. Lo nuevo es el **combo con Reze, el chasquido**: un dedo es Red, otro es Blue, el chasquido los une y lanza un Purple chico con una explosión del Bomb Devil como camuflaje. Puede hacer que se combinen en cualquier punto, desde los dedos o ya lanzados, así que son impredecibles. Sacrifica tamaño, pero salen rápido y siguen siendo muy fuertes.
+
 ## Construction (la de Mau, no la de Mai)
 
 "Construction" aquí es lo que hace Mau: analizar, construir, evolucionar.

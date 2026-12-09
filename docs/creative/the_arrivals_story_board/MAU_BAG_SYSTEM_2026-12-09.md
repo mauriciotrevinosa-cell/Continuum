@@ -16,13 +16,15 @@ Sistema para la revisión del bag antes de los internacionales ([dirección](S13
 
 1. Mauri y Claude leen la lista de todo.
 2. Mauri da sus propuestas; Claude da las suyas, por separado.
-3. Si los dos proponemos lo mismo, entra al bag.
-4. Si proponemos cosas distintas, lo hablamos.
+3. Cada propuesta lleva **una línea de para qué serviría**, aunque los dos la propongamos. Se contrasta con lo que Mau ya tiene: puede sonar útil y aun así sobrar o romper algo. Ejemplo de Mauri: Beelzebuth de Rimuru, que come todo, puede ser buena idea, pero si Infinity ya cubre eso, ¿para qué le serviría?
+4. Si los dos la proponemos y la línea se sostiene, entra al bag.
+5. Si proponemos cosas distintas, o la línea no se sostiene, lo hablamos.
 
 ## Qué puede tener Mau: la regla de la evidencia
 
 - **Sólo lo que vio.** Si un personaje no mostró una técnica en la historia (o en lo que Mau presenció), Mau no la tiene. Ejemplo: un hechizo de Frieren que nunca usó frente a él no está disponible.
 - **Excepciones: Rimuru y Sukuna.** Mau obtuvo sus memorias, así que tiene acceso a lo que ellos sabían y vieron (Rimuru hasta el corte de su memoria: final del arco de Chloe en el anime, DH-020).
+- **Tercera excepción: el mapa de Jin-Woo** (Mauri, 2026-12-09: "si me agrada que sea tmb como ellos"). En V65 #26 Jin-Woo le dio a Mau, por voluntad propia, un mapa de su herencia y sus operaciones, y Mau lo estudió en V66 #1. Cuenta como las memorias de Rimuru y Sukuna. Nunca se combinó en prosa, y eso es perfecto: explica de dónde sacó Mau esas habilidades, y en la revisión se terminan o se implementan.
 - **Ejemplos que sí cuentan:**
   - **Barreras al estilo Tensura.** Las vio en la pelea contra Sukuna, cuando una lo atravesó, y en la revancha Frieren ayudó a construir la barrera. Con los Six Eyes entendió cómo funcionan y cómo crearlas a su gusto.
   - **Los agujeros negros de Frieren.** Los vio.
@@ -41,6 +43,12 @@ Sistema para la revisión del bag antes de los internacionales ([dirección](S13
 - Usable sólo en cierta forma (slime, u otra que se defina).
 - Inestable.
 - Otros que salgan al hacer la lista.
+
+## Dárselo a las sombras
+
+De los estados puede salir darle una habilidad a una sombra en vez de a Mau, con su tradeoff. Ejemplo de Mauri: darle a Kamish el poder de destrucción de los tres dragones, con lo de cada uno, y Kamish queda mega buffeado. Se puede hacer algo parecido con otras sombras si conviene.
+
+Pero con medida (Mauri): con seis sombras con nombre ya cuesta mantenerlas presentes. No subir de golpe a treinta y hacer más grandes los problemas que ya tenemos.
 
 ## Columnas de la lista de todo
 

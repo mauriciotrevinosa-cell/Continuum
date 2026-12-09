@@ -440,3 +440,8 @@ Mauri: "mucho de esto entra en su convivencia. ¿Hay algo más de ellos, ya no �
 - **La propuesta, ajuste:** cada vez que Mau esté lúcido entre convulsiones, vuelve a decírselo.
 - **Los cachorros y la patrona:** Mau, rico sin remedio, consiente a los cachorros… y a la patrona.
 
+## "Wait" (Mauri, 2026-12-09)
+
+> y lo de when she ask to stop he stops but she can feel it pulsing inside her?
+
+Ella dice "wait" a medias y él se detiene al instante, sin salir; ella se queda quieta sintiéndolo latir dentro de ella, por el vínculo él siente lo que ella siente, y es ella quien decide cuándo sigue. Nivel: una línea de sensación, no más (tope acordado; más anatomía va con Chat).

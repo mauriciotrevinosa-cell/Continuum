@@ -364,3 +364,19 @@ Mauri: "lo que hicimos con los pies, similar con los muslos; uno por uno, muslos
 - **El abanico de Asakusa.** El abanico que les dieron en la fiesta. En la tarde, ella con las piernas estiradas en el sofá, y él abanicándola, los muslos primero. Ella le dice dónde, con un dedo. Se queda dormida y él sigue.
 - **Dormir en los de él.** Al revés de siempre: en la oficina, en el sillón, ella se acuesta con la cabeza en los muslos de él y se duerme quince minutos exactos entre dos juntas. Nadie puede entrar. Él no se mueve, no por orden, porque no quiere despertarla.
 - **La bañera.** Él le lava los muslos con la esponja, despacio, y ella le cuenta en voz alta cuánto tarda, como si lo estuviera cronometrando. Él tarda más a propósito. Ella deja de contar.
+
+**Mauri sobre los muslos (otras):** el aire acondicionado no, porque Mau ya reparó todo el departamento. La lista del día y su nombre en tinta no le fascinaron (fuera). La fuerza le gusta ("madres, van a romper el piso, la cama, todo"). La bañera, sí.
+
+#### El pecho (Claude, 2026-12-09, pendientes)
+
+Mauri: "muévete a los pechos". Ideas propias del pecho, sin repetir los mecanismos de los calcetines.
+
+- **"Here."** El origen está en *The Only Photograph*: con la venda puesta, ella le toma la mano y se la pone en el pecho. Desde entonces es su orden favorita: no dice nada, le toma la mano y se la pone donde la quiere. En la oficina, en el carro, a media frase de él. Él ya ni termina la frase.
+- **El corazón que la delata.** Con la mano ahí él le siente el corazón, y el de ella sólo se acelera por él. A Makima le molesta: es lo único de su cuerpo que no obedece la cara de oficina. Le ordena que se calme. No se calma. Ella lo culpa a él.
+- **El círculo sin salida en la junta.** En una junta, él piensa algo. Ella lo siente por el vínculo, y el cuerpo le responde bajo la blusa. Él lo ve con los Six Eyes, y eso le da otra idea, que ella siente, y su cuerpo vuelve a responder. Ninguno de los dos puede parar el círculo, y el Director sigue hablando.
+- **Sin nada debajo, en casa.** En casa ella deja de usar sostén. Él cocina y no se puede concentrar. Se le quema el arroz (otra vez). Ella dice que no sabe de qué le habla.
+- **La pregunta seria.** Le pregunta muy seria si los preferiría más grandes. Él le contesta con los datos exactos de los Six Eyes, al milímetro y en detalle, que son perfectos así. Ella se ofende por la precisión, y luego le pide que lo repita, despacio.
+- **La marca que la blusa tapa.** Una marca donde la blusa la cubre. Ella sabe que está ahí toda la junta del sexto piso, y nadie más lo sabe. Por el vínculo le dice: *I can feel it.* Él tiene que seguir tomando notas.
+- **El hielo.** Agosto. Un hielo del Shop, y la orden de no usar las manos. Él lo lleva con la boca, despacio, y ella le dice por dónde. El hielo se acaba antes que el juego.
+- **El collar.** El collar le descansa entre los pechos. Ella lo acomoda con un dedo, despacio, mirándolo, para que él siga el collar con los ojos. Lo hace en la oficina, con Kobeni en la puerta. Kobeni no entiende por qué el attaché se le cayó la pluma.
+- **Su almohada, el día malo.** Después de un día feo (las convulsiones en la celda, por ejemplo), ella le acomoda la cabeza en su pecho y no lo deja ir hasta que respira normal. No es juego. Es lo único que sabe hacer cuando a él le duele, y lo hace hasta el fondo.

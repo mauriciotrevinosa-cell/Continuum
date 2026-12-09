@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 20
 **Source episode:** S13E292
-**Continuity state:** Tuesday 19 August, day one hundred and seventy-seven, from six in the morning to half past five. She shaves him at the bathroom sink with his own razor, very seriously, a Devil with a blade at his throat; Infinity lets the blade through because it's in her hand; neither of them says what it means. She undoes one button of her blouse at the office, the middle one, and leaves it all morning; at noon she asks if he noticed; "Ten past eight. The fourth one down." The tie from last night is on the arm of the green sofa; she doesn't touch it. She rings his little table from her desk, three metres away: "Attaché. My desk." He crosses the room; she wanted to watch him cross it. At ten Division 1 asks for the attaché, formally, by memo, the first division ever to ask: a Devil in the Ginza line tunnel under Akasaka, nine hunters down there since dawn and two not answering. Makima reads the memo and looks at the block of hours in his diary, written in her hand, *not available*, twelve-thirty to half past one. "Back by half past twelve." Before he goes she puts her own scent on the collar of his shirt, and bends his head down and kisses his forehead, once, like sealing a letter. In the tunnel he goes in the sky: the veil of Limitless, so the seven of Division 1 still standing see him and the commuters on the platform above see nothing. The Devil is a thing of rails and teeth that's eaten two of them; he takes it apart in a corner of the dark in front of seven people who'll never forget his face. He carries one of the two out alive. Back at twelve twenty-eight. She checks the clock, then smells his collar. Lunch: she feeds him from her own spoon in the canteen, in front of Kishibe, looking at Kishibe. "Still here?" down the link all afternoon during the Ministry meeting; "Still here." The third American flies out of Yokota on a military transport at three, alone, without a word to anyone; Mau watches the plane until it's over the sea. Quanxi, in Shinagawa, watches the same plane from a hotel window, and smiles for the first time in a week. His little table has moved four centimetres towards her desk since Thursday. Nobody's noticed. Kishibe, from the doorway, looks at the floor where it used to stand.
+**Continuity state:** Tuesday 19 August, day one hundred and seventy-seven, from six in the morning to half past five. She shaves him at the bathroom sink with his own razor, very seriously, a Devil with a blade at his throat; Infinity lets the blade through because it's in her hand; neither of them says what it means. She undoes one button of her blouse at the office, the middle one, and leaves it all morning; at noon she asks if he noticed; "Ten past eight. The fourth one down." The tie from last night is on the arm of the green sofa; she doesn't touch it. She rings his little table from her desk, three metres away: "Attaché. My desk." He crosses the room; she wanted to watch him cross it. At ten Division 1 asks for the attaché, formally, by memo, the first division ever to ask: a Devil in the Ginza line tunnel under Akasaka, nine hunters down there since dawn and two not answering. Makima reads the memo and looks at the block of hours in his diary, written in her hand, *not available*, twelve-thirty to half past one. "Back by half past twelve." Before he goes she puts her own scent on the collar of his shirt, and bends his head down and kisses his forehead, once, like sealing a letter. In the tunnel he goes unseen, the new Stealth; the sky veil stays put away for later. The Devil is a thing of rails and teeth that's eaten two of them; the seven of Division 1 watch it stop on nothing and fold down the tunnel, and their broken colleague heal and float out to the platform on nobody's arms. "Who's there?" Nobody. "Thank you." Her report: *I did not see the attaché. I do not believe anybody could have.* Back at twelve twenty-eight. She checks the clock, then smells his collar. Lunch: she feeds him from her own spoon in the canteen, in front of Kishibe, looking at Kishibe. "Still here?" down the link all afternoon during the Ministry meeting; "Still here." The third American flies out of Yokota on a military transport at three, alone, without a word to anyone; Mau watches the plane until it's over the sea. Quanxi, in Shinagawa, watches the same plane from a hotel window, and smiles for the first time in a week. His little table has moved four centimetres towards her desk since Thursday. Nobody's noticed. Kishibe, from the doorway, looks at the floor where it used to stand.
 
 *When: Tuesday, August 19, 1997. Home, the third floor, and a tunnel under Akasaka. Day thirteen of the hunt.*
 
@@ -175,11 +175,13 @@ She goes back to her desk and sits down and picks up her pen.
 
 * * *
 
-He goes in the sky.
+He goes unseen.
 
-Not the new thing. Not unseen. Hirose asked; Hirose's people are down there waiting for something to come, and they should see it come. So he wraps the veil round himself, Limitless, the sky, and decides who sees him through it. The seven of Division 1 still standing in the tunnel: yes. Hirose, when he gets the report: yes. Everyone else, the commuters on the platform at Akasaka-mitsuke standing behind the police tape looking at the closed gates, the staff, the police, the man selling newspapers: no.
+Not the sky. The sky is for later. Hirose asked, and Hirose will get what he asked for, but nobody's going to see who brings it. Not the commuters on the platform at Akasaka-mitsuke behind the police tape. Not the police. Not the man selling newspapers. Not the seven of Division 1 still standing in the tunnel, either.
 
-He goes down through the platform at Akasaka-mitsuke past forty people, and not one of them sees him.
+The new thing. The one from the drawer, that Noise put into the shadows to carry for him. Not hidden. *Unseen.* The eyes of everybody he passes simply slide off the place where he is, the way water slides off oil.
+
+He goes down through the platform at Akasaka-mitsuke past forty people, and not one of them turns their head.
 
 * * *
 
@@ -193,55 +195,69 @@ Seven officers from Division 1 are backed against the wall of the tunnel by a ma
 
 The thing on the rails is coming back for them.
 
-The woman with the knife sees him first.
-
-He's walking down the middle of the track towards the thing. Between the rails. From behind them, from the platform end. In a white shirt, a black tie, glasses. Hands in his pockets. Not hurrying.
-
-She can see him. He let her. She opens her mouth to shout *get back* and doesn't, because she sees his face as he passes her, and there's nothing on it at all.
+He walks past them down the middle of the track. Between the rails. Close enough to touch the woman's sleeve. She doesn't turn her head. Her torch is on the Devil, and her eyes are on the Devil, and there's nothing between her and it but an empty stretch of track.
 
 * * *
 
-He takes it apart.
+What the seven of Division 1 see is this.
 
-Not fast. Not slow. He doesn't need fast; it's a big stupid thing made of rails and it's never once been hurt. He walks up to it in the middle of the track with his hands in his pockets, and it comes at him with its mouth open, all the teeth, and stops a hand's breadth from his face.
+The thing comes at them with its mouth open. All the teeth. And stops.
 
-Because there's nothing there for it to bite. There's Infinity, and Infinity is a long way across.
+A hand's breadth short of nothing. In the middle of the track, in the beam of seven torches, with its mouth wide and its teeth screaming on the empty air three metres in front of them, grinding, sparking, on something they can't see. Like a dog on the end of a chain. Like a train against a wall that isn't there.
 
-It tries. It tries for a long time, with its mouth wide, grinding, its teeth screaming on nothing an inch from his glasses. The seven against the wall watch it try.
+It tries for a long time. They watch it try.
 
-Then he takes one hand out of his pocket and touches it.
+Then something touches it between the teeth. They don't see what. They see the place where the touch was, small, the size of a coin, go bright red for a heartbeat.
 
-Just the tip of one finger. To the front of its face, between the teeth.
+And the thing goes away from that place.
 
-*Red.*
+All of it. All at once. Backwards, down the tunnel, in a long scream of metal, the rails and the sleepers and the cable and the teeth, folding up against the far wall two hundred metres down like a car folds into a tree.
 
-Small. The size of a coin. The rails and the sleepers and the cable and the teeth go away from his fingertip all at once, backwards, down the tunnel, in a long scream of metal, and fold up against the far wall of the tunnel two hundred metres down like a car folds into a tree.
+Then the tunnel's quiet.
 
-Then he goes and finds the other one.
+Nobody moves. Seven torches point at an empty track.
 
 * * *
 
 Of the two not answering, one's dead.
 
-He knew. He knew before he came down the stairs. He knew from the third floor, at ten past ten, reading Hirose's memo; he saw them both down here, in the dark, one with a heart still going, one without. He couldn't have been faster. The one without had stopped at nine.
+He knew. He knew from the third floor, at ten past ten, reading Hirose's memo; he saw them both down here, one with a heart still going, one without. He couldn't have been faster. The one without had stopped at nine.
 
-The other is in the alcove behind the seven. Under the young man who was kneeling. Crushed against the wall by the thing's first pass, with his pelvis broken and his breath bubbling, and the young man was holding his hand, telling him a story about a dog.
+The other is in the alcove behind the seven. Under the young man who was kneeling. Crushed against the wall by the thing's first pass, with his pelvis broken and his breath bubbling, and the young man is holding his hand, telling him a story about a dog.
 
-Mau kneels down.
+Mau kneels down beside them. The young man doesn't look up.
 
-He puts his hand flat on the broken man's belly. He lets the heal go out of him, into the man, slowly. The pelvis knits. The bubbling stops. The man's eyes open, and look up, past the young man, at the stranger in the white shirt and the black tie kneeling over him, with nothing on his face.
+He puts his hand flat on the broken man's belly. He lets the heal go out of him, slowly. The pelvis knits. The bubbling stops. The man's eyes open, and look up at the roof of the tunnel, at nothing, and fill with tears.
 
-The man starts to cry.
+The young man stops telling his story. He looks at his friend's face. At his friend's chest, going up and down, easy. At his own hand, holding his friend's, where a second ago it was cold.
 
-Mau picks him up. Under the knees and the shoulders. He's heavy. Mau doesn't notice.
+He looks round the alcove. At the dark. At the empty air beside him.
 
-He carries him past the seven, back down the middle of the track, towards the platform. They stand against the wall and watch him go. Seven people who'll never forget his face. Who'll tell Hirose. Who'll tell their wives. Who'll tell nobody else, because Hirose will tell them not to, and they'll tell anyway.
+Mau picks the man up.
 
-The woman with the knife says, as he passes her, very quietly: “*What are you?*”
+What the seven see is their colleague rise off the floor of the alcove. Lying flat, as if on a stretcher, a metre off the ground, with his arms at his sides and his face wet. And move. Slowly, steadily, back down the middle of the track towards the platform, at the height of a man's arms, carried by nothing.
 
-He doesn't stop.
+They stand against the wall and watch him go.
 
-“The attaché,” he says. ᴹ
+The woman with the knife takes a step after him. Then another. Her torch on the empty space under her floating colleague, where somebody's feet should be, and aren't.
+
+“*Who's there?*” she says, very quietly. To the dark.
+
+Nobody answers.
+
+She stands in the middle of the track and watches her colleague float away into the dark towards the platform, and her knife hand drops to her side.
+
+“Thank you,” she says. To nobody. To the tunnel.
+
+He hears it. He doesn't stop.
+
+* * *
+
+On the platform at Akasaka-mitsuke, forty people behind the police tape see a man in Division 1's uniform come out of the tunnel mouth lying on his back in the air, a metre above the track, and float up onto the platform, and come gently to rest on the concrete beside the paramedics, who scream.
+
+Nobody sees anything else.
+
+Not on the platform. Not in the tunnel. Not in the long report the woman with the knife writes that afternoon for Hirose, three pages, in which she describes everything she saw and, at the end, in a different pen, adds one line: *I did not see the attaché. I do not believe anybody could have.*
 
 * * *
 
@@ -357,7 +373,7 @@ He sees her. He's seen her every day since the folder. Quanxi, at the window, in
 
 She watches the transport go out over the bay.
 
-She's been watching everything. The car on Kobeni's street. The tent over the phone box in Asagaya. The tunnel under Akasaka, from a coffee shop across the road, at ten this morning, where she sat at the window and watched the police tape and the closed gates and the forty people on the platform who didn't see anything.
+She's been watching everything. The car on Kobeni's street. The tent over the phone box in Asagaya. The tunnel under Akasaka, from a coffee shop across the road, at ten this morning, where she sat at the window and watched the police tape and the closed gates, and the man from Division 1 come out of the tunnel mouth floating on nothing.
 
 She watched the platform for a long time.
 

@@ -82,6 +82,7 @@ Denji ahora es el informante de Kishibe, quizá porque son compas; pero Kishibe 
 > tal ves mantenemos lo de sky limitless pq lo piden directamente y a veces no y ahi usames el nuevo stealth asi uno es para que nadie nadie lo vea y otro e spara los que quiere que lo vean y otros no y algo que me mamaria es que cuando active el monarchs domain sus ojos se vyayan a un violeta brillante ose abrilla como los ojos de los soldados tal ves no como fuego pero me entiendes de un azul como el oceano a un violeta
 
 - Ayudar a otras divisiones: dos modos. El velo de cielo (Limitless) cuando se lo piden directamente: lo ven los que él quiere, los demás no. El Stealth nuevo cuando nadie lo pidió: nadie, nadie lo ve.
+  - **Cambio (Mauri, 9 dic):** el velo se guarda para el final, para que pegue. Mientras tanto, aunque se lo pidan, va con Stealth: nadie lo ve. Ver CANON_TRAPS.
 - Monarch's Domain activo: sus ojos pasan del azul de océano a un violeta brillante, con luz propia como los ojos de los soldados; no fuego, brillo.
 
 > uffff woof woof que me diga ladre y yo me arrastro

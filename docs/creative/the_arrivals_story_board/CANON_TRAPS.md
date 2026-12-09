@@ -689,3 +689,9 @@ En la oficina de Makima, Mau se sienta en la mesita bajo la ventana; ella en su 
 
 **Actualización (Mauri, mismo día):** "si Makima lo puso ahí fue por una razón y quiénes somos para decir que no". El sofá llega: Makima lo encarga por teléfono el domingo 17 de agosto (V90 #17) y lo entregan en su oficina el lunes 18 a las ocho. No explica para qué. Desde el lunes 18 hay sofá en su oficina; antes, no. Y los planes de Makima no se explican en la narración: se ven por lo que hace.
 
+## El velo del cielo se guarda para el final (Mauri, 9 dic 2026)
+
+> yo diría que sí guardémoslo pq así pegaría más; o bueno si los que estaban dentro del velo no salen vivos y nadie de afuera lo vio queda perfecto, pero ahí siento que queda un domain expansion mejor, no?
+
+En este arco Mau ayuda siempre **sin ser visto** (el Stealth nuevo), aunque se lo pidan directamente: nadie le ve la cara, ni los cazadores de otras divisiones. Para el mundo sigue siendo un rumor hasta el Infierno. El velo del cielo (que lo vean los que él elija) queda guardado para cuando de verdad pese. Descartado: usar el velo y que nadie de adentro salga vivo (eso ya sería un Domain Expansion). V90 #20 corregido: el túnel de Akasaka con Stealth.
+

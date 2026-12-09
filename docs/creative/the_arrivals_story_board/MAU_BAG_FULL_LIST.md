@@ -185,9 +185,54 @@
 
 > okay de lo que dices que falta sukuna si o si pq seria el cierre de las ct pq el vio un chingo y nos puede dar nuevos convos. witch hat mau en un punto tomo ink entonces ya la tiene lo que puede hacer es convertir su sangre en tinta (esto nos da variedad imaginate que lo corte algo usa piercing blood de choso y luego lo cambia tinta y hace un design y mocos nos da para mucho pero me gusta ams que lo de la tinta sea como un problema que regreso al oceano pq cuando le entro su brazo se comenzo a deshacer entoces puede ser que lo emtimos al oceano otra ves pq su cuerpo se esta desahciendo si lo mete dando ams peso al oceano y mostrar bien su gravedad. de dandadan en si solo vio a okarun con turbogranny power y los de momo vamola no tiene y jiji no tiene el evil eye. de chainsaw me gusta que si los tenga pero siguen en la fase de planeacion son luz no son completos y aqui es la diferencia. cha segun yo ya lo teniamos y a beru (pero aqui entra por ejemplo un conflicto urahime tiene una ct de hielo y beru tiene una igual) me gusta que lo de beru se mantenga en beru y no en mau sino beru se vuelve obsoleto y mau tiene rct entocnes le deja a beru su healing. frieren si tenemos que revisar bien pq en unas partes se dice que aprendio un spell que en escrito nunca fue cuando andaba con frieren explorando pero exploraron y lelgaron al inn puede ser que en la segunda liena lo consiguio pero me acuerdo que hizo la bola de fuego con pillow y asi
 
-- **Sukuna, sí o sí.** Es el cierre de las CT: vio muchísimo y da para conversaciones nuevas (sección 2).
+- **Sukuna, sí o sí ("bueno, por ahora, pero sí").** Es el cierre de las CT: vio muchísimo y da para conversaciones nuevas (sección 2).
 - **Witch Hat: la tinta.** Mau tomó tinta en algún momento, así que la tiene. Podría convertir su sangre en tinta (un corte, Piercing Blood de Choso, la cambia a tinta y dibuja un diseño). **Pero Mauri prefiere que la tinta sea un problema que regresó al océano:** cuando le entró, el brazo se le empezó a deshacer. Si la vuelve a meter, el cuerpo se deshace. Le da peso al océano y muestra su gravedad. Estado: **se dispara por dentro / devuelta al océano** · Bag ✗.
 - **Dandadan:** sólo vio a Okarun con el poder de Turbo Granny y los poderes de Momo. Lo de Vamola no lo tiene; el Evil Eye de Jiji tampoco.
 - **Chainsaw Man:** sí los tiene, pero siguen en **fase de planeación: son luz, no están completos.** Esa es la diferencia con lo construido. Bag ✗.
 - **Cha y Beru:** ya estaban. Conflicto de ejemplo: Uraume tiene una CT de hielo y Beru tiene una igual. Lo de Beru se queda en Beru, no en Mau; si no, Beru se vuelve obsoleto. Mau tiene RCT, así que la curación se la deja a Beru.
 - **Frieren: revisar bien.** En algunas partes se dice que Mau aprendió un hechizo explorando con Frieren que nunca se escribió. Exploraron y llegaron al inn; puede ser que lo consiguiera en la segunda línea. Mauri recuerda la bola de fuego con la almohada.
+
+> aparece en s1 en la segunda prueba de ser un grade 1 mage en el dungeon contra la version de frieren que creo el monstruo y aparte lo uso de rafagas cuando llego diablo
+
+> y mira lo dejaria en la linea del tiempo donde ve gris pq en ella nos brincamos mucho osea dimso saltos para correr entonces puede ser que en una exploraicon o algo y ene esa linea del timepo lo agarro como mentee en ves de amigo o de algo mas etnonces tiene sentido que le haya msotrado cosas solo no lo pusimos
+
+### Frieren
+
+- **El hechizo de fuego** (el de niños, arde sin combustible mientras le des maná): Frieren se lo enseñó en la **línea donde Mau ve gris**, en uno de los saltos de tiempo que no se escribieron. En esa línea lo tomó como aprendiz, no como amigo ni algo más, así que tiene sentido que le mostrara cosas que no pusimos. Lo usan [S13E24, *The Pillow*](../THE_ARRIVALS_S13E24_LN_CHAPTER_02_THE_PILLOW_v0.1.md), S13E36 y S13E142; no hay que cambiarlos.
+- **El agujero negro sí es del source:** Frieren lo usa en el segundo examen de mago de primera clase, en el dungeon, contra la copia de Frieren que crea el monstruo. En nuestra historia lo usó en ráfagas cuando llegó Diablo; ahí lo vio Mau.
+
+| Habilidad | Qué hace | Vía y dónde | Estado | Condiciones | Bag |
+|---|---|---|---|---|---|
+| Hechizo de fuego | Fuego sin combustible mientras le dé maná | Enseñado por Frieren en la línea gris (fuera de página) | Construida | Hechizo de niños; lo sostiene una hora | ✔ |
+| Flores | Hechizo de flores con su propio maná | S1, pruebas de la ruta élfica, *The Fifth Flower* | Construida | Muy poco maná propio | ✔ |
+| Zoltraak | Rayo de maná | Visto; usado con maná en el duelo de V59 | Construida | Depende del maná disponible | ✔ |
+| Agujero negro | Atracción destructiva en ráfagas | Visto cuando llegó Diablo; usado contra Gojo en una ruptura (DH-081) | Construida bajo ruptura | Uso peligroso; Red lo interrumpió | ◐ |
+| Barreras al estilo Tensura | Barreras con el sistema de Tensura, a su gusto | Visto en la pelea con Sukuna (una lo atravesó) y en la revancha (Frieren ayudó a construirla); entendido con los Six Eyes | Construida | — | ✔ |
+| Resto del repertorio de Frieren | — | Por cotejar escena por escena: sólo cuenta lo que Mau vio | Pendiente | — | — |
+
+### Witch Hat
+
+| Habilidad | Qué hace | Vía y dónde | Estado | Condiciones | Bag |
+|---|---|---|---|---|---|
+| La tinta | Dibujar glifos; podría convertir su sangre en tinta | La tomó; el brazo se le empezó a deshacer | Se dispara por dentro / devuelta al océano | Si la vuelve a meter, el cuerpo se deshace | ✗ |
+| Trazado de glifos | Diseño de hechizos dibujados | Capa de la puerta inventada de V14 | Construida a medias | Sin tinta en el cuerpo | ◐ |
+
+### Dandadan
+
+| Habilidad | Qué hace | Vía y dónde | Estado | Condiciones | Bag |
+|---|---|---|---|---|---|
+| Velocidad de Okarun (poder de Turbo Granny) | Velocidad extrema | Visto; patrón que probó en la torre | Construida a medias | — | ◐ |
+| Psychokinesis (manos de Momo Ayase) | Manos psíquicas sobre objetos, cuerpos y espíritus; no empuja aire vacío | S5E49, S5E62, V68 | Construida | Gasta resistencia y atención | ✔ |
+| Lo de Vamola · Evil Eye de Jiji | — | No los vio | — | — | — |
+
+### Chainsaw Man
+
+Todo lo de los Devils está en **fase de planeación: es luz, no está completo** (Mauri). Lo de la guerra del lago, además, borroso. Detalle por Devil en [el inventario de Chat](MAU_CASA_DEVILS_BAG_SCENE_REVIEW_2026-12-08.md). Bag ✗ salvo lo que Mau ya domina por otra vía (Shrine, Limitless) y el combo del chasquido con la explosión de Reze, que es suyo.
+
+### Solo Leveling: Cha y Beru
+
+- **Cha** (Mana Smell, Sword Dance, Sword of Light, Quake of Provocation, esgrima): Mauri cree que ya estaba. ◐ por confirmar en escena.
+- **Beru:** lo de Beru se queda en Beru (Gluttony, hielo, curación, tamaño, vuelo). Mau tiene RCT; la curación es de Beru. Bag ✗ por decisión.
+
+*Faltan:* el resto de franquicias (Tensura fuera de la memoria de Rimuru, JJK fuera de la de Sukuna: Yuta, Maki, Mai, Gojo directo, Kenjaku; Apothecary, Dr. Stone, Re:Zero y demás).
+

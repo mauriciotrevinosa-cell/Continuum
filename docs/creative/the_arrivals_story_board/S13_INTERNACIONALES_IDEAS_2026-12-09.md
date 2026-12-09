@@ -94,3 +94,16 @@ El medio y el final ya existen: [Arco de los internacionales, armado con Mauri 2
 - **Una asociación de asesinos:** le gusta, porque nos deja tener el underground. Falta resolver cómo meterla, si hasta ahora sólo hemos vivido en el mundo de los Devils. Si la asociación está regida por gobiernos, **hay dos botines**.
 - **Los pedazos del Gun Devil** salen cuando viene la mega pelea, no a media semana. **La carrera por el Gun Devil es después de este arco, hacia el año 2.**
 - **El Infierno no es una semana.** Mau está ahí unos 20 minutos y se encabrona. Darkness no le hace nada. Hace la ruptura y luego viene la pelea.
+
+## Cuarta ronda (Mauri, 2026-12-09)
+
+> Es un ejemplo si alguien se llama Agustín tendremos pedos
+> No me rehúso no metemos a wise metemos algo diferente o que yor y twilight no pelean solo observan no puedo dejar a Anya sin mamá soy un monstruo pero no mucho
+> No pero la jaa al final del día es gubernamental que siga lo del continental y todo eso independiente vaya
+> Y siento que de ahuevo quieres llegar a los dos meses si tiene que ser más corto que lo sea pq cuando te dije de poder usar otras franquicias no anime no las usaste
+
+- **"Agustín" era sólo un ejemplo.** Ningún personaje se llama así.
+- **SPY x FAMILY:** nada de WISE. O metemos algo diferente, o Yor y Twilight no pelean: sólo observan. Yor no muere ("no puedo dejar a Anya sin mamá").
+- **Nada de la JAA:** es gubernamental. Va el modelo del Continental, **independiente**.
+- **La duración no se fuerza.** Si tiene que ser más corto que dos meses, que lo sea.
+- **"Otras franquicias" quería decir fuera del anime:** películas, libros, juegos. Prestados y con otro nombre.

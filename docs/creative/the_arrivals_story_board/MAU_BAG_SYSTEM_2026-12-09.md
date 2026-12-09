@@ -65,7 +65,7 @@ Sistema para la revisión del bag antes de los internacionales ([dirección](S13
 
 - **Dárselo a una sombra no le quita el plano a Mau.** El plano sigue en él. Lo que se va es la construcción (a medias o completa) que estaba en el océano: pasa a otro lugar, y eso es lo que quita la presión. **Sólo funciona porque las sombras son parte de él.** Con shikigamis sería imposible. Rika podría servir de almacén, pero Mau ya es eso y mejor; Rika se queda como es, no se vuelve un segundo bag.
 - **Dragonoid no es escamas.** Milim no tenía escamas: todo su ser es demasiado poderoso.
-- **Bellion no cambia.** El big three de las sombras: 1 y 2 son Kamish y Bellion, 3 es Beru ("pero Beru es Beru"). **El que se combina con el Dragonoid es Beru:** un Dragonoid es 50 % humano y 50 % dragón, así que Beru queda **50 % Rey Hormiga, 25 % humano y 25 % dragón**.
+- **Bellion no cambia.** El big three de las sombras: 1 y 2 son Kamish y Bellion, 3 es Beru ("pero Beru es Beru"). **Si se decide hacerlo (es un ejemplo, no una decisión), el que se combinaría con el Dragonoid es Beru:** un Dragonoid es 50 % humano y 50 % dragón, así que Beru queda **50 % Rey Hormiga, 25 % humano y 25 % dragón**.
 - **La canica de Purple no es nueva.** Limitless no tiene un tamaño fijo: Mau siempre ha podido hacer Blue, Red y Purple del tamaño que quiera. Lo nuevo es el **combo con Reze, el chasquido**: un dedo es Red, otro es Blue, el chasquido los une y lanza un Purple chico con una explosión del Bomb Devil como camuflaje. Puede hacer que se combinen en cualquier punto, desde los dedos o ya lanzados, así que son impredecibles. Sacrifica tamaño, pero salen rápido y siguen siendo muy fuertes.
 
 ## Construction (la de Mau, no la de Mai)

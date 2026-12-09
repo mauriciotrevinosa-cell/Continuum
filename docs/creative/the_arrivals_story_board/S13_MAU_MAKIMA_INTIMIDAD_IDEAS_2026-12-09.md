@@ -400,3 +400,21 @@ Además de las que ya estaban (los anillos, entre sus manos, sin lentes, los bes
 
 **Mauri sobre la cara:** Mau no baja Infinity para ella: **Infinity siempre la deja pasar**, tenga lo que tenga o haga lo que haga (corregido en la navaja y en la fuerza). **Nunca se han enojado:** hubo un pleito por una confusión y salieron lastimados, pero enojo nunca (corregida la cara de "enojada"). El maquillaje, no. *Mírame*, sí.
 
+
+## Convivencia y lo que progresa (propuestas de Claude, 2026-12-09, pendientes)
+
+Mauri: "mucho de esto entra en su convivencia. ¿Hay algo más de ellos, ya no íntimo sino de convivencia, y cosas que quieras ver progresar? Ya se saben algo, ya no esconden nada, Makima es hiper empalagosa, posesiva, amorosa, y Mau la tiene más chiflada que la chingada."
+
+**Hilos que progresan:**
+- **El anillo de verdad.** En *She Comes Back* ella le hace notar su dedo sin anillo: él dijo que se quiere casar con un Devil, ¿por qué no ha preguntado? Los anillos del estante son de la tapadera de los Tanaka. Ver progresar eso hasta una propuesta de verdad, que es la puerta al matrimonio y la luna de miel que ya están planeados después de los internacionales.
+- **Su cumpleaños.** Makima no sabe cuándo nació; nunca lo ha celebrado. Mau escoge un día, sin preguntarle, y se lo celebra. Ella no sabe qué hacer con un pastel que es sólo para ella. A partir de ahí, ese día es su cumpleaños.
+- **La infancia que no tuvo.** Mau le va dando, de a poco, cosas de niña que nunca hizo: la feria, el algodón de azúcar, un papalote en el río, el zoológico, el carrusel. Al principio es malísima para divertirse; lo analiza todo. Con el tiempo se le olvida analizarlo.
+- **"Home."** La primera vez que dice "casa" sin pensarlo, de regreso de algún lado: *let's go home.* Él lo nota. Ella no. Desde entonces lo dice siempre.
+- **Cocinar para él.** Ella intenta cocinarle algo, una vez, sola, a escondidas. Le queda mal. Él se lo come todo, y pide más, y lo dice en serio. Ella no le cree, y lo vuelve a intentar la semana siguiente.
+
+**Convivencia de todos los días:**
+- **El domingo.** Un ritual sólo de ellos: los perros, el río, el desayuno largo, el cine en la tarde, y ella decidiendo la película siempre (y escogiendo siempre una francesa).
+- **El álbum.** Después de *The Only Photograph*, un álbum. Ella lo ordena por fecha, al día, con notas al pie en su letra de oficina. Él le agrega fotos en desorden para ver si lo nota. Lo nota.
+- **Los perros como hijos.** Ella les habla a los perros como habla en las juntas. Los perros la obedecen a ella y lo adoran a él. Discuten quién es el favorito del perro viejo.
+- **Los dos en la misma silla.** En casa hay dos sillas en la cocina y siempre usan una.
+- **Dormir.** Él duerme poco y ella lo obliga a dormir; es la única orden que a él le cuesta cumplir, y la cumple por ella.

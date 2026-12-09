@@ -201,7 +201,13 @@ She doesn't look up from her own report. She's reading it. Really reading it. Tu
 
 **In the city, eight. I've counted. Past the city, Mini Ciel won't let me. More coming; I can tell from where they're all looking.** He looks at his page. **They're not Devils. They're people. They've come a long way, and they know what they're looking for, and they're being very careful.** ᴹ
 
-**Where?** ᴹᵏ
+**Past the city is mine,** says Makima. She doesn't look up. ᴹᵏ
+
+It comes up the link at him while she turns the page: the pigeons on the gutters at Haneda, the rats under the platforms at Shin-Osaka, a crow on the roof of a hotel in Nagoya, the gulls on the harbour wall at Yokohama. Every small thing in the country that owes her its next breath, looking where she tells it to.
+
+**Two more on the bullet train tonight,** she says. **One already in Osaka, not moving. Planes from Frankfurt and Beijing this week. I'll have the rest by dinner.** ᴹᵏ
+
+**And in the city?** ᴹᵏ
 
 He tells her. The airport. Akasaka. The train. The embassy.
 

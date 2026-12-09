@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 1
 **Source episode:** S13E280
-**Continuity state:** Thursday 7 August, day one hundred and sixty-five, from five o'clock into the night. Kishibe opens the folder on Makima's desk in front of the whole Division. Names from four countries: three American brothers who call themselves immortal; a Soviet called Tolka and the teacher he travels with; an old man from Munich they call Santa Claus; a Chinese hunter, Quanxi, and four girls. Two prices on Denji's heart: the one governments pay, and one under it that nobody signs. And a third, small, new: money for anything about a man in round dark glasses. Kishibe looks at the photograph on the desk while he says it. Makima tells the Division how it's going to be: nobody alone, the order stands, Denji goes about his life, and "the attaché will be looking after you." Denji hears a promise. Mau hears what she's doing and lets her. The Americans have asked for a meeting tomorrow at the embassy; on Tuesday Mau told the sixth floor he doesn't go to the Americans to be looked at. Makima: "You won't be. You'll be looking." Home: the watch and the glasses off in the hall; she won't let him out of arm's reach in the kitchen; they make love, slowly, with the window shut for once, and she falls asleep holding the stone on his chain. He lies awake and keeps count: eight in the city.
+**Continuity state:** Thursday 7 August, day one hundred and sixty-five, from five o'clock into the night. Kishibe opens the folder on Makima's desk in front of the whole Division. Names from four countries: three American brothers who call themselves immortal; a Soviet called Tolka and the teacher he travels with; an old man from Munich they call Santa Claus; a Chinese hunter, Quanxi, and four girls. There's a price on Denji's heart and every one of those governments has put some of it up. "And the ones without names?" Aki asks. "There are always some. I don't know them yet." Makima tells the Division how it's going to be: nobody alone, the order stands, Denji goes about his life, and "the attaché will be looking after you." Denji hears a promise. Mau hears what she's doing and lets her. The Americans have asked for a meeting tomorrow at the embassy, with the attaché (under her hand, down the link, a door bolts: *mine*); on Tuesday Mau told the sixth floor he doesn't go to the Americans to be looked at. Makima: "You won't be. You'll be looking." Home: the watch and the glasses off in the hall; she won't let him out of arm's reach in the kitchen; they make love, slowly, with the window shut for once, and she falls asleep holding the stone on his chain. He lies awake and keeps count: eight in the city.
 
 *When: Thursday, August 7, 1997, from five o'clock. Public Safety headquarters, the third floor; then home. Eight people in the city who weren't here on Monday.*
 
@@ -93,23 +93,17 @@ There's something in it that isn't the cold part. Something like approval. One p
 
 * * *
 
-Kishibe puts the last thing down.
+Kishibe squares the last photograph with a fingertip and takes his hand away.
 
-It isn't a photograph. It's a sheet of paper, folded in four, soft at the creases, as if it's been in a pocket a long time. He doesn't unfold it.
+“That's who's been sent,” he says. “The ones with names. Governments. They'll come in through airports and embassies and hotels with flags outside, and they'll do it so their governments can stand up in a room afterwards and say they didn't. There's a price on the boy's heart, and every one of them has put some of it up.” ᴷⁱ
 
-“That's the ones who've got names,” he says. “Governments. They'll come in through airports and embassies and hotels with flags outside, and they'll do it in a way their governments can stand up in a room afterwards and say they didn't. There's a price on the boy's heart, and every one of those governments has put some of it up.” ᴷⁱ
+“And the ones without names?” says Aki. ᴬᵏⁱ
 
-He puts one finger on the folded paper.
+Kishibe looks at him for a moment.
 
-“And then there's this,” says Kishibe. “There's another price. Under that one. Nobody's signed it. No country, no ministry, nobody you could write to. It's just money, sitting in a place I used to know, with the boy's name on it. Anybody can walk in and pick it up. Anybody who can bring back what it asks for.” ᴷⁱ
+“There are always some,” he says. “I don't know them yet.” ᴷⁱ
 
-“What place?” says Aki. ᴬᵏⁱ
-
-Kishibe looks at him.
-
-“A place I used to know,” he says again, and that's all he says about it. ᴷⁱ
-
-Aki doesn't ask again. Mau watches him decide not to. Watches him put the question somewhere he'll come back to it.
+That's all he says. Mau watches him decide to say only that. Watches it sit in him, something older than the folder, a place he used to know and hasn't been back to in years, and the door to it staying shut.
 
 * * *
 
@@ -124,34 +118,6 @@ He's standing at the end of the wall with his hands in his pockets, and one of t
 “That's me,” says Denji. “That's the same thing. It's in *me*.” ᴰᵉ
 
 Nobody answers that.
-
-Kishibe looks at the folded paper. Then, without picking it up, he says the last part. The part he's been holding the whole time; Mau has watched it sit in him since the back stairs, heavier than the folder.
-
-“There's a third thing,” says Kishibe. “Small. New. Started this week.” ᴷⁱ
-
-He doesn't look at the photographs. He looks at the corner of the desk. At the one in the pale wooden frame. The blue mat, the bridge, the fireworks, all of them, and in the back row the man in the round dark glasses who isn't in any newspaper in the world.
-
-“Somebody's paying for anything,” says Kishibe, “about a man in round dark glasses who works on the third floor of Public Safety. Anything at all. What he eats. Where he sleeps. What he is.” ᴷⁱ
-
-Every head along the wall turns.
-
-Not to the photograph. To him.
-
-Mau stands beside her desk, under her hand, and lets them look.
-
-* * *
-
-Down the link, she doesn't move.
-
-Her face doesn't move either. Her hand on his back stays exactly where it is, flat, between his shoulder blades. But under it, all the way down, something closes. Not a fist. A door. The kind with a bolt on the inside.
-
-*Mine,* says everything in her, without words. *That's mine. Who's asking.*
-
-**The embassy,** he says. **The eagle. The man who's been at the window since Monday.** ᴹ
-
-**I know,** says Makima. ᴹᵏ
-
-She does. He can see her know it. The third letter, on thick cream paper, still in her drawer, with the eagle on it. *The attaché.* They've been asking since June, and on Tuesday the Director turned his pen over and said *liaison desk*, and Mau said *I don't go to the Americans to be looked at*.
 
 “Thank you, Kishibe,” says Makima. ᴹᵏ
 
@@ -227,11 +193,17 @@ Denji doesn't finish it. Whatever it was, it doesn't come. He puts his hand flat
 
 Kishibe stays.
 
-He gathers up the photographs one at a time and puts them back in the folder in the same order he took them out. He leaves the folded paper till last. He looks at it, and doesn't open it, and puts it in his own coat, inside, over his heart, not in the folder.
+He gathers up the photographs one at a time and puts them back in the folder in the same order he took them out, and ties the string.
 
 “The Americans,” he says, at the door, with his hat in his hand. “The man at the window. He's asked for a meeting. Tomorrow. Ten o'clock. The embassy.” He looks at Makima. “The sixth floor said yes. On your behalf. With the attaché.” ᴷⁱ
 
 “I know,” says Makima. ᴹᵏ
+
+Out loud, nothing. Her face doesn't move. Her hand on Mau's back stays exactly where it is, flat, between his shoulder blades. But under it, all the way down, something closes. Not a fist. A door. The kind with a bolt on the inside.
+
+*Mine,* says everything in her, without words. *They want to look at what's mine.*
+
+The third letter is still in her drawer, on thick cream paper, with the eagle on it. *The attaché.* They've been asking since June. On Tuesday the Director turned his pen over and said *liaison desk*.
 
 “He said on Tuesday he doesn't go to the Americans to be looked at.” ᴷⁱ
 

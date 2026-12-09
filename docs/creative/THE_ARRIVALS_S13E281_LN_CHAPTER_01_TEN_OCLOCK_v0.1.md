@@ -247,6 +247,10 @@ Then she slides along the seat, the whole width of it, and sits against him, and
 
 “Good,” says Makima. ᴹᵏ
 
+Then, into his shoulder, with her eyes still shut, the way she'd sign the bottom of a page: “I love you.” ᴹᵏ
+
+“I love you.” ᴹ
+
 She takes her shoe off again. The red sock comes back to his shin and stays there.
 
 * * *

@@ -157,11 +157,9 @@ So they've come for him. To touch her.
 
 Beside him, Makima's hand in his doesn't move. But down the link, for the first time since she sat down, something goes through her. Not fear. The old thing. The hand that goes out. Grabbing.
 
-He feels her feel it.
+It goes out. Of course it does. Down the link, at him, before she's decided anything: **Stay sitting. Let me.** ᴹᵏ
 
-And feels her not.
-
-She doesn't let it go out. She holds it. In her lap, under the table, the way she held the other hand flat over a cup to stop it rattling in June. And he feels her, very quietly, in the space where a plan can sit, ask.
+And right behind it, so close it's nearly the same breath, quieter, in the space where a plan can sit:
 
 **Can you?** ᴹᵏ
 

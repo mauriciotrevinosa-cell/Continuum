@@ -317,7 +317,7 @@ She stops.
 
 “I don't care,” she says again, slowly. As if she's surprised. As if she's tasting it. ᴹᵏ
 
-He can feel that she's surprised. That she reached for the hand, the one that grabs, out of habit, and it wasn't there. Or it was, and it was so tired it didn't move.
+He can feel that she's surprised. The hand that grabs is still there; it's hers, it always will be. It's only that today there's nothing on the other side of the door she wants to take hold of.
 
 “That's new,” she says. ᴹᵏ
 

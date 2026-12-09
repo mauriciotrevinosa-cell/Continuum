@@ -419,17 +419,15 @@ Mau looks back.
 
 He could take it. He could stop him. He could reach across the desk and close the notebook, or bend the line of the boy's looking just a little so that he wrote down something else, or a thousand other things. Makima, beside him, has seen the notebook too. He can feel her see it. Feel her hand, under the desk, go out, the way it does.
 
-And stop.
-
 **Leave it,** says Mau. ᴹ
 
 A pause.
 
-**He's allowed,** says Mau. **He's allowed to write things down.** ᴹ
+**He's allowed,** says Mau. **Let him write things down. Let him take them to Kishibe.** ᴹ
 
-He feels her hold her hand. Under the desk. Feels her not let it go out.
+He feels her think about it. Not for long. A boy with a notebook who thinks he's found something out is a boy who'll go where the notebook points.
 
-**I know,** says Makima. ᴹᵏ
+**Yes,** says Makima. **Let him.** ᴹᵏ
 
 Denji closes the notebook. He puts it back inside his shirt. Flat. Against his chest.
 
@@ -625,15 +623,15 @@ She sits very still in his lap in the dark she's never been in.
 
 Her voice has gone small.
 
-“Now you ask,” says Mau. ᴹ
+“Now you give the orders,” says Mau. “Same as always. Out loud. And I'll tell you what I see.” ᴹ
 
 She goes still.
 
-“You said,” he says. “That Monday. After you grab, you ask. So ask. Not orders. Not *closer*. Tell me what you want. Out loud. And I'll tell you what I see.” ᴹ
+“You can't see if I do them,” he says. “That's the only difference.” ᴹ
 
-For a long moment she doesn't say anything. He can feel her, under the cloth, reaching for an order out of habit, and finding it, and putting it down.
+For a long moment she doesn't say anything. He can feel her, under the cloth, reaching for an order, and finding it, and holding it a second longer than usual, because this time she won't see his face when it lands.
 
-“Kiss me,” says Makima. Very quietly. “Please.” ᴹᵏ
+“Kiss me,” says Makima. Very quietly. ᴹᵏ
 
 He does.
 
@@ -645,7 +643,7 @@ He does.
 
 She makes a sound.
 
-“Ask,” he says. ᴹ
+“Again,” he says. ᴹ
 
 “Here,” she says. Her voice isn't level at all now. She takes his hand and puts it against her breast. Under his palm he feels her draw in a breath and hold it.
 
@@ -669,7 +667,7 @@ When she finally pulls the cloth off herself, her eyes are wet at the corners an
 
 “That was unfair,” she says. ᴹᵏ
 
-“You asked,” says Mau. ᴹ
+“You ordered,” says Mau. ᴹ
 
 “I'm *keeping* it,” says Makima, and puts the cloth back in the drawer, not folded, just shoved in, and pulls him down. ᴹᵏ
 
@@ -679,7 +677,7 @@ He brings his hand back up to her face. The hair there is caught in the corner o
 
 They make love on a Wednesday night in August with the lamp exactly where it is. In the other room the photograph of everybody is on the shelf. This one can stay where the two of them can see it.
 
-“I love you,” she says, with the blindfold in her fist. “I'm saying it out loud. You told me to ask out loud.” ᴹᵏ
+“I love you,” she says, with the blindfold in her fist. “I'm saying it out loud. You told me to.” ᴹᵏ
 
 She doesn't hold his face this time. She doesn't hold the tag. She just holds him. All of him. And looks at him the whole time, the way she looks in the photograph. Without the hand over his eyes. Without anything.
 

@@ -11,6 +11,24 @@
 
 * * *
 
+He's still inside her at five.
+
+He hasn't moved. Not all night. Not for one second; she said. She's asleep on her side with her back to him and his arm over her and her fingers still laced through his against her breast, and when the light starts to come grey in the window she stirs, and feels him there, still, and makes a small sound of satisfaction, and doesn't open her eyes.
+
+“You didn't let go,” says Makima, into the pillow. ᴹᵏ
+
+“You said.” ᴹ
+
+“The rules stopped at midnight,” she says. “I didn't say that either.” ᴹᵏ
+
+She moves her hips back against him, slowly, once, and he gets hard inside her, and she laughs, very low, half asleep, and they make love like that, on their sides in the grey light, so slowly it's barely moving, until she comes with a long shiver and his name, and takes him with her.
+
+Then she lets go of his fingers, and sits up, and looks at the clock.
+
+“Up,” says Makima. “I want to be early.” ᴹᵏ
+
+* * *
+
 They're early.
 
 That's the first strange thing, and Mau notices it, because they're never early. She sets the alarm for six and gets up at six and is in the hall with his watch and his glasses and the chain at seven, dressed, with her hair done, tapping her foot. Black skirt. White blouse. Black tie. Black socks, new ones, thin, from the drawer.
@@ -20,6 +38,12 @@ That's the first strange thing, and Mau notices it, because they're never early.
 “I want to watch it arrive,” says Makima. ᴹᵏ
 
 She puts his glasses on him. Settles them on his nose with two fingers. Looks at him through them, very pleased with herself about something she won't say.
+
+“I love you,” she says, to the glasses. ᴹᵏ
+
+“I love you.” ᴹ
+
+“Good,” says Makima. “Now we can go.” ᴹᵏ
 
 * * *
 

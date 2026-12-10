@@ -120,6 +120,8 @@ Reescribir la primera parte de la libreta en V90 #4: que cada habilidad tenga re
 
 ## Pendiente para el sábado: pasada de coherencia de V90 #1–#26 (Mauri, 2026-12-09)
 
+**Barrido hecho y corregido (2026-12-09):** "I love you" en los 15 capítulos que no lo tenían; gag de Beru en el Exchange ("You are not him"); velo guardado en #10; Mini Ciel de regreso con Ciel en #9, ya sin borde que sostener; frase de Six Eyes en #13; exageraciones de relleno; mañanas después en #15, #18 y #24 (Mauri: las repeticiones están aprobadas, pero cada noche dormidos unidos necesita su mañana). Queda la lectura completa en orden.
+
 > deja de reescribir por reescribir y hazlo bien; si se necesita rehacer el cap se rehace pero que tenga coherencia; y dale una pasada al resto de caps para que haya coherencia y ver si algo más se te escapó
 
 Hecho ya: #4, Limitless explicado como una sola técnica con sus usos (Infinity, Blue, Red, Purple), sin repetir la demostración de la comida (el puño de Power). Pendiente: leer #1–#26 completos en orden y revisar contra CANON_TRAPS y el registro de personajes: placa/piedra, Infinity (nadie lo toca salvo Makima, Himeno, Kobeni), sofá (desde el lun 18), velo (guardado), cámaras (borrón), Six Eyes (siempre ve), fechas y días, repeticiones de escenas y frases, demostraciones repetidas, inflaciones ("never", "first time"), quién sabe qué y cuándo. Rehacer lo que haga falta, no parchar.

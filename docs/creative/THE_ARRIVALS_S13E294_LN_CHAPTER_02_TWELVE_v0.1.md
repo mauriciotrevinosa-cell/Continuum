@@ -363,7 +363,7 @@ He waits.
 
 He looks at her a long time.
 
-He's done it before. In the shower, on Sunday, a little. When she asked. But not like this. Not all of it. Not the whole night.
+He's led before, a minute here and there, when she let go of the reins to see what he'd do. Not like this. Not all of it. Not the whole night.
 
 It costs him something. She can feel it cost him. She always gives the orders; that's the shape of them; he's never minded, he likes it, he likes it more than he can say. To reach for the other thing, to take it, he has to reach into a place in himself he doesn't go.
 
@@ -532,3 +532,9 @@ She looks at it on her fingertip for a long moment. Then she licks it off.
 “Praline,” he says. “And you.” ᴹ
 
 She smiles, against his shoulder, with her eyes shut.
+
+“I love you,” says Makima. ᴹᵏ
+
+“I love you.” ᴹ
+
+“Twelve,” she says. “You owe me twelve today.” ᴹᵏ

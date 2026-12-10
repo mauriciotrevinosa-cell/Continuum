@@ -213,7 +213,7 @@ The boy's on the landing.
 
 He's grown most of it back. Not all. His left side is pink and new and shiny under the shirt, which isn't his, which is one of Aki's, with the sleeve cut off. He's got a towel round his hand, where two of the fingers are still coming back, and it's gone through red in the middle. There's dried blood in his hair. Behind him, on the stairs, Beam has stopped two steps down and is looking at the door frame, not at anybody.
 
-The boy looks at Mau. At his face, with nothing in front of the eyes. At the scars on his chest, which he's never seen, which nobody but her has ever seen in daylight. At the long one from the shoulder to the hip.
+The boy looks at Mau. At his face, with nothing in front of the eyes. At the scars on his chest, which he's never seen, which almost nobody has seen in daylight. At the long one from the shoulder to the hip.
 
 He looks at it for a second too long.
 
@@ -297,4 +297,4 @@ She looks at him for a moment longer. Then she pushes herself off the door, and 
 
 She pulls. He comes.
 
-In the bedroom, before she lets him do anything else, she makes him put his hand flat on her chest, the way hers was on his this morning, and hold it there, and tell her what he can hear. Then she kisses him, and they make love again, with the window open and the afternoon going and the river going past, and she's slower this time than she was at two, and doesn't stop for anything.
+In the bedroom, before she lets him do anything else, she makes him put his hand flat on her chest, the way hers was on his this morning, and hold it there, and tell her what he can hear. Then she kisses him, and they make love again, with the window open and the afternoon going and the river going past, and she's slower this time than she was at two, and doesn't stop for anything. Afterwards, with her ear on his chest again, she says it to the two hearts, as if they might not have heard her the first time: *I love you.* He says it back into her hair.

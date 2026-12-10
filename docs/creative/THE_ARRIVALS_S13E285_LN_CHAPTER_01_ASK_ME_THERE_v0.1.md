@@ -313,4 +313,4 @@ She puts her hand over his eyes. Not to stop them. Just to have her hand there.
 
 Makima nods. Once.
 
-She stays where she is, on the broken stone, with her back against nothing and her arms round him. She says the three words into his hair, once, quietly, so they're there when he wakes. Then she doesn't sleep, and counts his heart. Both of them.
+She stays where she is, on the broken stone, with her back against nothing and her arms round him. She says it into his hair, once, quietly, *I love you*, so it's there when he wakes. Then she doesn't sleep, and counts his heart. Both of them.

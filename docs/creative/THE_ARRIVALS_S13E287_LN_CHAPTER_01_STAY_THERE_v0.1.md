@@ -341,7 +341,7 @@ He doesn't move. He doesn't wake her.
 
 He uses the new one.
 
-Not the sky. The sky is for when they ask: when somebody says *help* and he puts the veil round himself so that the ones he chooses can see him and nobody else. This is the other thing. The one from the drawer, that Noise put into the shadows on Tuesday so they'd carry it for him. Going unseen. Not hidden. *Unseen.* No sky, no veil, nothing to notice. Just absent, all the way down, so that the eyes slide off the place where he is.
+Not the sky. The sky, the veil that lets the ones he chooses see him and nobody else, he keeps put away; for now, nobody outside Public Safety gets to see the attaché, not even the ones he saves. This is the other thing. The one from the drawer, that Noise put into the shadows on Tuesday so they'd carry it for him. Going unseen. Not hidden. *Unseen.* No sky, no veil, nothing to notice. Just absent, all the way down, so that the eyes slide off the place where he is.
 
 He doesn't go himself. He sends the shadows.
 

@@ -287,6 +287,10 @@ She lifts her head.
 
 “Still me,” she says, satisfied. “Under all of it.” ᴹᵏ
 
+“I love you,” he says, into her hair. ᴹ
+
+“I know,” says Makima. “I could smell it.” ᴹᵏ
+
 Then she does the button up. The middle one. At twelve twenty-nine.
 
 “Did you notice?” she says. ᴹᵏ

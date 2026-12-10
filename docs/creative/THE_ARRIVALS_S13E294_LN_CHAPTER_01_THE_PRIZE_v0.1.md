@@ -17,6 +17,8 @@ He usually does. He sleeps three hours, four, and wakes in the dark before she d
 
 This morning he doesn't wait.
 
+He's still inside her. He fell asleep that way, counting rings, and so did she, and at some point in the night he went soft and stayed, and she shifted and held him there with her thigh, in her sleep, and didn't let go. He slides out of her now, slowly, an inch at a time, so as not to wake her. She frowns in her sleep at the loss of him, and reaches, and finds nothing, and settles.
+
 It's half past five. Grey light. The window open, the curtain moving. She's asleep on her side, facing him, the way she fell asleep, with her face an inch from his on the pillow and her lashes down over the rings he didn't finish counting. Her hand's on his chest. The sheet's down round her waist. She's warm, and soft, and her breathing's slow and deep, and her mouth's a little open.
 
 He looks at her for a long time.
@@ -168,6 +170,10 @@ She looks at him a long moment.
 She puts her head back down on his chest.
 
 “Do it again tomorrow,” says Makima. ᴹᵏ
+
+“I love you,” he says. ᴹ
+
+“I know,” she says, into his chest. “I felt it come through the crack. It was the first thing that did.” ᴹᵏ
 
 * * *
 

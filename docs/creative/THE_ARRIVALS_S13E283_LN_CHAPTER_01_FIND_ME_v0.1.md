@@ -233,6 +233,12 @@ She says something else, very quietly, with her thumb on his cheekbone.
 
 “I'm holding you,” says Makima. “The whole time.” ᴹᵏ
 
+“I love you,” he says. ᴹ
+
+“I know,” says Makima. “Say it again tomorrow. Before. So I've got it.” ᴹᵏ
+
+“I love you.” ᴹ
+
 * * *
 
 He doesn't tell her yet.

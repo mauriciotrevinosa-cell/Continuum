@@ -11,6 +11,8 @@
 
 * * *
 
+Sometime before six he slid out of her, slowly, an inch at a time, so as not to wake her, the way he'd fallen asleep inside her in the shirt from Magny-Cours with her leg over his hip. He kissed her shoulder. He went to make her breakfast.
+
 She wakes at seven and his side of the bed is cold.
 
 She doesn't know she's moving. That's what he'll remember afterwards, from the kitchen, with his back to the door and the pan in his hand: that she doesn't know. He sees her eyes open in the bedroom, through two walls. Sees her hand go out across the sheet to where he was and find it cool and empty. And then she's out of the bed and through the bedroom door and down the hall and in the kitchen doorway, all at once, in nothing, with her hair across her face and her hand on the frame, before her eyes have finished opening.
@@ -272,6 +274,10 @@ She takes his face in both hands and kisses him, standing in the middle of the l
 “Your man won,” she says, against his mouth. ᴹᵏ
 
 “My man won.” ᴹ
+
+“I love you,” says Makima, laughing, against his mouth, as if it were part of the same sentence. ᴹᵏ
+
+“I love you.” ᴹ
 
 “Mine came fourth.” ᴹᵏ
 

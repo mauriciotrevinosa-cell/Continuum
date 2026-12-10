@@ -87,7 +87,7 @@ He watches it happen. He watches every part of it, from inside and outside at on
 
 And then she's in the kitchen doorway.
 
-He doesn't see her decide to go. He sees everything, and he doesn't see that, because she doesn't decide. Her body goes without her. One moment she's at the rice cooker and the next she's standing in the doorway between the kitchen and the front room, facing the front door, with the paddle in her right hand and the bowl still in her left, and rice falling off the paddle onto the floor.
+He looks for the moment she decides to go, and there isn't one. He sees everything, and there's nothing there to see, because she doesn't decide. Her body goes without her. One moment she's at the rice cooker and the next she's standing in the doorway between the kitchen and the front room, facing the front door, with the paddle in her right hand and the bowl still in her left, and rice falling off the paddle onto the floor.
 
 Power looks up from the pudding.
 
@@ -576,3 +576,11 @@ He thinks about it. About the knife going past Kobeni's throat close enough to l
 She puts her hand flat on his chest.
 
 “Good,” says Makima. ᴹᵏ
+
+“I love you,” he says. ᴹ
+
+She looks up at him in the doorway of her office, with the corridor dark behind her.
+
+“I know,” says Makima. “Say it again in the car. I want to hear it somewhere you can't see me.” ᴹᵏ
+
+He says it again in the car. She looks out of the window the whole time, so he won't see her face, and he sees it anyway.

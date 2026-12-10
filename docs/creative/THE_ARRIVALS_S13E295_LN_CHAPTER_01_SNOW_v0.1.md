@@ -431,6 +431,12 @@ She keeps drawing circles.
 
 “All right,” says Makima. ᴹᵏ
 
+She draws one more circle.
+
+“I love you,” she says. ᴹᵏ
+
+“I love you.” ᴹ
+
 She smiles. In the dark, against his chest, where he can't see it.
 
 Except he can. He can see everything. He sees her smile, in the dark, with her cheek on his chest and her eyes closed and her finger going round and round over his heart. A small smile. Very private. The smile of somebody who knows exactly where something is buried, and has decided to let it stay buried a while longer, because she wants to see him dig it up himself.

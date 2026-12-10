@@ -321,7 +321,7 @@ Makima looks at her. Finally. With her face wet, and his blood on it, and her mo
 
 She doesn't let go.
 
-She puts her face back in his neck and her arms back round his chest, and holds him, and doesn't say *Mau* again. She says the other thing. The three words. Over and over, into his neck, the whole time, which he can't hear because of the noise he's making.
+She puts her face back in his neck and her arms back round his chest, and holds him, and doesn't say *Mau* again. She says the other thing instead. *I love you.* Over and over, into his neck, the whole time, which he can't hear because of the noise he's making.
 
 He'd know them anyway.
 

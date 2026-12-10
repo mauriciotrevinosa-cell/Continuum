@@ -411,6 +411,10 @@ She doesn't stop kissing him. She pulls him over onto her with her hands in his 
 
 “Good,” says Makima. “Lose it every night.” ᴹᵏ
 
+“I love you,” he says, an inch from the rings. ᴹ
+
+“I love you,” says Makima, and blinks, on purpose, one last time. ᴹᵏ
+
 She falls asleep with her eyes open on his for a long moment before they close.
 
 On the shelf in the living room, in the dark, the tape player sits with the cassette still in it, stopped at twenty-one minutes past, with nineteen minutes of yesterday's Makima still on it that nobody's heard.

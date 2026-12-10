@@ -205,7 +205,13 @@ The fire arrow. *Done.* He doesn't show that one in a flat.
 
 Arai writes the number. He looks at it. He writes it again, underneath, more carefully, as if the first time it might have been a mistake.
 
-*Exchange*: changing places with any shadow he owns. *Done.* He does it once, so they'll see. He's on the sofa, with Makima in his lap. Then he's in the kitchen doorway, and Beru is on the sofa with Makima in *his* lap, in his gloves, looking deeply uncomfortable. Then he's on the sofa again. Makima hasn't moved. She didn't even put her drink down. Kobeni makes a sound and covers her mouth.
+*Exchange*: changing places with any shadow he owns. *Done.* He does it once, so they'll see. He's on the sofa, with Makima in his lap. Then he's in the kitchen doorway, and Beru is on the sofa with Makima in *his* lap, in his gloves.
+
+Makima looks at Beru. Beru looks at Makima.
+
+“You are not him,” says Makima. ᴹᵏ
+
+Beru is in the kitchen doorway so fast the dogs don't see him go, and Mau is back on the sofa under her, and she settles back against his chest as if nothing had happened, and doesn't put her drink down. In the doorway, Beru is holding the leads very tightly and looking at the ceiling. Kobeni makes a sound and covers her mouth. Power laughs so hard she falls over.
 
 *Authority*: holding what isn't there to hold. *Done.* He lifts Arai's pen out of Arai's fingers without touching it, and turns it round in the air, and writes, on the page, in Arai's own notebook, in Arai's own handwriting, *Authority*. Then gives the pen back.
 
@@ -577,7 +583,7 @@ She takes his face in her hands.
 
 “Yes.” ᴹ
 
-She looks at him for a long time. Down the link there's something he's never felt from her about anyone else, not quite jealousy, not quite grief. A woman finding a space in somebody she loves, shaped like somebody else, and not knowing whether to hate it or be grateful to it.
+She looks at him for a long time. Down the link there's something he doesn't often feel from her about anyone else, not quite jealousy, not quite grief. A woman finding a space in somebody she loves, shaped like somebody else, and not knowing whether to hate it or be grateful to it.
 
 “Good,” she says, in the end. “Whoever they were. They kept you till I got you.” ᴹᵏ
 
@@ -610,5 +616,9 @@ Afterwards she lies on him with her ear over the two hearts and listens.
 “Warm,” she says. “And cold.” ᴹᵏ
 
 “Yes.” ᴹ
+
+“I love you,” she says, into his chest. ᴹᵏ
+
+“I love you.” ᴹ
 
 “Both mine,” says Makima, and falls asleep. ᴹᵏ

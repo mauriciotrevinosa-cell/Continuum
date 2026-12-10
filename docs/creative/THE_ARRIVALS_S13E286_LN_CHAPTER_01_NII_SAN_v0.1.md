@@ -43,7 +43,7 @@ He looks up.
 
 She's asleep.
 
-Sitting up, against nothing, on the broken floor, with his head in her lap and one of her hands over his eyes, still, after however many hours, and the other flat on his chest. Her head's fallen forward. Her hair's come down over both of them. Her blouse is brown with his blood from the collar to the waist, dried stiff. His watch is in the fist on his chest. His chain's round her neck, the steel one, beside her own gold one; the tag has slipped round to the back.
+Sitting up, against nothing, on the broken floor, with his head in her lap and one of her hands over his eyes, still, after however many hours, and the other flat on his chest. Her head's fallen forward. Her hair's come down over both of them. Her blouse is brown with his blood from the collar to the waist, dried stiff. His watch is in the fist on his chest. On his shoulder Ciel sits with her knees drawn up, and against her side, small, asleep, Mini Ciel: back from wherever Ciel put her on Monday, not holding any edge now, because there's no edge left to hold. His chain's round her neck, the steel one, beside her own gold one; the tag has slipped round to the back.
 
 She fell asleep counting.
 

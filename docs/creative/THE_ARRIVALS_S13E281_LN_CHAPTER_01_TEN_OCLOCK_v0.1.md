@@ -97,7 +97,11 @@ He's looking at Mau's eyes. At what's in them now, with nothing in front of it. 
 
 “The attaché,” says Makima. ᴹᵏ
 
-Mau shakes the hand. It's damp.
+Mau doesn't take it.
+
+He doesn't need to refuse it. The hand comes the last few inches on its own, and stops. A hair short of his. Against nothing. The Second Secretary's fingers close on air that won't let them any closer, and his face, for the first time, does something it wasn't trained to do.
+
+He takes the hand back. It's damp. He puts it in his pocket.
 
 * * *
 

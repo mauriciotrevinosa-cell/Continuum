@@ -707,3 +707,7 @@ Las únicas fotos que existen de Mau son las de la camarita de Makima (dormido, 
 
 La **piedra roja** es de Makima: un collar de cadena fina de oro con una piedra roja como una lágrima, regalo de Mau. Mau lleva la **placa de perro** que ella le regaló: cadena de acero, MAU de un lado e IF FOUND RETURN TO MAKIMA del otro. El ritual del pasillo (reloj, lentes, cadena) es con la placa. Corregido en V90 #1, #6, #7, #9, #10.
 
+## Infinity no se baja para dar la mano (Mauri, 9 dic 2026)
+
+Mau no baja Infinity para nadie más que Makima (siempre pasa), Himeno y Kobeni. No le da la mano a desconocidos: la mano se detiene a un pelo de la suya, contra nada. Corregido en V90 #2 (Calder, en la embajada).
+

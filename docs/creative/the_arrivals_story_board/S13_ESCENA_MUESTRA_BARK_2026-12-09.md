@@ -230,7 +230,7 @@ He's looking at her.
 
 “Keep looking at me,” says Makima. ᴹᵏ
 
-He does. The whole time. Her face, above him, in the light from the window, the rings in her eyes, her mouth open, her hair down over her breasts, the chain round her neck with his red stone on it swinging against her skin every time she moves. She watches him watch her. Down the link she feels herself through his eyes, and he feels her feel it, and it nearly undoes her.
+He does. The whole time. Her face, above him, in the light from the window, the rings in her eyes, her mouth open, her hair down over her breasts, the chain round her neck with the red stone he gave her on it swinging against her skin every time she moves. She watches him watch her. Down the link she feels herself through his eyes, and he feels her feel it, and it nearly undoes her.
 
 She stops.
 

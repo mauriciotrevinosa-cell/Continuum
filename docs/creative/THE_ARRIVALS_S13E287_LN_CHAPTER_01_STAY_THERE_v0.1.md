@@ -109,7 +109,7 @@ It doesn't. That's the strange part. Before Monday, a day without the glasses wa
 
 “It's still a lot,” he says. ᴹ
 
-She puts the watch on him. Buckles it. Then the chain, over his head, the red stone tucked inside his shirt, her fingers on his chest for a moment afterwards.
+She puts the watch on him. Buckles it. Then the chain, over his head, the tag tucked inside his shirt, her fingers on his chest for a moment afterwards.
 
 “We'll get them,” she says. ᴹᵏ
 

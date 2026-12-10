@@ -152,7 +152,7 @@ On the sofa, in the late afternoon light, in nothing but the black socks. Slow f
 
 “Look at me,” she says. ᴹᵏ
 
-He looks. Her face above his, flushed, her hair falling down, her mouth open, the chain with his red stone swinging between her breasts.
+He looks. Her face above his, flushed, her hair falling down, her mouth open, the chain with the red stone he gave her swinging between her breasts.
 
 She comes on him, hard, gripping him inside her, her whole body going tight and then shaking, her feet in the black socks curling against the cushion. He feels every pulse of it around him and through the link at once, and holds her down on him through all of it, and comes inside her a moment later with his face against her chest.
 

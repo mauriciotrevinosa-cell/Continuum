@@ -135,7 +135,7 @@ When it's finished she doesn't get up.
 
 At two in the morning one of the shadows dies.
 
-He's asleep. He doesn't sleep much, but she's made it an order on Sundays, and tonight he's under, properly, with her on him and her hand round the stone on his chain, when it goes.
+He's asleep. He doesn't sleep much, but she's made it an order on Sundays, and tonight he's under, properly, with her on him and her hand round the tag on his chain, when it goes.
 
 He feels it the way you'd feel a tooth come out.
 
@@ -237,7 +237,7 @@ She says something else, very quietly, with her thumb on his cheekbone.
 
 He doesn't tell her yet.
 
-He lies back down, and she lies down on him, and puts her ear over the two hearts and her hand round the stone, and holds on to it so hard he can feel the edges of it through her fingers. He puts his hand on her back.
+He lies back down, and she lies down on him, and puts her ear over the two hearts and her hand round the tag, and holds on to it so hard he can feel the edges of it through her fingers. He puts his hand on her back.
 
 Behind his eyes Mini Ciel sits at the edge of the city, holding it, small and quiet, and he feels her know. Feels her go very still and then, slowly, not still. Getting ready. Folding up what she can.
 

@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 1
 **Source episode:** S13E280
-**Continuity state:** Thursday 7 August, day one hundred and sixty-five, from five o'clock into the night. Kishibe opens the folder on Makima's desk in front of the whole Division. Names from four countries: three American brothers who call themselves immortal; a Soviet called Tolka and the teacher he travels with; an old man from Munich they call Santa Claus; a Chinese hunter, Quanxi, and four girls. There's a price on Denji's heart and every one of those governments has put some of it up. "And the ones without names?" Aki asks. "There are always some. I don't know them yet." Makima tells the Division how it's going to be: nobody alone, the order stands, Denji goes about his life, and "the attaché will be looking after you." Denji hears a promise. Mau hears what she's doing and lets her. The Americans have asked for a meeting tomorrow at the embassy, with the attaché (under her hand, down the link, a door bolts: *mine*); on Tuesday Mau told the sixth floor he doesn't go to the Americans to be looked at. Makima: "You won't be. You'll be looking." Home: the watch and the glasses off in the hall; she won't let him out of arm's reach in the kitchen; they make love, slowly, with the window shut for once, and she falls asleep holding the stone on his chain. He lies awake and keeps count: eight in the city.
+**Continuity state:** Thursday 7 August, day one hundred and sixty-five, from five o'clock into the night. Kishibe opens the folder on Makima's desk in front of the whole Division. Names from four countries: three American brothers who call themselves immortal; a Soviet called Tolka and the teacher he travels with; an old man from Munich they call Santa Claus; a Chinese hunter, Quanxi, and four girls. There's a price on Denji's heart and every one of those governments has put some of it up. "And the ones without names?" Aki asks. "There are always some. I don't know them yet." Makima tells the Division how it's going to be: nobody alone, the order stands, Denji goes about his life, and "the attaché will be looking after you." Denji hears a promise. Mau hears what she's doing and lets her. The Americans have asked for a meeting tomorrow at the embassy, with the attaché (under her hand, down the link, a door bolts: *mine*); on Tuesday Mau told the sixth floor he doesn't go to the Americans to be looked at. Makima: "You won't be. You'll be looking." Home: the watch and the glasses off in the hall; she won't let him out of arm's reach in the kitchen; they make love, slowly, with the window shut for once, and she falls asleep holding the tag on his chain. He lies awake and keeps count: eight in the city.
 
 *When: Thursday, August 7, 1997, from five o'clock. Public Safety headquarters, the third floor; then home. Eight people in the city who weren't here on Monday.*
 
@@ -225,7 +225,7 @@ In the hall she takes his watch off.
 
 She always does. She stands in front of him in the hall with the door shut behind them and the dogs coming down the corridor in a wave of claws on wood, and she takes his left wrist in both hands and undoes the strap, and holds the watch a moment, warm from him, and puts it on the shelf by the door. Then the glasses. She takes those off him too, with two fingers, by the bridge, and folds them, and puts them beside the watch.
 
-Then she puts her hand inside his collar and finds the chain, and the red stone on it, and pulls it out from under his shirt, so it lies on the outside.
+Then she puts her hand inside his collar and finds the steel chain, and the tag on it, MAU on one side and IF FOUND RETURN TO MAKIMA on the other, and pulls it out from under his shirt, so it lies on the outside.
 
 Every night. The same order. She has never once got it wrong.
 
@@ -283,7 +283,7 @@ She doesn't hurry. She lies on top of him under the sheet with her chin on her h
 
 Afterwards she doesn't move off him.
 
-She lies where she is, with her ear on his chest, and finds the chain with one hand without looking, and follows it down to the stone, and closes her fingers round it.
+She lies where she is, with her ear on his chest, and finds the chain with one hand without looking, and follows it down to the tag, and closes her fingers round it.
 
 “I love you,” she says, into his chest. ᴹᵏ
 
@@ -297,7 +297,7 @@ He says it again. She listens to it go in. He can feel her listen. Then she says
 
 He doesn't sleep.
 
-He lies in the dark with her on him and the stone in her fist, and the window shut, and looks.
+He lies in the dark with her on him and the tag in her fist, and the window shut, and looks.
 
 Roppongi: the bar's closed; the one with the peanuts has gone up to his room and is lying on the bed with his shoes on, talking to somebody on the telephone in a voice he's using for the first time today. Shinagawa: she's lying down now, on her back, on top of the covers, with the sword beside her, under her hand. Her eyes are open. The embassy: the window's dark, and the man's gone home, and in a drawer of his desk there's a file with a photograph in it that isn't a photograph of anything, because there isn't one; just a page with a description typed on it, and a question mark at the bottom, drawn twice.
 
@@ -305,7 +305,7 @@ Eight.
 
 He counts them again. Eight, in the city, where Mini Ciel lets him look. And past the edge of it, where she won't, the old man on a bench in Munich, and a boy in a fur hat somewhere he can't see, and four girls somewhere their teacher can reach and he can't.
 
-On his chest, Makima sighs in her sleep and holds on to the stone a little harder.
+On his chest, Makima sighs in her sleep and holds on to the tag a little harder.
 
 He puts his hand on her back. Flat. Between her shoulder blades.
 

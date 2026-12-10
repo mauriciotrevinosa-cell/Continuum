@@ -703,3 +703,7 @@ Dentro de Public Safety es *el attaché*: la gente lo conoce, lo ve en el tercer
 
 Las únicas fotos que existen de Mau son las de la camarita de Makima (dormido, en grupo, de los dos, alguna más, y la última mientras hacían el amor). Ninguna cámara de afuera lo ha captado ni lo captará: ahí sale como un borrón de sombra.
 
+## La piedra roja y la placa (Mauri, 9 dic 2026)
+
+La **piedra roja** es de Makima: un collar de cadena fina de oro con una piedra roja como una lágrima, regalo de Mau. Mau lleva la **placa de perro** que ella le regaló: cadena de acero, MAU de un lado e IF FOUND RETURN TO MAKIMA del otro. El ritual del pasillo (reloj, lentes, cadena) es con la placa. Corregido en V90 #1, #6, #7, #9, #10.
+

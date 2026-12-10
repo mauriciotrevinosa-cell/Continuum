@@ -43,7 +43,7 @@ He looks up.
 
 She's asleep.
 
-Sitting up, against nothing, on the broken floor, with his head in her lap and one of her hands over his eyes, still, after however many hours, and the other flat on his chest. Her head's fallen forward. Her hair's come down over both of them. Her blouse is brown with his blood from the collar to the waist, dried stiff. His watch is in the fist on his chest. His chain's round her neck; the red stone has slipped round to the back.
+Sitting up, against nothing, on the broken floor, with his head in her lap and one of her hands over his eyes, still, after however many hours, and the other flat on his chest. Her head's fallen forward. Her hair's come down over both of them. Her blouse is brown with his blood from the collar to the waist, dried stiff. His watch is in the fist on his chest. His chain's round her neck, the steel one, beside her own gold one; the tag has slipped round to the back.
 
 She fell asleep counting.
 
@@ -337,7 +337,7 @@ She doesn't say she's angry with whoever did it. She puts her mouth on each one 
 
 They don't make love.
 
-She doesn't want to and he couldn't. She holds him in the water with her arms round his chest from behind and her face against the back of his neck and the stone on its chain, back round her own neck where he put it, pressed between them. She holds him till the water's cold. Then he warms it, without moving, and she holds him till it's cold again.
+She doesn't want to and he couldn't. She holds him in the water with her arms round his chest from behind and her face against the back of his neck and his tag on its steel chain, round her own neck where he put it in the cell, pressed between them beside her red stone. She holds him till the water's cold. Then he warms it, without moving, and she holds him till it's cold again.
 
 “I love you,” she says, into the back of his neck. ᴹᵏ
 

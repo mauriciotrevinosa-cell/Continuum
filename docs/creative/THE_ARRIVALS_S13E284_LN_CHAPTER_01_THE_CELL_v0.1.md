@@ -77,7 +77,7 @@ He takes his watch off.
 
 He gives it to Makima. She takes it in both hands, the way she takes it off him every night, and holds it, warm from his wrist.
 
-Then the chain. He lifts it over his head, the red stone swinging, and puts it over hers. The stone lies on her shirt, over her heart, next to the pocket where his glasses are.
+Then the chain. He lifts it over his head, the tag swinging, and puts it over hers. The tag lies on her shirt, over her heart, beside her own fine gold chain and the red stone he gave her, next to the pocket where his glasses are.
 
 She puts her hand over it.
 

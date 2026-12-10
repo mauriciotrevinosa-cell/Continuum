@@ -131,6 +131,56 @@ When it's finished she doesn't get up.
 
 “No,” says Makima, and turns round in his lap to face him. ᴹᵏ
 
+She settles astride him on the sofa, a knee on either side of his hips, with her eyes still wet from the train. She doesn't wipe them. She takes his glasses off and folds them and puts them on the arm of the sofa, and looks at him with the tears still on her face.
+
+“The train,” she says. “He got on it.” ᴹᵏ
+
+“He did.” ᴹ
+
+“You wouldn't.” ᴹᵏ
+
+“No.” ᴹ
+
+She kisses him. Slowly. Salt from the tears, and the tea she drank at the start of the film. Her hands go into his hair and hold his head where she wants it. She kisses him until the credits have finished and the screen has gone to grey static, hissing quietly in the corner, and she doesn't get up to turn it off.
+
+He puts his hands on her thighs. Under the hem of the skirt she put on this morning. Up, slowly. She breathes in against his mouth.
+
+“Yes,” says Makima. “Go on.” ᴹᵏ
+
+He goes on. Up her thighs, round to her hips, and she lifts herself a little on her knees so he can get her underwear down, and he does, slowly, past her knees, and she kicks it off over the arm of the sofa and comes back down onto his lap. She's already wet. He feels it through his trousers and she feels him feel it and her mouth curves against his.
+
+“Since this morning,” she says. “Since you opened the spoon drawer to look for me.” ᴹᵏ
+
+She undoes his belt. His trousers. She takes him in her hand and he's hard, he's been hard since she turned round, and she strokes him once, slowly, all the way, watching his face, and then again.
+
+Then she lifts herself, and holds him against her, and sinks down onto him.
+
+Slowly. Inch by inch. On the sofa in the afternoon with the static hissing and the dogs asleep in a heap by the balcony door. Her eyes on his the whole way down. When he's all the way in she stops, and sits there, full, with her hands on his shoulders and her wet face an inch from his, and breathes.
+
+“There,” says Makima. ᴹᵏ
+
+She rides him slowly. Her hips rolling in long, unhurried movements, lifting and sinking, the sofa creaking under them. He unbuttons her blouse while she moves, one button at a time, and pushes it off her shoulders, and puts his mouth on her breast, and she makes a low sound and holds his head there and keeps moving. Down the link it comes up through her like warm water, and into him, and back: her side, the slow full slide of him inside her; his side, the heat of her round him and the weight of her in his lap and her heart going fast against his mouth.
+
+“Look at me,” she says. ᴹᵏ
+
+He lifts his head and looks at her. With all of it.
+
+She looks back at him, flushed, with her hair coming loose and the tear tracks still on her cheeks, and she moves faster, and her breath goes short, and she doesn't look away. She comes like that, with her eyes on his, her mouth open, tightening round him in long slow pulses, and he feels every one of them, and it takes him with her, and he comes inside her with her face in his hands.
+
+She folds down onto him. Her forehead on his shoulder. Still joined.
+
+The static hisses. Tiramisu, by the balcony door, lifts his head, looks at them, and puts it down again with a sigh.
+
+“I love you,” says Makima, into his neck. ᴹᵏ
+
+“I love you.” ᴹ
+
+“Not the train,” she says. “Never the train.” ᴹᵏ
+
+“Never the train.” ᴹ
+
+They stay on the sofa until the light goes. Then she makes him carry her to bed, and they make love again there, slower, on their sides, with the window open and her leg over his hip, and fall asleep that way.
+
 * * *
 
 At two in the morning one of the shadows dies.

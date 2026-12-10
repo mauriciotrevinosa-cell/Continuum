@@ -609,7 +609,21 @@ He doesn't say the rest: that nobody could have walked away from that alone. She
 
 She puts her mouth on it.
 
-They make love in the hall, against the wall by the shelf, with his watch and his glasses beside his head and her hands holding his face the whole time, because she wants to see it. Then again in the bedroom, slower, with her on top and the window open again, because the room's theirs again and the eight can do what they like.
+Her mouth on the scar. Then the next one, the knot below his breastbone, where somebody's hand went through. Then down, the crooked one on his belly, slowly, her tongue on the puckered edge of it, and her hands on his hips holding him against the wall by the shelf, where his watch and his glasses lie beside his head.
+
+He's hard before she gets there. She feels it against her throat and looks up at him, still kneeling, with her mouth on his belly and her eyes very bright.
+
+“Here,” says Makima. “In the hall. I want to see it.” ᴹᵏ
+
+She stands up. She keeps her hands on his face, both of them, the whole time, holding it, so she can see it. She lifts one leg round his hip, and he takes her weight under the thigh, and she reaches down between them with one hand and guides him into her, standing, against the wall, slowly, inch by inch, and her mouth opens and her eyes stay on his.
+
+“*There*,” she says. ᴹᵏ
+
+He moves in her slowly. Her back against the wall now, his hand under her thigh, her other foot on its toes on the boards. She doesn't let go of his face. She watches every stroke go across it. Down the link it's both at once, his side and hers, and she moans against his mouth and keeps her eyes open, because that's what she wanted: to watch him while she has him, after a night of watching everybody else find out what he is.
+
+She comes like that, against the wall, holding his face, with her heel digging into the back of his thigh and his name in her mouth. He follows her, deep inside her, with his forehead on hers.
+
+They don't make it to the bedroom for a while. When they do, it's slower. She pushes him down onto the bed and climbs on top of him with the window open again, because the room's theirs again and the eight can do what they like, and sinks down onto him, all the way, and rides him slowly in the dark with her hands flat on his chest over both hearts, rolling her hips, taking her time, until she comes again with her head thrown back and takes him with her.
 
 Afterwards she lies on him with her ear over the two hearts and listens.
 

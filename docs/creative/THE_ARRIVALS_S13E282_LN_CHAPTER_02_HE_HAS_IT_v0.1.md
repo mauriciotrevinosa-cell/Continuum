@@ -297,4 +297,16 @@ She looks at him for a moment longer. Then she pushes herself off the door, and 
 
 She pulls. He comes.
 
-In the bedroom, before she lets him do anything else, she makes him put his hand flat on her chest, the way hers was on his this morning, and hold it there, and tell her what he can hear. Then she kisses him, and they make love again, with the window open and the afternoon going and the river going past, and she's slower this time than she was at two, and doesn't stop for anything. Afterwards, with her ear on his chest again, she says it to the two hearts, as if they might not have heard her the first time: *I love you.* He says it back into her hair.
+In the bedroom, before she lets him do anything else, she makes him put his hand flat on her chest, the way hers was on his this morning, and hold it there, and tell her what he can hear. One heart. Hers. Fast.
+
+“That's because of you,” says Makima. ᴹᵏ
+
+Then she kisses him. She lies back on the bed and pulls him down onto her and kisses him for a long time, slowly, her hands in his hair, her legs round him, until the afternoon light has moved across the floor. She takes his hand off her chest and moves it down, over her belly, between her legs, and holds it there, and she's wet, and she watches him feel it.
+
+“Since the café,” she says. “Since I felt you not move.” ᴹᵏ
+
+He touches her slowly, the way she likes in the afternoon, and she lets her head fall back on the pillow and breathes. When she's close she takes his wrist and stops him.
+
+“Inside,” says Makima. “I want to come with you there.” ᴹᵏ
+
+He goes into her. Slowly. She lifts her knees and holds him with them, and they make love like that, face to face, with the window open and the afternoon going and the river going past, and she's slower this time than she was at two. She doesn't stop for anything. Not for the dogs at the door, not for the telephone ringing once in the living room and stopping. She keeps her eyes on his and moves under him in long slow rolls, and down the link it's level and warm and endless, and when it comes for her it comes for both of them at once. Afterwards, with her ear on his chest again, she says it to the two hearts, as if they might not have heard her the first time: *I love you.* He says it back into her hair.

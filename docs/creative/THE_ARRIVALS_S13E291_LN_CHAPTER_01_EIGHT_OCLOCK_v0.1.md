@@ -21,7 +21,29 @@ He hasn't moved. Not all night. Not for one second; she said. She's asleep on he
 
 “The rules stopped at midnight,” she says. “I didn't say that either.” ᴹᵏ
 
-She moves her hips back against him, slowly, once, and he gets hard inside her, and she laughs, very low, half asleep, and they make love like that, on their sides in the grey light, so slowly it's barely moving, until she comes with a long shiver and his name, and takes him with her.
+She moves her hips back against him. Slowly. Once.
+
+He gets hard inside her. She feels it happen, all of it, from soft to full, inside her, and she laughs, very low, half asleep, and squeezes him on purpose to feel it again.
+
+“There,” says Makima, into the pillow. “Good morning.” ᴹᵏ
+
+He kisses the back of her neck. Under her hair, where it's warm from the pillow. He moves his hand from her breast, slowly, down over her belly, between her thighs, and touches her while he's inside her, barely, a fingertip, and she makes a soft sound and presses back against him.
+
+They make love like that. On their sides, in the grey light, with the window open and the dogs asleep and the city starting. So slowly it's barely moving. Her back against his chest. His mouth on her shoulder. His hand between her legs, slow circles. She reaches back and holds his hip to keep him deep, and rocks against him in long slow rolls, and down the link it comes up through her like the light coming up in the window, a little at a time, until the whole room's full of it.
+
+“Don't go faster,” she says. “Don't you dare go faster.” ᴹᵏ
+
+He doesn't go faster.
+
+She comes with a long shiver from her neck to her knees, and his name, and her fingers tightening on his hip, and she takes him with her, and he comes inside her with his face in her hair.
+
+They lie there.
+
+“Twenty-four hours,” says Makima, after a while. Pleased. ᴹᵏ
+
+“Twenty-four.” ᴹ
+
+“Not one second,” she says. ᴹᵏ
 
 Then she lets go of his fingers, and sits up, and looks at the clock.
 

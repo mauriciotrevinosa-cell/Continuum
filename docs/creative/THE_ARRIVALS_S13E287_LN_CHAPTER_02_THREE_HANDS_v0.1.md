@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 11
 **Source episode:** S13E287
-**Continuity state:** Thursday 14 August into Friday 15, day one hundred and seventy-two into one hundred and seventy-three. The first time they make love since the cell; the first time since Monday she's had all of him. The hall in the dark: she stands with her back to him and won't let him touch her until she says; she has him kneel, and take her shoes off, and kiss her feet through the black socks, and her calves, and the backs of her knees, and then her thighs, all the way up, slowly, while she stands with her hands flat on the wall; he takes her with his mouth in the hall, standing, and she comes holding his hair. She takes him back on the hall floor. The shower: he washes her slowly, and she kneels in the tub under the water and takes him in her mouth until he's hard again and swallows; then she makes him hold her against the tile and take her from behind, and cries out loud enough that the tiles ring. In bed, the thing she's thought about since four o'clock: she asks for one of the hands. "You lent one to Himeno. I want one." He gives it to her; she learns it in a minute, the way she learns everything. She holds his wrists above his head with it while she rides him, and touches him with it where her own hands can't reach, three hands on him at once, and laughs at his face. Then she turns it on herself, with him watching, and on both of them at once, until neither can tell which hand is whose. They sleep at two. Friday morning, at six, she wakes him by sitting astride his face with her hands on the headboard and the black socks still on; he goes down on her until she comes twice and the headboard knocks the wall; the neighbour bangs once. They're forty minutes late. On the way out she gives the hand back, and then, at the door, asks for it again, "just for today," and he lets her keep it.
+**Continuity state:** Thursday 14 August into Friday 15, day one hundred and seventy-two into one hundred and seventy-three. The first time they make love since the cell; the first time since Monday she's had all of him. The hall in the dark: she stands with her back to him and won't let him touch her until she says; she has him kneel, and take her shoes off, and kiss her feet through the black socks, and her calves, and the backs of her knees, and then her thighs, all the way up, slowly, while she stands with her hands flat on the wall; he takes her with his mouth in the hall, standing, and she comes holding his hair. She takes him back on the hall floor. The shower: he washes her slowly, and she kneels in the tub under the water and takes him in her mouth until he's hard again and swallows; then she makes him hold her against the tile and take her from behind, and cries out loud enough that the tiles ring. In bed, the thing she's thought about since four o'clock: she asks for one of the hands. "You lent one to Himeno. I want one." He gives it to her; she learns it in a minute, the way she learns everything. The hand puts his wrists above his head. Mau keeps them there at her request while she uses the hand elsewhere. She enjoys watching his face. Then she turns it on herself, with him watching, and on both of them at once, until neither can tell which hand is whose. They sleep at two. Friday morning, at six, she wakes him by sitting astride his face with her hands on the headboard and the black socks still on; he goes down on her until she comes twice and the headboard knocks the wall; the neighbour bangs once. They're forty minutes late. On the way out she gives the hand back, and then, at the door, asks for it again, "just for today," and he lets her keep it.
 
 *When: Thursday night, August 14, into Friday morning, August 15, 1997. The flat. Nobody in Tokyo makes a move on Special Division 4 tonight; the shadows stand at every door, and nobody comes.*
 
@@ -225,17 +225,17 @@ She lies beside him on her elbow and looks at him, pinned, with her own two hand
 
 She puts one of her hands flat on his chest. Over the warm heart. Then she draws it down, slowly, over his belly, lower. She takes hold of him. Her other hand's in his hair.
 
-And the third one, the one holding his wrists, lets one wrist go, and comes down, and touches him too. Somewhere else. Up the inside of his thigh, slow, while her own hand moves on him.
+And the third one lets go of his wrists and comes down, and touches him too. Somewhere else. Up the inside of his thigh, slow, while her own hand moves on him.
 
 His back comes off the bed.
 
 “Three,” says Makima, delighted, and laughs at his face. ᴹᵏ
 
-She climbs on top of him. She takes him in her own hand and sinks down onto him, slowly, all the way, and the third hand goes back up and takes his wrist again and pins both of them above his head, firmer this time. He can't touch her. She's made sure of it. She sits on him with her hands flat on his chest and rides him, slow, deep, rolling, and watches his face, and with the third hand, the one that isn't there, she touches him wherever she likes. His neck. His mouth. His nipple, slow circles. The inside of his thigh while she moves. Places her own two hands can't reach while they're on his chest.
+She climbs on top of him. She takes him in her own hand and sinks down onto him, slowly, all the way, and the third hand goes back up and takes both his wrists and pins them above his head, firmer this time. He can't touch her. She's made sure of it. She sits on him with her hands flat on his chest and rides him, slow, deep, rolling, and watches his face, and with the third hand, the one that isn't there, she touches him wherever she likes. His neck. His mouth. His nipple, slow circles. The inside of his thigh while she moves. Places her own two hands can't reach while they're on his chest.
 
 He's never been touched in so many places at once. Not even by her.
 
-Down the link she's finding out, at the same time as he is, what it does to him. She takes it all. She learns him all over again, from three sides, and the more she learns the more she does, and the more she does the more he comes apart under her, until he's arching up into her with his wrists pinned and saying her name in a voice he's never heard come out of himself.
+Down the link she's finding out, at the same time as he is, what it does to him. She takes it all. She learns him all over again, from three sides, and the more she learns the more she does, and the more she does the more he comes apart under her, until he's arching up into her with his wrists still on the pillow and saying her name in a voice he's never heard come out of himself.
 
 “Look at you,” says Makima. ᴹᵏ
 
@@ -243,7 +243,11 @@ She leans down over him without stopping, with her breasts against his chest and
 
 “The strongest thing in the world,” she says, “and I'm holding you down with your own hand.” ᴹᵏ
 
-He comes so hard that for a second he forgets everything he's seeing except her. She keeps riding him through it, slow, watching, until he's finished, and then she comes herself, on him, with her head thrown back and a long cry and her thighs clamped round his hips, and the third hand lets go of his wrists all at once and comes round her own back, holding her, as if it had decided that on its own.
+“Give me your hand.” ᴹ
+
+She feels which one he means. His fingers turn up on the pillow. She puts one of her own hands in his and curls her fingers into the gaps between his. The hand on loan follows down to his shoulder. He feels both touches begin on the same breath and do two completely different things to him. Makima feels it too. She squeezes his hand once, just to get that second jolt of surprise out of him.
+
+He comes so hard that for a second he forgets everything he's seeing except her. She keeps riding him through it, slow, watching, until he's finished, and then she comes herself, on him, with her head thrown back and a long cry and her thighs clamped round his hips, and the third hand comes round her back, holding her, as if it had decided that on its own.
 
 She collapses onto his chest. He gets his hands back and puts both arms round her.
 
@@ -252,6 +256,12 @@ They lie there breathing.
 “I'm keeping it,” says Makima into his neck. ᴹᵏ
 
 “It's on loan.” ᴹ
+
+She turns enough to see his face. “Did you like it?” ᴹᵏ
+
+He puts his palm between her shoulders, just below where she's left the other hand. “I liked you finding out what you could do with it.” ᴹ
+
+She lets the borrowed hand go still. After a moment, she stays close enough that he can feel her smile starting before she answers.
 
 “I'm keeping it,” she says again, and he can feel her grinning against his skin. ᴹᵏ
 
@@ -282,6 +292,18 @@ So he tells her.
 Low, against her ear, everything. Slower. There. Not yet. Inside. And she does every word of it with the hand that isn't there, exactly as he says it, lying there with her eyes on his face, so that it's him doing it and her doing it at once, his voice and her will and his hand, and she starts to shake.
 
 “More,” she says. “Say more.” ᴹᵏ
+
+He loses the next word. The hand goes still because she makes it. She had forgotten how good it feels to have him this close with his mouth open, trying to remember what he was going to say.
+
+“You stopped,” she says. ᴹᵏ
+
+“You distracted me.” ᴹ
+
+“Do you want me to stop?” ᴹᵏ
+
+His hand closes on her hip. “I want you to do it again.” ᴹ
+
+She waits until she feels the answer a second time through the link. He still has his own hand at her hip when she moves the borrowed one.
 
 He says more. She does all of it.
 

@@ -15,11 +15,13 @@ He's still inside her at five.
 
 He hasn't moved. Not all night. Not for one second; she said. She's asleep on her side with her back to him and his arm over her and her fingers still laced through his against her breast, and when the light starts to come grey in the window she stirs, and feels him there, still, and makes a small sound of satisfaction, and doesn't open her eyes.
 
+His breathing is even against her shoulder. She can feel it in the link: the long flat calm of him sleeping, the eyes seeing everything and him not minding. She keeps her eyes closed a little longer to feel the difference when she squeezes his fingers.
+
 “You didn't let go,” says Makima, into the pillow. ᴹᵏ
 
 “You said.” ᴹ
 
-“The rules stopped at midnight,” she says. “I didn't say that either.” ᴹᵏ
+“The rules stopped when I fell asleep,” she says. “You stayed anyway.” ᴹᵏ
 
 She moves her hips back against him. Slowly. Once.
 
@@ -33,19 +35,27 @@ They make love like that. On their sides, in the grey light, with the window ope
 
 “Don't go faster,” she says. “Don't you dare go faster.” ᴹᵏ
 
-He doesn't go faster.
+He doesn't go faster. Her fingers look for his again in the half light. His palm is warm where it was caught between them all night. She takes it and draws it up against her chest, then laces their fingers the same way they were when she fell asleep.
+
+“Like that,” she says, and lifts his hand to her mouth. He feels how pleased she is when he finds her other hand as well. She keeps both for a while, listening to him laugh quietly into her hair. Then she frees one of her hands and reaches back for his hip. ᴹᵏ
 
 She comes with a long shiver from her neck to her knees, and his name, and her fingers tightening on his hip, and she takes him with her, and he comes inside her with his face in her hair.
 
 They lie there.
 
-“Twenty-four hours,” says Makima, after a while. Pleased. ᴹᵏ
+The dogs, at the foot of the bed, sigh and get up and go and lie down in the kitchen. She hears their nails click all the way down the hall. Neither of them gets up to follow.
 
-“Twenty-four.” ᴹ
+“Since I came home yesterday,” says Mau. ᴹ
 
 “Not one second,” she says. ᴹᵏ
 
-Then she lets go of his fingers, and sits up, and looks at the clock.
+She rolls over to look at him and leaves their fingers laced on the pillow. He's still in yesterday's shirt in her head, standing in the hall with his hand open for hers. He feels her looking for that moment and gives it back to her. After a while she brings his knuckles to her mouth.
+
+“Could've let go when I was asleep,” she says. ᴹᵏ
+
+“I was comfortable.” ᴹ
+
+She laughs against his hand. She keeps it until she has to reach for the clock.
 
 “Up,” says Makima. “I want to be early.” ᴹᵏ
 
@@ -53,7 +63,7 @@ Then she lets go of his fingers, and sits up, and looks at the clock.
 
 They're early.
 
-That's the first strange thing, and Mau notices it, because they're never early. She sets the alarm for six and gets up at six and is in the hall with his watch and his glasses and the chain at seven, dressed, with her hair done, tapping her foot. Black skirt. White blouse. Black tie. Black socks, new ones, thin, from the drawer.
+That's the first strange thing, and Mau notices it, because they're never early. She turns the alarm off before it rings at six. At seven she's in the hall with his watch and his glasses and the chain, dressed, with her hair done, tapping her foot. Black skirt. White blouse. Black tie. Black socks, new ones, thin, from the drawer.
 
 “We're early,” he says. ᴹ
 
@@ -143,11 +153,9 @@ At nine, the Monday meeting.
 
 They come in one at a time and stand against the wall, the way they do every Monday, with the window behind them and her at the desk and him at his little table. Aki first, because Aki is always first. Then Arai. Then Himeno, in a dark dress, with her hair up, and her face washed and very calm, and both eyes very clear. Then Kobeni, pink, holding a clipboard she doesn't need. Then Power, with a sling on her left arm that she doesn't need either, because the shoulder closed on Saturday morning, but which she's decided to wear for a week because it makes people ask. Then Denji, last, with his hands in his pockets.
 
-Every one of them looks at the sofa.
+Aki's eyes go from the sofa to the delivery receipt on the desk. Arai, a step behind him, moves to the left to make room for Himeno and finds himself in front of an arm wide enough to sit on. He moves back again. Himeno presses her lips together when she sees that. Power starts towards the nearest cushion. Kobeni puts a hand on her good elbow and by some miracle Power lets herself be steered to the wall.
 
-Every one of them looks away.
-
-Nobody says anything.
+Nobody asks about the sofa.
 
 “Good morning,” says Makima. ᴹᵏ
 

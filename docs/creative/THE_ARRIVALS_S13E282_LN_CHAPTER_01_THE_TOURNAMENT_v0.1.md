@@ -105,7 +105,13 @@ Arai writes *INFINITY* under *ONE THING*, and *nothing reaches him unless he let
 
 Arai writes *BLUE* and *RED*, and next to each, *any size*, and underlines *any*.
 
-“And the last way,” says Mau, “is putting the two together. Pulling and pushing at the same point, at the same time.” He stops. “That one's called Purple. It doesn't break things. It takes them away. Whatever's in front of it is just gone, like it was never there. A street. A hill.” ᴹ
+“Would we see it coming?” says Kobeni. ᴷᵒ
+
+“Whatever it picks up,” says Mau. “A chair going over. Dust coming off the floor. You wouldn't see the point the dust was going to.” ᴹ
+
+Arai looks down at the pencil shavings beside his notebook. He brushes them into his palm instead of onto the floor.
+
+“And the last way,” says Mau, “is putting the two together. Pulling and pushing at the same point, at the same time.” He stops. “That one's called Purple. It can take a piece out of anything in front of it. A street. A hill. People still remember where they used to be.” ᴹ
 
 Nobody says anything.
 
@@ -615,11 +621,17 @@ He's hard before she gets there. She feels it against her throat and looks up at
 
 “Here,” says Makima. “In the hall. I want to see it.” ᴹᵏ
 
-She stands up. She keeps her hands on his face, both of them, the whole time, holding it, so she can see it. She lifts one leg round his hip, and he takes her weight under the thigh, and she reaches down between them with one hand and guides him into her, standing, against the wall, slowly, inch by inch, and her mouth opens and her eyes stay on his.
+She stands up and puts both hands on his face. He leans into them. She walks them round until her back is against the wall and then draws him close again. She lifts one leg round his hip, and he takes her weight under the thigh, and she reaches down between them with one hand and guides him into her, standing, against the wall, slowly, inch by inch, and her mouth opens and her eyes stay on his.
 
 “*There*,” she says. ᴹᵏ
 
-He moves in her slowly. Her back against the wall now, his hand under her thigh, her other foot on its toes on the boards. She doesn't let go of his face. She watches every stroke go across it. Down the link it's both at once, his side and hers, and she moans against his mouth and keeps her eyes open, because that's what she wanted: to watch him while she has him, after a night of watching everybody else find out what he is.
+He moves in her slowly. Her back against the wall now, his hand under her thigh, her other foot on its toes on the boards. Her free hand comes back to his face. She watches every stroke go across it. Down the link it's both at once, his side and hers, and she moans against his mouth and keeps her eyes open, because that's what she wanted: to watch him while she has him, after a night of watching everybody else find out what he is.
+
+Her hand slips from his cheek to the back of his neck. She drops her face to his shoulder and bites him. A little. She hadn't told him she was going to. His hand tightens under her thigh. She feels the surprise, then the laugh coming up through his chest before she hears it. He turns his head to give her room.
+
+“Again?” she says against his skin. ᴹᵏ
+
+He answers by pulling her closer. She smiles and does it again, then lifts her face because she wants to see what it did to him.
 
 She comes like that, against the wall, holding his face, with her heel digging into the back of his thigh and his name in her mouth. He follows her, deep inside her, with his forehead on hers.
 
@@ -637,13 +649,33 @@ She sinks down onto him slowly, all the way, and stops, with her hands flat on h
 
 “Both mine,” she says. Not the last time. The first. ᴹᵏ
 
-She rides him slowly in the dark. Rolling her hips, lifting, sinking, taking her time, because there's no hurry now; the Division's gone home and the weekend's started and nobody gets them till Monday. His hands on her waist. Then on her breasts. Then she takes his wrists and pins them to the pillow beside his head and leans down over him, her breasts against his chest, her mouth an inch from his, and moves on him like that, slow and deep, watching his face.
+She rides him slowly in the dark. Rolling her hips, lifting, sinking, taking her time, because there's no hurry now; the Division's gone home and the weekend's started and nobody gets them till Monday. His hands on her waist. Then on her breasts. The curtain brushes her shoulder and she shifts closer. His thumb goes still when he feels it.
+
+**Again,** she says in the link. ᴹᵏ
+
+He does it again. She makes a sound against his lips.
+
+“Again,” she says out loud, because she wants to hear herself ask. “And kiss me there this time.” ᴹᵏ
+
+He kisses her where she asked. Her breath warms his temple. When he lifts his head, she's looking at his hands.
+
+Then she takes his wrists and pins them to the pillow beside his head and leans down over him, her breasts against his chest, her mouth an inch from his, and moves on him like that, slow and deep, watching his face.
 
 Down the link it's slower than the hall. Wider. Like the window: everything open.
 
 She comes with her head thrown back and her hands tight on his wrists, a long low cry that goes out through the open window into the city, and takes him with her, and he comes inside her with her name in his mouth and her hair in his face.
 
-Afterwards she lies on him with her ear over the two hearts and listens.
+Afterwards she lies on him with her ear over the two hearts and listens. He starts to move an arm to pull the sheet up. She catches his wrist and puts it back across her back.
+
+“All night,” he says. “You waited all night.” ᴹ
+
+“At the table you belonged to them,” says Makima. Her thumb moves once over his wrist. “They had a list. It was their turn.” ᴹᵏ
+
+“And now?” ᴹ
+
+She tucks herself a little further into his side. “Now I get to keep you.” ᴹᵏ
+
+He gets the sheet over them with his other hand.
 
 “Warm,” she says. “And cold.” ᴹᵏ
 

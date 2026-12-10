@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 6
 **Source episode:** S13E283
-**Continuity state:** Sunday 10 August, day one hundred and sixty-eight. Their day. She wakes and hides: "Find me." He sees her through three walls, in the linen cupboard, and is ordered not to; he opens the wrong doors on purpose, badly, and in the end opens the cutlery drawer, where she can't possibly be, and she gives up and comes out laughing. In the bath she goes over his scars like an inventory and finds a "new" one, very cross with whoever did it; it's one she's known since March, and she knew it, and wanted an excuse. In the afternoon the chair is him: he holds her and doesn't let go through a whole film. At two in the morning one of the shadows dies. Not in the city: at Narita, in Chiba, past the edge, where he'd posted it on the road in from the airport. He can't see what did it. Through the shadow's last moment, before the thread goes: cold, and a great many hands, all the same, and strings. He sits up. She wakes because he did. He tells her. "Something past the edge can take my shadows apart and I can't see it." She's quiet for a long time, with her hand on the cold heart. Then: "When?" "Tomorrow." "Where?" Not at home. Somewhere that can hold him, if it has to. "The cells under the building," says Makima. "I'll have one emptied." She doesn't say yes. She says, "I'm holding you. The whole time." He doesn't tell her yet what he's going to do with the link.
+**Continuity state:** Sunday 10 August, day one hundred and sixty-eight. Their day. She wakes and hides: "Find me." He sees her through three walls, in the linen cupboard, and is ordered not to; he opens the wrong doors on purpose, badly, and in the end opens the cutlery drawer, where she can't possibly be, and she gives up and comes out laughing. In the bath she goes over his scars like an inventory and finds a "new" one, very cross with whoever did it; it's one she's known since March, and she knew it, and wanted an excuse. In the afternoon the chair is him: he holds her and doesn't let go through a whole film. At two in the morning one of the shadows dies. Not in the city: at Narita, in Chiba, past the edge, where he'd posted it on the road in from the airport. He can't see what did it. Through the shadow's last moment, before the thread goes: cold, and a great many hands, all the same, and strings. He sits up. She wakes because he did. He tells her. "Something past the edge can take my shadows apart and I can't see it." She's quiet for a long time, with her hand on the cold heart. Then: "When?" "Tomorrow." "Where?" Not at home. Somewhere that can hold him, if it has to. "The cells under the building," says Makima. "I'll have one emptied." She doesn't say yes. She says, "I'm holding you. The whole time." They both feel what it would cost her to hold him through it.
 
 *When: Sunday, August 10, 1997. Home, all day. Narita, in Chiba, at two in the morning.*
 
@@ -105,7 +105,7 @@ She doesn't say anything for a moment. Her finger stays on it. Down the link, un
 
 She puts her mouth on it.
 
-She's known it since March. She found it the first week. She wanted an excuse. Down the link it's all there, plain as water: *I just wanted to.*
+She found it in March. She wanted an excuse. Down the link it's all there, plain as water: *I just wanted to.*
 
 He leans back against her and lets her.
 
@@ -161,9 +161,31 @@ Slowly. Inch by inch. On the sofa in the afternoon with the static hissing and t
 
 She rides him slowly. Her hips rolling in long, unhurried movements, lifting and sinking, the sofa creaking under them. He unbuttons her blouse while she moves, one button at a time, and pushes it off her shoulders, and puts his mouth on her breast, and she makes a low sound and holds his head there and keeps moving. Down the link it comes up through her like warm water, and into him, and back: her side, the slow full slide of him inside her; his side, the heat of her round him and the weight of her in his lap and her heart going fast against his mouth.
 
+His palm is still under the edge of her blouse. She covers it with hers, keeping it warm against her ribs.
+
+“Stay there,” she says at last. ᴹᵏ
+
+He stays until her hand slips into his hair and she gives him a little pull.
+
+“You're sending mixed signals,” he says against her skin. ᴹ
+
+“I want your mouth up here now.” She cups his jaw and waits for him to look at her. “And your hand can stay exactly where it is.” ᴹᵏ
+
 “Look at me,” she says. ᴹᵏ
 
 He lifts his head and looks at her. With all of it.
+
+“*Te quiero*,” she says. In Spanish. Close enough that he feels the breath of it on his mouth. She knows languages; he doesn't, not yet. ᴹᵏ
+
+“Te… kiero,” he tries. ᴹ
+
+“No. *Te quiero*.” ᴹᵏ
+
+“Te quiero.” ᴹ
+
+“Better,” says Makima. “Again.” ᴹᵏ
+
+He laughs, and she holds his face between her hands. When he says it again she can feel through him that he doesn't know what it means, and that he already likes the answer. She lets her forehead rest on his for a breath. Then she draws back far enough to see him again.
 
 She looks back at him, flushed, with her hair coming loose and the tear tracks still on her cheeks, and she moves faster, and her breath goes short, and she doesn't look away. She comes like that, with her eyes on his, her mouth open, tightening round him in long slow pulses, and he feels every one of them, and it takes him with her, and he comes inside her with her face in his hands.
 
@@ -179,7 +201,17 @@ The static hisses. Tiramisu, by the balcony door, lifts his head, looks at them,
 
 “Never the train.” ᴹ
 
-They stay on the sofa until the light goes. She doesn't get off him. They lie along it, her on top of him with her cheek on his chest and the blouse still hanging off one arm, and the static hisses, and the room goes blue and then dark, and neither of them turns a light on.
+Mau reaches for the remote without getting up. The television gives a soft click and the static goes. For a minute they can hear Tiramisu dreaming.
+
+“Next time,” he says, “pick one where they get off at the same stop.” ᴹ
+
+“She could have got on with him.” ᴹᵏ
+
+“You said I wouldn't get on.” ᴹ
+
+“You wouldn't.” She slips her fingers into his and settles her cheek back down. “I'd still be allowed to go with you.” ᴹᵏ
+
+They stay on the sofa until the light goes. She doesn't get off him. They lie along it, her on top of him with her cheek on his chest and the blouse still hanging off one arm, and the room goes blue and then dark, and neither of them turns a light on.
 
 Then she makes him carry her to bed.
 
@@ -201,7 +233,7 @@ They fall asleep that way. Still joined. Her leg over his hip and her hand findi
 
 At two in the morning one of the shadows dies.
 
-He's asleep. He doesn't sleep much, but she's made it an order on Sundays, and tonight he's under, properly, with her on him and her hand round the tag on his chain, when it goes.
+He doesn't sleep much, but she's made it an order on Sundays, and tonight he's under, properly, with her facing him and her hand round the tag on his chain, when it goes.
 
 He feels it the way you'd feel a tooth come out.
 
@@ -307,19 +339,19 @@ She says something else, very quietly, with her thumb on his cheekbone.
 
 * * *
 
-He doesn't tell her yet.
+She doesn't turn the light back on.
 
 He lies back down, and she lies down on him, and puts her ear over the two hearts and her hand round the tag, and holds on to it so hard he can feel the edges of it through her fingers. He puts his hand on her back.
 
 Behind his eyes Mini Ciel sits at the edge of the city, holding it, small and quiet, and he feels her know. Feels her go very still and then, slowly, not still. Getting ready. Folding up what she can.
 
-He doesn't tell Makima what he's going to do with the link tomorrow.
+He doesn't tell her what he's going to do with the link tomorrow.
 
-He knows already. He knew the moment she said *the whole time*. He knows what it's going to be like, in the cell, when the drawer opens and everything in it comes out through him; and he knows that whatever he feels, she'll feel, because there's no longer a difference in whose it is.
+He knew the moment she said *the whole time*. Whatever the drawer does to him when it opens, she'll feel, every second of it, because there's no door between them any more. He keeps it on his side, under everything, very quiet, where she isn't looking, because she's looking at him.
 
 And if she's feeling it, who's holding him.
 
-He lies there in the dark and holds her, and keeps count. Ten, outside the city now. Eight, in it. One of them on a bench at a crossroads that isn't there any more, because the boy killed him yesterday in front of a pharmacy.
+He lies there in the dark and holds her, and goes back to his other count. Ten, outside the city now. Eight, in it. One of them on a bench at a crossroads that isn't there any more, because the boy killed him yesterday in front of a pharmacy.
 
 Seven, then. In the city.
 

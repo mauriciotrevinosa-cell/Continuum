@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 24
 **Source episode:** S13E294
-**Continuity state:** Thursday 21 August, day one hundred and seventy-nine, from half past five in the morning to half past one in the afternoon. The morning after the rings: he wakes first, and for once doesn't wait; he goes down under the sheet and wakes her with his mouth, slowly, the way you'd wake somebody with music, and she comes up out of sleep already arching, with her hands in his hair before her eyes are open; he keeps her there through two, and then lets her pull him up. A new game in the link, his invention: he closes his half of it to a crack, so that all she gets of him is a sliver, and gives it back an inch at a time while he's inside her, until she has all of it at once and it takes her over the edge; she calls it cheating and asks for it again tomorrow. Shower; she sits on the edge of the tub while he dries her hair with a towel. At the office, wave one's last move: twelve hunters from five countries have gathered in a warehouse by the canal in Kawasaki since Tuesday, pooling what they know, planning one strike at the Division together on Saturday; one of them filmed the café on Wednesday. Makima reads it off a crow at ten. She looks at Mau across the office and says: "All of them. Before lunch. And you get a prize." From a hunter's camera, propped on a crate to record their planning: a man explaining a map, the lights flickering, the man in the next frame not there, the map on the floor, and then the tape is only dark. Forty seconds. Nothing in the warehouse but twelve stains, a map, and a camera that recorded nothing anybody can use. He's back at his table at eleven forty. She looks at the clock, and opens her drawer, and takes out a box of chocolates from a shop in Ginza, twelve in it, and puts one in her mouth.
+**Continuity state:** Thursday 21 August, day one hundred and seventy-nine, from half past five in the morning to half past one in the afternoon. The morning after the rings: he wakes first, and for once doesn't wait; he goes down under the sheet and wakes her with his mouth, slowly, the way you'd wake somebody with music, and she comes up out of sleep already arching, with her hands in his hair before her eyes are open; he keeps her there through two, and then lets her pull him up. A new game in the link, his invention: he asks and she agrees to let him turn his half down to a crack, so that all she gets of him is a sliver, and gives it back an inch at a time while he's inside her, until she has all of it at once and it takes her over the edge; she calls it cheating and asks for it again tomorrow. Shower; she sits on the edge of the tub while he dries her hair with a towel. At the office, wave one's last move: twelve hunters from several countries have gathered in a warehouse by the canal in Kawasaki since Tuesday, pooling what they know, planning one strike at the Division together on Saturday; one of them filmed the café on Wednesday. Makima reads it off a crow at ten. She looks at Mau across the office and says: "All of them. Before lunch. And you get a prize." From a hunter's camera, propped on a crate to record their planning: a man explaining a map, the lights flickering, the man in the next frame not there, the map on the floor, and then the tape is only dark. Forty seconds. Nothing in the warehouse but twelve stains, a map, and a camera that recorded nothing anybody can use. He's back at his table at eleven forty. She looks at the clock, and opens her drawer, and takes out a box of chocolates from a shop in Ginza, twelve in it, and puts one in her mouth.
 
 *When: Thursday, August 21, 1997. The flat, the third floor, and a warehouse by the canal in Kawasaki. The end of wave one.*
 
@@ -105,7 +105,15 @@ Then she reaches down between them.
 
 He goes into her. She's so wet and so swollen from his mouth that he slides in all at once, all the way, and she gasps and locks her legs round him.
 
-And then he does the thing he thought of in the night.
+And then he remembers the thing he thought of in the night. He slows down and waits for her to look at him.
+
+“I want to try turning my side down a little,” he says. “Can I?” ᴹ
+
+She searches his face. He waits long enough to feel the question she hasn't put into words.
+
+“You'll still feel me. And I'll put it all back when you ask.” ᴹ
+
+She thinks about that for a breath. “Just a little to start.” ᴹᵏ
 
 * * *
 
@@ -159,13 +167,13 @@ They lie there.
 
 “I invented something.” ᴹ
 
-“You closed the door.” She lifts her head. Her eyes are fierce. “You *promised* you wouldn't close the door.” ᴹᵏ
+“For a second it felt like the door.” She lifts her head. Her eyes are fierce. “Even though I knew what you were doing.” ᴹᵏ
 
-“A crack,” he says. “Not the door. You could see the light under it the whole time.” ᴹ
+“I felt that,” he says. “Next time you tell me how far. All the way open if you want it.” ᴹ
 
 She looks at him a long moment.
 
-“I could,” she admits. ᴹᵏ
+“Next time,” she says, trying the words out. His hand stays on her back while she decides. ᴹᵏ
 
 She puts her head back down on his chest.
 

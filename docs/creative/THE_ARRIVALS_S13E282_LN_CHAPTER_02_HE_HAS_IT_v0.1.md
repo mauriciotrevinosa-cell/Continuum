@@ -167,7 +167,11 @@ She looks at him a moment longer.
 
 Then she puts her hands back where they were, flat on his chest, over the warm heart and the cold one. And starts again. Slowly. Where she left off. With her eyes on his face, because that's the order she gave him before any of this, at the beginning: *look at me.*
 
-He looks at her.
+He looks at her. She draws one of his hands up her side and lays it flat between her shoulder blades. The other stays on her hip. He can feel exactly how much she wants him to keep looking at her. It comes through the link even when her voice sounds steady.
+
+“You can tell me what's happening,” she says. “Keep your hand there when you do.” ᴹᵏ
+
+He tells her when Denji gets back up. For the rest of it she can feel him watching every time his fingers spread against her back. When they go still, she presses into his palm until he moves them again.
 
 Under that, the way you'd hear a river, he sees the boy kill the man in the street.
 
@@ -198,6 +202,8 @@ She thinks about that.
 “About five.” ᴹ
 
 She lies on him with her ear over his chest and doesn't move. Down the link there's no pity in it at all. There's something else, cool and level and close to satisfied, that he's felt from her in the office a hundred times, when a report comes in and says what she thought it would say.
+
+She lies back down. He moves his hand all the way up her back, under her hair, and she turns her face into his palm.
 
 * * *
 
@@ -275,7 +281,7 @@ Beam goes after him, very close.
 
 Makima shuts the door.
 
-She doesn't lock it. She leans on it, with her back to it, and looks at Mau in the hall in the gold light from the window at the end of the corridor.
+She doesn't lock it. She leans on it, with her back to it, and looks at Mau in the hall in the gold light from the window at the end of the corridor. He's still tracking Denji and Beam down the stairs. When Beam drops his voice to ask whether he can carry the boy's things, Mau takes his hand off the doorframe. The stairs creak twice together again.
 
 Down the link there's no pity. There's something he knows the shape of, cool and exact, the third floor turning over a report.
 
@@ -295,7 +301,13 @@ She looks at him for a moment longer. Then she pushes herself off the door, and 
 
 “I was,” she agrees. “I'd like to go back to it.” ᴹᵏ
 
-She pulls. He comes.
+She puts her weight back on her heels. He comes close enough that she has to tip her head up to keep looking at him, but he waits there.
+
+“If he comes back,” she says, “we'll hear him.” ᴹᵏ
+
+“I know.” He puts his hand over hers. “I'm here.” ᴹ
+
+She feels him settle before she takes his hand and leads him to the bedroom.
 
 In the bedroom, before she lets him do anything else, she makes him put his hand flat on her chest, the way hers was on his this morning, and hold it there, and tell her what he can hear. One heart. Hers. Fast.
 
@@ -309,4 +321,18 @@ He touches her slowly, the way she likes in the afternoon, and she lets her head
 
 “Inside,” says Makima. “I want to come with you there.” ᴹᵏ
 
-He goes into her. Slowly. She lifts her knees and holds him with them, and they make love like that, face to face, with the window open and the afternoon going and the river going past, and she's slower this time than she was at two. She doesn't stop for anything. Not for the dogs at the door, not for the telephone ringing once in the living room and stopping. She keeps her eyes on his and moves under him in long slow rolls, and down the link it's level and warm and endless, and when it comes for her it comes for both of them at once. Afterwards, with her ear on his chest again, she says it to the two hearts, as if they might not have heard her the first time: *I love you.* He says it back into her hair.
+He goes into her. Slowly. She lifts her knees and holds him with them, and they make love like that, face to face, with the window open and the afternoon going and the river going past, and she's slower this time than she was at two. She doesn't stop for anything. Not for the dogs at the door, not for the telephone ringing once in the living room and stopping. She keeps her eyes on his and moves under him in long slow rolls.
+
+“A little closer,” she says. ᴹᵏ
+
+She slides her heel behind his calf and draws him in as he moves. The new angle sends the pressure deeper and she loses her grip on his shoulder for a second. He feels it.
+
+“There?” ᴹ
+
+She nods. His face is so close he feels the movement against his cheek. Then she says it aloud. “There. Again.” ᴹᵏ
+
+He finds the same angle on the next movement. The pillow slips a little beneath her head. She pulls him close enough to stop it from slipping again.
+
+Down the link it's level and warm and endless, and when it comes for her it comes for both of them at once. Afterwards, with her ear on his chest again, she says it to the two hearts, as if they might not have heard her the first time: *I love you.* He says it back into her hair.
+
+When they get up, she asks for water. He brings two glasses and puts them on the floor by the bed so she can reach hers without letting go of his hand. Neither of them has anything else to ask.

@@ -303,7 +303,7 @@ At four, Mau watches a man from the Osaka underground, the friend of the two who
 
 Now he's rung somebody. In Osaka. And told them.
 
-*Empty,* he said into the phone. *All of them. Twelve. There's nothing there. There's nothing on the camera. It's all just dark.*
+*Empty,* he said into the phone. *All of them. Twelve. There's nothing there. A minute of black on the tape and then an empty room.*
 
 And the somebody in Osaka said something, and the man in the phone box listened, and then he put the receiver back on its hook very carefully, the way Himeno did on Saturday, and went and sat down on a bench and didn't move for an hour.
 

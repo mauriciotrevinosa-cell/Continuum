@@ -383,7 +383,7 @@ She knows the answer. She asks anyway. She wants to hear him say it.
 
 **Now,** says Mau.
 
-He doesn't move. He doesn't need the sky or the veil or the new Stealth. Nobody needs to not see this. The dark between the bathhouse and the next building simply stands up.
+Mau stays at the table. The dark between the bathhouse and the next building simply stands up.
 
 * * *
 
@@ -411,11 +411,11 @@ There's a shadow on each side of him. Standing. Tall. With the small violet eyes
 
 And in front of him, behind the desk, a woman. Red hair in a long braid. White blouse, black tie. A jacket on, as if she'd been about to leave. She's sitting with her hands folded on the blotter, looking at him with a pleasant expression, and her eyes have rings in them.
 
-There's a young man at a little table under the window. In glasses. Doing nothing. Holding a cup of tea he hasn't drunk.
+There's a little table under the window. A cup of tea, untouched. The light from the window doesn't reach as far as it ought to.
 
-The older brother looks at the young man.
+The older brother tries to make out what's at the table. One of the shadows steps between him and the window.
 
-The young man doesn't look back. He's looking out of the window, at nothing, eleven kilometres away, where a girl is sitting in a grey Nissan with her forehead on the wheel, and another girl with a hole in her shoulder is coming down an iron staircase to get her.
+Mau stays unseen at the table. Eleven kilometres away a girl is sitting in a grey Nissan with her forehead on the wheel, and another girl with a hole in her shoulder is coming down an iron staircase to get her.
 
 “Good evening,” says Makima. ᴹᵏ
 
@@ -435,7 +435,7 @@ Mau knows she could. He feels her not do it. He feels her sit there behind her d
 
 She doesn't need to.
 
-The older brother looks at the shadows. Up at their eyes. At the dark of them, where the light from the window doesn't reach anything. He looks at the young man at the table, who still isn't looking at him. He looks at the woman, who's smiling.
+The older brother looks at the shadows. Up at their eyes. At the dark of them, where the light from the window doesn't reach anything. He looks at the cup still sitting on the table. He looks at the woman, who's smiling.
 
 He tells her.
 

@@ -4,6 +4,15 @@
 
 **9 de diciembre de 2026.** Ideas de pareja para Reality. Mauri aprobó el último bloque de juegos y pidió conservar también las ideas de esta conversación y seguir inventando. Son escenas, detalles y combinaciones disponibles para cuando encajen. La intimidad puede ocupar ratos breves, un encuentro largo o varias ocasiones cerca una de otra. El arco y el calendario quedan abiertos. [Guía de intimidad](S13_MAU_MAKIMA_INTIMIDAD_GUIA_2026-12-03.md) · [Muestras](S13_MAU_MAKIMA_INTIMIDAD_MUESTRAS_2026-12-04.md)
 
+## Cómo aplicar las tandas aprobadas
+
+La conversación empezó hablando de la pareja durante el arco y luego pasó a inventar qué pueden hacer durante los encuentros. Las tandas son material para probar, sin repartirlas por obligación entre fechas ni oleadas. Las referencias extensas viven en [Intimidad maestro](INTIMIDAD_MAESTRO.md).
+
+- Que Makima tenga iniciativa de verdad. Es posesiva, empalagosa y le gusta dar órdenes; también le gusta complacerse con Mau y complacerlo ella misma. Él le hace caso por gusto, la consiente y puede provocarla o tomar la iniciativa cuando a ella se le antoje. El vínculo deja que los dos sientan cómo le cayó al otro cada decisión.
+- Lo que pasa en medio merece ideas propias. Un juego con sus pies, un encuentro centrado en dar y recibir placer, o un juego dirigido por ella pueden sostener un encuentro entero. También caben varios encuentros en el mismo día y días en que se vuelven a buscar sin ganas de separarse. El antes y el después siguen teniendo espacio. Cuando ocurra un encuentro breve o fuera de cuadro, dejar claro que ocurrió.
+- De las fantasías quedó aprobada la de Makima como Control con el halo horizontal de tejido cerebral. La fantasía es de ellos y el halo tiene presencia física. De la tanda de juego físico quedó la mordida que a Makima le nace en pleno encuentro y que Mau recibe con gusto. De la tanda siguiente se aprobaron la ropa dispareja, la cicatriz, el esfuerzo, la voz en español y que Mau la sorprenda cuando se lo pide. El gesto escenificado del choke fue ajustado a la mano apoyada en el cuello, sin presión.
+- Las ideas anteriores de pies, muslos, pecho, oficina, accesorios, fantasías y juegos de mando se pueden combinar o variar. Si vuelve un motivo, que aparezca una decisión nueva del personaje en lugar de repetirle al lector por qué le gusta. Conservar las preferencias y los límites registrados al inicio del archivo.
+
 ## Cómo se buscan
 
 - **Makima dirige.** Ella da las órdenes, reclama cercanía, se queda encima, pide más y decide cómo quiere sorprenderlo. También le gusta tomar la iniciativa para darle placer a Mau. Mau la sigue por gusto y la consiente. Si él provoca, puede hacerlo para que ella tome el control con más ganas. Que esto se vea en quién hace qué en el momento.

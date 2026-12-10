@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 26
 **Source episode:** S13E295
-**Continuity state:** Friday 22 August, day one hundred and eighty, from six in the morning to midnight. The first day of the breather: nobody comes. He washes the chocolate out of her hair in the shower, strand by strand, while she stands with her forehead on the tile and lets him; then she turns round and kneels and makes them twenty minutes late. At the office the floor is quiet in a way it hasn't been since the folder; the glaziers finish the last window. Lunch upstairs with the whole Division, because she says so, around the little table and on the green sofa, which nobody mentions. Himeno brings a travel brochure: New Zealand, the South Island, snow, a lake with mountains standing upside down in it. Everybody wants to go; Power wants to know if the snow is edible; Kobeni has never seen snow like that; Aki says nothing and reads the brochure twice. Mau looks at the photograph of the lake and something goes through him he can't place, warm, like the end of a dream, snow and water and her voice saying a word he can't hear; he puts it down and doesn't know why his hands are cold. Makima watches him look at it and says nothing, and turns the page for him. In the afternoon he thinks, for the first time, about how you'd ask somebody something when she can feel everything you do; he can't think it without her feeling him think it, so he thinks about the Domain instead, and lays the fifth line. At home: the red socks, on purpose, and her feet on him on the white sofa with the window open, until he's begging; then he carries her to bed and, because it's Friday and she asked him to on Thursday, sometimes, she lets him lead for one round of three. Midnight: "Was there something you wanted to ask me?" "No." "All right." She smiles in the dark where he can't see it, except he can.
+**Continuity state:** Friday 22 August, day one hundred and eighty, from six in the morning to midnight. The first day of the breather: nobody comes. He washes the chocolate out of her hair in the shower, strand by strand, while she stands with her forehead on the tile and lets him; then she turns round and kneels and makes them twenty minutes late. At the office the floor is quiet in a way it hasn't been since the folder; the glaziers finish the last window. Lunch upstairs with the whole Division, because she says so, around the little table and on the green sofa, which nobody mentions. Himeno brings a travel brochure: New Zealand, the South Island, snow, a lake with mountains standing upside down in it. Everybody wants to go; Power wants to know if the snow is edible; Kobeni has never seen snow like that; Aki says nothing and reads the brochure twice. Mau looks at the photograph of the lake and something goes through him he can't place, warm, like the end of a dream, snow and water and her voice saying a word he can't hear; he puts it down and doesn't know why his hands are cold. Makima watches him look at it and says nothing, and turns the page for him. In the afternoon he thinks, for the first time, about how you'd ask somebody something when she can feel everything you do; he can't think it without her feeling him think it, so he thinks about the Domain instead, and lays the fifth line. At home: the red socks, on purpose, and her feet on him on the white sofa with the window open, until he's begging; then he carries her to bed and, because it's Friday and she asked him to on Thursday, sometimes, she lets him lead for one round of three. Midnight: "Was there something you wanted to ask me?" "No." "All right." She smiles in the dark. He sees it and doesn't yet know what it means.
 
 *When: Friday, August 22, 1997. The flat and the third floor. The first day of the breather between the first wave and the second.*
 
@@ -209,7 +209,7 @@ He can't think it.
 
 That's what he finds out. He can't think about it at all without her feeling him think about it. The shape of it. The edge of it. Even the *how*. If he lets himself turn towards it for more than a second, it'll go down the link to her like everything else does, and she'll lift her head.
 
-He doesn't know what *it* is. That's the strange part. He's planning something and he doesn't know what. He just knows he mustn't let her feel him plan it.
+He doesn't know what *it* is. That's the strange part. He's planning something and he doesn't know what. He can feel her notice him reaching for it. He'd rather have something to ask before he asks it.
 
 So he thinks about the Domain instead.
 
@@ -437,9 +437,9 @@ She draws one more circle.
 
 “I love you.” ᴹ
 
-She smiles. In the dark, against his chest, where he can't see it.
+She smiles against his chest. In the dark he sees her eyelids move as she closes her eyes, and feels how long she's been waiting to ask that.
 
-Except he can. He can see everything. He sees her smile, in the dark, with her cheek on his chest and her eyes closed and her finger going round and round over his heart. A small smile. Very private. The smile of somebody who knows exactly where something is buried, and has decided to let it stay buried a while longer, because she wants to see him dig it up himself.
+Her finger keeps going round and round over his heart. It's a very private smile. The smile of somebody who knows exactly where something is buried, and has decided to let it stay buried a while longer, because she wants to see him dig it up himself.
 
 He doesn't know what it means.
 

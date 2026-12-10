@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 25
+**Chapter files:** 26
 
 ## Reading order
 
@@ -35,3 +35,4 @@
 | 23 | S13E293 | The Tape | `THE_ARRIVALS_S13E293_LN_CHAPTER_02_THE_TAPE_v0.1.md` |
 | 24 | S13E294 | The Prize | `THE_ARRIVALS_S13E294_LN_CHAPTER_01_THE_PRIZE_v0.1.md` |
 | 25 | S13E294 | Twelve | `THE_ARRIVALS_S13E294_LN_CHAPTER_02_TWELVE_v0.1.md` |
+| 26 | S13E295 | Snow | `THE_ARRIVALS_S13E295_LN_CHAPTER_01_SNOW_v0.1.md` |

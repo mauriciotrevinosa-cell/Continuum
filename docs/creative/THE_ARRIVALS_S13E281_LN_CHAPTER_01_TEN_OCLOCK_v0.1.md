@@ -13,7 +13,7 @@
 
 In the morning she puts it all back.
 
-The hall, eight o'clock, the dogs fed, Beru at the end of the corridor with the leads in his gloved hand, looking at the ceiling. Makima takes the watch off the shelf and puts it on his left wrist and does the strap up one hole tighter than he would, the way she always does. Then the chain. She takes it in her fingers, the red stone warm from the night, and drops it inside his collar, and puts her hand flat on his shirt over the place where it lies, to be sure it's there.
+The hall, eight o'clock, the dogs fed, Beru at the end of the corridor with the leads in his gloved hand, looking at the ceiling. Makima takes the watch off the shelf and puts it on his left wrist and does the strap up one hole tighter than he would, the way she always does. Then the chain. She takes it in her fingers, the steel tag warm from the night, MAU on the side facing her, and drops it inside his collar, and puts her hand flat on his shirt over the place where it lies, to be sure it's there.
 
 The glasses last. She unfolds them. She puts them on him herself.
 

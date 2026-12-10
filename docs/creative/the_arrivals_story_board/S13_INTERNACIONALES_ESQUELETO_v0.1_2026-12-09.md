@@ -118,6 +118,12 @@ Un domingo entero en que no se sueltan ni un segundo (regla de ella). Muestra es
 
 Reescribir la primera parte de la libreta en V90 #4: que cada habilidad tenga reacción de la División (que lo vean o pregunten qué es, porque no pueden ver Infinity, Red, Blue, Purple, la rueda, Shrine, etc.), con demostraciones chicas donde quepan, preguntas, miedo, risa, Power, Kobeni, Aki con el costo, Himeno. Sin convertirlo en lista. Mostrar, no contar.
 
+## Pendiente para el sábado: pasada de coherencia de V90 #1–#26 (Mauri, 2026-12-09)
+
+> deja de reescribir por reescribir y hazlo bien; si se necesita rehacer el cap se rehace pero que tenga coherencia; y dale una pasada al resto de caps para que haya coherencia y ver si algo más se te escapó
+
+Hecho ya: #4, Limitless explicado como una sola técnica con sus usos (Infinity, Blue, Red, Purple), sin repetir la demostración de la comida (el puño de Power). Pendiente: leer #1–#26 completos en orden y revisar contra CANON_TRAPS y el registro de personajes: placa/piedra, Infinity (nadie lo toca salvo Makima, Himeno, Kobeni), sofá (desde el lun 18), velo (guardado), cámaras (borrón), Six Eyes (siempre ve), fechas y días, repeticiones de escenas y frases, demostraciones repetidas, inflaciones ("never", "first time"), quién sabe qué y cuándo. Rehacer lo que haga falta, no parchar.
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

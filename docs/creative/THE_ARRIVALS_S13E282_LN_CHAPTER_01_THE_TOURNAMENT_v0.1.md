@@ -77,77 +77,49 @@ Mau looks at the word for a moment.
 
 He starts with the ones that are done.
 
-“Infinity,” he says. ᴹ
+“The first one's really one thing,” he says. “With a few ways of using it.” ᴹ
 
-Arai writes it. Then looks up, with his pen in the air.
+Arai writes *ONE THING* at the top of the column, and waits.
 
-“What does it do?” ᴬʳᵃⁱ
+“You've seen the start of it,” says Mau. “At lunch today. Power's fist.” ᴹ
 
-“Nothing reaches me unless I let it,” says Mau. ᴹ
+Power, on the floor with a rice cracker, goes still. She remembers. She was there. Her fist stopped a hand's breadth from his face at lunch today as if it had hit a wall nobody could see, and Himeno's hand went straight through the same place, and nobody explained it.
 
-Arai writes that too. *Nothing reaches him unless he lets it.* He looks at it on the page. Then at Mau.
+“It's called Limitless,” says Mau. “It's about space. The space between things. Between me and everything else.” ᴹ
 
-“Nothing,” says Aki. ᴬᵏⁱ
+He tries to say it simply. He's never had to say it out loud before.
 
-“Nothing.” ᴹ
+“The first way of using it is that the space between me and anything coming at me never ends. It gets closer and closer and it never gets there. That's Infinity. That's what Power's fist hit. It's always on. I choose what comes through.” He looks at Himeno. “You come through. Kobeni comes through. She always comes through.” He doesn't have to say who *she* is; she's in his lap. “Nothing else does. Not bullets. Not rain. Not a Devil.” ᴹ
 
-“Bullets.” ᴬᵏⁱ
+Aki says, very quietly: “Not anything.” ᴬᵏⁱ
 
-“Nothing.” ᴹ
+“Not anything I don't let.” ᴹ
 
-“A Devil's—” ᴬᵏⁱ
+Arai writes *INFINITY* under *ONE THING*, and *nothing reaches him unless he lets it*, and stops, and looks at what he's written.
 
-“Aki,” says Mau. “Nothing.” ᴹ
+“The second way,” says Mau, “is pulling the space together. Everything near a point gets pulled into it. That's Blue. The third is pushing it apart. Everything near a point gets thrown away from it. That's Red. Any size. A coin or a building.” ᴹ
 
-Power puts down her rice cracker. She picks up a cushion off the sofa, and before anybody can stop her, throws it at his head as hard as she can.
+“A building,” says Himeno. ᴴⁱ
 
-It stops.
+“A building.” ᴹ
 
-A hand's breadth from his face. In the air. It doesn't bounce off anything. It doesn't hit anything. It just stops, and hangs there, and then falls straight down onto the rug, as if somebody had put it there.
+Arai writes *BLUE* and *RED*, and next to each, *any size*, and underlines *any*.
+
+“And the last way,” says Mau, “is putting the two together. Pulling and pushing at the same point, at the same time.” He stops. “That one's called Purple. It doesn't break things. It takes them away. Whatever's in front of it is just gone, like it was never there. A street. A hill.” ᴹ
 
 Nobody says anything.
 
-Power looks at the cushion on the rug. Then at her own hand. Then she picks up a second cushion and throws that one, harder, and it does exactly the same thing, and she makes a small noise like a kettle and sits down behind Denji.
+Aki has been watching his face, not his hands, the whole time. He's the one who asks.
 
-Himeno's beer has stopped halfway to her mouth. Kobeni has both hands over hers.
+“What does it cost you?” ᴬᵏⁱ
 
-“The rain doesn't touch him,” says Makima, from his lap, pleasantly. “He doesn't have to wash his clothes.” ᴹᵏ
+Mau thinks about it.
 
-“That's the *first* one?” says Himeno. ᴴⁱ
+“Infinity, nothing. It's always there. Blue and Red, a little, if they're big. Purple—” He looks at the window, at the city through it. “Purple I don't use near people I want to keep.” ᴹ
 
-* * *
+Arai writes *PURPLE*. Then, very small, beside it, *not near people*. Then he puts his hand over it on the page, flat, as if to stop it getting out.
 
-“Blue,” says Mau. ᴹ
-
-Nobody writes anything this time. Arai's waiting for the explanation, with his pen on the paper.
-
-“Pulling,” says Mau. ᴹ
-
-He holds up one finger, and the bottle cap on the table in front of Arai slides across the wood towards it, slowly, and lifts, and floats to his fingertip and stays there, turning.
-
-“Any size,” he says. “This. Or a building.” ᴹ
-
-The bottle cap turns on his fingertip.
-
-“Red.” ᴹ
-
-The cap goes away from his finger. Not fast. It just goes, across the room, in a straight line, and stops against the far wall, and stays there, pressed flat against the paint, held, as if something were leaning on it.
-
-“Pushing,” says Mau. “Any size.” ᴹ
-
-He lets it go. It drops behind the bookcase. Nobody goes to get it.
-
-“And Purple,” he says. “The two made to meet.” ᴹ
-
-He doesn't show them that one.
-
-He doesn't say anything else about it either. But Aki, who's been watching his face, not his hands, the whole time, says very quietly: “What does it do?” ᴬᵏⁱ
-
-Mau thinks about how to say it.
-
-“It takes away whatever's in front of it,” he says. “Not breaks. Takes away. Like it was never there. A street. A hill.” ᴹ
-
-Aki doesn't write anything down. Arai does, very small, and then puts his hand over it on the page, as if to stop it getting out.
+On his lap Makima drinks her beer and says nothing at all.
 
 * * *
 
@@ -175,7 +147,7 @@ He tries to say it simply. Cutting. *Dismantle*, at a distance. *Cleave*, up clo
 
 So he shows them.
 
-He looks at the rice cracker in Power's hand. The one she picked back up from behind Denji, once she'd got over the cushions. She's holding it in two fingers, halfway to her mouth.
+He looks at the rice cracker in Power's hand. The one she's been holding since Purple, without eating it. She's holding it in two fingers, halfway to her mouth.
 
 It falls apart.
 
@@ -185,7 +157,7 @@ Power looks at the piece in her fingers.
 
 Then she looks at her fingers. She turns her hand over. She counts them. All five. She counts them again.
 
-She doesn't scream. That's how Mau knows. Power always screams. She just sits there behind Denji, very small, holding one-eighth of a rice cracker, counting her fingers.
+She doesn't scream. That's how Mau knows. Power always screams. She just sits there on the floor beside Denji, very small, holding one-eighth of a rice cracker, counting her fingers.
 
 “Distance doesn't matter,” says Mau quietly. “Walls don't matter. It doesn't need anything in my hands. And there's one more.” ᴹ
 
@@ -289,7 +261,7 @@ Kobeni puts her drink down very carefully on the floor and leaves it there.
 
 Nobody's eating any more.
 
-He looks round the room. At Power behind Denji with pudding on her nose. At Kobeni with a flower in her hair and her hands in her lap. At Himeno with her white knuckles round a mended bottle. At Arai holding his pen like it's made of glass. At Aki, a little further away than he was. At Denji, writing, with the pencil through the paper.
+He looks round the room. At Power beside Denji with pudding on her nose. At Kobeni with a flower in her hair and her hands in her lap. At Himeno with her white knuckles round a mended bottle. At Arai holding his pen like it's made of glass. At Aki, a little further away than he was. At Denji, writing, with the pencil through the paper.
 
 They knew he was strong.
 

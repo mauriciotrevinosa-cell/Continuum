@@ -112,7 +112,7 @@ Un domingo entero en que no se sueltan ni un segundo (regla de ella). Muestra es
 - Makima sí lo sabe todo: el lago, "Ask me there", los tres "yes". No se lo dice. Espera.
 - V90 #9 ajustado: al abrirse el vínculo, el lago le llega como el final de un sueño que se le escapa. El sueño del lago de pudín (#21) es eco de eso.
 
-## Pendiente: reacciones en el torneo (#4) (Mauri, 2026-12-09)
+## Hecho: reacciones en el torneo (#4) (Mauri, 2026-12-09)
 
 > oye en lo del torneo estás describiendo como una lista pero nadie reacciona, o sea acaba de mencionar que puede cortar sin nada y así, o dices infinity red blue purple como si ellos lo pudieran ver y la rueda y nadie reacciona
 

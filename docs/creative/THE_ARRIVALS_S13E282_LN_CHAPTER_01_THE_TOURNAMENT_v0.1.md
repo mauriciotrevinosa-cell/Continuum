@@ -77,39 +77,235 @@ Mau looks at the word for a moment.
 
 He starts with the ones that are done.
 
-He says them plainly, one after another, the way you'd read out an inventory, and Arai writes, and the room listens, and after the first dozen even Power has stopped eating.
+“Infinity,” he says. ᴹ
 
-*Infinity.* Nothing reaches him unless he lets it. *Done.* *From:* Arai looks up. Mau shakes his head. Arai writes a short line in the fourth column, a dash.
+Arai writes it. Then looks up, with his pen in the air.
 
-*Blue.* Pulling. *Red.* Pushing. *Purple.* The two of them made to meet. Any size he wants, a marble or a building. *Done. Done. Done.* Dash. Dash. Dash.
+“What does it do?” ᴬʳᵃⁱ
 
-*The eyes.* Everything, to the edge of the city. *Done. Can't turn them off.*
+“Nothing reaches me unless I let it,” says Mau. ᴹ
 
-*The thing that heals.* Always on. *Done.*
+Arai writes that too. *Nothing reaches him unless he lets it.* He looks at it on the page. Then at Mau.
 
-*Shrine.* Cutting. *Dismantle*, at a distance. *Cleave*, up close, that changes to fit what it's cutting. *The open one*, the domain with no walls. *The one that cuts the space a thing is standing in.* *The fire arrow.* *Done, done, done, done, done.* And in the fourth column, for the first time, a name. Mau says it, and Arai writes it, and Himeno, reading upside down, sees it, and remembers it from a hot spring at Matsushima and a scar like a fist through a man's chest. *Sukuna.*
+“Nothing,” says Aki. ᴬᵏⁱ
 
-*The amplification*, the coat of it round his body that makes other things stop working when they touch him. *Done.* *Sukuna.*
+“Nothing.” ᴹ
 
-*Arise.* *Preservation:* keeping them, and seeing through them. *Exchange:* changing places with any shadow he owns. *Authority:* holding what isn't there to hold. *Done, done, done, done.* The fourth column, for Arise: *a gate. The end of a gate. Red.* For Authority: *a guardian. A hundred floors up.*
+“Bullets.” ᴬᵏⁱ
 
-*The Shop. The Inventory.* *Done.* Power makes a sound like a church bell.
+“Nothing.” ᴹ
 
-*Construction.* Taking anything he's understood apart and building it again, the same or better. *Done.* Dash.
+“A Devil's—” ᴬᵏⁱ
 
-*The ten.* The dogs and the snake and the toad and the bird and the rest, the old way of calling things out of a shadow; and the wheel, which he wears instead of the last of them. *Done.* *Sukuna*, for some. A dash for the others.
+“Aki,” says Mau. “Nothing.” ᴹ
 
-*A hand that isn't a hand*, for picking things up across a room. *Done.* Dash.
+Power puts down her rice cracker. She picks up a cushion off the sofa, and before anybody can stop her, throws it at his head as hard as she can.
 
-*A broom that answers.* *Done, small.* Dash.
+It stops.
 
-*A spell for drying washing. A spell for a fire that burns on nothing. Flowers. A beam of light.* *Done, done, done, done.* Dash, dash, dash, dash.
+A hand's breadth from his face. In the air. It doesn't bounce off anything. It doesn't hit anything. It just stops, and hangs there, and then falls straight down onto the rug, as if somebody had put it there.
 
-*A black hole.* He says it quietly. *Done.* And then, because Aki is looking at him: “I don't use it. Four of them in the wrong place and the planet goes somewhere it shouldn't.” ᴹ
+Nobody says anything.
 
-Arai writes *DON'T USE* beside it, and underlines it twice.
+Power looks at the cushion on the rug. Then at her own hand. Then she picks up a second cushion and throws that one, harder, and it does exactly the same thing, and she makes a small noise like a kettle and sits down behind Denji.
 
-*Barriers.* All kinds. *Done.* *The way of running that broke both my legs.* *Half.* *The weight of a dragon, round me like a coat. Forty seconds once.* *Half. Too big for me.* *Forms.* The slime one, which makes Kobeni put her drink down. *Done.* Others, he says, put away in a corner, that don't sit right in him at the same time.
+Himeno's beer has stopped halfway to her mouth. Kobeni has both hands over hers.
+
+“The rain doesn't touch him,” says Makima, from his lap, pleasantly. “He doesn't have to wash his clothes.” ᴹᵏ
+
+“That's the *first* one?” says Himeno. ᴴⁱ
+
+* * *
+
+“Blue,” says Mau. ᴹ
+
+Nobody writes anything this time. Arai's waiting for the explanation, with his pen on the paper.
+
+“Pulling,” says Mau. ᴹ
+
+He holds up one finger, and the bottle cap on the table in front of Arai slides across the wood towards it, slowly, and lifts, and floats to his fingertip and stays there, turning.
+
+“Any size,” he says. “This. Or a building.” ᴹ
+
+The bottle cap turns on his fingertip.
+
+“Red.” ᴹ
+
+The cap goes away from his finger. Not fast. It just goes, across the room, in a straight line, and stops against the far wall, and stays there, pressed flat against the paint, held, as if something were leaning on it.
+
+“Pushing,” says Mau. “Any size.” ᴹ
+
+He lets it go. It drops behind the bookcase. Nobody goes to get it.
+
+“And Purple,” he says. “The two made to meet.” ᴹ
+
+He doesn't show them that one.
+
+He doesn't say anything else about it either. But Aki, who's been watching his face, not his hands, the whole time, says very quietly: “What does it do?” ᴬᵏⁱ
+
+Mau thinks about how to say it.
+
+“It takes away whatever's in front of it,” he says. “Not breaks. Takes away. Like it was never there. A street. A hill.” ᴹ
+
+Aki doesn't write anything down. Arai does, very small, and then puts his hand over it on the page, as if to stop it getting out.
+
+* * *
+
+“The eyes,” says Mau. ᴹ
+
+“We know about the eyes,” says Himeno. Her voice has gone careful. ᴴⁱ
+
+“Everything,” says Mau. “To the edge of the city. All the time. I can't turn them off.” ᴹ
+
+“Everything,” says Himeno. ᴴⁱ
+
+“Your pulse is a hundred and four,” says Mau gently. “It was seventy when you came in.” ᴹ
+
+Himeno puts her beer down.
+
+“And the thing that heals,” he says. “That's always on.” ᴹ
+
+* * *
+
+“Shrine,” says Mau. ᴹ
+
+That one takes longer.
+
+He tries to say it simply. Cutting. *Dismantle*, at a distance. *Cleave*, up close, that changes itself to fit whatever it's cutting. Arai writes the words as he says them and looks up after each one, and Mau can see he doesn't understand any of it, because nobody would, because they've never seen it.
+
+So he shows them.
+
+He looks at the rice cracker in Power's hand. The one she picked back up from behind Denji, once she'd got over the cushions. She's holding it in two fingers, halfway to her mouth.
+
+It falls apart.
+
+Into eight pieces. Neat. Even. Like a cake. While it's still in her fingers. Her fingers aren't touched. She's still holding the piece she was holding, and seven pieces are falling into her lap, and there wasn't a sound, and nothing went near her.
+
+Power looks at the piece in her fingers.
+
+Then she looks at her fingers. She turns her hand over. She counts them. All five. She counts them again.
+
+She doesn't scream. That's how Mau knows. Power always screams. She just sits there behind Denji, very small, holding one-eighth of a rice cracker, counting her fingers.
+
+“Distance doesn't matter,” says Mau quietly. “Walls don't matter. It doesn't need anything in my hands. And there's one more.” ᴹ
+
+He doesn't want to say this one. He says it.
+
+“There's one that doesn't cut the thing,” says Mau. “It cuts the space the thing is standing in.” ᴹ
+
+The room's quiet.
+
+“I don't understand,” says Kobeni. Very small. ᴷᵒ
+
+“Armour doesn't matter,” he says. “Being hard doesn't matter. Being a Devil doesn't matter. Being anything doesn't matter. It doesn't cut you. It cuts the place you're in. And you're in it.” ᴹ
+
+Kobeni understands.
+
+He watches her understand. He watches it go into her face, slowly, the way cold goes into water. Not *he's strong*. They knew he was strong. They've seen the shadows, they've heard about the hotel, they know about the window and the girl on the roof in Saitama. This is something else. This isn't strong. This is a man who could put his finger out and cut the world, and leave the person standing in it with nowhere to stand.
+
+Himeno has both hands round her beer bottle. Her knuckles are white.
+
+Denji is writing. Mau watches him write it. *CUTS THE AIR. NOT YOU. THE AIR.* He underlines AIR three times, and his hand's shaking, and the pencil goes through the paper.
+
+“Who taught you that?” says Aki. ᴬᵏⁱ
+
+Mau tells him. A name. Arai writes it in the fourth column, for the first time.
+
+*Sukuna.*
+
+Himeno, reading it upside down, goes still. She remembers that name. From a hot spring at Matsushima, and a scar on the attaché's chest like a fist went through him. She looks at the name and then at his chest, under his shirt, where the scar is, and then she looks away and doesn't look back.
+
+* * *
+
+He goes faster after that. He has to; there are so many.
+
+The amplification: a coat of it round him, and things stop working when they touch him. *Done.* The domain with no walls, the open one, where Shrine fills everything in reach. *Done.* Kobeni asks how far *in reach* is. He tells her. She doesn't ask anything else for a while.
+
+The fire arrow. *Done.* He doesn't show that one in a flat.
+
+*Arise.* He says it, and the shadow under the table moves, and something looks out of it. Two small lights. Power climbs onto the back of the sofa.
+
+“They're mine,” says Mau. “The ones I've beaten. I keep them. I see through them.” ᴹ
+
+“How many?” says Arai. ᴬʳᵃⁱ
+
+“Six and a half thousand,” says Mau. ᴹ
+
+Arai writes the number. He looks at it. He writes it again, underneath, more carefully, as if the first time it might have been a mistake.
+
+*Exchange*: changing places with any shadow he owns. *Done.* He does it once, so they'll see. He's on the sofa, with Makima in his lap. Then he's in the kitchen doorway, and Beru is on the sofa with Makima in *his* lap, in his gloves, looking deeply uncomfortable. Then he's on the sofa again. Makima hasn't moved. She didn't even put her drink down. Kobeni makes a sound and covers her mouth.
+
+*Authority*: holding what isn't there to hold. *Done.* He lifts Arai's pen out of Arai's fingers without touching it, and turns it round in the air, and writes, on the page, in Arai's own notebook, in Arai's own handwriting, *Authority*. Then gives the pen back.
+
+Arai looks at the word in his own hand that he didn't write.
+
+He holds the pen very carefully for the rest of the evening.
+
+* * *
+
+The Shop. The Inventory. *Done.* Power comes down off the back of the sofa at once, because a pudding has appeared in front of her on the table out of nothing, cold, in a glass dish, with a spoon in it. She looks at it. She looks at Mau. She looks at Makima.
+
+“Is it real,” says Power. ᴾᵒ
+
+“Eat it and find out,” says Makima. ᴹᵏ
+
+She eats it. It's real. She eats it so fast she gets some on her nose, and for the first time since the rice cracker, she laughs, and the laugh lets the whole room breathe out.
+
+Construction: taking anything he's understood apart and building it again. *Done.* He mends the crack in Himeno's beer bottle that she didn't know was there. She looks at the glass, whole, for a long time.
+
+The ten: the old way of calling things out of a shadow. The dogs, the snake, the toad, the bird. And the wheel, which he wears instead of the last of them.
+
+“What does the wheel do?” says Aki. ᴬᵏⁱ
+
+Mau thinks about it.
+
+“Whatever hurts me once,” he says, “can't do it the same way twice.” ᴹ
+
+Aki looks at him for a long moment.
+
+“Anything,” says Aki. ᴬᵏⁱ
+
+“Anything.” ᴹ
+
+Aki doesn't write anything. He finishes his beer. He gets up and gets another one from the kitchen, and when he comes back he sits down a little further from the sofa than he was before, and doesn't seem to notice he's done it.
+
+* * *
+
+The little ones he says quickly, because after the wheel they're almost a relief. A broom that answers. A spell for drying washing, which makes Himeno laugh out loud, too loud, because she needs to. A fire that burns on nothing; he lights one in his palm, small, blue, and Kobeni stares into it the way people stare into fireplaces, and some of the white goes out of her face. Flowers: he puts one in her hair. She goes pink, which is better than white. A beam of light.
+
+*A black hole.*
+
+He says it quietly. Nobody laughs this time.
+
+“I don't use it,” he says. “Four of them in the wrong place and the planet goes somewhere it shouldn't.” ᴹ
+
+Arai writes *DON'T USE* beside it, and underlines it twice, and then a third time.
+
+Barriers. *Done.* The way of running that broke both his legs. *Half.* The weight of a dragon, round him like a coat; forty seconds once. *Half. Too big for me.* And the forms. He shows them one, very briefly, the smallest: for a second there's a soft blue shape on the sofa instead of a man, round and wobbling, with Makima still sitting in the middle of it, and then he's back.
+
+Kobeni puts her drink down very carefully on the floor and leaves it there.
+
+* * *
+
+Nobody's eating any more.
+
+He looks round the room. At Power behind Denji with pudding on her nose. At Kobeni with a flower in her hair and her hands in her lap. At Himeno with her white knuckles round a mended bottle. At Arai holding his pen like it's made of glass. At Aki, a little further away than he was. At Denji, writing, with the pencil through the paper.
+
+They knew he was strong.
+
+They didn't know this. Nobody could. He watches it settle in all of them, the size of it, the way you'd watch people standing at the edge of a cliff in the dark find out, a step at a time, how far down it goes.
+
+On his lap Makima turns her face into his neck.
+
+**They're frightened,** she says in the link. Not unhappily. ᴹᵏ
+
+**I know.**
+
+**Good,** says Makima. **Now they know what's looking after them.** ᴹᵏ
+
+She lifts her head and looks round the room at all of them, pleasantly, with her drink in her hand.
+
+“Go on,” she says. “Arai-kun. Turn the page.” ᴹᵏ
 
 * * *
 

@@ -623,7 +623,25 @@ He moves in her slowly. Her back against the wall now, his hand under her thigh,
 
 She comes like that, against the wall, holding his face, with her heel digging into the back of his thigh and his name in her mouth. He follows her, deep inside her, with his forehead on hers.
 
-They don't make it to the bedroom for a while. When they do, it's slower. She pushes him down onto the bed and climbs on top of him with the window open again, because the room's theirs again and the eight can do what they like, and sinks down onto him, all the way, and rides him slowly in the dark with her hands flat on his chest over both hearts, rolling her hips, taking her time, until she comes again with her head thrown back and takes him with her.
+They don't make it to the bedroom for a while. They stay on the floor of the hall, where they slid down the wall, her in his lap, both of them breathing, with the dogs scratching at the living-room door and giving up.
+
+When they do get there, she opens the window first. All the way. The night air comes in, and the noise of the city, and she stands in it for a moment with her back to him, naked, with her hair down, breathing it, because the room's theirs again and the eight can do what they like and she wants the window to know it.
+
+Then she turns round and pushes him down onto the bed.
+
+She doesn't climb on him at once. She kneels beside him and looks at him in the light from the window, all of him, the way he looks at her, and runs one hand down his chest, over the scar she kissed in the hall, over the knot below his breastbone, down. She takes him in her hand. He's soft, after the hall, and she doesn't mind. She strokes him slowly and watches him come back, and when he's hard in her hand she makes a small pleased sound and leans down and takes him in her mouth, just for a moment, warm, her tongue slow, her eyes on his face, until his hand goes into her hair.
+
+Then she climbs on top of him.
+
+She sinks down onto him slowly, all the way, and stops, with her hands flat on his chest over both hearts. She sits there, full, with the night coming in through the window behind her and her hair falling round both of them, and looks down at him.
+
+“Both mine,” she says. Not the last time. The first. ᴹᵏ
+
+She rides him slowly in the dark. Rolling her hips, lifting, sinking, taking her time, because there's no hurry now; the Division's gone home and the weekend's started and nobody gets them till Monday. His hands on her waist. Then on her breasts. Then she takes his wrists and pins them to the pillow beside his head and leans down over him, her breasts against his chest, her mouth an inch from his, and moves on him like that, slow and deep, watching his face.
+
+Down the link it's slower than the hall. Wider. Like the window: everything open.
+
+She comes with her head thrown back and her hands tight on his wrists, a long low cry that goes out through the open window into the city, and takes him with her, and he comes inside her with her name in his mouth and her hair in his face.
 
 Afterwards she lies on him with her ear over the two hearts and listens.
 

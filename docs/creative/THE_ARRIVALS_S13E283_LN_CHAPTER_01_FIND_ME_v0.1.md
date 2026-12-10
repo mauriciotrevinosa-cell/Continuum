@@ -179,7 +179,23 @@ The static hisses. Tiramisu, by the balcony door, lifts his head, looks at them,
 
 “Never the train.” ᴹ
 
-They stay on the sofa until the light goes. Then she makes him carry her to bed, and they make love again there, slower, on their sides, with the window open and her leg over his hip, and fall asleep that way.
+They stay on the sofa until the light goes. She doesn't get off him. They lie along it, her on top of him with her cheek on his chest and the blouse still hanging off one arm, and the static hisses, and the room goes blue and then dark, and neither of them turns a light on.
+
+Then she makes him carry her to bed.
+
+She lets him undress her the rest of the way, slowly, in the dark. The blouse off her arm. The skirt. She lies back on the bed and watches him, and holds out her arms, and he lies down beside her, facing her, and she hooks her leg over his hip and draws him close.
+
+She doesn't hurry this one either. She kisses him for a long time, on their sides, her hand on his face, his on the small of her back. She takes his hand and puts it between her legs and holds it there with hers, and moves against it, slow, and her breath goes short against his mouth, and she doesn't let go of his wrist until she's close.
+
+“Now,” she says. “Like this. Facing me.” ᴹᵏ
+
+He slides into her, on their sides, slowly, her leg over his hip, and she pulls him in with it until he's deep, and they stay like that a moment without moving, foreheads together, breathing the same air.
+
+They make love that way, slower than the sofa. Barely moving. Small, deep rolls, her heel against the back of his thigh, his hand on her breast, her mouth on his jaw. The window's open and the night's warm and the city's there in his eyes, all of it, and he doesn't look at any of it. Down the link it's level and quiet and very deep, like water.
+
+She comes with a long shiver against him and his name breathed into his neck. He follows her, inside her, with his face in her hair.
+
+They fall asleep that way. Still joined. Her leg over his hip and her hand finding the tag on his chain, in the dark, and closing round it.
 
 * * *
 

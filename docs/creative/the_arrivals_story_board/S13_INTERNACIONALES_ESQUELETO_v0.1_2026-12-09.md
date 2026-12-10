@@ -112,6 +112,12 @@ Un domingo entero en que no se sueltan ni un segundo (regla de ella). Muestra es
 - Makima sí lo sabe todo: el lago, "Ask me there", los tres "yes". No se lo dice. Espera.
 - V90 #9 ajustado: al abrirse el vínculo, el lago le llega como el final de un sueño que se le escapa. El sueño del lago de pudín (#21) es eco de eso.
 
+## Pendiente: reacciones en el torneo (#4) (Mauri, 2026-12-09)
+
+> oye en lo del torneo estás describiendo como una lista pero nadie reacciona, o sea acaba de mencionar que puede cortar sin nada y así, o dices infinity red blue purple como si ellos lo pudieran ver y la rueda y nadie reacciona
+
+Reescribir la primera parte de la libreta en V90 #4: que cada habilidad tenga reacción de la División (que lo vean o pregunten qué es, porque no pueden ver Infinity, Red, Blue, Purple, la rueda, Shrine, etc.), con demostraciones chicas donde quepan, preguntas, miedo, risa, Power, Kobeni, Aki con el costo, Himeno. Sin convertirlo en lista. Mostrar, no contar.
+
 ## Lo que corre debajo de todo el tramo
 
 - **La convivencia:** la División, el pudín, las cenas, el viaje a la nieve que todos quieren. Es lo que la cacería interrumpe; si no se ve, no duele.

@@ -153,6 +153,10 @@ He goes on. Up her thighs, round to her hips, and she lifts herself a little on 
 
 She undoes his belt. His trousers. She takes him in her hand and he's hard, he's been hard since she turned round, and she strokes him once, slowly, all the way, watching his face, and then again.
 
+She doesn't sink yet. She holds him against her and rubs herself on him, slowly, up and down, slick, once, twice, three times, watching his face, and he twitches against her every time and she feels it and smiles with her wet face.
+
+“You're so hard,” she says, very quietly, as if it were a secret. “Since the spoon drawer.” ᴹᵏ
+
 Then she lifts herself, and holds him against her, and sinks down onto him.
 
 Slowly. Inch by inch. On the sofa in the afternoon with the static hissing and the dogs asleep in a heap by the balcony door. Her eyes on his the whole way down. When he's all the way in she stops, and sits there, full, with her hands on his shoulders and her wet face an inch from his, and breathes.
@@ -218,6 +222,10 @@ Then she makes him carry her to bed.
 She lets him undress her the rest of the way, slowly, in the dark. The blouse off her arm. The skirt. She lies back on the bed and watches him, and holds out her arms, and he lies down beside her, facing her, and she hooks her leg over his hip and draws him close.
 
 She doesn't hurry this one either. She kisses him for a long time, on their sides, her hand on his face, his on the small of her back. She takes his hand and puts it between her legs and holds it there with hers, and moves against it, slow, and her breath goes short against his mouth, and she doesn't let go of his wrist until she's close.
+
+Before he does, he slides down the bed. She lets out a breath and lets him. He kisses her stomach, the hollow of her hip, the inside of her thigh, and then his mouth is on her, slow, in the dark, and she's so wet from the sofa that she gasps at the first stroke of his tongue. He keeps it slow. She holds his head and rocks against his mouth and says his name to the ceiling, then *don't stop*, then nothing, and comes with a long cry and her thighs trembling either side of his face.
+
+She pulls him back up by the hair, breathing hard.
 
 “Now,” she says. “Like this. Facing me.” ᴹᵏ
 

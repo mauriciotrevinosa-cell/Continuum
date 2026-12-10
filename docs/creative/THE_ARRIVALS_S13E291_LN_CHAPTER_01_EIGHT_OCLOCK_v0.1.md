@@ -33,6 +33,8 @@ He kisses the back of her neck. Under her hair, where it's warm from the pillow.
 
 They make love like that. On their sides, in the grey light, with the window open and the dogs asleep and the city starting. So slowly it's barely moving. Her back against his chest. His mouth on her shoulder. His hand between her legs, slow circles. She reaches back and holds his hip to keep him deep, and rocks against him in long slow rolls, and down the link it comes up through her like the light coming up in the window, a little at a time, until the whole room's full of it.
 
+She's wet. He feels it, round him, slick and hot, getting wetter with every slow movement, and he feels her feel him feel it and press back harder. He's so deep like this. She tells him so, in a whisper, into the pillow: *you're so deep, I can feel you everywhere*. He moves his fingers faster between her legs and she cries out, then bites the pillow to keep it in, then lets it go, because it's morning and the window's open and she doesn't care who hears.
+
 “Don't go faster,” she says. “Don't you dare go faster.” ᴹᵏ
 
 He doesn't go faster. Her fingers look for his again in the half light. His palm is warm where it was caught between them all night. She takes it and draws it up against her chest, then laces their fingers the same way they were when she fell asleep.

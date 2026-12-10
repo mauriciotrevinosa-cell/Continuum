@@ -319,6 +319,12 @@ Then she kisses him. She lies back on the bed and pulls him down onto her and ki
 
 He touches her slowly, the way she likes in the afternoon, and she lets her head fall back on the pillow and breathes. When she's close she takes his wrist and stops him.
 
+He slides down her body first. She doesn't stop him. He kisses the inside of her thigh, and then his mouth is on her, and she arches and says his name to the ceiling, and he keeps her there with his tongue, slow and deep, until she's shaking and pulling his hair and moaning loud enough that the dogs at the door go quiet.
+
+She comes against his mouth. He doesn't stop. She comes again, harder, with both hands fisted in the sheet.
+
+Then she drags him up by the shoulders, breathing hard.
+
 “Inside,” says Makima. “I want to come with you there.” ᴹᵏ
 
 He goes into her. Slowly. She lifts her knees and holds him with them, and they make love like that, face to face, with the window open and the afternoon going and the river going past, and she's slower this time than she was at two. She doesn't stop for anything. Not for the dogs at the door, not for the telephone ringing once in the living room and stopping. She keeps her eyes on his and moves under him in long slow rolls.

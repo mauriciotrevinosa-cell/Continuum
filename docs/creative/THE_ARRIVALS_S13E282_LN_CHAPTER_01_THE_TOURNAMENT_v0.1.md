@@ -619,6 +619,14 @@ Her mouth on the scar. Then the next one, the knot below his breastbone, where s
 
 He's hard before she gets there. She feels it against her throat and looks up at him, still kneeling, with her mouth on his belly and her eyes very bright.
 
+She doesn't get up yet.
+
+She stays on her knees on the boards of the hall and undoes his belt, slowly, looking up at him, and opens his trousers, and takes him in her hand. He's already hard, and he gets harder in her palm, and she feels it and watches his face do what it does.
+
+She leans in and puts her tongue on him. Slow. All the way, once, and he twitches against her tongue, and she makes a low sound in her throat as if that were the answer to a question. Then she takes him in her mouth, deep, her hand on his hip holding him against the wall, and moans around him, and he feels the moan go through every part of him at once. Down the link she lets him have her side of it too: the weight of him on her tongue, the heat, how much she wanted this all night while she sat on his lap in front of the whole Division and let them read his list.
+
+She keeps him there until his hand is flat on the wall and his breath is coming apart. Then she lets him go, all at once, and wipes her mouth with the back of her wrist, and stands up.
+
 “Here,” says Makima. “In the hall. I want to see it.” ᴹᵏ
 
 She stands up and puts both hands on his face. He leans into them. She walks them round until her back is against the wall and then draws him close again. She lifts one leg round his hip, and he takes her weight under the thigh, and she reaches down between them with one hand and guides him into her, standing, against the wall, slowly, inch by inch, and her mouth opens and her eyes stay on his.
@@ -642,6 +650,12 @@ When they do get there, she opens the window first. All the way. The night air c
 Then she turns round and pushes him down onto the bed.
 
 She doesn't climb on him at once. She kneels beside him and looks at him in the light from the window, all of him, the way he looks at her, and runs one hand down his chest, over the scar she kissed in the hall, over the knot below his breastbone, down. She takes him in her hand. He's soft, after the hall, and she doesn't mind. She strokes him slowly and watches him come back, and when he's hard in her hand she makes a small pleased sound and leans down and takes him in her mouth, just for a moment, warm, her tongue slow, her eyes on his face, until his hand goes into her hair.
+
+He doesn't let her. Not yet.
+
+He rolls her onto her back on the bed, gently, before she can climb on, and goes down. She lets out a breath of surprise and then a long sound when his mouth finds her. She's soaked, from the hall and from the list and from four hours of sitting on him, and she opens her thighs for him and grips his hair, and he takes his time with his tongue, slow and broad and then not slow, until her heels are drumming on the mattress and she's saying his name to the open window. She comes against his mouth, shaking, with both hands in his hair and her thighs closing on his head.
+
+Then she pulls him up, and turns him over, and this time she gets her way.
 
 Then she climbs on top of him.
 

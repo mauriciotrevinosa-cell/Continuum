@@ -2829,3 +2829,5 @@ In the morning, when she wakes, he's still there.
 - **V90 #29 *Report* (sáb 23 ago, noche):** la muestra *Report*, ya en capítulo. **Sin palabra para parar** (Mauri, 2026-12-12: "ellos nunca quieren parar buscan mas"). Usados: arnés de cinco broches, botas altas, calcetas aguacate *WAIT*/*NOW*, pie en la cara, "Report", los dos a la vez, la parada con latido, por detrás con el arnés, de lado sin salirse.
 - **V90 #30 *He Looked at the Sky* (dom 24 ago, noche):** la apuesta de la F1 (Bélgica), la vuelta de honor en hombros, el champán en el tapete; breve.
 - **V90 #31 *Four* (lun 25 ago):** sin escena íntima, a propósito. Solo cercanía.
+- **V90 #32 *An Hour* (mar 26 ago, de tres a cuatro):** la hora cronometrada en el sofá verde; calcetas amarillas con ocho perritos y lo de abajo a juego con uno solo ("He's waiting"); la orden de no ver más arriba del calcetín; los pies en la cara mientras ella redacta la carta al Ministro; el pie adentro; 41 segundos para entrar.
+- **V90 #33 *Half Past Twelve* (jue 28 ago):** sin escena íntima; Makima le da de comer a Kobeni con los dedos; calcetas lila.

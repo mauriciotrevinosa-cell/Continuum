@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 31
+**Chapter files:** 33
 
 ## Reading order
 
@@ -41,3 +41,5 @@
 | 29 | S13E296 | Report | `THE_ARRIVALS_S13E296_LN_CHAPTER_02_REPORT_v0.1.md` |
 | 30 | S13E297 | He Looked at the Sky | `THE_ARRIVALS_S13E297_LN_CHAPTER_01_HE_LOOKED_AT_THE_SKY_v0.1.md` |
 | 31 | S13E298 | Four | `THE_ARRIVALS_S13E298_LN_CHAPTER_01_FOUR_v0.1.md` |
+| 32 | S13E299 | An Hour | `THE_ARRIVALS_S13E299_LN_CHAPTER_01_AN_HOUR_v0.1.md` |
+| 33 | S13E300 | Half Past Twelve | `THE_ARRIVALS_S13E300_LN_CHAPTER_01_HALF_PAST_TWELVE_v0.1.md` |

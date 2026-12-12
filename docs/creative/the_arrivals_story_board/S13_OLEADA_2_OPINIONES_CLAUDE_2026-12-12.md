@@ -235,3 +235,20 @@ Total: unos 75 a 80. La estimación original era 90. La historia manda.
 - **Himeno.** Makima no suelta la vida: recoge todo lo demás (los sentimientos que se le pasan, cualquier orden) y deja solo el hilo que la mantiene viva. Mau, que ve el hilo, le dice a Himeno que por ahí no está pasando nada. Himeno espera unos días a que se le quite lo que siente. No se le quita: es suyo. Ahí lo acepta y lo pide ella.
 - **Kobeni.** La pareja es Mau y Makima. Ella es la stray que se acercó sola, si se porta bien se les une, sabe que no son novios y que a la que Mau ama es a Makima, que a ella la quiere, y está feliz con eso. Se mantiene lo de la familia arreglada antes de que conteste.
 - **El orden:** los dos entran en la misma escena en ambos casos; cambia quién empieza. Con Kobeni la lleva Makima y Mau se suma. Con Himeno empieza Mau y Makima se suma.
+
+---
+
+## Undécima ronda de Mauri (2026-12-12, textuales)
+
+- **Himeno:** "si pero desde el momentoq ue la trajo de regreso makima solo usa el control para ordenar que su cuerpo no se muera que su corazon siga latiendo y todo entonces hacer une scena que makima le quito el resto de control cuando desde el dia 1 le dio libertad pq le caia bien a mau es repetir y revender lo ya hecho" → **sin escena de soltar nada.** La única orden es el corazón, desde el primer día. Basta con que Himeno pregunte y Makima se lo diga: lo demás es de Himeno.
+- **Hell:** "mmmm el pdoria escaparse por ese mismo exchange entonces no se si quede bien o que puede ser que hace un binding vow o algo de poder moverlos a ellos sin que su sombra venga a cambio el se queda ahi pq no sabe si perdera su sombra se va a hell y me gusta que aqui es donde makima comience con su ansiedad y aatque de panico pq puede decirle que no haga el binding vow y el le dice nobody dies y ella le dice including you y el im not planning"
+- **Kobeni:** "ya osea pero armalos bien por ejemplo lo de kobeni puede ser un mirror cuando la visitio. le dice strip y ella comienza a quitarse la ropa y luego makima le dice que se siente en su lap y makima se quita su camisa y le indica que le haga caso y la comienza amamantar mientras le da placer una ves que ella comes ahora makima le dice que puede ir con mau y ahi mientras makima se termina de desvestir le puede dar palcer a mau y luego ella se une y son los tres"
+- **Himeno, la escena:** "en cambio con himeno me gusta que sea mas salvaje osea sin frenos sin reglas sin nada como que himeno lo lleva conteniendo desde que concio a mau y leugo se emte makima y son los tres y le podemos dar momentos a makima con himeno y asi y luegodespues en el round tres o algo meten a koebni tmb y asi"
+
+**El binding vow en el momento de Hell:** mueve a todos por las sombras sin que nada ocupe su lugar; a cambio, esa salida se cierra para él. Por eso no puede escaparse por el mismo Exchange. Tampoco sabe si sus sombras aguantan allá, y no quiere llevárselas. "Nobody dies." "Including *you*." "I'm not planning to." Ahí empieza el pánico de Makima.
+
+**Las dos escenas, armadas:**
+
+- **Kobeni (espejo de *Ours* #14).** El mismo tapete, la misma lámpara, la misma orden. En *Ours* Makima la desabrochó y la vistió; ahora Kobeni lo hace sola, despacio, sin soltar la mirada, con las manos quietas. En *Ours* subió los brazos para taparse; aquí los deja abajo. El regazo, el pecho de Makima, su mano. Mau mira hasta que Makima le da permiso a Kobeni. Kobeni va con él; ya no le dice nii-san. Makima termina de desvestirse sin prisa, mirándolos, y se suma. Después la viste con la camisa azul, las mangas dobladas dos veces.
+- **Himeno.** Sin tapete, sin órdenes, sin turno. Empieza de golpe, en la puerta, a media plática. Lleva aguantándose desde que conoció a Mau. Makima entra cuando ya está todo tirado y, por una vez, nadie le pide permiso. Momentos de ellas dos. Kobeni llega en la tercera ronda.
+- **Cuándo:** las dos antes del Infierno (Kobeni hacia el 7 de septiembre, Himeno hacia el 13), para que Makima no se quede sola cuando Mau no esté.

@@ -2834,3 +2834,4 @@ In the morning, when she wakes, he's still there.
 - **V90 #33 *Position Vacant* (mié 27 ago):** solo pies en el regazo y golf abrazados; no llega a más, a propósito.
 - **V90 #35 *Something for Yourself* (vie 29 ago, noche):** ella le cuenta de la tienda estando encima de él, él "desata" lo que ella no trae puesto. Las tres cajas quedan guardadas (la de Makima, para septiembre: las medias de punto).
 - **Reglas de los tres y los cuatro:** duodécima ronda de [las respuestas del 12 de diciembre](S13_OLEADA_2_OPINIONES_CLAUDE_2026-12-12.md).
+- **V90 #36 (sáb 30 ago):** breve, con el sombrero puesto. **#37 (dom 31):** sin escena; los cuatro en el sofá viendo una peli. **#38 *Two Minutes to Twelve* (lun 1 sep):** debajo del escritorio en el simulacro, con capuchas plateadas (ella lo detiene: "I want you to be *in* it") y se cumple en casa: "Back. You went out. Come back."

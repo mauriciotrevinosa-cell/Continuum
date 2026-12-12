@@ -295,7 +295,7 @@ He doesn't say anything. He goes back down to the Division's room and sits down 
 
 The afternoon nobody knows anything.
 
-The Division doesn't hear about Kawasaki. They won't, until Monday, when a man from the factory next door notices the smell. The police don't know. Hirose doesn't know. Kishibe doesn't know.
+The Division doesn't hear about Kawasaki. They won't, until Monday; it'll be Sunday night before a watchman from next door notices the smell. The police don't know. Hirose doesn't know. Kishibe doesn't know.
 
 But someone does.
 

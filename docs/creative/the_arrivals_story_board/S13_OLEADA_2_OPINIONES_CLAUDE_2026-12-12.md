@@ -327,3 +327,7 @@ El horror que queda: que Makima diga la verdad y aun así escojan; y que Quanxi 
 - **Se podrían ir; ninguna se va.**
 - **La vida:** viven con Mau y Makima. Estudian mientras ellos trabajan, llegan a Seguridad Pública en la tarde, y los seis se van juntos.
 - **Condición de Claude:** lo íntimo nunca entra en el trato, ni lo que le pase a Quanxi depende de eso. Nace después, por iniciativa de ellas, ya en la casa y pudiendo irse cuando quieran.
+
+> si osea lo intimo quedaria como lo de kobeni y lo de himeno les dicen son strays y pueden jugar con nosotros y estar juntos con nosotros y asi da para mas
+
+- **Lo íntimo con las cuatro, como con Kobeni y Himeno:** ya viviendo ahí, se les dice claro que son strays y que, si quieren, pueden jugar con ellos. Aparte del trato de Quanxi; decir que no, no cambia nada. Cada una a su modo y a su tiempo.

@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 31
 **Source episode:** S13E298
-**Continuity state:** Monday 25 August, day one hundred and eighty-three, from eight in the morning to eleven at night. The second wave begins, with people sitting at tables. Makima has put a thousand yen on Nagoya at evens; the man in Nagoya wakes up, has his breakfast, and takes a train the other way. At the Monday meeting Kishibe has Macau already: nobody wants to know what guards them any more, they want it out of Tokyo. Denji has given him the notebook; there's a page in it with a day at the top and nothing under it, and Kishibe turns it over without a word. All day people are making offers. Two men from an airline that isn't an airline offer Quanxi whatever she wants; she wants birth certificates, for four. In Moscow a boy in a fur hat is told he may keep the hat. In Munich a man from the German government sits down on a bench next to somebody he believes to be an old man, and Mau watches it along the string, with the woman in Yokohama moving her lips. The price is children. Three are for the contracts. He writes down a four. Makima asks to see her own file. That night she sits in the long room and tells Mau what was written on it.
+**Continuity state:** Monday 25 August, day one hundred and eighty-three, from eight in the morning to eleven at night. The second wave begins, with people sitting at tables. Makima has put a thousand yen on Nagoya at evens; the man in Nagoya wakes up, has his breakfast, and takes a train the other way. At the Monday meeting Kishibe has Macau already: nobody wants to know what guards them any more, they want it out of Tokyo. Denji has given him the notebook; there's a page in it with a day at the top and nothing under it, and Kishibe turns it over without a word. All day people are making offers. Two men from an airline that isn't an airline offer Quanxi whatever she wants; she wants birth certificates, for four. In Moscow a boy in a fur hat is told he may keep the hat. In Munich a man from the German government sits down on a bench next to somebody he believes to be an old man, and Mau watches it along the string, with the woman in Yokohama moving her lips. The price is children. Three are for the contracts. "And the fourth?" The old man doesn't say anything. He writes down a four. Makima asks to see her own file. That night she sits in the long room and tells Mau what was written on it.
 
 *When: Monday, August 25, 1997. The third floor, a hotel in Shinagawa, a bench in Munich, and the flat. The breather's over.*
 
@@ -185,15 +185,21 @@ He writes that down.
 
 The pen stops.
 
-It's quite a small sound, a nib coming up off paper. He's looking at the form. There's a place on it for *purpose*. He's put *contracts*, with a neat little 3. And you can see it come up in him, the next thing that you'd say. It isn't a difficult question. Anybody would ask it. He's got his mouth open for it.
+It's quite a small sound, a nib coming up off paper. He's looking at the form. There's a place on it for *purpose*. He's put *contracts*, with a neat little 3.
 
-He looks at the old man, along the bench.
+“And the fourth?” says the man.
 
-The old man's looking at the pigeons. He's smiling. Her lips are curved up at the corners, too, in that dark room, at nothing.
+It's only what anybody would say. He's got the pen ready for it. He's got his eyebrows up.
+
+The old man doesn't say anything.
+
+He's looking at the pigeons. He's smiling. Her lips are curved up at the corners, too, in that dark room, at nothing. It goes on. There's a mower, somewhere behind the trees; it gets to the end of its row, and turns round, and comes back. The old man's got all the time that there is. He isn't hiding it. He's only waiting, very politely, to find out if he's going to be asked again.
+
+Mau sees it get there. He sees the man's eyebrows come down. He sees him look at that white beard, along the bench, and the hands; and then very quickly at the grass.
 
 The man shuts his mouth.
 
-He doesn't ask. He's understood that there's an answer, and that he'd have to carry it home. So he looks down again. He's got a bit of blotting paper, and he's very careful; he turns the 3 into a 4. He makes a good job of it. You'd hardly know that it had ever been anything else. And where it says *purpose*, he leaves what's there.
+He's understood that there's an answer, and that he'd have to carry it home. So he looks down. He's got a bit of blotting paper, and he's very careful; he turns the 3 into a 4. He makes a good job of it. You'd hardly know that it had ever been anything else. And where it says *purpose*, he leaves what's there.
 
 “They'll be from the homes,” he says. “There are always some that nobody's... There won't be any correspondence.” He's blowing on the ink. “Would the fifteenth suit you?”
 
@@ -211,7 +217,7 @@ He's shut it off. He can't shut it off, but he's turned her away from it, and th
 
 “Yes.” ᴹ
 
-“He didn't *know*. He knew that he didn't want to.” She's working it out. It's her coldest voice, and it's hardly louder than the clock. “There was a box for it. He looked at it, and he left it. Some day, somebody's going to ask him; and he'll get out his form, and he'll show them. *It says contracts.*” ᴹᵏ
+“He asked once. He didn't ask twice.” She's working it out. It's her coldest voice, and it's hardly louder than the clock. “There was a box for it. He looked at it, and he left it. Some day, somebody's going to ask him; and he'll get out his form, and he'll show them. *It says contracts.*” ᴹᵏ
 
 He's got his arms round her. It isn't enough. He's thinking about the fifteenth. He's thinking about four children, in a home somewhere that he could find by tonight. He's counting how many shadows there are between here and there.
 

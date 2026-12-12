@@ -200,3 +200,22 @@ Total: unos 75 a 80. La estimación original era 90. La historia manda.
 **El trato con Hell, propuesta de Claude:** los tres niños eran el pago. Mau y Makima los sacan antes del 15, y Santa, sin nada con qué pagar, paga con lo suyo: las cien manos, o Tolka. Salvarlos es lo que empuja el trato.
 
 **El regreso (fijado por Mauri):** Mau abre el hoyo con Limitless y sale como un diablo del Infierno, con su propio capítulo. Pelo blanco. Monarch's Domain queda encendido para siempre. Ojos: violeta con brillo, un poco de azul; los anillos de Makima, la luz de los de Gojo y su azul oscuro de océano.
+
+---
+
+## Novena ronda de Mauri (2026-12-12, textuales)
+
+- **Santa:** "tal ves agregaria un and the fourth y el viejito no dice nada te agrada?" → hecho en #31.
+- **Largo:** "no porque podemos agregar ams convivencia entre ellos mas cosas explorar todo y puede ser que metmaos mas de loq ue sietne kobeni de su lado himeno y asi conviene y un chorro mas" → **no se acorta.** La cuenta de 75 a 80 queda como piso; sumando convivencia y lo que sienten Kobeni y Himeno, 95 a 100 o lo que dé la historia. La tabla de arriba da el orden, no el tope.
+- **El trato con Hell:** "noooooooo santa es de el doll devil el hell devil sal de otros" → descartado que salga de salvar a los niños o de Tolka. (Nota de Claude: en el manga, cap. 63, sí es Santa quien usa el contrato con el Hell Devil; pagó con tres niños y una Perfect Doll, el viejito. Platicado con Mauri; él decide.)
+- **Kobeni:** "osea el pedo es que sin makima todos excepto mau tienen el efecto de su control esta escrito en sus poderes pero me interesa mas que makima se lo proponga a kobeni y se lo deja en claro que seria que podria hacer cuando lo tendria permitido y asi osea le da a entender que es un perro y ella obedece y kobeni le puede decir que si que prefiere eso a que soportar a su familia solo pide que eviten el contacto con su familia osea que la familia de kobeni ya no le pueda exigir nada pq kobeni entro a public safety por su familia entonces ella ya no quiere esa presion y aqui makima por el link le puede decir y le dice que no hay problema y aqui podemos de makima darle placer mientras la amamnta y leugo le podemos dar su escena con mau pq es lo que ella queria"
+- **Himeno:** "si osea me gustaria que se explore y cuando ella diga que no le molesta y hace el emrace a eso es cuando la pueden meter a todo esto y aqui haria al reves primero con mau y luego con makima"
+- **Los cuatro:** "ya se que los inicios dije que primero uno luego el otro pero puede ser que lso dos a la ves de un tiro y luego cuandos e agregue la cuarta lo ahcen al msimo tiempo todos y podemos jugar aun ams pq makima sabe todo lo que le gusta amau entonces puede hacer que kobeni use algo himeno otro ella otro y asi y pues mau conciente a als tres se dan placer entre todos y pues hace nuestras escenas ams largas ams ideas y nuevas cosas"
+
+**Cómo lo escribe Claude:**
+
+- **Kobeni.** Makima se lo propone con todo claro: qué sería, qué podría hacer, cuándo tendría permiso. Kobeni pide una cosa: que su familia ya no le pueda exigir nada. **Makima le arregla lo de la familia antes de que conteste, pase lo que pase**, para que su sí no sea un pago. Mau mira y no hay nada de Control en ella. Kobeni contesta que sí porque quiere. Entonces sí: los tres, de una vez, al nivel del maestro.
+- **Himeno.** Se explora la mezcla. Cuando dice que no le molesta, Makima suelta lo que tiene en ella. Himeno espera a que se le vaya, y no se le va: era suyo. Ahí entra, primero con Mau y luego con Makima. Sin esa soltada, Claude no escribe lo sexual con ella.
+- **Los cuatro.** Después de las dos. Makima reparte (ella sabe todo lo que le gusta a Mau), Mau las consiente a las tres. Escenas largas.
+- Mau sigue enamorado solo de Makima; ella manda.
+- El "no, thank you" de #28 se queda: es por los fuegos, no por esto.

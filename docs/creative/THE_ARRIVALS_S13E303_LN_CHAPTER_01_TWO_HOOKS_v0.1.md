@@ -1,0 +1,228 @@
+# The Arrivals — Light Novel — Volume 90
+## Chapter 37 — Two Hooks
+
+**Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
+**Volume:** 90
+**Reading order:** 37
+**Source episode:** S13E303
+**Continuity state:** Sunday 31 August, day one hundred and eighty-nine, from eleven in the morning to past midnight. The last day of the summer. Himeno and Kobeni turn up within four minutes of each other, separately, each with a watermelon, and nothing the matter. In the afternoon the wireless says that a woman has been killed in a tunnel in Paris, with men on motorcycles behind her, after a photograph. On the balcony, among the tomatoes, Himeno asks Mau if he can do anything about Aki's two years. He's never looked; nobody's asked him. He tells her what he does know, and it isn't a yes. They watch a film, the four of them, on one sofa. Kobeni falls asleep in the middle, with Himeno's hand in her hair, and Himeno doesn't take it away. Nobody goes home. Makima's put up two hooks in the hall, and one's too high.
+
+*When: Sunday, August 31, 1997. The flat: the hall, the kitchen, the balcony, and the white sofa. The last day of the holidays.*
+
+* * *
+
+“Higher,” says Makima. ᴹᵏ
+
+She's standing in the hall with her arms folded. He's got a screwdriver in his hand, and a brass hook in his teeth.
+
+“She's not that tall,” says Mau, round it. ᴹ
+
+“It isn't for now. It's for a coat.” She considers. She goes up to the wall herself, and lifts one shoulder, and hangs an imaginary something on an imaginary something. “There. And then the other one's there.” She puts her finger a good hand's breadth up from it. “For the long one.” ᴹᵏ
+
+It's eleven o'clock on a Sunday morning. Nobody's asked him what they're for, and he hasn't asked her. There are two coats in this house. They've always gone on the back of the door.
+
+He puts in the last screw. She gives each of the hooks a tug, to see if it'll bear the weight; and then she stands in front of them. They're quite bare. They've got a little gap between.
+
+The bell goes.
+
+* * *
+
+It's Himeno. She's got a watermelon.
+
+She's carrying it on her hip, like a baby. She's in a sleeveless thing with a lot of sunflowers on it, and her big hat, and she's got her speech ready.
+
+“Nobody's dead,” says Himeno. “I'm not hurt. There was a man selling these off a lorry, and you can't eat a whole one by yourself. It's just arithmetic.” ᴴⁱ
+
+“Come in,” says Makima. ᴹᵏ
+
+“I know it's Sunday.” ᴴⁱ
+
+“We've been up for hours. Mind the dogs. You can put your hat on the hook.” ᴹᵏ
+
+Himeno looks at the wall. There are two of them, with the sawdust still on the floor. She's about to say something funny; and she's reached up, and it's just the right height. She doesn't have to stretch. She leaves her hand there for a second, on the brim.
+
+The bell goes.
+
+It's Kobeni. She's got a watermelon.
+
+She's got it in a string bag, in both arms. It's dragging her over forwards. She's wearing a pair of red shoes. She sees the hat, and after that she sees whose it is, and that melon.
+
+“Oh *no*,” says Kobeni. ᴷᵒ
+
+“Was it a man with a lorry?” says Himeno. ᴴⁱ
+
+“He said it was the last one!” ᴷᵒ
+
+Makima doesn't laugh. She's got a hand on each of them, by the elbow. She's looking from one to the other, and then at what they've brought; she's bright all the way through, she's like a lamp with the shade off. She'd told them both *never at the weekend*. She'd been very firm. And there's two of them, on the one day, by different trains.
+
+“We'll have to have it for lunch *and* dinner,” says Makima, reverently. ᴹᵏ
+
+* * *
+
+There isn't any plan to it. That's what he likes.
+
+It's the hottest day they've had. They take up the rug, and they lie about on the boards, where it's cool. He splits the first one with the side of his hand. It opens with a crack, and it's red right to the edge. They eat it over the bath. Himeno can get a seed into the plughole from the door, four times in five; she's got a name for it in some parts of Saitama. Kobeni says that that's unladylike. Then she has a go. It goes *ping* off the taps, and hits Beru in the eye. He's got a number of those; but it takes a good ten minutes, and a wet cloth, and *my lady, I beg you won't give it another thought.*
+
+It's the thirty-first. All over the city there are children at kitchen tables, doing forty days of homework. Their mothers are standing over them. He can hear it like rain.
+
+“I used to do my brother's,” says Kobeni. She's flat on her back, with a dog on her. “All of it. I'd do it in left-handed, so that it looked like him.” ᴷᵒ
+
+“Did he ever thank you?” says Himeno. ᴴⁱ
+
+She has to think.
+
+“He gave me a beetle,” says Kobeni. ᴷᵒ
+
+Makima's got her head on Mau's stomach. She's lifted it up to look at her; and then she's put it down again. He can feel her turn over a page, in the back of her mind, to where there's a figure, and a date. It's the tenth. She makes a small note about the beetle.
+
+* * *
+
+It's on the wireless at two.
+
+They weren't listening. It was a man with a trumpet. And then it's stopped, in the middle, and there's somebody reading from a piece of paper. You can tell that it's only just been handed to him.
+
+It's a woman who's been killed. It's Paris. You wouldn't need to be told her name: she'd been on the front of every magazine in every dentist's in the world since Kobeni was a little girl. There'd been a car, in a tunnel by the river. It had been going too fast. There'd been men behind her on motorcycles, says the announcer, and he stops, and goes back, as if he hadn't believed it. They'd wanted a photograph.
+
+Nobody moves. The fan goes round.
+
+“We were *there*,” says Makima. ᴹᵏ
+
+He's got it as well. It's the road along the bank, with the plane trees. They'd walked over the top of that tunnel in June, with an ice cream. They'd stopped to look at the boats. He can't see so far, he can only remember; she'd had a red cap on, and she'd wanted a picture of the bridge.
+
+“She had two boys,” says Himeno. She's sat up. She's put her hand over her mouth. ᴴⁱ
+
+The trumpet doesn't come back. They've put on something slow. After a bit, Kobeni gets up, with her bare feet sticking to the boards, and turns it down, though not off.
+
+There's that blackboard. It's in all of their heads, they've each of them heard about it. *A photograph. A face. Anything.* There's a man in Hong Kong who's got one of a pair of green gloves, and he keeps it by his bed. Mau looks at the shelf. They're all up there, between the vase and the wine, on a blue mat. Everybody's squinting. It's the only one of him that there is.
+
+“They only wanted to *see* her,” says Kobeni. ᴷᵒ
+
+“Yes,” says Makima. She's looking at the shelf too. Her voice is quite gentle. “That's what it's like.” ᴹᵏ
+
+* * *
+
+He's out on the balcony, at five, turning the small one by the drain.
+
+It's got a tomato on it. It's the size of a marble. There's a paper label tied on its stalk, in very correct handwriting. *Reserved*, it says. *Lady Himeno.*
+
+She comes out to him with her cigarettes. She pulls the door across. She sits down on an upturned bucket, with her knees apart and her skirt tucked in between, and she doesn't light one. She looks through the rails at the street.
+
+“I want to ask you something,” says Himeno. “I don't want you to be nice about it.” ᴴⁱ
+
+“All right.” ᴹ
+
+“It's Aki.” ᴴⁱ
+
+He goes on with what he's doing. He's got his thumbs round the pot.
+
+“He's got two years,” she says. “He hasn't even got that, he's used some. He thinks nobody counts. He's got it written on the inside of his head in pencil. He went through that brochure twice, did you see him? He was looking for when. He was seeing if there was a *when* that he could get into.” She's turning the packet over and over. “I'm not, we're not. It isn't like that any more. I don't know where it's gone. I went to look for it, and there was just this boy that I'm fond of.” She's got to stop. It's the first time she's said so to anyone. “But I had a very good look at being dead,” says Himeno. “I wouldn't give it to a dog. And you put my eye back. I've seen what you do to a *door*. I've seen you cook. So I thought that somebody ought to just ask.” ᴴⁱ
+
+There's a small wind. The label turns round on its string.
+
+He could tell her about the body. That's nothing. He can see Aki now, he's doing his shirts, with the window open; he's got a bit of scar on one lung, and a bad tooth. He could have that right before he'd finished the collar. But it's not in there. He's never found it there. It isn't an illness, it's more like a bill. It's been signed for. There's something else, somewhere, that's got it in a drawer.
+
+He's never gone to see where the drawer is. He thinks about that. He hasn't liked to. Aki's the one person in that building who's never once asked him for a thing.
+
+“I don't know,” says Mau. ᴹ
+
+Himeno nods, slowly, two or three times. She's got her lips tight.
+
+“I'm not being nice. I can mend what's broken. It isn't broken. He gave it away, and the one that he gave it to has got a right to it, in the way that they have. I don't know if you can get a thing like that back. I don't know what it'd want instead.” He wipes his hands. There's earth in the lines of them. “I've never looked. I ought to have told you that first. I could see that it was there, and I thought, he hasn't said anything.” ᴹ
+
+“He won't,” says Himeno. ᴴⁱ
+
+“No.” ᴹ
+
+“He'll stand there doing his *cuffs*.” ᴴⁱ
+
+“I'll look,” says Mau. “I'll only look. I won't touch it, and I won't tell him that you asked. If I find out that there's a door in it, then he's got to be the one who says.” He's sitting on the tiles by the bucket. He gives her the cloth, since there isn't anything else to give her. “It might be that there isn't one.” ᴹ
+
+It's a dreadful answer. He can see it go in; he sees her pick it up, and feel how heavy it is. She'd sooner have had a *yes* and found out later.
+
+But she's breathed. She's got her forehead down on her knees, and all her hair's fallen forward, and he sees her ribs go out, as if she'd been stood there for months with her shoulder against a wardrobe, and somebody had come and got hold of the other end.
+
+He puts his hand on the back of her neck. It's only to be company. It's warm from the sun. He feels her go still.
+
+She doesn't look up. She's got her eyes shut; and in there, at the end of that long white road, there's the line of light, under the door. It's no wider than it was. There's the other thing, though. It's that slow, sweet pull, that isn't blue. It goes right through her, and it fetches up in the palm of his hand; and behind the glass, in the kitchen, with a knife in a watermelon, Makima has stopped humming.
+
+It's a question. They're all three listening to it.
+
+**I'm not doing that,** says Makima. She sounds quite put out. **I was thinking about** ***pips.*** ᴹᵏ
+
+* * *
+
+There's one sofa.
+
+It's a good long one, it's had eight dogs on it. But it's after supper, and it's dark; and there's a film on that she likes, it's French, and nobody can say what it's about. So they all get on.
+
+She organises it. She's got views. He's to go at that end, against the arm, and she's going on top of him. That's not up for discussion. She's got her back on his chest, and her legs along the cushions, and her feet have got to go somewhere; they go into Kobeni's lap. Kobeni looks down at them. They're bare, there's a bit of green varnish on one toe. She puts her hands on either side, not touching, like someone who's been given a vase. And at the other end it's Himeno, in his grey shirt, since she'd got melon down the sunflowers. She's got her arm along the back.
+
+There's a man in the film, and there's a woman, and a car. It's raining. He smokes at her.
+
+“Is that her husband?” whispers Kobeni. ᴷᵒ
+
+“That's her *brother*,” says Himeno. ᴴⁱ
+
+“He's just kissed her.” ᴷᵒ
+
+“It's France.” ᴴⁱ
+
+It's very quiet, under the rain. He's got his chin on Makima's hair. She smells of soap and watermelon. He can feel four hearts, without going to look for them; there's the fast one, and there's a big slow one, that's been told to go on since this morning. There's a small one that's always in a hurry. It's slowing down.
+
+She's put her hands down flat, now. She's got hold of both of those feet. She's rubbing one of them, a bit, with her thumb, along the arch. He thinks that she's copying him. She isn't looking at it. She's watching the car. Makima's toes open and close.
+
+And by the time the man's got to the sea, Kobeni's going over. She goes by inches. She keeps on catching herself, and sitting up very straight. The fourth time, there isn't anybody in charge. Her head goes down sideways, like something sliding off a shelf, and lands on sunflowers; or it's where they'd have been. It's on Himeno.
+
+Himeno has a look at what she's got.
+
+It's a round, hot face, with its mouth open. It's dribbling on somebody else's shirt. She lifts up her hand off the back of the sofa. You can see her wonder what to do with it, she's holding it up there like a person in a bus. Then it comes down. It goes in under the hair, above the ear; and it starts to stroke, very lightly, backwards. She's doing it as you do it for a cat that you're not sure of.
+
+Kobeni sighs. She says something, and turns her face in. She's got a fistful of shirt.
+
+There's a long time when nothing happens but the sea.
+
+Nobody on that sofa's got any idea what the film's about. Himeno's looking straight at it. She's got the light on her face, going grey, and white, and grey. She's stopped being funny. There's a bit of her that's soft, and that nobody ever gets to see, and it's just been left out there like the washing. Her fingers haven't stopped.
+
+He feels Makima's head turn, against his neck. She's watching them. She isn't watching as she does at the office. There's no shape under it, and nothing's going to be done. Her lips are apart. She's got one hand wound up in his, and she's squeezing it, every so often, hard.
+
+**I didn't tell either of them to do that,** says Makima. ᴹᵏ
+
+**I know.**
+
+**Nobody's** ***hurt.*** She says it as though it were the strangest part. **They just came.** ᴹᵏ
+
+* * *
+
+It's past midnight. It's September.
+
+He's carried Kobeni up. She weighs about the same as a chair. She woke on the sixth stair, and said, “It's the tenth that it's due,” quite clearly, and went out again like a match. She's in her own bed now, with the lamp turned low. There's a pair of red shoes on the floor by it, side by side, with their toes to the wall.
+
+Himeno's got the sofa. She'd said that she ought to be going, with three dogs on her legs. There's a knight standing in the shadow of the bookcase. He's got his hand on his heart. She'd said good night to him, and then to the dogs; and then to them. “Night,” she'd said. She'd looked at Mau for a bit longer than you need to for that. She'd pulled the blanket up to her eyes.
+
+And they're in the hall, the pair of them, in the dark. He's only come out to put off the light. She's leaning on the door of the bedroom in her nightshirt, with her arms round herself.
+
+There's a hat on the one hook. It's a big straw thing, it's losing its shape. On the other there's a bit of string bag, with a hole in it. It's too high. Makima had been right, it's just right for a coat; but Kobeni had had to jump.
+
+“We'll move it,” says Mau. ᴹ
+
+“No,” says Makima. “I like to see her do it.” ᴹᵏ
+
+He comes up against her. He gets his arms round, over the top of hers. She's warm, and not very tidy. Beyond the window the last of August is going off down the river, with all its lights on. He can feel her looking at those hooks. She's counting. She goes along the hall: there's her, and there's him. There's eight, asleep. There's somebody tall by the umbrella stand, pretending he's a coat. And there's a hat.
+
+It frightens her. He's not felt that in her since Tuesday; and it isn't a chair with the wrong one sitting in it. It's all of this. There's such a lot to carry. She'd had it all in two hands, in February, and she could have run.
+
+“What if I can't hold it?” says Makima. It's very low. He has to bend down. ᴹᵏ
+
+“You've got eight on leads every morning.” ᴹ
+
+“They *pull*.” ᴹᵏ
+
+“I know that they do,” he says. “I've got the other end.” ᴹ
+
+She thinks about it. He feels it go round, and find somewhere to sit. She turns round in his arms, and gets up on his feet, to be nearer. She does it without even noticing. She kisses him. It's long, and slow, and it's got the whole day in it; and nobody wants anything. Somebody on the sofa says, “He's her *brother*,” with great scorn, to a dog.
+
+“I love you,” says Makima, when she can do it with a straight face. ᴹᵏ
+
+“I love you.” ᴹ
+
+“It's September.” He feels her smile, in the dark. It's against his mouth. “You can have your box on Thursday,” she says. ᴹᵏ

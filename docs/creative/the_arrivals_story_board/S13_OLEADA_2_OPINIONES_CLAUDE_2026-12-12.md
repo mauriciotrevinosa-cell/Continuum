@@ -283,9 +283,17 @@ Total: unos 75 a 80. La estimación original era 90. La historia manda.
 
 > y mi uncia duda que me falta que no vi fue lo de los fiends
 
-- **Siempre están los dos**, Mau y Makima, en la casa. Pueden estar en cuartos distintos.
-- **Himeno entra solo por Mau** y termina también con las otras dos. Con Kobeni nace por su lado, en el sofá, viendo una peli, mientras Mau y Makima están en el cuarto. Luego llegan ellos, se sientan a ver la peli, y siguen.
+- **Siempre están los dos**, Mau y Makima, y juntos. Lo único aparte es el arranque: ellos dos en el cuarto, Himeno y Kobeni en el sofá.
+- **Himeno entra solo por Mau** y termina también con las otras dos. Con Kobeni nace por su lado, en el sofá, viendo una peli, mientras Mau y Makima están en el cuarto. Luego llegan ellos y se sientan con ellas a ver la peli. Himeno empieza con Mau **ahí mismo, en el sofá**, junto a las otras dos, que siguen viéndola. Nadie se va a otro cuarto.
 - **Makima dicta** quién tiene un rato a solas con Mau, y cuándo.
 
 **Las cuatro de Quanxi (estado, según lo acordado el 11 de diciembre):** no mueren. Quanxi acaba lobotomizada en la División Especial 5, escondida como el Katana Man. Las cuatro quedan bajo Control; cuando una empieza a recordar, Makima usa la manipulación de memoria de Mau y les borra a Quanxi; y Makima les consigue lo que Quanxi pedía (papeles, escuela, nombre). Va **después de Pochita**, no en este tramo. Siembra hecha en #31: las cuatro actas.
 Claude escribe el cariño, la casa, los regalos, la escuela, los celos y el horror de que sean felices. **No escribe nada sexual con ellas:** están bajo Control y sin memoria, y no pueden querer ni no querer.
+
+### Aclaraciones de Mauri (2026-12-12, textuales)
+
+> cuartos distintos? / quien dijo que se van a otro cuarto
+> y si despues de lo de la memoria es cuando agarran carino a mau y a makima? ahi si podrias escribri en su nuevo aire ellas los escogen
+
+- Corregido arriba lo del sofá.
+- **Las fiends, respuesta de Claude:** no cambia. El cariño nace de una memoria que les borraron y siguen bajo Control; ese es el horror, y no es escoger. Claude escribe todo el cariño, sin lo sexual. Solo sería otra cosa si un día saben la verdad, están libres y aun así se quedan.

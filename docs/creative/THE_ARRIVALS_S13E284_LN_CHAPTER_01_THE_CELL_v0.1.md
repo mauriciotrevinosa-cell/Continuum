@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 7
 **Source episode:** S13E284
-**Continuity state:** Monday 11 August, day one hundred and sixty-nine, from eight in the morning into the night. In the hall she puts the watch on him and the chain inside his shirt and doesn't put the glasses on. At nine she tells the Division: the attaché will be unavailable for some days; he's going to do something that hurts, and he's doing it for them. Himeno asks to come down. Kobeni doesn't ask; she's already standing. The cell built in 1971 for something that didn't stay in it: four floors down, steel and stone, a window of thick glass in the door. Ciel and Noise in their small bodies on his shoulders. He takes off the watch and gives it to her; he gives her the chain. Then, before anything else, he closes the link. She feels the door shut that has never once been shut since July and goes white. "Why." "If you're feeling it, who's holding me?" Ciel lifts Mini Ciel away. The eyes open past Japan, and he sees all of it happen to himself from inside: each vessel behind his eyes giving, the skin of his back thinning and tearing, the kagune unfolding the wrong way round, ribs cracking, bones dissolving and setting again in the shadows' shape, his skull loosening and closing, a line going across his brain like ice on a river and the heal closing it and something breaking it again. The mana he's held down all his life goes out in pulses the whole country feels. His body fights every order he gives it; his warm heart misses beats; the cold one doesn't. Makima can't feel him and can see him, and thinks he's dying. Ciel: he isn't; the body's being forced to become a king, all the way, without dying, and it'll go on for days. Noise: "They're making him a king." She holds him and says the three words into his neck. At eleven he stops moving; asleep, not finished. Kobeni at the glass all night.
+**Continuity state:** Monday 11 August, day one hundred and sixty-nine, from eight in the morning into the night. In the hall she puts the watch on him and the chain inside his shirt and doesn't put the glasses on. At nine she tells the Division: the attaché will be unavailable for some days; he's going to do something that hurts, and he's doing it for them. Himeno asks to come down. Kobeni doesn't ask; she's already standing. The cell built in 1971 for something that didn't stay in it: four floors down, steel and stone, a window of thick glass in the door. Ciel and Noise in their small bodies on his shoulders. He takes off the watch and gives it to her; he gives her the chain. Then, before anything else, he closes the link. She feels the door shut that has never once been shut since July and goes white. "Why." "If you're feeling it, who's holding me?" Ciel undoes the filter, Mini Ciel, and lifts it away. The eyes open past Japan, and he sees all of it happen to himself from inside: each vessel behind his eyes giving, the skin of his back thinning and tearing, the kagune unfolding the wrong way round, ribs cracking, bones dissolving and setting again in the shadows' shape, his skull loosening and closing, a line going across his brain like ice on a river and the heal closing it and something breaking it again. The mana he's held down all his life goes out in pulses the whole country feels. His body fights every order he gives it; his warm heart misses beats; the cold one doesn't. Makima can't feel him and can see him, and thinks he's dying. Ciel: he isn't; the body's being forced to become a king, all the way, without dying, and it'll go on for days. Noise: "They're making him a king." She holds him and says the three words into his neck. At eleven he stops moving; asleep, not finished. Kobeni at the glass all night.
 
 *When: Monday, August 11, 1997. Home, then Public Safety headquarters: the third floor, and four floors under the ground.*
 
@@ -129,9 +129,11 @@ He sits down on the stone floor in the middle of the cell, by the drain. Makima 
 
 * * *
 
-Mini Ciel goes.
+The filter comes off.
 
-It isn't violent. That's the strange thing; that's what he'll remember. Ciel reaches behind his eyes, very gently, to the edge of the city where the little one has sat for months holding the world off him so he could think, and takes her by the hand, and lifts her away. Like lifting a cat off a windowsill. The little one comes. She doesn't fight. She's ready; she's been folding herself up since Sunday night. Ciel puts her somewhere safe, somewhere small, and that's all.
+It isn't violent. That's the strange thing; that's what he'll remember. He can feel Ciel behind his eyes, at the edge of the city, with her small cold fingers. It's got eleven catches. She made them, she could do it asleep, and she does them one at a time, and says each number to herself. At the eleventh she stops. She's got it held on with nothing but the flat of her hand. It's about as big as a thimble, that thing. It's kept the world off him since the spring.
+
+**Deep breath,** says Ciel, and takes it away. ᶜ
 
 And then there's nothing at the edge.
 
@@ -147,7 +149,7 @@ Chiba. Saitama. Yokohama, and the ships in the harbour, and the steel in the shi
 
 And it doesn't stop at the sea. It goes out over the water and finds the next coast, and the next.
 
-He reaches to sort it. He always sorts it; that's what Mini Ciel was for, putting most of it down so he could hold the rest. He reaches for the first thing to put down and there are a hundred million things behind it, and there's no floor to put anything on.
+He reaches to sort it. He always sorts it; that's what the filter was for, putting most of it down so he could hold the rest. He reaches for the first thing to put down and there are a hundred million things behind it, and there's no floor to put anything on.
 
 His eyes start to bleed.
 
@@ -167,7 +169,7 @@ He sees the inside of his own throat close.
 
 The drawer opens.
 
-He told her it would, on the sofa, on Saturday, with her head in his lap. The knives with no handles. The things half-built that don't fit. Mini Ciel kept them shut along with everything else, and Mini Ciel's gone, and the eyes are wide open and pouring, and the drawer comes open, and the first thing in it comes out.
+He told her it would, on the sofa, on Saturday, with her head in his lap. The knives with no handles. The things half-built that don't fit. The filter kept them shut along with everything else, and the filter's gone, and the eyes are wide open and pouring, and the drawer comes open, and the first thing in it comes out.
 
 The wrong way round. Through him.
 

@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 24 — The Prize
+## Chapter 25 — The Prize
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 24
+**Reading order:** 25
 **Source episode:** S13E294
-**Continuity state:** Thursday 21 August, day one hundred and seventy-nine, from half past five in the morning to half past one in the afternoon. The morning after the rings: he wakes first, and for once doesn't wait; he goes down under the sheet and wakes her with his mouth, slowly, the way you'd wake somebody with music, and she comes up out of sleep already arching, with her hands in his hair before her eyes are open; he keeps her there through two, and then lets her pull him up. A new game in the link, his invention: he asks and she agrees to let him turn his half down to a crack, so that all she gets of him is a sliver, and gives it back an inch at a time while he's inside her, until she has all of it at once and it takes her over the edge; she calls it cheating and asks for it again tomorrow. Shower; she sits on the edge of the tub while he dries her hair with a towel. At the office, wave one's last move: twelve hunters from several countries have gathered in a warehouse by the canal in Kawasaki since Tuesday, pooling what they know, planning one strike at the Division together on Saturday; one of them filmed the café on Wednesday. Makima reads it off a crow at ten. She looks at Mau across the office and says: "All of them. Before lunch. And you get a prize." From a hunter's camera, propped on a crate to record their planning: a man explaining a map, the lights flickering, the man in the next frame not there, the map on the floor, and then the tape is only dark. Forty seconds. Nothing in the warehouse but twelve stains, a map, and a camera that recorded nothing anybody can use. He's back at his table at eleven forty. She looks at the clock, and opens her drawer, and takes out a box of chocolates from a shop in Ginza, twelve in it, and puts one in her mouth.
+**Continuity state:** Thursday 21 August, day one hundred and seventy-nine, from half past five in the morning to half past one in the afternoon. The morning after the rings: he wakes first, and for once doesn't wait; he goes down under the sheet and wakes her with his mouth, slowly, the way you'd wake somebody with music, and she comes up out of sleep already arching, with her hands in his hair before her eyes are open; he keeps her there through two, and then lets her pull him up. A new game in the link, his invention: he asks and she agrees to let him turn his half down to a crack, so that all she gets of him is a sliver, and gives it back an inch at a time while he's inside her, until she has all of it at once and it takes her over the edge; she calls it cheating, and then tells him that she didn't like the start of it, because for as long as a sneeze it was the cell. They keep the one, and don't do it again. The link stays open. Shower; she sits on the edge of the tub while he dries her hair with a towel. At the office, wave one's last move: twelve hunters from several countries have gathered in a warehouse by the canal in Kawasaki since Tuesday, pooling what they know, planning one strike at the Division together on Saturday; one of them filmed the café on Wednesday. Makima reads it off a crow at ten. She looks at Mau across the office and says: "All of them. Before lunch. And you get a prize." From a hunter's camera, propped on a crate to record their planning: a man explaining a map, the lights flickering, the man in the next frame not there, the map on the floor, and then the tape is only dark. Forty seconds. Nothing in the warehouse but twelve stains, a map, and a camera that recorded nothing anybody can use. He's back at his table at eleven forty. She looks at the clock, and opens her drawer, and takes out a box of chocolates from a shop in Ginza, twelve in it, and puts one in her mouth.
 
 *When: Thursday, August 21, 1997. The flat, the third floor, and a warehouse by the canal in Kawasaki. The end of wave one.*
 
@@ -167,17 +167,29 @@ They lie there.
 
 “I invented something.” ᴹ
 
-“For a second it felt like the door.” She lifts her head. Her eyes are fierce. “Even though I knew what you were doing.” ᴹᵏ
+She's still getting her breath. She's smiling. She's got her eyes shut, and he can feel how much she liked it, it's all over the bed. And then he feels the smile stop, a bit before her mouth does.
 
-“I felt that,” he says. “Next time you tell me how far. All the way open if you want it.” ᴹ
+“It was lovely,” says Makima. “The end was.” ᴹᵏ
 
-She looks at him a long moment.
+He waits.
 
-“Next time,” she says, trying the words out. His hand stays on her back while she decides. ᴹᵏ
+“I didn't like the start.” She's put her hand flat on his chest, and she's pressing, as if there were a door in it, and she was seeing that it would stay open. “You said a little, and I said yes. I thought it would be like a blanket. And then I reached for you, and you were *over there*. I could feel you in me, and I couldn't find you. I knew what you were doing. I knew it the whole time, and it was the cell. It was the stairs, and that door, and me on the wrong side of it, for about as long as it takes to sneeze.” ᴹᵏ
 
-She puts her head back down on his chest.
+It goes into him like cold water. He'd felt that. He'd taken it for part of the game.
 
-“Do it again tomorrow,” says Makima. ᴹᵏ
+“I promised you I wouldn't,” he says. ᴹ
+
+“You promised not to shut it. You didn't shut it.” ᴹᵏ
+
+“That's a lawyer's answer.” ᴹ
+
+She nearly laughs. She doesn't take her hand away.
+
+“I said I'd never do that to you again,” says Mau, “and then I thought of a clever way to do a bit of it. I'm sorry. It's open. It's going to stay open.” ᴹ
+
+She goes in to see. He feels her do it: she walks right through him, quite slowly, with her fingers trailing along the walls, and looks in all the corners. She finds it's all there. She comes out again, and breathes.
+
+“We can keep the one,” says Makima. She's decided. “I liked the one. I'm not sorry I know what that's like. But I don't want another. I'd rather have you all the time, and be a bit less surprised.” ᴹᵏ
 
 “I love you,” he says. ᴹ
 
@@ -199,13 +211,13 @@ He stands behind her with another towel and rubs it, slowly, the whole long weig
 
 She smiles, with her eyes shut.
 
-“That's a lawyer's answer,” says Makima. ᴹᵏ
+“That's another one,” says Makima. ᴹᵏ
 
 “I learned it from you.” ᴹ
 
 She reaches up behind her, blind, and finds his face, and pulls it down, and kisses him upside down.
 
-“Do that every morning,” she says. “And the door. And the crack. All of it.” ᴹᵏ
+“Do that every morning,” she says. “Not the door. The other.” ᴹᵏ
 
 * * *
 
@@ -351,7 +363,7 @@ She looks at him. She doesn't ask him anything. She takes it out of him, all of 
 
 Then she opens her desk drawer. The top one. And takes out a box.
 
-Flat. Square. Dark brown, with gold writing on the lid. A ribbon round it, gold. From a shop in Ginza, the old one near the crossing, the one with the long queue at Christmas. She sent a clerk for it yesterday, he understands, while he was laying the fourth line with his eyes gone. She's had it in her drawer since.
+Flat. Square. Dark brown, with gold writing on the lid. A ribbon round it, gold. From a shop in Ginza, the old one near the crossing, the one with the long queue at Christmas. She sent a clerk for it yesterday, he understands, while he was down among the shadows with his eyes gone. She's had it in her drawer since.
 
 She unties the ribbon. She lifts the lid.
 

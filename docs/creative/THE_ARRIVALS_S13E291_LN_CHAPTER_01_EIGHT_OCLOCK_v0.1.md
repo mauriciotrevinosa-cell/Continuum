@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 18 — Eight O'Clock
+## Chapter 19 — Eight O'Clock
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 18
+**Reading order:** 19
 **Source episode:** S13E291
-**Continuity state:** Monday 18 August, day one hundred and seventy-six, from half past seven to five. They're early, for once; she wants to watch it arrive. At eight four men from the shop in Ginza carry a sofa up three flights because it won't fit in the lift: long, deep, dark green velvet, soft as moss. She has them put it under the window, beside his little table, at an angle she changes three times. She sits on it once, sinks into it, gets up. "What's it for?" No answer. The floor sees it go past and decides not to have seen it. Nine o'clock, the Monday meeting, all of them on the wall: Kobeni's street, told by Power at enormous length and corrected by Kobeni at every point; Himeno's street, told by nobody, because Himeno doesn't; Division 3's request for her statement, which Makima writes herself. Kishibe, from the doorway, looks at the sofa for a long time and leaves. At eleven Mau watches an envelope land on a desk on the fourteenth floor of a building in Hong Kong, across the sea: the boy's photographs. A man in a grey suit lays them out in a row: the phone box, the tall black shape, the woman, the green gloves. He looks at them for twenty minutes. Then he picks up the telephone and doubles the price, and adds a line: proof, not rumour, is now worth more than the boy's heart. Makima, through his eyes, writes the man's face on her pad next to his name. The Domain's third line at lunch, chanting, with her on the green sofa watching him; Himeno brings him a coffee by hand, on purpose, and stays to watch the signs. At five she sends everybody home early. Every one of them. On the stairs Arai asks why, and Aki says she said so, in a voice that knows exactly. The door shuts behind the last of them.
+**Continuity state:** Monday 18 August, day one hundred and seventy-six, from half past seven to five. They're early, for once; she wants to watch it arrive. At eight four men from the shop in Ginza carry a sofa up three flights because it won't fit in the lift: long, deep, dark green velvet, soft as moss. She has them put it under the window, beside his little table, at an angle she changes three times. She sits on it once, sinks into it, gets up. "What's it for?" No answer. The floor sees it go past and decides not to have seen it. Nine o'clock, the Monday meeting, all of them on the wall: Kobeni's street, told by Power at enormous length and corrected by Kobeni at every point; Himeno's street, told by nobody, because Himeno doesn't; Division 3's request for her statement, which Makima writes herself. Kishibe, from the doorway, looks at the sofa for a long time and leaves. At eleven Mau watches an envelope land on a desk on the fourteenth floor of a building in Hong Kong, across the sea: the boy's photographs. A man in a grey suit lays them out in a row: the phone box, the tall black shape, the woman, the green gloves. He looks at them for twenty minutes. Then he picks up the telephone and doubles the price, and adds a line: proof, not rumour, is now worth more than the boy's heart. Makima, through his eyes, writes the man's face on her pad next to his name. At lunch he goes on with the list, chanting: the two domains squeezed between his hands, and the change from one to the other without a gap, with her on the green sofa watching him; Himeno brings him a coffee by hand, on purpose, and stays to watch the signs. At five she sends everybody home early. Every one of them. On the stairs Arai asks why, and Aki says she said so, in a voice that knows exactly. The door shuts behind the last of them.
 
 *When: Monday, August 18, 1997. The third floor, and for twenty minutes, a fourteenth floor in Hong Kong.*
 
@@ -345,9 +345,13 @@ He knows she'll tell him if she wants him to know.
 
 * * *
 
-At lunch he does the third line.
+At lunch he does the one that says *half*.
 
-It goes down faster again. He's starting to understand the shape of it now, the way you understand the shape of a song after the third time. The chanting starts at a quarter to one. The hands come up off the little table.
+*A domain squeezed small enough to change in a heartbeat.* He's got both the domains. He's had them for a long time. There's the one with no walls, where everything in reach gets cut; and there's the one that's all walls, with nothing in it but too much. He can put either of them in a space as big as an orange. What he can't do is get from the one to the other without a gap, and the gap's about as long as a blink. A lot can come in at a blink.
+
+So he sits with his hands a little apart on the table, and practises the blink. Cut. Nothing. Cut. He's made a bargain with it, which is how you do this. It'll change as fast as he likes, and it'll only ever be as big as what he can hold between his hands.
+
+It goes faster again. He's starting to understand the shape of it, the way you understand the shape of a song after the third time. The chanting starts at a quarter to one. The hands come up off the little table.
 
 She watches him from the sofa.
 
@@ -381,7 +385,9 @@ She looks at him a moment longer. Then she nods, once, hard, the way she nodded 
 
 He picks up the coffee. It's still warm. It's terrible. It's the best coffee he's had all week.
 
-“Three tenths,” he says, to Makima. ᴹ
+He gets out his pencil. He rubs out *half*.
+
+“Seven,” he says, to Makima. ᴹ
 
 “I know,” says Makima, from the sofa, not moving. “I watched.” ᴹᵏ
 

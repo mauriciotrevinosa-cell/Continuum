@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 16 — My King
+## Chapter 17 — My King
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 16
+**Reading order:** 17
 **Source episode:** S13E289
-**Continuity state:** Saturday 16 August, day one hundred and seventy-four, from six in the evening to one in the morning. The telephone rings a third time and Makima answers it: Himeno, in the phone box at the end of her street, apologising, two strangers on the corner for twenty minutes with a camera bag. "Kishibe said let them." "She hasn't got a contract any more. Kishibe's rule is for people who can fight." Mau doesn't move from the sofa. He calls Beru, who has been in the shadow under the balcony all day with Makima's gardening gloves on, sulking because the tomatoes got no water on Monday. "My King." "Himeno. The two on the corner. Bring her here." From the corner: the woman, Czech, explaining to the man where to stand so the light's right; they want proof of whatever guards these people, and Himeno is the one who walks home alone. The woman steps towards the phone box. The man has the camera up. Then the woman isn't there; there's something tall and black where she was, with mandibles, and her head is in them, and it eats. The man runs. At the end of the street, it's already in front of him. There's a third: a boy on the roof of the bathhouse with a long lens, who gets it all and runs; Mau sees him go and doesn't send anything after him, because all of his attention is on one phone box. Makima, through his eyes: "There's a third." "I know." "Let him." Beru brings Himeno to the flat by the hand, in gardening gloves, through the front door, like a gentleman. Makima opens the door in her jacket over the red shirt. Himeno, white: "It ate her head." Beru: "She was going to touch you." Himeno stays the night on the white sofa, with three dogs. Makima makes the tea herself. In the bedroom, later, the door shut, very quietly, because Himeno is on the other side of the wall: Makima pulls him down and puts her hand over his mouth and then he puts his over hers.
+**Continuity state:** Saturday 16 August, day one hundred and seventy-four, from six in the evening to one in the morning. The telephone rings a third time and Makima answers it: Himeno, in the phone box at the end of her street, apologising, two strangers on the corner for twenty minutes with a camera bag. "Kishibe said let them." "She hasn't got a contract any more. Kishibe's rule is for people who can fight." Mau doesn't move from the sofa. He calls Beru, who has been in the shadow under the balcony all day with Makima's gardening gloves on, sulking because the tomatoes got no water on Monday. "My King." "Himeno. The two on the corner. Bring her here." From the corner: the woman, Czech, explaining to the man where to stand so the light's right; they want proof of whatever guards these people, and Himeno is the one who walks home alone. The woman steps towards the phone box. The man has the camera up. Then the woman isn't there; there's something tall and black where she was, with mandibles, and her head is in them, and it eats. The man runs. At the end of the street, it's already in front of him. There's a third: a boy on the roof of the bathhouse with a long lens, who gets it all and runs; Mau sees him go and doesn't send anything after him, because all of his attention is on one phone box. Makima, through his eyes: "There's a third." "I know." "Let him." Beru brings Himeno to the flat by the hand, in gardening gloves, through the front door, like a gentleman. Makima opens the door in her jacket over the red shirt. Himeno, white: "It ate her head." Beru: "She was going to touch you." Himeno stays the night on the white sofa, with three dogs. Makima makes the tea herself. Himeno hugs them both at once. Makima changes her: there's blood on the dress; a joke about going to bed with the two of them; "You haven't earned that yet"; a nightdress that won't shut, and buttons; Mau's grey shirt and shorts. Something warm of Makima's gets across into Himeno, and she waits to mind it. In the bedroom, later, the door shut, very quietly, because Himeno is on the other side of the wall: Makima pulls him down and puts her hand over his mouth and then he puts his over hers. Afterwards she tells him that some of it wasn't a joke, and asks what he thinks. He thinks they'd say yes to anything she wanted, and that nobody would know what was in it. She asks him to say it out loud. "You're the one I'm in love with."
 
 *When: Saturday evening, August 16, 1997, into Sunday. The flat, and Himeno's street in Asagaya. The weekend breaks for one of hers.*
 
@@ -105,7 +105,7 @@ She's Czech. Thirty, perhaps. Short dark hair, a linen jacket, the kind of face 
 
 “—not yet. The sun's in the wrong place. In ten minutes it goes behind the bathhouse and the street goes even. Then you stand there.” She tilts her head a fraction at a doorway across the road. “Wide. I want the box and the street and whatever comes.”
 
-He can understand her. Languages are on Arai's two pages; he finished that one yesterday at the little table under the window, in one afternoon, between the second line of the Domain and the bento, without even chanting. Czech goes into his head now and comes out meaning, like water through a filter.
+He can understand her. Languages are on Arai's two pages; he finished that one yesterday at the little table under the window, between one thing and the next, before the bento came. Czech goes into his head now and comes out meaning, like water through a filter.
 
 “And if nothing comes?” says the man.
 
@@ -255,7 +255,7 @@ He lets him.
 
 Beru brings Himeno home by the hand.
 
-He's taken the gloves off and put them in a pocket he doesn't have, and he's come back to the phone box, and he's opened the door, and he's stood there, tall and black and courteous, with one hand held out, palm up. In the evening light, on a street with a body on it.
+He's taken the gloves off, and folded them, and put them away in the King's own keeping, next to the watering can, and he's come back to the phone box, and he's opened the door, and he's stood there, tall and black and courteous, with one hand held out, palm up. In the evening light, on a street with a body on it.
 
 Himeno looks at the hand for a long time.
 
@@ -379,17 +379,127 @@ Himeno stares at her.
 
 Then she starts to laugh again. Properly this time. Helplessly. With tears coming out of both eyes, the old one and the new one, into her tea. She laughs until she has to put the cup down on the floor, and Makima takes it from her before it spills, and Himeno puts her face down on her own knees and laughs and cries at once, in the hall, with three dogs on her and the head of Special Division 4 on one side and the attaché on the other.
 
-Mau looks at Makima over the top of Himeno's head.
+When she's finished she wipes her nose on her cardigan. And then, without any warning, she puts out both arms and gets hold of the pair of them.
 
-Makima looks back at him.
+She isn't careful about it. She has Makima round the neck with one and Mau with the other, and she hauls, until their heads knock together over her collarbones and there's tea on the boards.
+
+“I had change for one call,” says Himeno, into somebody's hair. “I stood there and I thought, they'll have it off the hook. I'd have it off the hook. I thought, well, that's that, then.” ᴴⁱ
+
+Mau can see Makima's face. It's squashed against a cardigan, about an inch from his own. She's got the look of a cat that's been picked up by a child. She doesn't struggle. He feels her wait for it to be over, politely; and then he feels her stop waiting.
+
+Himeno's laughing is done, but her hands haven't heard. One of them's rattling against his shoulder blade. The other must be doing it on Makima's back, because Makima reaches up behind herself and finds it, and takes it down, and holds it on her knee in both of hers. She holds it quite hard. She looks at it as if it were a telephone that was about to stop ringing.
+
+It takes a while. They all sit there.
+
+Over the top of Himeno's head, Makima looks at him.
 
 Down the link it's very quiet, and very sure. The drawer. The one from Wednesday. She opened it again, just now, while the kettle boiled, without any fuss, and checked that Himeno was still in it. She is.
 
 * * *
 
-Himeno sleeps on the white sofa.
+There's some of the woman on Himeno's dress.
 
-Makima makes it up herself, with sheets from the cupboard and the spare pillow and a blanket though it's warm, and Himeno lies down on it in one of Makima's nightdresses, which is too long for her, and the three dogs get up onto the sofa with her and arrange themselves round her legs, and she's asleep in ten minutes. She sleeps with one hand hanging off the edge of the sofa, on the old dog's back.
+She finds it in the bedroom mirror. It's on the shoulder, by the strap, and it isn't big. It's about the size of a coin. She'd come in here quite steadily. Makima had said *let's get you out of that*, and she'd said *yes, boss*, and walked down the hall with the grey dog, and now she's looking in a mirror with a tie hanging off it, and there's a small dark spot, with one hair in it.
+
+“Is it on me?” says Himeno. “Is it on *me*?” ᴴⁱ
+
+“It's on the dress.” Makima takes her by the shoulders and turns her round to face the bed. “Hold still.” ᴹᵏ
+
+The zip goes down. The dress goes down after it. Makima hooks it off the floor with one bare foot and sends it under the wardrobe, like somebody scoring a goal.
+
+“Beru can burn it,” she says. ᴹᵏ
+
+So Himeno's standing there in her underwear. It's the black, with the lace, on top, and something with strawberries on it below, because it's a Saturday and she'd only gone out for cigarettes. Her arms have come up in goose pimples. There's a cut blouse folded on the chair, as neat as a letter; that's Kobeni's. There's a hairbrush on the bed. It comes to her that Kobeni must have stood on this exact rug.
+
+She doesn't do well with quiet. She never has. When it gets like this, something in her goes to the cupboard where the jokes are and takes down whatever's at the front.
+
+“You know,” she says, “if you two wanted me to come to bed with you, you could have bought me dinner first.” ᴴⁱ
+
+She waits for it. There's a look. Everyone's got one. Aki shuts his eyes. Kobeni goes the colour of a fire engine. Mau looks at a wall, and you can see him being amused at it.
+
+Makima is going through a drawer. She stops, and thinks about it. She gives it exactly as much thought as she'd give a request for leave.
+
+“You haven't earned that yet,” says Makima. ᴹᵏ
+
+She goes back to the drawer.
+
+Himeno opens her mouth.
+
+There isn't anything in it. She has a look. She's got twenty years of these, she could go all night, she once made a priest leave a bar. She stands on a rug in her strawberries with her mouth open, and all she can hear is the one word, going round like a coin in a basin. *Yet*.
+
+She looks at the back of Makima's head for the joke. You'd look for a light switch like that, in somebody else's bathroom. It isn't by the door.
+
+“What would I have to—” says Himeno, and hears it, and shuts her mouth so fast that her teeth click. ᴴⁱ
+
+Makima turns round. She's got a nightdress over her arm.
+
+“Try this,” she says. ᴹᵏ
+
+* * *
+
+It's white cotton. It comes down past Makima's knees. On Himeno, who's got seven centimetres on her, most of them leg, it's hardly a shirt, and it won't do up.
+
+Makima has a go at it. She starts from the bottom, very businesslike, and she's fine as far as the ribs. Then she stops. She gets the two edges in her fingers and pulls them towards each other. They come to within about a hand's breadth.
+
+“Breathe out,” says Makima. ᴹᵏ
+
+“I have breathed out.” ᴴⁱ
+
+“Breathe out more.” ᴹᵏ
+
+Himeno breathes out until she sees spots. Makima gets a button into a hole. She takes her hands away and steps back to see. The two of them look down at it. It's sitting right in the middle, all by itself, with the cotton pulled into a star round it, and it's turning, very slowly, on its thread.
+
+It goes off like a cork. It hits the mirror. They listen to it roll under the bed.
+
+Makima looks at the place it left. And then she looks at what did it. She takes her time. She tips her head over to one side, and then to the other, as she does with a map. She looks down the front of her own red shirt, for comparison, and she looks back up.
+
+“Where do you *keep* them?” she says. “You've worked for me for three years.” ᴹᵏ
+
+“In a suit,” says Himeno, weakly. ᴴⁱ
+
+“It's like trying to shut a drawer.” She pokes the cotton with one finger, in the spirit of science. “He'll have known. He'll have seen you walk in at that door every morning, and he never said a word about it.” ᴹᵏ
+
+“I can hear you,” says Mau's voice, from the kitchen. ᴹ
+
+“You're not supposed to be listening,” says Makima. ᴹᵏ
+
+“I'm washing cups.” ᴹ
+
+It starts somewhere under the strawberries. It gets up as far as Himeno's ribs, where the nightdress is, and another button goes. She has to sit down on the bed. She's got both hands over her face and she's howling, she can't get her breath, and it isn't the kind she did in the hall, with a hole in the bottom of it. It's only funny. There's a person in a football shirt on her knees on the floor, with her cheek on the boards, feeling about under a bed, and it's *Makima-san*, and she's saying in a cross, muffled voice that those were French.
+
+* * *
+
+She goes into his side of the wardrobe, after that.
+
+“He's got shoulders,” says Makima. “It'll go round.” ᴹᵏ
+
+It does go round. It's a grey one, soft, with a frayed collar. There are some shorts with a string in them that you can pull as tight as you want. Himeno puts her arms in the sleeves, and it smells of soap, and dog, and quite a lot of somebody, and she thinks, *oh, I see*, without knowing what it is that she's seen.
+
+“Did Kobeni get this one?” ᴴⁱ
+
+“Kobeni had the blue.” Makima has come round in front. She's doing up the collar, and then she's undoing it again. “You can't have the blue. It's hers.” ᴹᵏ
+
+And that's when it happens.
+
+Himeno will try to tell it to herself later, on the sofa, and not be able to. It isn't much. Makima's got hold of her by the two points of a collar and she's looking at it, not at her. And something warm comes up in Himeno. It comes from underneath. It's very fond. It's *pleased*; it's like having been to the shops and got everything on the list, and put it away, and shut the cupboard, and then opened it again for another look. It goes all the way through her, right to the ends of her fingers.
+
+She had a needle an inch from her neck an hour ago. She's got no shoes on. There isn't a reason in the world for her to be feeling like that.
+
+It's as if she'd put her hand in her pocket and found somebody else's keys.
+
+She looks up at the rings in those eyes. She ought to mind it. She's always said that if anything of that woman's ever got into her she'd know, and she'd scream the place down. She stays where she is and waits for the scream.
+
+It's really very warm.
+
+“What?” says Makima. ᴹᵏ
+
+“Nothing,” says Himeno. “You've got a thread.” ᴴⁱ
+
+* * *
+
+She sleeps on the white sofa.
+
+Makima makes it up herself, with sheets from the cupboard and the spare pillow and a blanket though it's a hot night. Himeno lies down on it in his grey shirt and his shorts, and the three dogs get up after her and arrange themselves round her legs, and she's asleep in ten minutes. She sleeps with one hand hanging off the edge, on the old dog's back.
 
 At midnight Makima goes and looks at her. Stands in the doorway of the living room in the dark, looking. Then comes back to bed.
 
@@ -458,6 +568,80 @@ Makima starts to laugh. Silently. Into his neck. Shaking with it.
 “And you're mine.” ᴹᵏ
 
 “I'm yours.” ᴹ
+
+She lies on him. She doesn't go to sleep. He can feel her not doing it.
+
+“I said something to Himeno,” she whispers. ᴹᵏ
+
+“I was washing cups.” ᴹ
+
+“You were not.” She walks two fingers up his breastbone. “She thought that I was joking.” ᴹᵏ
+
+“Were you?” ᴹ
+
+She gives it some thought. On the sofa, through the wall, somebody sighs and a dog sighs after her.
+
+“I wasn't, when I said it,” says Makima. “I was looking for a nightdress. Then I heard what it was.” The fingers have got as far as his collarbone. They turn round and come back. “They've been so *good*, Mau. Kobeni did that with the car. And Himeno stood in that box, with that woman's hand on the door, and I said to tell me what she was going to buy, and she told me. She got as far as the beer. I thought, I'd like to give them something. So I went through what I've got, that's nice. And it's you.” ᴹᵏ
+
+He can't laugh. There's a wall.
+
+“You can't give me away,” he says, when he's able to. ᴹ
+
+“I know I can't. I went off it at once.” He can feel that she did; he can feel the claws come out just at the idea. And under that he can feel her go back to it, and walk round it, with her hands behind her. “I might let them *look*,” says Makima. “Some day. I might like to see their faces. I don't know. You'd have seen it in there anyway, so I'm telling you. What do you think?” ᴹᵏ
+
+It's a real question. She's got her chin on her hands, waiting for the answer.
+
+He thinks about Kobeni on a rug with her arms at her sides. He thinks about the grey shirt, and somebody else's keys.
+
+“I think that they'd do it if you told them to,” says Mau. “Both of them. I think they'd do it if you only looked as though you'd like it.” ᴹ
+
+“Yes,” says Makima. She says it happily; and then she hears what he's said. ᴹᵏ
+
+“So I wouldn't know,” he says. “If they wanted to. Nor would you. Kobeni's never said no to anybody in her life. And there's some of you in Himeno. You felt that get across, with the collar.” ᴹ
+
+She's gone rather still on top of him.
+
+“I did,” she says. “I didn't push it. It got out.” ᴹᵏ
+
+“I know you didn't.” ᴹ
+
+“She *liked* it.” ᴹᵏ
+
+“She doesn't know if it was her that liked it,” says Mau. ᴹ
+
+Makima doesn't care for that. He feels her not care for it. She'd like it to be simpler; she'd like to open the drawer and have them both in there, and not have to ask the drawer. But she keeps hold of it. She looks at it for long enough that a clock strikes, somewhere down the hill.
+
+“You told me no,” she says. “Once. In July.” ᴹᵏ
+
+“Yes.” ᴹ
+
+“It was horrible.” She puts her cheek down on him. “I've still got it. I take it out, sometimes. Everybody else says yes, and I never know what's in it.” A breath. “I'd like to have one from Kobeni,” says Makima. “I wonder what it would sound like.” ᴹᵏ
+
+“*Eep*,” says Mau. ᴹ
+
+It very nearly finishes both of them. She has to bite the pillow. It's some time before it's safe to let go of it.
+
+“Say it, though,” she says, presently. Her voice has got small. ᴹᵏ
+
+“Say what?” ᴹ
+
+“You know what. You can see I want it. There's all that of hers in the next room, popping buttons, and I said *he'll have seen you walk in every morning*, and then I thought, well, he will have.” She lifts her head. Her hair's all on one side. “I can feel it perfectly well. It's going right through me. I want to hear it.” ᴹᵏ
+
+He could do it in the link and not wake a fly. He gets up on his elbows, so as to be nearer.
+
+“I see everyone,” says Mau, out loud. “I can't help it. I could tell you what they've all got in their pockets. There's one person that I look at. You're the one I'm in love with, Makima. There isn't a list.” ᴹ
+
+She listens to it right to the end. She even waits a bit after, in case there's any more.
+
+“All right,” she says. ᴹᵏ
+
+“What was it, then? That made you curious?” ᴹ
+
+“She went quiet.” She's settling. She's getting her knees where she likes them. “I said *yet*, and Himeno went quiet. I've known her three years, and I've never heard that before. I'd like to know what was in it.” ᴹᵏ
+
+“I think so would she.” ᴹ
+
+“Mm,” says Makima. It's nearly all breath. “I'll buy her dinner.” ᴹᵏ
 
 She falls asleep on him. He lies awake for a while, with her weight on his chest, and looks at Asagaya.
 

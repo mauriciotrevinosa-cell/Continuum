@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 17 — Not One Second
+## Chapter 18 — Not One Second
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 17
+**Reading order:** 18
 **Source episode:** S13E290
-**Continuity state:** Sunday 17 August, day one hundred and seventy-five, from eight in the morning to midnight. Breakfast for three: Himeno in Makima's nightdress at the counter, eating eggs he made, not talking about last night, then talking about it. At ten Mau takes her home through the shadows, straight into her own flat, past the police tape in her street; Beru goes too, in his gloves, and fixes the hinge on her door that's been loose since April. When Mau comes back Makima is waiting in the hall. The rule, her idea, said in the hall with the door locked: from now until they sleep he doesn't let go of her, not for one second, some part of him on some part of her; if he lets go he loses, and she gets whatever she wants. The shower, carried there still joined. Breakfast again, his second, her on the counter. At one Aki rings, about Asagaya, two bodies and a phone box, and she answers on the seventh ring because Aki doesn't ring seven times for nothing; Mau is inside her on the white sofa the whole call, and doesn't stop moving, and she tells Aki "Monday" with her voice perfectly level and then bites the arm of the sofa. She makes him pay for it at three: her work tie round his wrists, which he lets through, and her mouth, five times to the edge and five times not, "Who do you belong to?", "Bark." Then she rides him tied. At five she blindfolds herself with the same tie, because it would do nothing to him, and takes his eyes through the link and watches herself through them while he goes down on her. At seven, still on him, she telephones a furniture shop in Ginza that's open on Sundays and orders a sofa, long, soft, dark, for delivery to the third floor of Public Safety at eight tomorrow; she won't tell him why. The balcony at nine under a blanket, the city lit, silent. Midnight on their sides; he counted fourteen, hers. He doesn't let go all night.
+**Continuity state:** Sunday 17 August, day one hundred and seventy-five, from eight in the morning to midnight. Breakfast for three: Himeno in Mau's shirt and shorts at the counter, eating eggs he made, not talking about last night, then talking about it. At ten Mau takes her home through the shadows, straight into her own flat, past the police tape in her street; Beru goes too, in his gloves, and fixes the hinge on her door that's been loose since April, with a screwdriver off the shelf Mau lets him keep in the Inventory. Mau makes Himeno the promise he made Kobeni in Ueno: if you really need me, scream. He leaves Igris in her shadow. Beru sulks, remembers the tomatoes, calls her "my lady", and owes her one. When Mau comes back Makima is waiting in the hall. The rule, her idea, said in the hall with the door locked: from now until they sleep he doesn't let go of her, not for one second, some part of him on some part of her; if he lets go he loses, and she gets whatever she wants. The shower, carried there still joined. Breakfast again, his second, her on the counter. At one Aki rings, about Asagaya, two bodies and a phone box, and she answers on the seventh ring because Aki doesn't ring seven times for nothing; Mau is inside her on the white sofa the whole call, and doesn't stop moving, and she tells Aki "Monday" with her voice perfectly level and then bites the arm of the sofa. She makes him pay for it at three: her work tie round his wrists, which he lets through, and her mouth, five times to the edge and five times not, "Who do you belong to?", "Bark." Then she rides him tied. At five she blindfolds herself with the same tie, because it would do nothing to him, and asks him to show her what he sees; he gives her that and nothing else, because the whole of it would break her, and she watches herself through him while he goes down on her. At seven, still on him, she telephones a furniture shop in Ginza that's open on Sundays and orders a sofa, long, soft, dark, for delivery to the third floor of Public Safety at eight tomorrow; she won't tell him why. The balcony at nine under a blanket, the city lit, silent. Midnight on their sides; he counted fourteen, hers. He doesn't let go all night.
 
 *When: Sunday, August 17, 1997. The flat, and for ten minutes, Himeno's flat in Asagaya. The second day of the weekend nobody gets them.*
 
@@ -13,7 +13,7 @@
 
 Himeno eats three eggs.
 
-She sits at the counter in one of Makima's nightdresses, which comes down to her shins and has to be held up off the floor when she walks, with her hair in a knot on top of her head and her face scrubbed, and eats three eggs he made her, soft, the way Makima likes them, and two pieces of toast, and drinks two cups of coffee, and doesn't say a word about last night.
+She sits at the counter in Mau's grey shirt and a pair of his shorts, with the string pulled tight and tied in a bow, with her hair in a knot on top of her head and her face scrubbed, and eats three eggs he made her, soft, the way Makima likes them, and two pieces of toast, and drinks two cups of coffee, and doesn't say a word about last night.
 
 Makima sits on the counter beside the stove, in the red shirt, with her feet on his hip. She doesn't say anything either.
 
@@ -53,23 +53,117 @@ Not on the train. Her street's still full of police; he can see them, from the k
 
 The shadow under the shoe rack opens.
 
-They come out in her flat in Asagaya, in her own kitchen, under her own table, which is too low to stand up under, so they have to crawl out. Himeno starts to laugh on her hands and knees on her own kitchen floor in Makima's nightdress, and can't stop.
+They come out in her flat in Asagaya, in her own kitchen, under her own table, which is too low to stand up under, so they have to crawl out. Himeno starts to laugh on her hands and knees on her own kitchen floor in a man's shorts, and can't stop.
 
 Beru comes too. In his gloves. He comes up out of the shadow under her sink and stands in her kitchen, tall and black and bowing, and Himeno stops laughing and looks at him.
 
 He looks at her front door. At the hinge on it, the top one, which has been loose since April and which squeaks every time she comes home.
 
-He goes and fixes it.
+It pains him. You can see it. He puts one hand out flat in the air beside him, as if there were a shelf, and there is; Mau lets him have a shelf. It's in with everything else the King owns, between ten tonnes of rice and a glacier, and it's got a watering can on it, and secateurs, and a trowel, and two pairs of spare gloves, ironed. He takes down a screwdriver. He takes the hinge off and looks it over and puts it back, with longer screws, out of a jam jar with a label. He tries the door. It doesn't squeak.
 
-He takes a screwdriver out of a pocket he doesn't have and takes the hinge off and looks at it and puts it back with longer screws from somewhere, and tests it, and it doesn't squeak. Then he bows to Himeno again, and goes back down into the shadow under the sink.
+He bows to it, slightly. It's possible that he's bowing to Himeno, and she's in line with it.
 
-Himeno looks at the door for a long time.
+Himeno's sitting on the floor with her back against the sink. She's got her chin on her knees. She looks at the door for a long time.
 
 “He's nicer than most men I've dated,” she says. ᴴⁱ
 
 “He's nicer than most men,” says Mau. ᴹ
 
-She looks at him. Then she puts her arms round him, quickly, hard, in her kitchen, in Makima's nightdress, and lets go before he can do anything about it.
+“He wipes his feet.” She rubs her eyes with the heel of her hand. “He ate a *head*. And then he wiped his feet, on my mat.” ᴴⁱ
+
+Mau sits down on the floor as well. The kitchen isn't big enough for the three of them; Beru folds himself up by the stove, with the screwdriver across his knees, and tries to be the size of a chair.
+
+Out in the street a policeman is talking into a radio. She's listening to it. She isn't laughing any more. He watches her look round at the flat: the lock, the window over the sink, the other window. She's adding up.
+
+“I told Kobeni something, in March,” he says. “There's a teahouse in Ueno. I'd like to tell you too.” ᴹ
+
+“Is it about the birds?” ᴴⁱ
+
+“If you need me,” says Mau, “if you really do, scream. Don't look for a telephone. You don't need a coin. Wherever you are. And I'll come.” ᴹ
+
+Himeno's got a joke ready, about the neighbours and her screaming. He sees it come all the way up to her teeth. He sees her look at it and put it back.
+
+“You came anyway,” she says. “I didn't scream. I said I'd got sixty yen.” ᴴⁱ
+
+“I was already looking. I generally am.” He turns his hand over on his knee. “It's not for me. It's for you to have.” ᴹ
+
+She doesn't say anything. She nods, a few times. She's got hold of the bow on the shorts, and she's pulling one end of it out, slowly, and tucking it back in.
+
+“And I'd like to leave somebody with you,” says Mau. “In your shadow. If you don't mind it. He won't come out unless he's wanted.” ᴹ
+
+Beside the stove, a pair of antennae go up like a dog's ears.
+
+* * *
+
+Beru has already got his gloves off the shelf.
+
+He's drawn himself up. He's bumped his head on the lamp. It's plain from the way he's looking round the kitchen that he's working out where things will go; there's a sill over the sink that gets the sun until two.
+
+“Igris,” says Mau. ᴹ
+
+The gloves stop in the air.
+
+There isn't a sound. Her shadow's lying on the lino beside her, with its chin on its knees. It gets longer, and it goes on getting up after she'd have stopped, and there's a knight in the kitchen. He's in black plate from his neck to his heels. He's got a plume the colour of a good wine, that goes back along the ceiling, and a sword as long as Himeno. He's so quiet that the tap sounds loud.
+
+He goes down on one knee. He does it without knocking over so much as a cup.
+
+“Oh my God,” says Himeno. ᴴⁱ
+
+“He can deal with nearly anything that comes through that door,” says Mau. “And if he thinks he can't, he'll tell me, and I'll be here before he's finished telling me. He doesn't talk.” ᴹ
+
+“He doesn't *need* to talk.” She's pushed her hair out of her face. She's forgotten that she's in a man's shorts, or else she's just remembered. “Look at him. He's out of a *book*.” ᴴⁱ
+
+From the corner there comes a small, dry click.
+
+“I only mean,” says Himeno. ᴴⁱ
+
+“I also,” says Beru, “have a cape.” ᴮᵉ
+
+Nobody knows what to say to that.
+
+“In the winter,” says Beru. He's looking at the hinge. “I do not wear it in the heat. It isn't practical. I had thought that, as I have already done the door—” The mandibles open, and shut. “But I see that a decision's been taken. I'm sure it was a very wise one. I'll get my screwdriver.” ᴮᵉ
+
+He's holding his screwdriver. He looks for it for some time.
+
+Igris turns his helmet, about the width of a finger. He looks at Beru. It's hard to say how a thing without a face manages to look like someone who's never lost a lady in his life; but he puts one gauntlet on the pommel of the sword, and leaves it there.
+
+Beru swells.
+
+“*Never once*,” he says, “have I—he had a *horse*, my King! Anyone can look well on a—” ᴮᵉ
+
+“Beru,” says Mau. “If you stay here, who's got the tomatoes?” ᴹ
+
+It goes out of him like air. Mau can see it: the balcony, and the row of pots, in this heat, and nobody there but Makima. She does mean to water them. She's got the can in her hand, often, and then she sees something down in the street.
+
+“There are four with flowers on,” says Beru, in quite a different voice. ᴮᵉ
+
+“I know.” ᴹ
+
+“The small one by the drain isn't strong. She needs turning.” He's put the gloves on. He's done it without noticing. He straightens up, as far as the lamp will let him; and he comes across the lino, and lowers himself in front of Himeno, right down, so that all those eyes are level with hers. She's got four hundred of herself in there, in a grey shirt. ᴮᵉ
+
+“My lady,” says Beru. ᴮᵉ
+
+She's heard him say it to Kobeni. She's heard him do it to Makima, every time, with the bow. She looks behind her to see who's come in.
+
+“If you are in danger, the knight will send word,” says Beru. “He's slow with a hinge. But he's honest. I'll hear it before the King does, because I'll be listening. And I'll come from the tomatoes, with the earth on my hands, and I will eat whoever it is.” ᴮᵉ
+
+Himeno's lips have gone in. It isn't a laugh that she's holding on to, or it's only one on the outside.
+
+“That's the nicest thing,” she says, and has to stop. “Nobody's ever said that to me.” She puts out her hand, and shakes his, glove and all; she does it properly, up and down. “You owe me a tomato, though. For not staying.” ᴴⁱ
+
+Beru considers this. He takes it extremely seriously. You can see him go along the row, pot by pot.
+
+“The second from the left,” he says. “On Thursday. If the weather holds.” ᴮᵉ
+
+He bows, and goes down into the dark under the sink, backwards, so as not to turn his back on her. The last thing to go is one green finger. It points at Igris. It points at the floor, by the hinge, where there's a curl of sawdust.
+
+After a moment, Igris bends down, in all that armour, and picks it up.
+
+* * *
+
+So there's only the hug left.
+
+Himeno gets up off the floor. She looks at Mau. She puts her arms round him, quickly, hard, in her kitchen, in his own shirt, and then she doesn't let go as quickly as all that.
 
 “Go home,” she says. “She's waiting. I can feel her waiting from here and I haven't even got the link.” ᴴⁱ
 
@@ -357,9 +451,11 @@ He doesn't tell her.
 
 He touches her with one fingertip. The hollow of her throat. She jumps. He draws it down, between her breasts, very slowly, round one nipple without touching it, round the other, and down over her belly. She's breathing fast before he's got to her navel, because she can't see where it's going.
 
-Then she opens the link and takes his eyes.
+“Show me,” she says. ᴹᵏ
 
-He feels her do it. She can't see; so she looks through him instead. Down at herself on the bed. At her own body in the gold light, with his hand on it. She sees what he sees. And he feels what it does to her, to be blind in her own body and see herself through his eyes at the same time.
+He knows what she means by it. He's thought about this before, and she's seen him do the thinking. She couldn't have all of it. It's eleven million people, and every leaf; it would go into her like a river into a cup. So he does it himself. He leaves Tokyo out. He leaves out the street, the dogs, and the far side of the bed. He looks at her, and at nothing else whatever, and he gives her that.
+
+He feels it get there. She's behind the black silk with her own eyes shut, and she sees a bed. She sees herself on it, in the gold light, with his hand on her. She sees what he sees. And he feels what it does to her, to be blind in her own body and look at it through him at the same time.
 
 She moans before he's done anything.
 

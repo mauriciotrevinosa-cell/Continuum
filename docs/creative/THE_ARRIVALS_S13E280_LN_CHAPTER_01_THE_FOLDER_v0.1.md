@@ -303,7 +303,7 @@ Roppongi: the bar's closed; the one with the peanuts has gone up to his room and
 
 Eight.
 
-He counts them again. Eight, in the city, where Mini Ciel lets him look. And past the edge of it, where she won't, the old man on a bench in Munich, and a boy in a fur hat somewhere he can't see, and four girls somewhere their teacher can reach and he can't.
+He counts them again. Eight, in the city, which is as far as he can go. There's a filter behind his eyes. Ciel made it, a long time ago, out of something like the mesh you'd put over a drain, and mended it in the spring, and it's called Mini Ciel because Noise said that it was small and it never let anything go by. It lets in eleven million people. It stops at the edge of the city, so that he can still hear himself. Past that there's an old man on a bench in Munich, and a boy in a fur hat somewhere he can't see, and four girls somewhere their teacher can reach and he can't.
 
 On his chest, Makima sighs in her sleep and holds on to the tag a little harder.
 

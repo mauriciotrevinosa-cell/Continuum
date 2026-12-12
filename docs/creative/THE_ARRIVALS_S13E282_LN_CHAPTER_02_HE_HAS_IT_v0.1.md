@@ -89,15 +89,15 @@ Then she turns her head in his lap, and moves one hand, and puts it flat on his 
 
 She leaves it there.
 
-She doesn't say *not yet* again. She doesn't have to. It's lying between them down the link, as plain as the hand on his chest: *if the little one in your head is what's keeping the drawer shut, she stays.*
+She doesn't say *not yet* again. She doesn't have to. It's lying between them down the link, as plain as the hand on his chest: *if that thing in your head is what's keeping the drawer shut, it stays.*
 
-**She stays,** he agrees. ᴹ
+**It stays,** he agrees. ᴹ
 
 **Good,** says Makima. ᴹᵏ
 
 She closes her eyes.
 
-Behind his, Mini Ciel, who has heard all of this, sits very still at the edge of the city and holds it, and doesn't say anything, and is—he can feel it—relieved.
+Behind his, the filter goes on holding the edge of the city. It doesn't know that anybody's been discussing it. Ciel does; she's been sitting on the arm of the sofa the whole time with her hands folded, being very interested in the river. She doesn't say anything. He can feel her breathe out.
 
 * * *
 

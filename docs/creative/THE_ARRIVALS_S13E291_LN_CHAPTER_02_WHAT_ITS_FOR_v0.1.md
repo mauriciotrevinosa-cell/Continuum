@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 19 — What It's For
+## Chapter 20 — What It's For
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 19
+**Reading order:** 20
 **Source episode:** S13E291
 **Continuity state:** Monday 18 August, day one hundred and seventy-six, from twenty past five to ten at night. The third floor empty, the door locked, the late light coming in through the cracked window. She shows him what the sofa is for. She has him sit on it, in the middle, and stands in the window and undresses for him slowly, everything except the tie and the black socks, while he watches with the eyes, which see her from every side at once. She kneels on the velvet astride him and makes him feel the nap of it under his palms one way and the other, and then rides him, slowly, in her own office, in the gold light, with her tie hanging between her breasts. At six the night guard walks the corridor; she doesn't stop, she slows, and makes him keep quiet while the footsteps pass the door. Then she kneels on the sofa facing its back, holding the top of it with both hands, with her cheek against the velvet and her eyes on the locked door, and he takes her from behind, and she wants it hard, and the sofa walks two inches across the floor. Afterwards, on their sides on it, under his jacket, at dusk: what it's for. "So I don't have to wait until we get home. So when you've been in the dark all afternoon building that thing, you can lie down. So I can lie down on you in my own office with the door locked and be yours where I'm everybody else's." The green shows nothing; she checks. They go home at ten. She leaves the tie on the arm of it, folded, for the morning.
 

@@ -1,23 +1,23 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 14 — The Shirt from Magny-Cours
+## Chapter 15 — The Shirt from Magny-Cours
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 14
+**Reading order:** 15
 **Source episode:** S13E288
-**Continuity state:** Friday 15 August, day one hundred and seventy-three, from half past nine to two in the morning. Home after Kobeni's street. She's wired; she can't sit still; she walks the flat with the dogs following her. He cooks, with what comes out of the Shop, because she wants to watch him do something with his hands that isn't holding still. She eats standing up. Then she disappears into the bedroom and comes out in the red team shirt he bought her at Magny-Cours in June, at the stall where he bought the caps, three sizes too big and that she's never worn out of the flat, and the black knee socks, and nothing else. He's on the floor with the dogs. She stands in the doorway and points at the rug in front of the sofa, and he goes to her on his hands and knees, across the living room, through the dogs, which think it's a game. She sits on the sofa and puts her feet on his shoulders and keeps him there, on his knees on the rug, and talks about Kobeni: the stair, the knife, the keys, "again." "I was proud of her." She's tasting the words. He kisses her knees while she talks. Then she uses the borrowed hand to pull him up by his tie and sits on him, in the shirt, slowly; a French film on the television with the sound down that neither of them watches. She comes with the shirt pulled up in her fists. Then she gives the hand back, properly, and asks him to hold her with all of his own. In bed, on their sides, facing, slow, with their foreheads together and no words at all until the end. The weekend starts: nobody hears from them until Monday.
+**Continuity state:** Friday 15 August, day one hundred and seventy-three, from a little before midnight to two in the morning. Kobeni is asleep two floors up. Makima came down the stairs wanting hers, and can't stand still for it; she walks the flat with seven dogs following her. Then she disappears into the bedroom and comes out in the same red team shirt she's had on all evening, the one he bought her at Magny-Cours in June, three sizes too big, and the black knee socks, and nothing else. He's on the floor with the dogs. She stands in the doorway and points at the rug in front of the sofa, and he goes to her on his hands and knees, across the living room, through the dogs, which think it's a game. She sits on the sofa and puts her feet on his shoulders and keeps him there, on his knees on the rug, and talks about Kobeni: the stair, the knife, the keys, "again." "I was proud of her." She's tasting the words. He kisses her knees while she talks. Then she uses the borrowed hand to pull him up by his tie and sits on him, in the shirt, slowly; a French film on the television with the sound down that neither of them watches. She comes with the shirt pulled up in her fists. Then she gives the hand back, properly, and asks him to hold her with all of his own. In bed, on their sides, facing, slow, with their foreheads together and no words at all until the end. The weekend starts: nobody hears from them until Monday.
 
 *When: Friday night, August 15, into Saturday, August 16, 1997. The flat. The start of the weekend.*
 
 * * *
 
-She can't sit still.
+She doesn't get it straight away, because she can't stand still for it.
 
-She comes in through the door and puts her bag down and takes her shoes off and walks into the living room and stands in the middle of it. Then she walks into the kitchen and stands there. Then back. The dogs, who were asleep in a heap by the balcony door, wake up one at a time and get up and start following her, from room to room, in a long hopeful line, the old one last.
+She's towed him as far as the living room by the front of his shirt. She's got her face turned up. And then something in her goes off again, and she lets go of the shirt and walks to the window, in her bare feet and that enormous red one, and looks out at Tokyo. She goes to the bookshelf and touches the spines of three books without taking any of them out. She goes into the kitchen and stands there. Then she comes back.
 
-He watches her from the hall.
+Tiramisu has come down after them, backwards, with the slipper, because it turns out to be easier that way. He drops it and falls in behind her. The others wake up and do the same, until there are seven of them going from room to room after her in a long hopeful line. The eighth's upstairs, on Kobeni's feet.
 
-She goes to the window and looks out at Tokyo. She goes to the bookshelf and touches the spines of three books without taking any of them out. She goes back to the kitchen. In the link it's like standing next to a bell that's been struck and is still ringing: a long bright hum, all through her, with nowhere to go.
+He watches from the hall. In the link it's like standing next to a bell that's been struck: a long bright hum, all through her, with nowhere to go. It must have been there the whole evening, under the buttons and the cuffs. She'd been giving it things to do.
 
 “Sit down,” he says. ᴹ
 
@@ -25,25 +25,11 @@ She goes to the window and looks out at Tokyo. She goes to the bookshelf and tou
 
 “Then talk.” ᴹ
 
-“I can't do that either.” She turns round in the kitchen doorway. “I want to watch you do something. With your hands. Something that isn't holding still.” ᴹᵏ
+“I can't do that either. I was all right while there was somebody to do up.” She turns round in the kitchen doorway. The pan's still on the stove behind her, scraped clean. She looks at his hands, with the sleeves rolled, and soy on one wrist. She's been looking at them since eight o'clock. “I had to stand there and be *nice*,” she says. “You cut that beef so thin I could see your fingers through it, and I had to stand there.” ᴹᵏ
 
-So he cooks.
+“You weren't that nice. You threw away her bra.” ᴹ
 
-* * *
-
-He opens the Shop on the counter and takes out what he wants, which turns out to be most of it: a piece of beef, marbled like stone, from a farm in Kobe the Shop learned about in May; spring onions; a block of tofu; mushrooms, three kinds; an egg each. The heavy iron pan she bought for him in March, which lives on the back of the stove and has never been used for anything else.
-
-He cooks sukiyaki. Slowly. On the stove, not the table, because she's standing.
-
-She watches his hands.
-
-She leans in the kitchen doorway with her arms folded and her shoulder on the frame, in her blouse with the tie pulled loose, and watches him slice the beef so thin the light comes through it. Watches him lay it in the pan. The sugar going in, and the soy, and the sound of it. Watches him crack the eggs into two bowls with one hand each, at the same time, without looking.
-
-The hum in her goes down. Not all the way. A little.
-
-She eats standing up. Leaning on the counter beside him, with the bowl in her hand, dipping each piece of beef in the egg and eating it straight from the pan as it's done, before he can put it in a dish. She eats faster than she ever eats. She eats half the pan.
-
-Then she puts the bowl down on the counter and licks the egg off her thumb, and looks at him.
+It doesn't get a laugh. She's thinking. He feels her arrive at it, and the hum goes down, not all the way.
 
 “Wait here,” says Makima. ᴹᵏ
 
@@ -53,21 +39,21 @@ She goes into the bedroom and shuts the door.
 
 He waits on the floor with the dogs.
 
-They've given up following her now that the door's shut. They've come to him instead, all eight of them, because he smells of beef, and they've piled onto him where he sits on the rug in front of the sofa with his back against it, and he's letting them. Tiramisu has his head in his lap. The grey one is lying across his legs. The old one is pressed against his side, with her chin on his knee, sighing.
+They've given up following her now that the door's shut. They've come to him instead, all seven of them, because he smells of beef, and they've piled onto him where he sits on the rug in front of the sofa with his back against it, and he's letting them. Tiramisu has his head in his lap. The grey one is lying across his legs. Somebody's elbow is in his stomach.
 
 The bedroom door opens.
 
-He sees her before it opens. He sees through it. He's seen her the whole time, in there, standing at the wardrobe, deciding. He saw what she took out. He saw her put it on. He's known for five minutes.
+He sees her before it opens. He sees through it. He's seen her the whole time, in there, standing in front of the mirror, deciding. He saw what she took off, and what she left on. He saw her go through the laundry for the socks. He's known for five minutes.
 
 It doesn't help.
 
 She comes and stands in the doorway of the living room.
 
-She's wearing the shirt from Magny-Cours.
+She's wearing the shirt from Magny-Cours. She's been wearing it since half past eight. She's had a dog sneeze on it.
 
-He bought it for her in June, at the circuit, at the same stall inside the gate as the caps, while she was busy being unbearable about the red one on her head. The German's team. The biggest one they had, because it was the only one they had left. She laughed at him and said *I'll never wear it*, and put it in her suitcase, and has never worn it out of the flat.
+It isn't the same shirt at all.
 
-She's wearing it now. It's enormous on her. It comes down to the middle of her thighs. The sleeves come past her elbows. The collar's slipped off one shoulder. Red, with a sponsor's name across her chest in big letters, and the prancing horse over her heart, and the German's number, five, down one side.
+He bought it for her in June, at the circuit, at the same stall inside the gate as the caps, while she was busy being unbearable about the red one on her head. The German's team. The biggest one they had, because it was the only one they had left. She laughed at him and said *I'll never wear it*, and put it in her suitcase. It comes down to the middle of her thighs. She's shaken the cuffs out, and the sleeves hang past her elbows. The collar's slipped off one shoulder. Red, with a sponsor's name across her chest in big letters, and the prancing horse over her heart, and the German's number, five, down one side.
 
 Under it, nothing. Below it, the black socks. The thin ones. Up to just under her knees. Yesterday's, still.
 
@@ -93,7 +79,7 @@ At the rug. In front of the sofa. Right in front of where she's going to sit.
 
 He goes to her on his hands and knees.
 
-He doesn't decide to. That's the strange part; it's like Kobeni and the stair. He's sitting on the floor with eight dogs on him, and she points, and he's moving, and he's moving on his hands and knees, across the living room, and the dogs think it's the best game that's ever been played in this flat.
+He doesn't decide to. That's the strange part; it's like Kobeni and the stair. He's sitting on the floor with seven dogs on him, and she points, and he's moving, and he's moving on his hands and knees, across the living room, and the dogs think it's the best game that's ever been played in this flat.
 
 They go with him. They bounce. They run in circles round him. Tiramisu gets in front of him and bows down on his front legs with his tail going, the way dogs do when they want you to chase them, and Mau goes round him, and Tiramisu barks once, delighted, and runs round in front of him again.
 
@@ -117,7 +103,7 @@ He stays.
 
 She talks about Kobeni.
 
-She doesn't plan to. It comes out of her the way the walking came out of her when they got home, because it has to come out somewhere. She sits back on the sofa in the shirt from Magny-Cours with her feet on his shoulders and her hands in her lap and talks, and he kneels on the rug with his hands on her ankles and listens.
+She doesn't plan to. It comes out of her the way the walking came out of her, because it has to come out somewhere. She sits back on the sofa in the shirt from Magny-Cours with her feet on his shoulders and her hands in her lap and talks, and he kneels on the rug with his hands on her ankles and listens.
 
 “The stair,” she says. ᴹᵏ
 
@@ -165,9 +151,11 @@ She says it as if she's trying the words in her mouth to see what they taste lik
 
 “I've been proud of you,” she says. “Every time. I didn't know it was something I could be about somebody else.” ᴹᵏ
 
-“She's yours,” he says. ᴹ
+“Ours,” he says. ᴹ
 
-“She's *yours*.” ᴹᵏ
+She narrows her eyes at him.
+
+“I hadn't finished looking at that when I said it,” says Makima. ᴹᵏ
 
 “You put her in the drawer. On Wednesday. I felt you.” ᴹ
 
@@ -322,6 +310,10 @@ Then she says it. The first words since the sofa.
 “Yes.” ᴹ
 
 “Nobody gets us,” she says. “Not until Monday. Not Kishibe. Not Hong Kong. Not anybody.” ᴹᵏ
+
+“There's one upstairs.” ᴹ
+
+“She isn't anybody,” says Makima. “She's in already.” ᴹᵏ
 
 She reaches over him without letting go and turns the telephone to face the wall.
 

@@ -40,7 +40,7 @@ Este registro recoge las correcciones que Mauri pasó a Claude sobre V90, las de
 - Kobeni se queda a platicar con Mau mientras cocina. Lo ve sonreír y puede hablar de la pelea y de cómo reaccionó sin pensarlo. Mau escucha y le reconoce lo que hizo. Kobeni ha tenido juego con Arai. Cuando necesita a alguien que la escuche o la proteja, le sale buscar a Mau. El flechazo puede empezar a verse en esa diferencia y en lo a gusto que se queda con él al verlo cocinar.
 - Makima se encarga de cambiarla. Ve la blusa cortada, ayuda a Kobeni a quitársela y le elige una de las camisas de Mau. Makima puede cambiarse delante de ella y ponerse la camisa de carreras de Magny-Cours. El parecido entre las dos es deliberado. Para Makima, vestirla, atenderla y arroparla tiene la familiaridad de cuidar a uno de sus ocho perros. En su cabeza la está premiando por algo que hizo bien. Kobeni puede quedarse cerca de Mau, con la camisa de él puesta, y aceptar que Makima la consienta.
 - Conservar el orgullo que Makima ya siente cuando ve a Kobeni defenderse. Puede hablar de ello con Mau en el capítulo. Si él la molesta con «Looking after your dogs?», Makima corrige con una palabra: **«Ours.»** El orgullo nace de lo que Kobeni hizo durante el ataque y de verla actuar por su cuenta, aun con el Infinity puesto.
-- Makima es quien la arropa. El lugar temporal que Mau hizo en el tercer piso queda disponible mientras arreglan la puerta. La visita y la cena deben enlazar con el resto de [*The Shirt from Magny-Cours*](../THE_ARRIVALS_S13E288_LN_CHAPTER_03_THE_SHIRT_FROM_MAGNY_COURS_v0.1.md) sin perder lo que ya ocurre entre Mau y Makima después en privado.
+- Makima es quien la arropa. El lugar temporal que Mau hizo en el tercer piso queda disponible mientras arreglan la puerta. La visita y la cena deben enlazar con el resto de [*The Shirt from Magny-Cours*](../THE_ARRIVALS_S13E288_LN_CHAPTER_04_THE_SHIRT_FROM_MAGNY_COURS_v0.1.md) sin perder lo que ya ocurre entre Mau y Makima después en privado.
 
 ## Caps. 16 y 17 · Himeno, la ropa y la guardia de Igris
 
@@ -77,3 +77,16 @@ Este registro recoge las correcciones que Mauri pasó a Claude sobre V90, las de
 - En la escena de la venda de [*Not One Second*](../THE_ARRIVALS_S13E290_LN_CHAPTER_01_NOT_ONE_SECOND_v0.1.md), Makima le pide que le muestre lo que está viendo. **Mau se lo comparte él mismo**, enfocado en ella. Makima recibe lo que Mau está mirando, no la carga completa de los Six Eyes. Mau la protege de recibir esa cantidad de información, que ella no podría aguantar de la misma manera sin RCT. La venda afecta sus propios ojos. El vínculo sigue abierto mientras ve desde la atención de Mau. Aplicar la misma continuidad a cuando ella mire desde sus ojos en otros capítulos, como en Hong Kong.
 - En [*The Prize*](../THE_ARRIVALS_S13E294_LN_CHAPTER_01_THE_PRIZE_v0.1.md), el juego que dice que Mau cierra el vínculo y lo vuelve a abrir se ajusta para conservarlo abierto. Mantener el encuentro, sus reacciones y el después. Revisar las frases que hacen parecer que un cambio de atención o de lo que Mau elige mostrar visualmente interrumpe los sentimientos que comparten.
 - **Makima puede acceder a habilidades de Mau.** El precedente en esta realidad es Sky Manipulation. Sky es una técnica maldita. La levitación de Frieren se hace con maná. Mantener ambas separadas. Las frases donde Makima hace aparecer algo del Shop necesitan mostrar de quién viene la acción y qué acceso está usando. El permiso de Beru para sus cosas sigue siendo su propio caso.
+
+---
+
+## Aplicado (Claude, 2026-12-12, con el verde de Mauri)
+
+V90 pasa a **27 capítulos**. *Ours* es el nuevo #14 y todo lo que sigue se recorre un número: *The Shirt from Magny-Cours* #15, *The Last Lap* #16, *My King* #17, *Not One Second* #18, *Eight O'Clock* #19, *What It's For* #20, *Back by Half Past Twelve* #21, *The Bed* #22, *Sleep* #23, *The Tape* #24, *The Prize* #25, *Twelve* #26, *Snow* #27.
+
+- **#12–#16:** Infinity neutral desde la sombra de Kobeni; Exchange; "You didn't come"; el hermano muere con Dismantle; *Ours*; la mañana siguiente. La pelea queda igual. Lo íntimo de *The Shirt* queda igual; solo cambió cómo entra.
+- **#17:** Himeno abraza a los dos; Makima la cambia; "You haven't earned that yet"; los botones; camisa y shorts de Mau; algo de Makima se le pasa a Himeno. Después de lo íntimo (sin tocar), la plática: Mau opina que las dos dirían que sí a cualquier cosa que Makima quisiera y que así nadie sabría qué hay en ese sí.
+- **#18:** la promesa de gritar, Igris, Beru y los tomates, el estante en el Inventory. En la venda, Mau le muestra solo lo que él mira.
+- **#25:** el juego de cerrar el vínculo queda como única vez. A ella no le gustó el principio. No se repite.
+- **Mini Ciel** es un filtro sin emociones (#1, #4–#7, #9). Funeral en #9. La sombra de Narita grita antes de deshacerse y se vuelve a levantar.
+- **La mesita:** Mau repasa la lista de Arai y la va tachando (#10, #12, #19, #23, #27). Monarch's Domain ya estaba desde la celda: se prende y se apaga, y Makima es la primera en verle los ojos violeta.

@@ -255,9 +255,7 @@ Not in the city.
 
 That's the first thing. He knows where all of them are, all the time; it's the one thing that never goes quiet. This one wasn't in the city. It was at Narita, in Chiba, past the edge of what the eyes can see, where he put it on Thursday on the road in from the airport, to watch who came in.
 
-It's not there now.
-
-He reaches for what it last saw. The shadows hold things; that's what they're for; when one goes, there's a moment, the last one, left on the thread like a smell on a coat. He reaches for it and gets it.
+It did what it was told. They've all got the same order: if something starts to take you to pieces, don't fight it, shout. This one shouted. It was already coming apart, and it stopped trying to hold itself together so that it could throw him everything it had in front of it. He gets it all in one lump, like a coat in the face.
 
 Cold. Not winter. A cold like a cellar, like the inside of something.
 
@@ -265,13 +263,15 @@ Hands. A great many hands. All of them reaching at once, from all sides, out of 
 
 And strings. Thin ones. Running back from every wrist, into the dark, the same way. Towards something he can't see, because it's past the edge, and the eyes stop at the edge, because something in his head holds them there.
 
-Then nothing. The thread's gone.
+Then nothing. There's a loose end, where there was a watcher.
+
+He can mend that. He's got the soldier's name; it's his, he can stand it up again on this bedroom floor in a minute, good as new, and it'll salute. What he can't get back is whatever came down that road after it stopped looking.
 
 * * *
 
 She's awake.
 
-She woke because he did. She's sitting up beside him in the dark with the sheet round her and her hair down, and she doesn't ask. She doesn't need to. She felt the tooth come out the same moment he did, and she felt him reach for the last thing on the thread, and she felt the hands.
+She woke because he did. She's sitting up beside him in the dark with the sheet round her and her hair down, and she doesn't ask. She doesn't need to. She felt it go off in him like a bell, and she felt the hands.
 
 “The old man on the bench,” she says. ᴹᵏ
 
@@ -289,7 +289,7 @@ She's quiet for a moment. He watches her think. The third floor, at two in the m
 
 “And you can't see any of what happens to them.” ᴹᵏ
 
-“Only the last thing. After.” ᴹ
+“Only what they shout. If they've got time.” ᴹ
 
 * * *
 
@@ -301,11 +301,11 @@ There isn't another way to say it, so he says it the plain way.
 
 He doesn't say the rest. He doesn't need to. It's there, laid out flat between them down the link, the way everything is now: the café, and the bench, and the boy on the pavement in the glass. The shadow under the bench that had one order and kept it. If the thing with the hands comes into the city, he'll see it. But it won't come into the city first. Careful ones don't. It'll stay past the edge and send its hands in, and pull the strings from somewhere he can't see, and he'll be standing in the middle of eleven million people watching hands come at the boy and not knowing whose they are.
 
-And the Domain. The thing that won the tournament on Friday at midnight, with Kobeni's hand all the way up. He can't build it without seeing further. He can't build half of what he'd need without seeing further.
+And there are Arai's two pages. There's the one that won the tournament, on Friday, at midnight, with Kobeni's hand all the way up. He can't open that without seeing what he'd be opening it over. He can't do half of what's on there without seeing further.
 
 She's quiet for a long time.
 
-Then she puts her hand on his chest. Flat. On the left. Over the cold heart. The way she did yesterday on the sofa, when she said *she stays*.
+Then she puts her hand on his chest. Flat. On the left. Over the cold heart. The way she did yesterday on the sofa, when she said *it stays*.
 
 He feels her not say it.
 
@@ -351,7 +351,7 @@ She doesn't turn the light back on.
 
 He lies back down, and she lies down on him, and puts her ear over the two hearts and her hand round the tag, and holds on to it so hard he can feel the edges of it through her fingers. He puts his hand on her back.
 
-Behind his eyes Mini Ciel sits at the edge of the city, holding it, small and quiet, and he feels her know. Feels her go very still and then, slowly, not still. Getting ready. Folding up what she can.
+Behind his eyes, something's ticking. It's a very small, neat sound. It's Ciel. She's in there in the dark with her sleeves pushed up, going round the filter, and trying the catches one by one to see that they'll come undone in the right order.
 
 He doesn't tell her what he's going to do with the link tomorrow.
 
@@ -359,7 +359,7 @@ He knew the moment she said *the whole time*. Whatever the drawer does to him wh
 
 And if she's feeling it, who's holding him.
 
-He lies there in the dark and holds her, and goes back to his other count. Ten, outside the city now. Eight, in it. One of them on a bench at a crossroads that isn't there any more, because the boy killed him yesterday in front of a pharmacy.
+He lies there in the dark and holds her, and goes back to his other count. Eleven, outside the city, when he's stood the one up again and sent it back down the road, a bit further from the kerb. Eight, in it. One of them on a bench at a crossroads that isn't there any more, because the boy killed him yesterday in front of a pharmacy.
 
 Seven, then. In the city.
 

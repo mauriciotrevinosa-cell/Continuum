@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 10
 **Source episode:** S13E287
-**Continuity state:** Thursday 14 August, day one hundred and seventy-two. The first day back. He wakes at five to her already awake, watching him breathe, with her hand on his chest counting; she won't let him get up until she's counted a hundred. She dresses in front of him on purpose: a skirt, not trousers, for the first time at work since March, and black knee socks, thin, from a drawer he's never seen her open; "So I can feel you through them." No glasses: they're still on the floor of the cell. Kobeni is waiting at the lift at eight with them in both hands, cleaned, in a handkerchief; she went down at seven to fetch them and didn't tell anyone. The third floor with its cracked windows. Makima keeps her feet in his lap under the desk all morning while she signs nine days of paper; he rubs them through the socks, and she doesn't look at him once. The Domain: he sits at the little table under the window apparently doing nothing for two hours, building it behind his eyes, and then, without noticing, starts muttering in a language nobody knows and making signs with his hands, and Himeno asks Makima if he's all right, and Makima says, "He's working." He hands Himeno a coffee from across the room with a hand that isn't there; she goes white and says "like Ghost," and then laughs, and then has to go to the toilet for a while; he lends her one of the hands for the afternoon, to hold her cigarette. A meeting with Aki at two: Makima makes Mau sit on the floor under her desk, out of sight, with her feet in his lap and his hands on her calves, and runs the whole meeting with her thighs pressed round his shoulders. Aki never knows. Division 2 in Nerima, a school, three hunters cornered: nobody asks, so he uses the new Stealth and sends shadows, which save all three and terrify them; one of them quits by evening. Denji gives Kishibe the notebook at the bus stop; Mau watches Kishibe read the page about the cell and not turn it for a long time. Lunch upstairs, door locked, she falls asleep curled in his lap in his chair. "I love you." At six she says, "Home. Now." In the car she keeps her feet in his lap and doesn't say a word, and down the link she's been thinking about one thing since five in the morning.
+**Continuity state:** Thursday 14 August, day one hundred and seventy-two. The first day back. He wakes at five to her already awake, watching him breathe, with her hand on his chest counting; she won't let him get up until she's counted a hundred. She dresses in front of him on purpose: a skirt, not trousers, for the first time at work since March, and black knee socks, thin, from a drawer he's never seen her open; "So I can feel you through them." No glasses: they're still on the floor of the cell. Kobeni is waiting at the lift at eight with them in both hands, cleaned, in a handkerchief; she went down at seven to fetch them and didn't tell anyone. The third floor with its cracked windows. Makima keeps her feet in his lap under the desk all morning while she signs nine days of paper; he rubs them through the socks, and she doesn't look at him once. The list: Arai's two pages, with a column for ticks. The Monarch's Domain, which won the tournament, turns out to be there already since Tuesday; he opens it for a breath and his eyes go violet behind the glasses, and Makima is the first to see; he can open it and shut it. Then he practises the words and signs, and without noticing starts muttering in a language nobody knows and making shapes with his hands, and Himeno asks Makima if he's all right, and Makima says, "He's working." He hands Himeno a coffee from across the room with a hand that isn't there; she goes white and says "like Ghost," and then laughs, and then has to go to the toilet for a while; he lends her one of the hands for the afternoon, to hold her cigarette. A meeting with Aki at two: Makima makes Mau sit on the floor under her desk, out of sight, with her feet in his lap and his hands on her calves, and runs the whole meeting with her thighs pressed round his shoulders. Aki never knows. Division 2 in Nerima, a school, three hunters cornered: nobody asks, so he uses the new Stealth and sends shadows, which save all three and terrify them; one of them quits by evening. Denji gives Kishibe the notebook at the bus stop; Mau watches Kishibe read the page about the cell and not turn it for a long time. Lunch upstairs, door locked, she falls asleep curled in his lap in his chair. "I love you." At six she says, "Home. Now." In the car she keeps her feet in his lap and doesn't say a word, and down the link she's been thinking about one thing since five in the morning.
 
 *When: Thursday, August 14, 1997. Home, then the third floor all day. A week since Kishibe opened the folder; nobody has made a second move since Saturday.*
 
@@ -217,15 +217,37 @@ She doesn't look at him once all morning.
 
 * * *
 
-At half past ten he starts the Domain.
+At half past ten he starts on the list.
 
-He doesn't decide to. He's sitting there with her feet in his lap and his thumbs moving on her calves and the whole of Japan going through his eyes behind the glasses, and he notices, the way you notice you're hungry, that he can see all of it now. Every shadow. Not just the ones in the city. Every shadow in the country, and past it, out over the sea. Every one of his soldiers in every one of them. Six and a half thousand, and the dark at the bottom of each, and the thing under the dark that came up into him on Tuesday and made him a king.
+Arai's copied it out. It's two pages, ruled, with a column at the end for ticks, and it's been lying on the little table under his hand since he sat down. He's sitting there with her feet in his lap and his thumbs moving on her calves and the whole of Japan going through his eyes behind the glasses, and he notices, the way you notice you're hungry, that he can see all of it now. Every shadow. Not just the ones in the city. Every shadow in the country, and past it, out over the sea. Every one of his soldiers in every one of them. Six and a half thousand, and the dark at the bottom of each, and the thing under the dark that came up into him on Tuesday and made him a king.
 
-And he thinks: *I can hold it all.*
+So he looks at the top of the first page. *A domain that makes the shadows stronger, all of them, everywhere they're standing.* It's the one that won. *Never tried*, it says, and a dash.
 
-So he starts.
+He'd thought that he would have to build it. He'd set aside weeks. And he reaches down for it, to see how it might go, and it's already there. It's been there since Tuesday. It only wants opening, like a hand.
 
-It isn't like building a wall. It isn't like anything he's built before. He reaches into the dark, the way Arise reaches, and instead of pulling something out of it he starts to give the dark a shape. A rule. *Here, everything of mine is more.* He lays it down in his head like laying the first line of a drawing, and the Six Eyes show him exactly where it goes: every shadow at once, the lines of it running out from him through all of them like roots through earth.
+He opens it.
+
+It's just for a breath. Nothing happens in the office. But from here to the sea six and a half thousand soldiers straighten their backs. He feels them do it. Every one of them's got more in him than he had a second ago, and they all turn their faces the same way, towards a little table under a window in Kasumigaseki.
+
+He shuts it again. It shuts as easily as it opened.
+
+Makima's pen has stopped.
+
+She's looking at him. She isn't looking at him through anything; it's the look you'd give a window if a light went on behind it.
+
+“Your eyes,” she says. ᴹᵏ
+
+“What about them?” ᴹ
+
+“They were violet,” says Makima. “All the way across. I saw it round the side of your glasses.” She's got her head over to one side. He can feel her heart. “Like *theirs*. And then they weren't.” ᴹᵏ
+
+She goes on looking for a bit longer, in case it comes back. Then she writes the date at the top of something.
+
+He takes his pencil and puts a tick. It looks very small there, at the top of two pages. So he goes down the column to see what else there is, and stops at one that says *half*, nearly all of them say *half*; and he thinks, well, I'm sitting here.
+
+*Words. Said out loud before you do a thing, so it comes out stronger.* *Signs with the hands.*
+
+He's seen it done. He knows how it went. He starts to go through it, in his head, to find out which half he's got.
 
 From the outside, he's sitting perfectly still with his hands on her legs.
 
@@ -273,13 +295,15 @@ Down the link Makima is laughing. Silently, enormously, the whole of her, withou
 
 “How far did you get?” she says. Out loud. To the page. ᴹᵏ
 
-He checks.
+He checks. It's all there, from one end to the other. He could say it backwards. He's fairly sure that he did. He gets his pencil out from under her foot and puts another tick.
 
-The first line is down. A thin root of it, running out through every shadow from here to the coast, holding. It isn't a Domain yet. It isn't anything yet. But it's there, and it'll be there tomorrow, and the next line will go on top of it.
+“Two,” he says. ᴹ
 
-“A tenth,” he says. ᴹ
+“Out of what?” says Himeno. ᴴⁱ
 
-“In two hours.” ᴹᵏ
+He turns the pages round to show her. She looks down the first, and then the second, and then she looks at the two ticks.
+
+“In two hours,” says Makima. ᴹᵏ
 
 “Two and a half.” ᴹ
 
@@ -395,15 +419,21 @@ She sits up. Takes his glasses off her own chest and unfolds them and puts them 
 
 “They always have.” ᴹ
 
-“Will yours?” ᴹᵏ
+“So did yours,” says Makima. “This morning.” ᴹᵏ
 
-He thinks about the first line of the Domain, running out through every shadow from here to the coast. About what it'll be when it's whole, and what it'll do to him when he opens it.
+He'd seen them too, round the edge of his own glasses, in the glass of the window.
 
-“When it's finished,” he says. “I think so.” ᴹ
+“Only while it's open,” he says. “I can open it and shut it.” ᴹ
+
+“And if you left it open?” ᴹᵏ
+
+He thinks about six and a half thousand backs, straightening. He thinks about how easily it went, and how it hadn't wanted to be shut, particularly.
+
+“Then I think they'd stay like that,” says Mau. “For good.” ᴹ
 
 Makima looks at him for a long moment.
 
-“Show me,” she says. “When it's finished. I want to be the first to see.” ᴹᵏ
+“Not without me,” she says. “If you ever do. I was the first to see it. I want to be the first to see it stay.” ᴹᵏ
 
 * * *
 
@@ -647,7 +677,7 @@ She doesn't say anything at first. She puts the cap on it, and lines it up with 
 
 Then she stands up and looks at him across the office.
 
-Down the link she's been thinking about one thing since five in the morning. Since the counting. Since he watched her put the socks on. Since his hands on her feet, and the Domain, and his head in her lap, and the forty minutes under her desk with her thighs round his head and Aki talking about glaziers.
+Down the link she's been thinking about one thing since five in the morning. Since the counting. Since he watched her put the socks on. Since his hands on her feet, and the violet, and his head in her lap, and the forty minutes under her desk with her thighs round his head and Aki talking about glaziers.
 
 She's been holding it all day. In the top-floor voice. Behind the face that gives orders. She's held it so well that nobody on the third floor has any idea, and now she's stopped holding it, and it comes down the link into him all at once, like a dam opening.
 

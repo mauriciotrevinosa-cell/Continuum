@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 21 — The Bed
+## Chapter 22 — The Bed
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 21
+**Reading order:** 22
 **Source episode:** S13E292
 **Continuity state:** Tuesday 19 August, day one hundred and seventy-seven, from six in the evening to three in the morning. They walk home for once; an August storm comes down halfway. A puddle across the whole pavement at the corner; she orders him not to move it out of the way for her and to carry her over it instead; he does, slowly; she says he did it too fast and makes him go back and do it again. The stairs of their building: she wants to be carried up three floors on his back that she could climb herself, and covers his eyes with her hands the whole way because she knows he doesn't need them. The radio in the kitchen, a slow song, and she hooks her leg over his hip in the middle of the dance and won't let him go; he dances half-carrying her through that song and the next and the next. "Look at me": the game of who looks away first; he never loses; she cheats with a kiss and says she won. She squeezes his cheeks in one hand until he says "yes, Makima" with his face squashed, and laughs the way she laughs at nobody else. Then, in bed, she shows him what she is: she locks her thighs round his waist with a Devil's strength, all of it, and it hurts, a little, the first thing in the world that ever has, and she's delighted; the bed doesn't survive the second round; the slats go, then a leg. They finish on the mattress on the floor among the wreckage, laughing. He rebuilds the bed with Construction at one in the morning, stronger, while she watches from the mattress wrapped in the sheet and tells him how. Ice from the Shop in her mouth, and her tongue cold on him. At three he wakes her because he dreamed something, because he promised: Power's pudding, a lake of it. She listens to the whole dream, seriously, and asks questions.
 

@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 23 — The Tape
+## Chapter 24 — The Tape
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 23
+**Reading order:** 24
 **Source episode:** S13E293
 **Continuity state:** Wednesday 20 August, day one hundred and seventy-eight, from half past six to two in the morning. The thing she recorded yesterday, alone in the office while he was in the tunnel: a cassette from the stationery cupboard, labelled in her office hand *DIV. 4 — PROCEDURES — 19/8*, which he'd have filed with the reports if she hadn't put it in his palm. She sits on the white sofa in one silk stocking and one fine knit one, and one black leather glove, and puts the tape in the player, and doesn't say a word; her voice on the tape gives the orders, with long silences in it, and he obeys yesterday's Makima while today's watches him. "Kneel." "Take off the glove. With your teeth." "Wait until I tell you." The silk foot, then the knit; he goes to the silk first, then stays on the knit, and she feels him change his mind and finds out it's the knit she likes him on. The gloved hand on his chin, the bare one on the back of his neck: which comes back first? He guesses both. Halfway through the tape, in one of yesterday's long silences, today's Makima loses patience with herself, presses Stop, and gives the rest in person. On the white sofa, then on the floor in front of it. In the bath after, the price of a kiss is the story of a scar; he tells the easy ones first, the straight cut and Beru's bite, and she goes straight to the ones he's skipping, and he tells her the belly. In bed: counting the rings in her eyes from an inch away; she blinks on purpose and he starts again, closer each time, until there's no distance left to count across.
 

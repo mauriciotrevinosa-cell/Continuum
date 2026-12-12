@@ -1,17 +1,17 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 15 — The Last Lap
+## Chapter 16 — The Last Lap
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 15
+**Reading order:** 16
 **Source episode:** S13E289
-**Continuity state:** Saturday 16 August, day one hundred and seventy-four, from seven in the morning to six in the evening. The weekend: the telephone faces the wall. She wakes at seven and the bed is empty and cold on his side, and she's out of it and in the kitchen doorway, naked, before she's awake, with her hand on the frame; he's at the stove making eggs with the dogs round his feet. She doesn't say anything. She crosses the kitchen and puts her arms round him from behind and her face between his shoulder blades, and stays there while the eggs burn. "Don't get up before me." "I was making you breakfast." "Don't." He turns the stove off and holds her on the kitchen floor until her heart slows; they make love there, slowly, on the floor of the kitchen with the dogs shut out, her on top, because she wants to feel he's there with all of her. Then the Hungarian Grand Prix: she set the video before they went to bed on Sunday the 10th, the night before the cell, and neither of them has remembered it since. They watch it now, in the afternoon, on the white sofa, the curtains drawn, her in his lap in the red shirt from Magny-Cours. The German on pole. Hill, in a car nobody expected anything of, passing the German and leading, lap after lap. Mau's driver behind them, waiting. Makima furious, then reluctantly delighted for Hill. Three laps from the end Hill's car starts to fail; on the last lap Mau's driver goes past him on the grass. Mau, who hasn't said a word in seventy-six laps, stands up with her in his arms. She finds out what it is to be glad because he's glad; it feels like the stair. In the evening Himeno telephones the flat, which she isn't allowed to do on a weekend, and gets the telephone facing the wall; she rings again. Makima lets it ring. Mau doesn't. He's already looking at Himeno's street.
+**Continuity state:** Saturday 16 August, day one hundred and seventy-four, from seven in the morning to six in the evening. The weekend: the telephone faces the wall. She wakes at seven and the bed is empty and cold on his side, and she's out of it and in the kitchen doorway, naked, before she's awake, with her hand on the frame; he's at the stove making eggs with the dogs round his feet. She doesn't say anything. She crosses the kitchen and puts her arms round him from behind and her face between his shoulder blades, and stays there while the eggs burn. "Don't get up before me." "I was making you breakfast." "Don't." He turns the stove off and holds her on the kitchen floor until her heart slows; they make love there, slowly, on the floor of the kitchen with the dogs shut out, her on top, because she wants to feel he's there with all of her. At nine Kobeni comes down the green stairs, having heard; there are new clothes on the bed for her, and she goes and stands on the rug and waits to be dressed. They take her home: Arai asleep against a new door with a hammer in his lap, and Kobeni walks into it. Then the Hungarian Grand Prix: she set the video before they went to bed on Sunday the 10th, the night before the cell, and neither of them has remembered it since. They watch it now, in the afternoon, on the white sofa, the curtains drawn, her in his lap in the red shirt from Magny-Cours. The German on pole. Hill, in a car nobody expected anything of, passing the German and leading, lap after lap. Mau's driver behind them, waiting. Makima furious, then reluctantly delighted for Hill. Three laps from the end Hill's car starts to fail; on the last lap Mau's driver goes past him on the grass. Mau, who hasn't said a word in seventy-six laps, stands up with her in his arms. She finds out what it is to be glad because he's glad; it feels like the stair. In the evening Himeno telephones the flat, which she isn't allowed to do on a weekend, and gets the telephone facing the wall; she rings again. Makima lets it ring. Mau doesn't. He's already looking at Himeno's street.
 
 *When: Saturday, August 16, 1997. The flat. The first day of the weekend nobody gets them.*
 
 * * *
 
-Sometime before six he slid out of her, slowly, an inch at a time, so as not to wake her, the way he'd fallen asleep inside her in the shirt from Magny-Cours with her leg over his hip. He kissed her shoulder. He went to make her breakfast.
+Sometime before six he slid out of her, slowly, an inch at a time, so as not to wake her, the way he'd fallen asleep inside her in the shirt from Magny-Cours with her leg over his hip. He kissed her shoulder. He went up the green stairs and fetched the old one down off Kobeni's feet, because she'd begun to say she wanted to go out. Then he went to make breakfast.
 
 She wakes at seven and his side of the bed is cold.
 
@@ -119,7 +119,89 @@ She sits on the counter beside the stove in his shirt from yesterday, the white 
 
 He doesn't say anything about it. He leans into it every time.
 
-They eat at the counter. She eats with one hand and keeps the other on his knee.
+* * *
+
+Kobeni comes down at nine.
+
+They hear her before they see her: the green stairs, one at a time, with a wait on each one. Then nothing. She's standing behind the door at the bottom. Mau, at the stove with the second lot of eggs, can see her through it, in his blue shirt and one sock, with her hand up to knock.
+
+She's had it up for a minute and a half.
+
+“Come in, Kobeni-chan,” says Makima. ᴹᵏ
+
+The door opens. Kobeni looks at the floor of the kitchen, and the wall of it, and the window. She looks at everything in there that isn't a person.
+
+“Good morning,” she says. “I slept really well. I only woke up just now.” ᴷᵒ
+
+Nobody's asked her.
+
+Makima is on the counter by the stove, buttoned into one of his shirts by a single button. She puts her head on one side.
+
+“The eggs burned,” she says. “Earlier.” ᴹᵏ
+
+“I smelled them,” says Kobeni. She hears herself. It starts at the neck of the shirt, and it goes up her like wine up a tablecloth. “I mean—I came down to see if—and then the dogs were all in the hall, so I thought, oh, they're—busy. So I went back up.” Her voice has nearly gone. “I looked at the clock for a bit.” ᴷᵒ
+
+“It doesn't go,” says Mau. ᴹ
+
+“No,” says Kobeni. “I noticed that.” ᴷᵒ
+
+There's a terrible pause. He turns the eggs over. He's having some trouble with his face.
+
+“*Good girl*,” says Makima. ᴹᵏ
+
+She means every bit of it. She's delighted. She slides down off the counter and goes over and gets hold of Kobeni by the shoulders, and looks her up and down, as if she'd been left out all night and might have shrunk.
+
+“Where's your other sock?” ᴹᵏ
+
+It's under the table. Tiramisu has it. He went back up for it at four in the morning, all by himself, and hasn't told anybody.
+
+They eat at the counter, the three of them. Makima eats with one hand and keeps the other on his knee. Kobeni eats with both, looking at her plate.
+
+* * *
+
+There are clothes on the bed for her.
+
+They weren't there last night. There's a blouse, and it's white, but a good one, with a round collar. A dark skirt. A new set of everything else, folded in tissue, in the right size. Kobeni stands in front of them in the door of the bedroom and does sums. It's ten past nine in the morning. The shops aren't open.
+
+“I asked him for them when you were asleep,” says Makima, behind her. “He was very good. He didn't look. I had to describe you.” ᴹᵏ
+
+“I've got clothes at home,” says Kobeni. ᴷᵒ
+
+“Yes,” says Makima, kindly. “I know you have.” ᴹᵏ
+
+Kobeni looks at the collar. It's got a tiny line of stitching round it, white on white, that nobody would ever see, unless they were standing as near to you as you'd stand to do up a button.
+
+Her hands are quite steady this morning. She could do this herself, in under a minute. She's the quickest there is.
+
+She goes and stands on the rug.
+
+She doesn't say anything. She's got her back to the door, so it's only the ears he can see from the hall, and they're crimson. She just stands there with her arms by her sides, and waits.
+
+It's very quiet in the bedroom. Makima hasn't moved. He's got a plate in each hand, and it comes into him so hard that he has to stop walking. It isn't proud, or it's only partly that. It's a person who's been throwing a ball for a dog, for months, along a beach; and has turned round to go home, and felt it put into her hand.
+
+“Arms,” says Makima, softly. ᴹᵏ
+
+* * *
+
+Arai's still there when they bring her back.
+
+He's asleep. He's sitting on the iron landing with his back against a brand-new door, and a hammer in his lap, and sawdust in his eyebrows. There's a blanket on him that he didn't bring. Power's inside on the spare futon. She came back at six because she'd left without finding out if the rice cooker did any other songs, and she'd taken the rice cooker with her, and it had to be explained to her that it couldn't sing in somebody else's house.
+
+Kobeni stops on the third stair. It creaks.
+
+She stands on it. She rocks her weight, a bit, from one foot to the other, and it goes *eek*, *eek*. She listens to that.
+
+“Leave that one,” she says to Mau. “Don't mend it.” ᴷᵒ
+
+“I won't.” ᴹ
+
+She goes on up. He sees her get to the landing, and bend down, in her round white collar, and pick the sawdust out of Arai's eyebrow. He doesn't wake. She smiles at him. It's a nice smile; she's fond of him, she's easy with him, it's the one she has for crackers and the rota.
+
+Then she looks back over the rail to say goodbye. She finds Mau at the bottom, in the sun, with his hand up.
+
+She'd had something ready to say. He sees it go clean out of her head.
+
+“Oh,” says Kobeni, to nobody, and goes in, and walks into the new door. ᴷᵒ
 
 * * *
 
@@ -259,7 +341,7 @@ And down the link, under the laughing, she feels it.
 
 What he feels. Coming up in him, all of it, simple, enormous, about nothing. About a car. And her, feeling it. Being glad, because he's glad. Not because of the race. She doesn't care about the race; her man came fourth. Glad because he is.
 
-She's felt it on the stair at Kobeni's, last night, glad because of someone else. She didn't know you could feel it about this. About somebody being glad over something stupid.
+She's felt it on the stair at Kobeni's, on Friday, glad because of someone else. She didn't know you could feel it about this. About somebody being glad over something stupid.
 
 It feels exactly like the stair.
 
@@ -303,7 +385,7 @@ She falls asleep at four with the book open on his chest.
 
 He doesn't move.
 
-Outside, Tokyo goes on. He sees it go on. All of it. He sees the man on Makima's carpet last night, downstairs now, in the room with the light that stays on, lying on his blanket with his eyes open. He sees Kobeni in her flat, sitting at her kitchen table with the new rice cooker, which she's put on again, on its own, for no reason, to hear the song. He sees Power asleep on Kobeni's futon, the second one, the one for her brother, with a bandage on her shoulder and her mouth open. He sees Aki at his kitchen table with a cigarette he isn't smoking. He sees Denji in the café on the corner of his street, at the counter, with a girl behind it, laughing at something he's said. He sees Kishibe in a bar.
+Outside, Tokyo goes on. He sees it go on. All of it. He sees a man in an office in Hong Kong ring a bar in Phoenix and let it ring. He sees Kobeni in her flat, behind her new door, sitting at her kitchen table in a round white collar with the new rice cooker, which she's put on again, on its own, for no reason, to hear the song. He sees Power asleep on Kobeni's futon, the second one, the one for her brother, with a bandage on her shoulder and her mouth open. He sees Aki at his kitchen table with a cigarette he isn't smoking. He sees Denji in the café on the corner of his street, at the counter, with a girl behind it, laughing at something he's said. He sees Kishibe in a bar.
 
 He sees the third American, the one who came through Yokota so nobody would count three, sitting in a car park on the edge of the base, in a rented car, not moving, with a telephone on the seat beside him that hasn't rung since Thursday.
 

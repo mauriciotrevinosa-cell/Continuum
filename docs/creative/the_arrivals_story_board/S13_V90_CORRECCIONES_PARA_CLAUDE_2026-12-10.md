@@ -646,7 +646,7 @@ Este archivo reúne los mensajes de Mauri y las propuestas de Chat sobre la revi
 >
 > En el 12 ajustaría la orden de **dejar actuar a Kobeni**. En el 13, la sombra le pone Infinity cuando los del Nissan suben. El cuchillo corta la blusa porque la protección empieza en la piel. Kobeni y Power conservan el combate, el Nissan y el «Again». También dejaría que Himeno le sostenga las manos en la escalera y que Denji vea cómo se quedan con ella. Luego Mau hace Exchange de verdad y va por Kobeni. [*At My Desk*](/C:/Continuum/docs/creative/THE_ARRIVALS_S13E288_LN_CHAPTER_01_AT_MY_DESK_v0.1.md:324) · [*Again*](/C:/Continuum/docs/creative/THE_ARRIVALS_S13E288_LN_CHAPTER_02_AGAIN_v0.1.md:524)
 >
-> Para cuadrar la noche, propongo que **Kobeni cene con ellos, se quede unas horas y elija volver cuando le arreglen la puerta**. Makima la invita a pasar la noche y la arropa cuando se queda dormida un rato. Así puede quedarse todo lo que necesite y la escena privada del sofá del 14 todavía ocurre en su lugar. Haría gourmet el sukiyaki de Kobe que ya existe en ese capítulo. El mismo plato permite conservar a Makima mirando las manos de Mau mientras cocina y darle a Kobeni un lugar en esa escena. [*The Shirt from Magny-Cours*](/C:/Continuum/docs/creative/THE_ARRIVALS_S13E288_LN_CHAPTER_03_THE_SHIRT_FROM_MAGNY_COURS_v0.1.md:14)
+> Para cuadrar la noche, propongo que **Kobeni cene con ellos, se quede unas horas y elija volver cuando le arreglen la puerta**. Makima la invita a pasar la noche y la arropa cuando se queda dormida un rato. Así puede quedarse todo lo que necesite y la escena privada del sofá del 14 todavía ocurre en su lugar. Haría gourmet el sukiyaki de Kobe que ya existe en ese capítulo. El mismo plato permite conservar a Makima mirando las manos de Mau mientras cocina y darle a Kobeni un lugar en esa escena. [*The Shirt from Magny-Cours*](/C:/Continuum/docs/creative/THE_ARRIVALS_S13E288_LN_CHAPTER_04_THE_SHIRT_FROM_MAGNY_COURS_v0.1.md:14)
 >
 >
 > The man from the Nissan put his foot on the first stair.
@@ -730,7 +730,7 @@ Este archivo reúne los mensajes de Mauri y las propuestas de Chat sobre la revi
 > Later, she fell asleep on the sofa with one cuff caught under her cheek. Makima drew a blanket up to her shoulder and folded the corner away from her mouth, the way she did for the old dog when it fell asleep with its nose in the covers.
 >
 >
-> En el 14 conservaría la conversación de Makima sobre lo orgullosa que está de Kobeni. Solo cambiaría la réplica sobre quién puede reclamarla, porque **«Ours»** ya apareció en la cocina. En el 18, Power todavía puede contar su versión del Nissan. Y el nombre que Makima subraya tiene que seguir siendo el mismo que reconoce en Hong Kong. [La conversación después de cenar](/C:/Continuum/docs/creative/THE_ARRIVALS_S13E288_LN_CHAPTER_03_THE_SHIRT_FROM_MAGNY_COURS_v0.1.md:154) · [El contacto de Hong Kong](/C:/Continuum/docs/creative/THE_ARRIVALS_S13E291_LN_CHAPTER_01_EIGHT_OCLOCK_v0.1.md:270)
+> En el 14 conservaría la conversación de Makima sobre lo orgullosa que está de Kobeni. Solo cambiaría la réplica sobre quién puede reclamarla, porque **«Ours»** ya apareció en la cocina. En el 18, Power todavía puede contar su versión del Nissan. Y el nombre que Makima subraya tiene que seguir siendo el mismo que reconoce en Hong Kong. [La conversación después de cenar](/C:/Continuum/docs/creative/THE_ARRIVALS_S13E288_LN_CHAPTER_04_THE_SHIRT_FROM_MAGNY_COURS_v0.1.md:154) · [El contacto de Hong Kong](/C:/Continuum/docs/creative/THE_ARRIVALS_S13E291_LN_CHAPTER_01_EIGHT_OCLOCK_v0.1.md:270)
 >
 > ### Caps. 16–17 · Himeno, la conversación en la cama e Igris
 >
@@ -1349,7 +1349,7 @@ Este archivo reúne los mensajes de Mauri y las propuestas de Chat sobre la revi
 >
 > ## V90 #14 · Makima cambia a Kobeni y Mau cocina
 >
-> Aquí ampliaría la apertura de la cena existente. Me quedo con el **sukiyaki de Kobe gourmet**, Mau cocinando y Makima mirándole las manos. Kobeni forma parte de la cena y Makima se encarga de cambiarla. El cuarto temporal del tercer piso les permite acompañarla y arroparla después. Cuando vuelven a casa, retoma el capítulo tal como está en el momento privado de Mau y Makima. [*The Shirt from Magny-Cours*](/C:/Continuum/docs/creative/THE_ARRIVALS_S13E288_LN_CHAPTER_03_THE_SHIRT_FROM_MAGNY_COURS_v0.1.md:14)
+> Aquí ampliaría la apertura de la cena existente. Me quedo con el **sukiyaki de Kobe gourmet**, Mau cocinando y Makima mirándole las manos. Kobeni forma parte de la cena y Makima se encarga de cambiarla. El cuarto temporal del tercer piso les permite acompañarla y arroparla después. Cuando vuelven a casa, retoma el capítulo tal como está en el momento privado de Mau y Makima. [*The Shirt from Magny-Cours*](/C:/Continuum/docs/creative/THE_ARRIVALS_S13E288_LN_CHAPTER_04_THE_SHIRT_FROM_MAGNY_COURS_v0.1.md:14)
 >
 > Makima took Kobeni to the bedroom and shut the door most of the way. She brought one of Mau's shirts out of the wardrobe and laid it on the bed.
 >

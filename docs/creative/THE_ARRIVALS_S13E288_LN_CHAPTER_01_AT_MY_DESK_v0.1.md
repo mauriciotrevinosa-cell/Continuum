@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 12
 **Source episode:** S13E288
-**Continuity state:** Friday 15 August, day one hundred and seventy-three, from twenty to ten to six in the evening. Forty minutes late. She lowers herself into her chair very carefully and smiles at the blotter. Division 2's three reports are waiting: the woman's one page and her transfer request, which Makima signs without comment; the man's four pages, most of them about the eyes. The floor has a name for the thing in the gym by lunchtime: the attaché's dark. Makima keeps the borrowed hand all day and uses it across the office, while Kobeni is in the room, while she's on the phone to the Ministry: his collar button, his tie, the back of his neck, the inside of his knee under the report. He can't do anything about it. She doesn't look up once. The Domain's second line goes down between eleven and one; nobody comes to the door this time. Lunch: she sits on the little table in front of him with her feet in his lap and eats from his tier, and the hand feeds him. At four Kishibe comes up. He doesn't mention the notebook. He says the two Americans who are left checked out of their hotel in Roppongi on Thursday night and bought a second-hand car for cash, and that the car has been parked on Kobeni's street since six this morning. "You'll be watching." "Always." "Then let her do it." He wants his people to stand on their own; he says so. He asks one question before he goes, to Mau, not to her: "Was it on purpose?" "Yes." "For them?" "Yes." He looks at Makima for a long moment and leaves. Makima, after: "He's deciding something." At half past five Power announces she's going home with Kobeni because Kobeni has a new rice cooker; Kobeni didn't know she'd invited her. They leave together at six. Mau watches the car on Kobeni's street. So does Makima, through him.
+**Continuity state:** Friday 15 August, day one hundred and seventy-three, from twenty to ten to six in the evening. Forty minutes late. She lowers herself into her chair very carefully and smiles at the blotter. Division 2's three reports are waiting: the woman's one page and her transfer request, which Makima signs without comment; the man's four pages, most of them about the eyes. The floor has a name for the thing in the gym by lunchtime: the attaché's dark. Makima keeps the borrowed hand all day and uses it across the office, while Kobeni is in the room, while she's on the phone to the Ministry: his collar button, his tie, the back of his neck, the inside of his knee under the report. He can't do anything about it. She doesn't look up once. Between eleven and one he goes back to the list: Simple Domain, the basket, and the one that lets a domain fall on you and not land; nobody comes to the door this time. Lunch: she sits on the little table in front of him with her feet in his lap and eats from his tier, and the hand feeds him. At four Kishibe comes up. He doesn't mention the notebook. He says the two Americans who are left checked out of their hotel in Roppongi on Thursday night and bought a second-hand car for cash, and that the car has been parked on Kobeni's street since six this morning. "You'll be watching." "Always." "Then let her do it." He wants his people to stand on their own; he says so. He asks one question before he goes, to Mau, not to her: "Was it on purpose?" "Yes." "For them?" "Yes." He looks at Makima for a long moment and leaves. Makima, after: "He's deciding something." At half past five Power announces she's going home with Kobeni because Kobeni has a new rice cooker; Kobeni didn't know she'd invited her. They leave together at six. Mau watches the car on Kobeni's street. So does Makima, through him. She reminds him of the older rule, that nobody dies, and he lays neutral Limitless on Kobeni's skin from the soldier in her shadow; her clothes are outside it, and she doesn't know. He doesn't send anything else.
 
 *When: Friday, August 15, 1997. The third floor. The day the floor learns what to call it.*
 
@@ -147,11 +147,11 @@ The hand pats his thigh. Twice. Like you'd pat a dog. And goes.
 
 * * *
 
-At eleven he does the second line.
+At eleven he goes back to the list.
 
-He doesn't decide this time either. He's waiting for it, a little, because she's got him so wound that he needs somewhere to put it, and the Domain is somewhere. He goes back into it the way you go back into deep water. The first line is still there, from yesterday. The root of it, running out through every shadow. He lays the second one down beside it.
+He's waiting for it, a little, because she's got him so wound that he needs somewhere to put it, and the list is somewhere. He props Arai's two pages against his teacup. There are three on the second page that belong together, and he's been leaving them, because they're dull. They're for when somebody else's domain comes down on your head. *Simple Domain.* *A basket, that you weave in your hands.* *A way of letting it fall on you and not land.* Anybody who does what he does ought to have had them years ago. It's like learning to swim after you've crossed the sea.
 
-It goes faster. He knows the shape now.
+So he learns to swim. The first one's a circle, no bigger than his chair. Inside it, nobody's rules hold but your own. He draws it, and lets it go, and draws it. Then the basket.
 
 The chanting starts at a quarter past. He can hear himself doing it, this time, from a long way off, the way you hear yourself talk in your sleep. His hand comes up off the report. The fingers fold. Thumb to second knuckle. A turn of the wrist.
 
@@ -161,11 +161,11 @@ The whole floor can hear it. It goes out under the door and down the corridor, l
 
 Makima signs things.
 
-Every so often, without looking up, she sends the hand across to touch the back of his neck, the way you'd touch someone to remind them you're still in the room. It doesn't stop the chanting. It doesn't stop the hands. But down in the dark, laying the second line, he feels it every time, a small warm pressure, and leans into it, and goes on.
+Every so often, without looking up, she sends the hand across to touch the back of his neck, the way you'd touch someone to remind them you're still in the room. It doesn't stop the chanting. It doesn't stop the hands. But down in the middle of it, with a thousand strands to keep in order, he feels it every time, a small warm pressure, and leans into it, and goes on.
 
-It goes down at a quarter to one. He comes up out of it with his hand in the air again.
+It comes right at a quarter to one. He comes up out of it with his hands in the air, a foot apart, and something between them that nobody could see, woven so close that light goes round it. He turns it over. He can't find a hole. He lets it go.
 
-“Two tenths,” he says. ᴹ
+“Five,” he says, and gets his pencil. ᴹ
 
 “You did it faster,” says Makima. ᴹᵏ
 
@@ -355,9 +355,31 @@ He watches the one who was asleep reach under the seat.
 
 Makima has her jacket on. She's standing by her desk with her bag on her shoulder, ready to go home, and she isn't moving. She's looking through his eyes. He can feel her looking.
 
-The shadow under Kobeni's front step has been there for months. He can feel it, in the dark under the stone, waiting, the way it's always waited. Ready.
+“Kishibe said let her,” says Makima. ᴹᵏ
 
-He doesn't send it anything.
+“I heard him.” ᴹ
+
+“Nobody dies,” she says. “We said that first. That one's older.” ᴹᵏ
+
+She says it lightly, the way you'd remind somebody about the milk. He can feel that it isn't light.
+
+“I know. I'll put Limitless on her. Neutral. Right against the skin.” He's already doing it. There's a soldier in Kobeni's shadow. It's lived there since March, and it goes where she goes, and all he has to do is lay the thing along the edge of her from underneath, as thin as breath on a window. Up the soles of her feet. Her knees. Her back. “She won't feel it. If she keeps still in it, nothing touches her.” ᴹ
+
+“She won't keep still.” ᴹᵏ
+
+“No,” says Mau. “So it's close. Her clothes are outside it.” ᴹ
+
+In the hallway of a building eleven kilometres away, Kobeni scratches the back of her neck, and looks at her fingers, and goes on up the stairs after Power.
+
+“And Power?” says Makima. ᴹᵏ
+
+He considers Power.
+
+“Power would notice,” he says. “And tell everybody.” ᴹ
+
+The shadow under Kobeni's front step has been there for months. It's a whole soldier, and it's awake, and it would like to be told.
+
+He doesn't tell it anything.
 
 “Home?” says Makima, very quietly. ᴹᵏ
 

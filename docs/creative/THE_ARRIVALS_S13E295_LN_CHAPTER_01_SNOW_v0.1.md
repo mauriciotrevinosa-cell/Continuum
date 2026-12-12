@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 26 — Snow
+## Chapter 27 — Snow
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 26
+**Reading order:** 27
 **Source episode:** S13E295
-**Continuity state:** Friday 22 August, day one hundred and eighty, from six in the morning to midnight. The first day of the breather: nobody comes. He washes the chocolate out of her hair in the shower, strand by strand, while she stands with her forehead on the tile and lets him; then she turns round and kneels and makes them twenty minutes late. At the office the floor is quiet in a way it hasn't been since the folder; the glaziers finish the last window. Lunch upstairs with the whole Division, because she says so, around the little table and on the green sofa, which nobody mentions. Himeno brings a travel brochure: New Zealand, the South Island, snow, a lake with mountains standing upside down in it. Everybody wants to go; Power wants to know if the snow is edible; Kobeni has never seen snow like that; Aki says nothing and reads the brochure twice. Mau looks at the photograph of the lake and something goes through him he can't place, warm, like the end of a dream, snow and water and her voice saying a word he can't hear; he puts it down and doesn't know why his hands are cold. Makima watches him look at it and says nothing, and turns the page for him. In the afternoon he thinks, for the first time, about how you'd ask somebody something when she can feel everything you do; he can't think it without her feeling him think it, so he thinks about the Domain instead, and lays the fifth line. At home: the red socks, on purpose, and her feet on him on the white sofa with the window open, until he's begging; then he carries her to bed and, because it's Friday and she asked him to on Thursday, sometimes, she lets him lead for one round of three. Midnight: "Was there something you wanted to ask me?" "No." "All right." She smiles in the dark. He sees it and doesn't yet know what it means.
+**Continuity state:** Friday 22 August, day one hundred and eighty, from six in the morning to midnight. The first day of the breather: nobody comes. He washes the chocolate out of her hair in the shower, strand by strand, while she stands with her forehead on the tile and lets him; then she turns round and kneels and makes them twenty minutes late. At the office the floor is quiet in a way it hasn't been since the folder; the glaziers finish the last window. Lunch upstairs with the whole Division, because she says so, around the little table and on the green sofa, which nobody mentions. Himeno brings a travel brochure: New Zealand, the South Island, snow, a lake with mountains standing upside down in it. Everybody wants to go; Power wants to know if the snow is edible; Kobeni has never seen snow like that; Aki says nothing and reads the brochure twice. Mau looks at the photograph of the lake and something goes through him he can't place, warm, like the end of a dream, snow and water and her voice saying a word he can't hear; he puts it down and doesn't know why his hands are cold. Makima watches him look at it and says nothing, and turns the page for him. In the afternoon he thinks, for the first time, about how you'd ask somebody something when she can feel everything you do; he can't think it without her feeling him think it, so he goes back to the list instead, and finishes the first page. At home: the red socks, on purpose, and her feet on him on the white sofa with the window open, until he's begging; then he carries her to bed and, because it's Friday and she asked him to on Thursday, sometimes, she lets him lead for one round of three. Midnight: "Was there something you wanted to ask me?" "No." "All right." She smiles in the dark. He sees it and doesn't yet know what it means.
 
 *When: Friday, August 22, 1997. The flat and the third floor. The first day of the breather between the first wave and the second.*
 
@@ -199,7 +199,7 @@ She doesn't say anything either.
 
 In the afternoon he thinks about asking.
 
-He doesn't know where it comes from. He's at his little table at three with the Domain waiting for him and the Division gone back downstairs and the office smelling of tempura, and the thought arrives, quietly, from nowhere, the way thoughts do when you're not watching the door.
+He doesn't know where it comes from. He's at his little table at three with Arai's two pages in front of him and the Division gone back downstairs and the office smelling of tempura, and the thought arrives, quietly, from nowhere, the way thoughts do when you're not watching the door.
 
 *How would you ask somebody something,* he thinks, *if she could feel everything you do?*
 
@@ -211,15 +211,15 @@ That's what he finds out. He can't think about it at all without her feeling him
 
 He doesn't know what *it* is. That's the strange part. He's planning something and he doesn't know what. He can feel her notice him reaching for it. He'd rather have something to ask before he asks it.
 
-So he thinks about the Domain instead.
+So he thinks about the list instead.
 
 * * *
 
-He lays the fifth line at four.
+He goes down to the shadows at four.
 
-It goes down faster than any of them. Not because it's smaller; it's bigger. Because he wants it to. Because he needs somewhere to put his mind that isn't the other thing, and the Domain is the biggest place he has.
+He's left a long row of them standing there since Wednesday with their hands out. He's been told not to go so far, and he's been told it by someone who lost the use of an arm over it; he goes as far as that, and then he goes further. Because he wants to. Because he needs somewhere to put his mind that isn't the other thing, and it's the deepest place he has.
 
-He goes down into the dark and lays it beside the other four, and the root of it goes out through every shadow in the country, and deeper, and the thing at the bottom of the shadows looks up at him again, the way it looked up yesterday, interested, pleased.
+He gives them all something. He's got so much. He goes along in the dark like a man emptying a house. And the thing at the bottom looks up at him again, the way it looked up on Wednesday, interested, pleased.
 
 The chanting starts. The hands come up.
 
@@ -227,7 +227,9 @@ He doesn't think about lakes once. Not for an hour.
 
 When he comes up out of it, at five, with his hand in the air, she's looking at him from her desk.
 
-“Five tenths,” he says. ᴹ
+He takes the pencil and puts a tick. It's the last on the sheet. He turns it over, on to its face.
+
+“That's the first page,” he says. ᴹ
 
 “Half,” says Makima. ᴹᵏ
 
@@ -265,9 +267,9 @@ He takes one foot in his hands. The cotton's thin and soft and warm from her ski
 
 His thumbs don't stop.
 
-“The Domain.” ᴹ
+“The list.” ᴹ
 
-“Before the Domain,” says Makima. ᴹᵏ
+“Before the list,” says Makima. ᴹᵏ
 
 He keeps his thumbs moving. Slowly. In the arch.
 

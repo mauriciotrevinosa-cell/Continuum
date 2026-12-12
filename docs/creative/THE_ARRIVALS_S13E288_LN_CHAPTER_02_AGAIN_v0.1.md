@@ -5,9 +5,9 @@
 **Volume:** 90
 **Reading order:** 13
 **Source episode:** S13E288
-**Continuity state:** Friday 15 August, day one hundred and seventy-three, from six to nine in the evening. Mau and Makima at the little table under the window on the third floor, in their jackets, holding hands, watching through his eyes. Kobeni's flat on the second floor: the new rice cooker plays its song; Power eats the pudding before the rice. The Americans come up the stairs at twenty to seven, the younger first, with a knife; the older waits on the landing below with a gun. Kobeni hears the third stair creak and is in the kitchen doorway before the door opens; she doesn't know how. The younger brother's knife goes past her four times, and her rice paddle doesn't miss. Power makes a hammer out of her own blood and hits him through the door, onto the landing, into his brother. The older one shoots; Power is hit in the shoulder and screams with outrage, not pain. Kobeni takes the younger one's car keys out of his pocket while he's down. The brothers run; the older one carries the younger to the Nissan, and the Nissan won't start, because Kobeni has the keys. The younger, who calls himself immortal, gets up off the street and comes back. Kobeni drives their own car into him. He gets up. "AGAIN!" says Power, from the window. Kobeni, crying, reverses, and does it again. Four times. The fourth time he doesn't get up. The older one runs into the dark between two buildings, and the dark stands up, and he's in Makima's office at a quarter past eight on his knees on the carpet with violet eyes on either side of him, alive. Makima asks who sent him, pleasantly, and doesn't make him; he tells her anyway. A name nobody's heard, from an office in Hong Kong, that isn't any government; the first thread of the underground. Mau never sends the shadow under Kobeni's step anything. Kishibe, at nine, on the telephone: "Well?" "She did it." "Good." Power's shoulder, Kobeni's hands, and the rice, which went cold.
+**Continuity state:** Friday 15 August, day one hundred and seventy-three, from six to nine in the evening. Mau and Makima at the little table under the window on the third floor, in their jackets, holding hands, watching through his eyes. Kobeni's flat on the second floor: the new rice cooker plays its song; Power eats the pudding before the rice. The Americans come up the stairs at twenty to seven, the younger first, with a knife; the older waits on the landing below with a gun. Kobeni hears the third stair creak and is in the kitchen doorway before the door opens; she doesn't know how. The younger brother's knife goes past her four times, and her rice paddle doesn't miss. Power makes a hammer out of her own blood and hits him through the door, onto the landing, into his brother. The older one shoots; Power is hit in the shoulder and screams with outrage, not pain. Kobeni takes the younger one's car keys out of his pocket while he's down. The brothers run; the older one carries the younger to the Nissan, and the Nissan won't start, because Kobeni has the keys. The younger, who calls himself immortal, gets up off the street and comes back. Kobeni drives their own car into him. He gets up. "AGAIN!" says Power, from the window. Kobeni, crying, reverses, and does it again. Four times. The fourth time he doesn't get up. The older one runs into the gap by the bathhouse, and Mau changes places with the soldier that's in it; the soldiers take the man to Makima's office, and Mau goes and sits down in the Nissan next to Kobeni. "You didn't come." He had: Infinity on her skin since before they touched the stairs, and only the blouse outside it. The keys, the rail and the car were hers. Makima uses Control on the older brother: a bar in Phoenix, a name in a building in Hong Kong, a price for Denji's heart and a bigger one for proof of whatever guards him. When he's got nothing left he starts on what he had for breakfast, and Mau's Dismantle takes his head off from the chair under the window, while Mau's hand is in Kobeni's hair. She doesn't find out. Power gets a pudding. The Division comes; Denji sees Kobeni's two fingers in the attaché's cuff. Arai will mend the door. Kobeni goes home with Mau. Kishibe, at nine: "There were two of them." "Were there?"
 
-*When: Friday evening, August 15, 1997. Kobeni's street, seen from the third floor of Public Safety through his eyes. The second American move, six days after the first.*
+*When: Friday evening, August 15, 1997. Kobeni's street, seen from the third floor of Public Safety through his eyes, and then from the passenger seat of a grey Nissan. The second American move, six days after the first.*
 
 * * *
 
@@ -69,7 +69,7 @@ Her hand tightens on his.
 
 The shadow under Kobeni's step has been there for months. It's there now. He can feel it, waiting, in the dark under the iron, close enough that the younger brother's foot passes six inches above it on the way up. It would take nothing. Not even a thought. A wish.
 
-He doesn't wish.
+He doesn't wish. She's got what he's laid on her skin. The rest of it's hers.
 
 He holds Makima's hand on her knee, at a little table, eleven kilometres away, and watches the younger brother put his foot on the third stair.
 
@@ -369,218 +369,252 @@ Doors are opening up and down the street. People in their summer clothes, in sli
 
 * * *
 
-The older brother is in the dark between the bathhouse and the next building.
+The older brother is in the gap between the bathhouse and the next building.
 
-He got there while the car was going backwards the second time. He's crouched against the bathhouse wall in the narrow gap, among the bins and the pipes and the smell of steam and soap, with his gun in his hand and his back to the brick, breathing hard, waiting for the street to empty so he can go the other way.
-
-He doesn't know what's in the dark with him.
-
-Mau does.
+He got there while the car was going backwards the second time. He's crouched among the bins and the pipes with his back to the brick and the smell of soap coming up through a grate beside his shoe, breathing through his mouth, waiting for the street to empty so he can go the other way. He left his brother on the pavement. He can still hear him being hit.
 
 **Now?** says Makima. ᴹᵏ
 
-She knows the answer. She asks anyway. She wants to hear him say it.
+**Now.**
 
-**Now,** says Mau.
+Mau puts down his tea.
 
-Mau stays at the table. The dark between the bathhouse and the next building simply stands up.
+Then there's a soldier sitting in his chair, very upright, with its hands on either side of the cup. And Mau is standing where the soldier was, in the gap by the bathhouse, with steam coming up round his ankles and not touching them.
 
-* * *
+The man doesn't see him. Nobody's going to see him tonight unless he wants them to. What the man sees is the dark at the end of the gap get to its feet.
 
-What the older brother sees, as far as Mau can tell from his face, which he watches very closely, is this:
+He fires until the gun's empty. Then he goes on pulling the trigger. A long black hand takes it off him, and another one takes him by the arm, above the elbow, the way you'd help somebody's grandfather across a road, and the ground he's crouching on stops being there.
 
-The shadows at the bottom of the wall get taller. Not longer, the way shadows get longer in the evening. Taller. Standing up off the ground like water standing up. Two of them, either side of him, man-shaped, man-sized, close enough to touch. And in each of them, at about the height of a man's eyes, two small lights. Violet. Cold. Steady. Looking at him.
-
-He fires.
-
-The bullets go into the dark and don't come out anywhere.
-
-He fires again. Then he's out of bullets, and his hand's still pulling the trigger, and the gun's clicking, and he doesn't stop.
-
-One of the shadows reaches out and takes the gun out of his hand. Gently. The way you'd take something from a child.
-
-He opens his mouth to scream and there isn't any air in the gap between the buildings to scream with. Then there isn't any gap between the buildings.
+Mau doesn't watch him go. He walks out of the gap, and turns left, towards the Nissan.
 
 * * *
 
-He's in an office.
+The street's full of people in slippers.
 
-A big one. Third floor, cracked windows, a long desk. Carpet under his knees. He's on his knees on it. He doesn't remember kneeling.
+They've come out with their chopsticks still in their hands. A man in a vest is explaining to another man in a vest what he thinks happened. Somebody's laid a bath towel over the one in the road. Mau goes through the middle of them and they lean out of his way without knowing they've done it, and an old woman pulls her cardigan shut.
 
-There's a shadow on each side of him. Standing. Tall. With the small violet eyes, looking down.
+Kobeni has got her forehead on the steering wheel.
 
-And in front of him, behind the desk, a woman. Red hair in a long braid. White blouse, black tie. A jacket on, as if she'd been about to leave. She's sitting with her hands folded on the blotter, looking at him with a pleasant expression, and her eyes have rings in them.
+She's locked the doors. She can't have thought about it; there's nobody left to lock out. She's got both hands on the wheel at ten to two and the engine's off and her foot's still pressing the clutch down, hard, so that her whole leg shakes.
 
-There's a little table under the window. A cup of tea, untouched. The light from the window doesn't reach as far as it ought to.
+He comes up through her shadow, in the passenger seat. The springs creak.
 
-The older brother tries to make out what's at the table. One of the shadows steps between him and the window.
+She doesn't scream. She turns her head on the wheel and looks at him with one eye. There's a starred windscreen behind him with somebody's hair in it.
 
-Mau stays unseen at the table. Eleven kilometres away a girl is sitting in a grey Nissan with her forehead on the wheel, and another girl with a hole in her shoulder is coming down an iron staircase to get her.
+“You didn't come,” says Kobeni. ᴷᵒ
 
-“Good evening,” says Makima. ᴹᵏ
+It's out before she's had a look at it. He sees her hear it. He sees her want it back; her mouth opens to say sorry, which she's said to everybody else tonight, the man with the knife, the car, the road. It doesn't come. She goes on looking at him with the one eye.
 
-The older brother doesn't say anything.
+“You said scream,” she says. “I didn't. I forgot. I was going to and then I'd hit him. And then I thought, he'll come anyway, he did in Kyoto, and I looked and it was only me.” Her breath catches and goes in three times without coming out. “It was just me the whole time.” ᴷᵒ
 
-“You're not hurt,” she says. “Your brother is. I'm afraid he's going to die. I'm sorry. He tried to kill somebody of mine, so I'm not very sorry.” ᴹᵏ
+He could tell her straight away. It's a short sentence. He finds he doesn't want to be quick about it.
 
-She waits.
+“Take your foot off the clutch,” he says. ᴹ
 
-“Who sent you?” says Makima. ᴹᵏ
+She looks down. It's a moment before the foot believes her. When it lifts, the leg goes on jumping by itself, and she puts her hand on her knee to hold it, and the hand jumps as well.
+
+“Your blouse is cut,” says Mau. ᴹ
+
+“I know. It's my good one.” ᴷᵒ
+
+“Look at where.” ᴹ
+
+She looks. It's a long cut, left to right, under the ribs. It's gone through the cotton as if the cotton had been drawn on the air. She puts two fingers in it and feels about for what ought to be on the other side.
+
+There's just her. Warm. Going up and down very fast.
+
+“He was good,” says Mau. “That one would have opened you. I put Infinity on you when they got out of the car. On your skin, from your shadow. You had it on before he touched the stairs.” ᴹ
+
+Kobeni doesn't say anything for some time. Outside, the man in the vest is doing the noise of the car with his mouth.
+
+“On my *skin*,” she says. ᴷᵒ
+
+“The shirt was outside. I'm sorry about the shirt.” ᴹ
+
+“So he couldn't have—none of the times—” ᴷᵒ
+
+“No.” ᴹ
+
+“So I didn't do anything.” ᴷᵒ
+
+He's been waiting for that one. He turns round in the seat.
+
+“He cut at you four times,” says Mau. “I was watching. I know exactly where that knife was. It never got as far as me. There was a hair in it, the first time. After that there was a finger.” He holds the finger up. “I put a net under you, and you never came near it. You were just up there, hitting him with a spoon.” ᴹ
+
+“It was the rice paddle.” ᴷᵒ
+
+“And I knew where the keys were,” he says, “and I'd never have thought of the keys.” ᴹ
+
+“I didn't think of them. My hand went.” ᴷᵒ
+
+“Whose hand?” ᴹ
+
+She looks at it. It's on her knee, with rice dried on the knuckles.
+
+He's seen a lot of people not cry. He's seen her do it more than anybody. She has a way of pulling it in under her ribs and holding it there as if somebody were going to come round and check. She does that now. She gets hold of it. She nods, twice, very sensibly, and opens her mouth to say something about the car.
+
+What comes out hasn't got any words in it.
+
+She comes across the handbrake with her whole body. She gets him round the neck and her knee goes into the gear lever, and she puts her face down in his collar and howls. He lets her all the way in. There's no Infinity between them, there's rice and snot and a seatbelt buckle digging into his hip, and she's holding on to the back of his jacket in both fists as if the car were still moving.
+
+He puts one arm round her and one hand on the back of her head.
+
+“You did well,” he says, into her hair. “They came for you. Nobody else. And you did very well.” ᴹ
+
+It's hot in the Nissan. It smells of two men and two days. She shakes so hard that the keys ring in the ignition.
 
 * * *
 
-She doesn't make him.
+In the office the older brother is on his knees on the carpet and he's been talking for six minutes.
 
-Mau knows she could. He feels her not do it. He feels her sit there behind her desk and look at the man on his knees on her carpet, with her hands folded, and simply wait, with the two shadows standing over him and the violet eyes not blinking, and not lift one finger of what she is.
+Makima hasn't got up. She has her chin on her hand. She looked at him once, when they put him down in front of her, and found what she expected to find, which wasn't much, and told him to answer her. His eyes went flat. He's answered her ever since, in a clear voice, with his arms hanging.
 
-She doesn't need to.
-
-The older brother looks at the shadows. Up at their eyes. At the dark of them, where the light from the window doesn't reach anything. He looks at the cup still sitting on the table. He looks at the woman, who's smiling.
-
-He tells her.
-
-A name. Not American. Not Chinese, quite, either. A name nobody in this office has ever heard, belonging to a man nobody in this office has ever heard of, in an office on the fourteenth floor of a building in Hong Kong. Not a government. Not anything with a flag. A man who sent a wire to a bar in Phoenix in July, offering a price for the heart of a boy in Tokyo, and a second price, much higher, a week later, for something else.
+She's got a name. She's got a bar in Phoenix, and the number of the pay phone in it. She's got a building in Hong Kong, the harbour side, the fourteenth floor. She's got two prices. One of them is for the heart of a boy in Tokyo. The other one came a week later and has another nought on it.
 
 “For what?” says Makima. ᴹᵏ
 
-The older brother swallows.
+“For whatever's guarding him. A photograph. A face. Anything that proves there's something there.”
 
-“For whatever's guarding him,” he says. “Proof of it. A photograph. A name. Anything.” He looks at the shadows again. His voice cracks. “Nobody said it'd be *this*.”
+She writes that down exactly as he's said it.
 
-Makima looks at him for a long moment.
+Under the window a soldier sits in front of a cup of tea, and the last of the light goes round it.
 
-Then she looks past him, at the little table. At Mau. Who's turned his head now, at last, and is looking back at her through his glasses.
+“Is there anything else?” ᴹᵏ
 
-“A name,” says Makima, softly. ᴹᵏ
+She hasn't let go of him. He has to go and look. Mau can see him do it, from the front seat of a car across the city, with Kobeni's tears running down inside his collar: a man going through his own pockets. He'd give her more if he had it. He turns over the last few days and holds each one up.
 
-“In Hong Kong,” says Mau. ᴹ
+“I had eggs,” he says. “At the bar. That last morning. My brother had the pancakes. They put this hot sauce on the eggs, it's got a rooster on the—”
 
-“Not a government.” ᴹᵏ
+Makima glances at the chair under the window.
 
-“No.” ᴹ
+Mau strokes Kobeni's hair back from her ear. It's stuck there. He works it loose with one finger, so as not to pull.
 
-She writes the name on her pad. In her small, neat hand. And underlines it once.
+In the office, the soldier by the window hasn't moved. The man's voice stops. A line has come round his neck, very thin, as if somebody had measured it. Then the head tips off to the left, with the mouth still shaped for the next word, and hits the carpet before the rest of him has heard about it. The body goes on kneeling. It's quite well balanced. It stays up for long enough that Makima has time to move her pad to the dry end of the desk. The blood gets as far as the blotter, then stops getting anywhere, and he folds forward and knocks twice against the drawers.
 
-* * *
+“Is she all right?” says Makima, to the room. ᴹᵏ
 
-She keeps him.
+**She's crying.**
 
-Not like the Katana Man. She doesn't put the collar on him. She has him taken downstairs by two of her own people, the ones she uses for this, and put somewhere with a door that locks, with water and a blanket and a light that stays on. He'll be useful later. He knows a bar in Phoenix and the way a wire gets sent. He'll tell them everything he knows, slowly, over the next few weeks, because every time he closes his eyes he sees two small violet lights.
+“Good,” says Makima, and means it kindly. She draws one line under the name in Hong Kong. ᴹᵏ
 
-When he's gone she turns to Mau.
+In the car Kobeni lifts her head. Her face is a disgrace. She looks at him from very close, frowning, as though something had gone past her that she couldn't quite catch.
 
-“The first one,” she says. ᴹᵏ
+“What?” she says. ᴷᵒ
 
-“The first what?” ᴹ
-
-“The first one you've brought me alive.” She taps the name on the pad with her pen. “Who isn't a government.” ᴹᵏ
-
-He looks at the name.
-
-“There'll be more,” he says. ᴹ
-
-“Yes,” says Makima. She sounds pleased. “There will.” ᴹᵏ
+“Nothing,” says Mau. He gives her his handkerchief. “Blow.” ᴹ
 
 * * *
 
-At nine the telephone rings.
+Somebody bangs on the window.
 
-She lets it ring twice. Then she picks it up.
+It's Power. She's got one arm inside her shirt and the other one full of rice cooker, and she has her whole face against the glass.
+
+“WHY ARE YOU HUGGING THE SEAT?” ᴾᵒ
+
+Mau lets her see him.
+
+Power takes a step back. Her eyes go to him, and to Kobeni, and to his hand on Kobeni's head. He watches her add it up. It takes her about as long as it takes to say it.
+
+“*You* were here?” ᴾᵒ
+
+“I put Infinity on her,” says Mau, winding the window down. “Before they came up.” ᴹ
+
+“On *her*.” ᴾᵒ
+
+“Yes.” ᴹ
+
+“I have a HOLE,” says Power. “LOOK at it. It goes IN.” She gets the arm out to show them. It does go in. It's the size of a coin and it's already pulling shut at the edges, and she's a little disappointed by that. “Nobody put anything on ME.” ᴾᵒ
+
+“You'd have noticed,” says Mau. “You'd have told him you had it.” ᴹ
+
+“I would have told him LOUDLY.” She thinks about this. It doesn't make her any less injured. “I got shot and I have nothing to SHOW for it.” ᴾᵒ
+
+He reaches into the air beside the sun visor and takes out a pudding. One of the good ones, in glass, with a paper lid tied on with string. He passes it through the window.
+
+Power reads the lid. She can't read that much of it. She holds it up to the street lamp and tilts it, to see how it moves.
+
+“Acceptable,” she says, and puts it in the rice cooker. ᴾᵒ
+
+On Mau's shoulder something that's been shaking for ten minutes begins to shake differently. Kobeni has got the handkerchief over her whole face. He can't tell what it is until he hears it.
+
+She's laughing.
+
+* * *
+
+The others come the way they come. Himeno first, out of a taxi, in her slippers. Aki at a run, with his sword. Arai with his tie in his pocket.
+
+Kobeni's on her own iron stairs by then, because her legs got her that far and stopped. Himeno sits down on the step and takes hold of both her hands. She doesn't say anything, and it's so unlike her that Kobeni looks to see if she's hurt.
+
+“It's all rice,” says Himeno, turning the hands over. Her voice has a crack in it. “You're covered in rice.” ᴴⁱ
+
+Denji comes round the corner last. He stops in the road. He looks at the Nissan, with its windscreen and its bumper, and at the bath towel.
+
+“*Kobeni* did that?” ᴰᵉ
+
+“FOUR TIMES,” says Power, through pudding. “I SAID AGAIN.” ᴾᵒ
+
+Denji starts to grin. He comes up to the foot of the stairs to say something about it, something good; Mau can see him choosing. Then he sees who's standing on the step behind her.
+
+Kobeni has two fingers hooked in the attaché's cuff. She's talking to Himeno. She doesn't seem to know they're there.
+
+The grin stays where it is a bit longer than it should. Denji looks at the fingers. He looks at the attaché, who lives on the other side of the city, and who's got here before any of them. His good hand goes up to his own shirt, where the cord is, and rubs at it. Six days ago a man broke that arm for him outside a café.
+
+“Cool car,” he says, to Kobeni. ᴰᵉ
+
+He goes and stands with Aki.
+
+* * *
+
+Arai says he'll see to the door.
+
+He's already looking at it, with his head on one side. He says it'll want a new frame. He says it to the hinge. He can do it tonight if somebody's got a saw, and he'll stay till it locks.
+
+“You don't have to,” says Kobeni. ᴷᵒ
+
+“It's a door,” says Arai. He goes a bit red. “You can't leave a door.” ᴬʳᵃⁱ
+
+Aki takes Power, and Denji, and the rice cooker, which isn't theirs. At the corner Power can be heard telling a policeman.
+
+It leaves Kobeni on the stairs, with a hole in her house.
+
+“I can sleep at Himeno-senpai's,” she says. ᴷᵒ
+
+“You can,” says Himeno. She's looking at the two fingers in the cuff as well. She's got a very odd expression, soft and a bit rueful, like somebody reading an old letter. “Or you can go where you've already got hold of.” ᴴⁱ
+
+Kobeni looks down, and sees her hand, and turns scarlet. She doesn't let go, though. He notices that.
+
+“Makima's home,” says Mau. “She's taken something out of the freezer and put it back. She wants to know if you eat mushrooms.” ᴹ
+
+“She wants—” says Kobeni. ᴷᵒ
+
+“She's asked me twice.” ᴹ
+
+* * *
+
+At nine the telephone rings on Makima's desk, and goes on ringing in an empty office.
+
+It rings at the flat a minute later. She picks it up in the kitchen, with a mushroom in her other hand.
 
 “Well?” says Kishibe. ᴷⁱ
 
-No hello. Kishibe never says hello. Mau can hear him from the table, rough and low, and behind him the sound of a bar, a television, glasses.
+“She did it.” ᴹᵏ
 
-“She did it,” says Makima. ᴹᵏ
-
-Silence on the line.
+A bar, behind him. Somebody setting out glasses.
 
 “On her own?” ᴷⁱ
 
-“With Power.” ᴹᵏ
+“With Power. She went over a rail for the keys, and then she drove their own car into him until he stopped getting up.” Makima turns the mushroom round to see the other side. “Four times. She apologised.” ᴹᵏ
 
 “And him?” ᴷⁱ
 
-Makima looks at Mau.
+“He went when it was over,” says Makima. ᴹᵏ
 
-“He watched,” she says. “From here. The whole time. He didn't send anything.” She pauses. “Until the second one ran into the dark. That one I've got.” ᴹᵏ
+It's a perfectly good answer. Mau, coming up out of the shadow at the foot of the green stairs with Kobeni's hand in his, hears her give it, and hears the old man at the other end turn it over and look underneath.
 
-Another silence. Longer.
+“There were two of them,” says Kishibe. ᴷⁱ
 
-“Good,” says Kishibe. ᴷⁱ
+“Were there?” says Makima. ᴹᵏ
 
-That's all. He puts the telephone down.
+She lets him listen to the kitchen for a while.
 
-Makima holds the receiver a moment longer, listening to nothing. Then she puts it down too.
-
-“He's pleased,” she says. ᴹᵏ
-
-“How can you tell?” ᴹ
-
-“He said *good*,” says Makima. “Kishibe doesn't say *good*.” ᴹᵏ
-
-* * *
-
-Power's shoulder is closing by the time the Division gets there.
-
-He watches it from the table while Makima puts her jacket back on, properly this time. Himeno gets there first, in a taxi, in her slippers, because she was at home. Then Aki, on foot, at a run, with his sword. Then Arai. Then Denji, who was at the café on the corner of his street and heard it from a man who'd heard it from a man, and who comes round the corner at a sprint and stops dead in the middle of the road and looks at the grey Nissan with its starred windscreen and its dented bonnet and its back bumper hanging off, and the man under the sheet in the road behind it, and Kobeni sitting on her own iron stairs with her hands in her lap.
-
-“*Kobeni* did that?” says Denji. ᴰᵉ
-
-“KOBENI DID THAT,” says Power, from her seat on the stairs beside her, with a towel pressed to her shoulder. “FOUR TIMES. I SAID AGAIN. SHE DID IT AGAIN.” ᴾᵒ
-
-Denji looks at Kobeni.
-
-Kobeni looks at her hands.
-
-They're shaking. They've been shaking since she turned the engine off. They won't stop. She's holding them together in her lap, one round the other, and they shake together.
-
-Himeno sits down on the step on her other side. She doesn't say anything. She takes Kobeni's hands, both of them, in both of hers, and holds them still.
-
-Kobeni lets out a long breath.
-
-“The rice went cold,” she says. ᴷᵒ
-
-“I'll eat it,” says Power. “Cold rice is good. I like it cold.” ᴾᵒ
-
-Kobeni starts to laugh. It comes out wet. She puts her face down on Himeno's shoulder and laughs and cries at the same time, and Himeno holds her hands, and Power leans on her other side with her towel and her hole and says *the song was very good though*, and Denji stands in the road, and doesn't write anything down.
-
-On the third floor, eleven kilometres away, Makima picks up her bag.
-
-“Home,” she says. ᴹᵏ
-
-She holds out her hand, and he takes it, and gets up from the table.
-
-At the door she stops.
-
-“You didn't send it,” she says. ᴹᵏ
-
-“No.” ᴹ
-
-“Not when the knife went past her throat.” ᴹᵏ
-
-“No.” ᴹ
-
-“Not when he shot Power.” ᴹᵏ
-
-“No.” ᴹ
-
-She looks at him.
-
-“Was it hard?” ᴹᵏ
-
-He thinks about it. About the knife going past Kobeni's throat close enough to lift her hair. About his hand on Makima's knee and the shadow under the step and the wish he didn't make.
-
-“Yes,” he says. ᴹ
-
-She puts her hand flat on his chest.
-
-“Good,” says Makima. ᴹᵏ
-
-“I love you,” he says. ᴹ
-
-She looks up at him in the doorway of her office, with the corridor dark behind her.
-
-“I know,” says Makima. “Say it again in the car. I want to hear it somewhere you can't see me.” ᴹᵏ
-
-He says it again in the car. She looks out of the window the whole time, so he won't see her face, and he sees it anyway.
+“Good,” says Kishibe, at last. It isn't clear about which. He rings off. ᴷⁱ

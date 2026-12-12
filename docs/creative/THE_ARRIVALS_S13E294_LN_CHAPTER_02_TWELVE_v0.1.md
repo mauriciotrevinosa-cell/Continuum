@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 25 — Twelve
+## Chapter 26 — Twelve
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 25
+**Reading order:** 26
 **Source episode:** S13E294
 **Continuity state:** Thursday 21 August, day one hundred and seventy-nine, from twenty to twelve to six in the morning on Friday. The prize: twelve chocolates for twelve, one at a time, with the office door locked. She melts each one on her tongue and kisses him with it, and he has to guess what it is from her mouth alone; he can't use the eyes, because the eyes would read the label, so she ties her black tie over them, which does nothing, and he promises anyway. A right guess and she picks where her chocolate mouth goes next on him; a wrong guess and he picks where his goes on her. He guesses the first five right and she's furious. From the sixth she cheats through the link, sending him the wrong taste half a second ahead of the real one, and he gets three wrong on purpose and she knows it. The green sofa; his shirt open; chocolate on his chest and her tongue following it down; chocolate on the inside of her thigh, on her breasts, his mouth taking it off; the eleventh she puts on her own tongue and makes him take it from there; the twelfth she presses into his mouth with her fingers and sits on him to watch him eat it. The afternoon: the Division hears nothing about Kawasaki; nobody will till Monday; the news goes back the other way: a man from the Osaka underground on a payphone in Shinjuku telling somebody the warehouse is empty. Home: dinner on the floor in front of the television with her feet in his lap, both of them sticky still, laughing about the fifth guess. Night: he leads, because she asks him to, and she finds out she can't stand it and loves it; the bath; and before dawn, the in-between, half awake, slow, his name and hers. Friday morning she wakes with chocolate in her hair and her mouth on his shoulder and says, "Report." The end of wave one; three days of breath before the next.
 

@@ -43,7 +43,7 @@ He looks up.
 
 She's asleep.
 
-Sitting up, against nothing, on the broken floor, with his head in her lap and one of her hands over his eyes, still, after however many hours, and the other flat on his chest. Her head's fallen forward. Her hair's come down over both of them. Her blouse is brown with his blood from the collar to the waist, dried stiff. His watch is in the fist on his chest. On his shoulder Ciel sits with her knees drawn up, and against her side, small, asleep, Mini Ciel: back from wherever Ciel put her on Monday, not holding any edge now, because there's no edge left to hold. His chain's round her neck, the steel one, beside her own gold one; the tag has slipped round to the back.
+Sitting up, against nothing, on the broken floor, with his head in her lap and one of her hands over his eyes, still, after however many hours, and the other flat on his chest. Her head's fallen forward. Her hair's come down over both of them. Her blouse is brown with his blood from the collar to the waist, dried stiff. His watch is in the fist on his chest. On his shoulder Ciel sits with her knees drawn up and something about as big as a thimble in her lap. It's the filter. She's had it in her pocket since Monday. There's a crack right round it, and she's been polishing it with her sleeve. His chain's round her neck, the steel one, beside her own gold one; the tag has slipped round to the back.
 
 She fell asleep counting.
 
@@ -346,5 +346,53 @@ She doesn't want to and he couldn't. She holds him in the water with her arms ro
 “Say it again. Out loud. I couldn't hear you for two days.” ᴹᵏ
 
 He says it again. Out loud. She listens to it go in.
+
+* * *
+
+There's a funeral first.
+
+He's been got into a clean shirt, and he's been told that he's going to bed, when Ciel comes along the hall floor with a matchbox. She's carrying it in front of her in both arms. It's as long as she is. Noise walks behind with his hat off. He doesn't own a hat; he's made one, so as to have it off.
+
+**It's on the balcony,** says Ciel. **You needn't come. You're ill.** ᶜ
+
+It's plain what would happen to anybody who didn't come.
+
+So Makima puts a coat round him, and he sits in the old chair with the dogs all round his feet, and she sits on the arm of it in a towel. It's a warm evening. There are five tomato plants that look all right and two that don't. Beru's dug a hole at the foot of one of those. He's dug it with a trowel, and it's an inch deep, and he's squared off the corners.
+
+Ciel puts the matchbox in. She stands there, looking down at it, with her hands behind her back. She's got a piece of paper up her sleeve, and they all see her decide that she isn't going to need it.
+
+**This was the filter,** says Ciel. **It was called Mini Ciel, which wasn't my idea.** ᶜ
+
+Noise looks at the sky.
+
+**It didn't think. I want to be clear about that, because people have been getting sentimental.** She clears her throat. **It wasn't anyone. It was forty thousand holes, and I cut each one. And then it broke, and I had to do them all again, in the spring, with him walking about in a blindfold telling everybody he was fine. It let in a city, and it held back everything else there is, and it did that every second, and it didn't sleep, and nobody ever had to ask it twice. And on Monday I undid it, and I'd always thought it would just come off. And it had been** *holding*. **I felt it. It was bent.** She stops. She's having some trouble with her voice, and it's annoying her. **So I suppose that all I wanted to say is—** ᶜ
+
+**It did its job,** says Noise. ᴺ
+
+There's a silence. Ciel turns round, very slowly.
+
+**That was my ending,** she says. ᶜ
+
+**It's a good ending.** ᴺ
+
+**You** *read* **it. You read my speech.** ᶜ
+
+**You said it out loud,** says Noise. **Twice. In the bath.** ᴺ
+
+On the arm of the chair, Makima has put a corner of the towel in her mouth. He can feel her shaking. It isn't the sort of shaking she's done since Monday. She's so tired, and her eyes are so swollen that she can hardly see out of them, and it's coming up in her from right down under all that like a bubble through mud.
+
+“Should somebody sing?” says Mau. ᴹ
+
+**No,** say Ciel and Noise.
+
+Beru fills it in. He pats it flat with the back of the trowel, and then he gets the watering can, and waters it, from habit. They all look at the wet place for a bit. Tiramisu goes over and has a smell of it and, after some thought, sits down next to it with his back straight.
+
+“Thank you,” says Makima. ᴹᵏ
+
+She isn't talking to Ciel. She's talking to the flowerpot. She means it; he can feel that she does. She'd said *it stays*, with her hand on him. It had stayed as long as it could.
+
+Ciel doesn't say anything clever. She comes up the leg of his trousers, and the coat, and gets in under his chin, where it's dark. After a minute, Noise gets in on the other side. He's kept the hat.
+
+* * *
 
 They're asleep by eight. In the bed, with the window open and the dogs in a heap at the foot of it, and his watch on her wrist, and his chain round her neck, and his glasses, which slipped out of her shirt pocket some time on Monday night while she held him, still lying in the dust of a cell four floors under Public Safety, where nobody will think to look for them until morning.

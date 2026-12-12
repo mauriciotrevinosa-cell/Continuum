@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 35
+**Chapter files:** 36
 
 ## Reading order
 
@@ -45,3 +45,4 @@
 | 33 | S13E299 | Position Vacant | `THE_ARRIVALS_S13E299_LN_CHAPTER_02_POSITION_VACANT_v0.1.md` |
 | 34 | S13E300 | Half Past Twelve | `THE_ARRIVALS_S13E300_LN_CHAPTER_01_HALF_PAST_TWELVE_v0.1.md` |
 | 35 | S13E301 | Something for Yourself | `THE_ARRIVALS_S13E301_LN_CHAPTER_01_SOMETHING_FOR_YOURSELF_v0.1.md` |
+| 36 | S13E302 | The Lemon Tree | `THE_ARRIVALS_S13E302_LN_CHAPTER_01_THE_LEMON_TREE_v0.1.md` |

@@ -274,3 +274,18 @@ Total: unos 75 a 80. La estimación original era 90. La historia manda.
 **Hilos nuevos en #33 y #35:** el hotel sin país (estilo Continental) que le ofrece trabajo al rumor; la moneda con la puerta; la primera luz en el cerebro de Himeno (vio el Blue); los buzones de Makima como "agente"; la muñeca de Santa que las siguió en Ginza; tres cajas, una para cada quien; Arai ya sabe qué es un *nice*; Denji y la maleta de Reze; los zapatos rojos de Kobeni, pagados con el sobre de su mamá.
 
 **Ideas de Chat que siguen disponibles:** Power conoce a Reze; Reze y Makima hablan; el sobre del favor que Kishibe se cobra; alguien le pregunta a Mau por la fecha de Aki (quizá Himeno); Makima probando habilidades de Mau; los anillos, y Makima estorbándole la sorpresa; el día 6 de cada mes; un hogar para las de Quanxi.
+
+---
+
+## Decimotercera ronda de Mauri (2026-12-12, textuales)
+
+> pero siempre estan mau y makima no? y me gusta que himeno entre a esto solo qp quiere a mau y luego termina con las otras dos y puede ser mientras mau y makima lo hacen ellas se puedn comenzar a encarinar pueden estar en el sofa mientras mau y makima andan en el cuarto y hiemno puede ser quien le comience a dar palcer a kobeni mientras ven una peli luego llega mau y makima y se pueden poner a ver la peli luego himeno comienza a hacerlo con mau mientras las otras dos ven la movie y asi pq mau tendra que satisfacer a las tres y makima dicta cuando reicben un tiempo con solo mau
+
+> y mi uncia duda que me falta que no vi fue lo de los fiends
+
+- **Siempre están los dos**, Mau y Makima, en la casa. Pueden estar en cuartos distintos.
+- **Himeno entra solo por Mau** y termina también con las otras dos. Con Kobeni nace por su lado, en el sofá, viendo una peli, mientras Mau y Makima están en el cuarto. Luego llegan ellos, se sientan a ver la peli, y siguen.
+- **Makima dicta** quién tiene un rato a solas con Mau, y cuándo.
+
+**Las cuatro de Quanxi (estado, según lo acordado el 11 de diciembre):** no mueren. Quanxi acaba lobotomizada en la División Especial 5, escondida como el Katana Man. Las cuatro quedan bajo Control; cuando una empieza a recordar, Makima usa la manipulación de memoria de Mau y les borra a Quanxi; y Makima les consigue lo que Quanxi pedía (papeles, escuela, nombre). Va **después de Pochita**, no en este tramo. Siembra hecha en #31: las cuatro actas.
+Claude escribe el cariño, la casa, los regalos, la escuela, los celos y el horror de que sean felices. **No escribe nada sexual con ellas:** están bajo Control y sin memoria, y no pueden querer ni no querer.

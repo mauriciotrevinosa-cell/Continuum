@@ -73,7 +73,7 @@ He's got a stick to throw as well, so he throws it. But he's got the boy up ther
 
 The café on the corner's shut on a Sunday. The blind's down. There's one lamp on at the back, and two people at a table with a pile of sugar sachets. She's written something on a paper napkin. It's four characters, and it's nobody's name that Denji's ever met. It's hers, or it's the one that she gives people. He's got his tongue between his teeth. He's copying it. He's gone through six napkins, and he's bearing down so hard that it's printing on the table.
 
-“That one's got a *leg*,” says the girl. She's laughing. She leans across and puts her hand round his, round the pencil, and takes him through it. ᴿᵉ
+“That one's got a *leg*,” says the girl. She's laughing. She leans across and puts her hand round his, round the pencil, and takes him through it. ʳᶻ
 
 Down the link, Makima has stopped listening to Himeno.
 

@@ -348,3 +348,21 @@ El horror que queda: que Makima diga la verdad y aun así escojan; y que Quanxi 
 - **Error de Claude en #37:** Mau sí sabe lo de los dos años de Aki desde el 18 de marzo (S13E201, en el hospital: "Can you see it?"); le prometió no decirle a Denji. No es que nunca haya mirado.
 
 **Por corregir, en espera de su verde:** #37 (balcón) y #38 (debajo del escritorio: que terminen, no que ella lo pare).
+
+---
+
+## Decimoquinta ronda de Mauri (2026-12-12, textuales)
+
+> y cosmo le puede agarrar demasiado carino a mau por esto y pueden salir un poco de celos de makima y mau le dice que es un perro y ella le dice pues ese perro anda muy encimoso y cosmo la escucha y se quiere disculpar y makima le dice que asi se molestan que entiende pq tiene mucho carino a mau y asi que no es malo
+
+> si y respeta la orden de que nadie muera entocnes hace sentido
+
+> si pero regresas como si a makima le importara denji mismo pedo osea que se note la diferencia mau protege con todo a makima kobeni y himeno a los demas menos menos y hasta abajo es a denji que solo protege su corazon y pq makima le explico lo importante recuerda que mau ve a denji como un huerco chiflado y cagoso
+
+> si osea lo de itnimidad noes repeto y eso se sabe y aqui tenemos una ventaja podemos escribirlo y lo hemos escrito osea con yuka lo detuvimos y el nunca presiono no necesitamos uns peech esto no se va a volver publico
+
+- **Cosmo:** es la que más se le pega a Mau, porque la entiende. Celos de Makima: "es un perro" / "pues ese perro anda muy encimoso". Cosmo la oye, se quiere disculpar, y Makima le dice que así se molestan ellos, que la entiende, y que tenerle cariño no es malo.
+- **Escalera de a quién cuida Mau (regla):** con todo, Makima, Kobeni y Himeno. Menos, los demás (que nadie muera). Hasta abajo, Denji: solo el corazón, y porque Makima le explicó por qué importa. Mau lo ve como un huerco chiflado y cagoso; no se siente culpable por él. A Makima Denji no le importa.
+- **Aplicado:** #38 reescrito (terminan debajo del escritorio; nadie sufre por Denji; a los dos les preocupan Kobeni y Himeno). #37: Mau sabe lo de Aki desde marzo y lo prometió; los ganchos nuevos son el tercero y el cuarto. Retoques en #35 y #36.
+
+**Hilos nuevos en #39 (mar 2 sep):** la casa de Kobeni en el norte; la mamá no es de una pieza (la cinta de las noticias, gastada; el persimón); los peines eran de la abuela y eran para Kobeni; Makima ya tiene lista la hoja que compra la paz con la familia, y espera a que Kobeni pida.

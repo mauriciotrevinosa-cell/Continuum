@@ -107,9 +107,9 @@ She's got the note half out. It isn't anything, it's less than the bun. He's her
 
 She stops. She looks at him sideways. **It's only a tree.** ᴹᵏ
 
-**If you buy it, it's from you.**
+**We'd never hear the end of it,** says Mau. **He'd be at your desk every morning till Christmas. And she'd get a tree from *you*.**
 
-He can feel her turn that round. She hasn't seen it from there before. She looks at the boy, with his three thousand yen in five small piles, and his lips moving. He's adding it up again, to find out if it's changed. She'd give a Devil to a prefecture sooner than leave a thing undone that she could do with two fingers.
+He can feel her turn that round. She hadn't got as far as the second part. She looks at the boy, with his three thousand yen in five small piles, and his lips moving. He's adding it up again, to find out if it's changed. She'd give a Devil to a prefecture sooner than leave a thing undone that she could do with two fingers.
 
 The purse goes *click*.
 
@@ -177,7 +177,7 @@ The boy thinks about it. The lemon's bumping on his chin.
 
 “What if she goes on holiday?” ᴰᵉ
 
-It's very offhand. He's looking at the gravel. There's a bus going by, outside the gate. It's a moment before Mau can find anything to say to him that isn't a lie.
+It's very offhand. He's looking at the gravel. There's a bus going by, outside the gate. Mau thinks about it. The boy's a pain in the neck. He's rude, and he's loud, he's had everything done for him since the spring and he's kept a list of what he didn't get. But he's got a thorn in his face, and it's his own.
 
 “She'd have to ask somebody to do it for her,” he says. ᴹ
 

@@ -155,7 +155,7 @@ Denji turns round and stares at him. It's the first time since Wednesday week th
 
 “I don't know. A plant. A chair. Something she'd have to come back for.” ᴹ
 
-He opens his mouth. He's still angry. He's got a right to be, he's got it written down. He'd like to say something about people who go to sleep; and it's just that he can see it, he can see it standing there by the window in a pot.
+He opens his mouth. He's still sulking. He's been at it for nine days, he's got it written down. He'd like to say something about people who go to sleep; and it's just that he can see it, he can see it standing there by the window in a pot.
 
 “That's not *bad*,” says Denji, with loathing. ᴰᵉ
 
@@ -163,7 +163,7 @@ There's a hum. All along the line, on the wires, something's begun to run its fi
 
 “Right,” says Denji. He's up. He's got his thumb through the cord. “That's *mine*. Nobody help.” ᴰᵉ
 
-Nobody helps. He goes off the edge of the roof with his head back and his arms out. It's a fine thing to see. It's got eleven legs, and he does them one at a time. He's a great deal better than he was in June. Mau has his hand in his pocket; there's one moment, with the live cable, and he bends that a finger's width to the left. Over the canal, in the smoke and the blue sparks, the boy looks up at him.
+Nobody helps. He goes off the edge of the roof with his head back and his arms out. It's a fine thing to see. It's got eleven legs, and he does them one at a time. He's a great deal better than he was in June. Mau has his hand in his pocket. He lets him get on with it. He gets burnt, and he gets bitten, and thrown through a billboard, and that's his own look-out; there's only one moment, with the live cable, when it's coming in straight at the middle of his chest, and he bends that a finger's width to the left. Over the canal, in the smoke and the blue sparks, the boy looks up at him.
 
 He'd seen it. He hadn't seen what. But he'd felt it go by.
 

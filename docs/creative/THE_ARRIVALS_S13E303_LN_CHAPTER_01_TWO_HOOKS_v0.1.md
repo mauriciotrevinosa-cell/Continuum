@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 37
 **Source episode:** S13E303
-**Continuity state:** Sunday 31 August, day one hundred and eighty-nine, from eleven in the morning to past midnight. The last day of the summer. Himeno and Kobeni turn up within four minutes of each other, separately, each with a watermelon, and nothing the matter. In the afternoon the wireless says that a woman has been killed in a tunnel in Paris, with men on motorcycles behind her, after a photograph. On the balcony, among the tomatoes, Himeno asks Mau if he can do anything about Aki's two years. He's never looked; nobody's asked him. He tells her what he does know, and it isn't a yes. They watch a film, the four of them, on one sofa. Kobeni falls asleep in the middle, with Himeno's hand in her hair, and Himeno doesn't take it away. Nobody goes home. Makima's put up two hooks in the hall, and one's too high.
+**Continuity state:** Sunday 31 August, day one hundred and eighty-nine, from eleven in the morning to past midnight. The last day of the summer. Himeno and Kobeni turn up within four minutes of each other, separately, each with a watermelon, and nothing the matter. In the afternoon the wireless says that a woman has been killed in a tunnel in Paris, with men on motorcycles behind her, after a photograph. On the balcony, among the tomatoes, Himeno asks Mau if he can do anything about Aki's two years, and finds out that he's known since March: Aki asked him in the hospital, and made him promise not to tell Denji or Power. He tells her what he knows, and it isn't a yes. They watch a film, the four of them, on one sofa. Kobeni falls asleep in the middle, with Himeno's hand in her hair, and Himeno doesn't take it away. Nobody goes home. Makima's put up two hooks in the hall, and one's too high.
 
 *When: Sunday, August 31, 1997. The flat: the hall, the kitchen, the balcony, and the white sofa. The last day of the holidays.*
 
@@ -19,7 +19,7 @@ She's standing in the hall with her arms folded. He's got a screwdriver in his h
 
 “It isn't for now. It's for a coat.” She considers. She goes up to the wall herself, and lifts one shoulder, and hangs an imaginary something on an imaginary something. “There. And then the other one's there.” She puts her finger a good hand's breadth up from it. “For the long one.” ᴹᵏ
 
-It's eleven o'clock on a Sunday morning. Nobody's asked him what they're for, and he hasn't asked her. There are two coats in this house. They've always gone on the back of the door.
+It's eleven o'clock on a Sunday morning. Nobody's asked him what they're for, and he hasn't asked her. There are two there already. The first one's hers. The second's his; she gave it to him in the first week of March, without a word, by moving her scarf. These are the third and the fourth.
 
 He puts in the last screw. She gives each of the hooks a tug, to see if it'll bear the weight; and then she stands in front of them. They're quite bare. They've got a little gap between.
 
@@ -119,27 +119,41 @@ He goes on with what he's doing. He's got his thumbs round the pot.
 
 There's a small wind. The label turns round on its string.
 
-He could tell her about the body. That's nothing. He can see Aki now, he's doing his shirts, with the window open; he's got a bit of scar on one lung, and a bad tooth. He could have that right before he'd finished the collar. But it's not in there. He's never found it there. It isn't an illness, it's more like a bill. It's been signed for. There's something else, somewhere, that's got it in a drawer.
+“He asked me if I could see it,” says Mau. ᴹ
 
-He's never gone to see where the drawer is. He thinks about that. He hasn't liked to. Aki's the one person in that building who's never once asked him for a thing.
+Her head comes round.
 
-“I don't know,” says Mau. ᴹ
+“In March. He was in that bed, with the sword on his knees. I'd brought him some oranges.” He's got his thumbs round the pot. “I said that I could see something being taken. And he told me not to tell Denji. Or Power.” ᴹ
 
-Himeno nods, slowly, two or three times. She's got her lips tight.
+“*March?*” says Himeno. “You've had that since *March*? He never said not to tell *me*.” ᴴⁱ
 
-“I'm not being nice. I can mend what's broken. It isn't broken. He gave it away, and the one that he gave it to has got a right to it, in the way that they have. I don't know if you can get a thing like that back. I don't know what it'd want instead.” He wipes his hands. There's earth in the lines of them. “I've never looked. I ought to have told you that first. I could see that it was there, and I thought, he hasn't said anything.” ᴹ
+“You were dead,” says Mau. ᴹ
 
-“He won't,” says Himeno. ᴴⁱ
+It stops her with her mouth open. He sees it go all the way down, and hit the bottom. It comes up as a sort of a honk. She's got both hands over her face, and she's rocking backwards and forwards on that bucket; and some of it's laughing, and she's got to wipe her eyes with the cigarette packet.
+
+“That's no excuse,” she says, when she's able. ᴴⁱ
 
 “No.” ᴹ
 
+“You great lump. You've been walking about with that for half a year. You sit there and do the *forms* with him.” ᴴⁱ
+
+“He likes the forms.” He gives the pot another quarter of a turn. “I've got better eyes than I had. In March I could only see that it was going. I can see where it goes, now.” He's choosing it as he goes along. She'd said not to be nice. “I can mend what's broken, Himeno. I could do his tooth from here. But it isn't broken. He gave it away; and the one that's got it has a right to it, in the way that they have. I don't know if you can get a thing like that back. I don't know what it would want instead. I'd have to go and ask it, and I'd have to have something to say.” ᴹ
+
+“So go and *ask* it!” ᴴⁱ
+
+“He hasn't asked me to,” says Mau. ᴹ
+
+“He won't. You know he won't.” ᴴⁱ
+
+“I know.” ᴹ
+
 “He'll stand there doing his *cuffs*.” ᴴⁱ
 
-“I'll look,” says Mau. “I'll only look. I won't touch it, and I won't tell him that you asked. If I find out that there's a door in it, then he's got to be the one who says.” He's sitting on the tiles by the bucket. He gives her the cloth, since there isn't anything else to give her. “It might be that there isn't one.” ᴹ
+“He knows that I can see it. He knows what I can do; he sat through that whole list, with his beer, and he never took his eyes off it. And he helped Arai with his brackets.” He sits down on the tiles by the bucket, and gives her the cloth, since there isn't anything else to give her. “If he ever wants it, he only has to say my name. I told him that I'd be about. But it's his. I'd want to be asked, if it was mine.” ᴹ
 
 It's a dreadful answer. He can see it go in; he sees her pick it up, and feel how heavy it is. She'd sooner have had a *yes* and found out later.
 
-But she's breathed. She's got her forehead down on her knees, and all her hair's fallen forward, and he sees her ribs go out, as if she'd been stood there for months with her shoulder against a wardrobe, and somebody had come and got hold of the other end.
+But she's breathed. She's got her forehead down on her knees, and all her hair's fallen forward, and he sees her ribs go out, as if she'd been stood there for months with her shoulder against a wardrobe, and she'd just found out that there was somebody on the other end.
 
 He puts his hand on the back of her neck. It's only to be company. It's warm from the sun. He feels her go still.
 

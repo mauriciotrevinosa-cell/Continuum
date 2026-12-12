@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 38
 **Source episode:** S13E304
-**Continuity state:** Monday 1 September, day one hundred and ninety, from eight in the morning to eleven at night. Disaster day: at two minutes to twelve the sirens go and all Tokyo gets under its desks. Kishibe's in charge of the third floor and hates it. Mau and Makima are under hers, in silver hoods. Out in the street seven small things go wrong at the same second: a flowerpot, a ladder, a tile, a bicycle, a handcart, a signboard, a stone through a window. Nobody's meant to be hurt. A man from Osaka on a bench has paid for all seven, and he's watching to see which of them don't happen. Four happen. The pot misses Kobeni, the ladder misses Himeno, and the stone never gets to the third floor. The tile hits Denji: three stitches. Mau hadn't decided anything; it's only what his hand does. Denji sees the broken pot lying in a ring with Kobeni in the middle of it. So does Kishibe. The man from Osaka writes down three names and goes home. Makima says he's told her where they'll come. That night Mau can't get away from it.
+**Continuity state:** Monday 1 September, day one hundred and ninety, from eight in the morning to eleven at night. Disaster day: at two minutes to twelve the sirens go and all Tokyo gets under its desks. Kishibe's in charge of the third floor and hates it. Mau and Makima are under hers, in silver hoods. Out in the street seven small things go wrong at the same second: a flowerpot, a ladder, a tile, a bicycle, a handcart, a signboard, a stone through a window. Nobody's meant to be hurt. A man from Osaka on a bench has paid for all seven, and he's watching to see which of them don't happen. Four happen. The pot misses Kobeni, the ladder misses Himeno, and the stone never gets to the third floor. The tile hits Denji: three stitches. Mau was busy at the time. He hadn't decided anything; it's only what his hand does. Denji sees the broken pot lying in a ring with Kobeni in the middle of it. So does Kishibe. The man from Osaka writes down three names and goes home. "It missed his heart," says Mau, about Denji. He's thinking of Kobeni and Himeno. So's Makima. That night he keeps going out to see that they're in, and she keeps fetching him back.
 
 *When: Monday, September 1, 1997. The whole of Tokyo, at 11.58. The day of the great earthquake, seventy-four years after.*
 
@@ -23,7 +23,7 @@ They keep them on the backs of the chairs, all the year round, and nobody sees t
 
 He's got one as well. It was made for someone with a smaller opinion of himself.
 
-It's the first of September. It was two minutes to twelve, in the year that it happened; it was a Saturday, and they'd all just lit their stoves. So every year the sirens go, at that same minute, from one end of the city to the other. The trains stop. Eleven million people get under the table, and hold on to its legs. They count. And then they come out again, and go and stand in a playground, while somebody reads their names off a list.
+It's the first of September. It was two minutes to twelve, in the year that it happened; it was a Saturday, and they'd all just lit their stoves. So every year the sirens go, from one end of the city to the other. There's one at ten to, to get you down there; and then at that same minute there's the long one. The trains stop. Eleven million people get under the table, and hold on to its legs. They count. And then they come out again, and go and stand in a playground, while somebody reads their names off a list.
 
 Kishibe's the warden. They draw lots for it. He's standing in the corridor with an armband on, a yellow helmet, and a megaphone. He's looking at the megaphone as you'd look at something that you had found in a drain.
 
@@ -53,7 +53,7 @@ It isn't made for two. It's hardly made for her shoes. He's got his back bent, a
 
 “How long?” whispers Makima. ᴹᵏ
 
-“Three minutes.” ᴹ
+“Till noon. It's ten minutes.” ᴹ
 
 “What do we do?” ᴹᵏ
 
@@ -69,7 +69,19 @@ He bangs his head on the drawer. The siren's going right over them, up and down,
 
 “I'm being very prepared,” says Makima. ᴹᵏ
 
-They can't kiss. They try, and it's hood on hood, like two pillows; she starts to shake with it, and she's gone slick against his fingers, she's hot and swollen, and shoving at him in tiny pushes, all that there's room for. She's got his zip down. She's got her whole hand round him. He puts his forehead on her shoulder. He goes into it. He just lets go of all the rest, as you'd let down a lot of shopping. There isn't any city. There's an inch and a half of dark, and her wet mouth open by his ear, inside the silver, going *oh. Oh. There—*
+They can't kiss. They try, and it's hood on hood, like two pillows; she starts to shake with it. She's gone slick against his fingers, hot and swollen, and she's shoving at him in tiny pushes, all that there's room for. She's got his zip down. She gets her whole hand round him, and she gives it a squeeze, and she feels what that does.
+
+“There isn't *room*,” says Mau. ᴹ
+
+“Make yourself small.” ᴹᵏ
+
+He's a hundred and eighty-odd centimetres. He's done a good many hard things. He gets one knee up by his ear, and his foot in the wastepaper basket; and she turns round, in there, like a cat in a box. There's a good deal of elbow. She gets her back against his front, and her hands flat on the panel, and she feels about behind her for him. She's got him. She holds him there, just at the wet edge of it, and she stops for a second, with her breath held, because she likes that bit. He can feel her flutter. She sits. It's slow. There's the first tight clutch of her, giving, and the heat; she's sliding down him with a long shudder, he can feel it in the backs of her thighs, until she's got her weight on him, and all of him, and the top of her silver head's jammed up against the drawer.
+
+“*Oh*,” says Makima, through her teeth, “that's, that's gone right *up*—” ᴹᵏ
+
+“*Hold on to something*,” says the megaphone, in the corridor. “*Keep your head down. Don't light a match.*” ᴷⁱ
+
+She can't lift. There's nowhere to lift to. She can only grind; she's rocking on him in the dark, round and back, with her skirt up round her ribs, and her hood crackling, and she's so tight like that, with her knees shut, that he can feel every thread of her. He's got one hand in her blouse. He's got the other down between her legs, where they're joined, and she's drenched, it's running down on to the Ministry's carpet. Every time that he presses there she clenches on him and says a word into the woodwork. They're both trying so hard not to laugh. The long siren's started. It's coming up from the bay. It goes right through the floor and up through the pair of them, it's in the desk, it's in his teeth; and she likes that, God, she's bearing down on it, and he feels her begin to go. He puts his mouth on the back of her neck, in under all that quilting. He lets go of everything else, as you'd let down a lot of shopping. There isn't any city. There's an inch and a half of dark, and her, gripping and gripping at him, with her fist in her mouth. And he shoves up into it as far as the furniture will let him, and comes, and comes, with his head against a drawer full of rubber stamps.
 
 It's eleven fifty-eight and thirty-two seconds.
 
@@ -113,25 +125,23 @@ The man from Osaka looks at what he's got. He isn't in any hurry. He licks the e
 
 * * *
 
-Mau's got his hand over his own mouth.
+She's laughing so much that she's got hiccups.
 
-He's under a desk. She's gone rigid against him, with her thighs clamped on his wrist. It's not that. She was almost there, she was right on the lip of it; and she's stopped, with her eyes wide open in the dark. She's got it out of him before he's even looked at it himself.
+She's slid down sideways off him, as far as you can, and that's about a hand's breadth. Her hood's on back to front. She's got ink on her knees. “I think I've broken the *lamp*,” says Makima. And then she stops; and puts up her hand in the dark, and finds his face. ᴹᵏ
 
-He hadn't thought. That's what he's staring at. He'd been nowhere near. He hadn't seen a ladder, and said, *that's Himeno.* He'd been in here, with his face in her neck, with everything put down; and his hand had gone out, all by itself, three times, like a hand that puts back the hair out of somebody's eyes.
+“What did you just do?” ᴹᵏ
 
-It had gone three times. There'd been seven.
+“You were there.” ᴹ
 
-“He's bleeding,” says Makima. ᴹᵏ
+“With your *hand*. The other ones.” ᴹᵏ
 
-“Yes.” ᴹ
+He hadn't noticed. He's got to go back and look. He'd been nowhere near. He hadn't seen a ladder, and said, *that's Himeno*. He'd been in here, with his teeth in her neck, and his hand had gone out by itself, three times, as you'd put out your hand for a cup that was going off the edge of a table. It hadn't even put him off his stroke.
 
-“It's only a cut.” ᴹᵏ
+He looks at the pavement. He looks at a lot of earth, in a ring; and at a plane tree, and who's sitting under it.
 
-“I know that,” says Mau. ᴹ
+“Oh,” says Mau, “that's *clever*.” ᴹ
 
-She's let go of him. She takes hold of his wrist, and draws his hand out, and holds it in both of hers, wet as it is, against her chest. They're neither of them laughing. The siren's running down.
-
-“We'll finish it at home,” says Makima, very low. “I don't want it like this. I want you to be *in* it.” She does up his zip for him. She's got to feel for it. ᴹᵏ
+She's had it out of him before he's finished saying it. He feels the laugh go out of her like water out of a bath.
 
 “*You can come out now*,” says Kishibe's megaphone. “*You're all dead.*” ᴷⁱ
 
@@ -149,7 +159,7 @@ The earth's lying on the stones in a ring. It's about as wide as your arms. Ther
 
 Denji looks at that. He looks up. There's a ladder going away down the street on a man's shoulder, and he'd seen that, too. He'd seen it jump. He goes on up, with the one eye, to the third floor; there's a window, and there isn't a mark on it. And he puts his fingers to his forehead.
 
-He doesn't say anything. He isn't angry. Mau had rather that he was. It's worse than that, he's doing it carefully, with his lips moving. It's three, and it's four. He's getting to be quite good at sums.
+He doesn't say anything. It isn't like him. There ought to have been some noise by this time, he ought to have been up those stairs with his fists out, and Mau had been rather expecting it. He's only standing there, with his lips moving. It's three, and it's four. He's getting to be quite good at sums.
 
 “Hold *still*,” says Aki. ᴬᵏⁱ
 
@@ -169,49 +179,87 @@ It's half past four. She's shut the door. She's taken her hood off, and all her 
 
 “Kobeni,” says Mau. “Himeno. This window.” ᴹ
 
-“And four crosses.” She's leaning over, on her knuckles. “It's *very* good. He never so much as raised his voice. He'd worked out that you can't help it. If he'd sent somebody with a knife, you'd have thought about it, and then you might have been clever. So he sent you a flowerpot.” There's real respect in it; and underneath that, he can feel her going round all the doors, one by one, trying the handles. “He knows who's yours,” she says. ᴹᵏ
+“And four crosses.” She's leaning over, on her knuckles. “It's *very* good. He never so much as raised his voice. He'd worked out that you can't help it. If he'd sent somebody with a knife, you'd have thought about it, and then you might have been clever. So he sent you a flowerpot.” There's real respect in it. She's got ink on her knees yet. “What's that cross? Is that the boy?” ᴹᵏ
 
-He's at the window. He's got the stone. He'd gone down for it. It's just a bit of gravel, with some tar on.
+“A tile. He's got three stitches.” ᴹ
 
-“They're all mine,” says Mau. ᴹ
+“Is he crying?” ᴹᵏ
 
-She doesn't answer that. It's not that she doesn't agree. She simply waits.
+“He's telling everyone that it doesn't hurt.” He's at the window. He's got the stone; he'd gone down for it. It's a bit of gravel with some tar on. “It missed his heart,” says Mau. “That's all that I said I'd do. He was showing off about the bicycle.” ᴹ
 
-He turns it over. He's so used to being sure. He sees what's true, it's what he's *for*. He'd said it to Arai, on that crate, when it would have been so easy to say something else. He'd sat on a set of steps on Saturday, with a paper cone in his hand, feeling fond of a boy with a tree on his back.
+He isn't being hard. It's only so. Nobody dies; that's the rule, and he's kept it. Aki has a sore elbow, and he'll see that that's all Aki ever has. He's fond of Arai. He'd be sorry about Power. He'd get up for any of them, if it was bad. It's just that there are three people in this city that he doesn't have to get up for. He's never sat down.
 
-“I'd have stopped it, if it'd been a brick,” he says. ᴹ
+Makima's come round the desk, to have a look at him. Nothing's gone through her about the boy at all; she might have been asking after the photocopier. She's looking at Mau as she looked at that duck skin.
 
-“You'd have stopped it if it had been his *heart*,” says Makima. “That's what you promised him. You never said that you'd mind his head.” She's come round the desk. She says it as she'd tell him that he'd got something on his collar. “You can't have everybody. I know that you'd like to. I could have told you who it was going to be. I could have told you in *March*.” ᴹᵏ
+“You sounded just like me,” she says. ᴹᵏ
 
-“Does that not bother you?” ᴹ
+“Did I?” ᴹ
 
-She really does try. She has a look for it. She looks along all the shelves.
+“*He was showing off about the bicycle.*” She kisses him, on the corner of the mouth. It's quick, and fierce, and it's got a tooth in it. And then she goes back to the map; she isn't smiling by the time that she gets there. ᴹᵏ
 
-“It bothers *you*,” she says, in the end. She's got her fingers round his. She opens them up, and takes away the stone. “So, yes.” ᴹᵏ
+She's put her finger down on an iron staircase. She's got the next one on a phone box.
+
+“They'll go there,” says Makima. “They'd be fools not to. He won't even have to hurt them. If somebody stands outside that door with a gun, and only *stands* there, then you're standing there too. He can put you anywhere he likes.” Her voice has gone very soft and flat. He knows that voice; there's frost on it. “That's *mine*, that staircase. I dressed her for it.” ᴹᵏ
+
+It's right up in her. It isn't the claw. It's the whole paw. She'd been keeping a place for something like this; only it had always been just the one thing in it.
+
+“They'd have to get by me,” says Mau. ᴹ
+
+“I know. That's what he's counting on.” She thinks. The big slow shape goes by, a long way down; and it turns, this time, towards that staircase, and it stops there. “Good,” says Makima. “Well, now he's told me which door.” ᴹᵏ
 
 * * *
 
-She'd said that they'd finish it.
+She has him home by seven. They've eaten, and she's sent the dogs to look at the moon. And she comes into the bedroom with nothing on but that silver hood, done up under the chin, and gets on the bed, and kneels there with her hands on her thighs, waiting for the roof to fall in.
 
-They do. She sees to it. She's had him home by seven, and she's had him fed. She sends the dogs to look at the moon. And she comes into the bedroom with nothing on but that silver hood, done up under the chin, and gets on the bed, and kneels there, with her hands on her thighs, waiting for the roof to fall in.
+He laughs until he's got to sit down.
 
-He laughs until he's got to sit down. It's been sitting on his chest since noon like a sack of coal, and it goes; or it moves over.
+“We only did ten minutes,” says Makima. “I've been sitting on it all day. I've been *squelching*. I had Kishibe in there for half an hour.” She's got him by the belt. “I want the rest.” ᴹᵏ
 
-“*There* you are,” says Makima. ᴹᵏ
+She gets it. She has him flat on his back, and she's on top, with her knees dug in, and all the room in the world; she makes a great thing of it. She goes up as high as she can, till he's nearly out of her, and stays there, swaying, with only the very tip of her holding on to him; and down again, the whole hot length, till it smacks. She does it with her arms over her head. It's because she *can*. Her breasts are bouncing, and that crown of hers is crackling like a fire. She's so wet from this morning that there isn't any catch to it at all, it's just heat and glide, and the one sweet jolt at the bottom, over and over; and she's watching his face.
 
-She's very slow with him. She isn't giving any orders. She undoes him, all the way down, and she puts her mouth on each thing as she comes to it. She's got his face between her palms. “Look at me,” she says. “Don't look at anything else. You did that for me once, you put it all outside. I want you to do it again. I'll tell you when you've gone.” And she takes him into her, with that silly crown of hers crackling, so gently that he hardly knows where the one begins; there's only the warmth, and it closing over him. She stays there. She rocks. Whenever he starts to drift, up, towards the window, she can feel it, and she squeezes him, deep inside. *Back,* says Makima. *You went out. Come back.* He comes back. She's so wet, and so soft, she's drawing on him as if she'd got all night, and she's never taken her eyes off his. They've gone enormous. *Back. That's right.* He's only got the one thing to hold on to. It's her. It's the grip of her, and the long slide; it's that little catch in her throat at the top. He goes out, less and less. He's forgotten that there was a street. It's building up from such a long way down that he thinks it's hers, and it may be; she's shaking, the hood's slipped over one eye, she says, “*Now* you're here, now you're, oh, there you are, *there* you are—” and it takes the pair of them, so hard, and so quietly, that he feels it in the bones of his head.
+She stops.
 
-He's crying a bit. She wipes it off with a corner of quilting.
+“You went out,” says Makima. ᴹᵏ
+
+“Only to Kobeni's.” ᴹ
+
+“Is she in?” ᴹᵏ
+
+“She's having a bath. She's got the shoes in there.” ᴹ
+
+“Come back, then.” She gives him a good hard squeeze, to show him where. He comes back. She starts again, and it's slower, she's circling, she's got him so deep that he can feel her heart on the end of him. She bends down, and puts her tongue in his mouth. He's got both his hands full of her. It's lovely; he's going under, it's up to his chin— ᴹᵏ
+
+“*Mau*.” ᴹᵏ
+
+“Himeno's left a window open.” ᴹ
+
+“Has she got a knight?” ᴹᵏ
+
+“He's shutting it.” ᴹ
+
+“*Well, then*,” says Makima. She's laughing. She's got him by the ears. “That's twice. Every time you go out I'm going to bite you.” ᴹᵏ
+
+She bites him. He goes out on purpose, after that. He says, “Kobeni's drying her hair,” and gets it in the shoulder; he says, “Beru's bought them all a toffee apple,” and gets it on the nipple, hard, with her tongue behind it, and it goes straight down to where she's got hold of him, and they both yell. She isn't sitting up any more. She's down on him, skin to skin, slick with sweat, with her hood over one eye, and she's riding him in short quick shoves that he can feel her losing count of. “Where are you?” says Makima. “Where are you *now*?” He can't remember. He's forgotten that there was a street. There's only the grip of her. It's getting shorter, and tighter, it's dragging him up by the roots. “*Here*,” says Mau, and she says, “Yes. Yes, you *are*, you're, oh, there you *are*—” and she goes, with her mouth wide open on his neck; she wrings him, she milks it out of him, pull after pull, and he holds her down on it by the hips, and shouts the place down. A bit of plaster comes off the ceiling.
+
+They look at it.
+
+“That's what the hood's for,” says Makima. ᴹᵏ
+
+She won't get off. She's lying on him like a wet towel, and she's counting up the marks. She's got to nine.
 
 “I love you,” says Mau. ᴹ
 
-“I love you. You're a good man,” says Makima. She thinks about that. She's lying on him, with her chin on her fists. “I don't think that it means what they told me,” she says. “I thought it'd be somebody who did it for all of them.” ᴹᵏ
+“I love you. Is she in bed?” ᴹᵏ
+
+“They both are.” ᴹ
+
+“So are you,” she says. She's got her fist round his tag. “So that's all of us.” ᴹᵏ
 
 * * *
 
 It's eleven. She's asleep, with her hood on.
 
-He's gone to see. He's only got to turn his head. There's a flat, over in the west, with the light on in the kitchen. Aki's asleep, and Power's got her bad foot on two cushions. And there's a boy on the floor, with a cartoon dog on his knee. There's a plaster on his eyebrow. He's got to Monday.
+He's had one more look round, since she isn't awake to bite him. There's a flat, over in the west, with the light on in the kitchen. Aki's asleep, and Power's got her bad foot on two cushions. And there's a boy on the floor, with a cartoon dog on his knee. There's a plaster on his eyebrow. He's got to Monday.
 
 He's written it very small. It isn't in capitals.
 
@@ -219,7 +267,7 @@ He's written it very small. It isn't in capitals.
 
 *aki arai power me yes.*
 
-He looks at it. He sucks the pencil. And then he does something that Mau's not seen him do before. He gets hold of the page, by the top, close in; and he tears it out, quite slowly, all the way down, so that it won't show. He folds it in half. He's looking about the room.
+Mau had thought that it would be in capitals. He'd thought that it'd have his name in it, and something about four eyes; that's what it generally is. The boy's looking at it. He sucks the pencil. And then he does something that Mau's not seen him do before. He gets hold of the page, by the top, close in; and he tears it out, quite slowly, all the way down, so that it won't show. He folds it in half. He's looking about the room.
 
 There's a pot of earth in there, by the window, with a stick in it. It's a cutting. She'd given it to him last night. It's got one leaf. He makes a hole with his finger, and he puts in the bit of paper; and he fills it up again, and pats it flat.
 
@@ -231,4 +279,4 @@ Four hundred kilometres away a man in a raincoat has got in, and hung it up. He'
 
 He listens. He's drawing a line under the last one, along the edge of a ruler.
 
-“There's a woman,” he says.
+“There are two girls,” he says. “And there's a window.”

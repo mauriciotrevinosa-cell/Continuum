@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 38
+**Chapter files:** 39
 
 ## Reading order
 
@@ -48,3 +48,4 @@
 | 36 | S13E302 | The Lemon Tree | `THE_ARRIVALS_S13E302_LN_CHAPTER_01_THE_LEMON_TREE_v0.1.md` |
 | 37 | S13E303 | Two Hooks | `THE_ARRIVALS_S13E303_LN_CHAPTER_01_TWO_HOOKS_v0.1.md` |
 | 38 | S13E304 | Two Minutes to Twelve | `THE_ARRIVALS_S13E304_LN_CHAPTER_01_TWO_MINUTES_TO_TWELVE_v0.1.md` |
+| 39 | S13E305 | The One Who Could Be Spared | `THE_ARRIVALS_S13E305_LN_CHAPTER_01_THE_ONE_WHO_COULD_BE_SPARED_v0.1.md` |

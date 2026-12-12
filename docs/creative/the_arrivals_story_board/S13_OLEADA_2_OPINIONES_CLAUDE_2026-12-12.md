@@ -154,3 +154,16 @@
 
 **Santa según el manga (cap. 54, revisado en resúmenes):** el capítulo alterna los encargos: el maestro de Tolka, Quanxi (pide derechos humanos y escuela para sus fiends) y el viejo alemán, que cobra en niños. Usar esa forma: varios gobiernos, varias mesas, varios precios. En la de Alemania, cuatro niños, tres para los contratos. Claude no pone para qué es el cuarto. Cómo reaccionan Makima y Kishibe: es el que más les preocupa, y se decía que ya se había muerto de viejo.
 
+---
+
+## Séptima ronda de Mauri (2026-12-12, textuales) y estado
+
+- **La línea de Santa:** "y si la escibo yo?" → sí, la puede poner él. El lugar: V90 #31 *Four*, en la banca de Múnich, justo después de “And one more,” says the old man. Claude no la escribe ni la pule.
+- **Su ejemplo de la entrada lenta:** queda.
+- **Verde:** "dale empieza con las correcciones de V90 y luego continua con lo nuevo y mejora lo intimo vete y puede ser mi duda es cuando piensas meter a kobeni a esto o aun no?"
+
+**Hecho:** correcciones de V90 aplicadas (27 capítulos) y cuatro nuevos: #28 *No, Thank You*, #29 *Report*, #30 *He Looked at the Sky* (fin del descanso) y #31 *Four* (arranca la oleada 2).
+
+**Kobeni en lo íntimo, opinión de Claude (pendiente de Mauri):** todavía no, y no en la oleada 2. Ya está el primer "No, thank you" (#28), y Mau dijo en #17 que Kobeni y Himeno dirían que sí a cualquier cosa que Makima quisiera. Antes tendría que haber: varios "no" de Kobeni, un día en que lo pida ella sin que nadie se lo ofrezca, y que ya no lo vea como nii-san. Himeno no, mientras tenga algo de Makima adentro.
+
+**Hilos sembrados para la oleada 2:** OUT OF TOKYO (sacarlo una hora); la mujer de trenzas grises en Macau; Quanxi cobra en actas de nacimiento; los cuatro niños, entrega el 15 de septiembre; la página en blanco de Denji; comida con Kobeni y Himeno el jueves 28; las apuestas; Makima quiere preguntarle al alemán para qué era el cuarto.

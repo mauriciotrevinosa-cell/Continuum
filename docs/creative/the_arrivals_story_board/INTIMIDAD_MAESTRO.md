@@ -268,6 +268,7 @@ Fuentes: Writer's Digest (escenas románticas; escenas picantes integradas a la 
   - Besos y manos por todo el cuerpo: cuello, clavícula, pecho, estómago, espalda, cintura, muslos, tobillos.
   - Desvestirse sin prisa, ella sentada encima sintiendo cómo él responde, provocarse con palabras.
   - Lo que Mau ve y siente con los sentidos completos.
+- **Ojo (2026-12-12):** la lista de vocabulario de abajo es vieja. Claude no usa *cock, dick, pussy, clit, shaft, tip, cum*; esa capa, si se quiere, va con Chat. Mandan las reglas de la sección 1.
 - **Vocabulario.** Usar el inglés directo que encaje con la voz y el contacto del momento. La anatomía disponible incluye lips, tongue, throat, breasts, nipples, waist, hips, ass, thighs, cock, pussy y clit. Wet, hard, ache, pulse, come o came pueden concretar una reacción cuando la escena lo pide. La precisión importa más que alternar palabras por turno. Evitar que dos términos carguen con toda la escena o que una lista de anatomía dicte lo que hacen.
 - **Límites acordados.** Todo entre adultos, con consentimiento y gusto de los dos. Juego anal, objetos sexuales, dolor y humillación quedan fuera. La libertad para inventar juegos convive con esos límites expresos.
 
@@ -2825,3 +2826,6 @@ In the morning, when she wakes, he's still there.
 - **Tono aprobado (Mauri, 2026-12-12):** más suelto y con humor. Varias rondas en una misma noche, que empiecen tranquilas y vayan subiendo como en la regadera, cambiando de idea y de sensación en cada una. No jugar a la segura; no escribir como si se siguiera una lista.
 - **Muestra al extremo, sin usar:** [Report](S13_ESCENA_MUESTRA_REPORT_2026-12-12.md) (arnés de cinco broches, botas altas, calcetas verde aguacate *WAIT* / *NOW*, el pie en la cara, los dos a la vez, "Report" mientras entra, la parada en que ella lo siente latir, por detrás agarrada del arnés, de lado sin salirse).
 - **La entrada se cuenta despacio (Mauri, 2026-12-12):** ella lo siente rozarla antes de que entre, primero apenas el principio, siente cuando él da el tirón, lo hinchada que está, y de ahí cada poquito.
+- **V90 #29 *Report* (sáb 23 ago, noche):** la muestra *Report*, ya en capítulo, con una palabra para parar ("eep", de Kobeni). Usados: arnés de cinco broches, botas altas, calcetas aguacate *WAIT*/*NOW*, pie en la cara, "Report", los dos a la vez, la parada con latido, por detrás con el arnés, de lado sin salirse.
+- **V90 #30 *He Looked at the Sky* (dom 24 ago, noche):** la apuesta de la F1 (Bélgica), la vuelta de honor en hombros, el champán en el tapete; breve.
+- **V90 #31 *Four* (lun 25 ago):** sin escena íntima, a propósito. Solo cercanía.

@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 27
+**Chapter files:** 31
 
 ## Reading order
 
@@ -37,3 +37,7 @@
 | 25 | S13E294 | The Prize | `THE_ARRIVALS_S13E294_LN_CHAPTER_01_THE_PRIZE_v0.1.md` |
 | 26 | S13E294 | Twelve | `THE_ARRIVALS_S13E294_LN_CHAPTER_02_TWELVE_v0.1.md` |
 | 27 | S13E295 | Snow | `THE_ARRIVALS_S13E295_LN_CHAPTER_01_SNOW_v0.1.md` |
+| 28 | S13E296 | No, Thank You | `THE_ARRIVALS_S13E296_LN_CHAPTER_01_NO_THANK_YOU_v0.1.md` |
+| 29 | S13E296 | Report | `THE_ARRIVALS_S13E296_LN_CHAPTER_02_REPORT_v0.1.md` |
+| 30 | S13E297 | He Looked at the Sky | `THE_ARRIVALS_S13E297_LN_CHAPTER_01_HE_LOOKED_AT_THE_SKY_v0.1.md` |
+| 31 | S13E298 | Four | `THE_ARRIVALS_S13E298_LN_CHAPTER_01_FOUR_v0.1.md` |

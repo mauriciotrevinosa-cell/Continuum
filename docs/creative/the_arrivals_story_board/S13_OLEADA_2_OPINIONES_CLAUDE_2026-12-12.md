@@ -66,3 +66,27 @@
 - **Quanxi contra Igris:** primera muestra de lo que es un top.
 - **Intimidad:** todo jugueteo se cumple en la página o se ve que ella lo detiene, y la deuda se cobra. Semana de los colores con ropa interior a juego; las medias de punto hasta el final; "Wait" en la planta; el listón; el espejo; los diecinueve minutos de la cinta. Sin poderes en la cama de aquí en adelante.
 - **Vida:** Bélgica (24 ago), Monza (7 sep), Austria (21 sep), Nürburgring (28 sep), Suzuka en persona (12 oct).
+
+---
+
+## Segunda ronda de respuestas de Mauri (2026-12-12, textuales)
+
+- **La fórmula en lo íntimo:** "mas que eso son oraciones o como acabas de que she comes and takes him with him he comes deep ein her y en el .md explicabas mas y todo o le ponias mas salseo osea como que te quedaste con la misma formula y le bajabas a la descripcion de todo en el intimo hasta decias he wem tin slowly inch by inch she was feeling herself gets strecthed and once he was fully in she couldnt think osea no usastse todo lo que el .md nos daba en descriptivo y asi"
+- **Colores:** "o en la oficina o que le pone el pie en la cara y todo eso lo que hablamos no lo hagas un one off"
+- **El día completo:** "y sigo esperando el dia completo y aqui tal ves ene l dia completo podemos ver el primer indicio de mas cosas de juego"
+- **Makima viste a Kobeni:** "pero bien osea que este bien escrita osea kobeni va a estar en bra y en calzones hasta si duerme sin bra y makima le presta una camisa y la desabrocha y todo"
+- **Himeno esa noche:** "no s esupone que por eso duerme con mau y makima esa noche?" (sí: la noche del ataque duerme en casa de ellos; Igris es para las noches siguientes)
+- **El jackpot:** "no osea organizaciones gobiernos y todo ponen el jackpot por completar pero como mas gente muere o no regresan y nadie sabe lo que paso y cuando salga lo de kawasaki puede dar un cambio y pistas al resto que cuando buscan al que protege mueren y asi entonces ya no es solo descubrirlo es ver si lo puedes sacar del tablero"
+- **El dominio:** "creo que aqui te mega confundiste el monarchs domain ese ya existe y no es de jjk domain expanisions es el pinnacle de jujutsu sorcery de acuerdo al manga y mezclaste los dos lo que ande construyendo la verdad no se que ande cosntruyendo puede ser que sigue practicando lo de combinar domain expansions el sure hit compacto abrirlo o que y aqui es un error que me voy dando cuenta"
+- **Quanxi e Igris:** "si pero cuidado en no nerfear a igris par ahacer a quanxi verse mas pro"
+- **Contratos y sacrificios:** "me gusta y que comiencen a sacrificar aun mas" (Santa y los niños del sacrificio: Claude escribe el sacrificio fuera de cámara y como horror; nada sexual con menores, ni insinuado)
+- **Maldiciones e Himeno:** "puede funcionar pero que mau pueda ver el cerebro de himeno comenzar a perciv=bir lo suyo que himeno tal ves vea el azul o algo y pese y que luego sea ella quien ve a la primera cs puede dar los indicies"
+- **El despertar de las CT:** "si aqui yo lo haria que sea um awakening general todos al mismo tiempo Y luego futuros pero una gran parte de la pblacion las consigue y aqui puede entrar mau donde se da cuenta pq ve como en el cerebro de alguien (si seguimos lo de kobeni) como se comienza a imprimir en su cerebro la ct y hay una dif ct y rct son dos cosas muy pero muy diferentes osea rct es agarrar la energia maldita y volverla positiva noc onfundas"
+- **El átomo:** "si que en una ida a un lugar semi remoto y ahi corte el atomo y por error y que se haga escandalo alguien tomo una foto y aslae mueren cientos etc."
+- **Vida y Suzuka:** "el viaje a la nieve esta pospuesto recuerda kobeni y himeno en ves de ir a la cantina un dia le piden a makima y a mau a comer con ellos y as y siiiiiii lo de ir a suzuka queda perfecto osea despues de la junta semanal ya que se acabo todo el desmadre mau y makima comienzan a palticar d eir a suzuka solo que segu ellos estaban habalndo en el vinculo y no y ahi es donde denji exigeee que el tmb ayudo y se merece ir y pues van todos"
+- **La muerte del hermano:** "si le da mas peso aun y luego dejan a power y makim los topa en algun lado o los ve en el depto"
+- **Lo ya escrito:** "yo diria que yo la escrito solo cmabiemos lo acordado y algun error que te encuentres pero no moveria nada al menos que contradiga algo que acordamso lo de el cerrar lo de el vinculo ese si puede ser un one off pq a makima si le gusto pero no le gusto tener que perder el vinculo y medio rompe la promesa que hizo con ella"
+- **Apuestas:** "si pero puede ser como en deadpool entre cazadores de quien muere y asi"
+- **La forma de las oleadas:** "osea yo comoenzaria a meter como en john wick cuatro el precio crecio aun mas entonces mas gente le interesa podemos lelgar ver a ams pendejos a mas gente lista y a posibles otros tops y aqui que mau tenga que cuidar a toda la division al mismo tiempo mientras se esconde puede dar el vistazo que separados o juntos el alcanza entonces nos da eende al final que es la oldeada tres y me gusta que en la dos decidan juntarse para hacer una atque y como mau anda tan concentrado en el resto d el agente que no se da cuenta y aqui se simienta la invasion de devils hunters y todo mercenarios aficionados los que lo hacen por el amor al juego. y no hemos visto a mucho devil ir por el corazon solo"
+
+**Consecuencia de calendario:** si Suzuka (12 oct) es después de todo, la junta en que lo platican es la del lunes 6 de octubre, y el Infierno, la pelea y la recuperación caen antes.

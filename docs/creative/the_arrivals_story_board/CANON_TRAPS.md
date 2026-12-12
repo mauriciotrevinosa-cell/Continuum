@@ -711,3 +711,13 @@ La **piedra roja** es de Makima: un collar de cadena fina de oro con una piedra 
 
 Mau no baja Infinity para nadie más que Makima (siempre pasa), Himeno y Kobeni. No le da la mano a desconocidos: la mano se detiene a un pelo de la suya, contra nada. Corregido en V90 #2 (Calder, en la embajada).
 
+## Monarch's Domain no es un Domain Expansion (Mauri, 12 dic 2026)
+
+- **Monarch's Domain** es de Solo Leveling: la sombra se extiende y los soldados dentro suben 50 %. No lleva cánticos ni sellos, no se arma por partes y, una vez estrenado, queda siempre activo.
+- **Domain Expansion** es de JJK, la cima de la hechicería. Ahí sí van los cánticos y los sellos. Mau ya combina dominios; lo nuevo de su bag es comprimirlos y cambiarlos en un instante.
+- V90 #4, #6, #10, #12, #18, #22 y #26 los mezclaron ("un décimo", "cinco décimos"). Pendiente de corregir.
+
+## CT y RCT son cosas distintas (Mauri, 12 dic 2026)
+
+Una **CT** es una técnica maldita, impresa en el cerebro. La **RCT** toma energía maldita y la vuelve positiva para curar. Que a alguien lo hayan curado no le da una CT ni le permite ver maldiciones.
+

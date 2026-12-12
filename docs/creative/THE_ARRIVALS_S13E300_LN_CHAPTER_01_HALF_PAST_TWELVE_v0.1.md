@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 33 — Half Past Twelve
+## Chapter 34 — Half Past Twelve
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 33
+**Reading order:** 34
 **Source episode:** S13E300
 **Continuity state:** Thursday 28 August, day one hundred and eighty-six, from noon to bedtime. Kobeni and Himeno eat upstairs. Told mostly from Kobeni's side. She has had a letter that morning from her mother: her brother's second-year fees, and couldn't she send more, now that she's been on the news. She's put it in her pocket. Upstairs there's duck, and four chairs, of which they use three. Makima feeds her the best bit off her own fingers and calls her a good girl, and Kobeni opens her mouth before she's thought. Arai took hold of her hand at the fireworks, and it was nice, and the whole time she was working out how she'd tell it to Mau. She hears herself say so to Himeno, at the sinks. Himeno asks Makima straight out what it is that she's telling her to do. "Your heart. I tell it to go on. That's all I've ever said to it." The rest, some of it, may be Makima's. Neither of them knows which. At bedtime Mau tells Makima about the letter. She's already read it, off the back of a pigeon. They've both seen what Kobeni has started to do, and they don't say anything about it to anyone.
 

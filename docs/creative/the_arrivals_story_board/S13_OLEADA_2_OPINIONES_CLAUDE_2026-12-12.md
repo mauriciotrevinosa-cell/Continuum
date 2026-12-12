@@ -252,3 +252,25 @@ Total: unos 75 a 80. La estimación original era 90. La historia manda.
 - **Kobeni (espejo de *Ours* #14).** El mismo tapete, la misma lámpara, la misma orden. En *Ours* Makima la desabrochó y la vistió; ahora Kobeni lo hace sola, despacio, sin soltar la mirada, con las manos quietas. En *Ours* subió los brazos para taparse; aquí los deja abajo. El regazo, el pecho de Makima, su mano. Mau mira hasta que Makima le da permiso a Kobeni. Kobeni va con él; ya no le dice nii-san. Makima termina de desvestirse sin prisa, mirándolos, y se suma. Después la viste con la camisa azul, las mangas dobladas dos veces.
 - **Himeno.** Sin tapete, sin órdenes, sin turno. Empieza de golpe, en la puerta, a media plática. Lleva aguantándose desde que conoció a Mau. Makima entra cuando ya está todo tirado y, por una vez, nadie le pide permiso. Momentos de ellas dos. Kobeni llega en la tercera ronda.
 - **Cuándo:** las dos antes del Infierno (Kobeni hacia el 7 de septiembre, Himeno hacia el 13), para que Makima no se quede sola cuando Mau no esté.
+
+---
+
+## Duodécima ronda de Mauri (2026-12-12, textuales)
+
+- **El después con Kobeni:** "me gustaria ver el after de esto los tres en la cama kobeni super roja y hasta dice que hice y luego ve a estos dos ya invitandola a que se quede a dormir ahi con ellos se van al bano y continuan ahi los tres o algo asi mucho potencial y tmb lo haria siempre con ellos o habran veces que ellos lo hacen solos sin ella, ella puede quedarse viendo, se les une, luego makima con ella sola mientras amu vuelve, ella con mau y makima puede ver o ahcer otra cosa"
+- **La regla:** "cuales quedan yo la verdad creo que si lo hacen con ella yo lo meteria que siempre sea cuandoe esten ambos se pueden poner a hacerlo un poco con uno y leugo cambian y asi"
+- **Los cuatro:** "cuando ya sean lso cuatro aqui puede haber juego individual de que mau con himeno mientras kobeni ande con makima y asi"
+- **El ritmo:** "seguimos siguiendo el dia tras dias no? seguimos todos los hilos y todo eso ampliamos aun el mundo como acordado agregamso las ideas que nos dio chat y asi y seguimos mejorando y haciendo mas cosas interesante hasta puede ser que ellas vayan de compras para conseguir cosas para sus moemntos intimos convivencia ya si y mau ande chambeando y asi tenemos de mucho de que agregar y no quiero correr por terminar algo"
+
+**Las reglas de los tres y los cuatro:**
+
+1. Mau y Makima siguen teniendo lo suyo, solos, y es la mayoría de las veces. Kobeni es a veces, y es premio.
+2. Con Kobeni, siempre están los dos. Puede empezar con uno y cambiar; puede quedarse viendo y luego unirse; uno de los dos puede quedarse viendo.
+3. Ya siendo cuatro, hay juego por parejas (Mau con Himeno mientras Kobeni está con Makima, y al revés), en la misma casa.
+4. **El después de la primera vez, en la página:** los tres en la cama, Kobeni rojísima, "what did I *do*"; ellos ya le están haciendo lugar para dormir; el baño los tres, y ahí sigue. La mañana también.
+
+**Ritmo (regla):** un día tras otro, sin saltarse ninguno de Mau y Makima. Claude se había saltado el miércoles 27; ya está (*Position Vacant*, #33). La lista de capítulos no es una meta.
+
+**Hilos nuevos en #33 y #35:** el hotel sin país (estilo Continental) que le ofrece trabajo al rumor; la moneda con la puerta; la primera luz en el cerebro de Himeno (vio el Blue); los buzones de Makima como "agente"; la muñeca de Santa que las siguió en Ginza; tres cajas, una para cada quien; Arai ya sabe qué es un *nice*; Denji y la maleta de Reze; los zapatos rojos de Kobeni, pagados con el sobre de su mamá.
+
+**Ideas de Chat que siguen disponibles:** Power conoce a Reze; Reze y Makima hablan; el sobre del favor que Kishibe se cobra; alguien le pregunta a Mau por la fecha de Aki (quizá Himeno); Makima probando habilidades de Mau; los anillos, y Makima estorbándole la sorpresa; el día 6 de cada mes; un hogar para las de Quanxi.

@@ -2831,3 +2831,6 @@ In the morning, when she wakes, he's still there.
 - **V90 #31 *Four* (lun 25 ago):** sin escena íntima, a propósito. Solo cercanía.
 - **V90 #32 *An Hour* (mar 26 ago, de tres a cuatro):** la hora cronometrada en el sofá verde; calcetas amarillas con ocho perritos y lo de abajo a juego con uno solo ("He's waiting"); la orden de no ver más arriba del calcetín; los pies en la cara mientras ella redacta la carta al Ministro; el pie adentro; 41 segundos para entrar.
 - **V90 #33 *Half Past Twelve* (jue 28 ago):** sin escena íntima; Makima le da de comer a Kobeni con los dedos; calcetas lila.
+- **V90 #33 *Position Vacant* (mié 27 ago):** solo pies en el regazo y golf abrazados; no llega a más, a propósito.
+- **V90 #35 *Something for Yourself* (vie 29 ago, noche):** ella le cuenta de la tienda estando encima de él, él "desata" lo que ella no trae puesto. Las tres cajas quedan guardadas (la de Makima, para septiembre: las medias de punto).
+- **Reglas de los tres y los cuatro:** duodécima ronda de [las respuestas del 12 de diciembre](S13_OLEADA_2_OPINIONES_CLAUDE_2026-12-12.md).

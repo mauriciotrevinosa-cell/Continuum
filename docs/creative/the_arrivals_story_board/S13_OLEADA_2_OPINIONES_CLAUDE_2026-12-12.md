@@ -142,3 +142,15 @@
 - Pago en la oleada 3: cuando atacan a toda la División a la vez, mete la pelea ahí en vez de pelear encima de Tokio. Costo: el lugar sigue siendo tan grande como lo que alcanzó a construir, y sostenerlo le quita atención.
 - Aparte sigue practicando el dominio comprimido, que también está en la lista.
 
+---
+
+## Sexta ronda de Mauri (2026-12-12, textuales)
+
+- **La mesita:** "mejor que ande revisando el bag tal ves no creando anda" → **decidido:** en la mesita Mau revisa y practica lo que ya está en el bag. No crea un dominio ni una dimensión. La propuesta de la dimensión queda descartada para la mesita.
+- **Las medias:** "ya me gusta guardalo pero te diria mas extremo mas kinky mas todo meteria mas cosas mas sensaciones y mas de todo y mas descriptivo she feels him brush her before he enters and he starts slowly first the top and she feels him twitch and she swollen and feels more y asi agrega ams y con lo del pie en la cara y asi tiens mas con que jugar y asi diria que guardes lo que ya escribiste y dame una muestra de que tan extremo nos podemos ir con todo de ellos" → [la noche larga](S13_ESCENA_MUESTRA_CUARENTA_PAGINAS_LARGA_2026-12-12.md) guardada; muestra nueva: [Report](S13_ESCENA_MUESTRA_REPORT_2026-12-12.md)
+- **Santa:** "y lo de santa no lo puedes sacar del manga?" → sí, la estructura.
+
+**La mesita, cómo se corrige en #10, #12, #18, #22 y #26:** cada sesión toma algo de la lista del torneo y lo repasa hasta que sale (Simple Domain, la canasta, el dominio comprimido, los cánticos y las señas, que ya están en la lista). Los cánticos que oyen Himeno y Makima se quedan: está practicando cánticos. "Un décimo… cinco décimos" pasa a ser cuántas cosas de la hoja de Arai ya están tachadas. Monarch's Domain se prende y se apaga.
+
+**Santa según el manga (cap. 54, revisado en resúmenes):** el capítulo alterna los encargos: el maestro de Tolka, Quanxi (pide derechos humanos y escuela para sus fiends) y el viejo alemán, que cobra en niños. Usar esa forma: varios gobiernos, varias mesas, varios precios. En la de Alemania, cuatro niños, tres para los contratos. Claude no pone para qué es el cuarto. Cómo reaccionan Makima y Kishibe: es el que más les preocupa, y se decía que ya se había muerto de viejo.
+

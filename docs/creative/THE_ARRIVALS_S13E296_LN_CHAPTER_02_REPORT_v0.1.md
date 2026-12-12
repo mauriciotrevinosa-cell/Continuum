@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 29
 **Source episode:** S13E296
-**Continuity state:** Saturday 23 August, day one hundred and eighty-one, from six in the evening to two in the morning. Beru takes the dogs to see the fireworks. Makima wants to tell somebody what to do. They settle on a word first, Kobeni's: "eep" stops everything. A harness with five buckles that only he can do up; tall boots; a sock the green of an avocado with WAIT sewn on the sole, and silk to match; her foot on his face, and the office voice: "Report." She won't tell him what the other sock says. Both at once; then slowly, with him telling her each thing as it happens, until she stops him half way and he goes on beating; then the other boot. Afterwards on their sides, without coming apart. Distant fireworks. She says it's the first evening she's known what to do with a day off.
+**Continuity state:** Saturday 23 August, day one hundred and eighty-one, from six in the evening to two in the morning. Beru takes the dogs to see the fireworks. Makima wants to tell somebody what to do. She's been good all day, and she wants somebody who won't say no; he looks for one, and can't find it. A harness with five buckles that only he can do up; tall boots; a sock the green of an avocado with WAIT sewn on the sole, and silk to match; her foot on his face, and the office voice: "Report." She won't tell him what the other sock says. Both at once; then slowly, with him telling her each thing as it happens, until she stops him half way and he goes on beating; then the other boot. Afterwards on their sides, without coming apart. Distant fireworks. She says it's the first evening she's known what to do with a day off.
 
 *When: Saturday evening, August 23, 1997, into Sunday. The flat. The fireworks on the Tama start at seven.*
 
@@ -25,23 +25,27 @@ Then there's only the flat, and the evening coming in at the windows, and the tw
 
 She's got a flat box under her arm. It's brown, with a saddler's name on it. It came on Wednesday, and he's been told that it was curtain rings. She hasn't opened it yet. She's standing on one foot, and rubbing the back of her calf with the other.
 
-“I've been thinking about this afternoon,” she says. “You do what I say.” ᴹᵏ
+“I've been good,” says Makima. ᴹᵏ
 
-“Yes.” ᴹ
+“You have.” ᴹ
 
-“You always do. You like it. I can feel you like it.” She's picking at the string. “But she liked it as well, the nightdress and everything, and there was still something that she wanted more. And she had to nearly *die* to tell me. I don't want you to have to do that. If there was ever something.” ᴹᵏ
+“I let her go to the fireworks. I didn't even do up her *cardigan*.” She's picking at the string. He can feel it in her, the whole of the day, all the things that she didn't tell anybody to do; they're stacked up in there to the ceiling. “I want to do it to someone who won't say no.” ᴹᵏ
 
-“You'd feel it,” says Mau. ᴹ
+“I could say no.” ᴹ
 
-“I might be busy.” She looks up. It's the home face, and she's perfectly serious. “I'd like there to be a word. You say it, and I stop. I don't ask you why, or sulk.” She considers. “I might sulk. I'll stop, though. And I can have it too.” ᴹᵏ
+“You could.” She looks up, with interest. “Would you?” ᴹᵏ
 
-It's a moment before he can trust his voice. She's been turning that over since four o'clock, by herself, with her hands in the sink.
+He gives it some honest thought. He goes right to the back and looks.
 
-“What word?” ᴹ
+“I can't find one,” says Mau. ᴹ
 
-Makima thinks about it. He sees it get to her. She tries to keep her mouth straight.
+It goes up through her like a lift. She's got the string off. She's got it in her teeth.
 
-“*Eep*,” she says. ᴹᵏ
+“Tell me if you want me to stop,” says Makima, through it. ᴹᵏ
+
+“When have I ever wanted you to stop?” ᴹ
+
+“I know,” she says. “I only like to hear it.” ᴹᵏ
 
 * * *
 
@@ -287,15 +291,15 @@ He thinks it over.
 
 “I love you. It's thin,” says Makima, “but I'll sign it.” She gives him a squeeze, for a stamp. ᴹᵏ
 
-“Eep,” says Mau. ᴹ
+“*Eep*,” says Mau. ᴹ
 
-She stops. She stops everything; he thinks that she's stopped her heart. She goes like a stone in his arms.
+It's out before he can do anything about it. They both lie there and listen to it.
 
-“Was that the word?” she says, very low. “Was that it, or was that a noise?” ᴹᵏ
+“Was that *you*?” says Makima. ᴹᵏ
 
-“I think it was a noise.” He has to kiss her on the ear, she's gone so stiff. “But you stopped.” ᴹ
+“No.” ᴹ
 
-“I *said* I would.” She lets go her breath. She's shaken, and she's rather proud of herself. He feels her check him over, every inch, to see if there's anything the matter; and there isn't, he's sore and happy. It takes her some time to believe it. Then, when she's quite sure, she does it again, much more gently, and she's paying attention. He's less soft than he was. She can feel it happening. It's nearly the thing she likes best: he fills up, in her, by tiny stages, like a tide getting into a rock pool. It presses on all the places that he's already made sore. She lets out a long breath through her nose.
+“That was Kobeni's.” She's started to shake. She's got her face in the pillow. Every bit of it goes straight down to where he is, and he makes another one, and that finishes her. It's a good minute before she can get her breath. She wipes her eyes on the sheet. And then, since it was such a good noise, she does it again on purpose, slower, to see what else is in there; and she's paying attention. He's less soft than he was. She can feel it happening. It's nearly the thing she likes best: he fills up, in her, by tiny stages, like a tide getting into a rock pool. It presses on all the places that he's already made sore. She lets out a long breath through her nose.
 
 “You can't possibly,” she says. ᴹᵏ
 

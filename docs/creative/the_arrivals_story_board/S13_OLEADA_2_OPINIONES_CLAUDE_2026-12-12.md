@@ -167,3 +167,36 @@
 **Kobeni en lo íntimo, opinión de Claude (pendiente de Mauri):** todavía no, y no en la oleada 2. Ya está el primer "No, thank you" (#28), y Mau dijo en #17 que Kobeni y Himeno dirían que sí a cualquier cosa que Makima quisiera. Antes tendría que haber: varios "no" de Kobeni, un día en que lo pida ella sin que nadie se lo ofrezca, y que ya no lo vea como nii-san. Himeno no, mientras tenga algo de Makima adentro.
 
 **Hilos sembrados para la oleada 2:** OUT OF TOKYO (sacarlo una hora); la mujer de trenzas grises en Macau; Quanxi cobra en actas de nacimiento; los cuatro niños, entrega el 15 de septiembre; la página en blanco de Denji; comida con Kobeni y Himeno el jueves 28; las apuestas; Makima quiere preguntarle al alemán para qué era el cuarto.
+
+---
+
+## Octava ronda de Mauri (2026-12-12, textuales)
+
+- **Kobeni** (de las tres condiciones de Claude, solo "que ya no vea a Mau como nii-san"): "esta es la unico que estoy de acuerdo nadie le puede decir que no a makima por sus poderes me gusta mas que sea el cmabio enfoque que comeince a sentir cosas mau y makima ya se dieron cuenta pero no dicen nada y ella es la que se acerca pero dejaria que amkima sea quein se lo de como un premio y de ahi nazca esa relacion de que ella es una mascota y es un premio para ella y un jeugo para ellos"
+- **Himeno:** "si que el problema que sea que ella no sabe donde comeinza lo de ella o termine y que es de makima y eso le puede no disgutar y crear esa cercania"
+- **La palabra para parar:** "nombre ellos nunca quieren parar buscan mas" → quitada de #29.
+- **Santa:** "haber no digs mi linea yo quiero ser fiel al manga pero dame lo que escribiste para ver si si queda o se da a entender que el 4 no es para nada que ver con el contrato"
+- **El plan:** "la oldeada dos acaba cuando los que estaban esperando osea oldeada dos acaba con lo del hell devil mandando a mau y quiero que el regreso de mau con limitless si tenga su momento osea esta haciendo algo tan cabron y que salga como un diablo del infierno ojos violeta y pelo blanco y aqui es donde mau ya no vuelve a apagar el domain y se le quedan violetas con un brillo y un poco de azul como los ojos de makima combinados con los de gojo con el azul oscuro del oceano que el tiene"
+
+**Kobeni, cómo queda:** empieza a sentir cosas; los dos lo notan y no dicen nada; ella se acerca; Makima se lo da como premio; de ahí la mascota, premio para ella y juego para ellos. Makima no usa Control con ella. Claude escribe el acercamiento, el premio y la relación. Una escena sexual, solo si se ve claro que Kobeni la quiere por ella misma; con Himeno no, mientras no sepa qué es suyo y qué es de Makima.
+
+**Pendiente de Mauri:** #28 está armado sobre un "no, thank you" de Kobeni, y en #17 Mau habla de eso.
+
+## Plan vigente: dos oleadas, no tres (Mauri, 2026-12-12)
+
+La oleada 2 crece sin parar hasta que entran los tops que esperaban, y termina cuando el Hell Devil se lleva a Mau. Lo de la carnada y lo que era la oleada 3 va adentro.
+
+| Tramo | Fechas | Capítulos aprox. |
+|---|---|---|
+| Arranque y oleada 1, con *Ours* | 7–22 ago | 27 (hechos) |
+| Descanso | 23–24 ago | 3 (hechos) |
+| Oleada 2, se sientan a negociar y primeros intentos de sacarlo de Tokio | 25 ago – 5 sep | 10–12 (1 hecho) |
+| Oleada 2, se aprieta: la noche de los siete lugares, el Devil que va solo por el corazón, primeras maldiciones, el día que no se separan, las medias | 6–14 sep | 14–16 |
+| Oleada 2, los tops: los cuatro niños, Santa, Quanxi e Igris, todos en la misma hora, la carnada, el trato con Hell | 15–20 sep aprox. | 12–14 |
+| Infierno, regreso, los lentes y la pregunta a Kishibe | el mismo día | 7–8 |
+
+Total: unos 75 a 80. La estimación original era 90. La historia manda.
+
+**El trato con Hell, propuesta de Claude:** los tres niños eran el pago. Mau y Makima los sacan antes del 15, y Santa, sin nada con qué pagar, paga con lo suyo: las cien manos, o Tolka. Salvarlos es lo que empuja el trato.
+
+**El regreso (fijado por Mauri):** Mau abre el hoyo con Limitless y sale como un diablo del Infierno, con su propio capítulo. Pelo blanco. Monarch's Domain queda encendido para siempre. Ojos: violeta con brillo, un poco de azul; los anillos de Makima, la luz de los de Gojo y su azul oscuro de océano.

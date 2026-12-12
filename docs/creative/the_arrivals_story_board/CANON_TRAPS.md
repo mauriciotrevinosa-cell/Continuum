@@ -720,4 +720,4 @@ Mau no baja Infinity para nadie más que Makima (siempre pasa), Himeno y Kobeni.
 ## CT y RCT son cosas distintas (Mauri, 12 dic 2026)
 
 Una **CT** es una técnica maldita, impresa en el cerebro. La **RCT** toma energía maldita y la vuelve positiva para curar. Que a alguien lo hayan curado no le da una CT ni le permite ver maldiciones.
-
+- **Los ojos de Mau después del Infierno (Mauri, 2026-12-12).** Sale con el pelo blanco y Monarch's Domain encendido; ya no lo apaga nunca. Los ojos quedan violeta con brillo y un poco de azul: los anillos de Makima, la luz de los de Gojo y su propio azul oscuro de océano. Antes de eso el Domain se prende y se apaga, y el violeta se va (V90 #10).

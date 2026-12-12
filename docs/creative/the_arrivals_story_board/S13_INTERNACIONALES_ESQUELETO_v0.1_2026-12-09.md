@@ -2,6 +2,8 @@
 
 **2026-12-09. Propuesta de Claude para revisar con Mauri; no es ley.** Sale de las ideas de Mauri ([ideas](S13_INTERNACIONALES_IDEAS_2026-12-09.md), [conversación con Chat](S13_INTERNACIONALES_CHAT_2026-12-09.md)) y de la columna del canon (caps. 53–70 del manga: llegan los asesinos, el trato con Hell, Darkness). La cuenta de capítulos es una estimación (Mauri: unos 90 hasta que Mau regresa del Infierno); la historia manda, no el número. La pelea, Pochita y la recuperación se arman después.
 
+> **Cambio (Mauri, 2026-12-12): son dos oleadas, no tres.** La oleada 2 termina cuando el Hell Devil se lleva a Mau. Plan y cuenta vigentes al final de [las respuestas del 12 de diciembre](S13_OLEADA_2_OPINIONES_CLAUDE_2026-12-12.md).
+
 ## Lo que Mauri fijó para este tramo (2026-12-09)
 
 > si yo propuse eso soea es un terror si te pones a pensarlo [el POV de los cazadores]

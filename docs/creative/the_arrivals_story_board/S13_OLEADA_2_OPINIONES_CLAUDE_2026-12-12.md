@@ -90,3 +90,18 @@
 - **La forma de las oleadas:** "osea yo comoenzaria a meter como en john wick cuatro el precio crecio aun mas entonces mas gente le interesa podemos lelgar ver a ams pendejos a mas gente lista y a posibles otros tops y aqui que mau tenga que cuidar a toda la division al mismo tiempo mientras se esconde puede dar el vistazo que separados o juntos el alcanza entonces nos da eende al final que es la oldeada tres y me gusta que en la dos decidan juntarse para hacer una atque y como mau anda tan concentrado en el resto d el agente que no se da cuenta y aqui se simienta la invasion de devils hunters y todo mercenarios aficionados los que lo hacen por el amor al juego. y no hemos visto a mucho devil ir por el corazon solo"
 
 **Consecuencia de calendario:** si Suzuka (12 oct) es después de todo, la junta en que lo platican es la del lunes 6 de octubre, y el Infierno, la pelea y la recuperación caen antes.
+
+---
+
+## Tercera ronda de Mauri (2026-12-12, textuales)
+
+- **Ojos y Monarch's Domain:** "si osea que elos ojos se le cambien" / "si que mau pueda prender y apagar el domain y si si lo activa perma se le cambian perma los ojos"
+- **Lo que hace en la mesita:** "o que sea un domain expansion para lo de mei mei que ande haciedno para vigilancia sin sure hit o algo o este inventando un domain y una technique no se como se crean nuevas tecnicas pero puede funcionar" / "o que solo ande refinando sus dominios aun mas para que puede acombinarlos mas facil"
+- **Las muestras de Claude:** "lo compimiste" (intimidad) / "si pero mismo problema esta muy comprimido osea que opina kobeni decribirla y todo y asi" (Makima viste a Kobeni)
+- **Himeno:** "y la promesa de gritar" (se conserva, en su departamento, a la mañana siguiente)
+- **Santa y los niños:** "esta en el manga leelo" (Claude mantiene: el sacrificio sí, fuera de cámara; lo sexual con menores no se escribe ni se insinúa)
+- **El despertar de las CT:** "como vistazo pero que se active despues de la pelea de mau mostrando"
+- **Calendario:** "si osea que de espacio para que mau se recupere"
+- **Nivel de lo íntimo:** "tus mejoras a lo intimo si pero se siente que puedes ahcer mas y puedes expandir describir mas no te limites si agregas miles de palabras ams esta bien no hay un amximo ni un minimo"
+
+**Propuesta de Claude:** en la mesita Mau inventa un dominio abierto y sin sure hit, construido sobre Limitless. No sirve para ver (para eso tiene los ojos) sino para alcanzar: a quien él elija, dentro del dominio, le puede poner Infinity. Renuncia al sure hit a cambio de alcance. El avance se mide en mapa: la oficina, el edificio, Kasumigaseki, la línea Yamanote, todo Tokio. Se estrena la noche en que atacan a toda la División a la vez. Monarch's Domain se prende y se apaga; queda permanente, con los ojos violeta, cuando vuelve del Infierno con el pelo blanco.

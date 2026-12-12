@@ -105,3 +105,16 @@
 - **Nivel de lo íntimo:** "tus mejoras a lo intimo si pero se siente que puedes ahcer mas y puedes expandir describir mas no te limites si agregas miles de palabras ams esta bien no hay un amximo ni un minimo"
 
 **Propuesta de Claude:** en la mesita Mau inventa un dominio abierto y sin sure hit, construido sobre Limitless. No sirve para ver (para eso tiene los ojos) sino para alcanzar: a quien él elija, dentro del dominio, le puede poner Infinity. Renuncia al sure hit a cambio de alcance. El avance se mide en mapa: la oficina, el edificio, Kasumigaseki, la línea Yamanote, todo Tokio. Se estrena la noche en que atacan a toda la División a la vez. Monarch's Domain se prende y se apaga; queda permanente, con los ojos violeta, cuando vuelve del Infierno con el pelo blanco.
+
+---
+
+## Cuarta ronda de Mauri (2026-12-12, textuales)
+
+- **Lo de la mesita:** "ver cual queda pq ya tiene uv con limitless puede tener variaciones de su domain o e otra tecnica recuerda que tenmos la bag"
+- **Santa:** "no so me muestra le preguntan que necesita el dice 3 para el ritual y uno par placer no se muestra nada ni los ninos solo es una convo de el viejito con uno del gobierno aleman" (Claude: la conversación sí va. Tres para el ritual; pide un cuarto, el funcionario pregunta para qué y él no contesta. No se dice el motivo.)
+- **El día completo:** "es el que te dije que no se sueltan en el carro en la morning mientras desayunan al lelgar ala oficina y todo y le metemoslos juegos y todo eso" (es un **día de trabajo**, no un domingo)
+- **Las medias de punto:** "me gusta pero puede ser mas mucho mas guarda este pero mucho mas aun como que sigues una lista" → [muestra larga](S13_ESCENA_MUESTRA_CUARENTA_PAGINAS_2026-12-12.md)
+- **Kobeni:** "me gusta pero aun se siente comprimido y no se si me estas mostrando lo que va s acambiar en un cap o todo" → [borrador completo](S13_BORRADOR_OURS_2026-12-12.md)
+
+**Propuesta revisada del dominio, con lo que ya está en el bag:** una variación de **Unlimited Void**, que ya sabe hacer sin sure hit, pero **abierta**, sin barrera, como el Shrine. No es una técnica nueva: junta dos cosas que ya domina. Por dentro usa Infinity sobre quien él elija.
+

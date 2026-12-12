@@ -219,3 +219,19 @@ Total: unos 75 a 80. La estimación original era 90. La historia manda.
 - **Los cuatro.** Después de las dos. Makima reparte (ella sabe todo lo que le gusta a Mau), Mau las consiente a las tres. Escenas largas.
 - Mau sigue enamorado solo de Makima; ella manda.
 - El "no, thank you" de #28 se queda: es por los fuegos, no por esto.
+
+---
+
+## Décima ronda de Mauri (2026-12-12, textuales)
+
+- **El trato con Hell:** "sisi asi dejalo el unico cambio puede ser que se lleve a mau o algo no se que quede y no nerfe a mau" → **decidido:** lo hace Santa, como en el manga (tres niños y el viejito, que es una Perfect Doll). El cambio es que se lleva a Mau.
+- **Kobeni:** "es que siento ams que como es un cachorro de mau o asi lo ve ella y ella se les acerco y dijo que si a todo lo que le ofrecen osea que la relacion es mau y makima ella es un stray y si se porta bien se puede unirles y asi y que ella este conforme que no es una relacion de novios y que a la que ama es a makima y a ella la puede querer y ella este feliz con eso"
+- **Soltar a Himeno:** "no lapuede soltar si la suelta se muere" / "el problema es que makima siempre la dejo ahcer lo que quiere por mau si la suelta himeno muere y eso es necrofilia mi estimada" → **error de Claude, corregido:** su vida corre por el Control de Makima desde el 27 de mayo. Nunca la suelta.
+- **El orden:** "entonces no hace lo de priemro makima luego mau con kobeni y hacerlo al reves con himeno mau luego makima o en ambas entran los dos al mismo tiempo"
+
+**Cómo queda (Claude):**
+
+- **Mau no se deja agarrar ni pierde.** La mano viene por todos los que están en el edificio. Él podría quitarse solo; no hay tiempo de quitarlos a todos. Con Exchange los saca a todos y se queda él en el lugar de ellos. Es su decisión, y la toma entera.
+- **Himeno.** Makima no suelta la vida: recoge todo lo demás (los sentimientos que se le pasan, cualquier orden) y deja solo el hilo que la mantiene viva. Mau, que ve el hilo, le dice a Himeno que por ahí no está pasando nada. Himeno espera unos días a que se le quite lo que siente. No se le quita: es suyo. Ahí lo acepta y lo pide ella.
+- **Kobeni.** La pareja es Mau y Makima. Ella es la stray que se acercó sola, si se porta bien se les une, sabe que no son novios y que a la que Mau ama es a Makima, que a ella la quiere, y está feliz con eso. Se mantiene lo de la familia arreglada antes de que conteste.
+- **El orden:** los dos entran en la misma escena en ambos casos; cambia quién empieza. Con Kobeni la lleva Makima y Mau se suma. Con Himeno empieza Mau y Makima se suma.

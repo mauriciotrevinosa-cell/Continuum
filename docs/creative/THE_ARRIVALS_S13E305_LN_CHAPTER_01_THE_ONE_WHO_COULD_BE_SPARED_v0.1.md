@@ -223,7 +223,7 @@ They've got five more. They have the next two lying down.
 
 It's gone eleven. They're home.
 
-She's had her bath. She's at the dressing table in his shirt, with the lamp on. She's got that little box open in front of her. There are three of them in a row on the bit of cotton. He'd always thought that they were just wood. He looks, now; there's a very faint shine on them, along the back, that's fifty years of somebody's hair, and steam, and rice. She'd have had her hands wet. She'd have pushed it in with her wrist.
+She's had her bath. She's at the dressing table in his shirt, with the lamp on. She's had him fetch that little box from the drawer in Kasumigaseki, and she's got it open in front of her. There are three of them in a row on the bit of cotton. He'd always thought that they were just wood. He looks, now; there's a very faint shine on them, along the back, that's fifty years of somebody's hair, and steam, and rice. She'd have had her hands wet. She'd have pushed it in with her wrist.
 
 Makima has one in her palm. She's running her thumb down the teeth. They go *trrrk*.
 

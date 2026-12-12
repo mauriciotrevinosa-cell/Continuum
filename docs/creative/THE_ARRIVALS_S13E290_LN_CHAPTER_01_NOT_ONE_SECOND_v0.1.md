@@ -139,7 +139,7 @@ It goes out of him like air. Mau can see it: the balcony, and the row of pots, i
 
 “I know.” ᴹ
 
-“The small one by the drain isn't strong. She needs turning.” He's put the gloves on. He's done it without noticing. He straightens up, as far as the lamp will let him; and he comes across the lino, and lowers himself in front of Himeno, right down, so that all those eyes are level with hers. She's got four hundred of herself in there, in a grey shirt. ᴮᵉ
+“The small one by the drain isn't strong. She needs turning.” He's put the gloves on. He's done it without noticing. He straightens up, as far as the lamp will let him; and he comes across the lino, and lowers himself in front of Himeno, right down, so that all those eyes are level with hers. She's got four hundred of herself in there, in a grey shirt.
 
 “My lady,” says Beru. ᴮᵉ
 

@@ -5,9 +5,9 @@
 **Volume:** 90
 **Reading order:** 23
 **Source episode:** S13E293
-**Continuity state:** Wednesday 20 August, day one hundred and seventy-eight, from six in the morning to six in the evening. Last night he undid her braid; this morning she puts the hair tie in his palm and sits on the edge of the new bed with her back to him, and he braids it, perfectly, the first time, because he's watched her do it every morning for six months; she checks it in the mirror for a long time and is slightly annoyed that it's perfect. At the office, the list, chanting, from eleven to one: he gives things to the shadows to carry for him, and goes down too far doing it, and the room tilts. Afterwards she makes him lie down on the green sofa with his head on her chest and orders him to sleep, the way you'd send a dog to its basket. He does. He really sleeps, in the middle of the day. She doesn't move for two hours though her arm goes dead; she signs papers one-handed on a board on her knees. At half past one, while he sleeps, three men come for Denji outside the café on the corner of his street: Italians, a contract with something that makes knives out of light. The shadow under Denji's bench doesn't move; nothing reaches the heart. Aki gets there first, from two streets away, with Fox, and Fox takes one of them whole. Makima doesn't wake Mau. She lifts one hand from the board and the second Italian finds a man in a collar standing behind him with arms that end in blades, her Katana Man, and stops existing. The third runs into an alley and finds two of Makima's crows on a wall, and then twenty, and then he's sitting very still on the ground with his back to the wall waiting, and at three he's on his knees on her carpet, alive, and Mau is still asleep on the sofa three metres away. He gives a name in Marseille, a broker by the old port, who works for "the client in the East": Hong Kong, fourteenth floor. The same man who sent the wire to Phoenix. Makima draws a line from Marseille to the face on her pad and circles the face. Mau wakes at four, and sees it all in the link, at once, and looks at her; she's massaging her arm. Denji comes up at five, furious, with his face cut and Aki behind him, to the door of the office: Makima said the attaché would look after him, and the attaché was asleep. "If they'd reached your heart I'd have woken." "You were ASLEEP." Makima: "I asked him to sleep. It was an order." Denji looks at the green sofa, and at her, and goes.
+**Continuity state:** Wednesday 20 August, day one hundred and seventy-eight, from six in the morning to six in the evening. Last night he undid her braid; this morning she puts the hair tie in his palm and sits on the edge of the new bed with her back to him, and he braids it, perfectly, the first time, because he's watched her do it every morning for six months; she checks it in the mirror for a long time and is slightly annoyed that it's perfect. At the office, the list, chanting, from eleven to one: he gives things to the shadows to carry for him, and goes down too far doing it, and the room tilts. Afterwards she makes him lie down on the green sofa with his head on her chest and orders him to sleep, the way you'd send a dog to its basket. He does. He really sleeps, in the middle of the day. She doesn't move for two hours though her arm goes dead; she signs papers one-handed on a board on her knees. At half past one, while he sleeps, three men come for Denji outside the café at the crossroads: Italians, a contract with something that makes knives out of light. The shadow under Denji's bench doesn't move; nothing reaches the heart. Aki gets there first, from two streets away, with Fox, and Fox takes one of them whole. Makima doesn't wake Mau. She lifts one hand from the board and the second Italian finds a man in a collar standing behind him with arms that end in blades, her Katana Man, and stops existing. The third runs into an alley and finds two of Makima's crows on a wall, and then twenty, and then he's sitting very still on the ground with his back to the wall waiting, and at three he's on his knees on her carpet, alive, and Mau is still asleep on the sofa three metres away. He gives a name in Marseille, a broker by the old port, who works for "the client in the East": Hong Kong, fourteenth floor. The same man who sent the wire to Phoenix. Makima draws a line from Marseille to the face on her pad and circles the face. Mau wakes at four, and sees it all in the link, at once, and looks at her; she's massaging her arm. Denji comes up at five, furious, with his face cut and Aki behind him, to the door of the office: Makima said the attaché would look after him, and the attaché was asleep. "If they'd reached your heart I'd have woken." "You were ASLEEP." Makima: "I asked him to sleep. It was an order." Denji looks at the green sofa, and at her, and goes.
 
-*When: Wednesday, August 20, 1997. The flat, the third floor, and a café on the corner of Denji's street. Wave one, day fourteen.*
+*When: Wednesday, August 20, 1997. The flat, the third floor, and the café at the crossroads. Wave one, day fourteen.*
 
 * * *
 
@@ -85,7 +85,7 @@ He looks at her.
 
 “Lie down,” says Makima. “Here. Your head. Here.” ᴹᵏ
 
-He lies down along the green sofa, with his legs over the other arm because it's long but he's longer, and puts his head where she says. On her chest. Under her chin. On her white blouse, over her heart, which is going faster than she's letting her face say.
+He lies down along the green sofa, with his feet on the far arm, because she's pulled him right up the length of it, and puts his head where she says. On her chest. Under her chin. On her white blouse, over her heart, which is going faster than she's letting her face say.
 
 She puts one arm round him. Her hand on the back of his head.
 
@@ -143,11 +143,11 @@ At half past one, three men come for Denji.
 
 She sees it start through a pigeon.
 
-There's always a pigeon. On the awning of the café on the corner of Denji's street, which he goes to every day at one because the girl behind the counter laughs at his jokes. The pigeon sees three men come round the corner from the station. Foreigners. Dark suits, too warm for August. Not talking. One in front and two behind, walking the way men walk when they've done this before.
+There's always a pigeon. On the awning of the café at the crossroads, which he goes to every day at one because the girl behind the counter laughs at his jokes. The pigeon sees three men come round the corner from the station. Foreigners. Dark suits, too warm for August. Not talking. One in front and two behind, walking the way men walk when they've done this before.
 
 She sees Denji at the counter, with a coffee and a pastry, saying something to the girl.
 
-She sees the shadow under the bench outside the café, where Denji sits when it's too hot inside. It's been there since July. It doesn't move.
+She sees the shadow under the bench outside the café, where Denji sits when it's too hot inside. It's been there since the first day of the hunt. It doesn't move.
 
 **Nothing reaches the heart,** says the rule. She knows the rule. She was there when he made it. If they touch the heart, the shadow wakes, and so does he. Until then, the shadow sits.
 
@@ -325,7 +325,7 @@ Then at the green sofa beside it. At the dent in the cushion at one end, where s
 
 His voice cracks. He stops. Starts again.
 
-“*She said*,” he says, “the *attaché* would look after me. She *said*. On the first night. In the car. *The attaché will be looking after you.*” He points at Mau. “*You.* And they put a *hole* in me, and Aki had to come with the *fox*, and some guy with *swords for arms* came out of *nowhere*, and where were *you*?” ᴰᵉ
+“*She said*,” he says, “the *attaché* would look after me. She *said*. The first day. In front of everybody. *The attaché will be looking after you.*” He points at Mau. “*You.* And they put a *hole* in me, and Aki had to come with the *fox*, and some guy with *swords for arms* came out of *nowhere*, and where were *you*?” ᴰᵉ
 
 Mau looks at him.
 

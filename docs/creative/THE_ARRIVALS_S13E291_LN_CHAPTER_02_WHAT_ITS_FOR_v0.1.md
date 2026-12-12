@@ -229,7 +229,7 @@ She's quiet for a while.
 
 He kisses her shoulder.
 
-“So that when you've been in the dark all afternoon,” she says, “building that thing, with your hands doing those shapes and your lips moving and your eyes gone, you can lie down. After. Here. Not on the floor. Not in a chair. Here, where I can see you from my desk.” ᴹᵏ
+“So that when you've been in the dark all afternoon,” she says, “going through that list, with your hands doing those shapes and your lips moving and your eyes gone, you can lie down. After. Here. Not on the floor. Not in a chair. Here, where I can see you from my desk.” ᴹᵏ
 
 He holds her.
 

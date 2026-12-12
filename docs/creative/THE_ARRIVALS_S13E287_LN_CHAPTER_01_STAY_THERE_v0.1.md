@@ -359,7 +359,7 @@ They've been in the gym fifteen minutes. One of the men is already down, with hi
 
 Nobody's asked him.
 
-Kishibe doesn't know yet. Division 2's chief won't know for twenty minutes. Makima is asleep in his lap with her face in his thigh. And nobody on the other side of Tokyo knows that the attaché exists, except as a rumour that came out of the basement this week.
+Kishibe doesn't know yet. Division 2's chief won't know for twenty minutes. Makima is asleep in his lap with her face in his neck. And nobody on the other side of Tokyo knows that the attaché exists, except as a rumour that came out of the basement this week.
 
 He doesn't move. He doesn't wake her.
 
@@ -563,7 +563,7 @@ She lets go. She lets him out. He comes up from under the desk with his glasses 
 
 At four Himeno comes up for a cigarette.
 
-She brings the Nerima file up herself, which she didn't need to, and then doesn't leave. She stands at the open window in Makima's office, and Makima looks up, and looks at Mau, and lets it go. She leans on the sill with her back to the cracked glass and lights up and lets out the smoke into the hot air, and doesn't say anything, and looks at Mau on the sofa.
+She brings the Nerima file up herself, which she didn't need to, and then doesn't leave. She stands at the open window in Makima's office, and Makima looks up, and looks at Mau, and lets it go. She leans on the sill with her back to the cracked glass and lights up and lets out the smoke into the hot air, and doesn't say anything, and looks at Mau at his little table.
 
 He looks back at her.
 

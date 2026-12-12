@@ -11,7 +11,7 @@
 
 * * *
 
-“Report,” says Makima.
+“Report,” says Makima. ᴹᵏ
 
 She says it with her eyes shut, at half past eight, from the pillow, in the voice she uses on the third floor for people who've come in without an appointment.
 

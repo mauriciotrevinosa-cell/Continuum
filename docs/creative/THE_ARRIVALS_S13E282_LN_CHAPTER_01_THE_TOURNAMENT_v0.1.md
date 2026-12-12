@@ -229,11 +229,11 @@ He holds the pen very carefully for the rest of the evening.
 
 The Shop. The Inventory. *Done.* Power comes down off the back of the sofa at once, because a pudding has appeared in front of her on the table out of nothing, cold, in a glass dish, with a spoon in it. She looks at it. She looks at Mau. She looks at Makima.
 
-“Is it real,” says Power. ᴾᵒ
+“Does this one count,” says Power, “or is it EXTRA?” ᴾᵒ
 
-“Eat it and find out,” says Makima. ᴹᵏ
+“Read your napkin,” says Makima. ᴹᵏ
 
-She eats it. It's real. She eats it so fast she gets some on her nose, and for the first time since the rice cracker, she laughs, and the laugh lets the whole room breathe out.
+She doesn't need to. She's got it by heart. She eats it so fast she gets some on her nose, and for the first time since the rice cracker, she laughs, and the laugh lets the whole room breathe out.
 
 Construction: taking anything he's understood apart and building it again. *Done.* He mends the crack in Himeno's beer bottle that she didn't know was there. She looks at the glass, whole, for a long time.
 
@@ -573,7 +573,7 @@ She waits until the lock's turned. Until the footsteps are gone from the stairs.
 
 “Not yet,” says Makima. ᴹᵏ
 
-She doesn't explain. She doesn't need to. It came up the link at him the moment he said *something stops them*, and it's been sitting in her ever since, under the rice crackers and the votes and the hand on his chest: *if you take her away, what happens to you.* She heard *some of them I'm afraid of.* She heard *through me.*
+She doesn't explain. She doesn't need to. It came up the link at him the moment he said *something stops them*, and it's been sitting in her ever since, under the rice crackers and the votes and the hand on his chest: *if you take that away, what happens to you.* She heard *some of them I'm afraid of.* She heard *through me.*
 
 “Not yet,” she says again. ᴹᵏ
 

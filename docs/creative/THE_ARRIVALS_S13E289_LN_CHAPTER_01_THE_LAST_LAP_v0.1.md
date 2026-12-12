@@ -385,7 +385,7 @@ She falls asleep at four with the book open on his chest.
 
 He doesn't move.
 
-Outside, Tokyo goes on. He sees it go on. All of it. He sees a man in an office in Hong Kong ring a bar in Phoenix and let it ring. He sees Kobeni in her flat, behind her new door, sitting at her kitchen table in a round white collar with the new rice cooker, which she's put on again, on its own, for no reason, to hear the song. He sees Power asleep on Kobeni's futon, the second one, the one for her brother, with a bandage on her shoulder and her mouth open. He sees Aki at his kitchen table with a cigarette he isn't smoking. He sees Denji in the café on the corner of his street, at the counter, with a girl behind it, laughing at something he's said. He sees Kishibe in a bar.
+Outside, Tokyo goes on. He sees it go on. All of it. He sees a man in an office in Hong Kong ring a bar in Phoenix and let it ring. He sees Kobeni in her flat, behind her new door, sitting at her kitchen table in a round white collar with the new rice cooker, which she's put on again, on its own, for no reason, to hear the song. He sees Power asleep on Kobeni's futon, the second one, the one for her brother, with a bandage on her shoulder and her mouth open. He sees Aki at his kitchen table with a cigarette he isn't smoking. He sees Denji in the café at the crossroads, at the counter, with a girl behind it, laughing at something he's said. He sees Kishibe in a bar.
 
 He sees the third American, the one who came through Yokota so nobody would count three, sitting in a car park on the edge of the base, in a rented car, not moving, with a telephone on the seat beside him that hasn't rung since Thursday.
 

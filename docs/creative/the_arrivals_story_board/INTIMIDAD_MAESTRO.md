@@ -2840,3 +2840,4 @@ In the morning, when she wakes, he's still there.
 - **V90 #40 *The Bell* (mié 3 sep):** la tobillera con cascabel (si suena, él tiene que estar tocándola); los muslos; por detrás en el sofá verde con el tobillo de ella en la mano; cuando él sale y se escurre, y ella lo regresa con el dedo; el cascabel en los labios de él ("If it rings, I stop"), cinco veces; ella en su cara.
 - **V90 #41 *Forty Pages* (jue 4 sep):** la noche larga de las medias de punto, ya en capítulo.
 - **Nivel (Mauri, 2026-12-12):** lo más explícito que permitan las reglas, el después incluido (cuando él sale, lo que se escurre, por dónde). Hay días que son solo de ellos, sin mover la trama.
+- **V90 #42 *One Door* (vie 5 sep, noche):** "quiet as mice" con Himeno en el sofá y Kobeni arriba; ella de espaldas a él, mirando la puerta; lo que se escurre. La nota de Himeno: 8/10.

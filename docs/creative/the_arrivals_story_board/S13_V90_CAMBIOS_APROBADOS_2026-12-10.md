@@ -90,3 +90,11 @@ V90 pasa a **27 capítulos**. *Ours* es el nuevo #14 y todo lo que sigue se reco
 - **#25:** el juego de cerrar el vínculo queda como única vez. A ella no le gustó el principio. No se repite.
 - **Mini Ciel** es un filtro sin emociones (#1, #4–#7, #9). Funeral en #9. La sombra de Narita grita antes de deshacerse y se vuelve a levantar.
 - **La mesita:** Mau repasa la lista de Arai y la va tachando (#10, #12, #19, #23, #27). Monarch's Domain ya estaba desde la celda: se prende y se apaga, y Makima es la primera en verle los ojos violeta.
+
+## Relectura de V90 (Claude, 2026-12-12)
+
+#1–#27 leídos de corrido. #28–#41 se escribieron ese mismo día; revisados por fechas, hilos y quién sabe qué, no palabra por palabra.
+
+Corregido: el sofá de la oficina que salía en #10 (llega hasta el lunes 18); dos cafés distintos para Denji (es uno, el del cruce); en #25 Mau decía que había prometido no cerrar el vínculo, y en #9 dijo que no lo podía prometer; en #4 Power dudaba si el pudín era real con el contrato ya firmado; Denji en #23 citaba la promesa en el coche (fue en la oficina); la sombra de la banca "desde julio" (desde el primer día de la cacería); Mini Ciel como "her" en #4; marcas de voz en #5 y #18; y el largo del sofá en #23.
+
+Anotado sin tocar: en #21 bajan a la cantina una vez, contra la regla de comer arriba; el texto lo trata como excepción ("She doesn't usually").

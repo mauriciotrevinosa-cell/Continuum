@@ -381,3 +381,5 @@ El horror que queda: que Makima diga la verdad y aun así escojan; y que Quanxi 
 - **Denji odia a Mau, cada vez más.** Que se vea crecer.
 - **Hay días que son solo de ellos dos**, haciendo lo que les gusta; no todos los capítulos mueven la historia. Se vale repetir gustos.
 - **Lo íntimo, lo más explícito que permitan las reglas:** también cuando él sale y se escurre. Sin miedo a calcetas, muslos ni kinks.
+
+**Hilos nuevos en #38 y #42:** el hombre de Osaka ya sabe quiénes son las tres de Mau; no ataca, le planta a alguien parado en cada puerta. Makima junta todo detrás de una sola. Kobeni (cuarto de arriba) y Himeno (sofá blanco) viven con ellos desde el viernes 5. Denji ya no se calienta: se enfría ("I'm going to find out what you can't do"). Kobeni pidió hablar con Makima el domingo. Osaka: "That's everybody in the one place", que lleva al trato con Hell.

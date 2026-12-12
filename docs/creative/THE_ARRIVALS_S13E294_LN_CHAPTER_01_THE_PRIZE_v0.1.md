@@ -177,15 +177,15 @@ He waits.
 
 It goes into him like cold water. He'd felt that. He'd taken it for part of the game.
 
-“I promised you I wouldn't,” he says. ᴹ
+“You asked me not to,” he says. “In the cell.” ᴹ
 
-“You promised not to shut it. You didn't shut it.” ᴹᵏ
+“You said that you couldn't promise. And you didn't shut it. It was only nearly.” ᴹᵏ
 
 “That's a lawyer's answer.” ᴹ
 
 She nearly laughs. She doesn't take her hand away.
 
-“I said I'd never do that to you again,” says Mau, “and then I thought of a clever way to do a bit of it. I'm sorry. It's open. It's going to stay open.” ᴹ
+“I meant if I had to,” says Mau. “I didn't have to. I'd just thought of something clever. I'm sorry. It's open. It's going to stay open.” ᴹ
 
 She goes in to see. He feels her do it: she walks right through him, quite slowly, with her fingers trailing along the walls, and looks in all the corners. She finds it's all there. She comes out again, and breathes.
 
@@ -241,7 +241,7 @@ They've been there since Tuesday. Mau knew they were there. He's been watching t
 
 He hadn't seen what they were making until this morning.
 
-There's a map on a table in the middle of the room. A big one. Public Safety. The third floor. The Division's room. The stairs. The car park. The café on the corner of Denji's street. Kobeni's building. Himeno's street in Asagaya with a red circle round the phone box.
+There's a map on a table in the middle of the room. A big one. Public Safety. The third floor. The Division's room. The stairs. The car park. The café at the crossroads. Kobeni's building. Himeno's street in Asagaya with a red circle round the phone box.
 
 They're putting it together. All of it. Everything that's happened to everybody who's come near the Division in two weeks. The gym, the café, the car, the phone box, the tunnel. They're comparing notes. And they've worked out what all of it has in common: something comes. Every time. And it comes to whoever's alone.
 

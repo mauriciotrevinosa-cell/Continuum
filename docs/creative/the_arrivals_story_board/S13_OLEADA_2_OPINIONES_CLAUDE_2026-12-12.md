@@ -331,3 +331,20 @@ El horror que queda: que Makima diga la verdad y aun así escojan; y que Quanxi 
 > si osea lo intimo quedaria como lo de kobeni y lo de himeno les dicen son strays y pueden jugar con nosotros y estar juntos con nosotros y asi da para mas
 
 - **Lo íntimo con las cuatro, como con Kobeni y Himeno:** ya viviendo ahí, se les dice claro que son strays y que, si quieren, pueden jugar con ellos. Aparte del trato de Quanxi; decir que no, no cambia nada. Cada una a su modo y a su tiempo.
+
+---
+
+## Decimocuarta ronda de Mauri (2026-12-12, textuales)
+
+> si pero solo recuerda nadie se termina diciendo que no y luego podemos explorar todo pq recuerda cosmo no habla solo dice halloween y mau la entiende perfectamente pro su traductor entonces si me gusta ose apero las 4 se meuven como manada entonces que entren todas a la ves tiene sentido peor que depsues que ya esten ahi si da para mas que luego mau y makima esten dormidos y cosmo se les encime y leugo el resto y asi luego mientras mau este en una msiion himeno lo hace con una de ellas y asi osea dar variedad
+> no entendi esto pq le tendria miedo al temblor / noe ntiendo
+> y creo que andas muy forzando lo de decir que no ellos siempre han jugado se han detenido y teasing y ya pareces como la gente con agenda de no es no eso ya lo se se sabe y ellso se maman y lit no se han soltado es puro guto para ellos no hay necesidad que se detengan osea seria muy out of character si makima lo detiene
+> mau ya sabe ya lo hablo con aki
+> okokoko
+> y antes que escribas contestame lo que te di y que nos e te olvide dia tras dia y la historia dicta no importa si un cap termina con un millon de plabaras 9000 capitulso en un vol mientras al hsitoria nos e comprima estamos bien
+
+- **Las cuatro entran juntas**, como manada. Ninguna acaba diciendo que no. Ya ahí, variedad: Cosmo se les encima dormidos y luego las demás; Himeno con una de ellas mientras Mau anda en misión. Cosmo solo dice "Halloween"; Mau la entiende por su comprensión de idiomas.
+- **Regla: basta de noes.** Mau y Makima juegan, se buscan y no se sueltan. No meter escenas donde uno detiene al otro, ni pláticas de permiso, ni moralejas. Si hay teasing, es por gusto y se paga.
+- **Error de Claude en #37:** Mau sí sabe lo de los dos años de Aki desde el 18 de marzo (S13E201, en el hospital: "Can you see it?"); le prometió no decirle a Denji. No es que nunca haya mirado.
+
+**Por corregir, en espera de su verde:** #37 (balcón) y #38 (debajo del escritorio: que terminen, no que ella lo pare).

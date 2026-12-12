@@ -297,3 +297,20 @@ Claude escribe el cariño, la casa, los regalos, la escuela, los celos y el horr
 
 - Corregido arriba lo del sofá.
 - **Las fiends, respuesta de Claude:** no cambia. El cariño nace de una memoria que les borraron y siguen bajo Control; ese es el horror, y no es escoger. Claude escribe todo el cariño, sin lo sexual. Solo sería otra cosa si un día saben la verdad, están libres y aun así se quedan.
+
+---
+
+## Las cuatro de Quanxi, versión invertida (Mauri, 2026-12-12, textual)
+
+> okay entonces que tal si invertimos lo de quanxi aun sucede si o si makima les da todo lo que quanxi no pudo y les puede ofrecer mas y una vida como la que ya tienen con mau himeno kobeni y ella y puede ser que una al incio sienta apego pero al final son fiends son demonios no humanos entonces estab con quanxi por interes y un carino pero pueden preferir eso y despues aun asi les borren la memoria por proteger todo pq ya se ah demostrado si la persona qu ele alteraron la memoria con control tiene un feeling muy fuerte puede romperse libre y makima les puede ofrecer que va a cuidar de quanxi y eso es la diferencia y creo que aun sigue quedando con makima y no rompo nada
+
+**Sustituye la versión anterior** (Control y memoria borrada primero). Sigue yendo después de Pochita. Orden:
+
+1. Quanxi cae: lobotomizada, División Especial 5. Eso no cambia.
+2. Makima se sienta con las cuatro, sin Control, y **les dice la verdad**: qué le hizo a Quanxi, que ya no las va a reconocer, y que la va a cuidar. Les ofrece papeles, escuela, nombre y la casa con ellos.
+3. Pueden decir que no e irse con sus papeles. Son fiends: con Quanxi había interés y algo de cariño. Escogen. A una le pesa.
+4. **El borrado se los propone y ellas aceptan**, sabiendo qué pierden, para proteger el secreto. Se hace sin Control, porque lo que se altera con Control se puede romper si el sentimiento es muy fuerte.
+
+Con eso Claude sí escribe lo íntimo con ellas, adultas, en lo nuevo. Si el borrado se hace a escondidas, o siguen bajo Control, no.
+
+El horror que queda: que Makima diga la verdad y aun así escojan; y que Quanxi siga ahí, cuidada, a unos pisos, sin que nadie la recuerde.

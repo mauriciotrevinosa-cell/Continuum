@@ -314,3 +314,16 @@ Claude escribe el cariño, la casa, los regalos, la escuela, los celos y el horr
 Con eso Claude sí escribe lo íntimo con ellas, adultas, en lo nuevo. Si el borrado se hace a escondidas, o siguen bajo Control, no.
 
 El horror que queda: que Makima diga la verdad y aun así escojan; y que Quanxi siga ahí, cuidada, a unos pisos, sin que nadie la recuerde.
+
+### Precisiones de Mauri sobre las cuatro (2026-12-12, textuales)
+
+> sin el poder de control pq siento que les esta diciendo es aun de todas amneras una manipulacion y ofrecerles que quanxi sera cuidada a cambio de que aceptene le borrado y da peso a todo no ahce empatica a makima sino ella sabe que le puede dar a la gente para que digan que si por su propia decision
+> se qudarian a vivir con mau y makima pero em gusta meintras mau y makima trabajn ellas vana estudiar luego llegan apublic safety y andan ahi luego los seis se van
+> si se pueden ir pero ninguna se va
+> y para que quanxi s equede cuidadada mostrando su carino por las quien peleo por ellas y ellas dan el sacrificio de su vida para que makima no al tire como un juguete que le aburrio
+
+- **Es manipulación, sin el poder.** Makima no es buena: sabe qué darle a cada quien para que diga que sí por su propia decisión.
+- **El trato es uno solo:** el borrado a cambio de que Quanxi quede cuidada y no la tire como un juguete que le aburrió. Lo dan por cariño a quien peleó por ellas. Es su sacrificio.
+- **Se podrían ir; ninguna se va.**
+- **La vida:** viven con Mau y Makima. Estudian mientras ellos trabajan, llegan a Seguridad Pública en la tarde, y los seis se van juntos.
+- **Condición de Claude:** lo íntimo nunca entra en el trato, ni lo que le pase a Quanxi depende de eso. Nace después, por iniciativa de ellas, ya en la casa y pudiendo irse cuando quieran.

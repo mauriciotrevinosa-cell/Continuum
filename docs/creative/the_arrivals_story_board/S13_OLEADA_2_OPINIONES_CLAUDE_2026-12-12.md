@@ -366,3 +366,18 @@ El horror que queda: que Makima diga la verdad y aun así escojan; y que Quanxi 
 - **Aplicado:** #38 reescrito (terminan debajo del escritorio; nadie sufre por Denji; a los dos les preocupan Kobeni y Himeno). #37: Mau sabe lo de Aki desde marzo y lo prometió; los ganchos nuevos son el tercero y el cuarto. Retoques en #35 y #36.
 
 **Hilos nuevos en #39 (mar 2 sep):** la casa de Kobeni en el norte; la mamá no es de una pieza (la cinta de las noticias, gastada; el persimón); los peines eran de la abuela y eran para Kobeni; Makima ya tiene lista la hoja que compra la paz con la familia, y espera a que Kobeni pida.
+
+---
+
+## Decimosexta ronda de Mauri (2026-12-12, textuales)
+
+> pero mas pq cosmos se puede poenr como un perro reganado y mau la ve a makima como qu emetio la pata
+
+> y denji odia a mau y cada ves lo detestamas y mas
+
+> va y a veces no lo fuerces si es un dia de estos solo haciendo lo que le gustan esta bien en otros lo repiten y asi y usa tambien como describes en la intimidad habia una como describes y se escurre cuando sale y asi osea vete lo ams expliciot que puedes describiendo claro sin romper nuestras reglas y todo no le tengas miedo y lo de las calcetas muslos kinks y todo no le tengas miedo no afueras todo los caps mueven la main story recuerda y si
+
+- **Cosmo:** se pone como perro regañado, y Mau voltea a ver a Makima como de "ya metiste la pata". Por eso Makima la consuela.
+- **Denji odia a Mau, cada vez más.** Que se vea crecer.
+- **Hay días que son solo de ellos dos**, haciendo lo que les gusta; no todos los capítulos mueven la historia. Se vale repetir gustos.
+- **Lo íntimo, lo más explícito que permitan las reglas:** también cuando él sale y se escurre. Sin miedo a calcetas, muslos ni kinks.

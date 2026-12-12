@@ -2837,3 +2837,6 @@ In the morning, when she wakes, he's still there.
 - **V90 #36 (sáb 30 ago):** breve, con el sombrero puesto. **#37 (dom 31):** sin escena; los cuatro en el sofá viendo una peli. **#38 *Two Minutes to Twelve* (lun 1 sep):** debajo del escritorio en el simulacro, con capuchas plateadas, hasta el final; y en casa el resto, con la capucha puesta: cada vez que él "se sale" a revisar a Kobeni y a Himeno, ella lo muerde.
 - **V90 #39 (mar 2 sep):** el juego de los once túneles en el último tren: solo se vale mientras está oscuro.
 - **Regla (Mauri, 2026-12-12):** Mau y Makima no se detienen ni se hablan de permisos. El respeto se da por hecho y se ve en cómo se tratan; sin speech.
+- **V90 #40 *The Bell* (mié 3 sep):** la tobillera con cascabel (si suena, él tiene que estar tocándola); los muslos; por detrás en el sofá verde con el tobillo de ella en la mano; cuando él sale y se escurre, y ella lo regresa con el dedo; el cascabel en los labios de él ("If it rings, I stop"), cinco veces; ella en su cara.
+- **V90 #41 *Forty Pages* (jue 4 sep):** la noche larga de las medias de punto, ya en capítulo.
+- **Nivel (Mauri, 2026-12-12):** lo más explícito que permitan las reglas, el después incluido (cuando él sale, lo que se escurre, por dónde). Hay días que son solo de ellos, sin mover la trama.

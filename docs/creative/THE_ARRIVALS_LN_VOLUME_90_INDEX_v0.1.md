@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 39
+**Chapter files:** 41
 
 ## Reading order
 
@@ -49,3 +49,5 @@
 | 37 | S13E303 | Two Hooks | `THE_ARRIVALS_S13E303_LN_CHAPTER_01_TWO_HOOKS_v0.1.md` |
 | 38 | S13E304 | Two Minutes to Twelve | `THE_ARRIVALS_S13E304_LN_CHAPTER_01_TWO_MINUTES_TO_TWELVE_v0.1.md` |
 | 39 | S13E305 | The One Who Could Be Spared | `THE_ARRIVALS_S13E305_LN_CHAPTER_01_THE_ONE_WHO_COULD_BE_SPARED_v0.1.md` |
+| 40 | S13E306 | The Bell | `THE_ARRIVALS_S13E306_LN_CHAPTER_01_THE_BELL_v0.1.md` |
+| 41 | S13E307 | Forty Pages | `THE_ARRIVALS_S13E307_LN_CHAPTER_01_FORTY_PAGES_v0.1.md` |

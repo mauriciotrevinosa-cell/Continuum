@@ -118,3 +118,27 @@
 
 **Propuesta revisada del dominio, con lo que ya está en el bag:** una variación de **Unlimited Void**, que ya sabe hacer sin sure hit, pero **abierta**, sin barrera, como el Shrine. No es una técnica nueva: junta dos cosas que ya domina. Por dentro usa Infinity sobre quien él elija.
 
+---
+
+## Quinta ronda de Mauri (2026-12-12, textuales)
+
+- **Santa:** "mira yo digo que lo dejes pq pone que tanto esta el gobierno dispuesto a hacer para conseguir lo que quiere y esto da mas razon a lo del mundo de makima"
+- **El día que no se sueltan:** "noooooo hablamos un dia de intimidad cad de que dos minutos que no se pueden solatar. ya lo habiamos hablado debe estar en las propuestas"
+- **El tono:** "si me gusto pero emteria mas osea que nos ea uno si lo ahcen multiples vecees puedes comenzar tranquila e ir escalando como en el bano y asi y agregas mas ideas cambian metemos mas sensaciones y mas todo"
+- **Un Unlimited Void abierto:** "no se yo lo haria de algo mas pq un open barrier de uv es la cosa ams peligrosa de todo jujutsu entonces sino reaharia que haace o que anda haciendo" → **descartado**
+- **Los dos borradores:** "niceeee me gusto ambos lo de las calcetas mucho mejor pero puedes decribir mas y hacer mas siento que aun estas jugando muy segura y hay mucho en el .md para mejorar y puedes sacar mas e inventar mas como una base esta bien me gusto demasiado"
+
+**Qué queda:**
+
+- **Santa.** La conversación va, y el peso cae en el funcionario alemán: tres niños para el contrato y un cuarto que no es para el contrato. El funcionario entiende que no debe preguntar dos veces y escribe un 4. El gobierno firma sabiendo. No se dice para qué es el cuarto (límite de Claude: nada sexual con menores, ni insinuado). Los niños no salen.
+- **El día que no se pueden separar.** Es la lista de 9 pasos aprobada por Mauri el 9 de diciembre, en [INTIMIDAD_MAESTRO.md](INTIMIDAD_MAESTRO.md): despertar, bañarse, vestirse, otra vez el baño, la cocina, el carro, la oficina, las juntas aguantándose, el regreso, el pasillo, la entrada, el sofá, la cocina y la cama. Día de trabajo, cada dos minutos, cada vez distinta, y mientras tanto el mundo quiere matar a Denji. V90 #17 (domingo, "la regla") **no** es esta escena. Sigue pendiente.
+- **Las medias de punto:** [noche entera](S13_ESCENA_MUESTRA_CUARENTA_PAGINAS_LARGA_2026-12-12.md). La corta se queda guardada.
+
+**La mesita, propuesta nueva de Claude (pendiente de Mauri):** lo que construye no es un Domain Expansion. Es **su propia dimensión**, que ya está en el bag ("Dimensión propia: se construye poco a poco") y en la lista del torneo (#4: *A place of my own, outside the world, that I could build a room at a time. Never tried.*).
+
+- El Monarch's Domain, que fue el que ganó el torneo, se resuelve rápido: ya lo tiene, se prende y se apaga.
+- Las rayas de #10, #12, #18, #22 y #26 pasan a ser partes de un lugar, sin décimos ni cánticos de dominio: primero el piso, del tamaño de la mesita; luego que las cosas caigan; aire; sonido; luz. Cada vez le falta algo, y se nota. Crece: una mano, un cuarto, una calle.
+- Makima es la primera en entrar, y decide algo de ahí.
+- Pago en la oleada 3: cuando atacan a toda la División a la vez, mete la pelea ahí en vez de pelear encima de Tokio. Costo: el lugar sigue siendo tan grande como lo que alcanzó a construir, y sostenerlo le quita atención.
+- Aparte sigue practicando el dominio comprimido, que también está en la lista.
+

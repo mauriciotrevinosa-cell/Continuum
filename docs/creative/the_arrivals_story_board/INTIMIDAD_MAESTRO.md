@@ -2820,4 +2820,6 @@ In the morning, when she wakes, he's still there.
 - **V90 #22 *Sleep* (mié 20):** él le trenza el pelo (perfecto a la primera; "again, slower"); dormir en su pecho en el sofá verde, ella con el brazo muerto dos horas sin moverse.
 - **V90 #23 *The Tape* (mié 20 noche):** el casete de órdenes ("DIV. 4 — PROCEDURES — 19/8"); las medias desiguales (seda y punto; los dos descubren que es el punto); un solo guante (¿cuál vuelve primero? "Both"); ella aprieta Stop y sigue en persona; quitarle el guante con los dientes; una cicatriz por beso (la del vientre cuesta más que un beso); contar los anillos.
 - Ideas aún sin usar en capítulos: "Bark" completo, la regadera extrema con el espejo, las calcetas de Ginza (tres veces al borde), (ya usados en #17: Ni un segundo, corbata, venda, teléfono, balcón).
-
+- **Muestras del 12 dic 2026, sin usar en capítulos:** [Forty Pages](S13_ESCENA_MUESTRA_CUARENTA_PAGINAS_2026-12-12.md) y [la noche entera](S13_ESCENA_MUESTRA_CUARENTA_PAGINAS_LARGA_2026-12-12.md) (medias de punto: oficina, sofá, pera y radio en la cocina, espejo del pasillo, tina, muñecas atadas con la media).
+- **Pendiente: "El día que no se pueden separar"** (sección *Sólo de ellos dos*, 9 pasos). V90 #17 no lo cubre (Mauri, 2026-12-12): es un día de trabajo y es cada dos minutos.
+- **Tono aprobado (Mauri, 2026-12-12):** más suelto y con humor. Varias rondas en una misma noche, que empiecen tranquilas y vayan subiendo como en la regadera, cambiando de idea y de sensación en cada una. No jugar a la segura; no escribir como si se siguiera una lista.

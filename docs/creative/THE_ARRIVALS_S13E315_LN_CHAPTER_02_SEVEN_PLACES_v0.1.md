@@ -345,11 +345,9 @@ The water's running over her wrists. She's forgotten to turn it off.
 
 In Hong Kong it's only just gone ten.
 
-They're ringing in. It takes about a quarter of an hour. He's got a pad in front of him, with seven lines; and he's drawn a small neat cross by each. He isn't surprised. That's him out of it. His money isn't. What he'd put up in July, for the heart, is up there yet, with everybody else's, on a blackboard in Macau; it stays till somebody's earned it, or till the thing's called off, and they post it all back. Anyone who likes can put to it. They've left the line open for him. He can hear them doing it. There's somebody from Marseilles; there's a lady who'll only give the name of a bank. There are two governments that haven't spoken since the war. Seven had gone in at once, tonight, and it hasn't put them off. They'd only wanted to know how many it would take, and now they know that it's more.
+They're ringing in. It takes about a quarter of an hour. He's got a pad in front of him, with seven lines; and he's drawn a small neat cross by each. He isn't surprised. That's him out of it. His money isn't. What he'd put up in July, for the heart, is up there yet, with everybody else's, on a blackboard in Macau; it stays till somebody's earned it, or till the end of the month, when they'd close the book, and post it all back. Anyone who likes can put to it. They've left the line open for him. He can hear them doing it. There's somebody from Marseilles; there's a lady who'll only give the name of a bank. There are two governments that haven't spoken since the war. Seven had gone in at once, tonight, and it hasn't put them off. They'd only wanted to know how many it would take, and now they know that it's more.
 
 He listens to the chalk. It squeaks, when it's putting on a nought.
-
-And it stops. Somebody's come on who hasn't got a sum. The fat man's saying *sir*. He's never heard him say that to anybody. No, sir, there isn't a date on it. Yes, sir. It's open for as long as you please. There's a noise, then, like a cup being put back on its saucer; and the line's shut, and it's quite a while before anyone picks up the chalk.
 
 He's got the one call left.
 
@@ -372,6 +370,30 @@ It's only a small click. It's a bit of breath. He's been in the business long en
 “Who's that?” he says.
 
 “I'm so sorry,” says a lady's voice. She might be about sixty. “I think that we must have a crossed line. I was only ringing up about a fern.”
+
+* * *
+
+A long way west of that it's still the afternoon. There's a house there with a table in it.
+
+It's a very long one, and very plain, and there's nobody at it. They aren't often in the same room. There's a chair at the far end; and the person who has that is in the next room, by the window, having tea.
+
+There's a slip of paper come up on the tray. It's got seven names on it, and seven crosses. Somebody's put one more line at the bottom, in pencil. *It was sitting down.*
+
+He reads that. He puts in his milk, and stirs it, and reads it again.
+
+“I shouldn't close it,” he says. “Let them go on. I'd like to see how it ends.”
+
+He isn't telling anyone to do anything. It's just what he thinks. He has a piece of shortbread.
+
+The woman who'd brought up the tray shuts the door after her, without any noise. There's a telephone in the passage. She says it to a gentleman in Zurich, who's got the fourth chair on the left; he'd put on his jacket, before he picked up. He rings the next. There are eleven chairs. They none of them ask why. After that it's a notary in Lisbon, and a priest, and a lady who has a hat shop; and it's got a bit shorter with each, and every one of them's stood up to hear it. By the time that it's been round it's down to a word.
+
+It gets to a fat man in braces, in a bar in Macau, with a cloth on his shoulder. He listens. He says yes.
+
+There's a date on the blackboard, down in the corner, under all those noughts. He wets his thumb, and rubs it out.
+
+There are forty people in there. They've been shouting since ten o'clock. They look at the place where it was. At the end of the bar a woman with grey braids puts down her glass; and a man who's never in his life been known to do it takes off his hat.
+
+*OPEN*, he writes.
 
 * * *
 

@@ -600,3 +600,32 @@ Aplicado en los dos capítulos.
 - **Para el sábado 13:** Makima a Mau, sobre Himeno: ella empezó con Kobeni, ahora le toca a él, y después es de ella. Semilla, no diálogo.
 
 **Por resolver (propuesta de Claude):** en la ronda 20 el CE se corta a medio gesto, con el corte en el aire, y Reze se cruza. El voto 2 pide reconstruir antes de quedarse sin CE. Las dos caben si la reconstrucción corre mientras se cierra la barrera y el voto cobra cuando queda puesta la última piedra: ahí Mau le contesta a Denji, y el CE se va con el corte ya en el aire.
+
+## Ronda 26 (Mauri, 2026-12-12)
+
+> (el de arriba) "lo haria como john wick el de hasta arriba de la mesa dice lo que piensa los de la mesa avisan y asi hasta que la info llega al del bar y luego al resto dando su jerarquia un preview lo dejaria mas calmado aqui osea que la orden viene de el de arriba de la mesa" → hecho en #54.
+
+> (la reconstrucción y el corte a Reze) "ya si me gusta mas" → **fijado:** la ciudad se levanta mientras se cierra la barrera; Denji le avienta algo, Mau contesta; cae la última piedra, el voto cobra y el corte ya va en el aire.
+
+> "cuantos caps nos faltan para acabar la pelea sin contar los dias de rpeoso gente queriendo matarlo y el saca la armadura los escudos de mana y asi y coomo lo defienden a el?"
+
+**Para el después (va aparte):** gente queriendo matarlo mientras descansa; él saca la armadura de sombras y los escudos de maná (sin CE le queda el maná); cómo lo defienden los suyos.
+
+**Cuenta de Claude desde #55 hasta que Mau cae, estimada, no es tope:**
+
+| Tramo | Caps. |
+|---|---|
+| Sáb 13 (Himeno) y dom 14 | 4 |
+| Lun 15, los cuatro niños | 2 |
+| Mar 16 a vie 19: los tops, Santa, Quanxi, la casa todos los días | 6–7 |
+| El asalto y el trato con Hell; se llevan a Mau | 3 |
+| Los veinte minutos sin él | 2 |
+| El Infierno y Darkness | 2 |
+| El regreso, el Hell Devil, los lentes, la pregunta a Kishibe | 2–3 |
+| El hoyo negro y los votos | 1 |
+| El minuto | 3 |
+| La reconstrucción y Reze | 1 |
+| Los cuarenta segundos contra Pochita | 2 |
+| Mau cae; las fiends, Beru, Rika, Makima | 1 |
+
+Total: 29 a 31. El V90 llegaría a unos 83 a 85 capítulos. Propuesta: cerrar el V90 cuando se llevan a Mau (cerca del #70) y abrir el V91 con los veinte minutos sin él.

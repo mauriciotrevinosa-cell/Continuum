@@ -553,3 +553,25 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 > (puerta amarilla) "no entendi esto pero siento que lo tengo que re leer"
 
 Aplicado en los dos capítulos.
+
+## Ronda 24: el strain, Denji, el bounty y los binding vows (Mauri, 2026-12-12)
+
+> (strain) "si pero el cerebro de el esta constantemente siendo hecho mush aqui como tuvo que darle su 100% a 8 lugares a la ves su rct vatallo haciendo que el strain sea donde no alcanzaba a curarse rapido dando a un tal ves necesita mejorar aun mas su rct"
+
+> (Denji) "entre otras cosas no solo uses lo que dije" / "mau ya sabia hasta ya se le declaro a makima y salio con makima en una confusion y se pelearon lit hasta le suelta un golpe"
+
+> (bounty) "el wey ya perdio el botin es una oferta que esta ahi y como en john wick otros grupos pueden sumarle al bounty"
+
+> (puerta amarilla) "solo que mantendria que makima este comodo con todo esto y se mantenga ella posesiva y todo y aparte si quiero que mau si necesite tiempo para descansar"
+
+> (la pelea) "siento que tal ves solito ya se esta desarrollando la pelea por lo que se va ahaciendo y tu y yo platicando solo lo que aun no me queda claro es los binding vows como makima va estar haciendo durante esos dos minutos como se va a ver y todo pq me puedo imaginar claramente a mau cuando le diga a amkima que quiere acabar con todo y soltarse y prepara un hoyo negro y makima le dice que hay civiles o que kishibe se lo diga y el diga cierto lo desahce y ahi ciel entra con la idea de los binding vows y mau diga porque quieres que sepan y diga para que dimensionen en verdad contra que van y se van a detener por un tiempo y de ahi nace todo"
+
+**Escena de Mauri, en orden:** Mau le dice a Makima que quiere acabar con todo y soltarse → prepara el hoyo negro → Makima o Kishibe: hay civiles → "cierto", y lo deshace → Ciel propone los binding vows → "¿por qué quieres que sepan?" → para que dimensionen contra qué van y se detengan un tiempo → de ahí nace todo.
+
+**Propuestas de Claude (pendientes, él decide):**
+- Que el de los civiles sea Kishibe. A Makima los civiles no le importan; ella está viendo el hoyo negro y le parece bonito.
+- El hoyo negro es el hechizo de Frieren (maná). Mau no se acuerda de ella: solo sabe hacerlo. Como es maná, el bloqueo de CE no se lo quita; contra Pochita todavía lo podría usar y no lo usa por la misma razón, la gente.
+- **Voto 1, el minuto.** Da: todos lo ven, todo golpe le pega a él, nadie sale. Recibe: un output brutal. Se anuncia en voz alta, porque revelar la mano da poder.
+- **Voto 2, la cuenta.** Se queda sin CE unos días: sin Infinity, sin RCT. Ciel no lo anuncia.
+- **Makima en el minuto:** espalda con espalda con él, se encarga de la gente con su Control (que se agachen, que no corran, que cierren los ojos) para que él no tenga que atenderlos, y lleva la cuenta. Es lo mismo que aprendió en #54: recoger lugares para que a él no se le reviente la cabeza.
+- **Makima en los cuarenta segundos:** se va el CE y con él su Sky. Con Pochita no se atreve a usar Control. No puede hacer nada más que mirar, y su terror le llega a Mau por el link: ahí entra el golpe.

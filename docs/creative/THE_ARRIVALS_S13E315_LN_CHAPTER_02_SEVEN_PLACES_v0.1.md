@@ -257,9 +257,13 @@ It's not to get him out. It isn't doing a thing. It's only lying there, like som
 
 He's never thought anything so clearly. It hasn't got any heat in it at all. He might have been adding something up, for weeks, and getting the wrong number; and somebody's turned the page round.
 
-He's hated that bloke since the first time he clapped eyes on him. That's nothing new. He'd had that good coat, and he'd had her *hand*; and Denji had been going to have that. He'd had it all planned. So there were the two of them, and one had got her, and that's what it was about. He'd lie there of a night, and think up what he'd say. He'd thought that the other fellow must be lying there as well.
+He's got a whole book on that bloke. There's an arm in it, that came off at the elbow, in March. There's every *not yet* that she ever said. There's a cinema, and three films, and her looking at the clock. There's Aki, and Himeno-senpai; there's Kobeni, who used to be scared of everybody; they've all gone over to him, one at a time, like he was a better restaurant. He'd told him so. He'd said it to his face, in July, in front of the lot of them, and he'd swung for him with everything he'd got; and it was his own arm that broke.
 
-*You don't give a shit about me. You never did. It's* him. *You'd let the rest of me go down the bog. You didn't even know that we were having a* fight.
+And the bastard had *mended* it. He'd held it in both hands, ever so careful. He'd said that he was sorry. Denji had gone down twelve streets in the rain, after, calling him every name that there is. And right at the bottom, where he wasn't looking, there'd been one thing that he hadn't told Beam. *He meant that, though.*
+
+It's been down there ever since. He's only finding it now because it's going out.
+
+*You don't give a shit about me. You never did. It's* him. *You'd let the rest of me go down the bog. You weren't fixing my* arm.
 
 *Bub-dub*, says Pochita. He sounds worried.
 
@@ -341,7 +345,9 @@ The water's running over her wrists. She's forgotten to turn it off.
 
 In Hong Kong it's only just gone ten.
 
-They're ringing in. It takes about a quarter of an hour. He's got a pad in front of him, with seven lines; and he's drawn a small neat cross by each. He isn't surprised. That's him out of it. It had only ever been his own money. There are all of the others, yet; there's that bar in Macau, and there are the governments, who've sat on their hands all summer to see how he'd get on. They'll know, by the morning. They'll none of them try it one at a time again.
+They're ringing in. It takes about a quarter of an hour. He's got a pad in front of him, with seven lines; and he's drawn a small neat cross by each. He isn't surprised. That's him out of it. The offer isn't. It had never been his alone; it's on a blackboard, in Macau, and anyone who likes can put to it. They've left the line open for him. He can hear them doing it. There's somebody from Marseilles; there's a lady who'll only give the name of a bank. There are two governments that haven't spoken since the war. Seven had gone in at once, tonight, and it hasn't put them off. They'd only wanted to know how many it would take, and now they know that it's more.
+
+He listens to the chalk. It squeaks, when it's putting on a nought.
 
 He's got the one call left.
 
@@ -423,7 +429,7 @@ She's sitting up in bed, with the lamp on. She's got the link in her lap like a 
 
 “I know you did.” ᴹ
 
-“*Buttons*,” says Makima. She doesn't sound as she'd thought that she would. She moves over. ᴹᵏ
+“*Buttons*,” says Makima. She considers it. She's quite comfortable. She's got her foot out already, under the blanket, to put on top of his. “They're my buttons,” she says. “I sewed on two of those. She can have the top three, when I've done with you, and she's to come and ask me for them nicely.” She moves over. “And not till you've been asleep. You're *shut*.” ᴹᵏ
 
 He gets in. He gets in as an old man would, a bit at a time. He puts his head down. She's got a basin there, and a flannel; she does his neck, where he'd missed. She does behind his ear. It's gone quite brown. She rinses it out. She hasn't said anything. He's got his eyes shut, and he can feel what she's got shut up behind her teeth. It's got white walls, and a drain in the floor.
 
@@ -431,7 +437,13 @@ He gets in. He gets in as an old man would, a bit at a time. He puts his head do
 
 She waits.
 
-“It cracks a bit,” he says. “It always does. It gets mended as it goes along. It's only that tonight it was cracking faster.” ᴹ
+“It's always coming to bits,” he says. “It does it all day. It gets mended as it goes along, and I don't notice. But I'd got to give each of those the whole of me; and that's eight wholes. It was mending as fast as it can, and there was more going than coming.” He thinks about it. It's how he'd think about a shelf. “I'll have to get better at that. At the mending.” ᴹ
+
+“You'll have to get some *sleep*,” says Makima. ᴹᵏ
+
+“I can do it while I'm—” ᴹ
+
+“You can do it on Monday.” She's wringing out the flannel as though it had said something. “You're not getting up tomorrow. Igris can have the boy. Igris can have *Tokyo*. If anyone wants you, they can write.” ᴹᵏ
 
 “You couldn't find your way back.” ᴹᵏ
 
@@ -495,9 +507,9 @@ He chews. He's looking at the water. It's quite flat. There's a bit of light, ov
 
 “He had his hand on my heart,” he says, “and he let me drown.” It's very ordinary, how he says it. She's heard him on the subject before. There's generally a lot of shouting. “That's all he does. He just does the *heart*. I've been trying for weeks to work out what he can't do, and that's not it. It's what he *won't*.” ᴰᵉ
 
-“You can't stand him,” says Reze. “You've told me. He took that Makima-san of yours.” ʳᶻ
+“You can't stand him,” says Reze. “You've been telling me so since July.” ʳᶻ
 
-“Yeah. He did. I thought that's what it *was*.” He has another bite. He's talking with his mouth full. “I thought he'd *beat* me. I thought, he's up there laughing. He's not laughing. He never even knew that I was in it.” ᴰᵉ
+“Yeah. But he said sorry, that time. When he did my arm.” He has another bite. He's talking with his mouth full. “I never told you that bit. I thought, he's a prick, but he *said* it. I've been going round with that.” He swallows. “He was only looking after the box.” ᴰᵉ
 
 She's stopped stroking his hair.
 

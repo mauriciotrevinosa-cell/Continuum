@@ -257,7 +257,9 @@ It's not to get him out. It isn't doing a thing. It's only lying there, like som
 
 He's never thought anything so clearly. It hasn't got any heat in it at all. He might have been adding something up, for weeks, and getting the wrong number; and somebody's turned the page round.
 
-*You don't give a shit about me. You never did. It's* him. *You'd let the rest of me go down the bog.*
+He's hated that bloke since the first time he clapped eyes on him. That's nothing new. He'd had that good coat, and he'd had her *hand*; and Denji had been going to have that. He'd had it all planned. So there were the two of them, and one had got her, and that's what it was about. He'd lie there of a night, and think up what he'd say. He'd thought that the other fellow must be lying there as well.
+
+*You don't give a shit about me. You never did. It's* him. *You'd let the rest of me go down the bog. You didn't even know that we were having a* fight.
 
 *Bub-dub*, says Pochita. He sounds worried.
 
@@ -339,7 +341,9 @@ The water's running over her wrists. She's forgotten to turn it off.
 
 In Hong Kong it's only just gone ten.
 
-They're ringing in. It takes about a quarter of an hour. He's got a pad in front of him, with seven lines; and he's drawn a small neat cross by each. He isn't surprised. He's got the one left.
+They're ringing in. It takes about a quarter of an hour. He's got a pad in front of him, with seven lines; and he's drawn a small neat cross by each. He isn't surprised. That's him out of it. It had only ever been his own money. There are all of the others, yet; there's that bar in Macau, and there are the governments, who've sat on their hands all summer to see how he'd get on. They'll know, by the morning. They'll none of them try it one at a time again.
+
+He's got the one call left.
 
 An old friend had gone along to look. He'd had a room over the road, and very good glasses.
 
@@ -423,7 +427,11 @@ She's sitting up in bed, with the lamp on. She's got the link in her lap like a 
 
 He gets in. He gets in as an old man would, a bit at a time. He puts his head down. She's got a basin there, and a flannel; she does his neck, where he'd missed. She does behind his ear. It's gone quite brown. She rinses it out. She hasn't said anything. He's got his eyes shut, and he can feel what she's got shut up behind her teeth. It's got white walls, and a drain in the floor.
 
-“It was only because there were eight,” says Mau. “I've never done eight with the door open. I'm not used to it.” ᴹ
+“It isn't the thread,” says Mau. “I could hold that till Christmas. The eyes do it for me; it doesn't cost a thing.” He's got to go and look for each word. “They can't do anything about the *head*. There's only the one. I have all of Tokyo go through it every night, and it just goes by. I don't have to mind. But they were all asking me something. There were eight of them, and I'd got to *be* there.” ᴹ
+
+She waits.
+
+“It cracks a bit,” he says. “It always does. It gets mended as it goes along. It's only that tonight it was cracking faster.” ᴹ
 
 “You couldn't find your way back.” ᴹᵏ
 
@@ -485,7 +493,11 @@ It's past three. There's a girl in an apron, with her hair all over the place. S
 
 He chews. He's looking at the water. It's quite flat. There's a bit of light, over past the cranes.
 
-“He had his hand on my heart,” he says, “and he let me drown.” It's very ordinary, how he says it. He isn't even cross. There's just a place where it used to be. “That's all he does. He just does the *heart*. I've been trying for weeks to work out what he can't do, and that's not it. It's what he *won't*.” ᴰᵉ
+“He had his hand on my heart,” he says, “and he let me drown.” It's very ordinary, how he says it. She's heard him on the subject before. There's generally a lot of shouting. “That's all he does. He just does the *heart*. I've been trying for weeks to work out what he can't do, and that's not it. It's what he *won't*.” ᴰᵉ
+
+“You can't stand him,” says Reze. “You've told me. He took that Makima-san of yours.” ʳᶻ
+
+“Yeah. He did. I thought that's what it *was*.” He has another bite. He's talking with his mouth full. “I thought he'd *beat* me. I thought, he's up there laughing. He's not laughing. He never even knew that I was in it.” ᴰᵉ
 
 She's stopped stroking his hair.
 

@@ -165,7 +165,7 @@ There's a room on the fourteenth floor, on the harbour side.
 
 He's eating by himself. He's a man of habit. It's fish, and a glass of water; he's got his reading glasses on their chain. There's a photograph propped against the cruet. It's only of a pair of gloves. They're green. They've got flowers on.
 
-He's spent, since July, a little under four million dollars. He can tell you where each of them went. He'd started out by wanting a heart, and he'd found, by about the third week, that he'd stopped thinking about it. He'd wake at night. He'd lie there, and think about something standing up in the evening light at the side of a telephone box. He's bought kings. He's bought a saint's hand, and the last of a kind of bird. He's never yet come across a thing that there wasn't a price for.
+He's spent, since July, a little under four million dollars. It's been his own. There are governments in this, and they've got committees; there's a bar full of people in Macau who'd go halves. He's never gone halves with anyone. He can tell you where each of them went. He'd started out by wanting a heart, and he'd found, by about the third week, that he'd stopped thinking about it. He'd wake at night. He'd lie there, and think about something standing up in the evening light at the side of a telephone box. He's bought kings. He's bought a saint's hand, and the last of a kind of bird. He's never yet come across a thing that there wasn't a price for.
 
 The telephone rings. It's a man on a cable ship, off Uraga, with earphones on. He's paid to listen to the bottom of the sea.
 
@@ -181,7 +181,7 @@ He goes and stands by the window, with his napkin in his hand. They've had such 
 
 He wipes his mouth. He isn't greedy. He doesn't want to win. It's just that he'd like to know what it would do, if there were too *many*. He would like, once, to make it choose.
 
-He sits down to the telephone; and he spends the rest of it.
+He sits down to the telephone; and he spends all that he's got left.
 
 * * *
 

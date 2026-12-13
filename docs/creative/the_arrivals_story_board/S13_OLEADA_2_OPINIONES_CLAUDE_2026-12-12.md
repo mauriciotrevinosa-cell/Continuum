@@ -518,3 +518,20 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 - **Ear:** aparece en una plática de perros; Mau se acuerda de sus shikigamis. Ya estaba decidido el voto (5 dic, S13_MAU_BAG_COTIDIANO): sacrifica un shikigami de pelea; Ear no pelea en este mundo, es perro de la casa. "What's his name?" "Ear."
 - **Los demás perros** reciben nombre de postre, uno cada quien, aprobado por la patrona, **cuando lleguen las fiends**. Hasta entonces: Tiramisu, la vieja, el gris.
 - **Dato de Claude:** Himeno ya ve maldiciones, y un shikigami es energía maldita; ella podría ver a Ear sin el voto.
+
+## Ronda 23: respetar a Himeno, Matrix sin prisa y Ear (Mauri, 2026-12-12)
+
+> (Himeno) "si solo una cosa mientras himeno no sea parte de nada que la respeten yo diria y que tal ves kobeni sea quein le cuenta de la propuesta que le hicieron y asi"
+
+> (el formulario y Matrix) "no osea sea una razon mas por apoyar a makima y el aun no decidir si contorl al 100 me gustaria que la idea vaya cambiando poco a poco no necesito que se defina pronto"
+
+> (Himeno y los shikigamis) "si pero mau nunca a sacado a ear para que ande tranquilo por aqui entocnes queda pero no"
+
+> (el voto) "si se vuelve un voto que lo pueden ver y pierde la habilidad de pelear sacrifc eso para tener un perro mas y todo mundo lo puede ver"
+
+- Mientras Himeno no sea parte, la respetan: puerta cerrada, su propio cuarto, nada en lo común estando ella en la casa.
+- Kobeni le cuenta la propuesta.
+- Matrix: el formulario es una razón más para apoyar a Makima; Mau todavía no decide si Control al cien. Que cambie poco a poco.
+- Ear no ha salido nunca en Reality. El voto: Ear pierde la pelea y a cambio **todo el mundo lo puede ver**. Reemplaza lo del 5 de diciembre (solo Makima y los perros).
+
+**Escrito (mié 10 sep, #50 y #51):** el día sin soltarse. Himeno ya tiene cuarto propio desde el martes (puerta amarilla, al fondo del pasillo, con llave). Kobeni le contó toda la propuesta. A las tres, Makima y Mau se durmieron cuatro minutos, el vínculo se calló y Himeno siguió queriendo lo mismo: lo que siente por Mau es suyo; lo de Makima solo lo hace más fuerte. Todavía no lo pide; deja su puerta sin llave. Denji apunta: "what does he do when she isnt there".

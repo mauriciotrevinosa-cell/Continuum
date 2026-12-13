@@ -143,7 +143,7 @@ Kobeni's got hers in her cheek. She's shut her eyes.
 
 “It's *so* good,” she says. ᴷᵒ
 
-“I thought about that for a whole minute, with that bitch's hand on the door,” says Himeno. She's lying flat on the rug, with her hat on her stomach, and the beer standing on that. “I thought, *I'm never going to have it now*. I was really put out.” She's got very loose. She's like something that's been unpacked. “I'm going to sleep for a week. I'm going to have a bath, first, and I'm going to use up all the hot.” ᴴⁱ
+“I thought about that for a whole minute, with that bitch's hand on the door,” says Himeno. She's lying flat on the rug, with her hat on her stomach, and the beer standing on that. “I thought, *I'm never going to have it now*. I was really put out.” She's got very loose. She's like something that's been unpacked. “I'm going to sleep for a week. I'm going to have a bath, first, and I'm going to use up all the hot. And then I'm going to go in my *room*, and lock the door, and unlock it.” ᴴⁱ
 
 She gets herself up. She goes round them, on her hands and knees. Kobeni has a kiss on the top of the head. Makima's got one on the cheek, smack, with chocolate in it; she puts up her fingers to the place, and looks at them. And Himeno's got to Mau.
 
@@ -165,7 +165,7 @@ She kisses the scar next to his eye. She does it quite hard. She's up, and she's
 
 She's got papers to do.
 
-It's gone nine. She's on the white sofa, with her feet tucked up, and a board on her knee. There's that new file, and there's a map; there's a thing from the Ministry that they've sent her for the third time. She's got her hair up with a pencil. She's put on a pair of spectacles. They're his. They've only got plain glass in, and they make her look like somebody who'd have you shot.
+It's gone nine. The living-room door's shut; she'd got up and seen to that herself. Himeno's been told that she can have the bath until eleven. Makima's on the white sofa, with her feet tucked up, and a board on her knee. There's that new file, and there's a map; there's a thing from the Ministry that they've sent her for the third time. She's got her hair up with a pencil. She's put on a pair of spectacles. They're his. They've only got plain glass in, and they make her look like somebody who'd have you shot.
 
 Mau's down on the rug, leaning against the sofa by her leg. He's brushing the old dog. And Kobeni has finished the dishes. She's hung up the cloth; and she's come as far as the edge of the rug, with her lighthouse under her arm.
 

@@ -81,7 +81,9 @@ It finishes him. He's got to put his forehead on her back.
 
 Kobeni comes down at six, for the rice.
 
-She's got the blue shirt on. She's yawning. She's got as far as the door, with her hand up to push it; it's open already. She can hear that the kitchen's busy.
+She's got the blue shirt on. She's yawning. She's got as far as the door, with her hand up to push it, and it's shut. It isn't, as a rule. She can hear that the kitchen's busy.
+
+She stands there with her palm on the wood. She's allowed. It's still such a new thing to have that she takes it out and looks at it. Then she goes in, sideways, and pulls it to behind her, so as not to let the noise out.
 
 He's got Makima off the floor. He's had to turn her round; she'd wanted to see his face. She's got her arms round his neck, and her legs round the rest of him, and he's walking up and down with her. He's got her by that arrow, one side in each hand. He isn't leaning on anything. He lifts her, and lets her come down on him, all that slick, heavy heat, as he goes by the stove, and again by the window; and she's got her head thrown back, she's saying something each time, and it's mostly *there*. Her hair's swinging. She's wet all down his stomach. They've been at it for a quarter of an hour. Nobody's in any hurry to get to the end of it.
 
@@ -109,15 +111,15 @@ It doesn't get there. It stops, about a foot from the floor. Kobeni reaches out,
 
 “Eleven,” she says, when she's counted. ᴷᵒ
 
-It's just at that point that somebody coughs.
+It's just at that point that somebody knocks.
 
-It's on the other side of the wall. It's a long, loud, artificial sort of cough. The door's a few inches open. There isn't anybody in the gap.
+It's a very polite knock. It's about as polite as a knock can be. Nobody opens.
 
-“I'm not here,” says Himeno's voice. “I've got my back to you. I've got a cushion on my *head*. I only want my cigarettes.” ᴴⁱ
+“I'm not here,” says Himeno's voice. “I've got my back to the door. I've got a cushion on my *head*. I only want my cigarettes.” ᴴⁱ
 
 They all look. They're on the windowsill, next to the basil.
 
-Kobeni puts down the egg. She gets up, and goes round the two of them, and fetches the packet. She thinks for a moment, and goes back for the matches. She puts her arm out through the crack, as far as the elbow. There's a hand that comes feeling along the wall, and finds it.
+Kobeni puts down the egg. She gets up, and goes round the two of them, and fetches the packet. She thinks for a moment, and goes back for the matches. She opens the door about as wide as a hand, and puts her arm out, as far as the elbow. There's a hand that comes feeling along the wall, and finds it.
 
 “Thanks,” says the voice. “How long's it been going on?” ᴴⁱ
 
@@ -131,9 +133,13 @@ There's a silence, with some smoke in it. It's got a good deal on its mind.
 
 “I always *miss* it,” says Himeno. She isn't talking to anyone. They hear her go back along the hall, with one hand on the wall. There's a thud, as she gets to the sofa. Then there's a low, drawn-out sort of a howl, and it's going into a cushion. ᴴⁱ
 
-Makima has got her chin on his shoulder. She's looking at that gap. She's listening to the howl, right to the end of it, with her head on one side, as you'd listen to somebody practising the piano next door, and getting better.
+Makima has got her chin on his shoulder. She's looking at the door. It's shut again. She's listening to the howl, right to the end of it, with her head on one side.
 
-“Not yet,” says Makima. She isn't saying it to him. ᴹᵏ
+“She's only got a *sofa*,” says Makima. It's just come to her. She's frowning. “She's been in there since Friday, with a lot of dogs, and we've been going up and down like a *train*. She knocked. She hasn't got anything to shut.” ᴹᵏ
+
+It isn't often that she's ashamed of herself. She doesn't know what to call it. He feels her turn it over, to see if there's a name on the bottom.
+
+“We'll give her one,” says Mau. ᴹ
 
 She slides down him till her feet are on the boards. He comes out of her on the way, all wet, and she says *oof*, and shuts her knees. She stands there like that, pigeon-toed, holding on to his arm. She holds out the other hand, towards the table leg, and flaps the fingers. “Come here,” says Makima. “You've been so good. You can have a kiss, and then I need the *bath*.” ᴹᵏ
 
@@ -148,6 +154,26 @@ He has. It's come off on his stomach. It's back to front. It says *UAM*.
 They have them scrambled.
 
 It's the four of them, with the window open, and a smell of wet street. Makima's on his knee, in a towel. Himeno's put on a skirt. She's got one eye at a time open. She's having her toast like a person who was brought up to have toast, since there are two people watching her do it. Kobeni's on her chair today. She's doing Himeno's crusts.
+
+“You haven't got a door,” says Makima. ᴹᵏ
+
+She's said it to the marmalade. Himeno stops chewing.
+
+“I'm all right on the sofa,” says Himeno. “I *like* the sofa. I've got the old girl on my feet.” ᴴⁱ
+
+“I don't. I can't sit on it.” It's her crossest voice. It's the one that she has when she's being kind. “There's that room down at the end, past the bath, where I keep the ironing board. It's got a window. He's going to do it now. It's going to have a bed, and a *proper* door, with a key, and you're to keep the key. Nobody's going to come in there unless you say so.” She's lining up the knives. “And we'll shut ours,” says Makima. “In future. I ought to have thought.” ᴹᵏ
+
+Himeno looks at her. She looks at Mau, who's got very interested in an egg. You can see that there are about four funny things to say; and she's gone by all of them, and there's only the one left.
+
+“What colour?” says Himeno. ᴴⁱ
+
+“Of what?” says Mau. ᴹ
+
+“The *door*.” ᴴⁱ
+
+It's yellow. It takes him about as long as it takes to butter some toast. She goes down the passage to see. She's gone for a good while. They can hear it: it's shut; and it's open; and it's shut. There's a key, going round, and round again.
+
+She comes back and sits down. She's got it on a bit of string, round her neck. She doesn't say anything. She passes Makima the salt, though nobody had asked for it.
 
 He waits till they've got to the tea.
 

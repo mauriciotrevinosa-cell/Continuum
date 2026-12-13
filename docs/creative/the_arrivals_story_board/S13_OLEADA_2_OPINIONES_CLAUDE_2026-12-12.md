@@ -539,3 +539,5 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 **#50, lo que Mauri espera (2026-12-12):** "cogen sin parar y sin importarles nada despiertan se banan durante saliendo se tienen que volver a banar y asi kobeni y himeno ya se fueron pq estos no paran lo hacen en la cocina mientras desayunan en el carroo en todos lados todo el tiempo y espero que te inventes mucho" / "no tengas miedo si todo dura eso un chorro dura un chorro no comprimas". Ampliado de 4,900 a más de 10,000 palabras.
 
 **Escrito (jue 11 sep, #52):** día 200; Ear y el voto. Cierre: un Devil viejo, sin dueño, viene caminando por el fondo del mar hacia el corazón de Denji.
+
+**Sky en #52 (Mauri, 2026-12-12):** "aqui puede quedar sky demasiado bien" → Makima no deja que Mau se cure ni que los haga flotar; dobla ella un pedazo de cielo y lo lleva cargando a desayunar. Primera vez que lo carga ella.

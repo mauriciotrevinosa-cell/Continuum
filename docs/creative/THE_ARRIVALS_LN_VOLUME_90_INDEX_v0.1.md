@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 52
+**Chapter files:** 54
 
 ## Reading order
 
@@ -62,3 +62,5 @@
 | 50 | S13E313 | Not Letting Go | `THE_ARRIVALS_S13E313_LN_CHAPTER_01_NOT_LETTING_GO_v0.1.md` |
 | 51 | S13E313 | What They Asked Me | `THE_ARRIVALS_S13E313_LN_CHAPTER_02_WHAT_THEY_ASKED_ME_v0.1.md` |
 | 52 | S13E314 | The Ear It Listens With | `THE_ARRIVALS_S13E314_LN_CHAPTER_01_THE_EAR_IT_LISTENS_WITH_v0.1.md` |
+| 53 | S13E315 | The One That Doesn't Stop | `THE_ARRIVALS_S13E315_LN_CHAPTER_01_THE_ONE_THAT_DOESNT_STOP_v0.1.md` |
+| 54 | S13E315 | Seven Places | `THE_ARRIVALS_S13E315_LN_CHAPTER_02_SEVEN_PLACES_v0.1.md` |

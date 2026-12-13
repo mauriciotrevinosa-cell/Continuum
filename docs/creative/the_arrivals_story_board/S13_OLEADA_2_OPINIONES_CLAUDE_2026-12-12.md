@@ -699,3 +699,15 @@ Hecho en #55 (ya habían fumado juntas en mayo, corregido), #56 y #57.
 **Hecho:** #66 ampliado (lo que ella sabe de ese lugar, "It was meant to be two", Himeno y Kobeni se quiebran). #67 va alternando el Infierno y el vagón, para que su miedo esté mientras él está allá. #68, la calle.
 
 **Escrito (#67–#68).** Sigue: la salida de Mau en la página, el Hell Devil, los lentes, la pregunta a Kishibe. Ahí toca preguntarle a Mauri por el EPUB.
+
+## Ronda 33 (Mauri, 2026-12-13)
+
+> "que le paso a himeno"
+
+> (Darkness) "si pero borroso como que algo vago pq esta muy cerca a lo de yoru osea como que se acuerda que contra el peleo"
+
+> (la salida) "si osea en jjk invierte el infinity gojo asi mata al de la planta entonces me gustaria que comeince a hacer plsaciones para comprimir blue y luego en el hueco un red en la tierra y los presiona y puede salir un destellos de purple y sale de ahi"
+
+Aplicado en #67 y #69.
+
+**Escrito (#69–#71).** Llegamos a la pregunta a Kishibe, que es donde Mauri quería el EPUB. Sigue su escena: el hoyo negro, los civiles, Ciel y los votos.

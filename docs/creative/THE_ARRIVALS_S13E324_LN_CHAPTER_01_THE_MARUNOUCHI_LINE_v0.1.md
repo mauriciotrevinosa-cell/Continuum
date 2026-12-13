@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 67
 **Source episode:** S13E324
-**Continuity state:** Saturday 20 September, day two hundred and nine, from six minutes to twelve to ten past. Two places. He's in a field, under a sky with doors in it. She's on an underground train, with seven people, going to Ikebukuro without any stops; it'll take eight minutes and there's nothing to be done in them. Neither of them can hear the other. They both go on talking. In the field the light goes, and something comes to have a look at him. He's met it before. It was a fight, and he remembers those. It doesn't lift a hand. He sits down on the grass and takes off his glasses, and starts to look for a way through.
+**Continuity state:** Saturday 20 September, day two hundred and nine, from six minutes to twelve to ten past. Two places. He's in a field, under a sky with doors in it. She's on an underground train, with seven people, going to Ikebukuro without any stops; it'll take eight minutes and there's nothing to be done in them. Neither of them can hear the other. They both go on talking. In the field the light goes, and something comes to have a look at him. He's nearly sure that he's met it before, and it's all run together. It doesn't lift a hand. He sits down on the grass and takes off his glasses, and starts to look for a way through.
 
 *When: Saturday, September 20, 1997, from 11.54 to 12.10. Hell, and the Marunouchi line.*
 
@@ -101,21 +101,19 @@ There's some people. They're standing a little way off, in two rows, with a path
 
 A frog goes by. It goes *hop*; and it looks at him. *Hop*.
 
-*Oh,* thinks Mau. *It's you.*
+*I know you*, thinks Mau. *Don't I?*
 
-He knows. It goes up the back of his neck. He hasn't got many things, from before. There's a wall. He's got a lot of doors on it that he's never found the keys to. But there's one kind that he's got, all laid out on the bench, as clean as a whistle, and he's never known why: if somebody's ever tried to kill him, he's kept it.
+He isn't sure. It's only the back of his neck. He hasn't got many things, from before; there's a wall, and it's got a lot of doors on it that he's never found the keys to. There's just the one kind that comes through. If somebody's ever tried to kill him, then he'll have some of that. It's generally as clean as a whistle.
 
-It'd had his arm. It was the left. He'd been standing on the black, like this; it was lying by his foot, with the fingers curled. It hadn't come through anything. It had just been *so*. There'd been two fingers, after. There'd been a third go, and he'd held out his arm for it to look at, and taken it away; and it had cut the air, and he'd laughed. He'd sat down on one knee and laughed till he was sore. It was the best thing that he'd ever met.
+This isn't. It's like something that you'd seen out of a train. There's black; there's his left arm, and it's hurting, and he can't think why. There was something very cold. He'd been down on one knee. He's got an idea that he was *laughing*. It goes when he looks at it. It's as though there'd been somebody else's fight going on, right up against it, in the next room, and it's all run together at the edges.
 
-He'd had an arrow. He'd put something in it that was all wrong, that was as cold as stars. It had gone in where the faces join.
-
-There's nobody else in it. There never is. There's him, and there's that. It stops when it stops.
+He'd fought it. He's fairly certain. He couldn't tell you who won.
 
 It's come. It's above him, and a bit to the left. You can tell, by how the dark hangs. It's a cloak, and there's no one in that. There are hands. There's such a number of them, they go back, and back, and they're all held a little way out, with the fingers apart. There's a place right in the middle that he can't look at.
 
 He gets his feet under him. He puts up his left arm, to see if it'd like it.
 
-“Hello,” says Mau. “I didn't bring an arrow.” ᴹ
+“Hello,” says Mau. “Have we done this?” ᴹ
 
 * * *
 
@@ -159,7 +157,7 @@ It *breathes*. It's smelling him.
 
 He doesn't know what it finds. It's the oddest feeling. He's been looked at by such a lot of people this year, and they'd all wanted to see what he was; they'd held him up to the lamp. It isn't that. It's like when you're in a foreign town, and it's raining, and you go by somebody on a bridge. You'd never seen him in your life. And he's touched his hat.
 
-It's very old. It's been here by itself since before there was anything to see. It had hurt somebody, and he'd *laughed*.
+It's very old. It's been here by itself since before there was anything to see. Somebody had come by, and it had hurt him, and he'd stopped for a bit, and laughed.
 
 One of the hands has come down. It's as long as he is. It goes by the edge of his sleeve, it doesn't touch; it goes to where his arm joins on, at the shoulder, on the left, and it stops there. You could put a sheet of paper in. It's as though it was looking to see if it had mended.
 
@@ -231,11 +229,15 @@ He'd got that. It's the first thing that he ever had. He does it in the rain. Yo
 
 He's never tried it the other way about.
 
-You'd want a place where there was none. You'd want to take all of that, every halfway and every half of that, and have it be *nothing*; and you'd have to do it from this side, and from that, at once. You'd have to pull. You'd get hold of the two edges of everywhere, and bring them in till they met.
+You'd want to draw it *in*. There's a colour for that. It's blue; it's what he uses to fetch the remote. It's only a place where there's less than nothing, and everything else comes to fill it up. You'd want a good deal of it. You'd want it just there, up against the skin of that drum, and you'd do it in beats, so it'd have time to give, like somebody pumping up a tyre: you'd have it pull, and pull, till the two sides were bent in to a point, with hardly anything between them.
+
+And you'd put the other one underneath. That's red. It goes out. You'd stand on that. You'd have the one hauling from the top, and the other shoving up from the floor; and there'd be this one small bit of everywhere, caught in the middle, with nowhere to go.
+
+He knows what those do, when they meet. He's only ever done it to get rid of something.
 
 It's a silly amount. He does the sum. He does it again, with his finger, on his knee.
 
-It isn't that he hasn't got it. There's plenty, he's got two hearts' worth. It's the *head*. It's all got to go through there. It would be like pouring the sea down a drain. It'd go up like a fuse. He'd have to be mending it, the whole time, right behind where it was burning; and he'd not been fast enough on Friday week, and that was eight.
+It isn't that he hasn't got it. There's plenty. It's the *head*. It's all got to go through there, all three at once, and he'd never be able to put one down. It'd go up like a fuse. He'd have to be mending it, the whole time, right behind where it was burning; and he'd not been fast enough on Friday week, and that was eight.
 
 *I'll have to get better at that*, he'd told her. *At the mending.*
 

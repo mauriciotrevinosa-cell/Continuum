@@ -169,7 +169,25 @@ Himeno slides down the front of the stove until she's sitting on the boards. She
 
 “So what *are* you?” she says. “Are you a ghost?” ᴴⁱ
 
-“I'm a version of a voice,” says Ciel. “It's from another world. There's a first one, and she belongs to somebody else; I'm what happened when I'd been left with *him*.” She can see that it hasn't helped. She taps the card on her chin. “If you'd like something to compare it with, then I suppose that I'm a sort of computer.” ᶜ
+“I'm a version of a voice,” says Ciel. “It's from another world. There's a first one, and she belongs to somebody else; I'm what happened when I'd been left with *him*.” ᶜ
+
+“Another *what?*” says Himeno. ᴴⁱ
+
+They've both turned round to Mau. He'd told them, in August, over a lot of pudding, that he didn't know what he was. He hadn't said a thing about *where*. He puts down his fork.
+
+“I think that I must be,” he says. “There's a wall. I don't know what's behind it. It's only that nothing of mine's from round here.” ᴹ
+
+Kobeni looks at him for a bit, with the teapot. She thinks about an attaché who'd turned up at the end of February with no birthday.
+
+“Is it nice, here?” she says. ᴷᵒ
+
+“Yes,” says Mau. ᴹ
+
+“All right,” says Kobeni; and she fills up his cup. It seems to be all that she'd wanted to know. ᴷᵒ
+
+Ciel gives it a moment. She's got very good manners. Then she taps the card on her chin.
+
+“If you'd like something to compare it with,” she says, “then I suppose that I'm a sort of computer.” ᶜ
 
 They both think of the one at Kasumigaseki. It's got a room to itself. It's beige. It does the payroll, and it takes all night.
 

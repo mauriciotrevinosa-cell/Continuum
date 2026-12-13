@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 52
 **Source episode:** S13E314
-**Continuity state:** Thursday 11 September, day two hundred. Makima can't walk, and won't be mended. He carries her. Himeno has put a line on the refrigerator. Thursday's duck; the four of them, upstairs, with a cushion. They get to talking about dogs: the one that sneezed, the one that slept in the hall for a month, why only Tiramisu has a name. Somebody asks Mau if he ever had one, and he remembers a fight, and that at the end of it there was a dog. He's been in there the whole time. He's never been let out, because nobody here could see him. At home, with the furniture pushed back, Mau makes a vow: Ear will never fight in this world, and everyone in it will be able to see him. Ear agrees. Nine. Somebody had called him that by looking at what was there. Out past the bay something has come up that doesn't care about any of them; it only wants a heart.
+**Continuity state:** Thursday 11 September, day two hundred. Makima can't walk, and won't be mended. He carries her. Himeno has put a line on the refrigerator. Thursday's duck; the four of them, upstairs, with a cushion. They get to talking about dogs: the one that sneezed, the one that slept in the hall for a month, why only Tiramisu has a name. Somebody asks Mau if he ever had one, and he remembers a fight, and that at the end of it there was a dog. He's been in there the whole time. He's never been let out, because nobody here could see him. At home, with the furniture pushed back, Mau makes a vow: Ear will never fight in this world, and everyone in it will be able to see him. Ear agrees. Nine. Mau knows the name and doesn't know where he got it. Out past the bay something has come up that doesn't care about any of them; it only wants a heart.
 
 *When: Thursday, September 11, 1997. The flat, the car, the third floor, and the flat. It's clear, with a bit of a wind.*
 
@@ -139,7 +139,7 @@ It's *noon*. He can smell earth. It's all burnt, underfoot, nothing's growing. T
 
 Nobody's chewing.
 
-“He'd got hold of the other end.” He's looking at his own hand. It's shut. It's shut on nothing, as if there was a rope in it. “I had all sorts of things that I could have hit him with. They wanted me to. They were all shouting. And I'd been told that I mustn't, because he'd only be beaten then. He wouldn't be mine. So I just held on. He pulled, and I didn't pull back. I didn't let go.” He's breathing quite hard. “It was for ages. I'd got blood in my mouth. And he stopped, and he stood there, and he looked at me. He's got one white ear.” ᴹ
+“He'd got hold of the other end.” He's looking at his own hand. It's shut. It's shut on nothing, as if there was a rope in it. “I had all sorts of things that I could have hit him with. They wanted me to. They were all shouting. And I knew that I mustn't, because he'd only be beaten then. He wouldn't be mine. So I just held on. He pulled, and I didn't pull back. I didn't let go.” He's breathing quite hard. “It was for ages. I'd got blood in my mouth. And he stopped, and he stood there, and he looked at me. He's got one white ear.” ᴹ
 
 It's gone very quiet. The blind taps.
 
@@ -269,19 +269,19 @@ There's a pause.
 
 “He's got one,” says Mau. ᴹ
 
-It's out of his mouth, and it stops him. It isn't his. It had been said just so, in a dry little voice, with no trouble taken about it at all. There'd been some sun. There'd been somebody standing, and he'd been on his knees. *It has one,* they'd said. *It's the ear it listens with.* He looks up at whoever it was; and there's only the light. It's a place in the air, that's about as tall as his shoulder.
+“You called him *Ear*,” says Himeno, “because he's got an ear.” ᴴⁱ
 
-“I didn't think of it,” he says. “Somebody did it for me. They just looked at what was there, and said it.” ᴹ
+“It's the one that he listens with.” He's thinking about it. He's got the fight, every second of it, right down to the taste; and it stops, as they always do, when the fighting does. There's nobody in it. There's only him, on his knees, and a dog. “I don't know that I did call him it,” says Mau. “It's just what he's called. It was on him when I found him.” ᴹ
 
-“Who?” says Kobeni. ᴷᵒ
+“Like a collar,” says Kobeni. ᴷᵒ
 
-“I don't know,” says Mau. ᴹ
+“Like a collar,” he says. ᴹ
 
-It doesn't hurt. He's waiting for it to. It's only like a cup that's been left out on a step, and it's still warm. The dog's looking at him. He's got that one ear up, as straight as a candle. *He* knows, very likely. He isn't saying.
+It doesn't bother him. It's one more of those; he's got a good many things that he knows the use of, and not where he'd bought them. The dog's looking at him. He's got that one ear up, as straight as a candle. *He* knows, very likely. He isn't saying.
 
-Makima has got hold of his sleeve. She's been there, she'd seen that bit of light. He feels her stand in front of it. She's got the claw in her, and it isn't out. She looks at it for some time, whoever that was, who'd been so plain, and so kind; who'd had him when he was bleeding.
+Makima has got hold of his sleeve. She'd been there, in the thick of it. She'd felt the place where it stops. She looks at it for some time, that clean white edge, and she doesn't put her hand on it.
 
-“It's a very *good* name,” says Makima. She says it as if she was shaking hands. ᴹᵏ
+“It's a very *good* name,” says Makima. She says it to the dog. ᴹᵏ
 
 * * *
 

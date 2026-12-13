@@ -77,6 +77,10 @@ It finishes him. He's got to put his forehead on her back.
 
 “It's in case you got lost,” says Makima, into the bread bin. She shoves back at him. “*Well?*” ᴹᵏ
 
+He follows the arrow.
+
+He goes along it with one finger, first, and then it isn't a finger. She feels that. She goes quiet among the cups. He's lying against her, hot, and not pushing; he's only letting her know. She's so wet that he slips off, and has to come back, and each time that he goes by the one place her whole behind jumps. “It's *signposted*,” says Makima, through her teeth. So he leans. She's still clenching from before, she's tight as a fist; there's a bit of a fight at the door, and then it gives, soft and all at once, and she's got the start of him, and she lets out a moan that steams up the toaster. He waits. She can feel him beating in there, right in the narrowest part. She's had him every day for months, and she can never believe that bit. She pushes back for the rest. She does it by herself, an inch, and a breath, and an inch, with her cheek on the wood, and he stands there with his hands on either side of his own name, and watches it go.
+
 * * *
 
 Kobeni comes down at six, for the rice.

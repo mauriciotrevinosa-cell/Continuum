@@ -17,7 +17,7 @@ It's hooked over the bar by its handle, rolled up tight. There's a paper bag tie
 
 “Have they *all* gone?” says Himeno. ᴴⁱ
 
-“In the night,” says Mau. He's come down to the street with her, to see her off, in his slippers. “He called them in. There's nobody on a corner from here to Chiba.” ᴹ
+“In the night,” says Mau. He's come down to the street with her, to see her off, in his slippers. “He called them in. There's only the two on Denji's street, and they're somebody else's.” ᴹ
 
 “That's good, isn't it?” ᴴⁱ
 
@@ -165,7 +165,7 @@ She turns round.
 
 “In June. You'd got your hand on the back of your neck. I said that I'd ask you in a year.” He's looking at the towel. He folds it over. “I've still got it down. It's only how it comes out,” he says. “It'd be nine months, after that. I don't know if that's enough, for whatever it is. I thought that I ought to let you know.” ᴬᵏⁱ
 
-And that does it. It isn't the card, or the list. It's that he's been going to keep it. He's had it written down somewhere, behind those eyes: *29 June. Ask Himeno.* She'd asked him for a year, lying on a rug, as you'd ask somebody for a light. It was half of what there was. And he'd said *okay*.
+And that does it. It isn't the card, or the list. It's that he's been going to keep it. He's had it written down somewhere, behind those eyes: *29 June. Ask Himeno.* She'd asked him for a year, lying on a rug, as you'd ask somebody for a light. It was more than half of what there was. And he'd said *okay*.
 
 “Ask me now,” says Himeno. ᴴⁱ
 

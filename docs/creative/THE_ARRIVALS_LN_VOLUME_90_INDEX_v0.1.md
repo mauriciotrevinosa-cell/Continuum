@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 43
+**Chapter files:** 46
 
 ## Reading order
 
@@ -53,3 +53,6 @@
 | 41 | S13E307 | Forty Pages | `THE_ARRIVALS_S13E307_LN_CHAPTER_01_FORTY_PAGES_v0.1.md` |
 | 42 | S13E308 | One Door | `THE_ARRIVALS_S13E308_LN_CHAPTER_01_ONE_DOOR_v0.1.md` |
 | 43 | S13E309 | Nine | `THE_ARRIVALS_S13E309_LN_CHAPTER_01_NINE_v0.1.md` |
+| 44 | S13E310 | Ask Me in a Year | `THE_ARRIVALS_S13E310_LN_CHAPTER_01_ASK_ME_IN_A_YEAR_v0.1.md` |
+| 45 | S13E310 | I'd Like | `THE_ARRIVALS_S13E310_LN_CHAPTER_02_ID_LIKE_v0.1.md` |
+| 46 | S13E310 | What Did I Do | `THE_ARRIVALS_S13E310_LN_CHAPTER_03_WHAT_DID_I_DO_v0.1.md` |

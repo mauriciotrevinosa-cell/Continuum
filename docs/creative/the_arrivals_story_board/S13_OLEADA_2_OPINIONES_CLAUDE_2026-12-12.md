@@ -396,3 +396,13 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 - **Sábado 6:** Mau sale desnudo, se le olvidó que hay visitas, Kobeni lo ve, él se hace unos calzones de golpe con Construction. Confirma lo que sienten y la atracción.
 - Mau y Makima siguen teniendo su cuarto y sus noches.
 - Lección: un cambio que mueve cómo viven se le enseña a Mauri antes de seguir, aunque sea spoiler.
+
+**Qué descubre Himeno con Aki (Mauri, 2026-12-12, decidido):**
+
+> "yo lo aria que sea ambos osea sea que se entera q a aki no le queda nada de tiempo y no podra tener tiempo con el y no quiere sufrir como ah sufrido himeno y ahora tmb tiene estos feelings por mau y decide quedarse con aki como amigo en su final"
+
+- Todavía lo quiere. Se entera de que le queda mucho menos de lo que ella creía.
+- No quiere volver a sufrir como ya sufrió, y además ya siente algo por Mau.
+- Decide quedarse con Aki como amiga, hasta el final de él.
+
+**Escrito (dom 7 sep, #44–#46):** Aki tiene hasta la primavera, y solo si no usa la espada; lo saben Himeno, Mau y Makima. Himeno le dijo lo de la nuca y que lo quiere; no puede ser su novia; va a estar con él cada domingo, hasta el final. Aki ya sabe que ella siente algo por Mau. Aki "lo va a pensar" lo de pedirle ayuda a Mau. Formas para la escuela nocturna de Denji (abril). Kobeni ya está con ellos; la carta de la familia salió antes de que contestara; Arai ya lo sabe desde el viernes. El hombre de Osaka llamó a Santa: "It's been paid for. They're being delivered on the fifteenth."

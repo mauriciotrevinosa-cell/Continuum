@@ -93,7 +93,7 @@ V90 pasa a **27 capítulos**. *Ours* es el nuevo #14 y todo lo que sigue se reco
 
 ## Relectura de V90 (Claude, 2026-12-12)
 
-#1–#27 leídos de corrido. #28–#41 se escribieron ese mismo día; revisados por fechas, hilos y quién sabe qué, no palabra por palabra.
+V90 #1–#41 leído completo, en dos pasadas. En la segunda (#13–#18 y #27–#41) solo salió lo de #22: un "Every time" repetido y una frase mal armada, ya corregidos.
 
 Corregido: el sofá de la oficina que salía en #10 (llega hasta el lunes 18); dos cafés distintos para Denji (es uno, el del cruce); en #25 Mau decía que había prometido no cerrar el vínculo, y en #9 dijo que no lo podía prometer; en #4 Power dudaba si el pudín era real con el contrato ya firmado; Denji en #23 citaba la promesa en el coche (fue en la oficina); la sombra de la banca "desde julio" (desde el primer día de la cacería); Mini Ciel como "her" en #4; marcas de voz en #5 y #18; y el largo del sofá en #23.
 

@@ -383,3 +383,16 @@ El horror que queda: que Makima diga la verdad y aun así escojan; y que Quanxi 
 - **Lo íntimo, lo más explícito que permitan las reglas:** también cuando él sale y se escurre. Sin miedo a calcetas, muslos ni kinks.
 
 **Hilos nuevos en #38 y #42:** el hombre de Osaka ya sabe quiénes son las tres de Mau; no ataca, le planta a alguien parado en cada puerta. Makima junta todo detrás de una sola. Kobeni (cuarto de arriba) y Himeno (sofá blanco) viven con ellos desde el viernes 5. Denji ya no se calienta: se enfría ("I'm going to find out what you can't do"). Kobeni pidió hablar con Makima el domingo. Osaka: "That's everybody in the one place", que lleva al trato con Hell.
+
+## Ronda 17: la mudanza del #42 (aprobada)
+
+Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
+
+> (Himeno pasa ese domingo con Aki) "si tal ves viendo si en verdad aun siente algo de amor por aki o no"
+
+> "y si mau y makima puede qudar pq tienen su cuarto y cuando himeno y kobeni anden arriba puede cambiar o que mau salga en bolas y se le olvido que tiene invitados y kobeni lo ve y se construye unos calzones de golpe da un buen momento uqe les confima lo que sientent y aparte atraccion"
+
+- **Domingo 7:** Himeno con Aki; ella averigua si todavía lo quiere o no.
+- **Sábado 6:** Mau sale desnudo, se le olvidó que hay visitas, Kobeni lo ve, él se hace unos calzones de golpe con Construction. Confirma lo que sienten y la atracción.
+- Mau y Makima siguen teniendo su cuarto y sus noches.
+- Lección: un cambio que mueve cómo viven se le enseña a Mauri antes de seguir, aunque sea spoiler.

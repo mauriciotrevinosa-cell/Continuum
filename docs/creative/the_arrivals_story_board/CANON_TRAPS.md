@@ -726,3 +726,5 @@ Una **CT** es una técnica maldita, impresa en el cerebro. La **RCT** toma energ
 - **Mau sabe de los dos años de Aki desde el 18 de marzo (S13E201)** y le prometió no decirle a Denji ni a Power.
 - **Los ganchos de la entrada:** el primero de Makima, el segundo de Mau (marzo), el tercero y el cuarto de Kobeni y Himeno (31 ago, V90 #37).
 - **Los peines de madera** que la mamá de Kobeni le mandó a Makima (abril) eran de la abuela y estaban destinados a Kobeni (V90 #39).
+- **El bar de los cuatro banquitos (Golden Gai):** el 6 de junio, de la pared a la puerta: Aki, Mau, Makima, Himeno. Kobeni no estuvo; se enteró por teléfono. El 6 de septiembre (V90 #43): Himeno, Mau, Makima, Kobeni.
+- **Las cuatro líneas de la espalda de Mau** son de la celda (V90 #8), no de Makima. La cicatriz larga (hombro a cadera) se ve por delante y por detrás: el corte lo atravesó.

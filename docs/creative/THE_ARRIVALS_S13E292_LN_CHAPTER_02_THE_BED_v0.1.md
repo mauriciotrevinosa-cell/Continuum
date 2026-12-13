@@ -459,8 +459,6 @@ She lies back down. She pulls the sheet up. She puts her head on his chest and h
 
 “I love you.” ᴹ
 
-“Every time.” ᴹ
-
 She falls asleep.
 
-He lies awake for a long time, with her hand over his heart, looking at Tokyo, and at Aki's flat, through four walls, Power is asleep on her futon with her mouth open and a spoon in her fist.
+He lies awake for a long time, with her hand over his heart, looking at Tokyo, and at Aki's flat, where, behind four walls, Power is asleep on her futon with her mouth open and a spoon in her fist.

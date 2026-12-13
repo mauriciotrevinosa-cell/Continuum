@@ -2841,3 +2841,4 @@ In the morning, when she wakes, he's still there.
 - **V90 #41 *Forty Pages* (jue 4 sep):** la noche larga de las medias de punto, ya en capítulo.
 - **Nivel (Mauri, 2026-12-12):** lo más explícito que permitan las reglas, el después incluido (cuando él sale, lo que se escurre, por dónde). Hay días que son solo de ellos, sin mover la trama.
 - **V90 #42 *One Door* (vie 5 sep, noche):** "quiet as mice" con Himeno en el sofá y Kobeni arriba; ella de espaldas a él, mirando la puerta; lo que se escurre. La nota de Himeno: 8/10.
+- **V90 #43 *Nine* (sáb 6 sep):** Kobeni ve a Mau desnudo en la cocina (shorts de girasoles hechos de golpe); en la noche Makima le pide que salga y vuelva a entrar, para verlo ella también; la mirada de arriba a abajo, las corvas de él, de pie en medio del cuarto con ella cargada; "again" todo el día y toda la noche.

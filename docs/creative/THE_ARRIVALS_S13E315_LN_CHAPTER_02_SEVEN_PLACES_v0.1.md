@@ -345,9 +345,11 @@ The water's running over her wrists. She's forgotten to turn it off.
 
 In Hong Kong it's only just gone ten.
 
-They're ringing in. It takes about a quarter of an hour. He's got a pad in front of him, with seven lines; and he's drawn a small neat cross by each. He isn't surprised. That's him out of it. The offer isn't. It had never been his alone; it's on a blackboard, in Macau, and anyone who likes can put to it. They've left the line open for him. He can hear them doing it. There's somebody from Marseilles; there's a lady who'll only give the name of a bank. There are two governments that haven't spoken since the war. Seven had gone in at once, tonight, and it hasn't put them off. They'd only wanted to know how many it would take, and now they know that it's more.
+They're ringing in. It takes about a quarter of an hour. He's got a pad in front of him, with seven lines; and he's drawn a small neat cross by each. He isn't surprised. That's him out of it. His money isn't. What he'd put up in July, for the heart, is up there yet, with everybody else's, on a blackboard in Macau; it stays till somebody's earned it, or till the thing's called off, and they post it all back. Anyone who likes can put to it. They've left the line open for him. He can hear them doing it. There's somebody from Marseilles; there's a lady who'll only give the name of a bank. There are two governments that haven't spoken since the war. Seven had gone in at once, tonight, and it hasn't put them off. They'd only wanted to know how many it would take, and now they know that it's more.
 
 He listens to the chalk. It squeaks, when it's putting on a nought.
+
+And it stops. Somebody's come on who hasn't got a sum. The fat man's saying *sir*. He's never heard him say that to anybody. No, sir, there isn't a date on it. Yes, sir. It's open for as long as you please. There's a noise, then, like a cup being put back on its saucer; and the line's shut, and it's quite a while before anyone picks up the chalk.
 
 He's got the one call left.
 

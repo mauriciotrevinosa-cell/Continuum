@@ -575,3 +575,28 @@ Aplicado en los dos capítulos.
 - **Voto 2, la cuenta.** Se queda sin CE unos días: sin Infinity, sin RCT. Ciel no lo anuncia.
 - **Makima en el minuto:** espalda con espalda con él, se encarga de la gente con su Control (que se agachen, que no corran, que cierren los ojos) para que él no tenga que atenderlos, y lleva la cuenta. Es lo mismo que aprendió en #54: recoger lugares para que a él no se le reviente la cabeza.
 - **Makima en los cuarenta segundos:** se va el CE y con él su Sky. Con Pochita no se atreve a usar Control. No puede hacer nada más que mirar, y su terror le llega a Mau por el link: ahí entra el golpe.
+
+## Ronda 25: la pelea, cómo la quiere Mauri (2026-12-12). Manda sobre las propuestas de la ronda 24
+
+> (bounty) "nono el ya puso es lana osea si se cancela el bounty es otra cosa pero me interesa como mas parties interesadas le meten y si nadie lo consigue se cierra el bounty y se regresa el dinero y me interesa que aqui de como uno de los mega de arriba agarre un interes y puede esperar y que al final despues de la pelea el pull out el contract y que quiere conocerlos dando pie a ellos entrando al mundo este"
+
+> (Himeno) "si queda queda osea te voy a decir a que me refiero pero no quites pq dije otra cosa osea a lo que me referiea es que makima este de acuerdo con himeno y comoda y le puede decir yo comence con kobeni te toca a ti pero despues eres mio"
+
+> (voto 1) "lo del 120% boost en sus ct?"
+
+> (voto 2) "a cambio de poder usar construction a un nivel masivo para reconstruir loq ue se rompio en la pelea"
+
+> (Makima en el minuto) "no me encanta le quitas tood el peso y la demostracion me gusta que makima aun este nerviosa y todo y este diciendole con quienes se quiere quedar y mau los manda con sus sombras a una celda o a un lugar donde makima esta esperando"
+
+> (los cuarenta segundos) "si pq ya no es denji es la cosa que le aterro demasiado con mau que intento manipularlo a la fuerza para que no baje el infinity y ahora mau no lo tiene tiene una hemorragia y va contra la cosa ams temible del infierno y que mau se ponga los lentes y solo use su raw strenght de monarca velocidad combinado con lo d emaki estara duro (la razon pq cierra los ojos pq no puede curarse sin el rct su cerebro se va a hacer mush o se va a lastimar mas ) aqui beru y rika pueden entrar clutch en el after de cerrar las heridas importantes y asi entonces le da peso y aqui podemos ver algo interesante las fiends pueden cuidar a mau en lo que makima llega pq mau pudo [erdonarlas en la amsacre y a quanxi y entendio a halloween y le explico osea diez segundos un halloween dodne dice que nos prometieron estudios y una vida mau siente lo mismo y le dice esta bien si ven a makima ella ya sabe que ellas estan bien que no puede prometer a quanxi y cuando mau caiga que ellas sean lo que lo cuidan en lo que llegan makima y el resto"
+
+**Fijado:**
+- **Voto 1:** todos lo ven, todo golpe le pega a él, nadie sale, un minuto. A cambio, sus CT al 120 %. Se anuncia.
+- **Voto 2:** días sin CE. A cambio, Construction a nivel masivo para reconstruir lo que se rompió en la pelea.
+- **El minuto es de Mau, solo.** Makima NO cuida a la gente (idea de Claude, descartada: le quita peso y demostración). Está nerviosa, en una celda o un lugar aparte, viendo por el link y diciéndole con quiénes se quiere quedar. Mau se los manda por las sombras.
+- **Los cuarenta segundos.** Lo que Makima ve es la cosa por la que el 28 de julio le gritó a Mau una orden de verdad para que no bajara Infinity. Ahora no tiene Infinity y trae una hemorragia. Cierra los ojos porque sin RCT el cerebro se le hace mush y no se cura. Lentes de Darkness, fuerza de Monarca, velocidad, sentidos de Maki.
+- **Las fiends y Quanxi.** Mau las perdona en plena masacre: diez segundos del minuto. Cosmo dice "Halloween" y él la entiende (les prometieron estudios y una vida; él siente lo mismo). Les dice que está bien, que si ven a Makima ella ya sabe que están bien, y que por Quanxi no puede prometer nada. Cuando Mau cae, ellas lo cuidan hasta que llegan Makima y los demás.
+- **El después:** Beru y Rika cierran las heridas importantes.
+- **Para el sábado 13:** Makima a Mau, sobre Himeno: ella empezó con Kobeni, ahora le toca a él, y después es de ella. Semilla, no diálogo.
+
+**Por resolver (propuesta de Claude):** en la ronda 20 el CE se corta a medio gesto, con el corte en el aire, y Reze se cruza. El voto 2 pide reconstruir antes de quedarse sin CE. Las dos caben si la reconstrucción corre mientras se cierra la barrera y el voto cobra cuando queda puesta la última piedra: ahí Mau le contesta a Denji, y el CE se va con el corte ya en el aire.

@@ -2914,3 +2914,9 @@ Con Kobeni y con Himeno, cada una tiene su propia manera de sentir: Kobeni se as
 | Cama | El cansancio; nada más estar |
 
 Para los siguientes capítulos: copiar el método, no las escenas.
+
+**#50, versión final (2026-12-12), lo que se le sumó como método:**
+- **La patrona dirige el día** con una orden del día de nueve puntos guardada en la media; él lee un renglón a la vez, de rodillas, con los dientes y con permiso. Lo último, *Any other business*, es de él, y escribe: *This*.
+- **Mau tiene sus momentos, pero los pide** ("You can put in for it"): las medias, los trastes, y una hora suya (*7. HIS*) en la que es él quien ordena, en voz baja.
+- **Al menos una escena sin chiste.** *6. MINE*: ella vestida, en su silla; él a gatas con la corbata puesta, de banquito para sus pies; y luego lo toma. También van serias la ventana, la silla de ruedas y las escaleras.
+- **Cuidar las muletillas:** "she's got", "it's", "like a…".

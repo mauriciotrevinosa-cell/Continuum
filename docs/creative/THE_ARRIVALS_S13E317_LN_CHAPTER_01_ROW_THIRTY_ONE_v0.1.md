@@ -97,7 +97,19 @@ She goes back, and does it again.
 
 “That's enough of that,” says Makima. She hasn't raised her voice. She's hooked one ankle round the back of him, and brought him in, up against her, with a bump. She puts her chin on the top of his head. She looks at Himeno, over it, like a cat on a wall; and there's nothing in the world the matter with her. He can feel that she's having a lovely time. “You had him until two,” says Makima. “You can have the jam.” ᴹᵏ
 
-“I *like* the jam,” says Himeno. ᴴⁱ
+“I *like* the jam,” says Himeno. She holds still, with the knife in it, and tips her forehead up. “Go on, then. What's it say this morning?” ᴴⁱ
+
+“They've joined up,” says Mau. “The long one's gone right round, and met the first. It's starting to look like something.” ᴹ
+
+“Like what?” ᴴⁱ
+
+“Like half of something.” He turns over an egg. “There are six hundred and thirty of you, now. And there's a hundred and ninety with the other one. There's a man in Niigata whose dog's got it.” ᴹ
+
+“Are any of them awake?” says Kobeni. ᴷᵒ
+
+“Not yet. You're the furthest on,” he tells Himeno. “You're the only one who's got any writing.” ᴹ
+
+“*I'm* the furthest on,” says Himeno, to the jam. It's plain that nobody's ever said that to her. She isn't sure if she likes it. ᴴⁱ
 
 Beru's standing in the door with the milk. He takes in the one bedroom; he takes in four people's hair. He puts the bottles down, and he unties his apron, and folds it, and lays it over his arm. He goes out on to the landing. They can hear him blow his nose.
 

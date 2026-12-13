@@ -195,7 +195,7 @@ They do a whole bucket. Somewhere in the middle of it he tells her about Himeno:
 
 He watches the ball go. He's thought about it all the way home.
 
-“It was three days,” he says. “I'd come to pieces. I couldn't hold on to anything. I was going off like a, every time that something broke, it all came out of me. It was the mana, and it was the cursed energy, as well; it went right across the country. I didn't notice how much. I only went to look when it was over. And there was hardly any left, I'd very nearly gone flat; I'd never have known, because nothing that I do costs me anything.” He tees up another one. “It doesn't matter now. There isn't a bottom to it, since then. Noise did something, when he was putting me back. But it all went *somewhere*.” ᴹ
+“It was three days,” he says. “I'd come to pieces. I couldn't hold on to anything; every time that something broke, it all came out of me. It was the mana, and it was the cursed energy, as well. It went right across the country.” He tees up another one. “I never saw how much it was. I was having a fit. And I can't tell by looking, because it doesn't go *down*; there isn't a bottom to it. I just thought that it was like when I do anything. I do a thing, and it's spent, and that's that. It didn't cross my mind that it'd have to go *somewhere*.” ᴹ
 
 It had gone through everyone in Japan. They'd felt it as a sort of a shiver. And there'd been two people who'd had it at full strength, because they wouldn't go home; they'd sat for two days on the floor outside that steel door. He's had a look at Kobeni. She's just as she's always been. But Himeno had been sitting there with an eye that had grown back on his own wheel.
 

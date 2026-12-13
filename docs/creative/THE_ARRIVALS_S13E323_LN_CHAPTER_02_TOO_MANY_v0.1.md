@@ -29,7 +29,7 @@ Nobody needs to do anything.
 
 It's the window. It's a sheet of plate glass, fourteen feet by nine, and it comes down all in one piece, like a curtain. Denji's through it. He's got the cord in his fist. He doesn't look up. It's that that Mau will think about. There's the roof; there's a person standing on it, in plain sight, with his hands out. He'd only got to lift his head.
 
-It hadn't crossed Denji's mind. He'd checked. He'd stood in front of some beds, last night, and he'd asked; and he'd been told. *I'd have gone by.* He wasn't going to look up at that roof.
+It hadn't crossed Denji's mind. He'd checked. He'd stood in front of some beds, last night, and he'd asked; and he'd been told. *I'd have gone by. You'd have had to knock.* There isn't time to knock.
 
 “*GET YOUR HANDS OFF HIM!*” ᴰᵉ
 

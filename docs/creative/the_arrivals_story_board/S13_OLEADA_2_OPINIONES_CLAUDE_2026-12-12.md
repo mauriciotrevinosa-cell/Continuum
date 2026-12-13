@@ -873,3 +873,15 @@ Aplicado en #67 y #69.
 - **#63:** Denji pregunta si habría ido por él; Mau le dice que no.
 - **#65, #68, #70, #71:** Santa cumple hasta que él desaparece; "I did say"; al viejito le pregunta por Kobeni, no por Bär. El primer enojo de Mau es por los suyos.
 - Archivo nuevo: `S13_QUIEN_ESTA_DONDE_V90.md`.
+
+## Ronda 42 (Mauri, 2026-12-13): los dormidos y la puerta
+
+> (#63, Denji) "es que no se cual es mejor por un lado muestra la disosiacion de la gente de mau pero a la ves a mostrado carino y amabilidad por ejemplo kobeni himeno y las 4 fiends"
+
+> (Himeno) "que le diga que esto no puede ser un one off que va a etsar vigilando y de ahi pueden salir que algo que no ponia atencion ahora esta cambaindo dos cosas el de ce y el de mana y no sabe cuanto se tardene n explotar o en activarse pero que mau pueda leer los cambios gente recibiendolos y estan dormidos y luego vemos tal ves como se activa uno y asi y puede ser que mau fuerce un awakening para el futuro"
+
+> (la celda) "cuidado que mau tiene mana infinito y ce entonces tal ves ya no pueda notar que se le baje sino que al estar combulcionando no vio cuanot solto y no le dio importancia pq asumio que era como cuando hace una tecnique aqui puede con ciel nacer la teoria que el mundo absorbio eso y pcoo a pcoo se esta formando"
+
+**Hecho:** #33 (la celda sin vaciarse), #47 (se lo dice a Himeno como algo que sigue pasando; ronda de noche, 409 y 112, teoría de Ciel), #57 y #60 (seguimiento y semilla del awakening forzado), #63 (la muchacha de Koenji; Mau le contesta a Denji con la regla de la puerta: "I wouldn't have come looking. But if you'd come and knocked, I'd have let you in."). Cuentas en `S13_QUIEN_ESTA_DONDE_V90.md`.
+
+**Pendiente:** ver a uno activarse de verdad, y el awakening que Mau fuerza, más adelante.

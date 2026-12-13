@@ -373,6 +373,28 @@ She'd said that he'd be shut at nine, and she meant it. She's hung the card out.
 
 Nobody's talked about Saturday. They've all got it. It's sitting at the table, like a relation.
 
+“Could you wake one up?” says Himeno. She's been lying there with her hand on her forehead. ᴴⁱ
+
+“One what?” ᴹ
+
+“One of the sleepers. If you wanted.” ᴴⁱ
+
+Makima's fingers have stopped, in his hair.
+
+He thinks about it. He hadn't, till now. He'd only been reading them. He's got the man over the fish shop in front of him, and he looks at how it's put together, and where you'd push.
+
+“I think so,” says Mau. “I think that I could do it from here. It'd want a bit of mine, just there, quite gently. It'd be like blowing on a match.” ᴹ
+
+**It would be extremely irresponsible,** says Ciel, from the bookcase. She's written it down. ᶜ
+
+“I don't know what it'd do to him, though,” he says. “He's never had so much as a headache.” ᴹ
+
+“Not me,” says Himeno. ᴴⁱ
+
+“No. Not you. You're coming along by yourself.” He gives her toe a pull. ᴹ
+
+Nobody says any more about it. But he can feel it go in, over his head. It's been put in the folder; and she's drawn a small neat box round it, and left the box empty.
+
 “Kishibe asked me what you are,” says Himeno. She's lying on the carpet, with her feet up on his knee. She's said it to the ceiling. “Going down in the lift. He's never asked. He's been two hundred days not asking. He said, *that thing that he put in the tray. What was it?* And I told him. And he didn't say anything till we'd got to the ground floor; he said, *I'd thought it was the other one that'd scare me*.” ᴴⁱ
 
 “What did you say?” says Mau. ᴹ

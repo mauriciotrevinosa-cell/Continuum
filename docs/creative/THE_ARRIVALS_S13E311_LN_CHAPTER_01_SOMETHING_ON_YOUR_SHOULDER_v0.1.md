@@ -77,7 +77,7 @@ She's gone rather white. She puts her own hand up, and feels her forehead, as if
 
 “You always know.” ᴴⁱ
 
-“I know,” says Mau. “I don't like it, either. I'm going to look at it every day, and I'm going to tell you what I see. I won't keep it to myself again. If it hurts, or if you see anything at all, you come and get me. You're to wake me up.” He thinks. “Makima says you're to wake her up, as well. She's just said it. She's quite cross.” ᴹ
+“I know,” says Mau. “I don't like it, either. I'm going to look at it every day, and I'm going to tell you what I see. I won't keep it to myself again. It isn't a thing that happened to you in Kiba, and it's over. It's still going on. So I'm not going to look at it once, and say *well, that's funny*, and go and have my lunch. I'm going to be at it till I know what it is.” He's quite fierce about it. “If it hurts, or if you see anything at all, you come and get me. You're to wake me up.” He thinks. “Makima says you're to wake her up, as well. She's just said it. She's quite cross.” ᴹ
 
 It's that that does it. She laughs; it's a bit damp.
 
@@ -457,7 +457,57 @@ He does the rounds. There's the roof. There's a small one, up there, on her fron
 
 There are fifty-one of them now. He hadn't needed to count. There's one on a woman in Nakano, who's sitting in front of a telephone. There's one that's as big as a cat. It's under a desk in Marunouchi.
 
-He's going along by the Chuo line; and he stops.
+He'd told Himeno that he'd keep at it. So tonight he doesn't only look at their shoulders. He looks in their heads.
+
+He's always *had* them. He gets everyone's head, the whole time, just as he gets their shoes. It's only that he'd never thought there'd be anything to look for; and when there's eleven million of a thing, you stop reading it.
+
+He starts with his own. There's nothing in Kobeni. There's nothing in Aki, or Arai, or in Power. He goes out of the door, and along the street.
+
+It's a man in a vest, over the fish shop. He's asleep. He's got it, right at the front, where Himeno has hers. It's as big as a grain of rice, and there isn't anything on it.
+
+Mau stands quite still in the dark, on the landing, with a cup in his hand.
+
+There's a girl in Koenji. There's a bus driver, and a priest. He goes all the way out to the hills with it, and he goes on, up the coast, one after another, like somebody going along a row of houses and trying the doors. It takes him a good ten minutes. It's a very long time, for him.
+
+**Four hundred and nine,** he says. ᴹ
+
+**I make it four hundred and nine,** says Ciel. She's got her dressing gown on, in there. She's been counting along behind him. **In the country. They're all asleep. I don't mean the people.** ᶜ
+
+They are. There isn't one of them that's *doing* anything. It's like bulbs, when you've put them in for the spring.
+
+**There's another sort,** says Mau. ᴹ
+
+He'd gone straight by it, to begin with. It isn't in the head. It's lower down, in the chest, behind the bone; it's about as big as a lentil, and it's round, and quite dark. There's a nurse who's got one. There's a little boy in Nara. There are a hundred and twelve of those. It isn't cursed energy at all.
+
+**That's mana,** says Ciel. ᶜ
+
+**There isn't any mana here.**
+
+**No,** says Ciel. **There wasn't.** ᶜ
+
+Nobody says anything for a bit. The refrigerator hums.
+
+**You had a fit, for three days,** she says. She's taking it slowly. She likes to have hold of a thing at both ends before she picks it up. **You let off the two of them, as hard as anybody ever has, right across a place that had never had either. And you thought that it was gone, because it's always gone; you cut something, and it's cut. But you hadn't aimed it at anything. I don't think that it did go. I think that it soaked in.** ᶜ
+
+**Into them?**
+
+**Into everything. I should think that it's in the rice. It's had a month to lie there. I think it's the world that's got it, Mau; and it's making up its mind what to do with it. It's coming up a bit at a time, where there's somebody that it can grow in.** ᶜ
+
+He looks at the man over the fish shop. He's got his mouth open. He's got no idea.
+
+**How long have they got?** says Mau. ᴹ
+
+**Before they go off? I haven't the least notion. It might be years. It might be somebody who bangs his thumb on Thursday.** She's sharpening a pencil. **I can tell you what'll happen to a person who's never heard of it, if it all lights at once. So can you.** ᶜ
+
+Yes. He can. He's got that one, in among all the fights.
+
+**Then I'd better learn how to read them,** says Mau. **So that I'll know which one's next.** ᴹ
+
+**I'll start a list,** says Ciel. She's delighted. ᶜ
+
+On the other side of the wall Makima's turned over. She's had every word; she's had it in her sleep. He feels her put it away, quite neatly, in that new folder. *OTHER*, it says. She's licked the pencil.
+
+He puts down the cup. He'd still got the Chuo line to do. He's going along it; and he stops.
 
 It's Himeno's street in Asagaya, with the bathhouse, and the phone box next to it. Three weeks ago Himeno had shut herself in there to ring Makima, with two killers after her; and Beru had come up out of the pavement, and bitten off the woman's head, right outside the door. They took the police tent down on the Wednesday. The box has been mended and swept, it's had a man round to do the glass. And nobody's used it since. They go over to the other side, every one of them. There's a woman who takes her children all the way round by the school. Nobody has said why. They'd be embarrassed. They only don't look at it; there are four hundred people in those houses, and for three weeks they've all been coming home at night and not looking.
 

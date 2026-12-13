@@ -195,17 +195,21 @@ It's quiet. There's somebody singing, underneath them. It's the harbour one. The
 
 Mau thinks it over. He doesn't like him. He's always got jam on something. He's mouthed off at her, in front of people; there's been that notebook. But it's a proper question, and he gives it a proper look. There's a shed. It's raining. There's somebody sitting up, in the dark, with his arms round a dog.
 
-In the spring he'd have said yes. He's nearly sure of that.
+He could say yes. He could say no. They'd neither of them be quite true.
 
-“I don't think so,” says Mau. “Not now. I'd have heard you; I'd have gone by.” ᴹ
+“I wouldn't have come looking,” says Mau. “I used to. I don't seem to, now; I'd have heard you, and I'd have gone by.” He's working it out. He's never had to say it. “But if you'd come and knocked, I'd have let you in.” ᴹ
 
-It's very quiet. The boy's turned right round; he's staring at him. He ought to be angry. He's got his mouth open for it. And it's the oddest thing; it's as if somebody had been telling him for six months that it wasn't raining, and they'd just put up an umbrella.
+“What, me?” ᴰᵉ
 
-“Nobody's ever *said*,” says Denji. ᴰᵉ
+“Anybody. I wouldn't have liked it. You'd have got jam on the door.” He shifts the tea towel over to his other shoulder. “Kobeni knocked,” he says. “It took her three goes. Himeno knocked. I didn't go and fetch either of them. They were just on the mat; and once there's somebody on the mat, I can't seem to—” He gives it up. “That's how it works,” says Mau. “I've got to have the door open. I can't do it through a wall.” ᴹ
 
-“You asked me.” ᴹ
+It's very quiet. The boy's turned right round; he's staring at him, and there's all sorts going on in his face.
 
-“Yeah.” He wipes his nose on his sleeve. He looks at the beds again. He's thinking about a step, and a man with no boots on. “You're a right bastard,” says Denji. It's got hardly any heat in it. “At least I know where you *stop*.” ᴰᵉ
+“I was *seven*,” says Denji. “I'd have had to know that there was a door.” ᴰᵉ
+
+“Yes,” says Mau. He hadn't thought of that. He thinks of it now. It doesn't go very deep; but it goes in, and it doesn't come out again. “That isn't fair, is it?” ᴹ
+
+“No,” says Denji. “It's shit.” It's got hardly any heat in it. He wipes his nose on his sleeve. He's looking at the beds. He's got somebody else in his head, with a lorry, and his boots off, who wouldn't know that there was one either. “At least you *said*,” he says. ᴰᵉ
 
 He goes by, to the stairs. He's careful not to tread on the corner of the rug. He stops on the second one down, with his back turned.
 
@@ -349,7 +353,7 @@ There's a bit of light come, from the street. It's on that great long table. The
 
 “That isn't what I said.” ᴹᵏ
 
-He's got his arm under her. He's got it all out there, as he always does, every lamp. It's very quiet. There's nobody running. They've all of them gone to bed early. There's a woman with grey plaits, saying her prayers. There's a lot of men, in a lot of small hotels, who've laid out a clean shirt. There's someone on the twenty-second floor, sitting up; there's a heap of hats. There's a boy, on a floor, in Aki's flat. He's got his eyes open. He's looking at his thumb.
+He's got his arm under her. He's got it all out there, as he always does, every lamp. It's very quiet. There's nobody running. They've all of them gone to bed early. There's a woman with grey plaits, saying her prayers. There's a lot of men, in a lot of small hotels, who've laid out a clean shirt. There's someone on the twenty-second floor, sitting up; there's a heap of hats. There's a boy, on a floor, in Aki's flat. He's got his eyes open. He's looking at his thumb. There's a girl in Koenji, asleep with the wireless on; and there's a thing in the front of her head that's been as dark as a pip since August. It's just lit. It's only for as long as a match. All the spoons in her kitchen turn over, and lie down again; and it's gone out. She never stirs. Ciel's put a cross by her name.
 
 Under all that, there's something that hasn't got a lamp. He can't see it. He can only tell where it is by how the rest goes round it.
 

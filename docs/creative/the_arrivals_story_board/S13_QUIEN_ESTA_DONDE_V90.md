@@ -58,4 +58,19 @@ Kobeni y Himeno se enteran el domingo 14 (#57). Las cuatro camas son idea de Kob
 | 8 sep (#47) | Como una uña; se le está escribiendo algo. No se lee | **Se lo cuenta a Himeno**, desde cero, porque ella no sabía nada de energía maldita |
 | 11 sep (#52) | Otra línea, larga, que da vuelta en una esquina | Himeno pregunta cada mañana |
 
+| 14 sep (#57) | Las líneas ya se juntaron: "half of something". Es la más avanzada y la única con algo escrito | La casa |
+
 **Este hilo no se suelta.** En cada tramo, por lo menos una mención de cómo va.
+
+## Los dormidos: la gente que está cambiando
+
+Son dos cambios distintos. **CE:** un punto en la corteza frontal, como un grano de arroz, en blanco. **Maná:** abajo, detrás del esternón, como una lenteja oscura. Todos están dormidos; Mau los puede leer, no sabe cuánto falta. En la casa y la División solo lo tiene Himeno.
+
+**Teoría de Ciel (#47):** lo que soltó en la celda no se gastó, porque no iba dirigido a nada. El mundo lo absorbió y lo está sacando poco a poco, donde hay alguien en quien pueda crecer. Mau no vio cuánto soltó: estaba convulsionando, su reserva no baja y pensó que era como al usar una técnica.
+
+| Fecha | CE | Maná | Qué pasa |
+|---|---|---|---|
+| 8 sep (#47) | 409 | 112 | Mau los encuentra; Ciel abre una lista; Makima lo guarda en *OTHER* |
+| 14 sep (#57) | 630 | 190 | Ninguno despierto |
+| 16 sep (#60) | | | Himeno pregunta si podría despertar a uno. Mau cree que sí. **Semilla: awakening forzado.** Makima le dibuja una caja vacía |
+| 19 sep (#63) | | | Una muchacha en Koenji se prende lo que dura un cerillo, dormida; se voltean las cucharas. Primera señal |

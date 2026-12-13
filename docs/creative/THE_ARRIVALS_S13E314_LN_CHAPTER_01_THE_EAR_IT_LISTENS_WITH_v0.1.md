@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 52
 **Source episode:** S13E314
-**Continuity state:** Thursday 11 September, day two hundred. Makima can't walk, and won't be mended; and it turns out that Mau can't either. so she folds a piece of sky, and carries him in to breakfast on it. It's the first time that she's made it go anywhere, or that she's carried him. Ciel has a complaint to make, and then a question to avoid. After that he carries her. Himeno has put a line on the refrigerator. Thursday's duck; the four of them, upstairs, with a cushion. They get to talking about dogs: the one that sneezed, the one that slept in the hall for a month, why only Tiramisu has a name. Somebody asks Mau if he ever had one, and he remembers a fight, and that at the end of it there was a dog. He's been in there the whole time. He's never been let out, because nobody here could see him. At home, with the furniture pushed back, Mau makes a vow: Ear will never fight in this world, and everyone in it will be able to see him. Ear agrees. Nine. Mau knows the name and doesn't know where he got it. Out past the bay something has come up that doesn't care about any of them; it only wants a heart.
+**Continuity state:** Thursday 11 September, day two hundred. Makima can't walk, and won't be mended; and it turns out that Mau can't either. so she folds a piece of sky, and carries him in to breakfast on it. It's the first time that she's made it go anywhere, or that she's carried him. The dolls on the windowsill turn out to be called Ciel and Noise, and to live in Mau; Kobeni had thought so since the fireworks. Ciel does the introductions. Noise has been practising. Then she has a complaint to make, and a question to avoid. After that he carries her. Himeno has put a line on the refrigerator. Thursday's duck; the four of them, upstairs, with a cushion. They get to talking about dogs: the one that sneezed, the one that slept in the hall for a month, why only Tiramisu has a name. Somebody asks Mau if he ever had one, and he remembers a fight, and that at the end of it there was a dog. He's been in there the whole time. He's never been let out, because nobody here could see him. At home, with the furniture pushed back, Mau makes a vow: Ear will never fight in this world, and everyone in it will be able to see him. Ear agrees. Nine. Mau knows the name and doesn't know where he got it. Out past the bay something has come up that doesn't care about any of them; it only wants a heart.
 
 *When: Thursday, September 11, 1997. The flat, the car, the third floor, and the flat. It's clear, with a bit of a wind.*
 
@@ -135,75 +135,133 @@ It's some time before either of them can speak. Himeno's put the pan down. She's
 
 There's a cushion to be got under her, and another cushion. She lets herself down on it like a duchess getting into a cold sea. Kobeni goes off; and she comes back with the pillow from her own bed, and tucks that in behind. She thinks, and goes back up. She gets the one for him out of Himeno's.
 
-There's somebody on the windowsill.
+The dolls are on the windowsill. They generally are.
 
-There are two of them, as it happens, down at the end, by the basil. They're about as big as salt cellars. The one with the bow tie's looking at the weather. And the other one's walking up and down. She's got a playing card under her arm, like a clipboard. She goes as far as the taps, and turns, and comes back. She's been waiting for them to have something hot in front of them. She was nicely brought up.
+There's a silver one, and there's a dark one with a hat. He'd won them at the fireworks; it was something about rings. They live in this flat as other people's china dogs do. You'll come on them in different places. They'll be on the bookcase, or the arm of the sofa, with a pack of cards between them, and somebody must have put them like that. Himeno thinks that it's Mau. She thinks it's rather sweet. She's hung her stockings over the one of them to dry.
 
-**I hope that you slept,** says Ciel. ᶜ
+Kobeni gives them a grain of rice, on Sundays. She's never said why. She puts it down when there's nobody in the room.
+
+“More tea?” says Kobeni. She's got the pot. She's reaching for it, past the basil. ᴷᵒ
+
+“Yes, please,” says the silver one. “If there is any.” ᶜ
+
+Nobody moves.
+
+It's a very clear voice. It's small, and quite composed, like a spoon on a glass. Kobeni's got her arm out. She's looking at something about as big as a salt cellar. It's looking at her. It's got its hands folded.
+
+There isn't a kettle. Mau's waiting for one. She puts down the pot, quite slowly; and her whole face opens.
+
+“I *knew* it,” says Kobeni. She's whispering. “I knew you were. At the river. You were looking at the *water*.” ᴷᵒ
+
+“You never asked,” says Ciel. “I thought that it was extremely tactful. Thank you for the rice.” ᶜ
+
+There's a crash. It's the pan. Himeno's got her back against the stove.
+
+“The *doll's* talking,” says Himeno. ᴴⁱ
+
+“I am not a doll,” says Ciel. “I have been *being* a doll. I've been being one since Friday night. I've held the seven of clubs for five days, because one or other of you would keep on coming in.” She's put her chin up. She's smoothing the front of herself. She's clearly thought about how this ought to be done, and it hadn't been with egg on the ceiling. “I had hoped to be introduced. However. My name is Ciel. I live with Mau.” ᶜ
+
+“*With* him?” says Himeno. ᴴⁱ
+
+“In him,” says Ciel. “I've a room. I do the eyes, and the lists. I do the part where he remembers to breathe out. I've been there since before he'd anything to keep in it. These are only for going about in. He made them for us, in July, so that we could see some fireworks.” She's stopped. Something's gone across her face that you wouldn't get on china. “He did them on the floor. With his own hands,” she says. “It took him all night.” ᶜ
+
+Himeno slides down the front of the stove until she's sitting on the boards. She's looking from the windowsill, to Mau, to a place on the side of his head.
+
+“*Us?*” says Kobeni. ᴷᵒ
+
+“This is Noise,” says Ciel. ᶜ
+
+She turns round to show them. There's nobody there.
+
+There's some basil. It's shaking. There's the brim of a hat, round the side of the pot.
+
+“He's shy,” says Ciel. “He does everything else. He can take a thing to pieces by looking at it; he's read every book that there is in this building. He's been practising since *Sunday* what he'd say.” She's bent down. She's speaking out of the side of her mouth. “*You're on*,” she says. ᶜ
+
+The hat goes in a bit further.
+
+It's some time. Kobeni gets down, till her chin's on the sill. She isn't crowding him. She knows what it's like, behind a basil.
+
+“Good morning,” says Kobeni, very softly. “I'm scared of people, too.” ᴷᵒ
+
+A leaf moves. Half of him comes out. He's dark, like a bit of shadow that's been cut round with scissors, and he's got a bow tie, and his hat's in both his hands; he's turning it, round, and round, by the brim. He's looking at the floor. He opens his mouth. He shuts it. He takes a card out of the hat, and has a look at that.
+
+“How do you do,” says Noise. “It has been a very. Mild. September.” ᴺ
+
+He goes back behind the pot.
+
+“That was *lovely*,” says Kobeni. She means it. She's got her hand pressed on her chest. ᴷᵒ
+
+“He's got such a *deep* voice,” says Himeno, faintly. And then it gets to her. Mau sees it arrive. Her eyes go to the windowsill; and they go to the clothes horse, next to it; and back along the whole of the past week. “I've changed my *shirt* in here,” says Himeno. ᴴⁱ
+
+The basil trembles.
+
+“He turned round,” says Ciel. “He always turns round. He said a good many prime numbers. It was when you told us all about your ex-boyfriend from Chiba that *I* didn't know where to look.” ᶜ
+
+Himeno puts her apron over her head.
+
+* * *
+
+“And now that we've been introduced,” says Ciel, “I have a complaint.” ᶜ
+
+It's got colder in the kitchen. She's picked up the seven of clubs. She's got it under her arm, like a clipboard. She goes along the sill as far as the taps, and turns, and comes back. She's been waiting for them to have something hot in front of them. She was nicely brought up.
+
+“I hope that you slept,” says Ciel. ᶜ
 
 Mau lowers his spoon.
 
-**Good morning, Ciel,** he says.
-
-**I'm delighted that you slept. I'm glad that somebody had the chance.** She's extremely polite. You could have cut yourself. **I shan't keep you. I've made a few notes. I should like to know, for instance, who you suppose was minding the eyes.** ᶜ
+“I'm delighted that you slept. I'm glad that somebody had the chance.” She's extremely polite. You could have cut yourself. “I shan't keep you. I should only like to know who you suppose was minding the eyes.” ᶜ
 
 He opens his mouth. He thinks about that.
 
-**I was,** says Mau.
+“I was,” says Mau. ᴹ
 
-**You were in a** ***laundry basket.*** She turns over the card. There's writing on the back. **You said “*one*”. You said “*that was Denji's*”. You said it in a very offhand manner, with your teeth in somebody. And how did you know that it was one? I** ***told*** **you that it was one. I told you about all eleven. I had to say the crossbow twice. Noise did the skylight by himself, it's a hundred and twenty kilos, he's got a bad shoulder.** ᶜ
+“You were in a *laundry basket*.” She turns over the card. There's writing on the back. “You said, *one*. You said, *that was Denji's*. You said it in a very offhand manner, with your teeth in somebody. And how did you know that it was one? I *told* you that it was one. I told you about all eleven. I had to say the crossbow twice. Noise did the skylight by himself, it's a hundred and twenty kilos, he's got a bad shoulder.” ᶜ
 
-**I haven't got shoulders,** says Noise. ᴺ
+“I haven't got shoulders,” says the basil. ᴺ
 
-**You would have had.** She's got to the taps again. **I had the whole of Tokyo in there, from ten to five in the morning. I had it on my** ***lap.*** **I'd get it all nice and tidy; and then there'd be one of those, and everything would go up in the air, and I'd have to start again from Yokohama. I have a house of cards in there. I'd got to the fourth floor. It came down** ***forty-six times.*** ᶜ
+“You would have had.” She's got to the taps again. “I had the whole of Tokyo in there, from ten to five in the morning. I had it on my *lap*. I'd get it all nice and tidy; and then there'd be one of those, and everything would go up in the air, and I'd have to start again from Yokohama. I've a house of cards in there. I'd got to the fourth floor. It came down *forty-six times*.” ᶜ
 
-“Forty-six?” says Makima, out loud. She's got egg on her chin. She's turned right round to look at him. “Was it *forty-six?*” ᴹᵏ
+“Forty-six?” says Makima. She's got egg on her chin. She's turned right round to look at him. “Was it *forty-six?*” ᴹᵏ
 
-“Was what forty-six?” says Himeno. ᴴⁱ
+“Was what forty-six?” says Himeno, from under the apron. ᴴⁱ
 
-Nobody tells her. She goes a slow, dull red, and gets on with the toast.
+Nobody tells her. They can hear her work it out.
 
-**And** ***you,*** says Ciel. She's rounded on Makima; she's shaking the card at her. She comes up to about the height of the marmalade. **I don't say anything about him. He's always been like it. I thought that** ***you*** **were a** ***professional.*** ᶜ
+“And *you*,” says Ciel. She's rounded on Makima; she's shaking the card at her. She comes up to about the height of the marmalade. “I don't say anything about him. He's always been like it. I thought that *you* were a *professional*.” ᶜ
 
-**I had an agenda,** says Makima. ᴹᵏ
+“I had an agenda,” says Makima. ᴹᵏ
 
-**I saw the agenda! There wasn't anything on it about** ***me!*** ᶜ
+“I *saw* the agenda! There wasn't anything on it about *me!*” ᶜ
 
 She's really put out. She stands there, breathing. And Makima's looking at her over the edge of a cup, with her eyes very bright, and she isn't in the least sorry. She's trying to look it. She says that it was thoughtless. She says there'll be a line in the next one.
 
 It's round about there that Mau notices the bow tie.
 
-It's on Noise, where it generally is. It's only that it's on back to front. He looks at it for a while, and has some tea. He's got the whole of yesterday in there somewhere, if he cares to go and see. He'd not been paying attention. There'd been a good many pips, and then there'd been a nap; and it had been very *quiet*, at three o'clock. He'd thought at the time that it was just him. It hadn't been only him, and her. There'd been nobody minding anything at all. For four minutes all the lamps had been on, and there wasn't a soul in the house.
+He's come out again, has Noise, as far as the edge of the pot, to see how it was going. It's only that his tie's on back to front. Mau looks at it for a while, and has some tea. He's got the whole of yesterday in there somewhere, if he cares to go and see. He'd not been paying attention. There'd been a good many pips, and then there'd been a nap; and it had been very *quiet*, at three o'clock. He'd thought at the time that it was just him. It hadn't been only him, and her. There'd been nobody minding anything at all. For four minutes all the lamps had been on, and there wasn't a soul in the house.
 
 Ciel's hair's done up in a ribbon. She's got it on the other side from usual.
 
-**What were you two doing,** says Mau, **at three?**
+“And what were you two doing,” says Mau, “at three?” ᴹ
 
 The card stops.
 
-You could hear the egg cooling. Down at the end, Noise goes on looking out of the window. He's got a very good view of a drainpipe. He takes his time.
+You could hear the egg cooling. Everybody looks at the windowsill. Ciel's mouth has come open, and there's nothing in it. She's gone pink all the way through; you can see the taps.
 
-**That's a private family matter,** says Noise. ᴺ
+It's the hat that moves. He's put it on. He comes right out from behind the pot, into the middle of the sill, with all those faces looking at him, and his knees knocking. He stands up as straight as he's able. He looks at a spot over Mau's head. It's plainly the bravest thing that he's ever done.
 
-It's perfectly level. He might have been reading out a gas bill. There's just long enough for Mau to look at Makima, and for her to have put down the cup.
+“That,” says Noise, “is a private family matter.” ᴺ
 
-A sugar lump goes by. It's the size of her own head; she'd had to use both arms. It gets Noise on the side of the hat, and bounces, and goes in the butter. He takes the hat off, and looks at the dent, and puts it on again.
+A sugar lump goes by. It's as big as her own head; she'd had to use both arms. It gets him on the side of the hat, and bounces, and goes in the butter.
 
-**We were doing the** ***inventory!*** says Ciel. She's gone pink all the way through, you can see the basil. **It's a** ***quarterly*** **inventory! I don't know what you're laughing at! It's got to be done by** ***two people!*** ᶜ
+“We were doing the *inventory!*” says Ciel. “It's a *quarterly* inventory! I don't know what you're all laughing at! It's got to be done by *two people!*” ᶜ
 
-**It was very thorough,** says Noise. ᴺ
+“It was very thorough,” says Noise, from the floor of the sill. ᴺ
 
 The next one's the pepper.
 
-Kobeni's leaned right over, with her chin on the table, to see. She can't hear a word. She's only got two very small people, at the end of a windowsill, and one of them's throwing the cruet at the other. She looks from that to Makima, who's lying back on three cushions with tears running down into her ears.
+Kobeni's got both her hands over her mouth. Makima's lying back on three cushions with tears running down into her ears, saying, “*Don't*, oh, don't, it *hurts*.” And Himeno's come out from under the apron. She looks at two people who can't stand up. She looks at a pair of salt cellars. One of them's chasing the other one round a pot of basil.
 
-“What did he *say?*” says Kobeni. ᴷᵒ
-
-“He says,” says Makima, and she has to stop, and hold her stomach. “Oh, don't. He says that it's a private *family* matter.” ᴹᵏ
-
-It takes a second. Himeno turns round from the stove.
-
-“*Everybody?*” says Himeno. She's holding the spatula like somebody who's been told that the last train's gone. “Is there anybody in this house who—even the *salt?*” ᴴⁱ
+“*Everybody?*” says Himeno. She's holding the spatula like somebody who's been told that the last train's gone. “Is there anybody in this house who—even the *dolls?*” ᴴⁱ
 
 * * *
 

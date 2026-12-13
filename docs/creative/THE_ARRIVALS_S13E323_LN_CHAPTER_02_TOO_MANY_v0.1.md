@@ -87,11 +87,15 @@ They've stopped. It's all of them, the policemen, and the man with the van. They
 
 It's the number 93. It's been parked there since ten.
 
-There's an old man on the top, in the front seat. He gets to his feet. He's got a good coat, and a white beard. He's got a face that you'd tell anything to. There's a girl next to him; you'd have thought that she was his granddaughter. She's got purple hair. She's got her chin on the rail, and her hands folded, in grey suede. She's looking at the shop with such interest.
+There's an old man on the top, in the front seat. He gets to his feet. He's got a good coat, and a white beard. He's got a face that you'd tell anything to. There's a young woman next to him; you'd have thought that she was his granddaughter. She's got purple hair. She's got her chin on the rail, and her hands folded, in grey suede. She's looking at the shop with such interest.
 
 She's got a heart. It's going along quite nicely.
 
-He's never once looked at her. He'd looked for wax.
+There'd been a lady in Yokohama, on a hard chair, with her hair pinned up. He'd followed the strings to her in August. There had been hundreds, and they all went in at her hands; and he'd stopped there. He'd thought that it was the end. It was only where they'd been tied.
+
+That had been one, as well.
+
+He's never once looked at this one. He'd looked for wax.
 
 “Good morning,” says the old man.
 

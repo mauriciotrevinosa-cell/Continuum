@@ -717,3 +717,41 @@ Aplicado en #67 y #69.
 > (el corazón de Himeno) "eh no funciona asi creo yo sino makima no podria hacer nada no se aqui si no se / osea queda bien si neta funciona pero si es solo por drama si puede ser un pedo"
 
 **Tenía razón.** En #51 Makima y Mau se durmieron y el corazón siguió. Corregido en #66, #67, #68 y #70: el pánico de Makima inunda a Himeno por la nuca, y el corazón de Himeno, que nunca falla, es lo que saca a Makima.
+
+## Ronda 35: el minuto (Mauri, 2026-12-13)
+
+> (los muñecos) "yo diria que si pq si mal no me equivoco si un muneco toca a alguien mas los convierte entonces pesa mas pq mau es un mal necesario y makima ya tiene a sus pajaros ratas etc entonces no hay necesidad de ellos"
+
+> (Reze) "si osea que reze fue tal ves para ayduar a denji pq ya esta enculada entonces llega en el peor momento y solo ve como mau le lanza una navaja a denji"
+
+> (Santa) "pues lo acordado denji se la comienza a aatcar y mau recibe el demsadre"
+
+> (cómo se ve) "yo al reves osea que le da peso al hoyo negro por fin se suelta y eso lo emociona hasta le sacaria un speech de que el es el honored one jajajaj comienza a flotar mientras se arma el vail pq diria es un minuto pero mira seria 1 minuto de que los devils coman las piezas de el gun devil los cazadores y el resto se preparen y mau estire y aqui meteria que mau ya hizo tod y comienza a flotar y se saca que true heaven and earth i am the honored one entonces los devil pueden creer que es un angel y eso puede dar mas a su misterio y mau solo anda euforico que podra hacer todo pero si que destruya con un dismantle todo un edificio que era de puros cazadores que sea una explocion al estilo modulo que como anda sangrando usa piercieng blood y hace un cagader (aqui el side effect es que power se volveria super rota y em daria risa que cuando power vea que mau este manipulanod sangre ella finja que es ella que lo esta controlando y le dice a alguien silence im helping y asi tenemos todo un bag gigantesco que un mendigo rayoo de luz o varios destruyan un edificio que luego se ponga hand to hand y asi tenemos un minuto y aparte esta el hollow purple arriba que hizo un vow para poder hacerlo sin manos sin chants y todo estaba en nuestras notas entonces te diria que revises bien las notas y que mas podemos agregar y todo tiene que durar en el minuto entonces si y lo del hollow purple lo pagaba por apagar limitless"
+
+**Decidido por Mauri:** mata a los muñecos en el minuto (un muñeco convierte a quien toca; Mau es un mal necesario; Makima no los necesita). Reze llega a ayudar a Denji y lo único que ve es la navaja. El tono es euforia desde el hoyo negro: por fin se suelta. Son dos minutos: uno para que se preparen y uno de pelea. El Purple va arriba, sin manos y sin cánticos, pagado con apagar Limitless.
+
+**Lo que ya estaba en las notas y entra aquí:**
+- El velo se guardó desde el 9 de diciembre "para el final, para que pegue" (ESQUELETO). Es el que arma mientras flota.
+- "Si tienen un pedazo del Gun Devil, cómanselo, porque si no, no tienen chance"; unos quince pedazos; de ahí arranca la carrera (IDEAS).
+- Maximum Output Purple cargándose mientras él se mueve; antes tenía que quedarse quieto tres segundos (4 dic).
+- El Purple del tamaño de la ciudad como amenaza: "el sol morado" que todos recuerdan después (PARA_CHAT, QUANXI).
+- Dos técnicas a la vez; con tres le revienta el cerebro (CANON_TRAPS).
+- Techo falso: el mundo cree que ese fue su máximo.
+- El chasquido con la explosión de Reze; Cleave en red; Boogie Woogie; Ruler's Authority; Quicksilver; Divergent Fist; Kamish y los True Dragons (BAG).
+
+**Cómo amarra todo (propuesta de Claude):** apagar Limitless paga el Purple y además libera un espacio. Quedan Shrine y la sangre: dos técnicas, no tres. Sin Infinity todo le pega de verdad, por eso sangra, y por eso tiene con qué usar la sangre.
+
+**Propuesta, segundo por segundo (pendiente de Mauri):**
+
+| Tiempo | Qué pasa |
+|---|---|
+| Antes | Hoyo negro, se ríe, Kishibe dice lo de la gente, lo deshace. Ciel: los votos. Makima se va a la celda. |
+| −60 a 0 | "You've got a minute. Eat what you've got." Sacan los pedazos. Mau estira, flota, arma el velo. El discurso. Un Devil se hinca: cree que es un ángel. Arriba se enciende un punto morado. |
+| 0–8 | Un solo Dismantle: el edificio lleno de cazadores. Medio segundo de silencio, y luego se cae. |
+| 8–18 | Cuerpo a cuerpo con los que se comieron los pedazos. Se nota que se divierte. Makima: "ese". |
+| 18–28 | Le dan. Le dan mucho, porque todo le llega. Se ve la sangre en el aire y sonríe. Piercing Blood. Power: "Silence. I'm helping." |
+| 28–38 | Cosmo. Diez segundos quieto, con todo pegándole por la espalda. |
+| 38–46 | Rayos de luz sobre lo que queda del otro lado de la calle. |
+| 46–52 | Denji sobre Santa; cada golpe se le abre a Mau. Deja de reírse. |
+| 52–58 | Los seiscientos. El Purple baja sobre ellos: no deja nada, ni dolor. |
+| 58–60 | La ciudad se levanta, la navaja, Reze, la última piedra. |

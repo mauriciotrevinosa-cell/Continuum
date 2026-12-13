@@ -223,7 +223,7 @@ He's got his arms round her. It isn't enough. He's thinking about the fifteenth.
 
 She's felt that. She puts her hand up and covers his eyes with it. It doesn't do anything.
 
-“We'll have them,” she says. “All four. He won't get one. You needn't ask me that.” ᴹᵏ
+“We'll have as many of them as we can,” she says. “I'm not going to tell you four. I don't like to tell you a thing, and then not have it. But it'll be every one that there is to be had. You needn't ask me that.” ᴹᵏ
 
 “I wasn't going to.” ᴹ
 

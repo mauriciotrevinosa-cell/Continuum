@@ -297,7 +297,7 @@ There are four seats. They've been booked by a ministry. There's an escort, in D
 
 Nobody says anything. Himeno's got in an hour ago. She'd hung up her hat, and gone across the room, and put her arms round Mau from behind, and stood there; and she'd said, “He wrote it down”; and she'd gone to wash her face. She's drying a cup. She has been drying it for some time.
 
-They'd started at four. It had only been going to be blankets. It's up at the top of the green stairs, in the long room; there's all that space. Kobeni had taken down her curtain, and cut it in four. They're in a row, under the windows, with the heads all the one way. There's a bit of card on each, for a name, when they've got one. Himeno had been out, and come home with four toothbrushes, and an enormous goldfish. She'd lost her head. She couldn't think what they'd eat. Kobeni's done rice balls, quite small, with faces; and there's one that's got a moustache. Noise has been up there since lunch. He's made them each an animal. He'd wanted to know what would be suitable, and no one could tell him, so there's a bear, and a rabbit; there's a sort of a horse. He'd stood in front of the last of them, with his hat off, for about an hour. It's a dog. It's got one white ear.
+They'd started at tea time. It had only been going to be blankets. Nobody'd said how many there would be to put in them. They'd made up four; there isn't any way to make up some. It's up at the top of the green stairs, in the long room; there's all that space. Kobeni had taken down her curtain, and cut it in four. They're in a row, under the windows, with the heads all the one way. There's a bit of card on each, for a name, when they've got one. Himeno had been out, and come home with four toothbrushes, and an enormous goldfish. She'd lost her head. She couldn't think what they'd eat. Kobeni's done rice balls, quite small, with faces; and there's one that's got a moustache. Noise has been up there since lunch. He's made them each an animal. He'd wanted to know what would be suitable, and no one could tell him, so there's a bear, and a rabbit; there's a sort of a horse. He'd stood in front of the last of them, with his hat off, for about an hour. It's a dog. It's got one white ear.
 
 Ear's had a look at that. He'd sniffed it all the way round. He's lain down there, across the ends of all four.
 
@@ -339,11 +339,11 @@ They're all in. It's nine feet, and it's still not enough. Kobeni had gone up, t
 
 Makima's awake. She's lying on him. She's got hold of both his hands.
 
-“We'll have them,” she says. She says it into his neck. “I said so. I said it to you with my own mouth.” ᴹᵏ
+“As many as we can,” she says. She says it into his neck. “That's what I said. I wouldn't tell you four.” ᴹᵏ
 
 “I know.” ᴹ
 
-“He isn't getting *one*.” ᴹᵏ
+“I'd *like* it to be four.” ᴹᵏ
 
 “I love you,” says Mau. ᴹ
 

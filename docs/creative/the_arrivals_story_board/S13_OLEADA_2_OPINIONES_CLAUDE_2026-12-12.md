@@ -649,3 +649,11 @@ Total: 29 a 31. El V90 llegaría a unos 83 a 85 capítulos. Propuesta: cerrar el
 Hecho en #55 (ya habían fumado juntas en mayo, corregido), #56 y #57.
 
 **Escrito (dom 14 sep, #57).** Para el lunes 15: el vuelo de Fráncfort llega a las 14:10, fila 31, cuatro asientos y el funcionario. Makima va a la puerta con un papel mejor que el de él. Las cuatro camas ya están hechas arriba. Se sabe desde la ronda 21 que la promesa se rompe: tres pagan Hell y el cuarto se queda con el gobierno japonés. Falta decidir cómo se les van. Propuesta de Claude: los que vienen en el avión son muñecos, y los de verdad llegaron por otro lado ese mismo día, porque Santa ya sabía quién iba a estar en el aeropuerto.
+
+## Ronda 29 (Mauri, 2026-12-12)
+
+> (los niños) "cambiaria la promesa de salvar los que se puedan" → corregido en #31 y #57.
+
+> (los muñecos en el avión) "me gusta" → hecho en #58.
+
+**Escrito (lun 15 sep, #58 y #59).** Hilos para la semana: el contrato con Hell ya está pagado y nadie lo ha pedido; la Santa de verdad anda suelta; el gobierno japonés lo permitió; el funcionario alemán quedó hecho muñeco.

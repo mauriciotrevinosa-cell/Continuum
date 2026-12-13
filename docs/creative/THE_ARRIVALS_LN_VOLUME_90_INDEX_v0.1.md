@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 57
+**Chapter files:** 59
 
 ## Reading order
 
@@ -67,3 +67,5 @@
 | 55 | S13E316 | Shut | `THE_ARRIVALS_S13E316_LN_CHAPTER_01_SHUT_v0.1.md` |
 | 56 | S13E316 | The First Three | `THE_ARRIVALS_S13E316_LN_CHAPTER_02_THE_FIRST_THREE_v0.1.md` |
 | 57 | S13E317 | Row Thirty-One | `THE_ARRIVALS_S13E317_LN_CHAPTER_01_ROW_THIRTY_ONE_v0.1.md` |
+| 58 | S13E318 | Respect for the Aged | `THE_ARRIVALS_S13E318_LN_CHAPTER_01_RESPECT_FOR_THE_AGED_v0.1.md` |
+| 59 | S13E318 | Purpose | `THE_ARRIVALS_S13E318_LN_CHAPTER_02_PURPOSE_v0.1.md` |

@@ -99,7 +99,7 @@ Makima stays where she is. She makes him come to her. He comes the whole way acr
 
 He doesn't take it. He's smiling at her. And the littlest one lets go of his fingers, and holds up her hand.
 
-She's holding it up to Makima. It's in a grey woollen mitten, on a string, and the mitten's come off.
+She's holding it up to Makima. There's a grey woollen mitten that goes with it, dangling on a string.
 
 Makima looks down at it as you'd look at a wet umbrella.
 
@@ -155,7 +155,7 @@ He can see it all, now. He can see each wheel. They're beautiful: there's brass,
 
 “Good afternoon,” says the man from the ministry. “I believe that you've a paper for me.”
 
-It's the official. He's standing there with his hat in his hand. He's about fifty; he's got that decent, tired, grey sort of a face. He's smiling. He's been smiling since he came round the corner. Mau looks at him, and he takes his glasses off to do it.
+It's the first thing that he's said. He's standing there with his hat in his hand. He's about fifty; he's got that decent, tired, grey sort of a face. He's smiling. He's been smiling since he came round the corner. Mau looks at him, and he takes his glasses off to do it.
 
 That one isn't wood.
 

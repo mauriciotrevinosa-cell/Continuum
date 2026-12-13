@@ -245,13 +245,51 @@ On the bookcase there's a silver person, with her hands folded. She'd smiled. Th
 
 The Division have gone by eleven. They'd said thank you. They had all said it, on the mat, in a row, and gone off down the stairs with a great deal of shushing. Aki had turned round, on the landing. He'd looked as though there was something that he'd had ready. “Good night, Makima-san,” he'd said. “It was a good table.” ᴬᵏⁱ
 
-Himeno's done the glasses. Kobeni's put it all in the cupboard, and taken it out and put it back. They've had a bath, the four of them. It's only been a bath. There was a good deal of leaning. Then there was the bed; there'd been an hour, with the lamp low, when nobody'd said whose turn it was. It had been very slow. There'd been hands. It was more like being counted than anything else. He'd had Kobeni's wet cheek on his one side, and she'd told him quite clearly that she wasn't frightened; and Himeno on the other, with her teeth in his arm, and not a joke out of her. They'd gone off holding on to one another, like a pair of gloves.
+Himeno's done the glasses. Kobeni's put it all in the cupboard, and taken it out and put it back. They've had a bath, the four of them. It's only been a bath. There was a good deal of leaning.
+
+Then they all go to bed, and nobody puts the lamp out.
+
+Nobody says whose turn it is. Mau's on his back, in the middle of nine feet of bed, with his arms out; Kobeni's got the one, and Himeno's got the other, and Makima's sitting up against the headboard, with his head in her lap. They've got nothing on. They're all still damp. There's a wind moving the curtain, and the dogs are asleep, and for a while it's only that: four people, breathing, and somebody's foot on somebody's shin.
+
+It's Kobeni who turns over first. She puts her hand flat on his chest. She doesn't do anything with it. She's just got it there, going up and down.
+
+“I'm not frightened,” says Kobeni. She says it quite clearly. “I thought that I'd better tell you. I've looked.” Her cheek's wet, all the same, against his shoulder. ᴷᵒ
+
+“I know you're not,” says Mau. ᴹ
+
+He turns his head, and kisses her. It's slow, and salty. She kisses him back with her eyes open. She's stopped asking if she may. Her hand has begun to move, down over his ribs, as if she was smoothing a cloth; and it meets another hand coming the other way. It's Himeno's. The two of them stop. They look at each other over the top of him; and Kobeni hooks one finger round one of Himeno's, and they go on down together.
+
+There isn't a joke out of Himeno. He's waiting for it. She's lying along his side with her leg over his, and she's hot all down the front of him, and she's got her mouth on the inside of his arm. She's kissing the ring of tooth marks there as though they were hers. He feels the two hands get to him, and close, the small rough one and the big one, one above the other, and move. They haven't got the same time. It's so strange, and so kind, that his eyes sting.
+
+Above him, Makima's got her fingers in his hair. She's watching. He looks up at her, the wrong way round, and her eyes are enormous.
+
+**Are you counting?** he asks her. ᴹ
+
+**Yes,** says Makima. **Don't talk. I'll lose my place.** ᴹᵏ
+
+She bends over, and gives him her breast, and he takes it in his mouth. She sighs, all the way down. It goes into Himeno at the back of the neck, and he feels Himeno shiver against him from her head to her heels, and press in closer. He's got both his arms free, now; they've each of them let him have his hands. He finds Kobeni, warm, and soft, and already wet, and she opens her knees for him with a little breath of surprise, as she always does. He finds Himeno. She's drenched. She takes hold of his wrist, and puts him in her, two fingers, deep, and keeps hold of it.
+
+“Stay there,” says Himeno. It's nearly too low to hear. “Just stay in there for a bit.” ᴴⁱ
+
+He stays in there. He moves his thumb, and nothing else, and on the other side he's slow, and light, as Kobeni likes it, round and round; and they've both stopped what they were doing to him, they've just got hold. He can feel all three of them. There's Kobeni's heart, going quick and steady, like somebody climbing a hill with her mind made up. There's Himeno's, that's been told. There's the one that he's got his ear against.
+
+Kobeni goes first. She doesn't make any noise. She puts her open mouth on his shoulder, and her stomach goes tight; he feels it flutter round his fingers, quick and soft, again, and again, and she holds his arm against her with both of hers until it's over, and then a good while after. Himeno's looking at her. She's got tears running sideways into the pillow. She puts her hand out, across him, and gets hold of Kobeni's, and it's while she's doing that that it takes her. She bites him. She does it hard, in the arm, and she grips him so that his knuckles crack, and shakes, and shakes, with her eyes shut; and he can feel Makima's fingers close in his hair, because she's had it, too.
+
+Nobody says anything.
+
+It's a long time before anybody moves; and then it's Makima. She comes down off the headboard. She goes round them all on her hands and knees. She isn't grand. She kisses Kobeni on the mouth, and then on each of her eyes. She kisses Himeno, and stays there, with their foreheads together, for as long as it takes to breathe in and out three times. She pulls the quilt up over the two of them, and tucks it in at the side, very badly.
+
+“Go to sleep,” says Makima. “I've got you down. You're both in.” ᴹᵏ
+
+They do it, too, after a bit. They've rolled in together, where he'd been. They've gone off holding on to one another, like a pair of gloves.
+
+He hasn't finished, and she knows that he hasn't. She's got him by the hand. She's taking him out of there on tiptoe, with the quilt off the chair under her arm.
 
 It's one o'clock.
 
 “Come here,” says Makima. ᴹᵏ
 
-She's on the rug, in the living room. She's carried the quilt in. She's pushed back the end of the table, and there's all that floor. She's got nothing on but the stone, on its chain. She's kneeling there, with her hair down, and her hands on her thighs, as white as a candle.
+She's on the rug, in the living room. She's put down the quilt. She's pushed back the end of the table, and there's all that floor. She's got nothing on but the stone, on its chain. She's kneeling there, with her hair down, and her hands on her thighs, as white as a candle.
 
 He sits down in front of her. She reaches over; she turns out the lamp.
 
@@ -271,7 +309,7 @@ She's got all the time in the world. He's never been so *gone over*. It's his th
 
 “You've got a warm side,” she says. “It starts just here. I could find it with my *nose*.” ᴹᵏ
 
-He's shaking. He's so hard that it aches. She's come to that. She hasn't gone by it, she hasn't made a fuss of it, it's only what's next. She takes him between her two hands, as you'd hold a bird to see if it was all right. She learns it. There's the weight. There's the vein. She goes up, with one finger, and round; it's all so *intent*, with her head bent, and her eyes shut, he can see her lips moving. She puts down her face, and feels him with her eyelids. She feels him with her cheek, and her mouth's there, open, and so soft, only resting; she's breathing him in. He's got his fists in the quilt. There's a sound coming out of him that he's never heard.
+He's shaking. He's been hard since the lamp in the other room, and it aches. She's come to that. She hasn't gone by it, she hasn't made a fuss of it, it's only what's next. She takes him between her two hands, as you'd hold a bird to see if it was all right. She learns it. There's the weight. There's the vein. She goes up, with one finger, and round; it's all so *intent*, with her head bent, and her eyes shut, he can see her lips moving. She puts down her face, and feels him with her eyelids. She feels him with her cheek, and her mouth's there, open, and so soft, only resting; she's breathing him in. He's got his fists in the quilt. There's a sound coming out of him that he's never heard.
 
 “That's you,” says Makima. “I'd know that anywhere. I'd know it at the bottom of a *well*.” ᴹᵏ
 

@@ -819,4 +819,15 @@ Aplicado en #67 y #69.
 - #33: reescrita la llegada de la carta del hotel (de ellos salen las monedas de oro) y las entradas de las demás escenas.
 - #30 y #34: se aclararon entradas y nombres (Schumacher, Villeneuve, Reze); el resto se seguía bien.
 - #28 y #29: releídos; pasan en un solo lugar y se entienden. Sin cambios. Corrección de Claude: lo que se rompe empieza de verdad en el #31, no en el #28.
-- **Sigue: #35 en adelante.** En #57–59, Makima sin compasión por extraños.
+- **#35–#71 terminados (2026-12-13).** Cada escena dice al abrir quién está, dónde, cuándo y qué pasa; se nombra a la gente en vez de "he/she/the boy"; se explica lo que hace falta la primera vez que importa (los tres ceros del hombre de Osaka, las monedas, los muñecos y los hilos, el contrato del Hell Devil, por qué se congelan las sombras, por qué toman el metro).
+- **#57–#59, Makima sin compasión por extraños:** Nagano lo encuentra Himeno, la luz y las tazas las pone Kobeni, los juguetes Noise. Makima no llora por los niños: lo mojado en la cara es la alegría de Mau por el vínculo. Le da la mano a la muñeca porque él se lo pide. Su coraje es por el funcionario vacío y porque el Ministerio la hizo quedar mal con Mau. Con Hanne solo le llega la caja de *Purpose*, que es la suya.
+- **Intimidad que estaba resumida y ahora está escrita completa:** #1 (la ventana cerrada), #30 (el champán), #36 (el sábado con el hielo), #39 (los túneles siete y ocho), #63 (los cuatro, la noche antes).
+- EPUB v38 con todo. **Sigue: la pelea (Ronda 36), cuando Mauri diga.**
+
+## Ronda 39 (Mauri, 2026-12-13)
+
+> "yo diria que arregles todos los que ya escribiste y luego me das el epub … neta recuerda que no pasa nada si se alargan demasiado los caps es lo que quiero"
+
+> "tus mejoras a lo intimo si pero se siente que puedes ahcer mas y puedes expandir describir mas no te limites si agregas miles de palabras ams esta bien no hay un amximo ni un minimo"
+
+(Lo que mandó junto sobre los ojos violeta y la mesita ya estaba decidido en las rondas 3 a 6: los ojos cambian al prender el dominio y se quedan así al volver del Infierno; en la mesita repasa el bag, no crea un dominio.)

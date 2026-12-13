@@ -219,7 +219,43 @@ The door slides open.
 
 “Tickets,” says the conductor. He's an elderly man. He looks at a luggage rack. “I'll come back,” he says.
 
-They've got five more. They have the next two lying down.
+They've got five more.
+
+They're better at it, by now. They've got a method. She's got her hair up again, and her skirt down, and her knees together; and he's got the newspaper. They both look out of the window, like people who've never been introduced. She's put her hand down flat on the seat between them, with the palm up.
+
+“How long's seven?” says Makima, to the glass. ᴹᵏ
+
+“Two kilometres.” ᴹ
+
+“That's hardly worth taking one's shoes off.” She has them off already. ᴹᵏ
+
+*Whump*. He's got her down along the plush before the lights have finished dipping. She's on her back, with her head against the arm rest and one foot up on the luggage rack; and this time he doesn't go in. He gets down, and puts his mouth there. She's still running with him, from the last one. She's hot, and slippery, and so swollen that he only has to lay his tongue on her, and keep it there, and let the train do it. It's the rails. It's every joint in them. *Tk-tk*, they go, *tk-tk*, and it comes up through the seat, and through her, and she's being shaken against his mouth in little hard beats, sixty to the minute. She's got his hair in both her fists. She's sobbing with laughter. “It's the *National Railways*,” she's shouting. “Mau, it's the, oh, it's the *Government*—” ᴹᵏ
+
+They come out beside a river. There's a man fishing. She's sitting up perfectly straight, with one shoe on. Her lips are shaking.
+
+“You stopped,” says Makima. She's not moving her mouth. “I was on the *edge*. How long's eight?” ᴹᵏ
+
+“It's the long one,” says Mau. “It goes under the mountain. It's eleven minutes.” ᴹ
+
+She turns her head and looks at him. He's never seen anybody look so happy about a mountain.
+
+She takes off her skirt, for that. She folds it. She's got it on the rack, with her hat on top, and she's lying on her side along the seat, with her back to the cushions and her arms held out, when the dark comes down over the two of them like a lid.
+
+There isn't any hurry, in that one. It's the first time since Ueno. It's just black, and the roar, and one small brown lamp. He lies down facing her. There's hardly room; they've got to hold on to each other so as not to fall off. She hooks her knee over his hip, and he goes into her slowly, and she shuts her eyes and lets him, with her cheek on his arm. She's sore, a bit. She's so wet that it doesn't matter. He moves when the carriage moves. It leans into a bend, and leans them together, and he's as deep as he can be, and stays there till it straightens; and it leans the other way, and she gives a long breath, and follows him.
+
+“She was the one who could be spared,” says Makima, in his ear. She isn't shouting any more. He can only just hear it. “I ate her rice cakes. I said they were very nice.” ᴹᵏ
+
+“I know.” ᴹ
+
+“Hold me harder than that.” ᴹᵏ
+
+He holds her harder than that. He's got his arm right round her, and his hand spread between her shoulder blades. He can feel the last of it coming up out of her, what she'd had to carry all day with her gloves on; it isn't rage by now, it's only heavy; and it comes up with the other thing, so close that you couldn't tell them apart. She's crying, a little. She's holding his face, and kissing him, and rocking on him, small and slow and close, with her breath catching every time he gets to the end of her. It's a long hill. They go up it together. She says “*There*,” very quietly, like somebody who's found her stop; and it goes through her in deep, slow waves, with nothing angry in it at all, and he feels each one take hold of him and draw, and he lets it have what it wants.
+
+They lie there. There are still five minutes of mountain.
+
+“I could live in here,” says Makima. ᴹᵏ
+
+They have the last three sitting up, like Christians, with her head on his shoulder. She sleeps through two of them.
 
 * * *
 

@@ -273,13 +273,61 @@ She puts her hand on his thigh, under the table, and leaves it there.
 
 * * *
 
-They make love that night with the window shut.
+That night, before bed, Makima shuts the bedroom window.
 
 It's the first night in weeks she's wanted it shut. He doesn't ask. He feels why without asking: not the heat, not the street. The eight. Out there in the dark, in their hotels and their rooms with the lights off, waiting to find out what she has. She doesn't want the window open on any of it. She wants the room to be the whole world for an hour.
 
 So it is.
 
-She doesn't hurry. She lies on top of him under the sheet with her chin on her hands on his chest and looks at him for a long time first, without the glasses, while he looks back, and then she kisses him, slowly, starting at the scar beside his left eye and working down. He lets her. He lets her do all of it, at her pace, which tonight is the slowest it's been in a month. When he puts his hands on her she takes them by the wrists and puts them where she wants them and holds them there, and that's how it goes: her deciding, him letting her, the two of them so quiet the dogs don't even lift their heads in the corridor.
+She doesn't hurry. She lies on top of him under the sheet with her chin on her hands on his chest and looks at him for a long time first. He's taken his glasses off. He looks back.
+
+“You're counting them,” says Makima. ᴹᵏ
+
+“One of them's cleaning his teeth.” ᴹ
+
+“Stop it.” She puts her thumb on the scar beside his left eye. “There's nobody out there. I've shut it. It's only as big as this bed.” ᴹᵏ
+
+She kisses the scar. She kisses the eyelid, and waits until it closes, and does the other one. She goes down the side of his nose, and along his jaw, and she takes so long over it that by the time she gets to his mouth he's already got it open. She doesn't give him hers. She rests it on his, just touching, and breathes, and lets him feel her smile.
+
+He puts his hands on her waist. She takes them by the wrists and moves them up, over her ribs, and puts one on each breast, and holds them there.
+
+“There,” she says. “You can keep those warm. Don't do anything yet.” ᴹᵏ
+
+He doesn't do anything yet. They fill his palms. She's soft, and heavy, and warm from the bath, and as he lies there not moving he feels her nipples come up hard against the middle of his hands, slowly, one and then the other, all by themselves. She feels him feel it. It goes round, down the link and back, and her breath catches, and she presses herself into his hands a little and goes on kissing his throat.
+
+She works her way down him like somebody reading. The hollow at the bottom of his neck. The long scar, from the shoulder; she follows the edge of it with the tip of her tongue until it runs out at his hip, and then she goes back up to the top and starts it again, because she's decided that she went too fast. His skin jumps wherever she's been. He's hard against her stomach. She knows. She moves against him whenever she shifts, not quite by accident, and says nothing about it.
+
+“Makima,” says Mau. ᴹ
+
+“I'm not at that page.” ᴹᵏ
+
+When she does get there she only looks, at first, with her cheek on his thigh. He can feel her breath on him. She puts out one finger and runs it up the whole length, very lightly, and watches what it does, and does it again. Then she closes her hand. It's warm, and it's slow, and she holds him as if she'd got all night to find out what he weighed; and she bends her head and takes just the end of him into her mouth, wet and soft, and stops there, with her tongue resting on him, not moving, and looks up.
+
+His hands have shut on the sheet. He's trying so hard to lie still that his legs are shaking.
+
+She hums. She isn't teasing. It's only that she's pleased. She takes a little more, and draws back, and takes a little more, so slowly that he could count it, until she's got all that she can hold; and she stays there with her eyes closed, with one hand spread on his stomach, feeling him breathe.
+
+“Come up here,” he says, at last. It's hardly a voice. “Please.” ᴹ
+
+She thinks about it. She lets him go, with a last slow kiss, and comes back up him on her hands and knees.
+
+She's wet. He feels it when she lowers herself on to him, a long hot slide of it against him, forward and back, and neither of them does anything else for a while. She's got her forehead on his. She moves his right hand from her breast and takes it down between her legs, and lays his fingers where she wants them, and puts her own over the top; and she shows him. Round, and round, and hardly any weight. He knows. He's known for months. He lets her show him anyway.
+
+“Like that,” says Makima. Her voice has started to go. “Slower. I don't want to get there. I want to stay here where it's *nearly*.” ᴹᵏ
+
+They stay where it's nearly. Her hips have begun to roll by themselves. He can hear how wet she is, a small soft sound in the shut room, and the sheet slipping off her back, and her breath coming in little pieces against his mouth. Three times he feels it start to gather in her, low down, and three times she lifts her hand off his and goes still, shaking, with her eyes shut, until it's gone back down.
+
+The third time she doesn't put her hand back. She reaches under her and takes hold of him, and fits him against her, and sinks.
+
+She does that slowly, too. She goes down an inch and stops, and he feels her stretch round him, hot and tight, and flutter, and take hold; and she lets out her breath and gives him another inch. Her eyes are open. She's watching his face. He doesn't hide anything on it, he never has, and she takes it all in as she takes the rest of him, until she's sitting on him, with nothing left over, and they both lie there and feel it: his pulse, and hers, not quite in time.
+
+“That's the world,” says Makima. “That's the whole thing. It's got nobody else in it.” ᴹᵏ
+
+She moves. It isn't much. She lies down along him, with all her weight, her breasts against his chest and her face in his neck, and rocks, from the hips, small and deep, so that he never leaves her by more than a finger's width. When his hands come up to her back she lets them stay. When they go down and take hold of her and pull her in, she lets that, too. It's so quiet that he can hear the dogs breathing in the corridor. He can feel her all the way along him, every slow squeeze of her, and under it, through the link, how it is for her: the fullness, and the ache at the end of each push where he's deepest, and the sweetness that comes up round the edges of the ache and doesn't stop.
+
+It takes a long time. It comes up in her like water in a lock. She doesn't go faster; she only holds on harder. He feels her thighs close on his hips, and her teeth, very gently, on his shoulder, and then her whole body goes tight and still, and it breaks, deep down round him, one long slow pull after another, and she makes one sound, low, into his skin, that nobody out there will ever hear. He lets go into her with his arms round her and his mouth in her hair. She feels that. It starts her again, softer. She's still trembling when he's finished.
+
+Out in the corridor, not one of the dogs has lifted its head.
 
 Afterwards she doesn't move off him.
 

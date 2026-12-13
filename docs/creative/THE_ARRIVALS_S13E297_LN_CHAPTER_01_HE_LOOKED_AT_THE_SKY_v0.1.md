@@ -225,7 +225,31 @@ She lifts up her head to consider. There's champagne in her eyelashes. The red s
 
 “Lie still,” she says, “and I'll read you the list.” ᴹᵏ
 
-They make love in the puddle. It's slow, because she's sore, and then it isn't, because she's won. She keeps the shirt on. She's got one hand flat on the rug beside his ear, and it squelches, each time that she rocks, and each time it sets her off. She's laughing into his mouth. She hardly has to move at all; she's had the whole of last night to get tender in, and she's humming with it. She says *there*, and *oh, hello*, as if she kept on meeting him. On the television they've got to the interviews. He's very dull, that man, when he isn't driving. He's explaining about the pressure in his tyres, and Makima says, “*Yes*,” fervently, not to him; and it goes over her in one long, sweet shudder, and she hides her face. Mau holds on to her through it. He gets there by himself a minute later, with her lips moving on his ear. She's telling him his score.
+She reads it to him. She does it with her mouth.
+
+“For coming fifth,” says Makima, and kisses him on the breastbone. “That's one.” She's undoing his belt. It's wet, and it's stuck, and she swears at it. “For the wet tyres.” That's lower down. “For looking at the sky when nobody asked him to.” She's got his trousers as far as his knees, and they won't go any further, and she leaves them there. “And for being *champion*,” she says; and she pours the last of the bottle over him. ᴹᵏ
+
+It's ice cold. He yells. Every muscle in his stomach jumps; and before it's finished running she's got her mouth there, hot, all at once, right down over him, and the yell turns into something else. He can feel the bubbles. They're going off on her tongue. He can feel her laughing with her mouth full, and it goes through him like a current.
+
+“It *tickles*,” says Makima, coming up for air. There's champagne running down her chin, and off it, and down inside the red shirt. “You're all fizzy.” ᴹᵏ
+
+She goes back. She goes about it with a great deal of enthusiasm and no manners at all, with one wet hand wrapped round him and the cap on the floor beside his hip, and the colander rolling about somewhere over by the sofa. She chases every drop. She runs her tongue right up him, flat and slow, and round, and sucks, and lets go with a pop, and tells him that he's a very good year. He's got both his hands in her hair. It's sticky.
+
+“Makima,” he says. “I'm going to spoil the podium.” ᴹ
+
+“Not *yet*, you aren't.” She crawls up him. She's got nothing on under the shirt. She's astride him, with her knees in the puddle; and she takes his hand and puts it up underneath, against her, to show him, and she's wetter than the rug is, and it isn't wine. “I've been like that since lap *nineteen*,” says Makima. ᴹᵏ
+
+He strokes her, slowly, with two fingers, along and back. She's swollen, and hot, and still sore from last night. She hisses when he touches the place, and pushes down on his hand at the same moment. He goes more gently. He goes round it, and only over it when she's stopped holding her breath. Her head goes back. The number on her chest is stuck to her, and he puts his mouth on it, on the wet cotton, and finds her nipple through that and sucks the champagne out; and she grabs hold of his ear.
+
+“*In*,” she says. “Come on. Slowly, though. I'm ever so tender. I want to feel who it is.” ᴹᵏ
+
+She lets herself down on him by inches, with her lip in her teeth. It's tight, and it stings her a bit; he gets that through the link, the sting, and right behind it how much she likes it. He holds her up by the hips so that she can take as long as she cares to. There's a place about halfway where she stops, and shuts her eyes, and breathes; and then something in her gives, and she slides down all the rest of the way at once, and there's a loud wet squelch from the rug.
+
+They look at each other.
+
+It's a minute before either of them can do anything.
+
+So it's slow, because she's sore, and then it isn't, because she's won. She keeps the shirt on. She's got one hand flat on the rug beside his ear, and it squelches, each time that she rocks, and each time it sets her off. She's laughing into his mouth, and every laugh grips him, and he groans, and that makes her do it again. She hardly has to move at all; she's had the whole of last night to get tender in, and she's humming with it. She says *there*, and *oh, hello*, as if she kept on meeting him. He's got his thumb between them, where she likes it, just resting, so that she rubs herself on it every time she comes forward. She's sticky, and so's he; their stomachs come apart with a noise like a plaster. On the television they've got to the interviews. He's very dull, that man, when he isn't driving. He's explaining about the pressure in his tyres, and Makima says, “*Yes*,” fervently, not to him; and it goes over her in one long, sweet shudder, and she hides her face. Mau holds on to her through it. He gets there by himself a minute later, with her lips moving on his ear. She's telling him his score.
 
 “I love you,” he says, when the ceiling's stopped dripping. ᴹ
 

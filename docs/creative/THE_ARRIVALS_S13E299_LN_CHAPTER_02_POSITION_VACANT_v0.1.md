@@ -133,7 +133,7 @@ It comes out on the right. It's mostly teeth and small change. Aki takes one ste
 
 She's talking to Mau. He's holding a ballpoint pen.
 
-A steel ball had been coming at Arai's ear. He'd turned it. It wasn't anything; it was just a thought, with a bit of a pull on it, to one side. It's a thing he does forty times in a morning. There's no light in it. Nobody in this world has ever seen him do it. To see it, you've got to have cursed energy of your own. He has. Nobody else here does. People in this world haven't even got the part of the brain that it would need.
+A steel ball had been coming at Arai's ear. He'd turned it. It wasn't anything; it was just a thought, with a bit of a pull on it, to one side. It's a thing he does forty times in a morning. There's no light in it. Nobody in this world has ever seen him do it. To see it, you've got to have cursed energy of your own. He has. Nobody else here does. People in this world don't.
 
 “What did it look like?” says Mau. ᴹ
 
@@ -143,15 +143,15 @@ He takes off his glasses to clean them.
 
 He looks at her brain.
 
-He can see all of it. He's always been able to; he's had her in front of him since March, and he could draw it for you. The eye's all right. It's behind that. It's at the front, on the right-hand side, a little way in over the eye socket. There's a patch there no bigger than a grain of rice, and the cells in it have changed. They've joined up in a way that they weren't joined up before. There's the very faintest trickle of something going through it.
+He can see all of it. He's had her in front of him since March, and he could draw it for you. The eye's all right. It's behind that. It's right at the front, in the frontal cortex, a little way in over the eye socket. There's a place there, about as big as a grain of rice, that's changed. The cells in it have joined up in a way that they weren't joined up before.
 
-It's cursed energy. It's hers.
+It wasn't like that yesterday.
 
-It wasn't there yesterday. It wasn't there this morning.
+He knows what that part does. It's where your technique is, if you've got one. It's where his are. But you're *born* with it. He'd never heard of anything else. You've got it on the day that you arrive, or you never have; it doesn't come on, like a cold. It's the same with how much cursed energy you can hold. Everybody gets given a limit, and they die with it. He's the only person he knows of who ever made his any bigger.
 
-He looks at the other two, to make sure. There's nothing like it in Aki. There's nothing in Arai. He goes through the street outside, and then he goes through Tokyo, eleven million of them, one after another. There isn't a single person who's got one.
+And here's Himeno, in a pinball parlour in Kiba, rubbing her eye; and yesterday she'd had nothing in there at all.
 
-There's only one other brain in the world where he's seen that patch, and it's his own. His has got his techniques written in it. Hers is blank, so far. It's only as though somebody had cleared a space.
+He doesn't like it. It isn't that it looks dangerous. It's only that it can't happen.
 
 “It's the heat,” says Aki. “You've not had any water.” ᴬᵏⁱ
 
@@ -169,7 +169,7 @@ There's a driving range at Shibakoen, right underneath Tokyo Tower. They'd been 
 
 He's terrible at it.
 
-He could be good. He could look at the man in bay eleven, who used to be a professional, and he'd have it, all of it, the wrists and the hip and thirty years of mornings. He made up his mind about that in March. He swings. The ball goes sideways, and hits a notice about hitting things sideways.
+He isn't, of course, and they both know it. She'd asked him for a hole in one, once. He'd looked at the flag, and he'd looked at the ball, and he'd put it in; it had gone two hundred yards, and dropped down the hole like a letter. She'd clapped. And he'd said that it was a bit like doing sums, and could he go back to being bad? He likes it. It's the one hour in the week when he doesn't have to think about what his hands are doing. He just swings, and laughs, and she tells him off; and it leaves his eyes free to go and see to everything else. He swings. The ball goes sideways, and hits a notice about hitting things sideways.
 
 “Your elbow,” says Makima. ᴹᵏ
 
@@ -185,7 +185,7 @@ They turn. She's got her hips against the back of him. She does it very correctl
 
 “It was both. Again.” ᴹᵏ
 
-They do a whole bucket. Somewhere in the middle of it he tells her about Himeno: that she'd seen his Blue, when nobody in this world ever has, and that there's a place in her brain that's begun to make cursed energy. Makima had it already. She'd had it at four o'clock, when he did; she'd put down her pen. She's been waiting for him to say it aloud. She's got her cheek flat on his back.
+They do a whole bucket. Somewhere in the middle of it he tells her about Himeno: that she'd seen his Blue, when nobody in this world ever has, and that her brain's not the same as it was yesterday; and that you're supposed to be born like that, and she wasn't. Makima had it already. She'd had it at four o'clock, when he did; she'd put down her pen. She's been waiting for him to say it aloud. She's got her cheek flat on his back.
 
 “Does it hurt her?” ᴹᵏ
 
@@ -195,15 +195,29 @@ They do a whole bucket. Somewhere in the middle of it he tells her about Himeno:
 
 He watches the ball go. He's thought about it all the way home.
 
-There'd never been any cursed energy in this world. He'd brought his own, and he's careful with it; with his eyes, he hardly spills a drop. But there'd been those three days in the cell. He couldn't hold it, then. It had come off him in pulses, as big as the country, one after another, and it had gone through everybody in Japan. They'd only felt it as a sort of a shiver. And there'd been two people who'd had it at full strength, because they wouldn't go home; they'd sat for two days on the floor outside that steel door. He's had a look at Kobeni. There's nothing there. But Himeno had been sitting there with an eye that he'd made himself. It had grown back on his wheel, out of his own energy. It must have been taking it in the whole time, like a plant on a windowsill.
+“It was three days,” he says. “I'd come to pieces. I couldn't hold on to anything. I was going off like a, every time that something broke, it all came out of me. It was the mana, and it was the cursed energy, as well; it went right across the country. I didn't notice how much. I only went to look when it was over. And there was hardly any left, I'd very nearly gone flat; I'd never have known, because nothing that I do costs me anything.” He tees up another one. “It doesn't matter now. There isn't a bottom to it, since then. Noise did something, when he was putting me back. But it all went *somewhere*.” ᴹ
+
+It had gone through everyone in Japan. They'd felt it as a sort of a shiver. And there'd been two people who'd had it at full strength, because they wouldn't go home; they'd sat for two days on the floor outside that steel door. He's had a look at Kobeni. She's just as she's always been. But Himeno had been sitting there with an eye that had grown back on his own wheel.
 
 “I think so,” says Mau. “I think that it was the cell.” ᴹ
 
 She's thinking. She isn't frightened. She's got her lips on his shirt, between his shoulders, on the second of the four lines. She always knows where they are.
 
+“Does she know?” says Makima. ᴹᵏ
+
+“She knows that she saw something blue.” ᴹ
+
+“You'll have to tell her, Mau. It's her head.” She gives him a small shake, round the middle. “I don't mean now. But I'm not having it be one of those things that we say we'll get round to. She'd never ask. She'd make a joke about it, and go home, and lie there.” ᴹᵏ
+
+“I'd like to know what it *is*, first.” ᴹ
+
+“You've got till it does something else,” says Makima. ᴹᵏ
+
+They hit a few more.
+
 “Will there be anything for her to look *at*?” says Makima. “Besides you?” ᴹᵏ
 
-It's a good question. If it had got into Himeno, then it might have got into other people, a little; not enough to see with. Only enough to leak. And he knows what it turns into, when it leaks. He's fought it. It's nearly the only thing that he does remember. He stands there, with the club in his hands and her hands round them, and looks at Tokyo. It's a clear night, and there are eleven million of them. They're tired, and it's the end of August, and a good half are on trains.
+It's a good question. If it went through everybody, then there'll be some of it left in them. It wouldn't be enough to see with. It might be enough to leak. And he knows what it turns into, when it leaks. He's fought it. It's nearly the only thing that he does remember. He stands there, with the club in his hands and her hands round them, and looks at Tokyo. It's a clear night, and there are eleven million of them. They're tired, and it's the end of August, and a good half are on trains.
 
 “Not yet,” says Mau. ᴹ
 

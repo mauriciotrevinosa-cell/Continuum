@@ -852,3 +852,24 @@ Aplicado en #67 y #69.
 - **#58, #59 (idea de Mauri):** los del avión son los niños de verdad. Los convirtieron el 4 de septiembre en Munich, mientras esperaban, y ya estaban pagados. Al pisar Japón se van y quedan los abrigos. Mau no se enoja con Makima: "As far as I'm concerned, they killed them. It wasn't us, for waiting." Ella se lo repite en el carro. Hanne viva. Se quitaron el coro, el hotel de Yokohama y los muñecos de reloj.
 - **#60, #62, #64, #65:** Mau sabe que la comisaría de Toshima son muñecos (pasó el sábado 13, mientras dormía) y Makima los pide a propósito. Sabe que la muñeca de cera estaba en la tienda. Ve a la Santa real desde que entra a Japón el sábado 20; no la mata antes porque el contrato ya está pagado y ella tiene que pedirlo. Pierde al viejo de las plantas por ver la pelea de Igris.
 - **#65, #66, #69:** el ejército son miles (6,500), no novecientos.
+
+## Ronda 41 (Mauri, 2026-12-13): el Mau frío
+
+> (Himeno) "mejor que solo que hubo un cambio en el frontal cortex que no tenia el dia anterior mau esto le hace sospechar pq lo que tenia entendido era que nacias con la shabilidades que el es el unico y es un hilo que mau cuente a himeno y amkima es importante"
+
+> (los niños) "lo unico que me da de este arco es que nos quita al mau frio" / "siento que este arco causa mas problemas que ayudas y siento que mau sienta una indiferencia por ellos y que haya dejado para conseguir a santa sera lo que mas arregle todo"
+
+> (la CE) "el cuerpo amu al romperce ya no contuvo nada del mana y solto en pulsos cosas … libero una cantidad enorme de ce y el no noto que su bateria estaba casi vacia … mau es el unico que ah podido crecer su almacen de ce todos nacen con su tope ya puesto … su mana ya es infinito y su ce tmb por como noise y el sistema operaron"
+
+> (golf) "mau ya demostro que es hiperbueno en golf … sabe que el finge ser malo pq disfruta no pensar mientras juega y eso deja divertirse y usar los six eyes para otra cosa"
+
+> (Santa) "ya sabemos que santa esta en japon con tolka si ya la mencionamos que un hilo va a un hotel y una mujer anda haciendo las cosas" / "vamos a hacer un file diciendo en donde fue introducido en que moemnto mau sabe que estan si se mueven y cuando va a haber el primer contacto" / "si si hacemos lo de mau ver a santa cara a cara de decirle que no puede tocar a los de la division"
+
+**Hecho (reemplaza lo que la Ronda 40 decía de #31, #33, #47, #58–60 y #64):**
+- **#31:** Mau no los quiere rescatar. Los deja para que Santa compre lo suyo y verlo. Makima solo quiere al funcionario.
+- **#33, #37, #47, #52:** Himeno, con la sospecha; Makima le exige que se lo cuente; se lo cuenta en el #47; seguimiento en el #52.
+- **#57–#59:** se lo dicen a Kobeni y a Himeno; Himeno se asusta de no encontrarlo; Kobeni hace las camas. En Narita Mau mira el piso, no a los niños. A Makima la detiene la etiqueta en blanco de Hanne. En el carro él hace cuentas, sin culpa, y por eso pregunta qué tan grande tendría que ser.
+- **#60:** cara a cara con Santa en Yokohama. Ocho nombres. El viejo de las plantas no es suyo. "I'd pull."
+- **#63:** Denji pregunta si habría ido por él; Mau le dice que no.
+- **#65, #68, #70, #71:** Santa cumple hasta que él desaparece; "I did say"; al viejito le pregunta por Kobeni, no por Bär. El primer enojo de Mau es por los suyos.
+- Archivo nuevo: `S13_QUIEN_ESTA_DONDE_V90.md`.

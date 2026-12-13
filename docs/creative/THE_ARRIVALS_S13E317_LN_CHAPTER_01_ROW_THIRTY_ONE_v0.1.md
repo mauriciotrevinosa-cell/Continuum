@@ -283,43 +283,77 @@ And she stubs it out. She's done with that. She sits there, with her wrists on h
 
 * * *
 
-It's eight o'clock in the evening, and they're all four in the kitchen. Tomorrow a plane's coming from Germany, with four children on it. The German government's giving them to Santa Claus, to pay for a contract with something that could take Mau away for good; and there isn't one of them who'd live through it. Mau had asked Makima for them, three weeks ago. She'd said that he could have as many as there were to be had.
+It's six o'clock in the evening, and they're all four in the kitchen. Makima's got the passenger list.
 
-Makima's got the passenger list.
-
-She got it on Thursday. It had cost her a favour, and half a pound of good tea. It's on the kitchen table, under the light, held down by the salt. It's the fourteen-ten, from Frankfurt. It's a hundred and eighty-one names, in capitals, and she has ruled a line in red pencil under row thirty-one.
+She got it on Thursday. It had cost her a favour, and half a pound of good tea. It's on the kitchen table, under the light, held down by the salt. It's for tomorrow, the fourteen-ten, from Frankfurt. It's a hundred and eighty-one names, in capitals, and she has ruled a line in red pencil under row thirty-one.
 
 There are four seats. They've been booked by a ministry. There's an escort, in D. She knows who it'll be. It's the official who'd filled in the form.
 
-“I'll be at the gate,” says Makima. “I've got a form of my own. It's as good as theirs. It's better. It's got the Minister on it.” She's in her reading glasses. She has her flat voice on; and her hand's under the table, and it's got hold of his knee. “He'll have to sign them over to somebody. I shall be very pleasant. Mau's going to be up on the viewing deck, where the families go. There's a soldier for each of them, from when the doors open, and there are nine on the roof. There's Aki's lot for the old man, if he shows his face. I don't think that he will. I think he'll send a car.” ᴹᵏ
+“I only want the one in D,” says Makima. She's in her reading glasses. She has her flat voice on. “I've got a form of my own, for him. It's better than his. It's got the Minister on it. Mau's going to be up on the viewing deck, where the families go. He'd like to see what it does.” ᴹᵏ
 
-“And after that they come here,” says Kobeni. ᴷᵒ
+“What what does?” says Himeno. She'd got in an hour ago. She'd hung up her hat, and gone across the room, and put her arms round Mau from behind, and stood there; and she'd said, “He wrote it down.” She's drying a cup. ᴴⁱ
 
-“I suppose that they've got to go somewhere,” says Makima. ᴹᵏ
+So they tell them. They hadn't kept it back, exactly. It's been three weeks, and it just hadn't come up.
 
-“It's only for the night,” says Mau. “Himeno's found some people in Nagano, with an orchard. I've had a look at them. They've got a pony.” ᴹ
+It's Santa Claus. She's the woman with the purple hair, in Yokohama, with all the strings. The governments have hired her; she's buying something for them, that'll put Mau in a place with no road back. And it's a thing that you can't buy with money. It costs three children. The Germans had put them down on a form.
 
-“They won't know where they are,” says Kobeni. “I'd like there to be a light on.” ᴷᵒ
+“And they're on the *plane?*” says Kobeni. She's got up. ᴷᵒ
 
-Makima takes off her glasses, and gives them a wipe. She's looking at the three of them, one after another, as you'd look at people who were all talking about a film that you hadn't seen. She's been through that list with a ruler. She could tell you what each of those four weighs. It hasn't once crossed her mind to wonder if they'd be frightened.
+“Three of them are dead already,” says Mau. He's peeling a carrot. “It was on the Thursday, the week before last. She did it through that old man of hers. He'd given them some cake. They'll walk, and they'll smile at you. There isn't anybody in there.” ᴹ
 
-“You can leave on as many lights as you like,” says Makima. ᴹᵏ
+It's so quiet that you can hear the peel come off.
 
-Nobody says anything. Himeno got in an hour ago. She'd hung up her hat, and gone across the room, and put her arms round Mau from behind, and stood there; and she'd said, “He wrote it down”; and she'd gone to wash her face. She's drying a cup. She has been drying it for some time.
+He'd had it all down the string. He'd been in a meeting, at the time, with a report about some drains. Makima had had it as well. It had gone by, and neither of them had said anything; there hadn't seemed to be anything to say.
 
-They'd started on the beds at tea time, Kobeni and Himeno and Mau. It had only been going to be blankets. Nobody'd said how many there would be to put in them. They'd made up four; there isn't any way to make up some. It's up at the top of the green stairs, in the long room; there's all that space. Kobeni had taken down her curtain, and cut it in four. They're in a row, under the windows, with the heads all the one way. There's a bit of card on each, for a name, when they've got one. Himeno had been out, and come home with four toothbrushes, and an enormous goldfish. She'd lost her head. She couldn't think what they'd eat. Kobeni's done rice balls, quite small, with faces; and there's one that's got a moustache. Noise has been up there since lunch. He's made them each an animal. He'd wanted to know what would be suitable, and no one could tell him, so there's a bear, and a rabbit; there's a sort of a horse. He'd stood in front of the last of them, with his hat off, for about an hour. It's a dog. It's got one white ear.
+“You *knew*,” says Himeno. ᴴⁱ
+
+“Since August.” ᴹ
+
+“You could have gone and—” ᴴⁱ
+
+“Yes,” says Mau. ᴹ
+
+He isn't hiding it from her. He puts down the peeler, since she's looking at him like that, and turns round. “If I'd fetched them, they'd have sent another four,” he says. “I wouldn't have known which ones, and I wouldn't have known what day. She'd have got it anyhow. And it would have opened under somebody on a Tuesday, when you were buying your cigarettes.” He's trying to get it in the right order for her. “They're doing this because they want to get rid of me. That's all that it's for. So as far as I'm concerned, they killed them. It was him with his pen, and it was her. It wasn't us, for waiting.” ᴹ
+
+It's perfectly level. He might have been telling her about a train.
+
+Himeno goes on looking. She's hunting for him. She'd known a man who had put in some matches, in case it was a bad lighter; and it gives her quite a turn, for a second or two, because she can't see where he's gone. And then he comes across the kitchen. He's seen that she's white. He's got carrot on his hands, and he doesn't like to touch her; he's standing there in front of her with such a worried face. He'd go to the bottom of the sea for her. He'd go this minute. There isn't any less of him at all. It's only that it all goes to the one place, now. It's like a lamp, when somebody's put a shade on it.
+
+“Have I frightened you?” says Mau. ᴹ
+
+“A bit,” says Himeno. ᴴⁱ
+
+Kobeni hasn't sat down. She's bright red. Her hands are shaking, and she's put them behind her.
+
+“You said three,” says Kobeni. ᴷᵒ
+
+“There's one over. The old man looked at her, and he sent her back.” ᴹ
+
+“Then she'll want her supper,” says Kobeni. ᴷᵒ
+
+They all look at her.
+
+“She'll have been on an aeroplane,” she says. “She won't know where she is. I'm going to go and make up a bed. I'm going to make up four. I *know* that there's only one. I'd just like somebody to have done it.” Her voice goes up, and cracks. “You needn't do anything,” says Kobeni. “I only want you to lift the mattresses.” ᴷᵒ
+
+“All right,” says Mau. He goes to wash his hands. If she'd wanted forty he'd have made her forty. ᴹ
+
+Makima takes off her glasses, and gives them a wipe. She's looking from the one to the other of them, as you'd look at people who were all talking about a film that you hadn't seen. She's been through that list with a ruler. She could tell you what each of those four weighs. It hasn't once crossed her mind to wonder if there'd be one that was hungry.
+
+* * *
+
+It takes them till nine.
+
+It's up at the top of the green stairs, in the long room; there's all that space. He makes her the beds. He asks her how long. Kobeni takes down her curtain, and cuts it in four. They're in a row, under the windows, with the heads all the one way. There's a bit of card on each, for a name. Himeno goes out, and comes home with four toothbrushes, and an enormous goldfish. She'd lost her head. Kobeni's done rice balls, quite small, with faces; and there's one that's got a moustache. Noise has been up there for hours. He's made them each an animal. He'd wanted to know what would be suitable, and no one could tell him, so there's a bear, and a rabbit; there's a sort of a horse. He'd stood in front of the last of them, with his hat off, for a long time. It's a dog. It's got one white ear.
 
 Ear's had a look at that. He'd sniffed it all the way round. He's lain down there, across the ends of all four.
 
-Makima hadn't helped. Nobody had expected her to. She'd been down here with her ruler.
+Makima doesn't help. Nobody's expected her to. She goes up by herself, when it's done, to see what's become of the ironing board. She looks at four small beds, with a lamp, and it doesn't do anything to her; she thinks that it's a good deal of trouble to go to, for somebody whom nobody's met. She thinks that the curtain was a waste.
 
-She'd gone up by herself, when it was done, to see what had become of the ironing board. Mau had been peeling something. He'd felt her stop in the door. She'd looked at four small beds, with a lamp, and it hadn't done anything to her; she'd thought that it was a good deal of trouble to go to, for one night, for people whom nobody had met. She'd thought that the curtain was a waste.
+And then she sees the cards.
 
-And then she'd seen the cards.
+She goes along to the end bed, and picks up the one that's hanging there, and turns it over. There isn't anything on it. There's just a line, ruled in pencil, for somebody to put a name. She'd had a bed, once, with a card on the end. There'd been a number on that. Nobody had ever come and asked her what she'd like to have there instead.
 
-She'd gone along to the end bed, and picked up the one that was hanging there, and turned it over. There wasn't anything on it. There was just a line, ruled in pencil, for somebody to put a name. She'd had a bed, once, with a card on the end. There'd been a number on that. Nobody had ever come and asked her what she'd like to have there instead.
-
-He'd felt it go through her, then, like a drop of cold water down the back. It wasn't for them. She'd stood there with that card in her hand for quite a long time. She'd let it hang down again, so that the blank side was out; and she'd come downstairs, and ruled the red line under row thirty-one all over again, so hard that it went through to the table.
+Mau's downstairs. He feels it go through her, like a drop of cold water down the back. It isn't for them. She stands there with that card in her hand for quite a long time. She lets it hang down again, so that the blank side's out; and she comes down, and rules the red line under row thirty-one all over again, so hard that it goes through to the table.
 
 * * *
 
@@ -353,17 +387,27 @@ Mau's in the door, with a blanket. Makima's sitting quite still. She's got her c
 
 It's nearly twelve.
 
-They're all in. It's nine feet, and it's still not enough. Kobeni had gone up, to see that the lamp was on; and she'd come down again. She'd said that it looked so funny, with nobody in them. She's on the end, with her combs out. She's holding on to Himeno's sleeve. Nobody's touched anyone. Nobody had wanted to. They'd only all got in, one after another, and moved up close.
+They're all in. It's nine feet, and it's still not enough. Kobeni had gone up, to see that the lamp was on; and she'd come down again. She'd said that it looked so funny, with nobody in them. She's got Mau's hand; she'd wanted to see if it was the same one. She's on the end, with her combs out. She's holding on to Himeno's sleeve. Nobody's touched anyone. Nobody had wanted to. They'd only all got in, one after another, and moved up close.
 
-Makima's awake. She's lying on him. She's got hold of both his hands.
+Makima's awake. She's lying on him. She's got hold of his other hand.
 
-“As many as there are to be had,” she says. She says it into his neck. “That's what I said to you. I wouldn't tell you four.” ᴹᵏ
+“You gave Himeno a fright,” she says. She says it into his neck. ᴹᵏ
 
-“I know.” ᴹ
+“I know. I didn't mean to. I didn't know that it would.” ᴹ
 
-“I'm not doing it for *them*, you know. I've tried. I looked at their names, and I waited, and there wasn't anything.” She isn't ashamed of it. She'd only like him to have it right. “You want it so much that it gives me a stomach ache. So I want it. And I want that man to have to stand there with his form, and nobody to put on it.” She thinks. “That bit's mine,” says Makima. ᴹᵏ
+“It didn't give me one.” She lies there for a bit. “I looked at their names. I waited; and there wasn't anything. There never is. But *you* used to have something. You used to come home with it all over you.” ᴹᵏ
 
-“I know that, too,” says Mau. “I'd sooner have you say so.” ᴹ
+He goes and looks, since she's brought it up. It's all there. It's as warm as a kitchen. It goes as far as four people, and some dogs; it goes out on to the landing, and it stops there, at the top of the stairs.
+
+“It stops at the front door,” says Mau. ᴹ
+
+“Do you mind?” ᴹᵏ
+
+“No.” He thinks. “I think that I ought to mind that I don't.” ᴹ
+
+She puts her hand on his face, in the dark. She goes over it with her thumb, quite slowly, as if she'd be able to tell by the feel.
+
+“I don't care which you are,” says Makima. “I'd have either. I only wanted you to know that I'd noticed.” ᴹᵏ
 
 “I love you,” says Mau. ᴹ
 

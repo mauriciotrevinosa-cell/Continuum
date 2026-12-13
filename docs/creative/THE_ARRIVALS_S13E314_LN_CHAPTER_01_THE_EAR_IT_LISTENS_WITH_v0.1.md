@@ -129,7 +129,17 @@ It's some time before either of them can speak. Himeno's put the pan down. She's
 
 “He's *heavy*,” says Makima. She's never said anything so proudly in her life. ᴹᵏ
 
-“Eggs?” says Himeno. ᴴⁱ
+“Eggs?” says Himeno. She bends down, with the pan, so that her forehead's in front of Mau. She's done it every morning since Monday. “Well? What's it say?” ᴴⁱ
+
+He has a look.
+
+“There's another line,” says Mau. “It's a long one. It goes round a corner.” ᴹ
+
+“Is it rude?” ᴴⁱ
+
+“I can't tell yet.” ᴹ
+
+“I bet it's rude,” says Himeno. She straightens up. It had been quite a small voice, underneath. ᴴⁱ
 
 “Two,” says Makima. “I'd like them sitting up. I can't.” ᴹᵏ
 

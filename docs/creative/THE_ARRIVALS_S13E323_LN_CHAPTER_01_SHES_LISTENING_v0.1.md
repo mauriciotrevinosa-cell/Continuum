@@ -101,15 +101,13 @@ There were some men from an embassy. They'd brought a Devil in a horsebox. It's 
 
 It's going too *well*. He's been thinking it for half an hour. He's had his hand on that cold place, the whole morning, as you might have your hand on a dog. It hasn't stirred. There's Santa Claus's old man, in his good coat, a long way over, on the top of a bus; he's got his white beard, and he's looking at the shops.
 
-And there's somebody sitting next to him.
+There are two people sitting behind him. There's a boy in a fur hat. And there's Santa Claus. They'd come up from Yokohama on the ten past eight. She's got her hair down, for once, all that purple, and a short black frock, and her Viennese gloves; she's undone the strings from the chair, and she's got every one of them wound round the one wrist, like a bracelet. She's on the top deck of a number 93, with her chin on the rail, eating a peach. You'd think that she was on her holidays.
 
-Mau's had her since ten past six. She'd come in from Hong Kong, on the first plane. He'd had her the moment that she crossed the coast: it's a woman of about thirty, with a seat by the aisle, and a heart that goes along quite nicely; she's got grey suede gloves on, and purple hair, and it grows out of her head. She'd had the fruit salad. She's got every string that there is wound round the one wrist, like a bracelet. She'd taken a taxi. She's on the top deck of a number 93, now, with her chin on the rail, eating a peach.
+She'd looked up, when they parked. She'd found the roof. She'd given him a small wave.
 
-**I could do it from here,** he'd said. ᴹ
+**I could do it from here,** Mau had said. ᴹ
 
-**I know that you could,** Makima had said. **And then it's been paid for, and there's nobody to say what it's for. It'd be lying about for ever. You'd never know whose floor it was under.** She'd been quite gentle about it. **She's got to send for it. Let her. You're on the roof. And the second that she's said it, you can have her.** ᴹᵏ
-
-So he's waiting. He's had to sit on his hands. He keeps on thinking about a shoelace.
+**I know that you could,** says Makima. **And then it's been paid for, and there's nobody to say what it's for. It'd be lying about for ever. You'd never know whose floor it was under. She's got to send for it. And the second that she's said it, you can have her.** ᴹᵏ
 
 “She's not *ready*,” says Mau, to the train. ᴹ
 

@@ -17,9 +17,9 @@ It's pitch dark. It's ten to five. She's sitting on him. She's got him by the ea
 
 “Am I?” says Mau. He's only half there. He can hear a gutter. ᴹ
 
-“I've been down to look at the card. I've turned it round. It's got OPEN on the back.” She's whispering. She's bending over him, so that there's a tent of hair; she has nothing on, and she's as warm as bread, and she's been lying there awake for an hour, he can tell, with her knees together. “I've been very good. It's been since *Sunday*. I've counted, I've fed you. I let you be sad, and I was sad as well; I'm not asking for it to stop. I only want you to have something *else*, for a bit.” She's put her nose against his. “I love you,” says Makima. “Is your head all right?” ᴹᵏ
+“I've been down to look at the card. I've turned it round. It's got OPEN on the back.” She's whispering. She's bending over him, so that there's a tent of hair; she has nothing on, and she's as warm as bread, and she's been lying there awake for an hour, he can tell, with her knees together. “I've been very good. It's been since *Sunday*. I've counted, I've fed you. I let you go and talk to a woman in a *hotel*. I've only bitten you the once.” She's put her nose against his. “I love you,” says Makima. “Is your head all right?” ᴹᵏ
 
-He has a look. It's been swept. There's the small cold stone, where he'd left it. It isn't going anywhere. There's a good deal of room round the edge.
+He has a look. It's been swept. It's very clear in there, and quiet, and you can see a long way.
 
 “I love you,” he says. “It's all right.” ᴹ
 

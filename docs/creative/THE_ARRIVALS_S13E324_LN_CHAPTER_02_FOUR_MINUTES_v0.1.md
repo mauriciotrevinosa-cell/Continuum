@@ -29,11 +29,11 @@ They'd only come out to look. It was noon, on a Saturday, and there had been a l
 
 They're standing there yet. It's five hundred. It's six. They're in rows. They fill up that road from the one side to the other, as straight as teeth; and they've all turned their heads to the left, and they've all got the same smile. There's a man with an ice cream. It's running down his wrist.
 
-There's a woman going along the front of them. It's Santa Claus; it's the real one, who'd been sitting on the bus. She'd be thirty, at the very outside. She's got one glove on. She's holding the other. She's got purple hair, and a short black frock, and she's strolling, like somebody at a flower show. There are still three or four who hadn't been turned into dolls. They're on their knees. She puts out a finger, and touches one on the end of his nose.
+There's a woman going along the front of them. It's Santa Claus. There's a boy in a fur hat coming along behind, carrying her bag. She's got one glove on. She's holding the other. She's got purple hair, and a short black frock, and she's strolling, like somebody at a flower show. There are still three or four who hadn't been turned into dolls. They're on their knees. She puts out a finger, and touches one on the end of his nose.
 
 He gets up, and dusts himself off.
 
-“There,” says the woman. She's got a light, pleasant, sleepy sort of voice. She looks round. “Hello, Makima,” she says. “I heard you'd had a disappointment.”
+“There,” says Santa Claus. She's got a light, pleasant, sleepy sort of voice. She looks round. “Hello, Makima,” she says. “I heard you'd had a disappointment.” She sounds sorry. “He was quite clear with me, you know. He came all the way to the hotel. He said that there were eight of you I wasn't to touch. I'd have kept to it, too. I'm very particular. But he's not here to pull, is he?”
 
 * * *
 

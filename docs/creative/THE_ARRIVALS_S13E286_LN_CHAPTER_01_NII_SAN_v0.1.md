@@ -149,7 +149,7 @@ To a hotel. Twelfth floor. A room at the end of a corridor, with the curtains dr
 
 A woman sits in the middle of the room on a hard chair, with her hands in her lap and her eyes shut.
 
-Purple hair. Pinned up. A plain dark dress. Middle-aged, or looking it. Perfectly still. The braid of string comes in under the door and across the carpet and goes into her, into her hands, into her chest, and every string in it is a thread to one hand, one doll, one person who isn't a person any more.
+Purple hair. Pinned up. A plain dark dress. She's thirty, if she's that; it's only that she sits like somebody a great deal older. Perfectly still. The braid of string comes in under the door and across the carpet and goes into her, into her hands, into her chest, and every string in it is a thread to one hand, one doll, one person who isn't a person any more.
 
 She's holding all of them. She's holding them the way you'd hold a breath.
 

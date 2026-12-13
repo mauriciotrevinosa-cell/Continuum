@@ -29,7 +29,7 @@ Nobody needs to do anything.
 
 It's the window. It's a sheet of plate glass, fourteen feet by nine, and it comes down all in one piece, like a curtain. Denji's through it. He's got the cord in his fist. He doesn't look up. It's that that Mau will think about. There's the roof; there's a person standing on it, in plain sight, with his hands out. He'd only got to lift his head.
 
-It hadn't crossed Denji's mind. He'd checked. He'd asked, and he'd been told: Mau only looks after what's on his list, and an old man with a plant stall wasn't on it.
+It hadn't crossed Denji's mind. He'd checked. He'd stood in front of some beds, last night, and he'd asked; and he'd been told. *I'd have gone by.* He wasn't going to look up at that roof.
 
 “*GET YOUR HANDS OFF HIM!*” ᴰᵉ
 
@@ -47,7 +47,7 @@ That's the ones from Toshima. He's been waiting for that since six.
 
 There's sixty. There's a soldier under each, and they come up out of the road, all together, with their swords out; there's a sergeant goes down, and a man with a wife and a bad back. It ought to have been enough. It would have been enough, for people.
 
-They don't stop for it. They've got nothing to stop. They come on, on their hands, and on what's left; they're coming down every road at once, and they aren't making any sound; and behind them, in between, there's the last of it, there's the ones who'd hung back to see. There's that old woman with the plaits. She's got a thing like a boathook. There's a man in a fur hat. They've got Devils with them, in a van. It's all of it going to the one place. It's like pulling out a plug.
+They don't stop for it. They've got nothing to stop. They come on, on their hands, and on what's left; they're coming down every road at once, and they aren't making any sound; and behind them, in between, there's the last of it, there's the ones who'd hung back to see. There's that old woman with the plaits. She's got a thing like a boathook. There's a man in a bowler hat. They've got Devils with them, in a van. It's all of it going to the one place. It's like pulling out a plug.
 
 He draws a line across the road, as thin as a hair, from the bank to the chemist's. It takes off the whole of the first row. The second row climbs over.
 
@@ -87,9 +87,9 @@ The dolls have stopped. It's all of them, the policemen, and the man with the va
 
 They're looking at a bus. It's a number 93. It's been parked there since ten.
 
-Santa Claus's old man is on the top, in the front seat. He gets to his feet. He's got a good coat, and a white beard. He's got a face that you'd tell anything to. There's the woman next to him. You'd have thought that she was his daughter. She's finished her peach. She's got her chin on the rail, and her hands folded, in grey suede. She's looking at the shop with such interest.
+Santa Claus's old man is on the top, in the front seat. He gets to his feet. He's got a good coat, and a white beard. He's got a face that you'd tell anything to. Santa Claus is behind him. She's finished her peach. She's got her chin on the rail, and her hands folded, in grey suede. She's looking at the shop with such interest. She's kept her hands to herself all morning; she'd like it noted.
 
-She gives him a nudge with her elbow.
+She gives the old man a nudge with her knee.
 
 “Good morning,” says the old man.
 

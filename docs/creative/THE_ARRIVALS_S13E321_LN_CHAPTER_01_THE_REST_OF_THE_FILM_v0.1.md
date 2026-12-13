@@ -51,7 +51,7 @@ A man walks into a lamp post.
 
 Mau's gone off by himself, between the counters. He's got his hands behind him. He's got Mr. Ogata's inventory, it's in carbon, and it's the third copy. *Dummies, female, full: 131. Ditto, male: 46. Ditto, child: 35.* That's two hundred and twelve.
 
-He could do it from the door. He could have done it from bed. They're plaster, and wire, and horsehair; they've got dates on the inside of the foot. But after Monday he'd like to have put his hand on them. So he goes round. He does Coats; he does Hats. He taps each one on the breastbone, with a knuckle. They go *tock*. It's a horrible job. There are thirty-five that are about so high, up on the fourth, in party frocks, and somebody's put them in a ring.
+He could do it from the door. He could have done it from bed. They're plaster, and wire, and horsehair; they've got dates on the inside of the foot. But Makima had told him to be thorough. So he goes round. He does Coats; he does Hats. He taps each one on the breastbone, with a knuckle. They go *tock*. It's a horrible job. There are thirty-five that are about so high, up on the fourth, in party frocks, and somebody's put them in a ring.
 
 It's all right. He does those, too.
 
@@ -115,9 +115,11 @@ And he turns his head. He looks over his shoulder, back down the hill, to where 
 
 **He didn't ask you to do anything about it.**
 
-**No,** says Mau. He's thinking of a finger, and the next one, held up to be counted. **He thinks I'd say that it wasn't on the list.** ᴹ
+**No,** says Mau. **He thinks I'd say that it wasn't on the list.** ᴹ
 
-He's got a soldier in that lorry. He's had it there for ten days.
+He had said it. He'd said it on Tuesday, in a hotel, with his hand on the door. *He's Denji's. He isn't mine.*
+
+He's got a soldier in that lorry. He's had it there for ten days. He looks at it. He couldn't have told you why; there isn't a thing in there that minds.
 
 He puts in another.
 

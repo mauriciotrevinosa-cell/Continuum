@@ -27,7 +27,7 @@ Makima has heard it. She doesn't turn round. She squeezes the arm that she's got
 
 On Mondays Kishibe has a meeting, and he does it standing up.
 
-The Division are all along the wall. He's reading it off the back of a betting slip. There's nobody watching them in the street any more. The killers who could be scared off have been, and the ones who could be paid have been paid. There's a Soviet boy at Narita, who went through customs last night in a fur hat. There's nobody on the early flights at all.
+The Division are all along the wall. He's reading it off the back of a betting slip. There's nobody watching them in the street any more. The killers who could be scared off have been, and the ones who could be paid have been paid. There's a Soviet boy who came through Narita last night, in a fur hat; he took the bus to Yokohama. There's nobody on the early flights at all.
 
 “I don't like it,” says Kishibe. “It's gone quiet the way that a kid does.” ᴷⁱ
 
@@ -57,27 +57,31 @@ Then she looks at the little table by the window. And Mau has taken his glasses 
 
 “You said to tell you first,” says Himeno. ᴴⁱ
 
-They're on the back stairs, on the turn. She's lit the wrong end of a cigarette. He's one step down from her, so that his face is level with hers. He's looking at a place in the middle of her forehead, a bit over to the right.
+They're on the back stairs, on the turn. She's lit the wrong end of a cigarette. He's one step down from her, so that his face is level with hers. He's looking at a place in the middle of her forehead.
 
-“It's got bigger,” says Mau. ᴹ
+“There's something that I've got to tell you,” says Mau. “I ought to have done it a week ago. Makima said so. I was waiting till I understood it, and I still don't.” ᴹ
 
-“*What* has?” ᴴⁱ
+She takes the cigarette out of her mouth. She's got a face that she keeps for doctors.
 
-“There's something in your brain,” he says. “I ought to have told you. I saw it in Kiba, that day you saw the blue. It was about as big as a grain of rice.” He puts up a finger, and touches her, very lightly, on the forehead. “It's just in there. It wasn't there the day before, and then it was. It makes something. It's called cursed energy. It's what I use, for nearly everything that I do. It's why nobody can see me do it; you can't see it, if you haven't got any.” ᴹ
+“It's your brain,” he says. “It's at the front, here. It's changed. That day in Kiba, when you saw the blue, there was a place in it about as big as a grain of rice, and it hadn't been there the day before. I've looked at it every morning. It was the same on Saturday. It isn't the same now.” He puts up his finger and thumb, to show her. It's about as big as a thumbnail. “There's something being written on it.” ᴹ
 
-“And I've got some.” ᴴⁱ
+“*Written?*” ᴴⁱ
 
-“You've got some. Yesterday it was still only as big as a rice grain.” He isn't frightened; he's being extremely careful. “It's like a thumbnail, now. And it isn't blank any more. There's something being written on it.” ᴹ
-
-“*Written?* What's it say?” ᴴⁱ
-
-“I can't read it yet. It's only just begun. There are five or six lines, and they don't join up.” He's looking at them. “I've got that, too, in the same place. Mine's finished; it's what tells my hands how to do things. Yours is still going on. I don't know what it's going to be.” ᴹ
+“It's like a, you know when they cut a name in a stone. They've only done the first couple of strokes. I can't read it.” He tells her the rest. He does it slowly, since she's never heard a word of it. She'd sat through the whole list of what he can do, in August, with a beer; and nobody had ever said what it ran on. There's a thing called cursed energy. It's what he uses, for nearly everything that he does. You can't see it if you haven't got any, so that nobody ever sees him do it. They only see things fall over. “And there's a place in your head that tells it what to do. I've got one. That's what that is. Only you've got to be born with it, Himeno. It doesn't just come. I've never heard of anybody who got one on a Wednesday.” ᴹ
 
 She's gone rather white. She puts her own hand up, and feels her forehead, as if there might be a bump.
 
-“Has everybody got that?” ᴴⁱ
+“Is it going to *do* something?” she says. ᴴⁱ
 
-“No,” says Mau. “Nobody has. I've looked at all of them. There's me, and there's you. Does it hurt?” ᴹ
+“I don't know.” ᴹ
+
+“You always know.” ᴴⁱ
+
+“I know,” says Mau. “I don't like it, either. I'm going to look at it every day, and I'm going to tell you what I see. I won't keep it to myself again. If it hurts, or if you see anything at all, you come and get me. You're to wake me up.” He thinks. “Makima says you're to wake her up, as well. She's just said it. She's quite cross.” ᴹ
+
+It's that that does it. She laughs; it's a bit damp.
+
+“Does it hurt now?” ᴹ
 
 “I've got a *headache*. I thought it was the crying.” She's got him by the lapel. “Never mind my head. What's that *thing?*” ᴴⁱ
 
@@ -87,7 +91,7 @@ He takes a moment over it. He's hunting for where he put the word. It isn't a th
 
 “Aki's got one of those.” ᴴⁱ
 
-“No. That's a Devil that's called that. This isn't a Devil.” He sits down on the stair. She sits as well, since her legs have gone. “You know how a Devil comes. Everybody's frightened of a thing, and it gets up and walks about. It's got a name. It's the thing that you're all pointing at. These don't come from what you're frightened of. They're made of cursed energy. You've got a lot of it, so you can see. Other people have got a tiny bit, since August; they can't see it, and they can't use it, and they can't hold on to it, either. It leaks out of them, whenever they're unhappy and they don't say so. And when there's enough of it in one place it turns into one of those.” ᴹ
+“No. That's a Devil that's called that. This isn't a Devil.” He sits down on the stair. She sits as well, since her legs have gone. “You know how a Devil comes. Everybody's frightened of a thing, and it gets up and walks about. It's got a name. It's the thing that you're all pointing at. These don't come from what you're frightened of. They're made of cursed energy. You've got some of your own, so you can see. Other people have only got what went through them in August; they can't see it, and they can't use it, and they can't hold on to it, either. It leaks out of them, whenever they're unhappy and they don't say so. And when there's enough of it in one place it turns into one of those.” ᴹ
 
 She looks at her hand. It's shaking. She looks up the stairs, at the bottom of a door.
 
@@ -345,7 +349,7 @@ It's Himeno's turn for the bath. She's in there for an hour. When he goes by wit
 
 “No,” says Mau. ᴹ
 
-“Look *properly*. I've been howling since Sunday lunch. I must have made about nine.” She's doing the other side. She isn't altogether joking. “He holds a door, and he gets a thing with hands. What have I got? I've got Aki. I've got *that*, and I've got a list with my name on the bottom.” ᴴⁱ
+“Look *properly*. I've been howling since Sunday lunch. I must have made about nine.” She's doing the other side. She isn't altogether joking. “He holds a door, and he gets a thing with hands. What have I got? I've got something writing on my *brain*. I've got Aki. I've got *that*, and I've got a list with my name on the bottom.” ᴴⁱ
 
 He puts down the towels on the edge of the tub. He does look. He goes over her quite carefully, the one shoulder, and then the other.
 

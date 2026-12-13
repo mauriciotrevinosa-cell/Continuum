@@ -169,45 +169,45 @@ He's looking at the beds. They've been dusted. There's a card on each. *Hanne*, 
 
 “Whose are these?” says Denji. ᴰᵉ
 
-“There were four,” says Mau. “They were sent to somebody, in a parcel. We went to fetch them.” ᴹ
+“They're Kobeni's,” says Mau. “She made them. There were four kids, on an aeroplane. Somebody had sent them, to pay for something.” ᴹ
 
-He's leaning on the door frame. He's got a tea towel over his shoulder. He isn't going to make a speech. There's a bear on the second, with its arms out.
+He's leaning on the door frame. He's got a tea towel over his shoulder. There's a bear on the second, with its arms out.
 
 “Where are they?” ᴰᵉ
 
-“We got one.” ᴹ
+“There's one in Germany, with a cow. The others are dead.” ᴹ
 
 It goes in. The boy doesn't make a face. He's had his eyes on that last bed. It's got a bit more on its card than the others. *(Let her have the window.)* He can read that. He reads it under his breath.
 
-“They're not on your list,” says Denji. ᴰᵉ
+“Could you have got them?” says Denji. ᴰᵉ
+
+“Yes,” says Mau. ᴹ
+
+“But they weren't on your list.” ᴰᵉ
 
 “No.” ᴹ
 
-“You'd never met them.” ᴰᵉ
-
-“No.” ᴹ
-
-He's frowning. It isn't sulks. He's got that look that he has at the foot of a page, with his pencil out, when he's been up the one side and down the other, and it doesn't come to what it ought to. He puts up his thumb, and rubs his chest, on the left.
-
-“What were they for, then?” he says. ᴰᵉ
-
-“Nothing,” says Mau. “They weren't for anything.” ᴹ
+He's nodding. It isn't sulks. He's got that look that he has at the foot of a page, with his pencil out, when he's been up the one side and down the other, and it's come out to just what he'd thought. You'd have expected him to be pleased. He puts up his thumb, and rubs his chest, on the left.
 
 It's quiet. There's somebody singing, underneath them. It's the harbour one. The fish is going round.
 
 “When I was about like that,” says Denji. He's holding his hand out, at the height of his belt. He's speaking to the fish. “I had a shed. There was a bloke used to come for his money, and you'd got to have it, or he'd, it don't matter. There was just me and Pochita. I used to think that there'd be a knock.” He sniffs. “If you'd been about,” says Denji. “Would you have come?” ᴰᵉ
 
-Mau thinks it over. He doesn't like him. He's always got jam on something. He's mouthed off at her, in front of people; there's been that notebook. He's had to listen to him chew for six months. He tries to take all that off, and see what there is. There's a shed. It's raining. There's somebody sitting up, in the dark, with his arms round a dog.
+Mau thinks it over. He doesn't like him. He's always got jam on something. He's mouthed off at her, in front of people; there's been that notebook. But it's a proper question, and he gives it a proper look. There's a shed. It's raining. There's somebody sitting up, in the dark, with his arms round a dog.
 
-“Yes,” says Mau. ᴹ
+In the spring he'd have said yes. He's nearly sure of that.
 
-It doesn't seem to be what he'd wanted. It's gone in crooked. He's turned right round; he's staring at him, and there's all sorts going on in his face, there's a place in it that's come open, like a door in a wind. And he gets hold of that. He shuts it. It takes him two goes.
+“I don't think so,” says Mau. “Not now. I'd have heard you; I'd have gone by.” ᴹ
 
-“Shame I grew up, then,” says Denji. ᴰᵉ
+It's very quiet. The boy's turned right round; he's staring at him. He ought to be angry. He's got his mouth open for it. And it's the oddest thing; it's as if somebody had been telling him for six months that it wasn't raining, and they'd just put up an umbrella.
 
-“You were a lot less trouble,” says Mau. ᴹ
+“Nobody's ever *said*,” says Denji. ᴰᵉ
 
-It's a laugh. It's only air, it goes down his nose. He's wiped it on his sleeve. He goes by, to the stairs. He's careful not to tread on the corner of the rug. He stops on the second one down, with his back turned.
+“You asked me.” ᴹ
+
+“Yeah.” He wipes his nose on his sleeve. He looks at the beds again. He's thinking about a step, and a man with no boots on. “You're a right bastard,” says Denji. It's got hardly any heat in it. “At least I know where you *stop*.” ᴰᵉ
+
+He goes by, to the stairs. He's careful not to tread on the corner of the rug. He stops on the second one down, with his back turned.
 
 “I'll be in that window,” says Denji. “I'm not going to do nothing stupid. I only want to see it. Up close.” ᴰᵉ
 

@@ -63,7 +63,7 @@ She's given it to Kobeni. She hasn't had it since twelve.
 
 There's somebody moves.
 
-It's a man in a fur hat. He's not one of the dolls; he's one of the hired killers that had hung back. He'd got behind a van. He's thinking that there'll never be a better time, and he's put up something with a long barrel. There's about a dozen. There's a woman with a boathook. There's the back three rows, with their shears, and their skates; they've got a foot in the air yet, and it's starting to come down.
+It's a man in a bowler hat. He's not one of the dolls; he's one of the hired killers that had hung back. He'd got behind a van. He's thinking that there'll never be a better time, and he's put up something with a long barrel. There's about a dozen. There's a woman with a boathook. There's the back three rows, with their shears, and their skates; they've got a foot in the air yet, and it's starting to come down.
 
 “Stop,” says Mau. ᴹ
 
@@ -123,7 +123,11 @@ He takes hold of it. He does it with his finger and thumb. He undoes it. He does
 
 He puts it back by her side. He gives it a pat.
 
-“You're the one who said *not that one*,” says Mau. “She'd got the hiccups.” He thinks about that for a while. It seems to be a long way for it to come. “You can wait there,” he says. “I'm just going to do these first.” ᴹ
+“I did say,” says Mau. ᴹ
+
+It seems to be a long way for it to come. He's looking at her wrist, and all that string. She's stopped breathing. He thinks about it; and it goes by, like something that he'd see to later.
+
+“You can wait there,” he says. “I'm just going to do these first.” ᴹ
 
 The woman's nodded. She's got a most extraordinary look. It isn't fear; she's like somebody who's been all her life in a doll's house, and has seen a person go past the window.
 
@@ -215,7 +219,7 @@ It isn't like the last time. She feels it. It's through the soles of her feet. T
 
 There's only what's left.
 
-It's coming up from a very long way down. She's never met it. He'd told that man with the tea that he didn't know, and she'd said that she had never seen it. It's got no heat in it. It's as quiet as snow. Every man in that ring has gone down on one knee.
+It's coming up from a very long way down. She's never met it. *He isn't anything*, she'd told that man with the tea; and he hadn't been. He'd walked round a cold place on a carpet, with his hands in his pockets. They'd been somebody else's. These are *his*. It's got no heat in it. It's as quiet as snow. Every man in that ring has gone down on one knee.
 
 Mau's looking up, at the place in the sky. There's a scar there, yet. It's as thin as a thread.
 

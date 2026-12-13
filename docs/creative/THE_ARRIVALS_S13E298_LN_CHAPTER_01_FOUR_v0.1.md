@@ -125,7 +125,7 @@ Makima looks at him for a moment, and goes back to her papers. She's underlined 
 
 The second is in Germany.
 
-It's five in the afternoon by then. The others have gone down to the canteen. Makima has finished; she's come over to his table and sat down in his lap, sideways, with her shoes off. She can feel through the link that he's been watching something for a while, and that he hasn't told her what.
+It's five in the afternoon by then. The others have gone down to the canteen. Makima has finished; she's come over to his table and sat down in his lap, sideways, with her shoes off. She can feel through the link that he's been watching something for a while.
 
 “What is it?” says Makima. ᴹᵏ
 
@@ -135,7 +135,7 @@ She knows who that is. He's in Kishibe's folder: an old man in Munich with a whi
 
 “Show me,” says Makima. ᴹᵏ
 
-He doesn't much want to. He opens the link anyway, and she looks through his eyes.
+He opens the link, and she looks through his eyes.
 
 They aren't quite his own eyes. Munich's a great deal further than he can see. But he's had hold of that string for a fortnight, at the Yokohama end, and if he's careful he can look along it, the way you'd look down a pipe; and he gets whatever's in front of the old man's face.
 
@@ -177,15 +177,29 @@ He holds out the form for the old man to sign.
 
 Mau shuts it off there.
 
-It's only the office again, and the light going orange on the wall. He's got his arms round her, and he's holding on rather too hard.
+It's only the office again, and the light going orange on the wall. He's got his arms round her, and his chin on her shoulder.
 
-“I could find them tonight,” he says. “I could have all four of them out of there before he's back at his desk.” ᴹ
+“I could have them out of there tonight,” he says. “All four. I could do it before he's back at his desk.” ᴹ
 
-“And he'd fill in another form,” says Makima. “He's got a whole pad of them. You'd have saved four, and he'd send four more, and this time you wouldn't know about it.” ᴹᵏ
+He says it as he'd tell her that there was something on a high shelf. He only thinks that she ought to know what there is.
 
-She isn't upset. He can feel that she isn't. He's got four children in front of his eyes, whom he's never met, and it's making him feel sick; and she's looking at the same four, and to her they're a long way off. They belong to somebody else. There are always some.
+“Do you want to?” says Makima. ᴹᵏ
 
-It's something different that's got hold of her. She's still looking at the form.
+He has a look, so as to be able to tell her. There are four children, in a home that nobody visits. He's never met them. He goes and stands in front of that, and waits for it to do something to him. He's nearly sure that it used to. There'd been a time, in the spring, when it would have had him out of this chair before the man had got the cap off his pen. It's quiet in there now. It's been quiet since the cell. There's her, and there's Kobeni, and Himeno; they're as bright as lamps. And after that it's a long way to anybody else.
+
+“No,” says Mau. He sounds a bit surprised. “I don't think I do. I don't know them.” ᴹ
+
+She turns her head, to see his face.
+
+“If I took them, he'd only fill in another form,” he says. “He's got a pad of them. And she'd know that there was somebody on the string. She'd cut it, and go off somewhere; and she'd be back at Christmas, with whatever it is, when we were having our supper.” He's thinking it out as he goes. “It's meant to put me in a place that I can't come back from. I'd like to see that. I'd like her to use it once, where I'm ready for it, with the three of you a long way off. She can't do that if she hasn't got it. So I'd let them buy it.” ᴹ
+
+“And the four?” says Makima. It isn't that she minds. She'd like to hear how he'd put it. ᴹᵏ
+
+“That's what it costs,” says Mau. “It wasn't me who wrote it down.” ᴹ
+
+It's just what she'd have said herself. It's good sense. She hasn't got four children in front of her eyes, either; they belong to somebody else, and there are always some. It's only that she'd been getting ready to be kind about it. She looks at him for a while. She puts up her hand, and lays the backs of her fingers on his cheek, as you would if you thought that somebody might have a temperature.
+
+Then she goes back to the form. That's what's got hold of her. She's still looking at it.
 
 “He left the box,” says Makima. ᴹᵏ
 
@@ -193,19 +207,9 @@ It's something different that's got hold of her. She's still looking at the form
 
 “*Purpose*. He knew that it was wrong. It says what three of them are for, and there's one that isn't for that, and he saw it, and he left it.” Her voice is very quiet. There's something in it that he's only heard once or twice. It's cold, and it goes a long way down. “I want that man,” she says. “I don't want him killed. I want him in front of my desk, and I want him to tell me what he should have written.” ᴹᵏ
 
-“And the children?” says Mau. ᴹ
+“You can have him,” says Mau. “He'll have to bring them himself. It'll be the fifteenth of September.” ᴹ
 
-She turns her head and looks at him. She looks at his face for some time. He knows what she's doing; she's finding out how much it matters to him. It's the only part of it that would make a difference to her.
-
-“You want them,” says Makima. ᴹᵏ
-
-“Yes.” ᴹ
-
-“All right. Then we'll let them come, and we'll be there when they land.” She puts her hand on the side of his neck. “I'm not going to promise you four. I don't like to say a thing and then not have it. But you can have as many as there are to be had.” ᴹᵏ
-
-“Thank you,” says Mau. ᴹ
-
-“Don't thank me. I'm doing it because you asked.” She's reaching past him, for the telephone. She dials the two numbers for the basement. “This is Makima,” she says. “There's a file in the Records room with a brown cover and a ribbon on it. No, don't send it up. I'm coming down for it myself.” ᴹᵏ
+“Then I'll be there when they land.” She's sat up. She's reaching past him, for the telephone. She dials the two numbers for the basement. “This is Makima,” she says. “There's a file in the Records room with a brown cover and a ribbon on it. No, don't send it up. I'm coming down for it myself.” ᴹᵏ
 
 * * *
 
@@ -253,7 +257,7 @@ She puts the page back in the folder, and ties the ribbon, and puts it down on t
 
 “I love you,” says Mau. ᴹ
 
-“I love you,” says Makima. She's quiet for a while, with her face in his neck. “The fifteenth of September,” she says. “That's three weeks. I want that man at my desk, Mau. The rest of it you can have.” ᴹᵏ
+“I love you,” says Makima. She's quiet for a while, with her face in his neck. “The fifteenth of September,” she says. “That's three weeks. I want that man at my desk, Mau. You can have whatever it is that they've bought.” ᴹᵏ
 
 “All right,” says Mau. ᴹ
 

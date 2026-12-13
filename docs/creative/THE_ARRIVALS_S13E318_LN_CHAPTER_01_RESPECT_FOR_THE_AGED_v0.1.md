@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 58
 **Source episode:** S13E318
-**Continuity state:** Monday 15 September, day two hundred and four, from five in the morning to three in the afternoon. It's a public holiday, for old people. Makima is at the gate with a form that's better than his. Mau's up on the deck, leaning on a plane that's right at the edge of his eyes. There are four warm heads in row thirty-one. When it crosses the coast he can see inside: three of them were turned into dolls on the fourth of September, while they were waiting, and paid over. He isn't angry with Makima. They did it, he says; it wasn't us, for waiting. The three go the moment that they step into the country, and leave their coats. There's a cold place on the carpet. The fourth one's alive, and the government has got a paper for her.
+**Continuity state:** Monday 15 September, day two hundred and four, from five in the morning to three in the afternoon. It's a public holiday, for old people. Makima's at the gate for the man with the form, and he's been emptied out. Mau's there to see what they've bought. Three of the children were turned and paid for on the fourth of September; he'd known it, and let it happen, and it doesn't do anything to him. They go when they step over the line, and leave their coats. He gets how it opens, and not where it goes. There's one over. There's a line on her label, and nobody's written anything on it, and Makima can't stop reading it.
 
 *When: Monday, September 15, 1997. Respect for the Aged Day. The flat, and the viewing deck and the arrivals hall at Narita.*
 
@@ -25,11 +25,13 @@ Ear's up there. He won't come for his breakfast. He's lying across the ends of t
 
 Makima's doing Mau's tie. She's on the third try. She's got her good suit on, and a pearl in each ear; she might be going to be photographed for a stamp.
 
-“Say it's two,” says Makima. She's speaking to the knot. “If it was two, that would be two. You're not to stand there, and look at the two that you haven't got. I know what you're like. I said as many as there were to be had.” ᴹᵏ
+“You're only to look,” says Makima. She's speaking to the knot. “You're not to put your hand in it.” ᴹᵏ
 
-“Yes,” says Mau. ᴹ
+“I'm only going to look,” says Mau. ᴹ
 
-“Kobeni's put out four *cups*,” she says. She says it as if she was reporting a gas leak. “I told her not to.” ᴹᵏ
+“Kobeni's put out four *cups*,” she says. She says it as if she was reporting a gas leak. “She knows that it's one.” ᴹᵏ
+
+“I know she does.” ᴹ
 
 He puts his forehead down on hers. They stay there until the car sounds its horn.
 
@@ -41,103 +43,41 @@ It's for old people. It's got a day to itself, every September; you go and see y
 
 “It's my day,” says Kishibe. “Nobody's said a word.” ᴷⁱ
 
-He's on the bench at the end, with his hat over his eyes. He's got a strawberry ice. He's got a good view, from there, of three staircases. Aki's by the taxis, with his sword in a golf bag, and Himeno's with him, reading a timetable. They're looking out for Santa Claus's old man, the one with the beard. There isn't an old man within a mile that Mau hasn't looked at twice. They've all of them got livers, and bad knees, and somebody that they're cross with.
+He's on the bench at the end, with his hat over his eyes. He's got a strawberry ice. He's got a good view, from there, of three staircases. Aki's by the taxis, with his sword in a golf bag, and Himeno's with him, reading a timetable. They're in case the old man turns up, the one with the beard. He won't. He's on a bench in Ueno park, with his hands on his knees. There's a string going out of his cuff, and it goes where they all go, to a hotel in Yokohama; and she's on the twelfth floor, with the curtains drawn. She's having her lunch. There's a boy lying on the bed, with a fur hat on, reading a comic. That's Tolka. He got in last Sunday.
 
-There isn't a string on one of them.
-
-It was the first thing he'd looked for. The old man's only a doll, and so's the lady with the gloves. They're worked by strings, that nobody can see but Mau; and all the strings go to the same place, to a woman on a hard chair, on the twelfth floor of a hotel in Yokohama. She's a doll, too. He'd seen that by the second day. She's only where they've been tied. There isn't a string coming out of her; whoever did the tying had cut that one off short, and gone away, so that there'd be nothing to follow. He's had a soldier in the lift shaft there since August, waiting to see who'd come back for her. Nobody has. She hasn't so much as put her shoes on. She's in her chair this morning, with the curtains drawn. She's got her hands in her lap.
-
-He's been all over the airport, since four. He's done the roof, and the drains.
-
-They might have gone to Germany and fetched the children. He'd said that, three weeks ago. He could have had them out of their beds that same night. And Makima had thought about it, with her chin on her knees; she'd said, “He'd only fill in another one. He's got a pad of them.” She'd said that you'd have to let the ink dry. You'd have to be standing there, with your hand out, when he gave them to somebody. Then you'd have him, as well as the form. He hadn't liked it. It was true, though; if you took those four he'd simply send four others.
+Mau could have had the two of them any night since August. He's had somebody sitting in the lift shaft. Makima had said, *not yet*; and now he'd say so, too. You'd only have her. You wouldn't have what she's bought.
 
 So he's on the deck, with the families. It's up some steps, and it's got a fence round it. There's a wind. There's a boy on his father's shoulders, with a pair of binoculars the wrong way round.
 
-It's one o'clock, and he's looking for the plane.
+**What are you looking at?** says Makima. ᴹᵏ
 
-It isn't like looking at something in Tokyo. Tokyo's just there. This is right out where his eyes stop, over the sea, and to get hold of it he's got to lean on it with everything that he has. So that's what he does. He leans. He lets the rest of it go by.
+She's right down underneath him. She's at the gate; they'd put out a chair for her, and she's not sat in it. She's got a folder held against her, flat, with both her arms.
 
-It doesn't shut. It never does. He's got all of Japan going past the back of his head, as he always has: there's a man in Nara burning leaves; there's a bus queue in Kobe. He goes back to the plane.
+**There's a lady asleep on a suitcase,** he says. ᴹ
 
-**Can you see it?** says Makima. ᴹᵏ
+It crosses the coast at eight minutes to two, and he's got all of it. There are the pilots; one's got his shoes off. There's a honeymoon, and there's a man with a cello in the seat beside him, done up in a belt. He goes along to row thirty-one.
 
-She's right down underneath him. She's been at the gate since twelve; they'd put out a chair for her, and she's not sat in it. She's got a folder held against her, flat, with both her arms.
+“It's a *Jumbo!*” says the boy with the binoculars. He says it to Mau, since he's nearest.
 
-**It's just come in at the edge,** he says. **I can only get the outside.** ᴹ
+“So it is,” says Mau. ᴹ
 
-It's like trying to read something at the other end of a street. There's a row of little windows, with the blinds down. He goes along it. He can do the tops of the seats, now, through the glass; he's counting them. It's twenty-eight. It's twenty-nine. He finds that he's got hold of the fence.
+There are four of them. There's a blanket over the lot, right up to the chin. There are two boys and a girl, all in a row, sitting up very nicely with their eyes open. They've got strings coming out of the backs of their wrists. He goes in, to see how it was done. It's like going into a house, when you've seen the lights on from the road; there's all the furniture, and there's nobody home. There's a place in each of them where there had been somebody. It's healed over. It's quite cold, round the edge. And there's something on the other side of that, a very long way down, that's got hold of the end.
 
-There are four heads. They're a good deal lower down than all the others. Somebody's put a blanket over the lot of them, right up to the chin, and they're leaning on one another. There's one with plaits. He can't get in any closer than that, he can't hear them, it's too far; but there's warmth coming off them, a small bit from each, like something that you'd hold your hands over.
+That's what he'd come for. He has a good look at it. He takes his time.
 
-He goes back to the start. He does it again.
+The fourth one's got the window. She's fast asleep, with her mouth open, and there's jam on her chin. She's dreaming about a cow.
 
-**Four,** says Mau. ᴹ
+**Is it them?** says Makima. ᴹᵏ
 
-He's so glad. It goes off in him like a bell, and it goes straight down the link, he couldn't have stopped it if he'd tried.
+**It's three, and one over,** says Mau. **They've been paid, but they've not been handed in. It's like when you've bought a ticket, and nobody's torn it. I think that it'll go when they get here.** ᴹ
 
-**Good,** says Makima. She's standing just as she was. She's got her chin up, and that mild, blank, pleasant face on, that's for ministers. **That's the whole of his form. He'll have nobody to put on it. You're sure?** ᴹᵏ
+**What are they like?**
 
-**They're warm. It's all four. I think that they're asleep.**
+He has to think what she means.
 
-There's a bit of a silence, from down there. She puts up one finger, and touches the side of her nose; and she takes it away, and has a look at it. It's wet.
+**Somebody's brushed their hair,** says Mau. ᴹ
 
-**That's** ***you,*** she says. She's quite indignant. **That isn't me. I've got my face on, for the Germans, and you're getting it all over me.** But she doesn't shut it out. He can feel her standing there, in the middle of somebody else's happiness, with her folder, like a person who's been caught in a warm shower of rain. She has no idea what you'd do with four children. She'd like to have him go on being like this for as long as it lasts. **Four,** says Makima, to see what it sounds like. ᴹᵏ
-
-He's got it for three quarters of an hour. He stands there with the wind in his coat, and holds on to four small warm places over the Sea of Japan, and doesn't look at another thing.
-
-* * *
-
-It crosses the coast at eight minutes to two, and it all comes clear.
-
-It's like when you wipe a window. He's got the pilots; one's got his shoes off. He's got the trolleys. There's a honeymoon, and there's a man with a cello in the seat beside him, done up in a belt. He goes along to row thirty-one. He's smiling. He's got his hand up already, to wave.
-
-Three of them have got strings.
-
-They come up out of the backs of their wrists, as thin as hairs. They go out through the side of the aeroplane, and away to the west.
-
-“It's a *Jumbo!*” says the boy with the binoculars.
-
-They're children. It isn't wax, and it isn't wood. There are two boys and a girl. They've got breath going in and out of them, and they've got hearts, that's what had been so warm; the girl's chest is a bit tight, as if she'd had a cough. They've all had their hair brushed. He goes in, to see who's there. It's like going into a house, when you've seen the lights on from the road. There's all the furniture. There isn't anybody home.
-
-He's seen that before. It's what Santa Claus does. She's only got to touch you.
-
-The fourth one hasn't got a string. She's got the window. She's fast asleep with her mouth open, and there's jam on her chin, and she's dreaming about a cow.
-
-He's forgotten that he's got his hand up.
-
-He does what he can. He can do a good deal, even from a viewing deck. He cuts the strings; and they sit there, with their eyes shut, just as they were, and grow them again. He goes in after them. He turns over every single thing there is. He'd stood in front of a Devil, once, that had eaten a girl whole, and he'd told it to give her back, and it had; but there'd been a girl. He finds the place where each of them had been. It's healed over. It's clean, and it's quite cold. They haven't only been emptied. They'd been *paid*. Something had taken delivery, and gone off with them, a long way down; and somebody had kept the outsides going, so that they could walk through a door.
-
-It's eleven days old. It was done on the fourth of September.
-
-He'd had that old man's string all the way to Munich; but the old man had been in Macau since August, and you can't see a thing down a string that there's nobody at the end of. Mau could have sent somebody. He'd thought of it.
-
-**Makima,** he says. ᴹ
-
-She's had it for as long as he has. It had all gone down the link with the rest. He'd been so happy; there hadn't been any time to turn it off. She's standing at the gate with her folder, and the wet place drying next to her nose.
-
-**The fourth was a Thursday,** says Makima. **I'd got my wool ones on.** ᴹᵏ
-
-He doesn't say anything.
-
-**You said that you could have them out of their beds that same night. You said it with your arms round me. And I said that we'd wait.** It's perfectly level. She isn't sorry for them. She's looking; he can feel her go and look, quite honestly, and it's only three coats, and they're a long way off. It's *him*. She's got her chin up, and her feet together, like somebody standing in front of a desk. She's waiting for him to be angry with her. She thinks that he's got a right to be, and it's frightening her half to death. **I wanted that man,** says Makima. **So I told you to wait.** ᴹᵏ
-
-He thinks about it. He owes her that. He goes right down to the bottom, and has a proper look; and he comes back up.
-
-**No,** says Mau. ᴹ
-
-**It was me who—**
-
-**They're doing this because they want to get rid of me,** he says. **That's all that it's for. Some people sat down at a table, and one of them said, how do we move him? And it came out at three children. And they went and fetched them.** There's a bar of the fence in his hand; it's gone the shape of his fingers. **If we'd gone that night they'd have filled in another form. You said so, and it was true. They'd have had three more by the morning, and we'd never have known what they were called. So as far as I'm concerned, they killed them. It was him, with his pen; and it was her. It wasn't us, for waiting. I'm not going to have you stand there and think that it was you.** ᴹ
-
-It's a good while before he gets anything back. It's very small.
-
-**You'll think so, though,** says Makima. **About you. It'll be tonight, I should think, in the car.** ᴹᵏ
-
-**Yes,** says Mau. **I expect so. You'll have to say it to me.** ᴹ
-
-**I'll say it.** He can feel her take hold of that, with both hands. She puts it away where she'll be able to find it. **There's one,** she says. **You said that there was one.**
-
-**She's got the window.**
+He waits a bit, after he's said it. He's listening, to see if there's anything coming. There's a band starting up, downstairs. There's the wind.
 
 The wheels come down.
 
@@ -147,7 +87,7 @@ They're the last ones off.
 
 You always are, from the back. It takes three quarters of an hour. They've had the honeymoon, and they've had the cello. There have been an awful lot of grandchildren. Somebody's shouting *Oma!*; there's flowers, there's an old lady being kissed by about nine people at once. The band's on its fourth go at the same tune. And it thins out; there's a steward with a bag. There's a bit of empty carpet.
 
-Mau's come down. He's standing at the gate next to Makima, with his glasses off. She's got hold of his sleeve.
+Mau's come down. He's standing at the gate, next to Makima, with his glasses off.
 
 They come round the corner.
 
@@ -171,35 +111,47 @@ He holds out his briefcase, to show her. It comes open. There isn't a thing in i
 
 Makima looks at the drawing, and it doesn't mean anything to her. It's him that she's looking for. There'd been a box on that form, that said *Purpose*. There'd been one just like it on hers, when she was four years old, and somebody like him had sat there with a pen, and left it empty. She was going to have him in a chair, with the door shut. She'd have had all day. And they've sent her a coat with nobody in it.
 
+**You never said,** she says. ᴹᵏ
+
+**It was only yesterday. She did him in the departure lounge. I thought that there might be some of him left.**
+
 “That was *mine*,” says Makima. It's hardly a sound. It takes the bloom off every flower in the hall. “I wanted him to be *in*.” ᴹᵏ
 
 * * *
 
-Mau hasn't looked at the man. He's got down on one knee on the carpet, and he's looking at them.
+Mau hasn't looked at the man. He's got down on his heels, on the carpet. There's a yellow line there, where the passage stops and the hall begins. *WELCOME TO JAPAN*, it says, in four languages. They're standing with their toes against it. He's looking at that.
 
-“Hello,” he says. He says it in German. ᴹ
+“They don't talk,” says somebody.
 
-“They don't talk,” says the one on the end. She's come round to the front, to see him, with her arm stretched out behind her; she hasn't let go. She's got a wide, plain, freckled face, and a tooth out. She says it kindly. She'd like him not to be hurt by it. “They used to. They don't any more, since the hotel. They're being ever so good. Bär let me have the window.”
+It's the one on the end. She's come round to the front, to see him, with her arm stretched out behind her; she hasn't let go. She's got a wide, plain, freckled face, and a tooth out.
 
-“Which one's Bär?” says Mau. ᴹ
+“They used to,” she says. “They don't any more, since the hotel. They're being ever so good. Bär let me have the window.”
 
-She holds up the hand, to show him.
+She puts up her other hand, to shake his. It's what you do. It stops. There's about an inch of nothing, and she can't get through it. It stops for everybody. She gives it a push. She pats it.
 
-There's a yellow line on the floor, where the passage stops and the hall begins. *WELCOME TO JAPAN*, it says, in four languages. They've been standing with their toes against it.
+“You've got something there,” she tells him.
 
-He sees it then. It's only just before. There's something underneath that line, a very long way under, and it's turned its face up.
+“Yes,” says Mau. He's got perfectly good manners. He says it in German. ᴹ
 
-“Don't—” says Mau. ᴹ
+“Is it so that people don't get jam on you?”
 
-The man puts his hat back on. He steps over; and they all come with him. It's the left.
+He thinks about that.
+
+“It was for something else,” he says. “It does that as well.” ᴹ
+
+The man puts his hat back on. He steps over the line; and they all come with him. It's the left.
 
 There isn't any noise. It's only that the coats go down. They go straight down, the three of them, like things that have been let go of. The hat comes last, with its bobble. They're lying there on the carpet in three grey heaps; and there's a pair of lace-ups under each of them, side by side, with the heels together.
 
-He'd had his arms out. He'd got them round all three. He's so fast; there isn't anything in the world that's as fast as he is. He's kneeling there, with his arms round some coats.
+He could have caught them. There isn't anything in the world that's as fast as he is. He's got his hands on his knees. He's looking at the floor.
 
-It's gone cold. It's twenty-four degrees in there. It's only a piece of the floor that's got it, about as big as a hearth rug. The pile's all lying the one way. It's as though there'd been something put down there, for a moment, that was very, very heavy, and had no size; and it's been taken up. There's a smell. It's a bit like a match, and a bit like a cellar. It's like the inside of a bell. All his hair's gone up.
+It's gone cold. It's twenty-four degrees in there, and there's a piece of the carpet that's got frost in it, about as big as a hearth rug. The pile's all lying the one way. There's a gap; it's there for less time than it takes to blink. It goes down, and down. There's a smell. It's a bit like a match, and a bit like a cellar. It's like the inside of a bell. Right at the bottom, there's something that had been waiting with its hand out; and it's shut its hand.
 
-He puts out his hand, to take hold of it, and there's nothing on the other side. There isn't a thread. It isn't that they're dead. They've done something about dead, the two of them, before now. They've been *spent*.
+And it's a carpet.
+
+**Did you get it?** says Makima. ᴹᵏ
+
+**I got how it opens,** says Mau. All his hair's gone up. He's extremely interested. **It wants somebody to stand on it. It only takes what's breathing. I didn't get where it goes. It isn't from anywhere that I know. It's** ***under*** **that.** ᴹ
 
 The man's stopped, like a clock, with one foot in the air. An old gentleman in a paper flower has come up to see if he can be of any help.
 
@@ -211,21 +163,29 @@ The little one's still got hold of a sleeve. She's looking at it. She looks insi
 
 * * *
 
-It's some time before Mau can do anything; and then he tidies up.
+Nobody's told her what to do, so she tidies up.
 
-He does it all by himself, on his knees. The band's packing away its trumpets. He picks up each of the coats, and does up the buttons, so that it'll keep its shape, and folds it. He undoes the labels. There are three of them, on three loops of string. There's a number on each, and somebody's written *KONTRAKT*, in a clear round hand. He puts those in his inside pocket. He puts the shoes in a row. There's a lace come undone, on the smallest, and he can't seem to do it. He does it wrong, and he does it over again.
+She's been brought up to. She gets down on the cold carpet, and she picks up each of the coats, and does up the buttons, so that it'll keep its shape. It takes her a good while; she's got to have her tongue out for it. She puts the shoes in a row. There's a lace come undone, on the smallest, and she can't do bows. She does it wrong, and she does it over again.
 
-Makima gets down next to him. She's got her good skirt on. She doesn't look at the coats. She takes the two ends of the lace out of his fingers, and ties it, in a bow, and pulls it tight; and then she gets hold of his hand, and doesn't give it back.
+The band's packing away its trumpets. Mau's walking round the edge of that cold place, with his hands in his pockets, to see how big it is. He bends down, as he goes by, and takes the labels off the coats, for the ministry. There are three of them, on three loops of string. There's a number on each, and somebody's written *KONTRAKT*, in a clear round hand.
 
-Something's been bought. He's got his eye on that cold place. It's all been done, it's been signed, and stamped; and there's nothing here. Nobody's sent for it yet. It's like when you hear somebody's foot on the stair, and then you don't hear the next.
+Makima's looking at the fourth label.
 
-*What did they buy?* thinks Mau.
+It's on the child's own coat. It's come round to the front. It's got a number on, like the others. It's got the same line, ruled in the same ink, for somebody to write on.
 
-There's a small noise, over his head. It isn't quick. It isn't keeping time with anything. It goes along for a bit, like somebody on a kerb, and then it gets interested in something, and stops to look.
+There's nothing on the line.
 
-*Bub-dub*, it goes. *Bub*. *Dub-dub*.
+They'd sent her back; and they'd crossed out what she was for, and then they hadn't been able to think what to put.
 
-She's still there. She's got an empty sleeve over her arm. She's standing with her lace-ups turned in, looking from the one of them to the other; and she's got the hiccups.
+She hadn't come here for that. She's head of a division. She's got a German to put in a cupboard. She stands there, in her pearls, with her folder under her arm, and she can't seem to stop reading it.
+
+**What is it?** says Mau. He's looked up at once. He's got everybody in that hall going past him like water, and he's looked up at *that*. **What's the matter?** ᴹ
+
+**I don't know,** says Makima. ᴹᵏ
+
+She gets down on one knee. She's got her good skirt on. She doesn't look at the coats, and she doesn't look at the child. She takes the two ends of the lace away from her, and ties it, in a bow, and pulls it tight.
+
+“*Danke*,” says the child; and she hiccups.
 
 “Chief Makima,” says somebody. “I'm so very sorry. I think that that one's ours.”
 

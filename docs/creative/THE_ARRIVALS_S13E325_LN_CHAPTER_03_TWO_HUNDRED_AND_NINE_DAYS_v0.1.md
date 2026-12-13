@@ -53,7 +53,7 @@ He's still smiling. It's what he's got.
 
 “I did. It seemed the simplest.”
 
-“There were three others. They had shoes on.” He's come up close. He's had to put his head back. He isn't angry, he's *asking*. “They'd been told to hold hands. There was one that was called Bär. Did you know what he was called?” ᴹ
+“There were eight of them.” He's come up close. He's had to put his head back. He isn't loud. “There was one who'd got somebody's cat in a basket. She'd been told that it was a gas leak. She'd got a hat on. Did you know what she was called?” ᴹ
 
 It thinks. You can see it turn it over. It's a courteous old thing; it's been made to be.
 

@@ -1,0 +1,61 @@
+# Quién está dónde y qué sabe Mau (V90)
+
+Pedido por Mauri el 13 de diciembre de 2026, para que no se vuelva a romper quién conoce a quién. **Antes de escribir un capítulo se lee; al terminarlo se actualiza.** Si un capítulo contradice esta tabla, gana la tabla hasta platicarlo.
+
+**Cómo se usa.** Para cada quien: dónde entró, desde cuándo lo tiene Mau, dónde está, si se movió, y el primer contacto de verdad (hablar o tocarse). Que Mau lo *vea* no es contacto.
+
+**Alcance de los ojos.** Hasta el 11 de agosto, la ciudad. Desde el 13 de agosto, todo Japón, y hasta Macao y Hong Kong. Munich y Paris quedan fuera. Por un hilo de Santa alcanza a ver lo que tiene enfrente el muñeco. Lo que Mau sabe, Makima lo tiene en el momento, por el link.
+
+## Santa y los suyos
+
+| Quién | Entra | Mau lo sabe desde | Dónde está y cómo se mueve | Primer contacto |
+|---|---|---|---|---|
+| **Santa Claus** (la real: 30 cuando mucho, pelo morado, guantes de gamuza gris) | #9 | 13 de agosto (#9), por la trenza de hilos | Hotel en Yokohama, piso 12, desde agosto. **Sábado 20:** tren de las 8:10 a Ikebukuro, arriba de un camión 93 | **Con Mau: martes 16 sep, 5 pm (#60).** Con Makima: sábado 20 (#68) |
+| **Tolka** (gorro de piel, clavos) | #1, en foto | 7 sep, al pasar por Narita (#47) | Con Santa en Yokohama desde el 7 sep. El 20 va con ella | Con Mau: martes 16 (#60), no pelean |
+| **El viejito** (barba blanca, Perfect Doll) | #1, en foto | 13 de agosto, por su hilo (#9) | Munich (25 ago, #31) → Macao (26 ago, #32) → Munich (4 sep, convierte a los tres niños) → Ueno (15 sep) → el camión 93 (20 sep) | Con Mau: lo corta el 20 (#65); lo hace polvo (#71) |
+| **La señora de los guantes** (60 años, muñeca) | #35 | 29 ago, en la zapatería | Tokyo, sigue a la casa. Trae el helecho con el oído (#47, #62) | Ninguno; pierde el brazo el 20 (#65) |
+| **La muñeca de cera** | #60 | 16 sep, la ve desde su cocina | Tienda Sunrise, del martes 16 al jueves 18 a las 2:20 am | Ninguno |
+| **Los sesenta de Toshima** | #60 | 14 sep, se lo dice Igris (pasó el 13, mientras Mau dormía) | Hacen su vida normal; el 20 cuidan las esquinas | 20 sep (#65) |
+| **El funcionario alemán** | #31 | 25 ago, por el hilo del viejito | Munich → Narita (15 sep), ya vacío desde la sala de embarque | 15 sep (#58) |
+
+**Lo que Santa sabe:** sentía una corriente en el hilo desde agosto. Desde el 16 de septiembre sabe que era Mau, que la dejó comprar el contrato porque lo quiere ver, y que hay **ocho** que no puede tocar con la mano: Makima, Kobeni, Himeno, Aki, Power, Arai, Kishibe y Denji. Ella preguntó por el viejo de las plantas y Mau le dijo: "He's Denji's. He isn't mine." Lo respeta hasta que él desaparece (#68).
+
+## Los niños
+
+| Quién | Qué pasó | Qué sabía Mau |
+|---|---|---|
+| **Jakob, Minna y Bär** | El viejito los convirtió en Munich el 4 de septiembre; quedaron pagados. Se entregan al pisar Japón, el 15 (#58) | Todo, desde el 25 de agosto. Los dejó, para conseguir el contrato. No siente nada por ellos |
+| **Hanne** | El viejito la regresó. Cena en la casa y vuela a Alemania el mismo día (#59). Un soldado se queda con ella | Igual. Infinity **no** baja con ella |
+
+Kobeni y Himeno se enteran el domingo 14 (#57). Las cuatro camas son idea de Kobeni.
+
+## Los que cobran
+
+| Quién | Entra | Mau lo sabe desde | Dónde está | Primer contacto |
+|---|---|---|---|---|
+| **Quanxi y sus cuatro** | #1 | Agosto, desde que llegó a Shinagawa | Hotel de los trenes, Shinagawa, piso 22. Miércoles 17: camión 93 | Se ven de banqueta a banqueta el 17 (#61). Con Kishibe, ese día. Mau la saca de la tienda el 20 (#65). Habla con Makima en la calle (#68) |
+| **El de Osaka** (la libreta) | #38 | 1 sep | Osaka. Se retira el 7 sep (#46) y le habla a Santa | Ninguno |
+| **El de Hong Kong** (traje gris) | #19 | 17 de agosto, por las fotos | Piso 14, Hong Kong. Se queda sin dinero el 12 sep (#54) | Ninguno |
+| **La de las trenzas grises** | #30 | 24 de agosto | Macao → Tokyo. Viva al final del #71, entre los que quedan | Ninguno |
+| **La gerencia** (el hotel sin país) | #33 | Sabe del correo: seis personas y la valija. No sabe dónde quedan | Fuera de su alcance, al oeste | Ninguno |
+| **El del té con leche** (la cabecera de la mesa) | #54 | No llega hasta allá (#57) | Al oeste | Ninguno |
+
+## Los de este lado
+
+| Quién | Entra | Estado |
+|---|---|---|
+| **El viejo de las plantas** | #36 | Santuario, 61 escalones. Un soldado en su camioneta desde el 8 sep (#47), dos desde el 18 (#62). Convertido el 20 (#68) |
+| **Reze** | antes del V90 | El café del crucero. Mau sabe qué es; no hablan |
+| **Hell Devil** | #65 | Mau lo vio abrir el 15 (#58) sin saber a dónde daba. Habla con él el 20 (#71) |
+| **Darkness Devil** | #67 | A Mau le suena y no se acuerda. Le regala los lentes (#71) |
+
+## Himeno: el cambio en el cerebro
+
+| Fecha | Qué ve Mau | Quién lo sabe |
+|---|---|---|
+| 27 ago (#33) | Un lugar en la corteza frontal, como un grano de arroz, que el día anterior no estaba. Sospecha: él entendía que con eso se nace, y con un tope | Mau y Makima. Makima le dice que se lo tiene que contar |
+| 31 ago (#37) | Igual | Igual |
+| 8 sep (#47) | Como una uña; se le está escribiendo algo. No se lee | **Se lo cuenta a Himeno**, desde cero, porque ella no sabía nada de energía maldita |
+| 11 sep (#52) | Otra línea, larga, que da vuelta en una esquina | Himeno pregunta cada mañana |
+
+**Este hilo no se suelta.** En cada tramo, por lo menos una mención de cómo va.

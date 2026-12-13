@@ -501,3 +501,20 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 - **Solo Makima se duerme con él adentro.** Se lo prohíbe a las demás.
 - **Premios chicos para Kobeni antes del 13:** con Makima presente, aunque esté en sus papeles; no siempre es lo mismo; a veces solo quiere estar encima de él o consentirlo.
 - **Después de los asesinos:** los ocho, contando a las fiends, conviviendo y haciendo cosas juntos. Lo mismo, en chico, desde ahora.
+
+## Ronda 22: los ejemplos, el formulario y Ear (Mauri, 2026-12-12)
+
+> (#48 y #49) "oye eran ejemplos pero segun yo aun no llegamos al dia 13 o ya lo pasamos pq si aun no llegamos al 13 que dijiste que es cuando himeno se une a esto no tendria sentido"
+
+> (el cuarto niño) "si que de un cierre y que nosotros lo veamos como un formulario y estas cosas le dan aun mas razon a mau de estar de acuerdo con makima pero tmb ve la libertad y esto nos da lo de matrix"
+
+> (los ocho) "va que va y ear quiero que aparezca que hablen de perros mau se acuerde de sus shikigamis nadie lo puede ver y hace le binding vow y cuando le pregunte como se llame se llama ear y son 8 en el manga creo que solo dos tienen nombres aqui cada uno le puede dar un nombre aprobado por la patrona que sean los postres que les gusta y asi"
+
+> "y me aguantaria d eponerle nombre a los demas perros hasta que lelguen las fiends"
+
+- **Antes del 13, Himeno no ha visto a Mau ni a los dos haciéndolo.** Corregido en #48: se queda detrás de la puerta. El chiste de "a mí no me ha cargado así" va después del 13.
+- **Los ejemplos de Mauri son semillas para repartir en muchos días,** no una lista para cumplir en el siguiente capítulo.
+- **El cuarto niño:** el cierre se ve como un formulario en la página. Le da a Mau más razón para estar de acuerdo con Makima, pero también ve la libertad: de ahí nace lo de Matrix.
+- **Ear:** aparece en una plática de perros; Mau se acuerda de sus shikigamis. Ya estaba decidido el voto (5 dic, S13_MAU_BAG_COTIDIANO): sacrifica un shikigami de pelea; Ear no pelea en este mundo, es perro de la casa. "What's his name?" "Ear."
+- **Los demás perros** reciben nombre de postre, uno cada quien, aprobado por la patrona, **cuando lleguen las fiends**. Hasta entonces: Tiramisu, la vieja, el gris.
+- **Dato de Claude:** Himeno ya ve maldiciones, y un shikigami es energía maldita; ella podría ver a Ear sin el voto.

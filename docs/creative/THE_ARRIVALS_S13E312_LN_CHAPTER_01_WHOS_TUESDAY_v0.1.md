@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 48
 **Source episode:** S13E312
-**Continuity state:** Tuesday 9 September, day one hundred and ninety-eight, from five in the morning to five in the afternoon. The morning after the fan. It's cooler; Makima has let go of him in the night and is very cross about it. He looks for his name, and finds it, in the kitchen. Kobeni comes down for the rice, sees that they're busy, and sits by the table leg with the dogs until she's told. Himeno comes in for her cigarettes and has a remark to make. Breakfast for four. He tells them what's in the phone box, and whose voice it's got. Himeno wants to go and see it, and Makima says that they'll all go, at six. In the office Makima discovers that Arai has Mondays and Himeno has this evening, and wants to know who's got Tuesday. The green sofa is for emergencies; it says so on the form.
+**Continuity state:** Tuesday 9 September, day one hundred and ninety-eight, from five in the morning to five in the afternoon. The morning after the fan. It's cooler; Makima has let go of him in the night and is very cross about it. He looks for his name, and finds it, in the kitchen. Kobeni comes down for the rice, sees that they're busy, and sits by the table leg with the dogs until she's told. Himeno wants her cigarettes, and stays on the other side of the door. Breakfast for four. He tells them what's in the phone box, and whose voice it's got. Himeno wants to go and see it, and Makima says that they'll all go, at six. In the office Makima discovers that Arai has Mondays and Himeno has this evening, and wants to know who's got Tuesday. The green sofa is for emergencies; it says so on the form.
 
 *When: Tuesday, September 9, 1997. The bedroom, the kitchen, the car, and the third floor. It rained a little before dawn.*
 
@@ -109,23 +109,33 @@ It doesn't get there. It stops, about a foot from the floor. Kobeni reaches out,
 
 “Eleven,” she says, when she's counted. ᴷᵒ
 
-It's just at that point that Himeno comes in.
+It's just at that point that somebody coughs.
 
-She's got his grey shirt on, and her eyes shut. She's feeling along the wall with one hand. She goes straight through the middle of them all to the windowsill. She finds a packet. She finds a match. She opens the left eye; and it goes to the refrigerator, and stays there. He's still got Makima right up off the ground, with her ankles crossed behind him. There's an arrow.
+It's on the other side of the wall. It's a long, loud, artificial sort of cough. The door's a few inches open. There isn't anybody in the gap.
 
-Himeno lets out the smoke.
+“I'm not here,” says Himeno's voice. “I've got my back to you. I've got a cushion on my *head*. I only want my cigarettes.” ᴴⁱ
 
-“He's never carried *me* like that,” she says. ᴴⁱ
+They all look. They're on the windowsill, next to the basil.
 
-She has a good look at the arrow. She puts her head over, to read it. And then she shuts the eye again, and goes out, the way she came, with one hand on the wall. They hear her get as far as the sofa. There's a thud. There's a sort of a long, low howl, into a cushion.
+Kobeni puts down the egg. She gets up, and goes round the two of them, and fetches the packet. She thinks for a moment, and goes back for the matches. She puts her arm out through the crack, as far as the elbow. There's a hand that comes feeling along the wall, and finds it.
 
-Makima has got her chin on his shoulder. She's looking at the door.
+“Thanks,” says the voice. “How long's it been going on?” ᴴⁱ
 
-“She *hasn't*, has she?” she says. She sounds thoughtful. ᴹᵏ
+“About twenty minutes,” says Kobeni. ᴷᵒ
 
-“I took her home once through the floor,” says Mau. ᴹ
+“*Twenty*,” says the voice, faintly. A match scrapes. “I thought they were moving the refrigerator.” ᴴⁱ
 
-“That isn't the same.” She slides down him till her feet are on the boards. He comes out of her on the way, all wet, and she says *oof*, and shuts her knees. She stands there like that, pigeon-toed, holding on to his arm. She holds out the other hand, towards the table leg, and flaps the fingers. “Come here,” says Makima. “You've been so good. You can have a kiss, and then I need the *bath*.” ᴹᵏ
+“They did, a bit,” says Kobeni. ᴷᵒ
+
+There's a silence, with some smoke in it. It's got a good deal on its mind.
+
+“I always *miss* it,” says Himeno. She isn't talking to anyone. They hear her go back along the hall, with one hand on the wall. There's a thud, as she gets to the sofa. Then there's a low, drawn-out sort of a howl, and it's going into a cushion. ᴴⁱ
+
+Makima has got her chin on his shoulder. She's looking at that gap. She's listening to the howl, right to the end of it, with her head on one side, as you'd listen to somebody practising the piano next door, and getting better.
+
+“Not yet,” says Makima. She isn't saying it to him. ᴹᵏ
+
+She slides down him till her feet are on the boards. He comes out of her on the way, all wet, and she says *oof*, and shuts her knees. She stands there like that, pigeon-toed, holding on to his arm. She holds out the other hand, towards the table leg, and flaps the fingers. “Come here,” says Makima. “You've been so good. You can have a kiss, and then I need the *bath*.” ᴹᵏ
 
 Kobeni gets up. She has one from each. She's got an egg in her hand.
 

@@ -806,3 +806,17 @@ Aplicado en #67 y #69.
 6. Makima compasiva con extraños. Ella solo quiere a Mau, y a Kobeni y Himeno. Por los niños no siente nada: le da coraje la casilla vacía, porque fue la suya, y lo demás lo hace porque Mau lo quiere. Revisar sobre todo #57, #58 y #59.
 
 **Muestra para que la apruebe antes de tocar nada:** [S13_V90_31_FOUR_MUESTRA_CLARIDAD_2026-12-13.md](S13_V90_31_FOUR_MUESTRA_CLARIDAD_2026-12-13.md). Si le gusta, se reescribe del #28 al #71 con esas reglas, y se repasa del #13 al #27. La pelea se espera.
+
+## Ronda 38 (Mauri, 2026-12-13): aprobado el estilo claro
+
+> "si mejor mas descriptivo de como sucede y la secuencia esta mejor y mas entendible de seguir y no romper nuestra regla de seguirlos bien y de como se meuven de a a b osea si me gusto mas"
+
+**Regla que sale de aquí:** se ve cómo se mueven de A a B; más descripción de cómo pasa cada cosa.
+
+**Reescritura, avance:**
+- #31: reemplazado por la muestra.
+- #32: reescrito hasta la escena del sofá verde (la carta, los nueve, Nemuro, la cantina, los nueve en la alfombra, por qué los suelta) y el cierre en Macau.
+- #33: reescrita la llegada de la carta del hotel (de ellos salen las monedas de oro) y las entradas de las demás escenas.
+- #30 y #34: se aclararon entradas y nombres (Schumacher, Villeneuve, Reze); el resto se seguía bien.
+- #28 y #29: releídos; pasan en un solo lugar y se entienden. Sin cambios. Corrección de Claude: lo que se rompe empieza de verdad en el #31, no en el #28.
+- **Sigue: #35 en adelante.** En #57–59, Makima sin compasión por extraños.

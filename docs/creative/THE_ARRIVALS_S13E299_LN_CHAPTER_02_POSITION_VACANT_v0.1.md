@@ -11,39 +11,39 @@
 
 * * *
 
-“You've had a job offer,” says Makima. ᴹᵏ
+On Wednesday morning there's another letter, and this one isn't from any government.
 
-She's got the post on her knee. It's twenty to ten. She's in his lap, in his chair, since there's no room for her at her desk; there's a fern on it. Somebody in Records has taken to leaving her ferns.
+The man on the night desk had found it on the mat at twenty to seven, inside the front doors of Public Safety. The doors had been locked. He'd swear on his children that nobody had come in. It isn't stamped. It's a heavy cream envelope, sealed with a blob of black wax, and it's addressed in brown ink. *To the Guardian of Special Division 4, by courtesy of its Head.*
 
-It isn't a Ministry envelope. It's heavy, and cream, and it's been sealed with a blob of black wax. There's no stamp. It was on the mat at the front desk this morning when they opened up, and the man on the night shift would swear on his children that nobody had come in.
+At twenty to ten Makima has it on her knee. She's sitting in Mau's lap, in his chair, because there's a fern on hers. Somebody in Records has taken to leaving her ferns. She's slit open everything else in the post, and she's kept this for last.
 
-*To the Guardian of Special Division 4,* it says, in brown ink. *By courtesy of its Head.*
+“*The Guardian*,” says Makima. “That's you.” ᴹᵏ
 
-“That's you,” she says. ᴹᵏ
+“Is it about the boat?” says Mau. ᴹ
 
-“I'm the attaché.” ᴹ
+“I don't think so. This is much better paper.” ᴹᵏ
 
-“*They* don't know that.” She's got her thumbnail under the wax. It comes up with a crack; and something falls out into her skirt, and rolls, and lies down. ᴹᵏ
+She gets her thumbnail under the wax, and it comes up with a crack. Something falls out of the envelope into her skirt. It's a gold coin.
 
-It's a coin. It's gold, it's about as big as a hundred yen, and it's old. It isn't anybody's money. There's a key on one side. On the other there's a door, standing open. He turns it over with the end of his finger. He can see whose pockets it's been in, going back, and back; it's been handed across a lot of counters, and not one of them was a shop.
+They've both seen one like it. The Italian in the basement had three of them in the lining of his jacket; it's what the people in that bar pay each other with. But his were worn smooth. This one is old, and clean, and you can see what's on it. There's a key on one side. On the other side there's a door, standing open.
 
-Makima reads it out. She does it in the voice that she has for the weather.
+“So it's from them,” says Mau. ᴹ
 
-“*Madam. We understand that you have the ear of a certain party. We have no wish to learn its name. It has lately been the subject of a good deal of vulgar interest, with which this house has never associated itself.* Oh, I like him. *We are a hotel. We are not in any country. We have one rule, which is that no guest may raise a hand to any other while he is under our roof, and it has been kept for a hundred and eleven years. Our last doorman has retired.*” She stops there. She has to put the page down. “They want you for a *doorman*,” says Makima. ᴹᵏ
+“It's from whoever *makes* them,” says Makima slowly. She turns the coin over on her palm. Then she unfolds the letter, and reads it aloud. ᴹᵏ
 
-“What's the pay?” ᴹ
+“*Madam. We understand that you have the ear of a certain party. We don't wish to learn its name. It has lately been the subject of a good deal of vulgar interest, with which this house has never associated itself.*” She looks up. “I like him. *We are a hotel. We are not in any country. Our guests are all in the same trade, and they pay us in our own coin. We have one rule. No guest may raise a hand against another while he is under our roof. It has been kept for a hundred and eleven years.*” She stops. She's got to the next line, and she has to put the page down for a moment. “*Our doorman has retired*,” says Makima. ᴹᵏ
 
-“It doesn't say. It says that they'd be *guided*. There's a uniform.” She's started to go. It's in her ribs, he can feel it against his arm. “*We should naturally provide for any particular requirements as to diet, darkness, or*—he's crossed something out, he's put, *companionship*.” ᴹᵏ
+Mau thinks about that.
 
-“That's thoughtful.” ᴹ
+“They want me to be the doorman,” he says. ᴹ
 
-“They think you live in a *cellar*.” ᴹᵏ
+“They want you to be the doorman. There's a uniform.” Her voice has started to go. “*We should naturally provide for any particular needs, as to diet, or darkness*. They think that you live in a *cellar*, Mau.” ᴹᵏ
 
-She's got to hang on to his collar. She's crying. Aki, who's had his hand up to knock, takes it down again; and he stands outside for a bit, looking at the grain of the door.
+She's laughing so much that she's got to hold on to his collar. Out in the corridor Aki has his hand up to knock. He listens for a bit. He takes his hand down, and decides to come back later.
 
 * * *
 
-She answers it. She wouldn't miss it for anything.
+She writes back straight away. She wouldn't miss it for anything.
 
 She's got a clean sheet of the good paper. She says that she ought to make it plain that she only acts for him. She's his agent. An agent takes ten per cent.
 
@@ -69,9 +69,9 @@ She's writing. She's got the tip of her tongue out. There isn't a sound for a mi
 
 The pen stops, there.
 
-It was a joke right up to the last six words. He looks at them, and so does she. It's that slow thing in her, turning over on its back, and the light comes through it. There are five embassies that will write you a letter about a fishing boat. And then there's a door with no country round it, that's been standing open for a hundred and eleven years, and the same people walk in at it and hang up their hats.
+It was a joke, right up to the last sentence. They both look at it. Until this week, the people who've been coming for Denji had been a list of names. Then there'd been a bar. And now there's a house behind the bar, with its own money, and a rule that all of them keep; and it's been there for a hundred and eleven years, and she'd never heard of it.
 
-“They'd all go there,” says Makima. “Wouldn't they? All of these. The ones with the watches. They must have to sit down *somewhere*.” ᴹᵏ
+“They'd all go there,” says Makima. “Wouldn't they? The ones with the stopwatches, and the ones in the bar. It's where they sleep. If you owned that, you wouldn't need to look for any of them.” ᴹᵏ
 
 “I'd think so.” ᴹ
 
@@ -79,17 +79,17 @@ It was a joke right up to the last six words. He looks at them, and so does she.
 
 She doesn't seal it. There isn't anywhere to send it. She puts it in the empty envelope that the other came in, and goes down, and lays it on the mat at the front door. She stands looking at it with her arms folded; and Mau, who's got every street in Japan to look at, is looking as well.
 
-The telephone rings on the desk. It's only for a second. It's a wrong number.
+Behind them the telephone rings on the front desk. They look round. It's only for a second, and it's a wrong number.
 
-When they turn round there's just the mat.
+When they turn back there's just the mat. The envelope's gone.
 
 “Oh, that's *good*,” breathes Makima. ᴹᵏ
 
 * * *
 
-He goes to work, in the afternoon.
+In the afternoon Mau goes out on a job, with Aki, Himeno and Arai.
 
-People forget that he does. Aki's got a job in Kiba, in a pachinko parlour that shut down in June. There's something in the machines. It isn't a large something. Aki would like a second pair of eyes; and then he thinks about the way he's put that, and Himeno has to go and look at a poster.
+People forget that he does that. It's in Kiba, at a pachinko parlour that shut down in June. There's a small Devil living in the machines. Aki had said that he'd like a second pair of eyes; and then he'd heard what he'd said, and Himeno had had to go and look at a poster.
 
 They take the van. Arai drives. He does it with both hands, and he's got a book open on the dashboard, about door frames.
 
@@ -137,9 +137,9 @@ He puts his glasses on. He holds his hand out, flat, for her to see. It's a hand
 
 * * *
 
-They're on the top deck, under the tower. It's seven o'clock.
+At seven o'clock Mau and Makima go to hit golf balls.
 
-They've been coming here since the spring, on and off; and then there'd been the folder, and they hadn't. There are forty people in a row, in their shirtsleeves, hitting a small white ball into a net. There's a breeze. It smells of cut grass, though it's nylon. The big red tower is standing right on top of them with its lights just coming up.
+There's a driving range at Shibakoen, right underneath Tokyo Tower. They'd been coming since the spring, until the killers started to arrive, and then they'd stopped. They're on the top deck. There are forty people in a row, in their shirtsleeves, hitting a small white ball into a net. There's a breeze. It smells of cut grass, though it's nylon. The big red tower is standing right on top of them with its lights just coming up.
 
 He's terrible at it.
 
@@ -159,7 +159,7 @@ They turn. She's got her hips against the back of him. She does it very correctl
 
 “It was both. Again.” ᴹᵏ
 
-They do a whole bucket. He tells her about the light under the door, somewhere in the middle of it. She'd felt him find it. She's had it since four o'clock, like a stone in her shoe. She's got her cheek flat on his back.
+They do a whole bucket. Somewhere in the middle of it he tells her about Himeno: that she'd seen his Blue, when nobody in this world ever has, and that there's something in her head that's switched itself on. Makima had felt him find it, at four o'clock. She's been waiting for him to bring it up. She's got her cheek flat on his back.
 
 “Does it hurt her?” ᴹᵏ
 
@@ -181,15 +181,15 @@ It's a good question. He hadn't got that far. He stands there, with the club in 
 
 * * *
 
-It's only a Wednesday, at home.
+And after that they go home, and it's only a Wednesday.
 
 It's noodles. They have them on the floor. She takes his watch off, and his glasses, and puts them on the shelf; he does up her hair for her, to keep it out of the soup. There's a show on, about a man who goes round looking at other people's bridges. She gives a running commentary. She's had her feet in his lap since the adverts. They've got a pair of his on them, the grey ones. He's doing the left one. He's got both his thumbs in the arch, and she's gone quite boneless; and somewhere about the second bridge she works her toes in under his shirt, against his stomach, where it's warm. They stay there. It doesn't turn into anything. She's got a hole in the heel, and he isn't going to mention it.
 
-“What would you really have put?” says Makima. ᴹᵏ
+“What would you really have asked for?” says Makima. ᴹᵏ
 
-“Where?” ᴹ
+“When?” ᴹ
 
-“In the letter. *Requirements*.” She's looking at the bridge. “If it was real. If it was someone who could get you whatever you liked.” ᴹᵏ
+“In the letter, to the hotel. For being their doorman.” She's looking at the bridge. “If it was real. If it was someone who could get you whatever you liked.” ᴹᵏ
 
 He thinks it over. It's a fine, big bridge. There's a man standing under it in a hat, with tears in his eyes.
 

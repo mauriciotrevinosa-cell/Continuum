@@ -5,288 +5,254 @@
 **Volume:** 90
 **Reading order:** 31
 **Source episode:** S13E298
-**Continuity state:** Monday 25 August, day one hundred and eighty-three, from eight in the morning to eleven at night. The second wave begins, with people sitting at tables. Makima has put a thousand yen on Nagoya at evens; the man in Nagoya wakes up, has his breakfast, and takes a train the other way. At the Monday meeting Kishibe has Macau already: nobody wants to know what guards them any more, they want it out of Tokyo. Denji has given him the notebook; there's a page in it with a day at the top and nothing under it, and Kishibe turns it over without a word. All day people are making offers. Two men from an airline that isn't an airline offer Quanxi whatever she wants; she wants birth certificates, for four. In Moscow a boy in a fur hat is told he may keep the hat. In Munich a man from the German government sits down on a bench next to somebody he believes to be an old man, and Mau watches it along the string, with the woman in Yokohama moving her lips. The price is children. Three are for the contracts. "And the fourth?" The old man doesn't say anything. He writes down a four. Makima asks to see her own file. That night she sits in the long room and tells Mau what was written on it.
+**Continuity state:** Monday 25 August, day one hundred and eighty-three, from eight in the morning to eleven at night. The second wave begins, with people sitting at tables. Makima has bet one gold coin on the man in Nagoya, through the Italian in the basement, who's been theirs since Wednesday and is still a member; the man in Nagoya hears the odds and goes home. At the Monday meeting Kishibe reports a second price, paid for getting the guardian out of Tokyo for an hour; five or six governments are in it. All day Mau watches people sit down to talk about him: Quanxi asks for four birth certificates; in Munich the old man, who's a doll, asks a German official for three children for a contract and then for one more, and the official turns the 3 into a 4. Makima feels nothing for the children; what gets hold of her is the box marked *Purpose*. Mau wants them, so she says he can have as many as there are to be had. She goes down to Records for her own file, and at home Mau rubs out the same line.
 
-*When: Monday, August 25, 1997. The third floor, a hotel in Shinagawa, a bench in Munich, and the flat. The breather's over.*
-
-* * *
-
-She put a thousand yen on it.
-
-She did it through a man at the Hong Kong and Shanghai Bank who thinks that she's a widow. It was two in the morning. She'd wanted to put on more, but Mau had said that it might look odd. She has the slip in her breast pocket. She's taken it out to look at it twice before they've got to the second set of lights.
-
-“*Nagoya, evens*,” Makima reads. She's got her feet on his knees. “What's he doing now?” ᴹᵏ
-
-“Eating his breakfast.” ᴹ
-
-“What sort of breakfast?” ᴹᵏ
-
-“Toast. He's had the same piece in his hand for ten minutes.” ᴹ
-
-He's a big fair man, with a broken nose and a wedding ring. He's got a contract with something that he keeps in a flask. He's come eleven thousand kilometres. He was going to take the ten-seven to Tokyo. He's got the ticket, it's propped on the marmalade. But he's had a telephone call from a friend of his in a bar, who'd thought that he might like to know what the odds were.
-
-He's looking at the ticket. And he puts the toast down. He goes upstairs, and packs, and he's very tidy about it. He pays for the room. At the station he stands in front of the big board for a while with his head back. He buys himself a lunch, and a paper crane for somebody small. Then he gets on a train to the airport. It's going the other way.
-
-“He's *left*,” says Makima. ᴹᵏ
-
-“Yes.” ᴹ
-
-“He can't do that. I've got a thousand yen on him.” She's sat up straight. The driver's ears have gone back. “He isn't dead. He isn't even going to be *nearly* dead. What happens now? Do I get it back?” ᴹᵏ
-
-“I think that you lose.” ᴹ
-
-She stares out of the window, all along the palace moat. She's outraged. He can feel her looking at it from every side; and by the time that they get to Kasumigaseki, there's something else coming in under it.
-
-“It worked, though,” she says. “Nobody touched him. He read a *number*.” She folds up the slip again, and puts it away. “I should have liked to see the crane,” says Makima. ᴹᵏ
+*When: Monday, August 25, 1997. The car, the third floor of Public Safety, and home. The weekend is over.*
 
 * * *
 
-Kishibe's got Macau already.
+Makima is in the back of the car with her feet on Mau's knees, and she's looking at a betting slip.
 
-He's got it written on the back of a beer mat. He's standing in the doorway of her office at nine o'clock with his hat on, and the Division's along the wall. Nobody's leaning on anything. They've all heard about Kawasaki. It was on the news, for a minute and a half, between a whale and the weather. *Gas*, it said.
+She got it at two o'clock this morning. Last night the two of them had watched a bar in Macau, through Mau's eyes, from the bath. It's where the people who kill for money go to drink. On Thursday, in a warehouse in Kawasaki, twelve of them had sat down to plan how to get Denji's heart, and Mau had killed all twelve in less than a minute. Last night the bar had heard about it. They'd wiped the dinners off the blackboard and written up the names of everyone who's still in Japan, and they'd started taking bets on which of them would be the next to die.
 
-“Twelve,” says Kishibe. “All in the one room.” He doesn't look at the little table by the window. “That's thrown a scare into the cheap ones. There were nine on the early flights out this morning. You won't see them again. That's the good news.” ᴷⁱ
+And Makima had wanted to bet.
 
-“And what's the bad news?” says Himeno. ᴴⁱ
+“You can't just telephone,” Mau had told her. “They'd know that you weren't one of them.” ᴹ
 
-“The good news leaves you with the rest.” He turns the beer mat round to the light. “The boy's price is where it was. There's a new one over it. It's come from five or six places at once, and some of them have got embassies. They've quit asking what it is. They don't care if it's got eyes, or how many. They'll pay anybody who can get it out of Tokyo. They'd take a day. They'd take an hour.” ᴷⁱ
+He was right. That bar doesn't take yen, and it doesn't take strangers. Everybody in that world pays with the same gold coin, and you only get one by doing a job. So she'd thought about it for a minute, with her chin on her knees, and then she'd got out of the bath and rung the basement at work.
 
-It's Aki who sees it first. Mau watches it go across his face.
+There's a man in the basement. He's Italian. He'd come for Denji last Wednesday with two friends, and the friends are dead, and he's been in a locked room ever since. He had three gold coins in the lining of his jacket. Makima had asked him to make a phone call, in the voice that nobody says no to. He'd rung the bar, and said his own name, and told them that he was lying low in Osaka and would like to put one coin on Nagoya. They'd laughed, and told him that he was lucky to be alive. They'd written him down.
 
-“And then they all come,” says Aki. ᴬᵏⁱ
+Nobody in Macau has any idea who the money belongs to.
 
-“And then they all come,” says Kishibe. ᴷⁱ
+“*Nagoya, evens*,” Makima reads. She's written it out herself, so as to have something to hold. “What's he doing now?” ᴹᵏ
 
-Power wants to know how much it is. He tells her. She works it out in puddings, with her lips moving, and has to sit down on the floor.
+Nagoya is a man. He's a big fair one with a broken nose and a wedding ring, and he's in a hotel by the station there. He was going to come to Tokyo today.
 
-Kobeni hasn't said anything. She's standing up quite straight, beside Arai. There's a bit of river grass on her shoe from Saturday. She's looking across at the little table. She looks at it just as she looked at that umbrella.
+“He's having his breakfast,” says Mau. He doesn't have to shut his eyes to look. “It's toast. He's been holding the same piece for ten minutes.” ᴹ
 
-“He wouldn't go, though,” she says. “Would you?” ᴷᵒ
+“Why?” ᴹᵏ
+
+“Somebody's just rung him, from the bar. A friend. He thought that he ought to know what the odds were.” ᴹ
+
+They wait. Mau tells her what he sees, as he sees it. The man puts down the toast. He goes up to his room and packs. He pays his bill. At the station he stands under the big board for a long time, with his ticket to Tokyo in his hand; and then he tears it up, and gets on the train to the airport.
+
+“He's *leaving*?” says Makima. ᴹᵏ
+
+“He's going home.” ᴹ
+
+“He can't go home. I've got a coin on him.” She's sat up. “He was supposed to die. What happens to my coin?” ᴹᵏ
+
+“I think that you've lost it.” ᴹ
+
+She looks out of the window at the palace moat. She's extremely put out. It takes her until Kasumigaseki to see the other side of it.
+
+“Nobody touched him,” she says slowly. “He read a number on a wall, and he went home.” She folds the slip in half and puts it in her breast pocket. She's smiling a little. “That's much cheaper than killing them,” says Makima. ᴹᵏ
+
+* * *
+
+At nine o'clock the whole of Special Division 4 is in her office, standing along the wall, for the Monday meeting.
+
+Mau is at his own small table, under the window. Makima is at her desk. Kishibe has come in with his hat on and a beer mat in his hand. He's got friends in bad places, and he's been on the telephone since six.
+
+“You'll have seen the news,” he says. “A gas leak, in Kawasaki. It wasn't gas. It was twelve professionals in one room, and there's nothing left of them but the walls.” He's careful not to look at the table under the window. “That's frightened off the cheap ones. Nine of them flew home this morning. I had it from the airport.” ᴷⁱ
+
+“That's good, isn't it?” says Himeno. ᴴⁱ
+
+“That's the good half.” Kishibe turns the beer mat over. He's written on the back. “The price on the boy's heart hasn't moved. But there's a second price now, and it's bigger. It isn't for killing anybody.” ᴷⁱ
+
+“Then what's it for?” says Aki. ᴬᵏⁱ
+
+“Whatever it is that's guarding you lot. They've given up trying to find out what it is, and they know they can't kill it. So they'll pay anyone who can get it to leave Tokyo. For a day. Or an hour. That's all they want, one hour with it somewhere else.” ᴷⁱ
+
+Nobody speaks. Mau watches Aki work it out. He's always the first.
+
+“And in that hour,” says Aki, “all of them come for Denji at once.” ᴬᵏⁱ
+
+“That's it,” says Kishibe. ᴷⁱ
+
+Denji is at the far end of the wall. He puts his hand flat on the front of his shirt.
+
+Every one of them has turned to look at Mau. They've known about him since the eighth of August; he told them himself, over lunch, what he can do. Kobeni is holding her clipboard against her chest.
+
+“But you wouldn't go,” she says. “Would you?” ᴷᵒ
 
 “No,” says Mau. ᴹ
 
-She nods. She goes back to holding her clipboard. Somewhere along the wall, two or three people start to breathe.
+She nods, and breathes out. So do two or three others.
 
-Makima's been writing. She looks up, pleasantly.
+Makima has been taking notes. She hasn't turned a hair. She heard all of this last night, in the bath, from the woman who first thought of it; but there's no need for Kishibe to know that.
 
-“Thank you, Kishibe,” she says. “What are the embassies offering it *to*?” ᴹᵏ
+“Who's paying?” she asks him. ᴹᵏ
 
-* * *
-
-He's got the notebook in his jacket. It's the cheap one, with the dog. He'd had it at the bus stop at ten to eight, with a canned coffee.
-
-Mau saw him read it. He goes through it like a man reading a meter. He read about Friday; he read *HE WENT FUNNY*, and he stopped, and read it again. Then he turned over. And there's a page with a day at the top of it. It's underlined. It's white, all the way down. You can see where somebody had leaned on it with the point of a pencil, and lifted it off.
-
-The boy was kicking the bus shelter.
-
-“Nothing happen on Sunday?” said Kishibe. ᴷⁱ
-
-“Nah,” said Denji. ᴰᵉ
-
-A bus came, that wasn't theirs. Kishibe looked at the white page for about as long as it took to load. He's been lied to by experts. He's been lied to by Devils. He shut the book, and put it away, and drank off what was left of his coffee.
-
-“Good,” said Kishibe. “Sundays, you want to keep to yourself.” ᴷⁱ
-
-Denji's along the wall now with the others. He's got ink on the side of his hand. It's one stroke of something, with a leg.
+“That's what I don't like. It isn't only the crooks. There are governments in it. Five or six of them have put money in the same pot.” He puts the beer mat down on her desk. “The crooks, I understand,” says Kishibe. “They want to be rich. When it's embassies, somebody's going to do something clever.” ᴷⁱ
 
 * * *
 
-They're sitting down to tables all over the world.
+He's right. Mau spends the rest of the day watching them do it.
 
-He has it all day. He's got his two pages in front of him, with a pencil, and he's supposed to be learning how not to be poisoned. It goes on behind it. Nobody's running, and nobody's got a knife out. It's men in good shirts, pulling up chairs.
+He stays at his table. He's supposed to be practising; Arai has drawn him up a list of things to learn, and today's is how not to be poisoned. But he can see a long way, since the cell, and today there are people all over the world sitting down to talk about him. Makima signs her papers, and he tells her about each one.
 
-There's a hotel in Shinagawa, with a view of the trains. There are two of them, from an airline that doesn't have any aeroplanes. They've brought a fruit basket. They've got a very nice manner, and one of them does the talking. He's saying that his principals entirely understand. A person of her standing wouldn't come out for the sort of money that they give to the sort of people who were in that warehouse. So they haven't brought a figure. They'd like to ask her what she wants.
+The first is here in Tokyo, at a hotel in Shinagawa.
 
-Quanxi's in the window, with her back to them. She's got her hands in her pockets. She hasn't said anything for so long that the other one's started to look at the fruit.
+It's the Chinese hunter, Quanxi, the one that Kishibe said he'd lose sleep over. She's been in that hotel for two weeks with the four fiends who travel with her. Two men have come to see her, from the Chinese embassy. They've brought a basket of fruit, and permission to offer her anything up to nine figures.
 
-There's a bed. There are four of them on it, and it's a heap. One's plaiting another one's hair. One's got the television on, with the sound off, and she's doing all of the voices. The little one with the stitches has found out how the curtains work. She does it again. *Whirr*. She looks round, to see if anybody saw.
+Quanxi doesn't want nine figures. She's standing at the window with her back to them. Behind her, her four are piled up on one bed. One's got horns. One of them is all stitches, and she's just found out that if you pull the cord the curtains open by themselves. She does it again.
 
 “Papers,” says Quanxi.
 
-The man begs her pardon.
+The men don't understand.
 
-“For them. Birth certificates. Names, with a family name. I want it to say *person*.” She's talking to the glass. “I want them to be able to get on a bus. I want them to go to school, if they like. All four. You do that, in writing, with a stamp, somewhere that's got a government. And I'll go and stand in front of whatever it is.”
+“For them. Birth certificates, with a family name. I want it to say that they're people.” She still hasn't turned round. “I want them to be able to go to school, and get on a bus. Four sets, from a real government, with a stamp on. You do that, and I'll do your job.”
 
-They look at each other. They'd come up in the lift with authority to go to nine figures. You can see them trying to find the catch in it.
+“Is that *all*?” says the younger man.
 
-“Is that *all*?” says the one who wasn't going to talk.
+She turns round, then. He moves the fruit a little further away from her.
 
-She turns round. She's got the one eye. It's perfectly civil. He moves the fruit basket a few inches to the left, as if it had been in her way.
+Mau repeats it to Makima word for word. She's stopped writing.
 
-*Whirr*, go the curtains.
+“That's all that she asked for?” says Makima. ᴹᵏ
 
-Makima has stopped in the middle of a signature.
+“That's all.” ᴹ
 
-“What would you have said?” she asks him. She says it out loud. There's only the two of them. “If they'd come to you. With a basket.” ᴹᵏ
+“Then we know what she costs,” she says. She makes a note of it. She doesn't say it unkindly, and she doesn't say it kindly; it's a thing worth knowing. She taps the pen on the paper. “What would you have asked for?” ᴹᵏ
 
-He doesn't have to think.
+“If it was you, and Kobeni, and Himeno?” He doesn't need to think. “The same.” ᴹ
 
-“The same,” says Mau. ᴹ
-
-“Yes,” says Makima. She's looking at the pen. “That's a nuisance. I was going to not like her.” ᴹᵏ
+Makima looks at him for a moment, and goes back to her papers. She's underlined it.
 
 * * *
 
-There's an office in Moscow with no name on the door. A boy's standing on the carpet, in a fur hat that's too big for him; it's August there as well. There's a colonel. He's reading him something off a sheet, and it's long, and there are a great many countries in it. At the end of it he asks if the boy's got any questions.
+The second is in Germany.
 
-The boy asks if he can keep the hat.
+It's five in the afternoon by then. The others have gone down to the canteen. Makima has finished; she's come over to his table and sat down in his lap, sideways, with her shoes off. She can feel through the link that he's been watching something for a while, and that he hasn't told her what.
 
-The colonel says that he can keep the hat.
+“What is it?” says Makima. ᴹᵏ
 
-* * *
+“It's Santa Claus.” ᴹ
 
-It's five o'clock in Kasumigaseki when the last of them sits down. It's ten in the morning, in Munich.
-
-She's put her pen away. She's come round, and got into his chair with him. She's sideways, with her shoes off, and her head under his chin. The light's going yellow. She can feel that he's watching something. He hasn't said what.
+She knows who that is. He's in Kishibe's folder: an old man in Munich with a white beard, who can turn people into dolls by touching them. Mau found out the rest by himself. The old man is a doll too. There's a string that comes out of him, finer than a hair, and it goes all the way to Yokohama, to a woman on the twelfth floor of a hotel. She moves him, and she talks with his mouth.
 
 “Show me,” says Makima. ᴹᵏ
 
-He thinks about that for a bit longer than he usually would. Then he shows her.
+He doesn't much want to. He opens the link anyway, and she looks through his eyes.
 
-There's a string. It's finer than a hair, and it goes out of the window of a hotel in Yokohama, and up, and away west, for nine thousand kilometres. You can run your eye along it. At the other end there's a park. The grass has just been cut. There's a bench, in the sun, and an old man on it in a good coat, with a white beard, and his hands open on his knees. There are pigeons round his feet. They aren't eating.
+It's morning, in Munich. There's a park. The old man is sitting on a bench in a good coat, and there's another man just sitting down next to him, with a briefcase. He's about fifty. He's from the German government, and he's had his shoes cleaned.
 
-A person comes along the path.
+“My minister agrees with the others,” says the man with the briefcase. He's pretending to read a newspaper. “The thing in Tokyo can't be killed. But it could be moved. We'd like it put somewhere that it can't come back from. I'm told that you know of a place.”
 
-He's about fifty. He's got a briefcase and a folded newspaper, and you can see that he's had his shoes cleaned. He's from a ministry. He's got his own lunch in there, under the papers, in foil; and a drawing, that somebody's put in for a surprise, of a house with smoke coming out of it. He hasn't found that yet. He sits down at the other end of the bench, and opens the newspaper. He reads it for two minutes. He's got it the right way up.
+“There's a contract for that,” says the old man. He's got a beautiful voice. “It's a very old one. It doesn't take money.”
 
-“We were pleased with the first part of the work,” he says. “At the airport road.”
+“We understood as much. What does it take?”
 
-The old man doesn't say anything. One of the pigeons has turned its head.
+“Children,” says the old man.
 
-In Yokohama, on the twelfth floor, with the curtains drawn, there's a woman on a hard chair. She's got her hands in her lap. Her eyes are shut. Her lips have just come apart.
+On Mau's lap, Makima has gone quite still.
 
-“It was seen,” says the old man. His voice is lovely. It's deep and slow; it's a voice to tell you about reindeer. “There was something there, and it looked at my hands. I didn't care for that.”
+The man from the government doesn't get up and leave. He opens his briefcase, and takes out a form. There's a line on it for *quantity*, and there's a line for *purpose*. He takes the cap off his pen.
 
-Her lips have moved with every word. There isn't any sound coming from them at all.
+“How many?”
 
-On Mau's chest, Makima's fingers have closed on his tie.
+“Three, for the contract.”
 
-“That is rather the point,” says the man from the ministry. He turns over a page. “My minister's now of the view that it can't be removed. But it can be *moved*. If it had somewhere else to be. We had thought of something large, a long way off from the city. There are others who'd come in with us. We'd like you to be the one who does the moving.” He clears his throat. “I'm authorised to ask what you'd need.”
-
-“There are contracts,” says the old man. “Old ones. They don't take money.”
-
-“No. We'd understood that.”
-
-“They want what they've always wanted.” A breeze comes over the grass. It lifts up the beard, and lays it down again, not quite straight. Nobody puts it right. “Children,” says the old man.
-
-He says it just as he'd say *potatoes*.
-
-The man from the ministry has got a form out. He's resting it on the briefcase. He's filled in the top part already, at his desk, in a very clear hand. There's a line for a description, and one for the quantity. He's got as far as taking the cap off his pen.
-
-You'd think that something would happen to his face. Mau's looking for it. He's looking as hard as he can, at every muscle that there is. He's seen people's hands shake when they had to sign for a dog.
-
-“How many?” says the man.
-
-“Three, for the contracts.”
-
-He writes that down.
+He writes a 3. Next to *purpose* he writes *contract*.
 
 “And one more,” says the old man.
 
 The pen stops.
 
-It's quite a small sound, a nib coming up off paper. He's looking at the form. There's a place on it for *purpose*. He's put *contracts*, with a neat little 3.
+“And the fourth?” says the man. “What's the fourth one for?”
 
-“And the fourth?” says the man.
+The old man doesn't answer. He only looks at him, and goes on smiling, and waits to see whether he'll ask again.
 
-It's only what anybody would say. He's got the pen ready for it. He's got his eyebrows up.
+Mau sees the man understand that there's an answer, and that he'd have to live with knowing it. He looks down at the grass. Then he takes his pen, and very neatly turns the 3 into a 4. He doesn't change the other line. It still says *contract*.
 
-The old man doesn't say anything.
+“They'll come from the state homes,” he says. “The ones that nobody visits. We can have them in Japan by the fifteenth of September.”
 
-He's looking at the pigeons. He's smiling. Her lips are curved up at the corners, too, in that dark room, at nothing. It goes on. There's a mower, somewhere behind the trees; it gets to the end of its row, and turns round, and comes back. The old man's got all the time that there is. He isn't hiding it. He's only waiting, very politely, to find out if he's going to be asked again.
-
-Mau sees it get there. He sees the man's eyebrows come down. He sees him look at that white beard, along the bench, and the hands; and then very quickly at the grass.
-
-The man shuts his mouth.
-
-He's understood that there's an answer, and that he'd have to carry it home. So he looks down. He's got a bit of blotting paper, and he's very careful; he turns the 3 into a 4. He makes a good job of it. You'd hardly know that it had ever been anything else. And where it says *purpose*, he leaves what's there.
-
-“They'll be from the homes,” he says. “There are always some that nobody's... There won't be any correspondence.” He's blowing on the ink. “Would the fifteenth suit you?”
-
-He gives him the pen, to sign. And the old man's hand comes up off his knee, and takes hold of it, and signs; and on the other side of the world a woman's hand is moving on her skirt.
-
-When he's gone there's a piece of foil on the bench. He's forgotten his lunch. The drawing's come out with it. It blows along the path a little way, with its smoke, and fetches up against a litter bin.
+He holds out the form for the old man to sign.
 
 * * *
 
-It's quiet in the office.
+Mau shuts it off there.
 
-He's shut it off. He can't shut it off, but he's turned her away from it, and there's only the green sofa, and the window, and a lot of pink cloud. She hasn't let go of his tie.
+It's only the office again, and the light going orange on the wall. He's got his arms round her, and he's holding on rather too hard.
 
-“He knew,” says Makima. ᴹᵏ
+“I could find them tonight,” he says. “I could have all four of them out of there before he's back at his desk.” ᴹ
+
+“And he'd fill in another form,” says Makima. “He's got a whole pad of them. You'd have saved four, and he'd send four more, and this time you wouldn't know about it.” ᴹᵏ
+
+She isn't upset. He can feel that she isn't. He's got four children in front of his eyes, whom he's never met, and it's making him feel sick; and she's looking at the same four, and to her they're a long way off. They belong to somebody else. There are always some.
+
+It's something different that's got hold of her. She's still looking at the form.
+
+“He left the box,” says Makima. ᴹᵏ
+
+“What box?” ᴹ
+
+“*Purpose*. He knew that it was wrong. It says what three of them are for, and there's one that isn't for that, and he saw it, and he left it.” Her voice is very quiet. There's something in it that he's only heard once or twice. It's cold, and it goes a long way down. “I want that man,” she says. “I don't want him killed. I want him in front of my desk, and I want him to tell me what he should have written.” ᴹᵏ
+
+“And the children?” says Mau. ᴹ
+
+She turns her head and looks at him. She looks at his face for some time. He knows what she's doing; she's finding out how much it matters to him. It's the only part of it that would make a difference to her.
+
+“You want them,” says Makima. ᴹᵏ
 
 “Yes.” ᴹ
 
-“He asked once. He didn't ask twice.” She's working it out. It's her coldest voice, and it's hardly louder than the clock. “There was a box for it. He looked at it, and he left it. Some day, somebody's going to ask him; and he'll get out his form, and he'll show them. *It says contracts.*” ᴹᵏ
+“All right. Then we'll let them come, and we'll be there when they land.” She puts her hand on the side of his neck. “I'm not going to promise you four. I don't like to say a thing and then not have it. But you can have as many as there are to be had.” ᴹᵏ
 
-He's got his arms round her. It isn't enough. He's thinking about the fifteenth. He's thinking about four children, in a home somewhere that he could find by tonight. He's counting how many shadows there are between here and there.
+“Thank you,” says Mau. ᴹ
 
-She's felt that. She puts her hand up and covers his eyes with it. It doesn't do anything.
-
-“We'll have as many of them as we can,” she says. “I'm not going to tell you four. I don't like to tell you a thing, and then not have it. But it'll be every one that there is to be had. You needn't ask me that.” ᴹᵏ
-
-“I wasn't going to.” ᴹ
-
-“I know. I wanted to say it.” ᴹᵏ
-
-She's silent again. Then she reaches over him for the telephone, and dials two numbers. It's the basement. It rings for a long time.
-
-“This is Makima,” says Makima. “I'd like to see a file, please. No, I'll come down for it. It's mine.” ᴹᵏ
+“Don't thank me. I'm doing it because you asked.” She's reaching past him, for the telephone. She dials the two numbers for the basement. “This is Makima,” she says. “There's a file in the Records room with a brown cover and a ribbon on it. No, don't send it up. I'm coming down for it myself.” ᴹᵏ
 
 * * *
 
-They do eat. He makes soup. She drinks it standing at the counter with her hip against him, and says that it's good. She feeds the dogs one at a time, by hand.
+He goes down with her.
 
-It's after ten when she goes up the green stairs. She's in his shirt, and she's got a brown folder under her arm with a ribbon round it. She doesn't put on the lamp. She goes past the narrow bed, and touches the corner of the blanket, to straighten it; and she sits down on the boards under the middle window, with her back to the wall. He sits next to her. There's enough light to read by, if you're one of them.
+The Records room is two floors under the street. The old man who looks after it has the folder ready on the counter. He doesn't ask for a signature. He's worked here for thirty years, and nobody's ever wanted that one, and he looks relieved when she picks it up and it turns out not to weigh much.
 
-It isn't thick. He's surprised at how thin it is.
+She doesn't open it there. She doesn't open it in the car. She keeps it on her knees, with both hands on top, and looks straight ahead.
 
-“I've never asked for it,” says Makima. “Nobody told me that I couldn't. I knew what was in it. I was there.” ᴹᵏ
+“What is it?” says Mau. ᴹ
+
+“It's mine,” says Makima. “It's from when I was found. I've always known it was down there. I never asked to see it.” ᴹᵏ
+
+They go home. He makes soup, and she drinks it standing up at the counter, leaning on him. She feeds the dogs. It's after ten when she takes the folder off the top of the refrigerator, and goes up the narrow green stairs to the long empty room on the third floor of their own flat, and sits down on the boards under the window. He sits next to her. There's enough light from the street to read by.
 
 She undoes the ribbon.
 
-There's no photograph. It's a form. It's another country, and another year, but it might have come out of that briefcase. There's a line for a description. *Female. Approx. four years.* There's a line for the quantity. Somebody had thought it was funny, or else they hadn't thought at all. They'd filled it in. *1.*
+There's only one page in it. It's a form. It's from another ministry, and it's a good many years older, but the lines are the same.
 
-Her finger goes down to the next one. It stays there.
+*Description: Female. Approximately four years old.*
 
-*Purpose.*
+*Quantity: 1.*
 
-It's blank.
+*Purpose:*
 
-“I used to think it was because it was secret,” she says. “When I was small. I thought, they've left it out because it's so important. I was quite proud of it.” She's following the edge of the box round with her nail: along the top, and down. “And today I watched him do it. He had the pen in his hand. And I thought, oh. It isn't a secret. They just didn't want to be somebody who'd written it down.” ᴹᵏ
+There's nothing after that. It's been left empty.
 
-A train goes by, a long way off. He's got hold of her other hand.
+“When I was small I thought that it was a secret,” says Makima. “They used to come every morning with a clipboard. I thought, it's so important that they can't write it down. I used to sit up straight, so that I'd be ready when they told me.” She follows the edge of the empty box with her fingernail. “And today I watched that man do it. And it isn't a secret. They just didn't want to be the one who'd written it.” ᴹᵏ
 
-He'd like to say something. He's got it all in his mouth, and it's no good, it's the wrong shape. He's thinking of how she went round all day on Saturday looking for what there was to be frightened of. He thinks about an ordinary room, with somebody small in it, with gold rings in her eyes. She'd have been sitting up straight. She'd have been waiting for someone to come and tell her what she was for.
+Mau doesn't know what to say. There isn't anything. He's thinking of her at four years old, on the edge of a bed, sitting up straight. It goes to her through the link; he couldn't have stopped it. She sits there and lets it.
 
-It goes over to her, of course, all of that. He feels her get it. She sits and looks at it.
+“I'm not sad,” she says. She sounds surprised. “I thought that I would be. I think I'm angry.” She holds the page out, so that it's on both their knees. “You've got a pencil behind your ear,” says Makima. “What would you put?” ᴹᵏ
 
-“I'm all right,” says Makima. She's surprised. She says it again, to see. “I am. It was a long time ago, and it was only a box.” She leans over, until her head's on his shoulder. “What would you put?” ᴹᵏ
+He takes the pencil down. He looks at the box for a long time.
 
-“In the box?” ᴹ
+Then he turns the pencil over, and rubs out the line. He does the whole of it, the box and the word as well. It's old ink, and it doesn't want to go, and he has to cheat a little at the end. When he's finished there isn't a question there any more. There's only paper.
 
-“You've got a pencil. You've had it behind your ear since lunch.” ᴹᵏ
-
-He has. He takes it down. She's holding the folder flat for him, on both their knees. He looks at that small white square, and he thinks for so long that the old dog has time to call from the bottom of the stairs, and be answered, and lie down again with a thump.
-
-He doesn't write anything. He turns the pencil over, and he rubs it out. He does the whole line. He does it very thoroughly, the word and the box and all; it's old ink, and it doesn't want to go, and he has to cheat at the end. And then there isn't a question there. There's only some paper.
-
-He blows the bits off it.
-
-Makima is looking at the place.
-
-She doesn't cry. He'd half thought that she might. She runs her thumb over it, where it's gone thin and soft. And she gives a long sigh, right up from her feet, like someone who's been standing in shoes.
+Makima runs her thumb over the place. It's gone thin and soft.
 
 “It's crooked,” she says. ᴹᵏ
 
 “I did it by hand.” ᴹ
 
-She ties it up again in its ribbon. She puts it down beside her. And she gets into his lap, facing him, and puts her arms inside his shirt, all the way round, where it's warm. She isn't asking for anything. She just wants to be as near to him as there is.
+She puts the page back in the folder, and ties the ribbon, and puts it down on the floor. Then she climbs into his lap, facing him, and puts both her arms inside his shirt, where it's warm, and holds on.
 
-“I love you,” says Mau, into her hair. ᴹ
+“I love you,” says Mau. ᴹ
 
-“I love you.” It's a good while before she says the rest of it. He can feel it there. It's as quiet as a pond, and it goes down, and down. “That man on the bench,” says Makima. “With the form. When it's time, I'd like to have that one. I won't do anything to him. I only want to ask him what the fourth was for.” ᴹᵏ
+“I love you,” says Makima. She's quiet for a while, with her face in his neck. “The fifteenth of September,” she says. “That's three weeks. I want that man at my desk, Mau. The rest of it you can have.” ᴹᵏ
 
 “All right,” says Mau. ᴹ
 
-Out past the bay, on the twelfth floor, a woman opens her eyes.
+In Yokohama, on the twelfth floor, the woman with the strings opens her eyes. She's had the feeling all day that somebody was looking over her shoulder.

@@ -11,157 +11,171 @@
 
 * * *
 
-It comes in a good envelope.
+At nine o'clock on Tuesday morning Aki comes up to Makima's office with a letter.
 
-Aki brings it up by itself, on the flat of a file, and stands there while she slits it. It's got the Ministry's crest on it. It's two pages, typed, with a wide margin. She reads it with her chin on her hand, and by the second paragraph she's started to smile.
+It's from the Ministry, or it says that it is. It's got the crest on the envelope. He's carried it up by itself, on the flat of a file, because the man who delivered it had wanted a signature. He gives it to her, and stands in front of the desk while she opens it. Mau's at his own small table, under the window, with a pencil.
 
-“Oh, it's *lovely*,” says Makima. “Listen. *In view of the attaché's distinguished contribution to the events of the nineteenth instant, and in the spirit of cooperation between*—they've got somebody's cousin to write it. *We should be most grateful for the loan of his services.*” She turns over. “In Nemuro.” ᴹᵏ
+It's two pages, typed. She reads it with her chin on her hand. By the second paragraph she's started to smile.
 
-“Where's that?” says Aki. ᴬᵏⁱ
+“They want to borrow you,” she tells Mau. ᴹᵏ
 
-“If you go to the end of Japan,” says Mau, “and keep walking, until your feet get wet.” ᴹ
+“Who does?” ᴹ
 
-“For seventy-two hours. They've booked him a room.” She holds it up to the window, to see the watermark. “With a sea view. *Hm.* Nobody at the Ministry says *instant*. There's a Frenchman in this. That comma's American. And there's a man here who thinks in German, look, he's put all his verbs to bed at the end.” She counts them up on her fingers, with the greatest enjoyment. “Five. There are five embassies in this letter, Aki-kun, and they've all had to share the one pen.” ᴹᵏ
+“The Ministry. Listen. *In view of the attaché's distinguished services, we should be most grateful for the loan of him.* For seventy-two hours. There's a Devil in the harbour at Nemuro, and they'd like you to go up there and deal with it. They've booked you a room.” She turns over the page. “With a sea view,” says Makima. ᴹᵏ
 
-“So it's false.” ᴬᵏⁱ
+“Where's Nemuro?” says Aki. ᴬᵏⁱ
 
-“No,” says Mau. He's stopped smiling. “It's there. It's in the harbour.” ᴹ
+“Hokkaido,” says Mau. “It's as far as you can go. If you kept walking after that, you'd get your feet wet.” ᴹ
 
-It came by road. He can see the marks of the lorry yet, down on the slip, with the weed torn up on either side. It was two in the morning. There were four men in oilskins, and a tank, and they'd worn gloves for it and been very quick. It's the length of a bus. It's mostly mouth. It's had a boat, and a boathouse; and it's had the dog that went to see. The people have all gone up to the school, on the hill. There are three hundred and eleven. There's a fishery officer standing in the gate, with a boathook.
+Aki looks from the one to the other of them. He was at the meeting yesterday. He remembers what Kishibe said as well as anyone: there's a fortune waiting for whoever can get Mau out of Tokyo, even for an hour.
 
-Makima has got it from him. Her eyes go back to the letter. It's still in her hand.
+“It's a trick,” says Aki. ᴬᵏⁱ
 
-“They did that,” she says, “so as to have something to write to me about.” ᴹᵏ
+“Of course it is. Nobody at the Ministry writes like this.” Makima is holding it up to the light. She's having a lovely time. “That comma's American. There's a Frenchman in the second paragraph. And whoever did the end is a German, look, he's put all of his verbs at the back. There are five embassies in this letter, Aki-kun, and they've had to share the one pen.” ᴹᵏ
 
-Nobody answers. The clock's ticking.
+“So there isn't any Devil.” ᴬᵏⁱ
 
-“What happens here,” says Aki, slowly, “for seventy-two hours?” ᴬᵏⁱ
+“There is,” says Mau. ᴹ
 
-“Nothing,” says Makima. “They won't need so long as that. They only want to see him get on the plane.” ᴹᵏ
+He's stopped smiling. He's been looking, while they talked. He can see Nemuro from his chair. It's a fishing town, and it's raining there, and there's something in the harbour the length of a bus, and most of it is mouth. It's already eaten a boat. It's eaten a dog. The people who live there have all gone up to the school, on the hill, and there are three hundred and eleven of them in the gymnasium.
+
+And he can see how it got there. There are tyre marks on the slip, where a lorry had backed down to the water. It was two days ago, in the middle of the night. Four men had opened up a tank.
+
+“They brought it there,” says Mau. “They tipped it in.” ᴹ
+
+Makima's had it from him, down the link. She looks at the letter again. She isn't smiling now, either.
+
+“They did that to a whole town,” she says, “so as to have something to write to me about.” ᴹᵏ
+
+She isn't sorry for the town. She's put out. It's clumsy; it's the kind of thing that gets into the newspapers, and then she has to answer it.
+
+“What happens here?” says Aki. “If he goes?” ᴬᵏⁱ
+
+“I should think that they've got somebody standing next to each of you,” says Makima. “Would you have a look, Mau?” ᴹᵏ
 
 * * *
 
-There are nine.
+There are nine of them. Nine killers, in nine different places in Tokyo.
 
-He finds them one after another, and he tells her where they are, and she puts a pin in the map. There's one at Denji's bus stop, with a pram. There's one reading the meter across from Aki's. He's got two on the roof of the swimming baths; he's got a fellow in the canteen, downstairs, in a clerk's jacket, with a tray. They're better than the last lot. They haven't met. There's nothing to connect them at all, but that they've each got a stopwatch. It's the same make. Somebody must have got a price on ten.
+Mau finds them one at a time. Makima has unrolled a map of the city across her desk. He tells her where each one is standing, and she puts in a pin.
 
-And there's a man in Nemuro. He's sitting on a bollard, in the rain, next to a telephone box. He's got the receiver inside his coat, off the hook, with a line open. He's going to be the first one to see it come.
+Denji is at a bus stop, and there's a woman next to him with a pram. There isn't a baby in it. Across the road from Aki's flat there's a man in overalls, reading a gas meter that he's been reading since eight. There are two on the roof of the swimming baths. There's even one downstairs, in this building. He's an elderly man in a clerk's jacket, and he's in the canteen, with a tray.
 
-“When he sees you,” says Makima, “he'll say so.” ᴹᵏ
+They don't know one another. But they've all got the same thing in their pockets. It's a stopwatch, with a steel back, and it's the same make every time.
 
-“He won't see me.” ᴹ
+“They're waiting for a signal,” says Mau. “There's a tenth. He's in Nemuro, on the quay, next to a telephone box, and he's holding the line open. When he sees me there, he'll tell them. They'll all start their watches, and they'll have until I can get back.” ᴹ
 
-“He'll see *that* stop.” She's put in the last pin. She stands back to look. “And then they'll start their watches. They think that they've got an hour. It's an hour and forty minutes on the aeroplane, I expect somebody's halved it, to be safe.” ᴹᵏ
+“How long do they think that is?” ᴹᵏ
 
-“I could go and get them now,” says Mau. ᴹ
+“An hour. It's an hour and forty minutes by plane. They've left themselves a bit over.” ᴹ
+
+Makima stands back and looks at her nine pins. She's tapping her lip with the tenth.
+
+“I could go and pick them up now,” says Mau. “I don't need to go to Hokkaido for that.” ᴹ
 
 “You could.” ᴹᵏ
 
-She doesn't say anything else. She's tapping her bottom lip with a pin. He feels it moving about in her, large and slow; it's the thing that she doesn't explain, and he's never asked.
+She goes on looking at the map. He can feel that she's got an idea, and that it's a big one. She doesn't tell him what it is. She generally doesn't, and he's never minded.
 
-“If you do that,” says Makima, “they'll say, ah, well, he hadn't left. They'd have to think of it all over again. It'd be a cousin *and* a brother-in-law.” She turns round. It's her office face; and there's something else behind it with its tail going. “I'd like them to try it. I'd like them to do it properly, with the watches. And I'd like them to be told how it went.” ᴹᵏ
+“If you do it now,” says Makima, “they'll say that it only failed because you'd never left. So they'd try it again. It'd be another letter, and another town.” She puts down the pin. “I'd like you to go. I'd like them to see you there, and start their watches, and do it all exactly as they've planned. And then I'd like them to go home and tell everyone how long they had.” ᴹᵏ
 
-She comes across to his little table. There's a tray on the sill there. There's a spirit stove, that he got her in May, and a small iron kettle. She fills it, out of the jug. She lights the wick, and sets the kettle down, and squares up the handle.
+She comes over to his table. On the windowsill beside it there's a spirit stove, that he'd got her in May, and a small iron kettle. She fills the kettle and lights the wick.
 
-“You like it just off the boil,” she says. ᴹᵏ
-
-* * *
-
-It's two minutes past two.
-
-There's a soldier in his chair. It's sitting bolt upright, as they always do, with its hands on either side of the cup.
-
-It's raining in Nemuro. It's a big, cold, grey rain, off Siberia, and it stops a little way from him all round. He's standing on the end of the quay. He has a look at the sea. He's never been here; he'd like to bring her.
-
-There isn't anything to tell about the rest. It had heard him, or it had smelt him. It was half up on the slip with its mouth open, all those rows. It saw what was on the quay. It was three days old, about, and nobody had ever been kind to it, and it tried to get back into the water.
-
-He closed his hand.
-
-On the bollard, the man in the wet coat sees a thing like a bus fold up. There's nobody near it. It just folds, and folds, like a letter, down to about the size of a fist; and then there's a flat place on the sea. A wave goes over that. A gull sits down on it.
-
-He's got the receiver out. His fingers are so cold that he nearly drops it.
-
-“It's here,” he says. “It's *here*. Go. Go. Go.”
+“You like your tea just off the boil,” says Makima. ᴹᵏ
 
 * * *
 
-In Tokyo, there are nine thumbs that come down on nine buttons.
+He goes at two minutes past two.
 
-The woman at the bus stop lets go of the pram. The man at the gas meter's got his hand in his bag. On the roof of the swimming baths they're already up and running, side by side, with their heads down, and it's just as they'd practised it. And three floors down, in the canteen, somebody in a clerk's jacket has put his tray on the rack. He takes a thing like a knitting needle out from under a napkin. He's ten steps from the table where they're all having their pudding. Kobeni's back is to him. She's telling them about a mint.
+He has a way of doing it. Every one of his soldiers is a shadow, and he can change places with any of them, however far off they are. There's one standing under the quay at Nemuro. So he takes hold of it; and then it's the soldier who's sitting in the chair by the window, bolt upright, with its hands on either side of Mau's cup, and it's Mau who's standing at the end of the quay, in the rain.
 
-He takes one.
+He's never been to Hokkaido. It's a big grey sea, with Russia on the other side of it. He thinks that he'd like to bring her.
 
-He takes two.
+The Devil has smelled him. It's half out of the water, on the slip, with its mouth open. Then it sees what it was that it had smelled. It tries to get back in.
 
-Somebody has got hold of his sleeve.
+He closes his hand. He does it with Blue; he makes a place in the middle of the thing that pulls, and everything else that it's got has to follow. It folds up like a letter. It's the length of a bus, and then it's the size of a car; and then it's about as big as a fist, and it isn't there. A wave goes over the place.
 
-He looks round. There isn't anyone there. He looks down at his sleeve, and the cloth's all bunched, in four folds and a thumb.
+A little way along the quay there's a man on a bollard, in a wet coat, with a telephone receiver held inside it. He can't see any Blue. All that he sees is a monster being crushed by nothing, and somebody in round dark glasses standing in front of it.
 
-“And he gave me a *mint*,” says Kobeni, to the table. ᴷᵒ
+He gets the receiver to his mouth. His hands are so cold that he nearly drops it.
 
-* * *
-
-The kettle hasn't boiled.
-
-It's beginning to talk. Makima's watching it with her hands folded. There's a small chill in the room, and a smell of rain and fish. He's sitting in his chair with the cup in front of him; she can see that he is, and nobody else could. He's got a bit of weed in his hand.
-
-**I got you that,** says Mau. **It's a sort that only grows there.** ᴹ
-
-She takes it from him. She turns it this way and that. It's brown, and it's got bladders on it, like beads.
-
-**It's the nicest thing that I've ever had from the seaside,** says Makima; and she stands it in the pencil jar. ᴹᵏ
-
-Then she gives her attention to the carpet.
-
-They're all there. They're in a row, kneeling, with their hands on their knees; it's the way that they happened to arrive. There's one who's still running. He can't seem to find out how you leave off. The woman's got hold of a rattle. Behind each one of them the light doesn't go quite to the wall.
-
-Nobody's bleeding. They're looking at her. They've seen a photograph, they've all been told what to do about her eyes. Not one of them's doing it.
-
-“Good afternoon,” says Makima. “I'm so sorry. You've had your lunch interrupted.” She comes round to the front of her desk and leans on it. “You're the ones with the watches. May I see?” ᴹᵏ
-
-Nobody moves. It's the man from the canteen who does, in the end. He's about sixty. He's got a kind, tired face. He opens his fingers; and it's in there, it's been going the whole time. It's a nice one, with a steel back. They all hear it. He hadn't thought to stop it.
-
-She reaches down and presses the button for him.
-
-She reads what it says. She holds it out so that he can.
-
-“Forty-one seconds,” says Makima. “And he stopped to pick me some seaweed.” ᴹᵏ
-
-On the stove, the lid starts to rattle.
+“He's here,” he says. “He's *here*. Go! Go! Go!”
 
 * * *
 
-She doesn't keep them.
+In Tokyo, nine people press the buttons on nine stopwatches, and start to move.
 
-He'd thought she would. She makes the tea first. She has a sip of it, and shuts her eyes, and tells an empty chair that it's perfect. Then she goes along the row. She takes each one's watch, and looks at it, and stops it; and she gives it back. She does up their fingers round it. She's very nice to them. She asks the one who was running if he's got far to go.
+The woman at the bus stop lets go of the pram and puts her hand inside it. The two on the roof of the swimming baths start to run. The man at the gas meter opens his bag.
 
-“You'll want to tell people,” says Makima. “I'd like you to. I'd like you to be very accurate. You were quite right to try, and it was a good letter; please say that I said so. He went to Nemuro. It's a thousand kilometres. And this is how long you had.” She's at the end. She squats down on her heels in front of the woman, and straightens the collar of her blouse for her, and she says it as if it were a secret between girls. “You might say, too, that it hadn't boiled.” ᴹᵏ
+And in the canteen, three floors below Makima's office, the elderly man in the clerk's jacket gets up from his table. He's got a long steel needle under his napkin. He's ten steps away from the Division. They're having their pudding. Kobeni has her back to him, and she's telling the others about the man on the train who gave her a mint.
 
-They go down in the lift, all nine. Aki holds the door.
+He takes one step. He takes another.
 
-It's some time before Mau says anything.
+Somebody's got hold of his sleeve.
 
-“You want them to come,” he says. “All of them. At once.” ᴹ
+He looks round, and there's no one there. But he can see the cloth, bunched up, as it would be if there were four fingers and a thumb in it.
 
-She's rinsing the pot. She looks at him over her shoulder. She doesn't hide it. It's there for him to see, if he'd care to go in and look: a great dark shape, down there, with the light moving on it. She's only waiting to see if he'll ask.
+“And then he gave me a *mint*,” says Kobeni, to the table. ᴷᵒ
 
-“I'm tired of finding them in the pram,” says Makima. “Wouldn't you sooner know how many there *are*?” ᴹᵏ
-
-He thinks of Kobeni's back, and ten steps. He thinks of that small hard needle.
-
-“Yes,” says Mau. ᴹ
-
-“Well, then,” she says, and hands him the cloth. ᴹᵏ
-
-She's kept one of the watches.
+She never turns round.
 
 * * *
 
-At three she turns the key in the door.
+On the third floor the kettle hasn't boiled yet.
 
-“Seventy-two hours,” says Makima. “That's what they asked for. I'm going to write and tell them that you weren't available.” She's put the stopwatch on the arm of the green sofa. She's sitting at the end of it. She's got a pad on her knee, and her pen, and she's taking off her shoes. “They thought they could have an hour of you. I've never been so insulted. *I* don't get an hour. I get half past twelve till half past one, and there's always somebody at the handle.” ᴹᵏ
+It's beginning to sing. Makima's standing next to it with her hands folded. She looks at the chair; and the soldier's gone, and it's Mau, with rain on his shoulders, and a piece of brown seaweed in his hand.
 
-They're yellow.
+Nobody but her can see that he's there. He's bent the light round himself, because there are visitors.
+
+**I got you this,** says Mau. **It only grows up there.** ᴹ
+
+She takes it. It's got little bladders on it, like beads. She's more pleased with it than she'd ever let on, and she stands it up in the pencil jar.
+
+Then she turns round, and looks at her carpet.
+
+All nine of them are on it. He'd brought them back with him, one after another, through the shadows. They're kneeling in a row in front of her desk. One's legs are still trying to run. The woman is holding a rattle. None of them's hurt. They've been told, every one, that they must never look her in the eyes; and they're all looking.
+
+“Good afternoon,” says Makima. “I'm sorry to have interrupted your lunch.” She leans back against her desk. “I think that you're the ones with the stopwatches. May I see one?” ᴹᵏ
+
+It's the elderly man from the canteen who holds his out. His hand's shaking. The watch is still running. He hadn't thought to stop it.
+
+Makima bends down, and presses the button for him. She reads what it says, and turns it round, so that he can read it.
+
+“Forty-one seconds,” says Makima. “To Hokkaido and back. He killed it, and he collected all of you; and he stopped to pick me some seaweed.” ᴹᵏ
+
+Behind her the kettle comes to the boil.
+
+* * *
+
+She lets them go.
+
+Mau had thought that she'd keep them, or worse. She pours his tea first, and gives it to him. To the nine on the carpet it looks as though she's given it to an empty chair. Then she goes along the row. She stops each one's watch, and puts it back in their hand, and closes the fingers round it. She's extremely polite.
+
+“I'd like you to go home and tell people,” says Makima. “Tell them that it was a good plan. I mean that. He did go. He went a thousand kilometres. And tell them how long it gave you.” She's come to the last one, the woman with the rattle. She crouches down, and straightens her collar for her. “You might tell them that the kettle hadn't boiled,” she says. ᴹᵏ
+
+Aki takes all nine of them down in the lift. He doesn't ask.
+
+When the door's shut, Mau lets the light go back to how it was. He's sitting in his chair, with his tea.
+
+“You want them to come,” he says. “Not nine. You want all of them to come, at the same time.” ᴹ
+
+He's only just seen it. She's rinsing out the pot, and she looks at him over her shoulder, and she doesn't pretend.
+
+“I'm tired of finding them in prams,” says Makima. “They come in twos and threes, and you have to be looking everywhere at once. I'd sooner that they gave up on being clever. I'd like them to decide that the only way to do it is together. Then we'd know how many there are, and we'd only need to do it once.” ᴹᵏ
+
+He thinks about Kobeni, with her back turned, and an old man ten steps behind her with a needle.
+
+“All right,” says Mau. ᴹ
+
+She hands him the cloth. She's kept one of the stopwatches for herself.
+
+* * *
+
+At three o'clock Makima locks the office door.
+
+“Seventy-two hours,” she says. “That's what they asked for. I'm going to write and tell them that you weren't available.” She's put the stopwatch on the arm of the green sofa. She's sitting at the end of it. She's got a pad on her knee, and her pen, and she's taking off her shoes. “They thought they could have an hour of you. I've never been so insulted. *I* don't get an hour. I get half past twelve till half past one, and there's always somebody at the handle.” ᴹᵏ
+
+It's her socks. He hadn't seen them. They're yellow.
 
 They're the yellow of an egg yolk; and they're as tight as a skin. Round the ankle there's a row of something small, in brown thread. He leans down to see. It's dogs. There are eight of them, nose to tail. The last one's going the other way.
 
@@ -291,24 +305,24 @@ She writes the letter again, at four. It's one line. She signs it with a flouris
 
 * * *
 
-The number gets to Macau that night.
+That night the news gets to the bar in Macau.
 
-It comes in with a man who's holding his own wrist. He's come straight from the airport. He puts the watch down on the bar, and everybody has a turn. It goes from hand to hand. They hold it to their ears. On the blackboard, the fat man's chalk is resting on *OUT OF TOKYO*, and he doesn't know what to do with it.
+Mau's at home, in the kitchen, washing up, and he watches it arrive. It's the elderly man from the canteen who brings it. He's come straight from the airport. He puts his stopwatch down on the bar, and tells them what happened, and they pass the watch from hand to hand. It still says forty-one seconds. On the blackboard behind the bar it still says *OUT OF TOKYO*, with the price next to it. Nobody knows what to do about that.
 
-It's the woman with the grey braids who gets it last. She looks at the dial for a good while with her one eye.
+It's the woman with the grey braids who gets it last. It had been her idea, on Sunday, to get him to go home. She looks at the dial for a good while with her one eye.
 
-“And he'd a cup of tea waiting,” she says.
+“He got there,” she says, “and he killed it, and he came back, and it took him forty-one seconds.”
 
-“She said it hadn't boiled.”
+“She said that the kettle hadn't boiled,” says the elderly man.
 
-“Well, there you are.” She lays it down on the counter, on its back, with great care. “We had it wrong. You could send him to the moon, and he'd be in for supper. It doesn't matter how far you go, with that one. It isn't *far* you want.” She's turning her glass round. You can see that she doesn't care for what she's about to say. “What you'd need is somewhere that hasn't got a road back.”
+“Then I was wrong.” She lays the watch down on the counter. “It's no use sending him a long way off. You could send him to the moon, and he'd be home for supper.” She turns her glass round. She doesn't care for what she's about to say. “It isn't *far* that we want,” she says. “It's somewhere that hasn't got a road back.”
 
 Nobody's laughing tonight. Somebody says, with a bit of a swagger to it, that there isn't any such place.
 
-There's an old man at the end of the bar. He's been there since six. He's had a glass of milk, and he hasn't touched it. He's in a good coat, for the time of year; he's got a white beard, and his hands are lying open on the counter, palms up, just as if somebody had put them there.
+There's an old man at the end of the bar. He's been there since six, with a glass of milk that he hasn't touched. He's got a good coat, and a white beard. His hands are lying on the counter with the palms up, as if somebody had put them there.
 
-“There's one,” he says.
+“There is one,” says the old man. He's got a beautiful voice.
 
-It's a lovely voice. The whole room turns round to it.
+The whole room turns round to look at him.
 
-In the kitchen of a flat in Tokyo, Mau has stopped with a plate in his hand.
+In the kitchen in Tokyo, Mau has stopped with a plate in his hand. He'd know that beard anywhere. He saw it yesterday, on a bench in Munich.

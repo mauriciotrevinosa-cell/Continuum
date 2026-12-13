@@ -11,7 +11,7 @@
 
 * * *
 
-She can't find a chair that she likes.
+It's nine o'clock on Sunday morning, and Makima is walking round the kitchen trying the chairs. She can't find one that she likes. Last night Mau had buckled her into a leather harness, and she'd kept it on until two, and this morning there isn't a part of her that doesn't know about it.
 
 “It isn't the chairs,” says Mau. ᴹ
 
@@ -23,13 +23,13 @@ She can't find a chair that she likes.
 
 There's an avocado sock hung over the oven rail. It's the one that says *NOW*. The other hasn't been found. Nobody's looking at Tiramisu.
 
-It's nine o'clock. It's going to be hot. She has her breakfast with her feet in his lap, and she tells him what's the matter with everyone in the newspaper. She doesn't ask him who's moving. It's a quarter to ten before he notices that she hasn't.
+It's going to be hot. She has her breakfast with her feet in his lap, and she tells him what's the matter with everyone in the newspaper. She doesn't ask him who's moving. It's a quarter to ten before he notices that she hasn't.
 
 * * *
 
-They walk them along the Sumida.
+At ten they take the dogs to the river.
 
-It's a thing that they do on Sundays. She's got four, and he's got three, and the old one goes ahead by herself, off the lead, like the mayor. Nobody looks at him. They look at her; there's a man with a fishing rod who looks at her for so long that he catches the bridge.
+It's a thing that they do on Sundays, all along the Sumida. She's got four, and he's got three, and the old one goes ahead by herself, off the lead, like the mayor. Nobody looks at him. They look at her; there's a man with a fishing rod who looks at her for so long that he catches the bridge.
 
 Himeno's on the embankment. She's sitting on the steps with her shoes off, in a big hat, with a paperback. She isn't there by arrangement.
 
@@ -67,13 +67,13 @@ Nobody says anything. A barge goes by. Makima has turned her head right round, t
 
 * * *
 
-He's watching the boy.
+While they sit there, Mau is watching Denji.
 
-He's got a stick to throw as well, so he throws it. But he's got the boy up there at the edge of it, as he always has.
+He's got a stick to throw for the dogs as well, so he throws it. But he always has Denji somewhere at the edge of his eye, and today Denji is at the café at the crossroads, where Reze works.
 
-The café at the crossroads is shut on a Sunday. The blind's down. There's one lamp on at the back, and two people at a table with a pile of sugar sachets. She's written something on a paper napkin. It's four characters, and it's nobody's name that Denji's ever met. It's hers, or it's the one that she gives people. He's got his tongue between his teeth. He's copying it. He's gone through six napkins, and he's bearing down so hard that it's printing on the table.
+It's shut on a Sunday. The blind's down. There's one lamp on at the back, and Denji and Reze are at a table with a pile of sugar sachets. She's teaching him to write. She's put something down on a paper napkin. It's four characters, and it's nobody's name that Denji's ever met. It's hers, or it's the one that she gives people. He's got his tongue between his teeth. He's copying it. He's gone through six napkins, and he's bearing down so hard that it's printing on the table.
 
-“That one's got a *leg*,” says the girl. She's laughing. She leans across and puts her hand round his, round the pencil, and takes him through it. ʳᶻ
+“That one's got a *leg*,” says Reze. She's laughing. She leans across and puts her hand round his, round the pencil, and takes him through it. ʳᶻ
 
 Down the link, Makima has stopped listening to Himeno.
 
@@ -101,7 +101,7 @@ Then she folds it up, small, and puts it in her apron. She says that he owes her
 
 “What do I get if I win?” says Makima. ᴹᵏ
 
-It's twenty to nine in the evening. The rice is on the table, and nobody's eating it. She's got the red shirt on, and the red cap, and she's kneeling up on the white sofa as though she were driving it. On the television, a long way off, there's a valley full of fir trees.
+It's twenty to nine in the evening, and they're at home, on the white sofa, waiting for the Belgian Grand Prix. They each have a driver. Hers is Schumacher, the German, in the red car. Mau's is Villeneuve, in the blue and white one, who's starting from the front. The rice is on the table, and nobody's eating it. She's got the red shirt on, and the red cap, and she's kneeling up on the cushions as though she were driving them. On the television, a long way off, there's a valley full of fir trees.
 
 “You don't win,” says Mau. “He wins.” ᴹ
 
@@ -131,9 +131,9 @@ There are twenty minutes to go, and they've all come out to the grid. And somebo
 
 They can, though. They've thought of something. They're going to go behind a car, all of them, nose to tail, at the speed that you'd go to church. It's never been done at the start of one before. The man on the television doesn't know what to call it.
 
-And everybody's changing their tyres. They've all got the big ones on, the ones with deep grooves, that you'd want for a river. Blue and white has them, at the front. So has the fellow next to him. All down the line, it's the same: it's raining, so you put your boots on.
+And everybody's changing their tyres. They've all got the big ones on, the ones with deep grooves, that you'd want for a river. Villeneuve has them, at the front. So has the fellow next to him. All down the line, it's the same: it's raining, so you put your boots on.
 
-They show the German.
+They show Schumacher.
 
 He isn't running. He's standing by the red car with his helmet under his arm, getting wet, and there's a person shouting in his ear. He isn't listening to that. He's got his face turned up. He's looking at the sky. He isn't looking at the bit that they're all under; he's looking over there, at the edge of it, on the left, above the trees. He does it for about as long as you'd look at a clock.
 
@@ -157,7 +157,7 @@ They go round three times behind the car, in the spray. And by then it's stopped
 
 It's just stopped. There's a piece of blue over on the left, above the trees. The car with the lights turns off, and lets them go.
 
-She gets him by the third corner after that. No, she's got that wrong, she says so herself, she's shouting: first he gets the one in front of him, on the way into the *hairpin*, and then there's blue and white ahead, in those great boots, slithering, with the road drying under him. He can't do anything. It's awful to watch. The red car simply goes by, as if he'd been parked there.
+Schumacher's past the first man on the way into the hairpin. And then there's Villeneuve ahead of him, in those great boots, slithering, with the road drying under him. He can't do anything. It's awful to watch. The red car simply goes by, as if he'd been parked there.
 
 “*Sorry!*” Makima yells at the television. She isn't in the least sorry. She's beating on Mau's thigh with her fist. ᴹᵏ
 
@@ -173,7 +173,7 @@ She has gone very quiet. She's got her arms round her knees. He can feel it in h
 
 “And then he had to say so. With that man shouting.” ᴹᵏ
 
-On the sofa, beside her, Mau's got a cushion in his arms. He's been holding it for some time. Blue and white's been in to get his boots off. He's come out again in the wrong ones. He's so far down the list that they've had to turn the page.
+On the sofa, beside her, Mau's got a cushion in his arms. He's been holding it for some time. Villeneuve's been in to get his big tyres off. He's come out again in the wrong ones. He's so far down the list that they've had to turn the page.
 
 She leans over, without looking, and pats the cushion.
 
@@ -259,9 +259,9 @@ The man doesn't ring the police. That's what's interesting. He's standing there 
 
 * * *
 
-By one in the morning it's in Macau.
+By one in the morning the news is in Macau.
 
-It's a bar with a low ceiling, over a shop that sells wedding dresses. He can see that far now without trying. It's all smoke, and there are people there of every sort, with nothing in common but their shoulders. There's been a whisper out of Osaka since Thursday, and nobody had liked to believe it. Now they've had the watchman on the telephone, and a man in Yokohama, who's seen the tape. It's been told three times already, and each time it's shorter. Twelve went into a room. They were good; half of the people here have worked with one or other of them. There's a man at the bar crying into a glass, because one was his brother-in-law. Twelve went in, with a map, and a plan, and they'd set up a camera on purpose. And it's got nothing on it.
+There's a bar there, with a low ceiling, over a shop that sells wedding dresses. It's where the people who kill for money go between jobs. Mau can see that far now without trying, and Makima looks through his eyes. It's all smoke, and there are people there of every sort, with nothing in common but their shoulders. There's been a whisper out of Osaka since Thursday, and nobody had liked to believe it. Now they've had the watchman on the telephone, and a man in Yokohama, who's seen the tape. It's been told three times already, and each time it's shorter. Twelve went into a room. They were good; half of the people here have worked with one or other of them. There's a man at the bar crying into a glass, because one was his brother-in-law. Twelve went in, with a map, and a plan, and they'd set up a camera on purpose. And it's got nothing on it.
 
 Nobody's talking about the boy.
 
@@ -285,7 +285,7 @@ At the end of the bar there's a blackboard. It had the dinners on it. A boy with
 
 And then he rules a line, and starts on a list.
 
-It's names. They're not anybody's from the Division. He's got the twins from Odessa, and somebody called the Vicar. He's got a man that Mau can see from here, fast asleep in a hotel by the station in Nagoya. There are numbers going up beside each one, three to one, eight to one, evens. People are pushing up to the counter with money in their hands. They've started to laugh. It's an ugly sort of laugh, and you can tell that it's doing them good.
+It's names. They're not anybody's from the Division. He's got the twins from Odessa, and somebody called the Vicar. He's got a man that Mau can see from here, fast asleep in a hotel by the station in Nagoya. There are numbers going up beside each one, three to one, eight to one, evens. People are pushing up to the counter with coins in their hands. They're gold, and all the same; it's what that world pays with. They've started to laugh. It's an ugly sort of laugh, and you can tell that it's doing them good.
 
 “What are those?” says Makima. “Are those prices?” ᴹᵏ
 

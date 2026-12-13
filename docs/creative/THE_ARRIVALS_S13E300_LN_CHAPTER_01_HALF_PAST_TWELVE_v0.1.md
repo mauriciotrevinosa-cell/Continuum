@@ -11,15 +11,17 @@
 
 * * *
 
-It's got a window in it, so you can see that it's a bill.
+On Thursday morning Kobeni gets a letter from her mother.
 
-There are two things in the envelope. Kobeni knew what they'd be before she'd opened it. She'd read it on the train, standing up. One's a form from the college, for the second year, with the figure typed in. The other is half a sheet of paper in her mother's writing.
+It's got a little window in the envelope, so she knows before she opens it that it's a bill. She reads it on the train to work, standing up. There are two things in it. One's a form from her brother's college, for his second year, with the amount typed in. The other is half a sheet of paper in her mother's writing.
 
 *We saw your street on the news. Mrs. Sato rang to say that it was you. Your father says they must be paying you extra for that sort of thing. Your brother needs the enclosed by the tenth, and there will be books. You might have thought to tell us yourself that there was more. Wear something nicer if they film you again.*
 
 It isn't a horrible letter. She's had horrible ones. She'd gone through it twice, looking for the place where it asked if she was all right. She thought that it might have been on the back.
 
-She's folded it in four, and then in eight. It's in her skirt pocket, at the bottom. It's twenty-nine minutes past twelve, she's on the third-floor landing, and she can smell duck.
+She folds it in four, and then in eight, and puts it at the bottom of her skirt pocket. She doesn't tell anyone.
+
+By half past twelve she's nearly forgotten it. It's the day that she and Himeno are going to have lunch with Makima-san and Mau-san, in the office; she'd asked if they could, last Saturday, and Makima-san had said yes. They're on the third-floor landing, the two of them, outside the door. You can smell duck.
 
 “Is my hair all right?” says Himeno. ᴴⁱ
 
@@ -37,9 +39,7 @@ Himeno looks at her sideways. She's got very nice eyes, both of them.
 
 * * *
 
-There are four chairs.
-
-Somebody's thought about it. There's a cloth on the little table, and it's been made longer; there are four places, with the chopsticks resting on four small china dogs. The window's open. Kobeni sits down on the edge of hers. Himeno takes the one across from her. Mau-san's at the stove, or where there'd be a stove if this weren't an office. He's got his sleeves rolled.
+Inside, somebody has thought about it. There's a cloth on Mau-san's little table, and it's been made longer; there are four chairs, and four places, with the chopsticks resting on four small china dogs. The window's open. Kobeni sits down on the edge of hers. Himeno takes the one across from her. Mau-san's at the stove, or where there'd be a stove if this weren't an office. He's got his sleeves rolled.
 
 Makima-san looks at the last chair. She considers it. She picks it up, and puts it out in the corridor, and locks the door.
 
@@ -85,7 +85,7 @@ Across the table, Himeno-senpai hasn't moved. She's got her chin on her fist. Sh
 
 * * *
 
-They want to hear about the fireworks.
+While they eat, they want to hear about the fireworks that Arai had taken her to on Saturday.
 
 It was *lovely*, says Kobeni. It was so loud. They'd had a good place, by a ditch. Arai-san had brought a mat, and she'd brought a mat, so that they'd each had one, and then there'd been a gap. He'd been very worried about the gap. There was an old man next to them who shouted out the names. They did one that came down like a willow, and it went on coming down until it was in the river. And Arai-san—
 
@@ -145,15 +145,17 @@ She hops down, and gets a paper towel. She does Kobeni's hands for her, one and 
 
 * * *
 
-It's an apricot thing. They do leave some.
+Pudding's an apricot thing. The others have left them some.
 
 At twenty past one Kobeni gets up to clear the plates, and Mau gets up as well. There's a sink in the cupboard, since this morning. He washes. She dries. She's telling him about the old man, all over again, from the beginning, with the bits that she'd forgotten; and you can hear that there's plenty of it, and that she's going to make it last.
 
-It leaves two people on a green sofa.
+That leaves Makima and Himeno by themselves, on the green sofa.
 
 Makima's at one end, with her feet up. Himeno's at the other. She's had her shoes off since the duck. She's turning the little china dog over and over. She's been thinking about how to put it ever since Sunday, and she's thought of some quite clever ways.
 
 “What are you telling me to do?” says Himeno. ᴴⁱ
+
+She means the Control. She'd died in March, and Makima had brought her back; it's only because Makima has hold of her that she's alive at all, and she's always known that. What she doesn't know is what Makima says.
 
 Makima's eyes come round to her.
 
@@ -199,9 +201,9 @@ She leaves it where it is.
 
 * * *
 
-“She's got a letter in her pocket,” says Mau. ᴹ
+“Kobeni's got a letter in her pocket,” says Mau. ᴹ
 
-It's past eleven. They've put the lamp out. She's lying along him, with her ear where she has it, and her hand wound up in his chain.
+It's past eleven, and he and Makima are in bed. They've put the lamp out. She's lying along him, with her ear where she has it, and her hand wound up in his chain.
 
 “I know. I read it on the train.” ᴹᵏ
 
@@ -217,7 +219,7 @@ He strokes her back. She's thinking about the tenth. She's got it written up alr
 
 The old dog turns over at the foot of the bed. Out on the edge of things, there's an old man in a good coat, asleep in a chair with his eyes open. There's a woman on the twelfth floor, talking to nobody. He's told her everything he heard them say in Macau; she'd listened, and nodded, and asked him what there was for dinner tomorrow. But her hand hasn't been out of his chain since Tuesday.
 
-“You saw her,” says Makima, by and by. “With the plates.” ᴹᵏ
+“You saw Kobeni,” says Makima, by and by. “With the plates.” ᴹᵏ
 
 “She dried the same one for ten minutes.” ᴹ
 

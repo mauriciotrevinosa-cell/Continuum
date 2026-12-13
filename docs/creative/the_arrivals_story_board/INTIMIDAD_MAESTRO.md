@@ -2879,6 +2879,18 @@ Con Kobeni y con Himeno, cada una tiene su propia manera de sentir: Kobeni se as
 |---|---|
 | Despertar | Quietos, él llenándola poco a poco |
 | Regadera | Ella lo frota con todo el cuerpo enjabonado; entre los muslos, sin entrar |
+| Pasillo | Caminar sin salirse |
+| Segundo baño | El chorro de agua, y luego "with a person" |
+| Clóset | Cada quien le enseña al otro cómo se toca |
+| Fregadero | Ella lavando como si nada |
+| Abrigos | Solo besos, a oscuras |
+| Proyector | Sus sombras en la pared |
+| Mesita | Se rompe; la risa |
+| Tapete de la oficina | Los pechos, los de ella y con los de ella |
+| Persianas | La espalda, raya por raya |
+| Puerta de la casa | La fuerza de ella |
+| Librero | Aguantarse, y derramarse |
+| Cuarta tina | La mano quieta |
 | Tapete | El de él: el silencio, por dónde le sube, el segundo en que ya no hay vuelta |
 | Canasta | La risa, el ruido |
 | Medias | Cuando sale: lo apretada que está, el jalón, el hueco |

@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 50
 **Source episode:** S13E313
-**Continuity state:** Wednesday 10 September, day one hundred and ninety-nine, from ten to five in the morning to midnight. She wakes up and she hasn't let go. It's the first time, and she sees no reason to start now. The bed, the shower, the stockings, the shower again, the kitchen once the others have gone by train, the car with the glass up, the office, two meetings that they get through, an afternoon that they don't; the way home, the hall, the sofa, the kitchen, the bed. It's a working day. Nobody does any work. Aki holds the third floor together with a sign. Meanwhile eleven different people try to get at Denji, who has a perfectly ordinary Wednesday. Runs alongside Chapter 51 (Kobeni and Himeno, that evening).
+**Continuity state:** Wednesday 10 September, day one hundred and ninety-nine, from ten to five in the morning to midnight. She wakes up and she hasn't let go. It's the first time, and she sees no reason to start now. The bed, the passage, the shower, the mat, the shower again, the stockings, the bath, the wardrobe, the kitchen once the others have gone by train, the coats, the car with the glass up, the lift, the office, two meetings that they get through, an afternoon that they don't; the way home, the stairs, the hall, the sofa, the bookcase, the kitchen, a fourth bath, the bed. It's a working day. Nobody does any work. Aki holds the third floor together with a sign. Meanwhile eleven different people try to get at Denji, who has a perfectly ordinary Wednesday. Runs alongside Chapter 51 (Kobeni and Himeno, that evening).
 
 *When: Wednesday, September 10, 1997. All of it. In the evening, Kobeni and Himeno are at a bathhouse (Chapter 51).*
 
@@ -47,7 +47,13 @@ He goes to slide out.
 
 You've got to wash, though. She says so. She's head of a department.
 
-They get as far as the bathroom by going sideways. She's perfectly serious about it. She's got him by two fingers. She stands under the water with her face up, and he's only holding on to her wrist; he's got the soap, he's doing her back for her. It's about a minute and a half. She says, over her shoulder, that he hasn't said it since the bedroom.
+It's eleven yards. They do it without his coming out.
+
+It's a question of keeping in step. She's in front, bent over a bit, with her hands on her knees; he's behind, holding on to her hips, and they go along the passage like something with four legs that's only just been born. *Left*, she says. *Left*. Each time that they put down a foot it goes right through the both of them. They've got to stop by the linen cupboard. She's got her forehead on the door. “It's only the *walking*,” says Makima, “I'm only *walking*”; and she's walking on the spot, she's just lifting her heels, one and the other, and letting them down. It does it all by itself. It's hardly any bigger than a hiccup. She says “Oh, *bother*,” and her knees go in, and he's got to hold her up by the waist until it's gone by. ᴹᵏ
+
+They set off again. She bumps the light on with her nose.
+
+He does come out, at the edge of the bath; there's a step. She stands under the water with her face up, and he's only holding on to her wrist; he's got the soap, he's doing her back for her. It's about a minute and a half. She says, over her shoulder, that he hasn't said it since the bedroom.
 
 “I love you,” says Mau. ᴹ
 
@@ -121,6 +127,30 @@ They've left the water running. It saves time.
 
 * * *
 
+That's the second. She's going to be strict about this one. She's going to stand at one end; and he'll sit down, on the little wooden stool, with his back to her, and be rinsed.
+
+There's a hose to it, with a brass rose on the end. She does his head. She does behind his ears, as you would for a dog. It's very soothing. She's got a nice hard jet on it, and she goes down his spine, a knuckle at a time, and watches it run off. She does each of his shoulders. She turns him round by the chin, to do the front.
+
+He takes it off her.
+
+“You've got soap on you,” says Mau. ᴹ
+
+“Where?” ᴹᵏ
+
+He shows her. It's only water. He's standing her there, with one foot up beside him on the stool, and he isn't touching her at all; he's got it in his hand, down low, pointing up, and he's letting it play on her. She'd no idea. It's hot, and it's *quick*, it's like a thousand little fingers, they're none of them in the same place twice. It's got no manners. It doesn't slow down when she gasps. She's got hold of the shower rail, that's only got the one end to it. “Mau,” she says, “Mau, that's the *plumbing*—” He brings it in closer. He moves it off; and she goes after it, she's got her hips stuck right out, and her mouth's fallen open. She's trying to get away and she's trying to sit on it. He's looking up at her, with the water coming down all over his face. He goes round, and round, and he finds the spot. He just holds it there.
+
+It's too much, and it doesn't care. There's nobody in there that you could ask to stop. She's jigging up and down on the one leg. She's yelling at a *tap*. It picks her up and shakes her, it's as sharp as vinegar; it isn't anything like him, it hasn't got any middle to it; and she's hardly got her breath before she's hauled him up off the stool by his hair.
+
+“Now do it *properly*,” says Makima. “With a *person*.” ᴹᵏ
+
+So he does it with a person. He sits down again, and she gets on. They've got the hose between them, it's fallen in her lap, it's going off like a firework; he's in her, solid and hot and slow, and there's that racket still going on outside, on the two of them, just where they join. He can feel it drumming on him through her. Neither of them lasts for a minute. He goes off with his face between her breasts, with his hair in his eyes. The stool breaks. It's been in the family for years.
+
+They sit there on the tiles, in the wet, among the bits. The hose is writhing about like a snake. It gets the ceiling. It gets the clean towels.
+
+“We're *clean*, though,” says Makima. ᴹᵏ
+
+* * *
+
 It's the stockings that do it, after that.
 
 She's dry. She's done up to the neck. She's got a clean shirt on, and the black tie; she's got her hair in its braid, and she's looking like something that you'd salute. She's sitting on the edge of the bed. She's got one foot out, in front of her, and she's rolling it up her leg. They're only the plain ones, for work. She smooths them at the knee, and she clips the one side.
@@ -177,6 +207,24 @@ She's still got the flannel on. She's talking about what she'll have the car do.
 
 They let the water out. They rinse off standing up, back to back, with their eyes shut, and don't say a word to each other till they've got their clothes on.
 
+It works. It very nearly works. They're in front of the wardrobe. She's got on the other tie. She's doing his. She's got her hip cocked, and her chin up, and she's giving it her whole attention; she goes over, and under. He's keeping his hands to himself. He's got them in his pockets.
+
+“What are you doing in there?” says Makima. ᴹᵏ
+
+“Nothing.” ᴹ
+
+She has a look for herself. She's only got the one hand free, she's got the other up at his collar, holding the knot. She gets it in next to his. It's warm. It's a bit of a squash. They've got hold of it together, inside his good trousers, her fingers on the outside of his. He shows her. He's never done that. He moves her hand for her, and it's slower than she does it, and it's lighter, up at the top; there's a sort of a twist. She hadn't known. She's had him for half a year, and nobody'd *told* her. She watches his face. She's frowning, she's learning it, like a tune.
+
+“And what do *you* do?” says Mau. ᴹ
+
+She's blushing. It's the first time today. She takes him by the wrist, and puts it up her skirt. She puts her own over the top. It's just the two fingers, flat, and it's side to side; it's hardly anything. It's so *private*. She's never had anybody in there with her. She can't look at him. She's looking at his tie. They stand there, fully dressed, about a foot apart, each with a hand in the other one's clothes, and do it just as they'd do it if there was no one there. It's very quiet. There's only the cloth. He can hear her swallow. He sees how she bites the inside of her cheek, right at the end, and goes up on the outsides of her feet. So *that's* what she does. She sees his eyes go out, like two lamps, an instant before. She's got a palm full of him.
+
+“I'd have thought that you'd make more *noise*,” says Makima. She's shaken. ᴹᵏ
+
+“I did, the first few months. I'd got the dogs looking at me.” ᴹ
+
+She finishes off the knot. She does it one-handed. It's a bit damp.
+
 * * *
 
 It's twenty past seven by the time that they come into the kitchen. They're holding hands. They're both very clean.
@@ -231,9 +279,33 @@ They stay there. She finishes the egg. He's going soft, by slow degrees, and she
 
 “That's very *good*,” she says. ᴹᵏ
 
+They wash up, because Kobeni had cooked. It's only right. She's washing. She's got her sleeves rolled, and her arms in the suds, up to the elbow. He's got the cloth. He's drying; and he drops a spoon. He goes down for it.
+
+He doesn't come up.
+
+“You've still got a *cup* to do,” says Makima. ᴹᵏ
+
+There's no answer. There's a draught, up the back of her skirt. There's a nose. She holds on to the edge of the sink. She thinks, *I shan't take any notice.* She does the cup. She does it inside, and out, and round the handle. He's got his hands on the tops of her legs, with his thumbs, and he's opening her like a book; and he's kissing her, from behind, as if it was her mouth. He's taking his time. She does a bowl. It's all soap and hot water, up at this end, and it's all soap and hot water down at that one. She's got the radio on, for the traffic. There's a lorry shed its load at Ikebukuro. She's standing there, as straight as a post, washing the same plate; and her toes have come up off the floor. There are hold-ups. There are *long* hold-ups, in both directions. His tongue goes right in. She breaks the plate. She's got half of it in each hand, and she's looking out of the window, at a pigeon, with her eyes bulging, and it's all going off in the dark, down there, where she can't see it, like something happening to somebody else. She hears herself say, “*Thank* you, Tokyo.” She's got suds in her hair. ᴹᵏ
+
+“Here's your spoon,” says Mau. ᴹ
+
 In a lane behind the bus stop there's a woman with a pram. She's getting into a taxi. She'd like to go to the airport. She can't say why. There's a hand that had come up out of the hood of it, where the blanket was; it had been quite gentle. It had only shaken its finger at her.
 
 “Two,” says Mau. He's got his forehead between her shoulder blades. ᴹ
+
+* * *
+
+They get their shoes on. They get as far as the hooks.
+
+There are four coats. Two of them are out. There's hers, the long one; and there's his. She's only reaching for her scarf. He's reaching past her; and it's dark in there. It smells of wool, and dog, and the winter. She's walked straight in. She's pulled the sleeves round the two of them like curtains.
+
+“Nobody can see us,” says Makima, in a whisper. ᴹᵏ
+
+There's nobody in. He doesn't mention it. He can't see a thing. He can, of course, but he'd just as soon not. It's only her breath, and buttons. She's found his mouth. It's just kissing. It's a thing that they'd hardly done, they've had no *time*; she's got his face in both hands, and she's kissing him like somebody in a doorway, with the last tram going. It's slow, and deep. It's got the whole of her in it. He can feel it go down through her, like something being poured, and collect. She's started to rock. She's got his leg between hers, with her skirt rucked up, and she's only leaning on it. She's riding his knee, in her overcoat. She doesn't stop kissing him. She hums. He's got his hand flat on the small of her back, inside, and he feels it gather there, under his palm, every little muscle, like a cat getting ready to jump. She breathes in through her nose. She comes into his mouth. He gets it on his tongue, the whole long shake of it, with her lashes going on his cheek.
+
+“*Now* I can go to work,” says Makima. ᴹᵏ
+
+She goes back for her scarf. It's on him.
 
 * * *
 
@@ -349,17 +421,43 @@ There was going to be another meeting, at eleven. It was the Ministry. It's some
 
 They get through that as well, but only because he's got his hand up the back of her jacket. She signs nine things. She couldn't have told you what they were. One's for a boat.
 
+The man packs up his papers. He's left the machine on. He's going to send somebody for it. The door shuts.
+
+It's dark, with the blinds down. There's just that one big square of white, on the wall, and the fan going, and some dust. She's gone to see to the switch. She walks in front of it; and there she is, ten feet high. She stops. She puts up her hand, and so does that. She does a dog. She does it with her ears up.
+
+“Come over here,” says Makima. “Do yours.” ᴹᵏ
+
+He stands where she puts him. They're black, the two of them, up there, with a bright line round. You can't see a face. It's only where they *stop*. She takes off her jacket, and there's a woman taking off a jacket. She's doing it for the wall. She does her blouse; she leans back, so as to have it from the side, there's that whole long curve come out, and the point on the end. She's never seen anything so rude in her life. She gets down on her knees. She's looking sideways. She's arranging them. She opens her mouth; and up on the wall there's a great tall man with his head thrown back, and somebody's making him shorter. And longer. “It's like a *puppet* show,” she says, with her mouth full. She can't leave it alone. She makes them do everything. He's got her up against the light, with one leg over his arm, and all there is on the wall is the one shape, with a lot of knees; and it parts, and you see a bar of white come between them, as thin as a knife; and it goes. It comes. It's dark, and it's light. She's got her cheek on his shoulder, and she can't take her eyes off it. He's only going by what the wall does. They're a beat behind. It gets quicker, up there, that little blink of white. It goes like a shutter. And then it's all just black, and it's shaking.
+
+There's a *click*. It's the next slide. It's a bar chart.
+
+“*Growth*,” says Makima, when she can read it. ᴹᵏ
+
 And it's twelve. She's got her back against the door, and she's turned the key twice. She looks at him across that whole big quiet room. She's got ink on her lip. She's got one hand behind her, on the handle, as you would if there was a flood.
 
 “I've been very good,” says Makima. “I've done *fifty-four minutes*. I'm not going to do any more.” ᴹᵏ
 
 She isn't asking him. She hangs a thing on the outside. It's a sign, it's got a string. *IN A MEETING*, it says. She puts her head out again, and adds something.
 
-They've got seven hours. You'd think that it would wear off; he'd thought that himself. He'd thought, round about the laundry, *well, that's that, then*. It doesn't. It's like a fire in a peat bog, you put it out here, and it comes up there.
+They've got seven hours.
+
+It's his little table that goes first. It's eleven inches from hers, and it's never had anything on it but a teacup. He's leading her by the hand, round the end of it. She says that she'd always wondered. She sits up on there, quite daintily, with her ankles crossed; and he's just got in between, he's just got her knees round him, and he's in as far as you'd dip a biscuit. And there's a sort of sigh. All four of its legs go out, at once, in four directions. They go straight down. It's only two foot six. They land on the carpet, sitting; and *he's* landed, too, right up to the top of her, all in the one go, with her whole weight on the end of it.
+
+Neither of them can talk. She's got her eyes perfectly round.
+
+“It was a very *small* table,” says Makima, when she's able. She hasn't moved. She daren't. She's got her hand pressed under her ribs. She's feeling about, to see how far up he's got. “I think you're in my *lungs*.” ᴹᵏ
+
+He laughs. It's a mistake; it goes off in her like a drum, that high up. She says, “*don't*, oh, don't, do it *again*.” They do the whole of it like that. They never get up. They just sit there, in the wreckage, with their legs round each other, and make one another laugh. He does Kishibe with the megaphone. She does the Deputy Director. Every time, it jumps in her; and it's got so that she's only got to see his mouth start to go. She's holding on to his ears, weeping. She's begging him to think of something sad. He can't. He tells her about the *fish*. She comes on the fish. She's honking like a goose, and it's shaking her from one end to the other, and he's gone, too, he's helpless, he's got no more control over it than a sneeze.
+
+There's a teacup. It rolls out from underneath, and goes round in a circle, and lies down.
+
+“You'll have to make another one,” says Makima. She's patting the bits. “Have it *nearer*.” ᴹᵏ
+
+You'd think that it would wear off; he'd thought that himself. He'd thought, round about the laundry, *well, that's that, then*. It doesn't. It's like a fire in a peat bog, you put it out here, and it comes up there.
 
 * * *
 
-It's the desk, to begin with, since it's the nearest.
+It's the desk, after that, since it's the nearest.
 
 She sweeps it. She does it with the one arm, she's always wanted to: it's the in-tray, and the blotter, and six telephones' worth of wire. She's up on it, on her back, with her heels on the edge. She's got nothing on now but her tie. There's just the one thing that she's kept. It's that little rack with all the rubber stamps.
 
@@ -449,6 +547,30 @@ So he gets her back. He's got a bit no bigger than a sweet. He's got it in his l
 
 * * *
 
+She's got to lie down, after that. She's on her back, on the rug, with a cushion under her head. She's just getting her breath. He's propped up on his elbow next to her. He's not doing anything. He's looking.
+
+“What?” says Makima. ᴹᵏ
+
+“I've hardly said hello to them,” says Mau. “All day.” ᴹ
+
+She squints down. There they are. She'd forgotten about them, to tell the truth, they'd just been coming along. They're pink, and they're rather chewed. One's going off a bit to the left.
+
+“Well, say it, then,” she says. ᴹᵏ
+
+He does that. He's got both his hands round the one, and he lifts it up, like something that he'd found on a beach. He's so *pleased*. He gives it a kiss, on the underneath, where it's damp. He goes all the way round, with his lips shut, and he won't go near the middle. She tells him that he's missed it. He says that he's coming to that. It's gone tight; it's standing up, it's as dark as a cherry, and it aches. He blows on it. She says a bad word. He's gone and started on the *other* one. She's got hold of his hair, and she's steering; he's as heavy as a horse. And when he does take it in his mouth she feels it pull at the soles of her feet. He's in no hurry. He sucks on it, long, and slow, and hard, with his tongue going round; there's a wire, and it goes directly down, and somebody's ringing a bell on the end of it. There's nobody down there. There's nobody doing a thing to her down there. She's got her knees together. She's squeezing her own thighs. “You can't,” she's saying. “Not from just *that*. I've never, you can't—” He's got the one between his finger and thumb, and he's got his teeth on the other, as gently as you'd hold a pencil; and he hums.
+
+She can, as it turns out. It's up high. It's all silver, it goes off behind her breastbone and runs down her arms. She hadn't known that you had one in there.
+
+She lies there. She looks at them with a good deal more respect.
+
+“Come up here,” says Makima. “It's your turn. They want to say it back.” ᴹᵏ
+
+She pushes them up together in her two hands, round him, and they're hot, and they're slippery from his own mouth. She's got her chin on her chest, to see. He's got his hands flat on the rug, up over her head. He goes between. It's as soft as anything in the world. She's waiting for him at the top, each time, with her tongue out; it's just a touch, it's a lick, and he's gone again. She's crossing her eyes. She's enjoying it enormously. She says that he's like a *train* coming out of a tunnel. He can't hold it back; he'd like to, he's never had such a view. It goes on her neck, and under her chin, it's all over the red stone. There's some in her eyebrow.
+
+“*Hello*,” says Makima. ᴹᵏ
+
+* * *
+
 It gets slower. It gets so that he couldn't tell you where one leaves off.
 
 She has him under the window, with the sun on them. She's on top, and she's got him by the wrists.
@@ -472,6 +594,22 @@ She doesn't make a sound. It just tips her out. It goes down her like sand runni
 “—back,” says Makima, in a small voice, when it's let go of her. “It was a very good hat.” ᴹᵏ
 
 It's about three o'clock. They've both dropped off. She's lying on him, with him in her, and her mouth open on his collarbone; it's the first time that there's been nobody awake in that room since noon. It's for about as long as it takes to boil an egg. There's a bee. And then she says, “*What?*” out loud, to somebody; and they find that they'd already started.
+
+It's the nicest of the lot, that one. They've neither of them got any idea how long it had been going on. They've only come in at the middle. They're both still warm from being asleep, and half stuck together; she's got sleep in her eyes, and he's moving in her, with his mouth open on her hair, and he isn't even awake. She lies there and lets him dream it.
+
+* * *
+
+The sun's got round. It's coming in through the slats. She's on her front, on the green velvet, with her arms up round the cushion, and it's lying all across her, in stripes. It's a gold one, and a dark one. They go right down.
+
+He starts with the top. He does the gold ones first. He goes along it with his mouth, from the one side to the other, over her shoulder blades, and it's warm; and he goes back along the dark one, and it's cool. It's like mowing a lawn. She's purring. It's not anything, it's only her *back*. She can't see him. She doesn't know if it's going to be lips, or it's teeth; there's one that's just his breath, and all the down stands up. He's got to the ninth. There's a place that's about two inches over the bottom of her spine, and he puts his tongue on it, flat; and her hips come up off the sofa as if she'd sat on a pin.
+
+“There's nothing *there*,” says Makima, into the cushion. ᴹᵏ
+
+“No,” says Mau. He does it again. ᴹ
+
+There are fourteen stripes. He's gone down the lot, and he's coming up. He does the two dimples. He does the crease, underneath, where her legs start; he bites that. He hasn't been anywhere that you'd call anywhere. She's lying with her face squashed, and her fists shut, and she's rubbing herself on the velvet, she's going round and round on it, very slightly, the wrong way of the nap. He's noticed. He's put his hand on the small of her back, and he leans. It's just to give her something to push on. “Go on,” he says, right down at her ear. “I'll do the gold ones.” She does it all by herself, with his mouth on the back of her neck. It comes up through her from underneath like heat through a floor. When he turns her over, there's a wet patch on the sofa in the shape of a pear.
+
+The form says *emergencies*. They've had five.
 
 * * *
 
@@ -579,7 +717,17 @@ She does the last fourteen backwards, on her hands and her heels. He never let g
 
 There's nobody in. There's one lamp on, in the hall.
 
-The door isn't shut, even; she's shoved him up against it, and that's what shuts it. She's got no manners left. She's had him every way that there is since ten to five, and she's dragging his shirt off with her teeth, what there is of it. She hangs up the jacket. She's still got that much. She turns round from the hook; and there's somebody there.
+The door isn't shut, even; she's shoved him up against it, and that's what shuts it.
+
+She's got no manners left. She's had him every way that there is since ten to five, and she's dragging his shirt off with her teeth, what there is of it. She's got him pinned there by the wrists. She's strong; he forgets, they both do, and she's *not* a person, she could hold up that door if the building fell down. She does it now. She's got her whole body on him, she's grinding him into the wood. She hitches up a knee, and gets her foot on the handle. She has him. He hasn't got any say in it; he's just got to stand there with his arms over his head, and be used. She's looking him right in the eye. She's got her teeth showing. It's hard, and fast, and it's all from her, from the hips, it's like being hit by the sea; the letter box is going *clack, clack, clack*. She's growling. He's never been held so tight by anything in his life. He can feel every bit of that strength, right up inside her, shut round him, and she's being so careful. She's only using about a tenth.
+
+“You can break something,” says Mau. He's got hardly any voice. “If you like. I'll grow it back.” ᴹ
+
+It's that. It's as if he'd said a *poem*. She lets go of his wrists, and takes his face, and her eyes have filled right up; she comes with her mouth on his, with a crack, that's the hinge, and a sob. She's shaking so much that she slides straight down him on to the mat. She takes him along with her. He finishes there, on his knees, on the *WELCOME*, with her arms tight round his neck.
+
+“I wouldn't,” she's telling him. “I'd never. I'd mend you with my own *teeth*.” ᴹᵏ
+
+It's some time before she gets up. She hangs up the jacket. She's still got that much. She turns round from the hook; and there's somebody there.
 
 It's only the mirror. It's two metres of it. There are those two old handprints.
 
@@ -621,7 +769,15 @@ He sits up, and gets his arms round. He turns her about, with her knees in the c
 
 She gets as far as Kawasaki. He's got nothing much left to give her, and he gives her that. She can feel it's less. It's only a few hot drops, and a long, long trembling. She holds it in there with her hand, as if it was the last of the tea.
 
-There's a record, on the player. It's that one from the bar; she'd got it out of the old woman, for a bottle of something. She'd like it on. He says that she'll have to go and see to it, then. She does go. She goes across that whole room on her hands and knees, with him coming along behind her, and *in* her, like the back end of a pantomime horse. They've got to stop twice on the way. They've got to stop for quite some time, by the bookcase. There's a row of her files along the bottom shelf, and she's got her teeth in the one for 1994. She gets the needle down at the fourth try. It's the trumpet. It goes on for three and a half minutes; and it's just long enough, and they don't hear one note.
+There's a record, on the player. It's that one from the bar; she'd got it out of the old woman, for a bottle of something. She'd like it on. He says that she'll have to go and see to it, then. She does go. She goes across that whole room on her hands and knees, with him coming along behind her, and *in* her, like the back end of a pantomime horse. They've got to stop twice on the way.
+
+The first time's the rug. It's only that her knees hurt; so she lies down on her side, and he lies down behind, and they say that they'll just wait there a minute. It's a long minute. She's got her leg drawn up. He's got his hand over the front of her, quite still, like a person keeping a place in a book. It's all gone very heavy. It's like treacle, they can hardly lift it. They hang about there, on the edge of it, the pair of them, for she doesn't know how long. She says, “Don't let's. I want to save it,” and they don't. They've never done that. They get up on their hands and knees again, shaking all over, with it all still in there, right up to the brim. They go along as though they were carrying a bowl of soup.
+
+They spill it by the bookcase. She'd only put out a hand, for balance. There's a row of her files along the bottom shelf; she's got her teeth in the one for 1994, and she's got her arm round the encyclopaedia, and he hasn't done a thing, he's just *breathed*. It goes over. It goes over in her, and that tips his, and it all comes down at once, two goes' worth, three; it's simply pouring. She can hear it patter on the boards. It doesn't seem to have an end to it. She's got as far as volume six.
+
+“That's what *happens*,” says Makima, with her cheek on *Hokusai to Ink*, “when you *save* things.” ᴹᵏ
+
+She gets the needle down at the fourth try. It's the trumpet. It goes on for three and a half minutes; and it's just long enough, and they don't hear one note.
 
 * * *
 
@@ -665,7 +821,13 @@ It goes in, all the way. He sees it. She doesn't say a word, for once. She puts 
 
 It's the bed, last. It's where they came in.
 
-It's twenty to twelve. They've had a bath. They'd sat in it, at the one end, like a pair of spoons, and been too tired to lift up the sponge. He's still *APPROVED*, a bit, if you get him in the right light. It's going to want a nailbrush. He'd dried her. He'd had to do her hair sitting down. Someone's been in and changed the sheets. There's a window open; there's a small cool wind, that smells of rain on its way from somewhere else. The other two aren't back.
+It's twenty to twelve. They've had a bath. That makes four.
+
+They'd had to; they were stuck to things. They'd sat in it at the one end, like a pair of spoons, and been too tired to lift up the sponge. The rail's on the floor. There's half a stool. He'd got his arms round her, and she'd got her head back, and they'd neither of them had any intention. It was only that she'd gone to wash, and it stung; and he'd said, let me. He'd cupped his hand there, under the water, over the whole of her. He was just keeping it warm. He hadn't moved a finger. It was like holding a bird. And she'd lain there, and looked at the tap dripping, and after about a hundred drips she'd said, in a tone of mild surprise, “Oh. It's *doing* it.” It was. It had just come up, all by itself, like the tide. It went out again. It didn't so much as make a ripple. He'd kissed her wet ear.
+
+“That's the laziest one that I ever had,” she'd said. “I didn't even get up for it.” ᴹᵏ
+
+He's still *APPROVED*, a bit, if you get him in the right light. It's going to want a nailbrush. He'd dried her. He'd had to do her hair sitting down. Someone's been in and changed the sheets. There's a window open; there's a small cool wind, that smells of rain on its way from somewhere else. The other two aren't back.
 
 She's lying on him, with her ear in its place. She's as limp as a glove. Everything that she's got aches, in a sort of chord.
 

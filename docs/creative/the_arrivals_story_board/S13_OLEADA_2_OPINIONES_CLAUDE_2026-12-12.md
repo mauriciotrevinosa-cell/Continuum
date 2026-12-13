@@ -541,3 +541,5 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 **Escrito (jue 11 sep, #52):** día 200; Ear y el voto. Cierre: un Devil viejo, sin dueño, viene caminando por el fondo del mar hacia el corazón de Denji.
 
 **Sky en #52 (Mauri, 2026-12-12):** "aqui puede quedar sky demasiado bien" → Makima no deja que Mau se cure ni que los haga flotar; dobla ella un pedazo de cielo y lo lleva cargando a desayunar. Primera vez que lo carga ella.
+
+**Ciel y Noise en el desayuno de #52 (Mauri, 2026-12-12):** "y ciel se queja con los dos jajajajajajajja y mau le pregunta que que hiceron ellso dos y nosie dice private familiy matters y ciell le avienta algo" → escrito: ellos cuidaron los ojos todo el miércoles (los once avisos eran de Ciel; su casa de cartas se cayó 46 veces); a las tres nadie estaba de guardia. En Reality, Noise es "he", trae sombrero, y los dos miden lo que una caja de cerillos.

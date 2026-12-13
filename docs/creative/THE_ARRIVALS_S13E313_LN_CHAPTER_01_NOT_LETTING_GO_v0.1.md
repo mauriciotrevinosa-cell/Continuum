@@ -805,9 +805,17 @@ They come on the first one. It's only the one between them. It starts in him, an
 
 * * *
 
-Somebody's left a tray. It's on the floor, outside. It's half past two.
+There's a knock. It's about as loud as a moth. They hear a pair of shoes going off, *tick, tick, tick*, rather fast.
 
-It's cold noodles, with a block of ice in the bowl. She brings it in on her hands and knees. They're so hungry that they eat it with their fingers. She's got broth all down her. She's holding up a noodle, and he has to come and get the other end; and it's a long one. And then there's only the ice. It's about as big as a fist. It's clear as glass.
+It's a tray. It's on the floor, outside. It's half past two.
+
+It's cold noodles, with a block of ice in the bowl, and two plums; there's a towel, folded in four. There's a note.
+
+*You have to EAT,* it says. *We had ours with Arai-san. Himeno-senpai's all right, she's only in the cupboard again. The hand towel is for whatever you need it for. —K.*
+
+“She thinks of everything,” says Makima. She's really moved. “That's *ours*, that is.” ᴹᵏ
+
+She brings it in on her hands and knees. They're so hungry that they eat it with their fingers. She's got broth all down her. She's holding up a noodle, and he has to come and get the other end; and it's a long one. And then there's only the ice. It's about as big as a fist. It's clear as glass.
 
 She gets it in both her hands, and has a look at him through it.
 
@@ -979,7 +987,7 @@ He turns away the Ministry at one. He says it's a matter of national security. H
 
 “What are they *doing* in there?” says Denji. ᴰᵉ
 
-He's come up with a tray. He's been sent. He's got rice on his chin.
+He's come up for the tray. He's been sent. He's got rice on his chin.
 
 “Working,” says Aki. ᴬᵏⁱ
 
@@ -987,7 +995,7 @@ Denji looks at the sign. He looks at the string. It isn't moving. He has good ea
 
 “He's never going to *die*, is he?” says Denji. It's quite conversational. “That four-eyed prick. He's just going to be in there. For *ever*.” ᴰᵉ
 
-He puts the tray down. He does it without spilling. He's nearly under the skylight, when he turns round to go; it's old, it's wired glass, and there's a person been up there since noon, with a diamond. It's quite a good plan. It's a hundred and twenty kilos, and it'd come down point first. It does come down. It gets to about a foot over his head. It stops, and it goes back up.
+He picks up the tray. There are two plum stones on it. He's nearly under the skylight, when he turns round to go; it's old, it's wired glass, and there's a person been up there since noon, with a diamond. It's quite a good plan. It's a hundred and twenty kilos, and it'd come down point first. It does come down. It gets to about a foot over his head. It stops, and it goes back up.
 
 The boy scratches his ear. There's a draught.
 

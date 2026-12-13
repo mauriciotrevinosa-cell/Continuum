@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 52
 **Source episode:** S13E314
-**Continuity state:** Thursday 11 September, day two hundred. Makima can't walk, and won't be mended. He carries her. Himeno has put a line on the refrigerator. Thursday's duck; the four of them, upstairs, with a cushion. They get to talking about dogs: the one that sneezed, the one that slept in the hall for a month, why only Tiramisu has a name. Somebody asks Mau if he ever had one, and he remembers a fight, and that at the end of it there was a dog. He's been in there the whole time. He's never been let out, because nobody here could see him. At home, with the furniture pushed back, Mau makes a vow: Ear will never fight in this world, and everyone in it will be able to see him. Ear agrees. Nine. Mau knows the name and doesn't know where he got it. Out past the bay something has come up that doesn't care about any of them; it only wants a heart.
+**Continuity state:** Thursday 11 September, day two hundred. Makima can't walk, and won't be mended; and it turns out that Mau can't either. Kobeni and Himeno carry them in to breakfast. After that he carries her. Himeno has put a line on the refrigerator. Thursday's duck; the four of them, upstairs, with a cushion. They get to talking about dogs: the one that sneezed, the one that slept in the hall for a month, why only Tiramisu has a name. Somebody asks Mau if he ever had one, and he remembers a fight, and that at the end of it there was a dog. He's been in there the whole time. He's never been let out, because nobody here could see him. At home, with the furniture pushed back, Mau makes a vow: Ear will never fight in this world, and everyone in it will be able to see him. Ear agrees. Nine. Mau knows the name and doesn't know where he got it. Out past the bay something has come up that doesn't care about any of them; it only wants a heart.
 
 *When: Thursday, September 11, 1997. The flat, the car, the third floor, and the flat. It's clear, with a bit of a wind.*
 
@@ -35,27 +35,63 @@ She's a list of it. She gives it to him, lying there, with her cheek on his tag.
 
 “It's my two hundredth.” ᴹᵏ
 
-So he slides out of her, as slowly as he's ever done anything, with her holding on to his ears. They both look at the ceiling till it's over. He gets up, and he's stiffer than he'd thought. He gets an arm under her knees.
+So he slides out of her, as slowly as he's ever done anything, with her holding on to his ears. They both look at the ceiling till it's over. It feels like having a tooth out. She lies there with her knees apart, and gives a small sad sniff, as though somebody had gone home.
 
-“*Love* you,” says Makima, going through the air. “You've got *APPROVED* on your head.” ᴹᵏ
+He sits up. He puts his feet on the floor. He's held up a bridge; he's closed his hand on a thing the size of a bus. He gets an arm under her knees, and one round her back, and stands.
 
-“I love you. I know.” ᴹ
+He sits down again.
+
+There's a pause.
+
+“What are you doing?” says Makima. ᴹᵏ
+
+“I don't know,” says Mau. He's looking at his own legs with a good deal of interest. They're shaking. They're going like a pair of tuning forks, all by themselves, from the hip to the knee. ᴹ
+
+“Are you *broken?*” ᴹᵏ
+
+“I think that I'm only empty.” He tries it once more. He gets about halfway, and everything behind his thighs lets go at once, and he lands on the edge of the bed with her on top of him. They both say *ah*. It turns out that there's nowhere on either of them that you can land on. ᴹ
+
+She's staring at him. It's coming up in her like a sunrise.
+
+“I did that,” says Makima. “There's armies couldn't do that. I *did* that.” ᴹᵏ
+
+“You could have had it in the agenda.” ᴹ
+
+“You're not to mend it! If I've got to keep mine then you've got to keep yours.” She's shaking him by the chain. It hurts her stomach. She's crying with laughter, and it hurts her stomach, and she can't leave off. “Oh, don't. Oh, I can't, I've got a *stitch* in my, don't make me, we've got to be there at *nine*—” ᴹᵏ
+
+They give it some thought. He puts his trousers on lying down; there are other people in the house. They go about the rest like two men with a piano. He's to lean on the bedpost; she's to lean on him. They get as far as the door in that way, in six goes. There's a chair, and they have a rest on it. They get to the passage. They've got one of the walls each. Her knees are knocking, and his are, and they aren't in time; she's holding up the blanket with her teeth. About at the linen cupboard she looks across at him. He's grey. He's got his cheek flat on the wallpaper.
+
+“*Left*,” says Makima. ᴹᵏ
+
+It finishes the both of them. They slide down, one on each side, till they're sitting on the boards with their feet touching.
+
+That's where Kobeni finds them. She's come in with the dogs. She's got grass on her socks. She looks at the one, and she looks at the other, and she puts down the leads.
+
+She doesn't ask. She goes and gets Himeno.
+
+“*Right*,” says Himeno. She's got a spatula in her hand. She has a look at the head of Special Division 4, in a blanket, with a tram up her arm; and at the most dangerous thing in Japan, who can't get up. He's got *APPROVED* on his forehead. Her mouth's doing something. She gets it under control. “You take the legs,” she says, to Kobeni. “I'll have this end. On three.” ᴴⁱ
+
+They do her first. They do her very nicely, like a rolled-up carpet. She goes by him, at about the height of his head, with her hair trailing.
+
+“*Love* you,” says Makima, going through the air. ᴹᵏ
+
+“I love you,” says Mau. ᴹ
+
+Then they come back for him. It takes the two of them, and Beru.
 
 * * *
 
 Somebody's burning toast. It's Himeno.
 
-She's up before anybody. She's dressed. She's had a bath, and she's got an apron on over her work shirt, and there's a look about her that he can't put a name to: it's as if she'd had her hair cut. She's singing under her breath. She turns round, with the pan, and sees what's coming in at the door.
+She'd been up before anybody. She's dressed. She's had a bath, and she's got an apron on over her work shirt, and there's a look about her that he can't put a name to: it's as if she'd had her hair cut. She's gone back to the stove as though nobody had been carried anywhere. She's singing under her breath. They've been propped up at the table, side by side, like a couple of sacks.
 
-It's the attaché, in his trousers. He's got the head of Special Division 4 in his arms, in a blanket. There's one long white foot sticking out. There's an arm, and it's got a railway on it.
-
-Himeno looks at them. You'd expect a remark. You can see one going by, behind her eyes, with its hat on.
+She turns round with the pan, and looks at them. You'd expect a remark. You can see one going by, behind her eyes, with its hat on.
 
 “Eggs?” says Himeno. ᴴⁱ
 
 “Two,” says Makima. “I'd like them sitting up. I can't.” ᴹᵏ
 
-He puts her on the chair, on a cushion, on another cushion. She lets herself down on it like a duchess getting into a cold sea. Kobeni's come in with the dogs. She's got grass on her socks. She takes one look, and she puts down the leads, and goes off; and she comes back with the pillow from her own bed, and tucks that in behind.
+There's a cushion, on the chair, and another cushion. She lets herself down on it like a duchess getting into a cold sea. Kobeni goes off; and she comes back with the pillow from her own bed, and tucks that in behind. She thinks, and goes back up. She gets the one for him out of Himeno's.
 
 It's on the refrigerator. Makima's facing it. She's got a spoon halfway to her mouth, and she stops, and leans out as far as she's able.
 
@@ -73,7 +109,11 @@ He's thinking about a suit of armour, with a loofah. He'd had an account of it, 
 
 * * *
 
-He carries her down the stairs. He carries her out to the car.
+It's an hour before he's got his legs. He has two lots of eggs, and somebody's toast; and he stands up, and he stays up. She holds out her arms.
+
+“All day,” says Makima. “I haven't *forgotten*.” ᴹᵏ
+
+So he carries her down the stairs. He does it with his back against the wall, a step at a time. They go by the twentieth without looking at it. He carries her out to the car.
 
 Sekine's holding the door. He looks at the attaché, and who he's got. He looks straight in front of him.
 
@@ -89,7 +129,7 @@ She goes up in the lift on his back. She goes along the corridor like that, with
 
 It's Thursday, so it's duck.
 
-He's moved the little table over by the window. There are four places. There are three chairs, and there's a chair with all the cushions off the sofa. The door's shut. There's a nice fresh wind, and the blinds are tapping. She's being fed. She's got him by her, with his arm along the back, and she only has to open her mouth. Kobeni's got her shoes off. Himeno's had two helpings; she's sitting with her elbow on the sill. He's noticed that she isn't looking at his hands. She looked at them once. She'd had a good long honest look, and she'd said, “Pass the plums”; and that was that, as if she'd just been checking on the time.
+He's made her the new little table, and he's moved it over by the window. There are four places. There are three chairs, and there's a chair with all the cushions off the sofa. The door's shut. There's a nice fresh wind, and the blinds are tapping. She's being fed. She's got him by her, with his arm along the back, and she only has to open her mouth. Kobeni's got her shoes off. Himeno's had two helpings; she's sitting with her elbow on the sill. He's noticed that she isn't looking at his hands. She looked at them once. She'd had a good long honest look, and she'd said, “Pass the plums”; and that was that, as if she'd just been checking on the time.
 
 They've got on to dogs. It's the old one's fault. She'd brought up a sock at breakfast.
 

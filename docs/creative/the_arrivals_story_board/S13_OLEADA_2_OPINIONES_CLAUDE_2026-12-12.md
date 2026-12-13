@@ -415,3 +415,17 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 
 - El Gun Devil sigue siendo lo único para lo que vive; si apareciera hoy, se va y llama a Curse las veces que haga falta. A Himeno la quiere al lado de eso, no en lugar de eso.
 - El renglón 41 de su lista era *Himeno:* y no sabía qué poner. Ahora puso que está bien, porque no se queda sola. Le duele que sea Mau; le dolería más que no fuera nadie. Duerme bien desde el viernes.
+
+## Ronda 18: Hell y la salida (Mauri, 2026-12-12)
+
+> "pero en hell se topa a darkness y todo y regresa le dice al hell devil que le de quien hizo el contract lo mata y para perdonarlo le pide que le abra una puerta para reocger sus lentes"
+
+> "y luego la salida de hell si tiene que vers ey le puede costar a mau tal ves quemando su cerbro aun mas y usando rct que salga y que al abrir salga un frio que este el ahi respirando fuerte emputado con el aliento como humo por el firo y hace el cambio a ya no apagar el domain y se le quedan los ojos violetas y luego lo de la pregunta a kishibe y de ahi makima asustada verdad y una duda como habiamos dicho que mau se le tronaba el cerebro o algo me acuerdo de decir que la pelea contra pochita era contra reloj"
+
+**Orden fijado:** Darkness (no le hace nada, un feeling) → Mau abre el hoyo con Limitless y deja los lentes → **la salida, en la página:** se le quema el cerebro y el RCT se lo rehace; sale el frío; él respirando fuerte, encabronado, con el aliento como humo; pelo blanco → Monarch's Domain ya no se apaga, ojos violeta → el Hell Devil le entrega a quien hizo el contrato; Mau lo mata → para perdonarlo, le pide una puerta para ir por los lentes (Darkness se los está probando, finge limpiarlos) → Makima asustada → la pregunta a Kishibe.
+
+**Lo que ya estaba apuntado sobre el reloj:** cuarenta segundos contra Pochita, con hemorragia, los ojos cerrados y solo los sentidos de Maki, ganarle antes de desplomarse (CHAT y IDEAS del 9 dic). La hemorragia venía de reconstruir la ciudad; el segundo voto le bloquea CE y RCT (PARA_CHAT, 4 dic).
+
+**Propuesta de Claude para unirlo (pendiente):** abrir el Infierno le deja el cerebro roto, y lo único que lo mantiene entero es el RCT, sin parar. Makima lo siente: algo que no termina de cerrar. Cuando el segundo voto le quita el CE, se va el RCT y empieza el reloj.
+
+**Pendiente de Mauri:** a quién entrega el Hell Devil. Propuesta: la muñeca (el viejito), para que la Santa de verdad siga viva para Denji.

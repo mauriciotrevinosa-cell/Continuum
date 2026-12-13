@@ -429,3 +429,21 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 **Propuesta de Claude para unirlo (pendiente):** abrir el Infierno le deja el cerebro roto, y lo único que lo mantiene entero es el RCT, sin parar. Makima lo siente: algo que no termina de cerrar. Cuando el segundo voto le quita el CE, se va el RCT y empieza el reloj.
 
 **Pendiente de Mauri:** a quién entrega el Hell Devil. Propuesta: la muñeca (el viejito), para que la Santa de verdad siga viva para Denji.
+
+## Ronda 19: los lentes de Darkness, el reloj y Reze (Mauri, 2026-12-12)
+
+> (lentes) "solo una cosa que propongo que darkness le ponga un coating de el de obsucridad completa como un gracias por no pelear y ahora esos lentes mau ya no ve osea solo ve obscoruidad y con ellos por fin puede descansar de ratos"
+
+> (reloj) "el problema de eso es que tiene 1 minuto matando a todos y unos 40 segundos y con el balckflash penalizandolo depsues por romepre el binding vow osea mientras no rompamso nada de eso estamos bien osea noa cortar por dramatizar pero si funciona de esa manera perfe"
+
+> (hemorragia) "ya si y que el black flash sea que lo termine destrozando y ayudando a ganar"
+
+> (Santa) "mira mejor que mau haga el domain y denji se lanze en un frensi por doll pero el damage que le haga se le esta rebotando a mau y que en una que mau lanze un slash hacia ellos cuando se este cerrando el domain que se acabe el timer algo le alcanze a pegar a reze un error de denji en su empute mentandole la madre amu y algo que le lanza le puede pegar a reze o que mau le lanze algo a denji para que se calme pq tiene roto el cerebro y reze se cruce y mau no alcanze a apagarlo todo mau sabe que va a rveivir pero denji no entonces y pueded ecirle a reze que el no puede d=vivir sin ella y justo cuando mau este a punto d ematar a santa real ahi es cuando santa gita help y se activa pochita y dejaria a santa bajo el control d emakima que opinas"
+
+**Fijado:** un minuto de barrera matando a todos → unos cuarenta segundos contra Pochita → el Black Flash lo hace ganar y lo termina de destrozar → castigo por romper el voto. No se cambia para dramatizar. La Santa de verdad queda viva y bajo el Control de Makima. Reemplaza "Denji le pide a Mau que le deje a Santa".
+
+**Propuestas de Claude (pendientes):**
+- Con el RCT apagado, cerrar los ojos no apaga los Six Eyes; los lentes de Darkness sí. Se los pone para pelear contra Pochita solo con los sentidos de Maki.
+- Lo de Reze: Denji le lanza algo a Mau, Mau le contesta para calmarlo, se acaba el tiempo y el voto le quita el CE a medio gesto; por eso no alcanza a apagar el corte. Reze se cruza.
+- Los cortes de Denji a Santa dentro de la barrera le pegan a Mau: parte de la sangre es de Denji, y él lo ve.
+- El frenesí de Denji necesita motivo: Santa convirtió en muñeco a alguien suyo (¿el viejo del limonero?).

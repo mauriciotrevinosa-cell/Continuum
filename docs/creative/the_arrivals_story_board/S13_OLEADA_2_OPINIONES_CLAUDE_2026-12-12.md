@@ -683,3 +683,11 @@ Hecho en #55 (ya habían fumado juntas en mayo, corregido), #56 y #57.
 - **Maldiciones de grado especial: sí, y pronto.** Un Devil nace del miedo; una maldición nace del duelo y del rencor. La de un desastre no es el miedo al temblor, es lo que se quedó en la gente después (Kobe, enero de 1995). No copiar a Jogo, Hanami y compañía: hacer las propias.
 - **La primera nace de Ikebukuro**, de lo que la gente va a ver y perder ese día. O sea, de Mau.
 - **De dónde sale la presión.** No de ganarle a Mau. Makima no puede ver maldiciones, solo por los ojos de él. Cuando él quede sin CE, ella se queda ciega a ellas y solo Himeno las ve. Ahí, en el reposo, la amenaza es para los suyos.
+
+## Ronda 31 (Mauri, 2026-12-13)
+
+> (Monarcas y Rulers) "me agrada y podriamos crear nuevos monarcas rulers y asi para darle challenge mau el mismo mundo haciedno su defenssa"
+
+**Fijado:** los Monarcas y los Rulers de la Casa no entran a Reality. Este mundo hace los suyos, nuevos, como su propia defensa contra Mau. Entran cuando toque el maná (orden del 7 de diciembre). Las maldiciones de grado especial quedaron sin objeción; falta platicarlas.
+
+**Escrito (sáb 20 sep, #64–#66).** Sigue: los veinte minutos sin Mau (de las 11:54 a las 12:14), el Infierno y Darkness, el regreso.

@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 63
+**Chapter files:** 66
 
 ## Reading order
 
@@ -73,3 +73,6 @@
 | 61 | S13E320 | Ding | `THE_ARRIVALS_S13E320_LN_CHAPTER_01_DING_v0.1.md` |
 | 62 | S13E321 | The Rest of the Film | `THE_ARRIVALS_S13E321_LN_CHAPTER_01_THE_REST_OF_THE_FILM_v0.1.md` |
 | 63 | S13E322 | A Table for Nine | `THE_ARRIVALS_S13E322_LN_CHAPTER_01_A_TABLE_FOR_NINE_v0.1.md` |
+| 64 | S13E323 | She's Listening | `THE_ARRIVALS_S13E323_LN_CHAPTER_01_SHES_LISTENING_v0.1.md` |
+| 65 | S13E323 | Too Many | `THE_ARRIVALS_S13E323_LN_CHAPTER_02_TOO_MANY_v0.1.md` |
+| 66 | S13E323 | Eight | `THE_ARRIVALS_S13E323_LN_CHAPTER_03_EIGHT_v0.1.md` |

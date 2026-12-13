@@ -19,15 +19,17 @@ She's got the money out. She counts it on to the dish, in coins. It's only seven
 
 “It's the tenth,” says Kobeni. ᴷᵒ
 
+It's the day that her mother always rings up for the money. Nobody's rung.
+
 She says it in quite an ordinary way. She waits, with her head on one side, as if there might be a noise.
 
-It's a nice old place. It's got a curtain with a fish on it, and a wooden locker for your shoes. Himeno had come here twice a week for three years. She'd used to bring a beer. She hasn't been through that curtain since the middle of August. There'd been the smell of soap, you see. It had come up through the grating.
+It's the bathhouse at the end of Himeno's street. They've come straight from work, the two of them, so as to leave Mau and Makima the flat. It's a nice old place. It's got a curtain with a fish on it, and a wooden locker for your shoes. Himeno had come here twice a week for three years. She'd used to bring a beer. She hasn't been through that curtain since the middle of August. There'd been the smell of soap, you see. It had come up through the grating.
 
 It's just soap. There's somebody singing, out of tune. There's a big painted Mount Fuji, all along the back wall, with a bit of damp in the sky; and there's Mrs. Ueda, on a stool, with her hair in a net. She looks round. She shoves her bucket along, to make some room.
 
 * * *
 
-You wash first. They've got two stools, side by side, and a tap each.
+You wash first, before you get in. They've got two stools, side by side, and a tap each.
 
 Himeno doesn't do anything for a bit. She's got her forehead on the mirror. It's cold.
 
@@ -49,9 +51,9 @@ Kobeni's turned bright pink. She's got soap all over her hair; she's got it done
 
 She bends over to rinse. She's got her neck stretched out, and the water goes down it, and takes off the suds; and Himeno's looking right at it.
 
-It's up on the top of the shoulder. It's gone yellow round the edge. It's two neat curves, like brackets. It's got every one of the teeth.
+There's a bite, up on the top of Kobeni's shoulder. It's gone yellow round the edge. It's two neat curves, like brackets. It's got every one of the teeth.
 
-It's *small*. It's a very tidy little bite. He hasn't got a mouth like that.
+It's *small*. It's a very tidy little bite. Mau hasn't got a mouth like that.
 
 Himeno sits there, with a sponge.
 

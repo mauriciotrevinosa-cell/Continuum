@@ -59,7 +59,7 @@ Makima doesn't laugh. She's got a hand on each of them, by the elbow. She's look
 
 * * *
 
-There isn't any plan to it. That's what he likes.
+So the two of them stay, and there isn't any plan to it. That's what Mau likes.
 
 It's the hottest day they've had. They take up the rug, and they lie about on the boards, where it's cool. He splits the first one with the side of his hand. It opens with a crack, and it's red right to the edge. They eat it over the bath. Himeno can get a seed into the plughole from the door, four times in five; she's got a name for it in some parts of Saitama. Kobeni says that that's unladylike. Then she has a go. It goes *ping* off the taps, and hits Beru in the eye. He's got a number of those; but it takes a good ten minutes, and a wet cloth, and *my lady, I beg you won't give it another thought.*
 
@@ -77,9 +77,9 @@ Makima's got her head on Mau's stomach. She's lifted it up to look at her; and t
 
 * * *
 
-It's on the wireless at two.
+At two o'clock there's a piece of news on the wireless.
 
-They weren't listening. It was a man with a trumpet. And then it's stopped, in the middle, and there's somebody reading from a piece of paper. You can tell that it's only just been handed to him.
+They weren't listening. It was on in the kitchen, and it was a man with a trumpet. And then it's stopped, in the middle, and there's somebody reading from a piece of paper. You can tell that it's only just been handed to him.
 
 It's a woman who's been killed. It's Paris. You wouldn't need to be told her name: she'd been on the front of every magazine in every dentist's in the world since Kobeni was a little girl. There'd been a car, in a tunnel by the river. It had been going too fast. There'd been men behind her on motorcycles, says the announcer, and he stops, and goes back, as if he hadn't believed it. They'd wanted a photograph.
 
@@ -93,7 +93,9 @@ He's got it as well. It's the road along the bank, with the plane trees. They'd 
 
 The trumpet doesn't come back. They've put on something slow. After a bit, Kobeni gets up, with her bare feet sticking to the boards, and turns it down, though not off.
 
-There's that blackboard. It's in all of their heads, they've each of them heard about it. *A photograph. A face. Anything.* There's a man in Hong Kong who's got one of a pair of green gloves, and he keeps it by his bed. Mau looks at the shelf. They're all up there, between the vase and the wine, on a blue mat. Everybody's squinting. It's the only one of him that there is.
+They're all thinking of the same thing. Before the killers had started trying to get Mau out of Tokyo, they'd been offered money for a picture of him. *A photograph. A face. Anything.* Nobody's ever got one. There's a man in Hong Kong who has a photograph of a pair of green gloves, that Beru was wearing, and it's the best that he could do; he keeps it by his bed.
+
+Mau looks at the shelf. There's a photograph up there, between the vase and the wine, from the fireworks in July. They're all in it, on a blue mat, squinting. It's the only one of him that there is.
 
 “They only wanted to *see* her,” says Kobeni. ᴷᵒ
 
@@ -101,11 +103,11 @@ There's that blackboard. It's in all of their heads, they've each of them heard 
 
 * * *
 
-He's out on the balcony, at five, turning the small one by the drain.
+At five Mau's out on the balcony by himself, seeing to the plants. He's turning the small pot by the drain.
 
 It's got a tomato on it. It's the size of a marble. There's a paper label tied on its stalk, in very correct handwriting. *Reserved*, it says. *Lady Himeno.*
 
-She comes out to him with her cigarettes. She pulls the door across. She sits down on an upturned bucket, with her knees apart and her skirt tucked in between, and she doesn't light one. She looks through the rails at the street.
+Himeno comes out to him with her cigarettes. She pulls the door shut behind her. She sits down on an upturned bucket, with her knees apart and her skirt tucked in between, and she doesn't light one. She looks through the rails at the street.
 
 “I want to ask you something,” says Himeno. “I don't want you to be nice about it.” ᴴⁱ
 
@@ -165,11 +167,11 @@ It's a question. They're all three listening to it.
 
 * * *
 
-There's one sofa.
+After supper the four of them watch a film, and there's only the one sofa.
 
-It's a good long one, it's had eight dogs on it. But it's after supper, and it's dark; and there's a film on that she likes, it's French, and nobody can say what it's about. So they all get on.
+It's a good long one, it's had eight dogs on it. It's dark; and there's a film on that Makima likes, it's French, and nobody can say what it's about. So they all get on.
 
-She organises it. She's got views. He's to go at that end, against the arm, and she's going on top of him. That's not up for discussion. She's got her back on his chest, and her legs along the cushions, and her feet have got to go somewhere; they go into Kobeni's lap. Kobeni looks down at them. They're bare, there's a bit of green varnish on one toe. She puts her hands on either side, not touching, like someone who's been given a vase. And at the other end it's Himeno, in his grey shirt, since she'd got melon down the sunflowers. She's got her arm along the back.
+Makima organises it. She's got views. Mau's to go at that end, against the arm, and she's going on top of him. That's not up for discussion. She's got her back on his chest, and her legs along the cushions, and her feet have got to go somewhere; they go into Kobeni's lap. Kobeni looks down at them. They're bare, there's a bit of green varnish on one toe. She puts her hands on either side, not touching, like someone who's been given a vase. And at the other end it's Himeno, in his grey shirt, since she'd got melon down the sunflowers. She's got her arm along the back.
 
 There's a man in the film, and there's a woman, and a car. It's raining. He smokes at her.
 
@@ -183,7 +185,7 @@ There's a man in the film, and there's a woman, and a car. It's raining. He smok
 
 It's very quiet, under the rain. He's got his chin on Makima's hair. She smells of soap and watermelon. He can feel four hearts, without going to look for them; there's the fast one, and there's a big slow one, that's been told to go on since this morning. There's a small one that's always in a hurry. It's slowing down.
 
-She's put her hands down flat, now. She's got hold of both of those feet. She's rubbing one of them, a bit, with her thumb, along the arch. He thinks that she's copying him. She isn't looking at it. She's watching the car. Makima's toes open and close.
+That's Kobeni. She's put her hands down flat, now. She's got hold of both of Makima's feet. She's rubbing one of them, a bit, with her thumb, along the arch. He thinks that she's copying him. She isn't looking at it. She's watching the car. Makima's toes open and close.
 
 And by the time the man's got to the sea, Kobeni's going over. She goes by inches. She keeps on catching herself, and sitting up very straight. The fourth time, there isn't anybody in charge. Her head goes down sideways, like something sliding off a shelf, and lands on sunflowers; or it's where they'd have been. It's on Himeno.
 
@@ -207,9 +209,9 @@ He feels Makima's head turn, against his neck. She's watching them. She isn't wa
 
 * * *
 
-It's past midnight. It's September.
+It's past midnight, and it's September, and nobody's gone home.
 
-He's carried Kobeni up. She weighs about the same as a chair. She woke on the sixth stair, and said, “It's the tenth that it's due,” quite clearly, and went out again like a match. She's in her own bed now, with the lamp turned low. There's a pair of red shoes on the floor by it, side by side, with their toes to the wall.
+Mau has carried Kobeni up to the bed on the third floor. She weighs about the same as a chair. She woke on the sixth stair, and said, “It's the tenth that it's due,” quite clearly, and went out again like a match. She's in her own bed now, with the lamp turned low. There's a pair of red shoes on the floor by it, side by side, with their toes to the wall.
 
 Himeno's got the sofa. She'd said that she ought to be going, with three dogs on her legs. There's a knight standing in the shadow of the bookcase. He's got his hand on his heart. She'd said good night to him, and then to the dogs; and then to them. “Night,” she'd said. She'd looked at Mau for a bit longer than you need to for that. She'd pulled the blanket up to her eyes.
 

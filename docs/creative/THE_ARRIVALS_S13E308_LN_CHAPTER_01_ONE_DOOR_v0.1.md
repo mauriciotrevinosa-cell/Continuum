@@ -11,15 +11,15 @@
 
 * * *
 
-There's a man at the bottom of Kobeni's stairs.
+On Friday morning there's a man standing at the bottom of Kobeni's stairs.
 
 He's been there since ten past seven. He's about thirty; he's in a good plain suit, and he's got an umbrella hooked over his arm. He said good morning to her when she came down. She said good morning. She got as far as the corner, and looked round. He'd turned, so as to go on facing her door.
 
 He's got a gun in his right-hand pocket. His hand isn't on it. He's eating a bun.
 
-There's another one by the phone box, in Asagaya. He's reading the notice about international calls. He's read it a good few times. And across the road from the main gate, in Kasumigaseki, there's a person on a bench, under a plane tree. He's looking at a window.
+There's another one in Asagaya, by the phone box outside Himeno's flat. He's reading the notice about international calls. He's read it a good few times. And across the road from the main gate, in Kasumigaseki, there's a person on a bench, under a plane tree. He's looking at a window.
 
-That's all. Nobody's done a thing.
+That's all. Nobody's done a thing. But they've been sent by the man from Osaka, the one with the notebook; and they're standing outside the three places where he'd drawn a nought.
 
 “Good morning,” says Makima, at half past nine, to a closed door. She's only just got in. She's got a comb in her hair, and one very long sock, rolled up in her jacket pocket. It's his jacket. “You've stopped listening to me.” ᴹᵏ
 
@@ -31,7 +31,7 @@ He thinks. It was about green.
 
 * * *
 
-It's like having your sleeve caught in three doors.
+For Mau it's like having his sleeve caught in three doors.
 
 He's got the trick of Tokyo. He's had it for months. It's all there, and he lets it go by, and something in him keeps hold of the one string. He can have his nose in her neck and be nowhere else in the world. But it's only because there's nothing *pointed* at anyone. You can sleep with the sea outside. You can't sleep with a tap.
 
@@ -43,9 +43,9 @@ It's a quarter past eleven. Mau's been reading about *ice* for an hour and a hal
 
 * * *
 
-They have it upstairs.
+At half past twelve they have lunch upstairs.
 
-It's the four of them, with the window open. It's the second time; nobody's shy of it. Himeno's got a tooth out, and she's talking out of the one side. Kobeni hung up her bag on the back of the door without being asked. It's duck. They'd all said, could it be duck?
+It's the four of them, with the window open: Mau, Makima, Kobeni and Himeno. It's the second time that they've done it; nobody's shy of it. Himeno's got a tooth out, and she's talking out of the one side. Kobeni hung up her bag on the back of the door without being asked. It's duck. They'd all said, could it be duck?
 
 Makima's on his knee. She's holding a bit of it up. She's been holding it there for some time.
 
@@ -83,7 +83,7 @@ It stays there. It hasn't got anywhere to go.
 
 * * *
 
-It takes them a minute.
+She means that they should all live in the same place. It takes them a minute.
 
 “You mean at yours?” says Kobeni. She's whispering. ᴷᵒ
 
@@ -105,7 +105,7 @@ Kobeni hasn't said a word. She's as red as a post box. She's holding on to the e
 
 * * *
 
-It's got round the floor by three. They're going to be *protected*. It's on a form.
+By three o'clock the whole floor knows that Kobeni and Himeno are moving in with the chief. They're going to be *protected*. It's on a form.
 
 Aki signs it. He reads it through twice; he looks at who's on it, and who isn't. He's got a fair idea where he comes on the list. He doesn't seem to mind. “Make sure that she eats breakfast,” he says to Mau, over the photocopier. He's looking at the paper tray. “She won't, if there's only her. She has a cigarette, and calls it toast.” ᴬᵏⁱ
 
@@ -117,7 +117,7 @@ And he goes off down the corridor with his back very straight. There's a bit of 
 
 Arai carries down the bags. He's put a bolt on Kobeni's door, for while she's gone; he gives her both the keys. He's got her rice cooker under his arm, with the flex wound round it. She thanks him. She does it so nicely that he has to go and see about the tyres.
 
-It's on the back stairs that the boy finds out.
+They're carrying the bags down the back stairs when they meet Denji.
 
 He's sitting there with his hood up. He's got a brown paper bag, with earth in it. Power's told him. She told him *and* the canteen. He's got his stitches out, and there's a pink line through his eyebrow, and he looks up, when they come round the turn; it's the four of them, with a birdcage that's turned out to be a hat-box. Kobeni's laughing at something. She's got on red shoes.
 
@@ -141,7 +141,7 @@ He opens the bag, to see. It's got another leaf.
 
 * * *
 
-There are four toothbrushes.
+That evening there are four toothbrushes in the bathroom.
 
 Makima has been in twice to look at them. They're in the one glass. There's a blue, and there's his; there's one that's got teeth marks, and there's one with a cap on.
 
@@ -149,7 +149,7 @@ It's a very loud flat. He'd not have thought that two people would make so much 
 
 He's doing the eggs for the morning. He's got a bowl, and he's whistling. He hasn't been anywhere else since six o'clock.
 
-They're there, all three of them. He doesn't need to look. They're just *there*, like your own feet. There's a man by a staircase, across the city, with his collar turned up. He's guarding an empty flat. There's one at a phone box. And there's the last of them, under that plane tree; he'd got up, when their car came out of the gate, and he'd taken two steps after it, and stopped. He'd had a look at his notebook. You could see that it wasn't in there.
+Makima's here, and Kobeni's here, and so is Himeno. He doesn't need to look for them. They're just *there*, like your own feet. The man by the staircase is still there, across the city, with his collar turned up. He's watching an empty flat. So's the one at the phone box. And there's the last of them, under the plane tree by the office; he'd got up, when their car came out of the gate, and he'd taken two steps after it, and stopped. He'd had a look at his notebook. You could see that it wasn't in there.
 
 “You're back,” says Makima. ᴹᵏ
 
@@ -189,7 +189,7 @@ Makima's still standing there with her arm in the air.
 
 * * *
 
-They shut the bedroom door. They've got a lodger on the sofa, and there's one in the roof. They're going to be as quiet as mice.
+Mau and Makima shut the bedroom door. Himeno's on the sofa, in the next room, and Kobeni's upstairs. They're going to be as quiet as mice.
 
 It lasts for about a minute and a half.
 
@@ -207,7 +207,7 @@ She crawls up. She turns herself round, she wants to see the door; she's got her
 
 “Mind your knees,” says Makima. ᴹᵏ
 
-She bounces. There isn't another word for it. She's got her hands on his knees, and she's throwing herself up and down on him like a child on a trampoline, and it's smacking, it's slick and loud, her hair's flying about. He's got two good handfuls of her. He can see himself come up out of her, wet all the way down, and go in again, and again. She's hot as a stove. She's tightening. She's got her head down, watching it from the other side, and what she can see is making her worse. “Oh, look at that,” she's saying. “Look, look how, *oh*, you're so—” He sits up. He gets one arm round her, and his hand down between her legs; and she claps her own over her mouth. She's shaking like a leaf. He's got his teeth in her shoulder. She grabs at him, right up inside, hard, and then quick, quick, quick; there's a long, high squeal coming out between her fingers, and she's soaking his hand, it's running down his wrist. He can't wait. He holds her down on it, and it all goes, he's pumping it up into her, throb after throb, with his forehead pressed into her wet back. She feels each one land. She's laughing, or she's crying. She's gone perfectly limp.
+She bounces. There isn't another word for it. She's got her hands on his knees, and she's throwing herself up and down on him as if she meant to go through the floor, and it's smacking, it's slick and loud, her hair's flying about. He's got two good handfuls of her. He can see himself come up out of her, wet all the way down, and go in again, and again. She's hot as a stove. She's tightening. She's got her head down, watching it from the other side, and what she can see is making her worse. “Oh, look at that,” she's saying. “Look, look how, *oh*, you're so—” He sits up. He gets one arm round her, and his hand down between her legs; and she claps her own over her mouth. She's shaking like a leaf. He's got his teeth in her shoulder. She grabs at him, right up inside, hard, and then quick, quick, quick; there's a long, high squeal coming out between her fingers, and she's soaking his hand, it's running down his wrist. He can't wait. He holds her down on it, and it all goes, he's pumping it up into her, throb after throb, with his forehead pressed into her wet back. She feels each one land. She's laughing, or she's crying. She's gone perfectly limp.
 
 There's no sound from the living room. It's an extremely loud sort of no sound.
 
@@ -227,10 +227,10 @@ But that's tomorrow. It's one o'clock. She's asleep with her leg over him, with 
 
 He has a last look round. It doesn't take long. There's one door. There's a soldier on each side of it; there's an ant by the umbrellas. On the other side there's the whole of Tokyo, with its lights on, and any number of men.
 
-In Osaka, there's a person at a table, with his glasses on the end of his nose. He's just put down the telephone. He's got his notebook open, and he's looking at a page with three noughts. He isn't put out. He nods, slowly, as you would if somebody had made a better move than you'd thought they had in them.
+In Osaka the man with the notebook is at his table, with his glasses on the end of his nose. He's just been told, on the telephone, that all three of them have moved into one flat. He's got his notebook open, and he's looking at a page with three noughts. He isn't put out. He nods, slowly, as you would if somebody had made a better move than you'd thought they had in them.
 
 He's got an india-rubber. He rubs out the first of them, and the second, and the third, and blows off the bits. He thinks for a little. He turns his pencil round.
 
 He draws one. It's a good deal larger. He goes all the way over it, twice.
 
-“Well,” he says to the two men in the boat. “That's everybody in the one place.”
+“Well,” he says, to the photograph of his two friends. “That's everybody in the one place.”

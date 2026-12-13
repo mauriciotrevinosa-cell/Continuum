@@ -13,31 +13,33 @@
 
 “Two to the end of the line,” says Makima. “And two boxes of the beef.” ᴹᵏ
 
-It's half past six. There's nobody on the platform but a man asleep. She's got gloves on, and a small grey suit, and a hat that she's borrowed off Himeno without mentioning it. She has a present under her arm, done up in a cloth. On the third floor in Kasumigaseki there's a locked door, and behind that there are two soldiers; one's sitting up very straight in her chair, and it's been told to turn over a page every ten minutes.
+It's half past six on Tuesday morning, at Ueno station, and she's buying train tickets. She and Mau are going to see Kobeni's mother. They haven't told Kobeni.
+
+There's nobody on the platform but a man asleep. She's got gloves on, and a small grey suit, and a hat that she's borrowed off Himeno without mentioning it. She has a present under her arm, done up in a cloth. Everybody at work thinks that they're in her office with the door locked. There are two of Mau's soldiers in there instead; one of them's sitting up very straight in her chair, and it's been told to turn over a page every ten minutes.
 
 “You could have been there by now,” she says, when they've sat down. “You could have had us in the garden.” ᴹᵏ
 
 “You wanted to go on the train.” ᴹ
 
-“*She* came on the train,” says Makima. She's looking out of the window. It hasn't started moving yet. “I'd like to see how far it is.” ᴹᵏ
+“*Kobeni* came on the train,” says Makima. She's looking out of the window. It hasn't started moving yet. “I'd like to see how far it is.” ᴹᵏ
 
 * * *
 
-It's a long way.
+It turns out to be a long way.
 
-It's three hours on the fast one; it's an hour and a bit on the other, with two carriages, and a stove in the middle that they don't light till November. The rice is yellow right up to the line. There are scarecrows with helmets on. She eats both of the beefs. She's quiet, she's got her forehead on the glass; he can feel her putting things down in a row. It's the one platform. It's a girl with a bag, and it's winter. It wasn't so long ago.
+It's three hours on the express; it's an hour and a bit on the other, with two carriages, and a stove in the middle that they don't light till November. The rice is yellow right up to the line. There are scarecrows with helmets on. She eats both of the beefs. She's quiet, she's got her forehead on the glass; he can feel her putting things down in a row. She's thinking about Kobeni, two winters ago, getting on at the other end of this with one bag.
 
-There's a mountain. They come round a bend, and there it is. It's got a notch in the one side. She gets a bit of paper out of her pocket-book, and unfolds it, and holds it up beside the window. It's off a rice cake. She's had it since April.
+They come round a bend, and there's a mountain, with a notch in the one side. Makima gets a bit of paper out of her pocket-book, and unfolds it, and holds it up beside the window. It's a wrapper. Kobeni's mother had sent her some rice cakes in April, and there'd been a picture of this mountain on them, and she'd kept it.
 
 “It's *smaller*,” says Makima. ᴹᵏ
 
 * * *
 
-It's up a lane, at the back of the town, where the road gives out. There's a persimmon tree.
+The house is up a lane, at the back of the town, where the road gives out. There's a persimmon tree by the gate.
 
 It isn't a bad house. He'd been expecting that it would be. It's only got a great many people's things in it. There are six umbrellas, in a drainpipe. There's a bicycle with a seat that's been put up and put down. There's a school satchel on the step. It's been mended with fishing line; and there's a name on it in ink, and there's another name, under that, scratched out, and there's one under that.
 
-There's a nail.
+And there's a nail. Kobeni had told them about that.
 
 It's by the door, on the left-hand side, at about the height of her hip. There's a pair of shoes on it by the straps. They're brown.
 
@@ -51,13 +53,13 @@ She doesn't touch them. She reaches up and puts her hat straight, and rings the 
 
 She's small. She's got a thin, quick, clever face; she was pretty, and she's had no time. She's put out the good cushions. There's tea, and a plate with four of the rice cakes on it, and she keeps on moving it nearer to them, about an inch at a time. She hasn't sat down. She's wearing an apron over her apron.
 
-He's down at the end of the table. He's *a colleague*. He's drinking his tea. He can see straight through the wall, and there are two in there, in the back, with their ears on it.
+Mau's down at the end of the table. He's been introduced as *a colleague*. He's drinking his tea. He can see straight through the wall, and there are two in there, in the back, with their ears on it.
 
 “It's you who had the combs,” says Kobeni's mother. “I hope that they were all right. I said to her, if your boss has you to the house then you've got to take something, it's the proper thing.”
 
 “They're beautiful,” says Makima. “I've worn one to a party.” She's taken her gloves off. She means it, he can feel that she does; it had gone right into her, that box, it's in the drawer with the crane. She's pushed the cloth across the table. “I ought to have come before. I wanted to thank you for them. And for her.” ᴹᵏ
 
-It's the good tea from Uji; and a tin of something. Kobeni's mother's hands come out to it. They stop. She folds up the cloth first, in four, and passes it back.
+It's the present that she'd carried from Tokyo: there's some good tea from Uji, and a tin of something. Kobeni's mother's hands come out to it. They stop. She folds up the cloth first, in four, and passes it back.
 
 “Is she giving any trouble?”
 
@@ -81,7 +83,7 @@ He's waiting for it. He can't help it, he's sitting there with his cup in both h
 
 She does sit down, in the end. It's Makima who does that. She does it by having a second rice cake.
 
-She's so easy with people, when she likes. She's only got to put her head on one side. She says what a lot of umbrellas; and it comes out by degrees, with the hands going the whole time, folding a tea towel. There are nine of them. He works at the pulp mill, when there's work. He's got a chest. They've lost one, between the fourth and the fifth. And there'd been the boy. He was bright, he was so bright that the school sent a man up here to say so; he'd sat just where you're sitting. They'd never had one like it. Well, you can't let a thing like that go to waste. But it isn't only the fees, it's the lodgings, and it's books. Somebody had got to go and earn.
+She's so easy with people, when she likes. She's only got to put her head on one side. She says what a lot of umbrellas; and it comes out by degrees, with the hands going the whole time, folding a tea towel. She's had nine children. Her husband works at the pulp mill, when there's work, but he's got a bad chest. And there'd been the eldest boy. He was bright, he was so bright that the school sent a man up here to say so; he'd sat just where you're sitting. They'd never had one like it. Well, you can't let a thing like that go to waste. But it isn't only the fees, it's the lodgings, and it's books. Somebody had got to go and earn.
 
 “It wanted thinking about,” she says. “The big one was engaged. And Mitsu's good with the babies, I couldn't do without her. And the twins aren't strong.” She's smoothing the towel out, on her knee. She's doing it quite flat. “Kobeni never minded what you asked her. She was the one who could be spared.”
 
@@ -89,7 +91,7 @@ It's not unkind. She's simply telling them how she'd done the sum. She had nine,
 
 Nothing in Makima's face has moved. She's got her cup halfway up.
 
-But it goes off in him like a shot in a church. There's a room somewhere, with a child in it, sitting up straight. *Quantity: 1.* There's a nib coming up off a piece of paper. He puts his hand down, flat, on the floor behind her, where it won't be seen; and she's got hold of two of his fingers before it's even landed. She's going to break one.
+But Mau feels it go off inside her like a shot in a church. *One who could be spared.* He knows where she's heard that before. It's a room with a child in it, sitting up straight, and a form, with *Quantity: 1* on it. He puts his hand down, flat, on the floor behind her, where it won't be seen; and she's got hold of two of his fingers before it's even landed. She's going to break one.
 
 “How did she come to choose *us*?” says Makima, pleasantly. ᴹᵏ
 
@@ -97,7 +99,7 @@ But it goes off in him like a shot in a church. There's a room somewhere, with a
 
 * * *
 
-He goes to find the lavatory, since somebody's got to look at the rest of it.
+Mau says that he needs the lavatory, since somebody's got to look at the rest of the house.
 
 It's down a passage. There's a room with seven mattresses rolled up against the wall. It's as neat as a ship. There's a shelf, with a lot of cups on it, and a photograph, and they're all squinting; she's at the end, half out of the frame. She'd have been about fourteen. Somebody's elbow's in front of her.
 
@@ -131,7 +133,7 @@ The boy's mouth has come open. He thinks about that. He looks along the passage 
 
 “They were my mother's,” says Kobeni's mother.
 
-It's at the gate. They've got a train to get. She's come down with them, as you do; she's got her hand up to keep off the sun. It's Makima who'd gone back to it. She's said again how fine the teeth were. She'd wondered who'd made them.
+She means the combs. They're at the gate by then, and there's a train to catch. She's come down with them, as you do; she's got her hand up to keep off the sun. It's Makima who'd gone back to it. She's said again how fine the teeth were. She'd wondered who'd made them.
 
 “The combs. My father cut them for her, when they were married. She had the stall, down at the station, she'd have had them in every day of her life.” She's looking at the lane, not at them. It's the first time that her hands have been still. “She was soft on that one. She'd always meant her to have them. Only she never sits down, does she? She'd only have them lying in a drawer. And I'd nothing else in the house that was good enough to send.”
 
@@ -153,7 +155,7 @@ She bows to them, from the gate. She does it properly. She goes on standing ther
 
 * * *
 
-Makima doesn't say one word on the local.
+On the little train back, Makima doesn't say one word.
 
 She's sitting bolt upright with her gloves in her lap. She's white. It's coming off her, it's making frost on the window, in September; there's an old man across the aisle who gets up, and moves to the other carriage. She's got such a lot of rage, and she can't find anybody to put it on. She tries the mother. She tries her for about ten miles. It won't stay there. It keeps on slipping off, on that tape.
 
@@ -169,7 +171,7 @@ She gets up. She can't sit. She sits down again; but it's on him. She gets her a
 
 * * *
 
-There are eleven tunnels between there and Tokyo.
+They change on to the Tokyo express at the junction. There are eleven tunnels between there and home.
 
 They've got a compartment. It's at the back, it's the green car, with blue plush; nobody goes up to town on the last express on a Tuesday. It's dark out. There's just the two of them going along in the glass. She's taken off the hat. She's got him up against the window, and she's lying along the seat with her stockinged feet in his lap. She's been looking at him for quite some time.
 
@@ -189,7 +191,7 @@ He looks at the dark. He looks on up the line. He's got every sleeper from here 
 
 “*Are* there?” says Makima. ᴹᵏ
 
-It's the best game that they've had for a month. It's got the one rule. You can only do it while it's dark. The second's a short one; she gets his belt undone, and there's a conductor goes by, and salutes, and Mau's got a newspaper. In the third he's down on the floor. He's got her skirt up, and his mouth on her through the silk. She's so wet that he can taste it; she's got both fists in his hair, and it's twenty seconds, it's twenty-five, she's bucking against his tongue— and it's *light*, they've got a whole field of it, with a moon. He's sitting across from her with his hands on his knees. She's gone crimson down to the collar. There's a wet print on the plush.
+She'd counted them on the way up. It's the best game that they've had for a month, and it's got the one rule: you can only do it while the train's in a tunnel. The second's a short one; she gets his belt undone, and there's a conductor goes by, and salutes, and Mau's got a newspaper. In the third he's down on the floor. He's got her skirt up, and his mouth on her through the silk. She's so wet that he can taste it; she's got both fists in his hair, and it's twenty seconds, it's twenty-five, she's bucking against his tongue— and it's *light*, they've got a whole field of it, with a moon. He's sitting across from her with his hands on his knees. She's gone crimson down to the collar. There's a wet print on the plush.
 
 “That one was *short*,” she says. ᴹᵏ
 
@@ -221,9 +223,9 @@ They've got five more. They have the next two lying down.
 
 * * *
 
-It's gone eleven. They're home.
+It's gone eleven when they get home.
 
-She's had her bath. She's at the dressing table in his shirt, with the lamp on. She's had him fetch that little box from the drawer in Kasumigaseki, and she's got it open in front of her. There are three of them in a row on the bit of cotton. He'd always thought that they were just wood. He looks, now; there's a very faint shine on them, along the back, that's fifty years of somebody's hair, and steam, and rice. She'd have had her hands wet. She'd have pushed it in with her wrist.
+Makima's had her bath. She's at the dressing table in his shirt, with the lamp on. She's had him fetch that little box from the drawer in Kasumigaseki, and she's got it open in front of her. It's the combs. There are three of them in a row on the bit of cotton. He'd always thought that they were just wood. He looks, now; there's a very faint shine on them, along the back, that's fifty years of somebody's hair, and steam, and rice. She'd have had her hands wet. She'd have pushed it in with her wrist.
 
 Makima has one in her palm. She's running her thumb down the teeth. They go *trrrk*.
 
@@ -232,6 +234,8 @@ Makima has one in her palm. She's running her thumb down the teeth. They go *trr
 He's sitting on the end of the bed. She gets a sheet of paper out of the drawer, and hands it to him, over her shoulder. It's all there, in that small square writing. It's got a date. There's the college, right up to the end, in the name of a foundation that she's made up this morning between two stations; and there's a chest doctor, at the prefectural hospital. There's a man at the pulp mill who's going to find that he needs a foreman. It's the whole nine of them, down one side. She hasn't left out anyone. It's as cold as a bill; and it's generous, it's enormous, you could live on it till you died. There's one line on the bottom, by itself.
 
 *In consideration of which, nothing further will be asked of her. By anybody. Ever.*
+
+It's a letter to Kobeni's family. It gives them everything that they could ever need, for as long as they live, and in exchange they can never ask Kobeni for anything again.
 
 “That's a wall,” says Mau. ᴹ
 

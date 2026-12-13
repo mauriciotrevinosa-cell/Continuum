@@ -13,7 +13,7 @@
 
 “Half past five,” says Makima. “Get your bags.” ᴹᵏ
 
-She's standing in the door of the Division's room with her gloves on. Everybody gets up. Aki's got his hand on his sword.
+It's Friday, and work's nearly over. She's standing in the door of the Division's room, down the corridor from her own, with her gloves on. Everybody gets up. Aki's got his hand on his sword.
 
 “Not you,” says Makima. “You.” She points at Kobeni; and then at Himeno, who's just lit a cigarette. “And you. We're going to the shops.” ᴹᵏ
 
@@ -25,25 +25,25 @@ Nobody knows what to do about it. There's no form. Kobeni looks at Himeno, and H
 
 * * *
 
-It's the two of them that he watches, of course.
+Mau hasn't gone with them. He's working.
 
-He's on a roof. It's the old brewery, by the canal, in Shinagawa. There's a water tank, and there are some pigeons; he's sitting on an upturned crate, with his jacket off, and his back against the warm bricks. Arai's got the thermos. Denji's lying on his front at the edge, with his chin on his arms, spitting.
+He's on a roof, with Arai and Denji. It's the old brewery, by the canal, in Shinagawa. There's a water tank, and there are some pigeons; he's sitting on an upturned crate, with his jacket off, and his back against the warm bricks. Arai's got the thermos. Denji's lying on his front at the edge, with his chin on his arms, spitting.
 
-There's a thing that lives on the wires over the goods line. It only shows itself when the trains have stopped. It's had two linesmen and a student. Kishibe had said that it was a boring one, and they might be there till midnight, and they should take a pack of cards.
+They're waiting for a Devil. It lives on the electric wires, over the railway line where the goods trains run, and it only shows itself when the last one's gone by. It's had two linesmen and a student. Kishibe had said that it was a boring one, and they might be there till midnight, and they should take a pack of cards.
 
-“Who's winning?” says Denji. ᴰᵉ
+They're playing. “Who's winning?” says Denji. ᴰᵉ
 
 “I am,” says Mau. ᴹ
 
 “You're not even *looking*.” ᴰᵉ
 
-He isn't. He's looking at the corner of Ginza four, where there's a clock on a tower, and they're crossing over with the lights. She's in the middle. She's got Kobeni by the elbow, so that she won't apologise to the cars. People are getting out of the way without seeing why. And on her other side there's Himeno, half a head taller, with her jacket over her shoulder. She's in step.
+He isn't. He's looking at Ginza, six kilometres away. There's a crossing there, with a clock on a tower, and Makima, Kobeni and Himeno are going over it with the lights. Makima's in the middle. She's got Kobeni by the elbow, so that she won't apologise to the cars. People are getting out of the way without seeing why. And on her other side there's Himeno, half a head taller, with her jacket over her shoulder. She's in step.
 
 Down the link it's like a window open on to a band. She's having a wonderful time, and she doesn't know what any of it's for.
 
 * * *
 
-It's up some stairs. There's a brass plate, and a curtain.
+The shop that Makima takes them to is up some stairs, with a brass plate on the door, and a curtain. It sells underwear. It's where she'd bought the green stockings.
 
 It isn't like a shop. It's like being in somebody's chocolate box. There's one lamp, and a carpet that comes up over your shoes. There isn't anything on the walls. There's a lady of about seventy with a tape round her neck; she takes one look at Makima, and draws the bolt on the door.
 
@@ -65,7 +65,7 @@ Makima's going down the row with her gloves off. She doesn't touch it as you'd t
 
 “He likes a *rib*,” says Makima, to nobody in particular. “You wouldn't think so. I got it wrong for months.” ᴹᵏ
 
-On a roof in Shinagawa, Mau has picked up the wrong cup.
+On the roof in Shinagawa, Mau, who'd heard that down the link, has picked up the wrong cup.
 
 “That one's got the pepper in,” says Arai. ᴬʳᵃⁱ
 
@@ -73,7 +73,7 @@ On a roof in Shinagawa, Mau has picked up the wrong cup.
 
 “Can I ask you something?” says Arai. ᴬʳᵃⁱ
 
-It's getting dark. Denji's gone to see if the vending machine on the street's got any of the grape left. The last of the goods trains has another twenty minutes.
+They're still on the roof, and it's getting dark. Denji's gone to see if the vending machine on the street's got any of the grape left. The last of the goods trains has another twenty minutes.
 
 Arai's got his elbows on his knees. He's been winding the cap of the thermos on, and winding it off.
 
@@ -107,7 +107,7 @@ He's the best of them. It comes to Mau quite plainly. There's a whole world of p
 
 “*Himeno*,” says Makima. “Stand there.” ᴹᵏ
 
-It's behind the curtain, where there's a glass. It's a long one in three leaves, so that you can see yourself going off on both sides like a row of cards.
+In the shop in Ginza there's a place behind the curtain where you can try things on, and there's a looking glass in it. It's a long one in three leaves, so that you can see yourself going off on both sides like a row of cards.
 
 Himeno had only picked it up to be funny. It's black. It's a sort of a slip; and it's cut down to here, and up to there, and held together along the side with a lace like a boot. She's got it against her front, over her office shirt. She's swinging one hip. She had a line all ready about a widow.
 
@@ -133,11 +133,11 @@ It's very quiet. There's a clock somewhere behind all that velvet. It must have 
 
 * * *
 
-Denji's back. He's only got orange.
+On the roof, Denji has come back from the vending machine. He's only got orange.
 
 “What d'you get a girl,” he says, and flops down, “if she's only got one bag?” ᴰᵉ
 
-They look at him.
+He means Reze, from the café. They all know that he does. They look at him.
 
 “For *what*?” says Arai. ᴬʳᵃⁱ
 
@@ -145,7 +145,7 @@ They look at him.
 
 He doesn't know what he's said. He's frowning at the orange. Down on the line, the last train goes by, all empty trucks, with a red lamp on the end.
 
-Mau's seen that bag. He knows what's in it. There's a change of clothes, and a Soviet passport, and another one. There's a paper napkin on the top, folded small. It's got a fence after a gale on it.
+Mau's seen that bag. He knows what's in it. There's a change of clothes, and a Soviet passport, and another one. There's a paper napkin on the top, folded small. It's the one with Denji's writing on, from last Sunday.
 
 “Something that won't fit in,” says Mau. ᴹ
 
@@ -171,19 +171,19 @@ He doesn't write it down, though. He's got nowhere to put it. It isn't about any
 
 * * *
 
-They come out on to the pavement with the shops all shutting.
+It's nearly seven when the three of them come out on to the pavement in Ginza, with the shops all shutting.
 
 Makima has three boxes. They're tied up together with a ribbon. She hasn't said which is whose. She'd bought it all in threes, quite shamelessly, with the lady writing it down, and Kobeni had thought it must be in case of the laundry.
 
-There's a window, on the corner. The lights are still on in it.
+On the corner there's a shoe shop, with the lights still on in the window. Kobeni stops.
 
-They're red. They've got a strap. There's nothing to them, they're only shoes; it's a round toe, and a heel about as high as two fingers. There's a bow.
+There's a pair of shoes in it. They're red. They've got a strap. There's nothing to them, they're only shoes; it's a round toe, and a heel about as high as two fingers. There's a bow.
 
 “What is it?” says Himeno. They've gone on ten yards, and come back for her. ᴴⁱ
 
 “Nothing,” says Kobeni. ᴷᵒ
 
-She's got her hand on her bag. There's an envelope in it. It's sixty thousand yen, she drew it out yesterday, at the post office, after the plates. It's the fees. She's been carrying it round, because if you post it then it's gone, and you can't wake up at night and count it. She had that blouse from the Tuesday market for three years. They all used to have the same shoes. They were brown, they had them off the one nail. You got the nail when the one in front of you had finished growing.
+She's got her hand on her bag. There's an envelope in it. It's got sixty thousand yen in it; she drew it out at the post office yesterday, after lunch. It's for her brother's fees, that her mother had written about. She's been carrying it round, because if you post it then it's gone, and you can't wake up at night and count it. She had that blouse from the Tuesday market for three years. They all used to have the same shoes. They were brown, they had them off the one nail. You got the nail when the one in front of you had finished growing.
 
 They're eight thousand nine hundred.
 
@@ -205,7 +205,7 @@ It's awful. It's like being on that top board with your toes over the edge, and 
 
 * * *
 
-She wears them home. She's got the brown ones in the box.
+Kobeni wears them home. She's got her old brown ones in the box.
 
 They go *tick*, *tick*, on the pavement. She's walking between the two of them, looking straight down. She's got fifty-one thousand one hundred yen in an envelope. She's done the sum four times, and she keeps expecting it to hurt.
 
@@ -229,17 +229,19 @@ Kobeni thinks about it. *Tick, tick.*
 
 It begins as a hiccup. Kobeni's got her hand over her mouth. She sways, on those heels; and there's an arm on either side of her, there's one from each of them, she hadn't even put hers out. And she goes along like that with her feet hardly on the ground. She doesn't let go till the ticket gate.
 
-At the next counter but one, when they were in the shop, there'd been a lady who wanted gloves. She was about sixty, she was nobody at all; and she's on the platform now, with a small neat parcel. She's reading a timetable. She gets into the carriage behind. She'll be able to tell them that there were three boxes, and what time, and how the short one laughs. There's a hair-thin line going up from the back of each wrist, and out through the ventilator, and away to the south.
+Somebody's following them.
 
-Makima's seen her. She's known since the station that they weren't four.
+It's a lady of about sixty, who looks like nobody at all. She'd been in the shoe shop, at the next counter but one, buying a pair of gloves; and she's on the platform now, with a small neat parcel. She's reading a timetable. She gets into the carriage behind. She'll be able to tell them that there were three boxes, and what time, and how the short one laughs. She isn't a person any more. She's one of Santa Claus's dolls. If you had Mau's eyes you'd see a string going up from the back of each of her wrists, as thin as a hair, and out through the ventilator, all the way to Yokohama.
+
+Makima knows that she's there. She's known it since the station; she's got Mau's eyes whenever she wants them.
 
 She doesn't turn her head. She's busy. She's thinking about where you'd put a hook, in the hall, at about the height for somebody's coat.
 
 * * *
 
-There's one box on the bed.
+At midnight there's one box on their bed at home.
 
-It's midnight. He's had his bath, he's still got a bit of wire behind his ear. She's sitting on the covers in his shirt with her legs crossed. The other two are on the top shelf of the wardrobe, at the back. He's seen which shelf. He hasn't asked.
+Mau's back, and he's had his bath, he's still got a bit of wire behind his ear. She's sitting on the covers in his shirt with her legs crossed. The other two are on the top shelf of the wardrobe, at the back. He's seen which shelf. He hasn't asked.
 
 “This one's mine,” says Makima. She's got the flat of her hand on the lid. “You can have it in September. I only wanted you to know that it was here. You're not to look.” ᴹᵏ
 

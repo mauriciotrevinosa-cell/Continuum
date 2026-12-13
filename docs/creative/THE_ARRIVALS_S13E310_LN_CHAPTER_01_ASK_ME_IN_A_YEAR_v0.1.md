@@ -11,11 +11,11 @@
 
 * * *
 
-There's an umbrella on the gate.
+On Sunday morning there's an umbrella on the gate of the building.
 
-It's hooked over the bar by its handle, rolled up tight. There's a paper bag tied round it, folded in four. Somebody has written on it in pencil, in a careful sort of schoolboy's hand. *That was very good salmon. I have gone home to my wife.*
+It belongs to the man who'd been following them, and who'd been given the salmon. It's hooked over the bar by its handle, rolled up tight. There's a paper bag tied round it, folded in four. Somebody has written on it in pencil, in a careful sort of schoolboy's hand. *That was very good salmon. I have gone home to my wife.*
 
-“Have they *all* gone?” says Himeno. ᴴⁱ
+“Have they *all* gone?” says Himeno. She means the men from Osaka. ᴴⁱ
 
 “In the night,” says Mau. He's come down to the street with her, to see her off, in his slippers. “He called them in. There's only the two on Denji's street, and they're somebody else's.” ᴹ
 
@@ -37,13 +37,13 @@ He doesn't laugh. He's got that look, it's the one that he had on the balcony la
 
 * * *
 
-It's eleven stops, and she spends nine of them on what to say.
+She's going to Aki's. She'd told Kobeni that she'd give her the flat for the afternoon; and she wants to find out if she's still in love with him. It's eleven stops, and she spends nine of them on what to say.
 
 She needn't have. It's Power who opens the door, with a saucepan on her head.
 
 “You may not come in,” says Power. “There is a SIEGE.” ᴾᵒ
 
-It's about a vegetable. It's on the draining board. It turns out that Aki has told her she can't go to the park with Meowy until she's eaten a piece, no bigger than a thumb. It's been going on since nine. Denji has got out from under the whole thing; he'd put his boots on and said he was off to see about a plant.
+It's about a carrot. It's on the draining board. It turns out that Aki has told her she can't go to the park with Meowy until she's eaten a piece, no bigger than a thumb. It's been going on since nine. Denji has got out from under the whole thing; he'd put his boots on and said he was off to see about a plant.
 
 “What if I gave you five hundred yen?” says Himeno. ᴴⁱ
 
@@ -81,7 +81,7 @@ She'd been looking in the wrong place. That's all. She'd gone to where it used t
 
 * * *
 
-It's because of the plate.
+It's because of the plate that she finds the papers.
 
 He's moved it, so there's a corner of something sticking out from underneath; there's a whole pile of papers that he'd been using for a mat. She isn't prying. It's just that she's got two eyes now, and the one's always at a loose end.
 
@@ -119,7 +119,7 @@ The pan's ticking, on the stove, as it cools.
 
 He tells her. He does it as he'd give a report.
 
-It was two years, in March. That's what was left, when it had finished with him, for about ten seconds' work in a street. He hasn't asked it for anything since. And there'd been April, and the rains, and the fireworks; and it's been going out the whole time, a day at a time, the way that anybody's does. He goes in on the first Thursday of the month, and they have a look. It's always right. It's six months less.
+In March he'd used the Curse Devil, that lives in his sword. It takes its pay in years. When it had finished with him, for about ten seconds' work in a street, he'd had two years left to live. He hasn't asked it for anything since. And there'd been April, and the rains, and the fireworks; and it's been going out the whole time, a day at a time, the way that anybody's does. He goes in on the first Thursday of the month, and they have a look. It's always right. It's six months less.
 
 “It's the March after next,” says Aki. “If I'm careful.” ᴬᵏⁱ
 
@@ -127,7 +127,7 @@ It was two years, in March. That's what was left, when it had finished with him,
 
 “If I don't call it.” ᴬᵏⁱ
 
-It's over there. She can see it, through the door, on its stand, next to the television. He's dusted it. It's only a sword. He takes it to work. He'd cut that thing in half with it, at the place with the pinball, and it hadn't cost him anything but the oil. You can do that all day. It's when you mean the other thing: it's three strokes, and there's a voice that counts them for you, and something gets up behind you and holds out its hand. She'd heard it. She'd been lying under a table.
+The sword's over there. She can see it, through the door, on its stand, next to the television. He's dusted it. It's only a sword. He takes it to work. He'd cut that thing in half with it, at the place with the pinball, and it hadn't cost him anything but the oil. You can do that all day. It's when you mean the other thing: it's three strokes, and there's a voice that counts them for you, and something gets up behind you and holds out its hand. She'd heard it. She'd been lying under a table.
 
 “And are you going to call it?” says Himeno. ᴴⁱ
 
@@ -153,7 +153,7 @@ She's laughing. It's a terrible noise, it's bouncing off the tiles. It's got its
 
 * * *
 
-She's had five of them.
+Himeno's buried five partners.
 
 She doesn't talk about it. People say that she does, they say that she's always going on about it when she's had a few, but she only ever tells them the number. Five partners, in four years, before they gave her this one. There was a girl called Sachi who could whistle. There was one that she'd had for nine days. You stand there in black, and it's always raining, and somebody's mother comes up to you, and slaps you, or she gives you his cigarettes; and you go back to work, and there's a new one, with a nice clean collar. She'd looked at Aki on that first morning. He was hardly more than a boy. He'd had a face like a shut door. And she'd said, *don't you die on me.* She'd said it as a joke.
 
@@ -193,7 +193,7 @@ Aki thinks about it. She's watching his face, and it's a long time since she's b
 
 It's two o'clock when they get to the park.
 
-Neither of them had said where they were going. It's only where their feet went. It's under the same tree; there's a bit more lean to it. The brass has gone dull round the edges, and somebody's been giving it a rub in the middle, she thinks that she knows who. *HIMENO*, it says. And there's the line underneath. *Nobody told her to put it out.*
+Neither of them had said where they were going. It's only where their feet went. There's a bench there, under a tree, that they'd put up for Himeno in the spring, when everybody thought that she was dead. It's got a bit more lean to it now. The brass has gone dull round the edges, and somebody's been giving it a rub in the middle, she thinks that she knows who. *HIMENO*, it says. And there's the line underneath. *Nobody told her to put it out.*
 
 She sits at her end, and he sits at his. She gets out her cigarettes. She gives him one. He puts it in his mouth, and leaves it there without lighting it.
 
@@ -247,7 +247,7 @@ He turns his head. It's the first time that she's ever said it to him sober.
 
 She's got her face in the handkerchief. She stays in there.
 
-“You looked at his hand,” says Aki, “at that place with the pinball. I'd got hold of your chin. You were meant to be looking at me.” It's extraordinarily gentle. He might have been reading it out of a file. “You used to look at my hands like that. I didn't know what it was, at the time. I only worked it out when I saw it from the side.” ᴬᵏⁱ
+“You looked at his hand,” says Aki, “at that place with the pinball, when he'd mended your eye. I'd got hold of your chin. You were meant to be looking at me.” It's extraordinarily gentle. He might have been reading it out of a file. “You used to look at my hands like that. I didn't know what it was, at the time. I only worked it out when I saw it from the side.” ᴬᵏⁱ
 
 “I don't know if it's *me*,” says Himeno, into the linen. “I don't know what it is. It isn't instead of you. I want you to know that. It's just come up, like a, like a *weed*, it's in the same bed. I'm not going to *do* anything. It's the two of them. It's her *house*.” ᴴⁱ
 
@@ -339,9 +339,9 @@ She sits straight up. It's like a match in a dark room. It's warm, it's *scaldin
 
 * * *
 
-He does his own shopping. She carries the leeks.
+On the way home Aki does his shopping. She carries the leeks.
 
-They've got Power back, with wet feet, and a duck's feather, and no change. Denji comes in at six. He says that he's not cold. He has two helpings. He's got the girl's napkin in his pocket, he keeps on taking it out; and when he sees that there's somebody looking he shoves it up his sleeve. He's so quiet, that boy, these days. He looks round the table, at each one of them, as if he was working out how much it weighed.
+They've got Power back, with wet feet, and a duck's feather, and no change. Denji comes in at six. He says that he's not cold. He has two helpings. He's got that napkin of his in his pocket, he keeps on taking it out; and when he sees that there's somebody looking he shoves it up his sleeve. He's so quiet, that boy, these days. He looks round the table, at each one of them, as if he was working out how much it weighed.
 
 Himeno washes up. She hits the boiler, on the left.
 
@@ -363,13 +363,13 @@ She hasn't got one in her mouth. She has to find one. It takes her some time. He
 
 * * *
 
-She does the first eight stops standing up.
+On the train home Himeno does the first eight stops standing up.
 
 There aren't many people. There's a boy asleep with a tennis racket. She's hanging on to a strap, and looking at a woman in the window, with her hat on crooked. Her eyes are a disgrace. The two of them. They match.
 
 It hasn't gone. She goes and looks for it, and there it is, in its new place, at a table, with its sleeves rolled. It's going to hurt like hell. It hurts now. But it's the kind that you can stand up in.
 
-And there's the other one. It's just over the way. She doesn't have to look for that. It's got dirt on its knees and some sunflowers on.
+And there's the other one, about Mau. It's just over the way. She doesn't have to look for that. It's got dirt on its knees and some sunflowers on.
 
 “What am I going to do with you lot?” says Himeno. ᴴⁱ
 

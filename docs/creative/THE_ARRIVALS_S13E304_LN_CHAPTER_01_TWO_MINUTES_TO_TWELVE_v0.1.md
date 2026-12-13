@@ -11,7 +11,7 @@
 
 * * *
 
-Everybody's got a hood.
+It's the day of the earthquake drill, and everybody in the building has got to wear a hood.
 
 They keep them on the backs of the chairs, all the year round, and nobody sees them any more. They're quilted, and they're silver. They come down over your ears and do up under the chin, and they're for when the ceiling falls in. Today's the day that you've got to wear it. Makima has put hers on at eight o'clock, to get used to it. She's sitting at her desk, going through the post. She looks like a baked potato.
 
@@ -23,21 +23,21 @@ They keep them on the backs of the chairs, all the year round, and nobody sees t
 
 He's got one as well. It was made for someone with a smaller opinion of himself.
 
-It's the first of September. It was two minutes to twelve, in the year that it happened; it was a Saturday, and they'd all just lit their stoves. So every year the sirens go, from one end of the city to the other. There's one at ten to, to get you down there; and then at that same minute there's the long one. The trains stop. Eleven million people get under the table, and hold on to its legs. They count. And then they come out again, and go and stand in a playground, while somebody reads their names off a list.
+It's the first of September. On this day, seventy-four years ago, at two minutes to twelve, an earthquake had flattened Tokyo. Everyone had just lit their stoves for lunch, and what the earthquake left had burned. So every year, at the same minute, the sirens go, from one end of the city to the other. There's one at ten to, to get you down there; and then at that same minute there's the long one. The trains stop. Eleven million people get under the table, and hold on to its legs. They count. And then they come out again, and go and stand in a playground, while somebody reads their names off a list.
 
-Kishibe's the warden. They draw lots for it. He's standing in the corridor with an armband on, a yellow helmet, and a megaphone. He's looking at the megaphone as you'd look at something that you had found in a drain.
+On the third floor Kishibe's the warden. They draw lots for it. He's standing in the corridor with an armband on, a yellow helmet, and a megaphone. He's looking at the megaphone as you'd look at something that you had found in a drain.
 
 “At the sound of the siren,” Kishibe says into it. It squeals. “Christ. At the sound of the siren, you'll get under something. If you can't find anything you can get under Arai.” ᴷⁱ
 
 * * *
 
-There's a man on a bench.
+Outside there's a man sitting on a bench, watching the building.
 
 It's across the road from the main gate, under a plane tree, where the messengers have their lunch. He's in a grey raincoat, though it isn't raining. He's about fifty-five. He has a pair of reading glasses on a cord. He's got a school notebook on his knee, and it's open to a clean page; and he's ruled it, in pencil, into seven.
 
-Mau knows him. He watched him for an hour, eleven days ago, on another bench. He'd just walked out of a long room in Kawasaki. He'd had two friends in there, and they'd stood quite still.
+Mau knows him. He's one of the killers, and he's from Osaka. When Mau had killed the twelve in the warehouse in Kawasaki, eleven days ago, two of them had been this man's friends. He'd gone there that afternoon to find them, and he'd seen what was left on the walls.
 
-He went home to Osaka on the night train. He came back on Saturday. He hasn't rung anybody in Hong Kong. He hasn't been near that bar; he's been to a theatrical agency, behind the station, and he's been to the labour exchange. He's a tidy man, with a tidy way of doing things. He's done a good many people in, in his time. He hasn't got so much as a penknife on him today.
+He'd gone home to Osaka on the night train; and on Saturday he'd come back. He hasn't rung the man in Hong Kong. He hasn't been near the bar in Macau; he's been to a theatrical agency, behind the station, and he's been to the labour exchange. He's a tidy man, with a tidy way of doing things. He's done a good many people in, in his time. He hasn't got so much as a penknife on him today.
 
 **What's he doing?** says Makima. ᴹᵏ
 
@@ -47,7 +47,7 @@ He went home to Osaka on the night train. He came back on Saturday. He hasn't ru
 
 “*Under*,” says Makima. ᴹᵏ
 
-It starts a long way off, down by the bay. It comes up all round them like water in a lock. It's got into the glass. She has him by the tie, and she's going down backwards into the hole under her desk with her knees together and her hood on; and he goes in after her, since there's nowhere else to go.
+It's ten to twelve, and the first siren's going. It starts a long way off, down by the bay. It comes up all round them like water in a lock. It's got into the glass. She has Mau by the tie, and she's going down backwards into the hole under her desk with her knees together and her hood on; and he goes in after her, since there's nowhere else to go.
 
 It isn't made for two. It's hardly made for her shoes. He's got his back bent, and his head on one side against the bottom of a drawer. She's folded up in front of him with her chin on her knees. It's dark, and it smells of polish. There's a paper clip that she lost in May. All he can see of her is two eyes, with rings, in a lot of silver.
 
@@ -87,9 +87,11 @@ It's eleven fifty-eight and thirty-two seconds.
 
 * * *
 
-There are seven.
+Outside, at that same second, seven things go wrong in the street.
 
-There's a student, at a second-floor window in Sakurada-dori. He's been told that it's for the television. He's got a geranium in a pot, and a list with a time on it. He gives it a push with one finger.
+The man from Osaka has paid for all of them. He's spent two days finding the people.
+
+There's a student, at a second-floor window. He's been told that it's for the television. He's got a geranium in a pot, and a list with a time on it. He gives it a push with one finger.
 
 There's a decorator with a ladder on his shoulder. Somebody's tapped him on the arm, and he turns round.
 
@@ -99,9 +101,9 @@ There's a bicycle, without anybody on it, at the top of the slope. There's a sig
 
 They don't know about each other. Nobody's been told to hurt anyone; they wouldn't have done it. It's a pot, and a bump, and a fright. It's the sort of thing that happens in a city every minute of the day. It's only that it's all at once.
 
-The Division's out on the pavement, where they've been lined up. They're in their hoods. There's Aki at the one end, with a clipboard. And they're spread all along, as you'd be if somebody with an eye for these things had gone down the line beforehand, and moved a traffic cone.
+The Division are down there. It's part of the drill; they've been lined up on the pavement to be counted. They're in their hoods. There's Aki at the one end, with a clipboard. And they're spread all along, as you'd be if somebody with an eye for these things had gone down the line beforehand, and moved a traffic cone.
 
-On the bench, a man puts his thumb on his watch.
+On his bench, the man from Osaka presses the button on his watch, and it all happens.
 
 The bicycle runs into Arai, and they both go down.
 
@@ -121,11 +123,11 @@ It gets him over the eye.
 
 *Click.*
 
-The man from Osaka looks at what he's got. He isn't in any hurry. He licks the end of his pencil. In the first of his seven squares he puts a small neat cross. He puts one in the second; and then he stops, and he looks for some time across the road, at a girl in a ring of earth. He makes a nought. He goes all the way over it twice.
+That's what he'd come to find out. The man from Osaka stops his watch, and looks at what he's got. There were seven accidents, and four of them happened. Three were stopped, by something that he can't see. He isn't in any hurry. He licks the end of his pencil. In the first of his seven squares he puts a small neat cross, for Arai. He puts one in for Aki, and for Power, and for Denji. Then he looks for some time across the road, at Kobeni, in her ring of earth; and he puts a nought for her. He puts a nought for Himeno, and another for the window on the third floor. He goes over each of them twice.
 
 * * *
 
-She's laughing so much that she's got hiccups.
+Under the desk, Makima's laughing so much that she's got hiccups.
 
 She's slid down sideways off him, as far as you can, and that's about a hand's breadth. Her hood's on back to front. She's got ink on her knees. “I think I've broken the *lamp*,” says Makima. And then she stops; and puts up her hand in the dark, and finds his face. ᴹᵏ
 
@@ -147,11 +149,11 @@ She's had it out of him before he's finished saying it. He feels the laugh go ou
 
 * * *
 
-It's three stitches.
+Denji's cut needs three stitches.
 
-Aki does it, on the steps, with the first-aid box. He does it very well. Denji won't hold still. He isn't even looking at the needle. He's got blood all down one side of his face, and he's looking over Aki's shoulder, along the pavement.
+Aki does them, on the front steps, with the first-aid box. He does it very well. Denji won't hold still. He isn't even looking at the needle. He's got blood all down one side of his face, and he's looking over Aki's shoulder, along the pavement.
 
-They're all standing round her. Himeno's picking bits of geranium out of her hood. Somebody's gone for a broom. There's a student, as white as paper, who keeps on saying that they'd told him it was *rubber*.
+Everybody's standing round Kobeni. Himeno's picking bits of geranium out of her hood. Somebody's gone for a broom. There's a student, as white as paper, who keeps on saying that they'd told him it was *rubber*.
 
 “It never *touched* me,” says Kobeni. She sounds as though she was confessing. “I heard it, and I thought, *oh*, and it just sort of went.” ᴷᵒ
 
@@ -171,11 +173,11 @@ There's nobody on it. There's only a plane tree.
 
 * * *
 
-She's got the map out.
+At half past four, in her office, Makima's got the map out.
 
-It's half past four. She's shut the door. She's taken her hood off, and all her hair's standing up.
+She's shut the door. She's taken her hood off, and all her hair's standing up.
 
-“He's got three noughts,” says Makima. “He's on the train to Osaka. He's bought a lunch.” ᴹᵏ
+“That man's got three noughts in his notebook,” says Makima. “He's on the train to Osaka. He's bought a lunch.” ᴹᵏ
 
 “Kobeni,” says Mau. “Himeno. This window.” ᴹ
 
@@ -197,7 +199,7 @@ Makima's come round the desk, to have a look at him. Nothing's gone through her 
 
 “*He was showing off about the bicycle.*” She kisses him, on the corner of the mouth. It's quick, and fierce, and it's got a tooth in it. And then she goes back to the map; she isn't smiling by the time that she gets there. ᴹᵏ
 
-She's put her finger down on an iron staircase. She's got the next one on a phone box.
+She's put one finger down on the street where Kobeni lives, where there's an iron staircase. She's put another on the phone box outside Himeno's.
 
 “They'll go there,” says Makima. “They'd be fools not to. He won't even have to hurt them. If somebody stands outside that door with a gun, and only *stands* there, then you're standing there too. He can put you anywhere he likes.” Her voice has gone very soft and flat. He knows that voice; there's frost on it. “That's *mine*, that staircase. I dressed her for it.” ᴹᵏ
 
@@ -209,7 +211,7 @@ It's right up in her. It isn't the claw. It's the whole paw. She'd been keeping 
 
 * * *
 
-She has him home by seven. They've eaten, and she's sent the dogs to look at the moon. And she comes into the bedroom with nothing on but that silver hood, done up under the chin, and gets on the bed, and kneels there with her hands on her thighs, waiting for the roof to fall in.
+She has Mau home by seven. They've eaten, and she's sent the dogs to look at the moon. And she comes into the bedroom with nothing on but that silver hood, done up under the chin, and gets on the bed, and kneels there with her hands on her thighs, waiting for the roof to fall in.
 
 He laughs until he's got to sit down.
 
@@ -257,9 +259,9 @@ She won't get off. She's lying on him like a wet towel, and she's counting up th
 
 * * *
 
-It's eleven. She's asleep, with her hood on.
+It's eleven. Makima's asleep, with her hood on.
 
-He's had one more look round, since she isn't awake to bite him. There's a flat, over in the west, with the light on in the kitchen. Aki's asleep, and Power's got her bad foot on two cushions. And there's a boy on the floor, with a cartoon dog on his knee. There's a plaster on his eyebrow. He's got to Monday.
+Mau has one more look round, since she isn't awake to bite him. He looks in at Aki's. Aki's asleep, and Power's got her bad foot on two cushions. Denji's on the floor, with a plaster on his eyebrow, and the notebook on his knee. He's writing up Monday.
 
 He's written it very small. It isn't in capitals.
 
@@ -267,15 +269,19 @@ He's written it very small. It isn't in capitals.
 
 *aki arai power me yes.*
 
+He's worked out the same thing as the man from Osaka: who gets hit, and who doesn't.
+
 Mau had thought that it would be in capitals. He'd thought that it'd have his name in it, and something about four eyes; that's what it generally is. The boy's looking at it. He sucks the pencil. And then he does something that Mau's not seen him do before. He gets hold of the page, by the top, close in; and he tears it out, quite slowly, all the way down, so that it won't show. He folds it in half. He's looking about the room.
 
-There's a pot of earth in there, by the window, with a stick in it. It's a cutting. She'd given it to him last night. It's got one leaf. He makes a hole with his finger, and he puts in the bit of paper; and he fills it up again, and pats it flat.
+There's a pot of earth in there, by the window, with a stick in it. It's a cutting from the lemon tree. Reze had given it to him last night. It's got one leaf. He makes a hole with his finger, and he puts in the bit of paper; and he fills it up again, and pats it flat.
 
 It's dry. He gives it a drink.
 
-Four hundred kilometres away a man in a raincoat has got in, and hung it up. He's had a bath. He sits down at a table with a telephone on it. He's got his notebook open, with three noughts. He's got two photographs in a frame, of two men in a boat, and he turns it a bit, so that they can see.
+Four hundred kilometres away, in Osaka, the man in the raincoat has got home, and hung it up. He's had a bath. He sits down at a table with a telephone on it. He's got his notebook open, with three noughts. He's got a photograph in a frame, of his two friends in a boat, and he turns it a bit, so that they can see.
 
-“It's me,” he says, when they answer. “No. Nobody's to go near the boy. You're all barking up the wrong tree.”
+He's ringing the people in the bar.
+
+“It's me,” he says, when they answer. “No. Nobody's to go near the boy. It doesn't care about the boy. I've found out who it does care about.”
 
 He listens. He's drawing a line under the last one, along the edge of a ruler.
 

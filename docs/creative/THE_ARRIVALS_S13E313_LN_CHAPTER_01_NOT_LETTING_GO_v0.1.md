@@ -11,7 +11,7 @@
 
 * * *
 
-She wakes up, and she doesn't know what's different.
+Makima wakes up, and she doesn't know what's different.
 
 It's ten to five. There's a bit of grey. She's on her side, over at the cold edge of the bed, where she goes. It isn't cold. There's a chest all up her back, and a knee in behind each of her knees; there's an arm round her, and somebody's breath in her hair. She'd got hot, then. She'd gone. And he'd come along.
 
@@ -55,7 +55,7 @@ It hadn't occurred to her. She considers it with her lips pushed out.
 
 * * *
 
-You've got to wash, though. She says so. She's head of a department.
+They've got to wash, though. She says so. She's head of a department.
 
 It's eleven yards. They do it without his coming out.
 
@@ -759,7 +759,7 @@ He looks like that all afternoon.
 
 * * *
 
-It's the typewriter. It's only that it was behind her.
+After that it's the typewriter. It's only that it was behind her.
 
 She'd got down to see to the blind. He'd come up to help. She'd hopped up backwards on the stand by the window, to have her legs round him, without looking what was there; and she sits on it. *Ching*, it says.
 

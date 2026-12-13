@@ -59,7 +59,7 @@ She lies down very quickly, in case it should go.
 
 * * *
 
-There's only so long that you can lie there. There's a rug burn to be seen to.
+There's only so long that you can lie there. Kobeni's got rug burns on both her knees, so they all go and have a bath.
 
 The tub wasn't made for three. He does make it a bit longer. It's done before either of them has put a toe in, and nobody remarks on it. He goes at the back, with his arms along the sides. Makima has the tap end, because she says that she's the boss, and that's where you can reach the hot. It leaves the middle.
 
@@ -135,7 +135,7 @@ He slips out of her when she goes to stand up. She says *oop*. She looks down, a
 
 * * *
 
-It's noodles. They have them on the sofa, in a row, with the blanket. It's two minutes to nine.
+For supper there's noodles. They have them on the sofa, in a row, with the blanket. It's two minutes to nine.
 
 She's in the middle. She's got his blue shirt on. She'd stood there on the rug, in front of the wardrobe, and held out her arms, with the steam still coming off her, and Makima had done it up, and left the top two. And then there'd been the cuffs. She'd turned them back once, and turned them back again. The one on the left hadn't come out even. She'd taken it down.
 
@@ -175,7 +175,7 @@ Makima's is sixth. He'd started ninth. She's thinking about that. She's had *nin
 
 * * *
 
-The key goes at five past ten.
+The key goes in the door at five past ten. It's Himeno, back from Aki's.
 
 They hear her hang her hat up. It takes her a long time. They hear her tell somebody good night, in the shadow by the door, and thank him. And then she's standing there, in the light from the television.
 
@@ -215,9 +215,9 @@ She doesn't say that she's sorry. She's not sure how you'd go about it. She take
 
 * * *
 
-It's midnight, and there's somebody in the bed.
+It's midnight, and there's a third person in Mau and Makima's bed.
 
-It's an odd thing to lie next to. It's like having a stove in. She'd gone up the green stairs, to be polite, with her lamp; and she'd got as far as the fifth. They'd both lain there, listening to her think. Then she'd come all the way down. There'd been a tap on the door, about as loud as a moth.
+It's an odd thing to lie next to. It's like having a stove in. Kobeni had gone up the green stairs, to be polite, with her lamp; and she'd got as far as the fifth. They'd both lain there, listening to her think. Then she'd come all the way down. There'd been a tap on the door, about as loud as a moth.
 
 She's in between. She's on her back, with her arms by her sides, as if somebody had posted her. Her eyes are wide open.
 
@@ -287,7 +287,7 @@ He looks at her. He takes a whole glass of water over it.
 
 * * *
 
-There's a room in Osaka, over a shop that mends umbrellas.
+In Osaka, over a shop that mends umbrellas, the man with the notebook is giving up.
 
 He's had all his men home, and paid them. He's told them it was good work, and it was. There's one who's handed in his notice. He'd sent him off with a box of cakes for his wife.
 
@@ -295,7 +295,7 @@ He's got the notebook open. There's that one nought on the page. It's a big one,
 
 It'd want to be the lot. It would want to be all at once: the door, and what's in front of it, and whoever's inside. You'd need to pick up the whole house, as you'd pick up a cup, and set it down where there isn't a road.
 
-He's a careful man. He's never in his life had to do with that sort of thing. He turns over a card, that had come for him by hand, last week, from a bar in Macau. There isn't a name on it. There's only a number in Yokohama, and the twelfth floor.
+He's a careful man. He's never in his life had to do with that sort of thing. He turns over a card, that had come for him by hand, last week, from a bar in Macau. There isn't a name on it. There's only a telephone number, for the twelfth floor of a hotel in Yokohama. It's where Santa Claus is staying.
 
 He takes off his glasses. He looks at two men in a boat for a while.
 
@@ -305,4 +305,4 @@ It rings for a long time. When somebody picks it up it's an old man's voice, and
 
 It's a bad line. There's a mower on it, a long way off, going up and down.
 
-“It's been paid for,” says the old man. “They're being delivered on the fifteenth.”
+“It's been paid for,” says the old man. He means the children. “They're being delivered on the fifteenth.”

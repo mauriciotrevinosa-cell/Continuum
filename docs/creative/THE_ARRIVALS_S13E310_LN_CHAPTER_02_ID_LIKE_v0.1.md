@@ -11,9 +11,9 @@
 
 * * *
 
-She's cleaned the oven.
+Kobeni's cleaned the oven.
 
-She's cleaned it twice. It's two o'clock. There isn't a cup in the flat that she hasn't dried, and she's put the spoons in order of size. They've been very good about it, the both of them. They've been on the white sofa since lunch, with a newspaper. It's been the same page for half an hour.
+She's cleaned it twice. It's two o'clock on Sunday afternoon, and it's time to ask. There isn't a cup in the flat that she hasn't dried, and she's put the spoons in order of size. Mau-san and Makima-san have been very good about it. They've been on the white sofa since lunch, with a newspaper. It's been the same page for half an hour.
 
 Kobeni hangs up the cloth. She squares the corners.
 
@@ -89,7 +89,7 @@ Makima-san lets go of the cushion.
 
 “People ask for things. I'd want to know that I'd asked you.” Her knee's stopped. She's got as still as a cat at a hole. “There must be one. It can be anything.” ᴹᵏ
 
-There is. Kobeni hadn't been going to say it. It's been in her skirt pocket for ten days, it's gone soft along the folds. It's got three days left on it.
+There is. Kobeni hadn't been going to say it. It's the letter from her mother, about her brother's fees. It's been in her skirt pocket for ten days, it's gone soft along the folds. It's got three days left on it.
 
 She gets out the envelope. She doesn't give it to anybody. She holds it on her knee.
 
@@ -143,7 +143,7 @@ It goes on until it's finished.
 
 “One more,” says Makima-san, in a little while. “It's only small.” ᴹᵏ
 
-It's a box. Kobeni knows it. She'd wrapped it up herself, in April, in a hurry. There are three of them in there, in a row.
+It's a box. Kobeni knows it. She'd wrapped it up herself, in April, in a hurry. There are three wooden combs in there, in a row.
 
 “Those are yours,” says Kobeni. “My mother sent them. She said, if your boss has you to the house—” ᴷᵒ
 
@@ -175,7 +175,7 @@ It's got no wobble in it at all.
 
 She's got up. She's opened the door, about a foot; and seven dogs, and then an eighth, very slowly, go out past her ankles. It shuts. She goes round the bed, and puts on the lamp.
 
-It's the same one. It's three in the afternoon, and there's a yellow stripe all round the blind, and yet it's that night again: there's the tie on the mirror, and a glass, sitting on a book. There's the rug. She's standing on it. She knows just where her feet go.
+It's the same room. They'd brought her here once before, in August, and looked at her, and that was all that they'd done. It's three in the afternoon, and there's a yellow stripe all round the blind, and yet it's that night again: there's the tie on the mirror, and a glass, sitting on a book. There's the rug. She's standing on it. She knows just where her feet go.
 
 Makima-san sits down on the edge of the bed. She crosses her legs. She puts her hands round her knee.
 

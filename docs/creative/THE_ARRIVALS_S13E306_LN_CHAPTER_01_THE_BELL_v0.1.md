@@ -13,7 +13,7 @@
 
 “Give me your foot,” says Mau. ᴹ
 
-She gives it to him. She's sitting on the shoe rack, in her work skirt, with her hands behind her. It's a thin silver chain. It's so fine that you could lose it in your palm; and there's a bell on it, about as big as a pea. He gets it round her ankle, over the bone. It's got a hook like an eyelash. He's down on one knee with his tongue between his teeth.
+Makima gives it to him. It's eight o'clock on Wednesday morning, and they're in the hall at home, about to go to work. She's sitting on the shoe rack, in her work skirt, with her hands behind her. He's putting an anklet on her. It's a thin silver chain. It's so fine that you could lose it in your palm; and there's a bell on it, about as big as a pea. He gets it round her ankle, over the bone. It's got a hook like an eyelash. He's down on one knee with his tongue between his teeth.
 
 “It came with the stockings,” says Makima. “She said it was for the customer to think of something.” ᴹᵏ
 
@@ -29,9 +29,9 @@ She saw that. She's got her head on one side.
 
 * * *
 
-There's just the one rule.
+On the way down the stairs she thinks of it. It's a game, and there's just the one rule.
 
-When it rings, he's got to be touching her. It doesn't matter where they are. It doesn't matter who's there, or what he's doing. He's got to have his hand on her before it's finished; and it's only a little bell, it doesn't go on for long.
+When the bell rings, he's got to be touching her. It doesn't matter where they are. It doesn't matter who's there, or what he's doing. He's got to have his hand on her before it's finished; and it's only a little bell, it doesn't go on for long.
 
 “And if I'm late?” ᴹ
 
@@ -43,7 +43,7 @@ She tries it out in the car. *Ting*, and he's got her by the knee. She tries it 
 
 * * *
 
-It's raining. It rained in the night, and it's going to rain till tomorrow, straight down, like a bead curtain. Nobody wants anything. There isn't a Devil out between here and Chiba. The telephones are quiet. Someone's put the lights on at ten in the morning.
+At work nothing's happening, because it's raining. It rained in the night, and it's going to rain till tomorrow, straight down, like a bead curtain. Nobody wants anything. There isn't a Devil out between here and Chiba. The telephones are quiet. Someone's put the lights on at ten in the morning.
 
 She's signing things. He's at his table, with the list, and a pencil. He's working on *sticky threads*; he's got one that goes from the inkwell to the window catch.
 
@@ -71,7 +71,7 @@ Power has got a saucer of milk. She's been up and down the corridor with it twic
 
 * * *
 
-The boy doesn't knock.
+At ten to twelve Denji comes in, and he doesn't knock.
 
 He's got a form. He's been made to bring it up, it's about the cart. He's got the door open with his shoulder, and he's started talking before he's in. “It's not *my* fault it fell on—” says Denji. ᴰᵉ
 
@@ -153,7 +153,7 @@ She licks the finger. He has to put his face in the sofa.
 
 * * *
 
-There's a thing in the hall when they get home.
+When they get home there's a parcel in the hall.
 
 It's two metres high, and it's done up in brown paper. Two men have had to leave it leaning on the wall. The dogs are sitting in front of it in a row.
 
@@ -165,7 +165,7 @@ He looks at it. It's got a frame. He's about to look a bit further; and she's sa
 
 * * *
 
-She's still got it on, at midnight.
+At midnight she's still got the bell on.
 
 She wore it in the bath. She wore it on the kitchen counter, with a bowl of noodles on her stomach, while he ate them off her. And now she's got him on his back on the bed, with his arms out. She's sitting down by his hips, with her legs stretched out, and her two feet up on his chest. She's got one hand round him. She's not doing anything much with it. It's lazy, it's slow; she's only keeping it company. She's all slippery yet from the afternoon.
 

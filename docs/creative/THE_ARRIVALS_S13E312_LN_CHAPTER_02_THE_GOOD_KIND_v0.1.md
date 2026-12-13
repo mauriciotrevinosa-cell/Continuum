@@ -11,11 +11,13 @@
 
 * * *
 
-It's the same light.
+It's the same light as it was that night.
 
-It's a quarter past six. The sun's just going down behind the bathhouse, and the whole street's turned that grey sort of gold. There's somebody's supper on. It's a nice street. You'd want to live there. There's a woman with a pushchair, coming along by the wall; and she gets as far as the corner, and crosses over. She doesn't look as though she'd noticed that she had.
+It's a quarter past six, and the four of them have come from work to Himeno's street. The sun's just going down behind the bathhouse, and the whole street's turned that grey sort of gold. There's somebody's supper on. It's a nice street. You'd want to live there. There's a woman with a pushchair, coming along by the wall; and she gets as far as the corner, and crosses over. She doesn't look as though she'd noticed that she had.
 
-They've stopped outside the tobacconist's. They're in a row: there's a head of department in a black suit, and there's a small one with three combs in. There's a man with dark glasses. And there's Himeno. She's got the hat on. She's wearing her summer dress, with a cardigan, and she's got her purse. She hadn't said why she wanted to go home and change first.
+They've stopped outside the tobacconist's. They're in a row: there's Makima in her black suit, and Kobeni with her three combs in, and Mau in his dark glasses. And there's Himeno. She's got the hat on. She's wearing her summer dress, with a cardigan, and she's got her purse. She hadn't said why she wanted to go home and change first.
+
+They're all looking at the phone box, over the road.
 
 “I can't see anything,” says Kobeni. “It's just a telephone.” ᴷᵒ
 
@@ -29,7 +31,7 @@ It's filled the whole box. It's grey, and wet, and it's got too many elbows. It'
 
 “Oh, that's *me*,” says Himeno. She's gone the colour of candle wax. “That's exactly how I said it. I sound about *twelve*.” ᴴⁱ
 
-Makima's hand has tightened. She remembers. She'd been standing by a wall, in a German's shirt.
+Makima's hand has tightened. She remembers. She'd been at the other end of that telephone.
 
 “What's it saying?” whispers Kobeni. She can't see, and she can't hear; she's only got the three of their faces to go by. It's the worst seat in the house. She's holding on to Makima's other hand, with both of hers. ᴷᵒ
 
@@ -61,13 +63,13 @@ She doesn't go. She stands there, with her toes at the edge of the kerb. She loo
 
 * * *
 
-It's thirty-one steps.
+It's thirty-one steps to the phone box.
 
-She counts them. It smells of soap; it's the grating. She can feel it, from about halfway: it isn't cold, it's *low*. It's like when you go down into the sea, and it gets to your stomach. It's got all of them in there, it's got the man from the corner with the bad leg, and the two sisters. They'd all heard. They'd turned the television up. She'd seen Mrs. Ueda's curtain go.
+Himeno counts them. It smells of soap; it's the grating. She can feel it, from about halfway: it isn't cold, it's *low*. It's like when you go down into the sea, and it gets to your stomach. It's got all of them in there, it's got the man from the corner with the bad leg, and the two sisters. They'd all heard. They'd turned the television up. She'd seen Mrs. Ueda's curtain go.
 
 She'd never held it against them. She'd have turned up hers.
 
-She puts her hand on the door. And that's where it had been, on the other side; there'd been a palm laid flat on there, with a nice clean cuff. There'd been a smile. *Don't look at them,* they'd said. So she hadn't. She'd shut her eyes.
+She puts her hand on the door. That's where the woman had put hers, that night, with a needle in it. She'd had a nice clean cuff, and she'd smiled. And then Beru had stood up behind her. Himeno had shut her eyes.
 
 She's got them open now, the two of them. She pulls.
 
@@ -135,7 +137,7 @@ There's an old woman on a doorstep. It's Mrs. Ueda. She's got a watering can.
 
 * * *
 
-It's the good kind. It's got a gold paper, and there's a picture of a mountain. She's got four bars. She's bought a beer.
+It's the chocolate that she'd gone out for that night. It's the good kind. It's got a gold paper, and there's a picture of a mountain. She's got four bars. She's bought a beer.
 
 They have them at home, after the curry. It's on the floor in the living room, with the windows up, and the dogs shut out in the passage for their health. She's made each of them take a piece, and wait. She says that you don't chew.
 
@@ -163,7 +165,7 @@ She kisses the scar next to his eye. She does it quite hard. She's up, and she's
 
 * * *
 
-She's got papers to do.
+Makima's got papers to do.
 
 It's gone nine. The living-room door's shut; she'd got up and seen to that herself. Himeno's been told that she can have the bath until eleven. Makima's on the white sofa, with her feet tucked up, and a board on her knee. There's that new file, and there's a map; there's a thing from the Ministry that they've sent her for the third time. She's got her hair up with a pencil. She's put on a pair of spectacles. They're his. They've only got plain glass in, and they make her look like somebody who'd have you shot.
 
@@ -233,7 +235,7 @@ She looks along the sofa. She's asking. And Makima hasn't turned a hair, she's g
 
 * * *
 
-She gets down on the rug, between his feet.
+Kobeni gets down on the rug, between his feet.
 
 She's very serious. She's put her bookmark in. She does his belt as if she were opening a letter to somebody else; and when she's got him in her hand, she stops, and has a look. It's not as it was on Sunday. She'd been in such a state. There's a lamp, this time. She's got all evening. She turns him a bit, to the light. She runs her thumb up along the underneath; and he jumps, and she says, “Oh, hello,” under her breath.
 
@@ -265,7 +267,7 @@ There isn't a sound from the other end. Makima's got the Ministry pushed up agai
 
 * * *
 
-She goes back up to read. It's her hour. She's got twenty minutes yet.
+Kobeni goes back up on his lap to read. It's her hour. She's got twenty minutes yet.
 
 She gets herself arranged. She's got the place, this time, straight off. He's in no state to say anything. He's got his cheek on the top of her head, and he's lying there underneath her like a beach. And she's reading, or she's got the book; and by and by she lifts herself up, and puts a hand down there, to move something out of the way.
 
@@ -287,7 +289,7 @@ He looks down. Her mouth's come open. The book's lying on her chest, and going u
 
 “*No*,” says Makima. ᴹᵏ
 
-She's up on her knees. The map's gone on the floor.
+It's Makima. She's up on her knees. The map's gone on the floor.
 
 “What?” says Mau. He's whispering. ᴹ
 
@@ -325,7 +327,7 @@ She drinks her water, standing there, in the light from the door. She runs her f
 
 They've put Kobeni to bed. Makima had carried the book.
 
-She shuts the door. She leans on it. She's got the spectacles on yet. She's taken off everything else on the way across the landing.
+Makima shuts their bedroom door. She leans on it. She's got the spectacles on yet. She's taken off everything else on the way across the landing.
 
 “I was very *grand* about that,” says Makima. “I was grand for nearly two hours.” ᴹᵏ
 

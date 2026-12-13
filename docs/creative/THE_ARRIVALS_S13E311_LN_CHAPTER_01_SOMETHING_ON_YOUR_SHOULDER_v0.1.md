@@ -11,7 +11,7 @@
 
 * * *
 
-Four people get out of one car.
+On Monday morning four people get out of one car.
 
 It's only ten past nine. The whole of the front steps stops what it's doing. There's the head of Special Division 4, with her hand through the attaché's arm, as there generally is. There's Himeno, in yesterday's eyes and a very large hat. And there's Higashiyama from the same division, the small one who says sorry to the lift. She's got red shoes on. She's got her hair up, in three wooden combs. She's eating toast.
 
@@ -25,9 +25,9 @@ Makima has heard it. She doesn't turn round. She squeezes the arm that she's got
 
 * * *
 
-Kishibe does Mondays standing up.
+On Mondays Kishibe has a meeting, and he does it standing up.
 
-They're all along the wall. He's reading it off the back of a betting slip. The corners are empty. The ones who could be scared off have been, and the ones who could be paid have been paid. There's a Soviet boy at Narita, who went through customs last night in a fur hat. There's nobody on the early flights at all.
+The Division are all along the wall. He's reading it off the back of a betting slip. There's nobody watching them in the street any more. The killers who could be scared off have been, and the ones who could be paid have been paid. There's a Soviet boy at Narita, who went through customs last night in a fur hat. There's nobody on the early flights at all.
 
 “I don't like it,” says Kishibe. “It's gone quiet the way that a kid does.” ᴷⁱ
 
@@ -49,7 +49,7 @@ It's saying something. She has to watch the lips.
 
 “Yes, boss,” says Himeno. ᴴⁱ
 
-She looks along the wall. There's Aki; there's Power, picking her teeth. There's the boy. Kobeni is looking right at Arai, and she's smiling at him. Nobody's seen a thing.
+She looks along the wall. There's Aki; there's Power, picking her teeth. There's Denji. Kobeni is looking right at Arai, and she's smiling at him. Nobody's seen a thing.
 
 Then she looks at the little table by the window. And Mau has taken his glasses off.
 
@@ -89,7 +89,7 @@ She looks at her hand. It's shaking. She looks up the stairs, at the bottom of a
 
 * * *
 
-He finds him in the garage.
+Mau finds Arai in the garage.
 
 He's doing the tyres. They don't need doing. He's got his jacket hung up on a nail, and he's kneeling by the van with a gauge in his hand. Every so often he rolls his head over, and digs his fingers in at the side of his neck.
 
@@ -145,7 +145,7 @@ Mau has got up. They don't notice. He's on the second flight by the time that he
 
 “It's a teacup,” says Makima. ᴹᵏ
 
-He's put it upside down on her blotter. He's got one finger on the bottom, to hold it there. She's leaning over with her chin on her fists.
+Mau's back in her office, and he's put it upside down on her blotter. He's got one finger on the bottom, to hold it there. She's leaning over with her chin on her fists.
 
 “There's something in it.” ᴹ
 
@@ -207,7 +207,7 @@ He puts out one fingertip. There's a speck of blue on the end. It's not any more
 
 “That one isn't dead,” says the old man. “It's thinking.”
 
-It's a quarter to four. It's the shrine, at the top of the sixty-one steps; he's got his stall there on the Mondays too, since he's nowhere else to put it. Denji's on his knees on the gravel. He's brought the cutting, in its pot. It's got two leaves, and one's gone yellow. He's carried it all the way from Aki's on the train, under his shirt.
+It's a quarter to four. Denji's gone back to the shrine, at the top of the sixty-one steps, to see the old man who'd sold him the lemon tree; he's got his stall there on the Mondays too, since he's nowhere else to put it. Denji's on his knees on the gravel. He's brought the cutting, in its pot. It's got two leaves, and one's gone yellow. He's carried it all the way from Aki's on the train, under his shirt.
 
 “What's it *thinking* about?” says Denji. ᴰᵉ
 
@@ -229,11 +229,11 @@ He's shown how. You knock it out on your palm, and tease the ends; you want it i
 
 “You don't owe me for the pot, either,” says the old man, when he's wrapped it up for him; “you can do me the bamboo.” So Denji takes his shirt off. He's up the first flight, with a pole on each shoulder, talking to them, when the next one comes along.
 
-She's about sixty. She's nobody at all. She's wearing a new pair of gloves.
+It's a lady of about sixty, who looks like nobody at all. She's wearing a new pair of gloves. She's the doll that Santa Claus had sent to follow them, on the night of the red shoes.
 
 “What a lovely fern,” she says.
 
-**That's her from the shop,** says Makima. She's in the file. She hasn't stopped writing. ᴹᵏ
+**That's the one from the shoe shop,** says Makima. She and Mau are in her office, watching it through his eyes. She hasn't stopped writing in her file. ᴹᵏ
 
 **Yes.** He's got it already, that hair-fine line, coming up out of each of her wrists. It goes off over the treetops, to the south. **She's followed him.**
 
@@ -247,9 +247,9 @@ There's a soldier sitting in the shadow of the lorry, after that. It's been told
 
 * * *
 
-It's delivered at five, at the house where the road gives out. It's got a red stripe across the corner, for express; the postman's had to come up specially.
+Makima's letter is delivered at five, in the north, at the house where the road gives out. It's got a red stripe across the corner, for express; the postman's had to come up specially.
 
-She reads it standing up, at the sink. She's got wet hands; she's holding it by the edges. It's typed. There are two pages of it, and a form. She goes down the one side with her lips moving. He sees her get to the figure for the lodgings. She feels about behind her for the stool.
+Kobeni's mother reads it standing up, at the sink. She's got wet hands; she's holding it by the edges. It's typed. There are two pages of it, and a form. She goes down the one side with her lips moving. He sees her get to the figure for the lodgings. She feels about behind her for the stool.
 
 She goes over it again. She's a quick, clever woman, she's looking for the catch. It's a doctor. It's a foreman's place, with a chair. It's right up to the boy's last year. You could have knocked her down.
 
@@ -441,7 +441,7 @@ There are fifty-one of them now. He hadn't needed to count. There's one on a wom
 
 He's going along by the Chuo line; and he stops.
 
-It's a street in Asagaya. There's a bathhouse. They took the tent down on the Wednesday. It's been mended and swept, it's had a man round to do the glass. And nobody's used it since. They go over to the other side, every one of them. There's a woman who takes her children all the way round by the school. Nobody has said why. They'd be embarrassed. They only don't look at it; there are four hundred people in those houses, and for three weeks they've all been coming home at night and not looking.
+It's Himeno's street in Asagaya, with the bathhouse, and the phone box next to it. Three weeks ago Himeno had shut herself in there to ring Makima, with two killers after her; and Beru had come up out of the pavement, and bitten off the woman's head, right outside the door. They took the police tent down on the Wednesday. The box has been mended and swept, it's had a man round to do the glass. And nobody's used it since. They go over to the other side, every one of them. There's a woman who takes her children all the way round by the school. Nobody has said why. They'd be embarrassed. They only don't look at it; there are four hundred people in those houses, and for three weeks they've all been coming home at night and not looking.
 
 There's a light on in the phone box.
 
@@ -449,7 +449,7 @@ There's something in there. It isn't as big as a sparrow. It's had to fold itsel
 
 It's holding the receiver in both hands. It's talking into it. It's got no mouth to do it with, and he can hear it quite well.
 
-It's Himeno's voice.
+It's Himeno's voice. It's saying what she'd said to Makima, down that telephone, that night.
 
 “*I didn't buy anything,*” it says. “*I saw them before I got to the shop.*”
 

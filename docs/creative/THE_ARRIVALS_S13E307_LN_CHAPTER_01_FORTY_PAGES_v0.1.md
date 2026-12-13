@@ -11,9 +11,9 @@
 
 * * *
 
-She wears wool to work, in September.
+On Thursday Makima wears wool stockings to work, in September.
 
-He'd looked under the bed at six, and there was only some string.
+They'd been in a box under the bed, waiting for today, and Mau had known it. He'd looked at six, and there was only some string.
 
 She's got trousers on over it, so that nobody will know. Aki comes in with the post at ten past eight, and goes out, and comes back in his coat. It's sixteen degrees in there. She'd asked Mau to see to it, in the car, and hadn't told him what for.
 
@@ -27,7 +27,7 @@ It's a ridiculous order to give him. He can see the serial number on the lift mo
 
 How far does it go? He thinks about it through the morning meeting. They might be socks. They could stop at the knee. She moves a foot, under the desk, and the cloth shifts over whatever it is, and there isn't a line at the knee. There isn't a line where you'd expect one at all. He's holding a report on the drains in Adachi, forty pages of it. He's on page one.
 
-The other two are coming tomorrow, this week; Himeno's at the dentist's. At half past twelve Makima locks the door and eats an entire mackerel in front of him with her ankles crossed.
+On Thursdays the four of them have lunch together up here, but Himeno's at the dentist's, so they've moved it to tomorrow. At half past twelve Makima locks the door and eats an entire mackerel in front of him with her ankles crossed.
 
 “Are you going to tell me?” ᴹ
 
@@ -55,7 +55,7 @@ He goes and sits over there. He thinks. At five o'clock he's on page one, and he
 
 * * *
 
-She makes him feed the dogs first.
+At home that night she makes him feed the dogs first.
 
 She makes him have his dinner, and wash up. She has a telephone call, with her back to him, and one hand in the small of it; and she eases one foot out of its shoe and rubs the back of her other calf with it, up and down, up and down, the whole time she's talking to the man. He dries the same plate until it squeaks.
 
@@ -83,7 +83,7 @@ He puts the plate down somewhere. He's fairly sure there was a table.
 
 * * *
 
-She gets the corner, with her back against the arm. He gets the other end. It's where they always sit. She draws up one knee, and the lamp comes sideways across all those ribs and puts a thin shadow down the side of each.
+On the sofa she gets the corner, with her back against the arm. He gets the other end. It's where they always sit. She draws up one knee, and the lamp comes sideways across all those ribs and puts a thin shadow down the side of each.
 
 For a while she only has him look. She turns her ankle for him. She points her toes, and the knit draws tight over the arch; she lets them go, and it wrinkles, very slightly, behind the heel. She runs one finger up her own shin against the grain. He can hear it. It makes a tiny dry purr, and it stops when she stops, at the knee, and his breath stops along with it.
 
@@ -395,7 +395,7 @@ He hasn't finished. She can tell that he hasn't. She leans back to see his face,
 
 * * *
 
-It's in the hall. It's been leaning on the wall there since yesterday, two metres of it, in brown paper. The dogs have got used to it.
+The parcel's in the hall. It's been leaning on the wall there since yesterday, two metres of it, in brown paper. The dogs have got used to it.
 
 “I said that I'd buy a bigger one,” says Makima. ᴹᵏ
 

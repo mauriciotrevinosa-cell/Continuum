@@ -11,9 +11,9 @@
 
 * * *
 
-It's rained, and there's a bit of air.
+It's rained, and there's a bit of air in the bedroom.
 
-He's awake. He's been awake since four, when she got too hot and went off to the cold side, as she does, and took the sheet with her. She'd been holding his hand when she started. It's ten past five. There's a grey light on the ceiling. He can hear the gutter.
+Mau's awake. He's been awake since four, when Makima got too hot and went off to the cold side, as she does, and took the sheet with her. She'd been holding his hand when she started. It's ten past five. There's a grey light on the ceiling. He can hear the gutter.
 
 She opens one eye.
 
@@ -41,7 +41,7 @@ Then her toes move.
 
 * * *
 
-She won't tell him. She says that he's got eyes.
+She's written his name on herself again, somewhere else. She won't tell him where. She says that he's got eyes.
 
 He isn't to use them. That's the rule. He's to look for it like anybody else. She gets out of bed, and stretches, with her arms up over her head and her back to him, so that he'll have a fair chance; and she goes off down the hall, with nothing on, to see about some water.
 
@@ -181,7 +181,7 @@ She comes back and sits down. She's got it on a bit of string, round her neck. S
 
 He waits till they've got to the tea.
 
-“There's one in Asagaya,” says Mau. ᴹ
+“There's a curse in Asagaya,” says Mau. ᴹ
 
 They all stop. It's a funny thing to see it go round a table. Makima has had it since midnight; she'd got it off him in her sleep, and sat up. She puts her hand on the back of his neck.
 
@@ -217,7 +217,7 @@ They look at her.
 
 “Arai's got Mondays,” says Makima. ᴹᵏ
 
-It's twenty to twelve. It's the office. She's been at her desk since nine, with her chin on her fist, and she's done no work whatever. She's written down a column of something. She's got a ruler.
+It's twenty to twelve, and they're in her office. She's been at her desk since nine, with her chin on her fist, and she's done no work whatever. She's written down a column of something. She's got a ruler.
 
 “Yes,” says Mau. He's on the second page of Arai's list. He's reading about locks. ᴹ
 
@@ -287,13 +287,13 @@ They have a late lunch, the two of them, on the floor, with the door locked. The
 
 She has her head on his knees afterwards. She's got quarter of an hour. She's told Aki that she's in a meeting; and she's lying there, with her shoes off, and her mouth slightly open, and she's gone, between one word and the next one, like a lamp. He doesn't move. There's a patch of sun, going across the carpet. He can hear the typewriters.
 
-He looks, since there's nobody to stop him. There are sixty-three of them. He goes over the trains. He goes by a desk in Marunouchi. It's had a whole night; it's got too big for there. There's somebody sitting at it, with her hand up to her head. She's been told that it's the weather.
+While she's asleep he looks for curses, since there's nobody to stop him. There are sixty-three of them now. He goes over the trains. He goes by a desk in Marunouchi. It's had a whole night; it's got too big for there. There's somebody sitting at it, with her hand up to her head. She's been told that it's the weather.
 
 He takes care of that one. It's only a thought. He's got his fingers in Makima's hair, and they don't so much as stop.
 
-Downstairs there's a tall girl, at a window, with a file that she isn't reading. She's got a hat on the desk. She's got something in her palm; she's turning it over with her thumb, and over. It's a ten-yen piece. He knows it. It's had a warm time of it, that coin. It's been in the bottom of her purse for three weeks, and she hasn't been able to spend it.
+Downstairs Himeno's at a window, with a file that she isn't reading. She's got a hat on the desk. She's got something in her palm; she's turning it over with her thumb, and over. It's a ten-yen piece. He knows it. It's had a warm time of it, that coin. It's been in the bottom of her purse for three weeks, and she hasn't been able to spend it.
 
-She'd had sixty yen. It was ten for the first minute. She'd been holding the next one ready.
+It's the one from the phone box. She'd had sixty yen that night. It was ten for the first minute, and she'd been holding the next one ready when the woman came.
 
 He thinks about that.
 

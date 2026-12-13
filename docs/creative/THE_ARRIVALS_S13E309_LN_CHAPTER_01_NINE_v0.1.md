@@ -13,13 +13,15 @@
 
 Kobeni has made thirty-one rice balls, and she still can't get past the second word.
 
-It's twenty to seven. She's been down here since six. She'd put a tea towel over the rice cooker so that it wouldn't wake anyone, and it had sung its song underneath, very muffled, like somebody humming in a cupboard. The window's open. There's a nice grey light. Himeno-senpai is a hump on the white sofa, with three dogs on it, and her arm hanging down.
+She's going to ask Makima for something tomorrow, and she's practising.
+
+It's twenty to seven on Saturday morning, and she's in the kitchen at Mau and Makima's. It's the first time that she's woken up here. She's been down since six. She'd put a tea towel over the rice cooker so that it wouldn't wake anyone, and it had sung its song underneath, very muffled, like somebody humming in a cupboard. The window's open. There's a nice grey light. Himeno-senpai is a hump on the white sofa, with three dogs on it, and her arm hanging down.
 
 “I would,” says Kobeni, to the rice. ᴷᵒ
 
 *Hop, hop, hop.* She puts it down with the others.
 
-That's as far as it goes. She's got all of the middle, she could say the middle in her sleep. It's only that there's something at the end, after *like*, and every time she gets there she's standing on that board again, with her toes over, and there isn't any water in the pool. She can feel what it is. She doesn't know what it's called. It's warm, and she wants to put it down in front of somebody and say, *this*.
+That's as far as it goes. She's got all of the middle, she could say the middle in her sleep. It's only that there's something at the end, after *like*, and every time she gets there it's like standing on the top board at the baths, with her toes over the edge, and not being able to see if there's any water in the pool. She can feel what it is. She doesn't know what it's called. It's warm, and she wants to put it down in front of somebody and say, *this*.
 
 She wets her hands, and claps them, and takes some salt.
 
@@ -81,9 +83,9 @@ From the other end of the hall, behind a door, there's a heavy thump, as though 
 
 * * *
 
-She has. She's on the rug, with the sheet round one leg, and she's biting the corner of a pillow.
+It's Makima, and she has. She's on the rug in the bedroom, with the sheet round one leg, and she's biting the corner of a pillow.
 
-He shuts the door behind him. He leans on it. He's still got the glass, and there's nothing in it.
+Mau comes in, and shuts the door behind him. He leans on it. He's still got the glass, and there's nothing in it.
 
 “You *knew*,” says Mau. ᴹ
 
@@ -131,7 +133,7 @@ Makima doesn't say a word. It's gone straight in, and she's holding very still r
 
 “How long?” says Himeno. ᴴⁱ
 
-They're out on the balcony, with the door pulled to. They're sitting on two buckets, with a plate of rice balls on the tiles in between. Himeno's got a cigarette going. She's got her foot up on the rail, next to a tomato with her name on it.
+After breakfast's been put on, Himeno gets Kobeni out on the balcony, with the door pulled shut. They're sitting on two buckets, with a plate of rice balls on the tiles in between. Himeno's got a cigarette going. She's got her foot up on the rail, next to a tomato with her name on it.
 
 “The whole glass,” says Kobeni. ᴷᵒ
 
@@ -173,11 +175,11 @@ Himeno thinks about that. She gives it the whole of the cigarette.
 
 “It's the sixth,” says Makima. ᴹᵏ
 
-They're at the counter, all four, with the eggs. He's dressed. She's got the shorts on, tied up under her arms like a sundress. She's been waiting for a gap in the conversation, with her chopsticks lined up.
+She means the date. They're at the counter, all four, with the eggs. He's dressed. She's got the shorts on, tied up under her arms like a sundress. She's been waiting for a gap in the conversation, with her chopsticks lined up.
 
 “I know,” says Mau. ᴹ
 
-“You do it every month. You said so. *For as long as you want to hear it.* There was a witness.” She squares the chopsticks with the edge of the plate. It's her very calmest voice; and it isn't a joke, right at the back. It's been there for some time. He can feel how small she's had to fold it. “You didn't in August,” says Makima. ᴹᵏ
+“You ask me to be your girlfriend. You do it every month, on the sixth. You said so. *For as long as you want to hear it.* There was a witness.” She squares the chopsticks with the edge of the plate. It's her very calmest voice; and it isn't a joke, right at the back. It's been there for some time. He can feel how small she's had to fold it. “You didn't in August,” says Makima. ᴹᵏ
 
 Nobody's chewing.
 
@@ -227,7 +229,7 @@ Himeno has already turned over her note. It says *8/10* on the one side. She's l
 
 * * *
 
-He does the first one there and then. He gets down on the floor, among the dogs, and takes her foot in his hand, since he's down there anyway.
+So he's got to ask her nine times. He does the first one there and then. He gets down on the floor, among the dogs, and takes her foot in his hand, since he's down there anyway.
 
 “I'd like you to be my girlfriend,” says Mau. ᴹ
 
@@ -235,9 +237,9 @@ She's got egg on her lip. She looks at him for a long time.
 
 “Again,” says Makima. ᴹᵏ
 
-The second's by the river. They've all gone. She'd stood in front of the door with her hat on, and looked at the two of them, and all the leads. *We're one door,* she'd said. *We can be one door wherever we like.* So they go along the Sumida in a row, and it's a good wide path; there's Himeno with four, and Kobeni being taken for a walk by the other three. He says it in the middle of a sentence about herons. Makima walks on for another ten yards. *Again*, she says, to a barge.
+The second's by the river. They've all gone out together, with the dogs. She'd stood in front of the door with her hat on, and looked at the two of them, and all the leads. *We're one door,* she'd said. *We can be one door wherever we like.* She means that nobody can pull Mau three ways, as long as the three of them are with him. So they go along the Sumida in a row, and it's a good wide path; there's Himeno with four, and Kobeni being taken for a walk by the other three. He says it in the middle of a sentence about herons. Makima walks on for another ten yards. *Again*, she says, to a barge.
 
-There's a man in a plain suit, a long way behind them. He's been moved off a staircase. He's got his umbrella over his arm, and a paper bag, and he doesn't seem to know where to stand. Mau looks at him once; and it goes by, like any other man on a Saturday. It's as Makima had said. There's nothing here to put a thumb on. They're all within reach of his hand.
+There's a man in a plain suit, a long way behind them. He's the one who'd been standing at the bottom of Kobeni's stairs. He's got his umbrella over his arm, and a paper bag, and he doesn't seem to know where to stand. Mau looks at him once; and it goes by, like any other man on a Saturday. It's as Makima had said. There's nothing here to put a thumb on. They're all within reach of his hand.
 
 He does the third at the greengrocer's, over the pears. The man's got his pencil behind his ear, and a bag half full. He looks from the one of them to the other. He takes his cap off.
 
@@ -265,7 +267,7 @@ Makima considers it. She's got one foot on the floor, and one in the air.
 
 * * *
 
-It's the same staircase. It's like going up a ladder.
+In the evening they go to Golden Gai. It's the bar where Mau had asked her the first time, in June, with Aki and Himeno there; and it's up the same staircase, that's like going up a ladder.
 
 There are lanterns all along the lane. It's warm, and somebody's frying something, and the bars are so small that people are having their conversations out of the windows. At the bottom, by the bins, there's that man again with the umbrella. He's had a long day. It's a lane with a dead end. He's got nowhere at all to put himself that isn't the foot of those steps; and the four of them have to go round him in single file.
 
@@ -373,6 +375,8 @@ Makima runs her eye down the list. She goes down it again.
 
 It's midnight. It's their own room, with the door shut and the lamp on. She's in those shorts. They've been up round her armpits since breakfast, whenever there wasn't company. She's standing at the dressing table with her back to him and a pear in her hand, and it seems that this is a kitchen.
 
+She wants him to do it again, what he'd done in front of Kobeni that morning.
+
 “*Out* out?” says Mau. ᴹ
 
 “As you were. I only got it second-hand. I had it through *you*, it was nearly all fridge.” She looks round. Her eyes are extremely bright. “She had a whole glass of water. I want mine.” ᴹᵏ
@@ -467,7 +471,7 @@ He listens to her go to sleep. It's a good house to listen to. There's a snore f
 
 And right up at the top, by the chimney, there's a lamp on.
 
-She's sitting up in bed. She's got the blue shirt on. She has a chewed slipper in her lap, with both hands round it, and she's talking to that, since there's nobody else.
+Kobeni's sitting up in bed. She's got the blue shirt on. She has a chewed slipper in her lap, with both hands round it, and she's talking to that, since there's nobody else.
 
 “I'd like,” says Kobeni. ᴷᵒ
 

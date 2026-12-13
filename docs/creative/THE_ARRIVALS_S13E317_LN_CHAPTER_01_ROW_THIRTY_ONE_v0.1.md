@@ -397,7 +397,7 @@ Makima's awake. She's lying on him. She's got hold of his other hand.
 
 “It didn't give me one.” She lies there for a bit. “I looked at their names. I waited; and there wasn't anything. There never is. But *you* used to have something. You used to come home with it all over you.” ᴹᵏ
 
-He goes and looks, since she's brought it up. It's all there. It's as warm as a kitchen. It goes as far as four people, and some dogs; it goes out on to the landing, and it stops there, at the top of the stairs.
+He goes and looks, since she's brought it up. It's all there. It's as warm as a kitchen. It goes round three people, and some dogs; it goes out on to the landing, and it stops there, at the top of the stairs.
 
 “It stops at the front door,” says Mau. ᴹ
 

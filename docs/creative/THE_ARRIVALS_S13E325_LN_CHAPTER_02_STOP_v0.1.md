@@ -11,13 +11,13 @@
 
 * * *
 
-It goes in beats.
+The sky's opening, and it goes in beats.
 
-It's the sky that does it. It's over the shop. There's that black line, and it's got a blue edge, and it *pulls*; every bit of paper in the road gets up. The awnings have all gone flat. And it lets go, and they drop. There's a light. It's purple, it's only there for as long as you'd need to blink. She sees it on the inside of her eyelids: it's Kobeni, with her bones showing.
+It's right over the shop, in Ikebukuro. There's that black line, and it's got a blue edge, and it *pulls*; every bit of paper in the road gets up. The awnings have all gone flat. And it lets go, and they drop. There's a light. It's purple, it's only there for as long as you'd need to blink. She sees it on the inside of her eyelids: it's Kobeni, with her bones showing.
 
 *Bub*, it goes. She can feel it in the kerb.
 
-“What *is* it?” says the woman. She's still got two fingers on Makima's face. She's forgotten them. She's got her head tipped right back. “That's shut,” says the woman. “I paid for that. It doesn't *open* from there.”
+“What *is* it?” says Santa Claus. She's still got two fingers on Makima's face. She's forgotten them. She's got her head tipped right back. “That's shut,” says the woman. “I paid for that. It doesn't *open* from there.”
 
 *Dub.*
 
@@ -25,13 +25,13 @@ It's open.
 
 * * *
 
-She'd thought that she would hear him first.
+Makima had thought that she would hear him first.
 
 It's just the cold. It comes down the front of the building, like milk down a step. It's white. It goes over the palms, and over the road, it goes round everybody's ankles; and it's in her mouth, and it tastes of nothing that's ever been alive. There's a noise in it. It's a long way in. It's like a great many people drawing in their breath.
 
 And there's somebody there.
 
-He's standing on the air. It's about as high as the train. He's come out backwards, and dropped, and got his balance. The crack's knitting up, behind him, in jerks. He's got his back to her. He's bent over, with his hands on his knees.
+It's Mau. He's standing on the air. It's about as high as the train. He's come out backwards, and dropped, and got his balance. The crack's knitting up, behind him, in jerks. He's got his back to her. He's bent over, with his hands on his knees.
 
 It's his back. She'd know that. There's the long one.
 
@@ -63,7 +63,7 @@ She's given it to Kobeni. She hasn't had it since twelve.
 
 There's somebody moves.
 
-It's a man in a fur hat. He's not one of hers; he's one of the ones that had hung back. He'd got behind a van. He's thinking that there'll never be a better time, and he's put up something with a long barrel. There's about a dozen. There's a woman with a boathook. There's the back three rows, with their shears, and their skates; they've got a foot in the air yet, and it's starting to come down.
+It's a man in a fur hat. He's not one of the dolls; he's one of the hired killers that had hung back. He'd got behind a van. He's thinking that there'll never be a better time, and he's put up something with a long barrel. There's about a dozen. There's a woman with a boathook. There's the back three rows, with their shears, and their skates; they've got a foot in the air yet, and it's starting to come down.
 
 “Stop,” says Mau. ᴹ
 
@@ -103,7 +103,7 @@ She hadn't thought. He's always got his sleeves down. He does up the top button.
 
 There's that great seam, from the shoulder to the hip, where he'd been cut in two. It goes through. You can see it come out at the other side. There's four down his back, like a gate. There's the hole. There are teeth, there's all round his arm. There's a calf with a piece gone. There are burns. There's a place at the side of his eye. There isn't a hand's breadth of him that somebody hasn't had a go at.
 
-Nobody's making a sound. It's the ones who aren't hers; it's the dozen, with the hats. She can see it go along them, from face to face. They'd sat in that bar all summer. They'd said, *nothing touches it*. They'd been so frightened of that.
+Nobody's making a sound. It's the ones who aren't dolls; it's the dozen, with the hats. She can see it go along them, from face to face. They'd sat in that bar all summer. They'd said, *nothing touches it*. They'd been so frightened of that.
 
 She hears him say it, the man with the long barrel. He's let it droop. He's whispering.
 
@@ -111,13 +111,13 @@ She hears him say it, the man with the long barrel. He's let it droop. He's whis
 
 * * *
 
-He's there. He's in front of her.
+He's got to the chemist's. He's in front of Makima.
 
 He's so *cold*. It's like an open door. He's looking down at her. She can see herself, in all that violet, twice, with her hair on end. He's got blood out of both his ears. It's frozen.
 
-He looks at what's on her cheek. It's a hand. There's a woman on the other end of that, in a black frock. She's gone quite still. She's got her lips apart.
+He looks at what's on her cheek. It's a hand. It's Santa Claus's; she's on the other end of it, in her black frock. She's gone quite still. She's got her lips apart.
 
-He takes hold of it. He does it with his finger and thumb. He undoes it. He does the one finger, and he does the next; it's how you'd take something off a baby.
+He takes hold of it. He does it with his finger and thumb. He undoes it. He does the one finger, and he does the next; it's how you'd take a burr off a coat.
 
 “That isn't yours,” he tells her. ᴹ
 
@@ -151,15 +151,15 @@ It's with her fist. It's on the chest, it's on the warm side. It's like hitting 
 
 She's laughing. It's dreadful. It's got no breath in it.
 
-There they are. She's got her ear down. She hardly dares. It's the warm one, and it's going like a hammer. It's the other.
+There they are, his two hearts. She's got her ear down. She hardly dares. It's the warm one, and it's going like a hammer. It's the other.
 
-There's something else.
+There's something else in there, that there never was before.
 
 It's only tiny. It's behind them. It's like when you've turned off the tap, and gone up to bed; and you lie there.
 
 * * *
 
-He goes round them.
+Mau goes round everybody, to see who's hurt.
 
 He does it in order. He can't seem to do two things at a time. He does each as you'd do a button. He gets down by Arai, on the pavement; Kobeni's got her two hands pressed on the place, and she's red to the elbows. She looks up. She sees who it is. Her mouth's started to go square.
 
@@ -217,6 +217,6 @@ There's only what's left.
 
 It's coming up from a very long way down. She's never met it. He'd told that man with the tea that he didn't know, and she'd said that she had never seen it. It's got no heat in it. It's as quiet as snow. Every man in that ring has gone down on one knee.
 
-He's looking up, at the place in the sky. There's a scar there, yet. It's as thin as a thread.
+Mau's looking up, at the place in the sky. There's a scar there, yet. It's as thin as a thread.
 
 “Excuse me,” says Mau. “Who was it who sold me?” ᴹ

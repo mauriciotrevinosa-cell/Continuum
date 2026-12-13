@@ -13,7 +13,7 @@
 
 “You're to stop up here,” says Makima. ᴹᵏ
 
-It's six o'clock. It's the roof. There's a bit of sun coming along the top of the station. There are eight animals on springs, and a kiosk with the shutter down, and a little green train, on a little track, that goes round a pond. She's got hold of both his lapels.
+It's six o'clock on Saturday morning, and they're on the roof of the department store in Ikebukuro. There's a bit of sun coming along the top of the station. There are eight animals on springs, and a kiosk with the shutter down, and a little green train, on a little track, that goes round a pond. She's got hold of both his lapels.
 
 “I know,” says Mau. ᴹ
 
@@ -25,25 +25,25 @@ It's six o'clock. It's the roof. There's a bit of sun coming along the top of th
 
 “I'm on the roof.” ᴹ
 
-She looks at him. She does the top button of his coat, and undoes it. She's got her hair up in a net. She'd wanted to be in the window. He's the one who'd said no to that. He'd said it once, quite quietly; and she'd been so surprised that she'd gone and got her things.
+She looks at him. She does the top button of his coat, and undoes it. She's got her hair up in a net. She'd wanted to be in the window. He's the one who'd said no to that. He'd said it once, quite quietly; and she'd been so surprised that she'd gone and got her things. She's going to be under the Ministry, in Kasumigaseki, with the door shut. Whoever he catches, he'll send to her through the shadows, so that she can ask them who's paying.
 
 “I love you,” says Makima. “I've got it all ready down there. I've got forty chairs, and a *list*. Send me the nice ones.” ᴹᵏ
 
 “I love you,” says Mau. ᴹ
 
-There's a soldier, after that. It's holding her handbag. It doesn't know where to look.
+He puts her through a shadow, and she's gone. There's a soldier standing where she'd been. It's holding her handbag. It doesn't know where to look.
 
 * * *
 
-It's twenty to eight. Kobeni's got the last of the cats.
+It's twenty to eight. Kobeni's down in the street, seeing off the last of the neighbours. They've been told that it's a gas leak, and she's got the last of the cats.
 
 It's gone like a dream. There's not a soul, for six streets. There's washing, gone in; there are bicycles in rows. There are yellow notices, flapping. There's a policeman at each of the corners, with his back turned, and a flask. She's at the east gate, at a trestle table, with a whistle. She's got a hard hat on; it's Aki's. It comes down to her eyebrows. She's ticking off a lady with a budgerigar.
 
 “It's only until tea time,” says Kobeni. “There'll be a lot of soot.” ᴷᵒ
 
-Mau's sitting on the train. It's the only thing that he fits. He's got his knees round his ears. He's got it all in front of him, like a tray: there's eight floors, under his feet, with the sheets on. There's Aki, down in Scarves, on one knee. There's Power. She's in a fur. Himeno and Arai have got the stairs. There's Beru, in the lift; he's got a little cap on, that he'd found, and he's been pressing the buttons. *Third floor*, he's saying to himself. *Ladies' foundations.* There's Kishibe, on a stool. He's got a paper bag.
+On the roof, Mau's sitting on the little train. It's the only thing that he fits. He's got his knees round his ears. He's got it all in front of him, like a tray: there's eight floors, under his feet, with the sheets on. There's Aki, down in Scarves, on one knee. There's Power. She's in a fur. Himeno and Arai have got the stairs. There's Beru, in the lift; he's got a little cap on, that he'd found, and he's been pressing the buttons. *Third floor*, he's saying to himself. *Ladies' foundations.* There's Kishibe, on a stool. He's got a paper bag.
 
-And there's the window. It's very clean. It's got a gilt chair in it. The boy's sitting on that with his hands in his top, and his feet stuck out. He's got his hair brushed. There's nobody in the road.
+And there's the window, on the ground floor, where they've put the bait. It's very clean. It's got a gilt chair in it. Denji's sitting on that with his hands in his top, and his feet stuck out. He's got his hair brushed. There's nobody in the road.
 
 He's looking at himself in the glass.
 
@@ -55,13 +55,13 @@ She looks up, and grins.
 
 * * *
 
-They come at ten.
+The killers come at ten.
 
 They come in taxis. That's what he'll always remember. They're sharing. There's a whole string of them, drawn up along by the bank, with the meters running, and everybody's getting out, and sorting out who'd had a twenty. They've got good coats on. They've put a clean shirt on for it, and they've had their shoes done. They go across the road by the crossing. One of them's holding the door.
 
 There's thirty-eight.
 
-He'd thought that he knew what it would be. He's had them in ones and twos, all the summer, in drains. This is the best that there is. They've never worked with anybody, they can't stand one another; and they come in at that door like water coming into a ship. They don't look at the boy. They don't so much as turn their heads. They've fanned out. They've taken every floor, all at once, and nobody's given a sign.
+He'd thought that he knew what it would be. He's had them in ones and twos, all the summer, in drains. This is the best that there is. They've never worked with anybody, they can't stand one another; and they come in at that door like water coming into a ship. They don't look at Denji. They don't so much as turn their heads. They've fanned out. They've taken every floor, all at once, and nobody's given a sign.
 
 *They're so good,* thinks Mau. It's a bit of a shame.
 
@@ -71,13 +71,13 @@ She's got her glasses on. She's in the sub-basement, at a desk, with a lamp. She
 
 **The one with the flute. I know that flute. That's Antwerp. I'd like him.**
 
-There's a man going up past Haberdashery, on the balls of his feet. He puts his foot on a stair; and there's no stair. There's a hand. It's got him by the ankle, as you'd draw a cork. There's only a flute, rolling. In a cellar, in Kasumigaseki, somebody sits down very hard on chair number one.
+She means the ones that she'd like to have sent down to her alive. There's a man going up past Haberdashery, on the balls of his feet. He puts his foot on a stair; and there's no stair. There's a hand. It's got him by the ankle, as you'd draw a cork. There's only a flute, rolling. In a cellar, in Kasumigaseki, somebody sits down very hard on chair number one.
 
 “Good morning,” says Makima. “Do you take sugar?” ᴹᵏ
 
 **Not him. Not her; she's *boring*, she only does umbrellas. Oh, that's the twins. Have them both, they'll fret.**
 
-It's when she says not. He's thought about that. He's thought about it since Monday. They'd each of them got a photograph, and they'd had a price. They'd sat down with a cup of coffee, and looked at Himeno coming out of a shop.
+It's when she says *not* that Mau's got to do something else. He's thought about that. He's thought about it since Monday. They'd each of them got a photograph, and they'd had a price. They'd sat down with a cup of coffee, and looked at Himeno coming out of a shop.
 
 He doesn't make a thing of it. He's on a small train. He puts two fingers together, and draws them a little way apart.
 
@@ -89,17 +89,17 @@ He does nineteen of them, like that. It's a minute and a half. He's careful abou
 
 She's got hers. It's a great big fellow, with an axe, he's come all the way from Ljubljana. He'd not been expecting a fur coat to have horns. They go through Perfume. Aki's up. He's got two of them, in between the ties; he doesn't call anything. He hasn't got to. It's just steel. He's quick, he's so plain, there's not one stroke that he hasn't got a use for; he's cut down the first, and he's let the next one run by, and said “excuse me” to Arai. On the stairs Himeno's got a fire extinguisher.
 
-In the window the boy hasn't turned round. He can hear it. You can see him listening. His head goes a bit to the one side each time that there's another. He's holding up a finger.
+In the window Denji hasn't turned round. He can hear it. You can see him listening. His head goes a bit to the one side each time that there's another. He's holding up a finger.
 
 He's counting how long it takes.
 
 * * *
 
-It's a quarter past eleven. They've had three goes of that.
+It's a quarter past eleven. Three lots of killers have come in at that door.
 
-There were some men from an embassy. They'd brought a Devil in a horsebox. It's gone back to its stable. There's been a great deal of glass. There's forty-one that he's done; there are twenty-two on the chairs. She's run out of sugar.
+There were some men from an embassy. They'd brought a Devil in a horsebox. It's gone back to its stable. There's been a great deal of glass. There's forty-one that he's killed; there are twenty-two on Makima's chairs. She's run out of sugar.
 
-It's going too *well*. He's been thinking it for half an hour. He's had his hand on that cold place, the whole morning, as you might have your hand on a dog. It hasn't stirred. There's an old man in a good coat, a long way over, on the top of a bus; he's got a white beard, and he's looking at the shops. He can have him whenever he likes. Aki's lot have got two men on the stairs of it.
+It's going too *well*. He's been thinking it for half an hour. He's had his hand on that cold place, the whole morning, as you might have your hand on a dog. It hasn't stirred. There's Santa Claus's old man, in his good coat, a long way over, on the top of a bus; he's got his white beard, and he's looking at the shops. Mau can have him whenever he likes. Aki's lot have got two men on the stairs of it.
 
 “She's not *ready*,” says Mau, to the train. ᴹ
 
@@ -113,15 +113,15 @@ He's had a look at those. He'd had every one of them out by the roots. It's a pa
 
 * * *
 
-She's come on the bus.
+Quanxi's come on the bus.
 
-She's got off at the stop across from the bank. She's got the four of them with her, with their hats on, and she's put them on the bench. She's down on one knee. She's doing up a shoe. She's got a paper bag, with a cake in it for each of them, and she gives them that. She's talking. She's got it all worked out. If she's not back when the big hand's at the top, then they're to go over there, to that building, the one with the lions. They're to give this to the man. He'll have four envelopes.
+She's got off at the stop across from the bank. She's got the four of them with her, with their hats on, and she's put them on the bench. She's down on one knee. She's doing up a shoe. She's got a paper bag, with a cake in it for each of them, and she gives them that. She's talking. She's got it all worked out. If she's not back when the big hand's at the top, then they're to go over there, to that building, the one with the lions. They're to give this to the man. He'll have four envelopes, with their papers in.
 
 “*Halloween*,” says the one with the pink hair. She's patting her on the face.
 
 *I know you'll be back*, it says, in Mau's ear. *I've looked. I'm not going to tell you the rest of it.*
 
-She gets up. She's got a long case over her shoulder. She's got three swords at her hip. She goes over on the green. She looks in at the window, as she passes; she gives the boy a nod. She comes in at the door, and wipes her feet.
+She gets up. She's got a long case over her shoulder. She's got three swords at her hip. She goes over on the green. She looks in at the window, as she passes; she gives Denji a nod. She comes in at the door, and wipes her feet.
 
 There's a long aisle. It's all gone very quiet. There's a lot of broken scent. At the far end, between Gloves and Stockings, there's a man on a high stool. He's got his hat on the counter. He's poured two whiskies, into a pair of tooth-glasses.
 
@@ -129,7 +129,7 @@ There's a long aisle. It's all gone very quiet. There's a lot of broken scent. A
 
 “It's the shoes,” says Quanxi.
 
-She's come up. She's stopped, with about ten feet between them. She can see what's behind him. It's standing at the foot of the escalator, at the back, where it's dark; it's got its hands on the pommel, and a long red plume.
+She's come up. She's stopped, with about ten feet between them. She can see what's behind him. It's Igris. He's standing at the foot of the escalator, at the back, where it's dark, with his hands on the pommel of his sword, and a long red plume.
 
 “Nice day,” he says. ᴷⁱ
 
@@ -138,6 +138,8 @@ She's come up. She's stopped, with about ten feet between them. She can see what
 “I was at the dentist's, Wednesday. He says that it's got to come out.” He's got a hand inside his jacket. He's bringing it out slowly, with the fingers spread, so that everyone can see; and it's only a pad. It's the sort that you have by the telephone. He props it on his knee. He's written something on the top one, beforehand. It's in big, black, shaky capitals. ᴷⁱ
 
 *SHE'S LISTENING.*
+
+He means Makima. He thinks that she can hear them, so they'll have to talk about something else.
 
 “He says that it's the sweets,” says Kishibe. ᴷⁱ
 
@@ -199,7 +201,7 @@ He goes by her. He's close enough to touch. He doesn't; he's only got his hand o
 
 * * *
 
-There's a thing that they say about her. They say that you don't see it.
+There's a thing that they say about Quanxi. They say that you never see her draw.
 
 Igris has got four of his own with him. They're good. They're knights; they'd come up out of the same dark that he had. They step forward. It's how it's done. She's standing there, in the middle of the aisle, with her thumb on the guard; and there's a click.
 
@@ -207,9 +209,9 @@ She's at the other end. She's got her back to them. She's putting it away. There
 
 “*Oh*,” says Mau, on the roof. He's sat up. ᴹ
 
-They don't stay down. They're getting on to their knees, they're feeling about for their heads. But she hasn't waited. She's got the second one out. She's gone for the neck of the tall one, there's no more to see of her than a crease in the air.
+They don't stay down. They're getting on to their knees, they're feeling about for their heads. But she hasn't waited. She's got the second one out. She's gone for Igris's neck, there's no more to see of her than a crease in the air.
 
-It's stopped.
+The sword's stopped.
 
 It's got a hand round it. It's a red gauntlet. He's caught it in his palm, about an inch from his collar, and the smoke's coming up from between his fingers. He's looking down at her. He inclines his head.
 
@@ -239,7 +241,7 @@ It's not a thing that Mau had seen. It comes out of her head, backwards, with a 
 
 It's every bolt that she's got, and it's all the same moment. They're as thick as your wrist. They take out the back of the shop.
 
-He's walking.
+Igris is walking.
 
 He isn't hurrying. He's got his blade going, in front of him, in a small flat circle; there's a spray of splinters off it, like a man with a hose. There's one through his shoulder. There's one through the thigh. They've gone in up to the feathers, and he's just walking with them. The plume's on fire. He's got his head down, as you would in the rain. She's still firing, she's backing up; she's come up against the doors of the lift.
 
@@ -261,8 +263,8 @@ He's stopped, as well. He's got his hand out, to the shadow of the lift. He hasn
 
 It's that cold place. It's lifted up its head.
 
-It's ten to twelve. There's a man coming over the road, at the crossing. He's on the far side, yet. He's waiting for the light. He's old; he's got his good boots on. He's carrying a tub in his arms, with a palm in it. It's the last one. There'd only been thirty-nine.
+It's ten to twelve. There's a man coming over the road, at the crossing. He's on the far side, yet. He's waiting for the light. It's the old man with the plant stall, whom Denji had begged to stop in bed. He's got his good boots on. He's carrying a tub in his arms, with a palm in it. It's the last one. There'd only been thirty-nine.
 
-There's a lady with him. She's about sixty. She's got hold of his elbow, so he shan't trip.
+There's a lady with him, with new gloves on. She's about sixty. It's Santa Claus's doll. She's got hold of his elbow, so he shan't trip.
 
-In the window, the boy's chair has gone over.
+In the window, Denji's chair has gone over.

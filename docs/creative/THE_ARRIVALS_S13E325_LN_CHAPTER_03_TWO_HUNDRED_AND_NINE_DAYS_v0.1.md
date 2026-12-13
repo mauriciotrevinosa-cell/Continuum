@@ -11,19 +11,19 @@
 
 * * *
 
-He hasn't had a drink since the glove counter.
+Kishibe hasn't had a drink since the glove counter.
 
-It's a pity. He'd like one. He's sitting on the end of a bench, in the sun, next to a girl with no lid to her head. She's given him a bit of cake. He'd come up on that train in the last carriage, so that nobody would have to look at him; and he'd gone round by the taxi rank, with a dead man's pistol, and shot what he could. He'd got to her. She hadn't wanted any help. She'd said, “Mind my foot.” And he had sat down.
+It's a pity. He'd like one. He's sitting on the end of a bench, in the sun, outside the bank, with Quanxi's four; he's next to the pink-haired one with no lid to her head. She's given him a bit of cake. He'd come up on that train in the last carriage, so that nobody would have to look at him; and he'd gone round by the taxi rank, with a dead man's pistol, and shot what he could. He'd got to Quanxi. She hadn't wanted any help. She'd said, “Mind my foot.” And he had sat down.
 
 It's as good a place as any. You can see the lot.
 
-He's been a hunter for thirty-four years. There are things that you learn. You learn to look at the hands. You learn not to say *what is it?* It doesn't help you; it only lets on that you don't know. He'd met that fellow in February. He'd been behind a desk, in those glasses, sharpening a pencil. He'd had a nice face. And every hair that he'd got had stood up on end, and he'd thought, *ah. You'll want to keep your mouth shut, about that one, Kishibe. You'll want to go round it.* He's gone round it for two hundred and nine days. He's seen where it's been. It's always left the place tidier.
+He's been a hunter for thirty-four years. There are things that you learn. You learn to look at the hands. You learn not to say *what is it?* It doesn't help you; it only lets on that you don't know. He's thinking about the attaché. He'd met that fellow in February. He'd been behind a desk, in those glasses, sharpening a pencil. He'd had a nice face. And every hair that he'd got had stood up on end, and he'd thought, *ah. You'll want to keep your mouth shut, about that one, Kishibe. You'll want to go round it.* He's gone round it for two hundred and nine days. He's seen where it's been. It's always left the place tidier.
 
 He's looking at it now.
 
-It's standing in the middle of the road, in a bookkeeper's overcoat. It's got bare feet. It's got rice on its chin.
+Mau's standing in the middle of the road, in a bookkeeper's overcoat. He's got bare feet. He's got rice on his chin.
 
-“Who was it who sold me?” it says, again. It's asking the sky. ᴹ
+“Who was it who sold me?” he says, again. He's asking the sky. It's the Hell Devil that he's talking to. ᴹ
 
 There isn't any answer. There's that bit of a scar. You wouldn't see it, if you didn't know.
 
@@ -35,15 +35,15 @@ It isn't a threat. That's what gets Kishibe. He's had a good many of those. He s
 
 * * *
 
-It's a hand.
+It's the Hell Devil's hand.
 
-He'd heard about it. He knew a woman who'd met a man who'd seen it. It comes down, out of that blue sky, through a crack that you couldn't have posted a letter in, and it's as big as a church. It's all on fire. It doesn't give off any heat. It's got one finger too many.
+Kishibe had heard about it. He knew a woman who'd met a man who'd seen it. It comes down, out of that blue sky, through a crack that you couldn't have posted a letter in, and it's as big as a church. It's all on fire. It doesn't give off any heat. It's got one finger too many.
 
 Half those fellows in hats are on their faces.
 
 It doesn't grab. It comes down ever so slowly, with its palm up, like a waiter. It's shaking. You wouldn't think that it could. It gets to about the height of a first-floor window; and it stops there, and it tips itself, just a little, so he can see.
 
-There's somebody sitting on it. He's got a good coat on. He's got his hat in his lap. There's not much of him, above the moustache.
+There's somebody sitting on it. It's Santa Claus's old man, the doll, with the good coat. He's got his hat in his lap. There's not much of him, above the moustache.
 
 “Good afternoon,” says the old man.
 
@@ -65,9 +65,9 @@ He's got his one finger out. He moves it. It's no more than you'd do to a crumb.
 
 It's a line. It's just the one. And then it's a good many, it goes on being done to him; it's a coat, and it's a button, it's a nice white beard. It's so fine, by the end, that it's only dust. It's blowing off that great burning hand, over the side. There's a bit of string. It comes down last. It lies there on the road, in a curl.
 
-The woman by the chemist's has put her hand up to her mouth. He'd thought that she was laughing. She's bitten it.
+Santa Claus, over by the chemist's, has put her hand up to her mouth. He'd thought that she was laughing. She's bitten it.
 
-*Nine years*, she'd said that it had taken her.
+*Nine years*, the old man had said. It had taken her nine years to make him.
 
 “Thank you,” says the attaché to the hand. He gives it a nod. ᴹ
 
@@ -77,7 +77,7 @@ It's going. It's got its elbow in the crack. It's backing away from him like a f
 
 * * *
 
-It stops.
+The hand stops.
 
 “I left my glasses,” says the attaché. ᴹ
 
@@ -97,7 +97,7 @@ The attaché goes over. He stands on the edge, with his toes turned in. He bends
 
 It opens inwards.
 
-It's *black*. It isn't a hole. It's not that there's nothing there; there's such a lot of it, that the sun goes in, and doesn't come out. There's a breath. It smells of old stone. Kishibe's got hold of the bench. He's got his eyes shut. He was in a hotel, once, for eleven hours, with a thing under the floorboards. He'd give his pension to be back in it.
+It's where the Darkness Devil lives. It's *black*. It isn't a hole. It's not that there's nothing there; there's such a lot of it, that the sun goes in, and doesn't come out. There's a breath. It smells of old stone. Kishibe's got hold of the bench. He's got his eyes shut. He was in a hotel, once, for eleven hours, with a thing under the floorboards. He'd give his pension to be back in it.
 
 “*Oh*,” says the attaché. ᴹ
 
@@ -161,7 +161,7 @@ He has them on for about as long as you'd hold your breath. He takes them off. I
 
 * * *
 
-She's got her head down on his chest.
+Makima's got her head down on his chest.
 
 She's done that before. They've all seen her do it; she does it in the lift. She's got her ear there, and she's got her eyes open. She's looking straight at Kishibe, over the lapel of an overcoat. He doesn't think that she's seen him. She's listening.
 
@@ -185,13 +185,13 @@ She doesn't say any more. She's put her hand flat, on the place. She's holding i
 
 * * *
 
-It's nearly half past.
+It's nearly half past twelve.
 
-It's still all there. He'd not forgotten it. There's a road full of people, smiling at a bank. There's the one in the black frock, where he'd told her to wait; she's sitting on the edge of a tub. There's forty or fifty with hats on, who've got up off their faces, and are looking at each other. They've come for something. It's all been paid for. There's a man on a roof, with a camera; there's two helicopters. They'll have this on in Macau.
+It's still all there. The attaché hadn't forgotten it. There's a road full of people, smiling at a bank. There's the one in the black frock, where he'd told her to wait; she's sitting on the edge of a tub. There's forty or fifty with hats on, who've got up off their faces, and are looking at each other. They've come for something. It's all been paid for. There's a man on a roof, with a camera; there's two helicopters. They'll have this on in Macau.
 
-There's that boy, in the middle of the crossing, on his knees. He's got his face in an old jacket. Nobody's gone to him. They don't know how.
+There's Denji, in the middle of the crossing, on his knees. He's got his face in an old man's jacket. Nobody's gone to him. They don't know how.
 
-The attaché has been looking at that. He's looked at the boy; he's looked at who's *in* the jacket. He's gone along those rows, one after another, right to the back. He's so quiet. He's got his hand on somebody's head; it's Higashiyama, the small one, with the combs. She's holding on to his pocket.
+The attaché has been looking at that. He's looked at the boy; he's looked at the old man who's still *in* the jacket, smiling. He's gone along those rows, one after another, right to the back. He's so quiet. He's got his hand on somebody's head; it's Higashiyama, the small one, with the combs. She's holding on to his pocket.
 
 He turns round.
 

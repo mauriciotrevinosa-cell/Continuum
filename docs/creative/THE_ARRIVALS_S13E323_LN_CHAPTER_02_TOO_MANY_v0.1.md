@@ -11,23 +11,23 @@
 
 * * *
 
-He'd kept his word. That's what's so dreadful.
+The old man with the plants had kept his word. That's what's so dreadful.
 
-He'd said that he'd stop in bed. He'd rung the lady up, and told her that the lorry was broken. And she had been so nice about it. She'd rung him back, at ten. She'd said that she didn't like to trouble him; it was only that the boy had been taken bad. He'd been asking for him.
+He'd promised Denji that he'd stop in bed. He'd rung the lady up, and told her that the lorry was broken. And she had been so nice about it. She'd rung him back, at ten. She'd said that she didn't like to trouble him; it was only that the boy had been taken bad. He'd been asking for him.
 
 So he'd put on his good boots. He'd thought that he might as well bring the palm.
 
 Mau gets all that in about the time that it takes for a chair to fall. It's in the way he's standing. It's his face. He's at the kerb, with that great tub hugged against him, peering over the top of it between two leaves, and he's looking up and down the road for a hospital.
 
-It's all right. He's got two of them in his shadow. They're up already. They've come out of the paving stones like a pair of doors; the one's got the old man round the waist, tub and all, and the other's got hold of the lady by her wrist, and there's a string there, and he's cut it. Her arm's come off. There's straw. They're going. It's forty yards, to the station steps. He'd be down there before he'd had time to drop it.
+It's all right. Mau's got two soldiers in the old man's shadow. They're up already. They've come out of the paving stones like a pair of doors; the one's got the old man round the waist, tub and all, and the other's got hold of the lady by her wrist, and there's a string there, and he's cut it. Her arm's come off. There's straw. They're going. It's forty yards, to the station steps. He'd be down there before he'd had time to drop it.
 
 Nobody needs to do anything.
 
 “*Oi!*” ᴰᵉ
 
-It's the window. It's a sheet of plate glass, fourteen feet by nine, and it comes down all in one piece, like a curtain. The boy's through it. He's got the cord in his fist. He doesn't look up. It's that that Mau will think about. There's the roof; there's a person standing on it, in plain sight, with his hands out. He'd only got to lift his head.
+It's the window. It's a sheet of plate glass, fourteen feet by nine, and it comes down all in one piece, like a curtain. Denji's through it. He's got the cord in his fist. He doesn't look up. It's that that Mau will think about. There's the roof; there's a person standing on it, in plain sight, with his hands out. He'd only got to lift his head.
 
-It hadn't crossed his mind. He'd checked. He knew what was on the list.
+It hadn't crossed Denji's mind. He'd checked. He'd asked, and he'd been told: Mau only looks after what's on his list, and an old man with a plant stall wasn't on it.
 
 “*GET YOUR HANDS OFF HIM!*” ᴰᵉ
 
@@ -41,7 +41,7 @@ They turn round.
 
 * * *
 
-They'd had pulses. He'd *looked*. They'd had a wife and a bad back. They'd been people at half past nine. Somebody'd come by with a tray of tea, that's all, from the Ladies' Committee, in a nice pair of grey suede gloves; and she'd patted each of them on the hand.
+The policemen are dolls. They weren't, this morning. They'd had pulses. Mau had *looked*. They'd had a wife and a bad back. They'd been people at half past nine. Somebody'd come by with a tray of tea, that's all, from the Ladies' Committee, in a nice pair of grey suede gloves; and she'd patted each of them on the hand.
 
 There's sixty.
 
@@ -59,19 +59,19 @@ That's Aki. He's out. He's jumped the sill. He hasn't even thought, you can see 
 
 “They're all over the stairs!” says Himeno. ᴴⁱ
 
-He's got soldiers up. He's got thirty, he's got fifty; he's got them between. He's holding that blue thread, over the boy's chest, and there are nine people trying to put something through it. He's got his fingers going like a man at a piano. It's a hundred and eighty, it's two hundred, he can do this. He can do it from here. He could do it all day. He'd said that he'd be on the roof.
+He's got soldiers up. He's got thirty, he's got fifty; he's got them between. He's holding that blue thread, over Denji's chest, and there are nine people trying to put something through it. He's got his fingers going like a man at a piano. It's a hundred and eighty that he's cut down, it's two hundred, he can do this. He can do it from here. He could do it all day. He'd said that he'd be on the roof.
 
 **You're doing beautifully,** says Makima. She's got no breath. **You're on the roof. Stop there. You're doing *beautifully*.** ᴹᵏ
 
 There's a whistle blowing. It's at the east gate.
 
-It's not a signal. It's somebody who's blowing it because it's what she's got. She's gone up on her trestle table, in that hat. They've come round both ends. She's got the paddle in one hand, and a cat in a basket in the other; she won't put it down. She's hitting them with the flat, and saying, “*No!* No! It's not *tea* time!” There's a great pair of green claws come up through the table. There's a cap with gold braid on. He's got her under the arm, hat, and cat, and all; and the lift goes *ting*. ᴷᵒ
+It's Kobeni. It's not a signal. She's blowing it because it's what she's got. She's gone up on her trestle table, in that hat. They've come round both ends. She's got the paddle in one hand, and a cat in a basket in the other; she won't put it down. She's hitting them with the flat, and saying, “*No!* No! It's not *tea* time!” There's a great pair of green claws come up through the table. There's a cap with gold braid on. He's got her under the arm, hat, and cat, and all; and the lift goes *ting*. ᴷᵒ
 
 “Ground floor,” says Beru. “I'm so sorry about the crush.” ᴮᵉ
 
-It's the only place that's got walls. Of course it is. They're being driven. They've got the boy between them, he's lost an arm, he's still trying to get across that road. “He's *out* of it!” Aki's bellowing in his ear. “Denji, he's *gone*, they've got him down the station, he's all *right*—” He's hauled him in over the sill, by the hood. They've got a counter up on its end. There's Kishibe, with a dead man's pistol. They're all in there. They're in the one corner, between the window and the gloves, shoulder to shoulder, in all that broken glass. ᴬᵏⁱ
+They're all making for the shop. It's the only place that's got walls. Of course it is. They're being driven. Aki and Power have got Denji between them, he's lost an arm, he's still trying to get across that road. “He's *out* of it!” Aki's bellowing in his ear. “Denji, he's *gone*, they've got him down the station, he's all *right*—” He's hauled him in over the sill, by the hood. They've got a counter up on its end. There's Kishibe, with a dead man's pistol. They're all in there. They're in the one corner, between the window and the gloves, shoulder to shoulder, in all that broken glass. ᴬᵏⁱ
 
-There's Aki, and Power. There's Himeno. There's Arai, and Kobeni. There's the old man with his gun, and there's the boy. Igris is by the lift, with a lady.
+There's Aki, and Power. There's Himeno. There's Arai, and Kobeni. There's Kishibe with his gun, and there's Denji. Igris is by the lift, with Quanxi.
 
 It's all of them.
 
@@ -81,29 +81,31 @@ It's every single one, in about the space that you'd need for a piano.
 
 It's gone quiet in the road.
 
-They've stopped. It's all of them, the policemen, and the man with the van. They're standing about, with their arms down. They're looking up at something. It isn't him.
+The dolls have stopped. It's all of them, the policemen, and the man with the van. They're standing about, with their arms down. They're looking up at something. It isn't him.
 
 * * *
 
-It's the number 93. It's been parked there since ten.
+They're looking at a bus. It's a number 93. It's been parked there since ten.
 
-There's an old man on the top, in the front seat. He gets to his feet. He's got a good coat, and a white beard. He's got a face that you'd tell anything to. There's a woman next to him. She's not thirty; you'd have thought that she was his daughter. She's got purple hair. She's got her chin on the rail, and her hands folded, in grey suede. She's looking at the shop with such interest.
+Santa Claus's old man is on the top, in the front seat. He gets to his feet. He's got a good coat, and a white beard. He's got a face that you'd tell anything to. There's a woman next to him. She's not thirty; you'd have thought that she was his daughter. She's got purple hair. She's got her chin on the rail, and her hands folded, in grey suede. She's looking at the shop with such interest.
 
 She's got a heart. It's going along quite nicely.
 
-There'd been a lady in Yokohama, on a hard chair, with her hair pinned up. He'd followed the strings to her in August. There had been hundreds, and they all went in at her hands; and he'd stopped there. He'd thought that it was the end. It was only where they'd been tied.
+There'd been a lady in Yokohama, on a hard chair, with her hair pinned up. He'd followed the strings to her in August. There had been hundreds, and they all went in at her hands; and he'd stopped there. He'd thought that it was the end, and that she was Santa Claus. It was only where they'd been tied.
 
-That had been one, as well.
+She'd been a doll, as well.
 
-He's never once looked at this one. He'd looked for wax.
+It's this one. It's the woman with the purple hair who's Santa Claus; she always has been. He's never once looked at her. He'd looked for wax.
 
 “Good morning,” says the old man.
 
 He takes his hat off. He holds it against his chest.
 
-Mau's already done it. It's crossed the road. It's gone in at the one ear, and out under the jaw, it's as clean as he can make it; and the top of that nice white head slides, and goes, and it's only stuffing. The mouth's still there. It goes on smiling. It had started before he did.
+Mau's already cut him. It's crossed the road. It's gone in at the one ear, and out under the jaw, it's as clean as he can make it; and the top of that nice white head slides, and goes, and it's only stuffing. The mouth's still there. It goes on smiling. It had started before he did.
 
-“I've got three children,” it says. “They've been handed over. And there's myself. I'm a very good one, I took her nine years.” It's a lovely voice. It's slow. You'd want it to read to you. “I'd like it to go down, please,” says the old man, to nobody, to the pavement. “I'd like you to have everyone who's breathing in that shop.”
+“I've got three children,” it says. It's talking to something under the ground. “They've been handed over. And there's myself. I'm a very good one, I took her nine years.” It's a lovely voice. It's slow. You'd want it to read to you. “I'd like it to go down, please,” says the old man, to nobody, to the pavement. “I'd like you to have everyone who's breathing in that shop.”
+
+So that's what they'd bought. It's a contract with the Hell Devil. It opens the ground, and whoever's standing there goes down to Hell.
 
 He sits down. He doesn't get up again.
 
@@ -113,7 +115,7 @@ The woman puts her glove over her mouth. She's yawned.
 
 It doesn't make a noise.
 
-It's only the floor. It's oak block, it was laid in 1957. It's got so that you can see through it. It's like when you breathe on a window, and it clears: there's a bit of light coming up between their feet. It's a greeny, yellowy light. Power looks down. She's got her mouth open.
+It's only the floor of the shop. It's oak block, it was laid in 1957. It's got so that you can see through it. It's like when you breathe on a window, and it clears: there's a bit of light coming up between their feet. It's a greeny, yellowy light. Power looks down. She's got her mouth open.
 
 There's grass.
 
@@ -125,7 +127,7 @@ Something's *there*. It's a good way back from the light. It's standing with its
 
 They haven't fallen. They're just about to. It's that bit at the top of a stair.
 
-He's on the roof. He's got his foot on a small green train. It isn't asked for him; he's out in the open air. He's got a whole sky. He could step off.
+Mau's on the roof. He's got his foot on a small green train. It hasn't asked for him; he's out in the open air. He's got a whole sky. He could step off.
 
 He reaches.
 
@@ -203,11 +205,13 @@ It's an easy thing to say. It isn't even in words. You only hold out your hands,
 
 He's standing in the middle of them. He's up to his ankles in light.
 
+They're all on the ground floor, in the corner by the gloves, and the light's over their shoes.
+
 “You said that you'd be on the *roof!*” says Himeno. She's as white as paper. She's got hold of his coat. ᴴⁱ
 
 “I was,” says Mau. ᴹ
 
-It's all one movement. He'd worked it out on the way. It's got to be from the outside in. There's Arai. He's got him by the collar; he feels him go, it's smooth, it's as sweet as anything, like posting a letter. There's Power. “What are YOU—” she says; and there's a bit of fur, floating. He gets Kishibe. The old man's looking right at him. He's dropped the gun. He's got his mouth open to ask, after two hundred and nine days; and he's gone.
+It's all one movement. He's going to put them through the shadows, one after another, to the cellar where Makima is. He'd worked it out on the way. It's got to be from the outside in. There's Arai. He's got him by the collar; he feels him go, it's smooth, it's as sweet as anything, like posting a letter. There's Power. “What are YOU—” she says; and there's a bit of fur, floating. He gets Kishibe. The old man's looking right at him. He's dropped the gun. He's got his mouth open to ask, after two hundred and nine days; and he's gone.
 
 “Aki,” says Mau. “Mind the list.” ᴹ
 
@@ -229,11 +233,11 @@ He's got to undo them. There's the one. There's the other. It's the hardest thin
 
 * * *
 
-It's only the boy, then.
+It's only Denji, then.
 
 He's in the corner, by the glove counter. He's on his knees. He's pulled his head in; it's just his face, with blood on. His arm's coming back. He's looking down, at the light, and all those doors; and he looks up. He's watched the lot of it. He's had his eyes on him since he came through the ceiling. He's got his lips moving.
 
-“That's seven,” says Denji. ᴰᵉ
+“That's seven,” says Denji. He means the ones that Mau's saved. ᴰᵉ
 
 “Come on,” says Mau. He's got hold of his hood. It's at his waist. It's *pulling*. ᴹ
 
@@ -245,9 +249,9 @@ Mau's got no time to think of a good one. He's got the light in his teeth. He'd 
 
 And he throws him.
 
-There's two. It's that lady, with a bow for a face. She's got a sword across her throat. She'd come in here to be paid. She isn't his. She isn't on anybody's list. She's breathing, though. He can hear it, through all those points.
+There's one more. It's Quanxi, with a bow for a face. She's got a sword across her throat. She'd come in here to be paid. She isn't his. She isn't on anybody's list. She's breathing, though. He can hear it, through all those points.
 
-There are four people on a bench, across the road. They've got cake. They're all watching the clock.
+Her four are on a bench, across the road. They've got cake. They're all watching the clock.
 
 He gets her by her good arm. She's turned that great blind thing towards him. He puts her out on the pavement, on her feet, as you'd put out a cat.
 
@@ -257,7 +261,7 @@ It's up to his chest.
 
 * * *
 
-There's only his own, now.
+There's only his own soldiers, now.
 
 They've come in from all over. They're on the escalator, and down the aisles. They're up the walls. They're standing in it, right up to the belt, with their heads bent. Igris has gone down on one knee. The light's going through him like a lantern. He's held up his sword, flat, on his two palms. *Take us*, he's saying. He'd never ask. He's got his helmet as low as it'll go.
 
@@ -281,6 +285,6 @@ It's over his head.
 
 It closes. And it's cut; it's every thread that he's got, all at the one stroke, like a hand going through a web. He feels it go. He'd never thought of that. He'd thought that they would be *there*.
 
-They stop like a street when there's a power cut. It's the one end, and it runs along to the other. There's one on a stair, with his foot up.
+They can't move without him. He's in Hell, and they're not. All over the shop, the soldiers stop, like a street when there's a power cut. It's the one end, and it runs along to the other. There's one on a stair, with his foot up.
 
 On the roof, with nobody on it, there's a small green train. It must have been his foot, on the lever. It's started up. It's going round and round the pond. It gets to the kiosk, and it rings its bell.

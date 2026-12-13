@@ -11,9 +11,9 @@
 
 * * *
 
-He does a small one first, to see.
+In Hell, in the dark, Mau's trying out his way home. He does a small one first, to see.
 
-It's about as big as a plum. He holds it out, up over his head, as far as he can reach; it's got no light of its own, it's just that the dark round it has started to lean. That's blue. He shuts his hand, and opens it. It gives a beat.
+It's Blue, the one that pulls. It's about as big as a plum. He holds it out, up over his head, as far as he can reach; it's got no light of its own, it's just that the dark round it has started to lean. That's blue. He shuts his hand, and opens it. It gives a beat.
 
 Something creaks.
 
@@ -39,7 +39,7 @@ It wants something to push against.
 
 He looks at his feet. He turns his other hand over, with the palm down.
 
-You've got to turn it inside out, for this. You take the mending, and you put *that* in. It isn't a thing that you can spare. He feels it go, all down his arm, as warm as blood. It comes out of the end, and it's red. It's no bigger than a cherry. He bends down, and he sets it on the floor, in between his shoes.
+That's Red, the one that pushes. You've got to turn your power inside out, for this. You take the mending, and you put *that* in. It isn't a thing that you can spare. He feels it go, all down his arm, as warm as blood. It comes out of the end, and it's red. It's no bigger than a cherry. He bends down, and he sets it on the floor, in between his shoes.
 
 It doesn't want to be there. It wants everything else to be somewhere else. It's *shoving*. It's lifted him off his heels.
 
@@ -55,7 +55,7 @@ Something goes, behind his left eye. It's quite a small sound. It's like steppin
 
 He's on his knees.
 
-He can't think how. There's a thing that he was doing. There's a stove, and there's the, it's got a lid. It's got a spout. You fill it up at the tap, and it sings. Kobeni does it, at four. He can see it. He's got her, with her hand on the, with her hand on that. He hasn't got what it's *called*.
+He can't think how. It's his brain. It's burning, with all that going through it, and bits of it have gone. There's a thing that he was doing. There's a stove, and there's the, it's got a lid. It's got a spout. You fill it up at the tap, and it sings. Kobeni does it, at four. He can see it. He's got her, with her hand on the, with her hand on that. He hasn't got what it's *called*.
 
 *Mend*, he says.
 
@@ -107,7 +107,7 @@ He opens his mouth. He's shouting. He can't hear what.
 
 There's a crack of light.
 
-It's not blue, and it's not red. It's where the two of them have touched. It's only for as long as a spark; it's *violet*. It goes off like a flashbulb, and it's gone, and there's a bit of everywhere that isn't there any more. It hasn't moved. It hasn't been pushed. It's been *taken out*.
+It's not blue, and it's not red. It's Purple. It's where the two of them have touched. It's only for as long as a spark; it's *violet*. It goes off like a flashbulb, and it's gone, and there's a bit of everywhere that isn't there any more. It hasn't moved. It hasn't been pushed. It's been *taken out*.
 
 There's some air comes through. It's got petrol in it, and hot pavement. There's somebody's ice cream.
 
@@ -119,7 +119,7 @@ It flashes. It's larger. It's the size of a hand.
 
 * * *
 
-It's come down, to look.
+The Darkness Devil's come down, to look.
 
 He'd forgotten that there was anybody. It's right over him, with all its hands held back; it's drawn up its long skirts, so as not to get in his way. It's got its faces bent. There's light on them. He doesn't suppose that they've ever had any. They've gone violet, and black, and violet. There's every one of those eyes, and they're as wide as a baby's.
 
@@ -135,11 +135,11 @@ He's got it by the edges. It's a ragged sort of a slot; it's as tall as he is. I
 
 He puts his shoulder in.
 
-And that's when he feels them.
+And that's when he feels his soldiers.
 
-They're where he left them. They're in a lorry, and they're on a roof. There's one on a stair. There's one with his foot on the sill of an empty shop, who's never got any further. They're as hard as nails, and as black as a grate; and there's the bit of him in each, that's always in there. It had been cut off, and it hadn't gone out. It's like a pilot light. It's smelled the gas. It's turned round. There are nine hundred of them, in the dark, and they've all of them lifted up their heads.
+They're where he left them, up in Tokyo. They're in a lorry, and they're on a roof. There's one on a stair. There's one with his foot on the sill of an empty shop, who's never got any further. They're as hard as nails, and as black as a grate; and there's the bit of him in each, that's always in there. It had been cut off, and it hadn't gone out. It's like a pilot light. It's smelled the gas. It's turned round. There are nine hundred of them, in the dark, and they've all of them lifted up their heads.
 
-He's always put it out, after. It's only good manners. It's a thing that he does when there's a fight on: it's like running all the taps. He spreads it out under them, and they're half as strong again, and their eyes go; and then it's over, and he'd go round the house, and turn off the lamps. You don't leave them burning for nobody.
+It's the Monarch's Domain. He's always put it out, after. It's only good manners. It's a thing that he does when there's a fight on: it's like running all the taps. He spreads it out under them, and they're half as strong again, and their eyes go; and then it's over, and he'd go round the house, and turn off the lamps. You don't leave them burning for nobody.
 
 He opens his hand.
 
@@ -149,7 +149,7 @@ He finds that he isn't holding it. He's only let go of the thing that he'd been 
 
 *Oh,* thinks Mau. *It goes the other way.*
 
-He has a feel round, for the switch. It's just habit. It'd always been there, on the left, as you come in.
+He has a feel round, for the switch, to turn it off again. It's just habit. It'd always been there, on the left, as you come in.
 
 There's a bit of wall.
 

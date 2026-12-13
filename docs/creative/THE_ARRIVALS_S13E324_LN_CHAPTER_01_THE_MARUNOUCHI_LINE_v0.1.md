@@ -11,9 +11,9 @@
 
 * * *
 
-It's soft.
+Hell's soft.
 
-He'd been ready for anything but that. He's landed on his feet, and gone in up to the laces. It's clover. It's clover, and there's some sort of a small pink thing, with a yellow eye; it goes off as far as you can see, and there isn't a hedge. It wants cutting.
+Mau had been ready for anything but that. He's landed on his feet, and gone in up to the laces. It's clover. It's clover, and there's some sort of a small pink thing, with a yellow eye; it goes off as far as you can see, and there isn't a hedge. It wants cutting.
 
 He waits for the rest of it. There's nothing comes.
 
@@ -27,9 +27,9 @@ It's like going to lean on a thing that somebody's moved.
 
 * * *
 
-It's got orange seats.
+The train's got orange seats.
 
-It's one minute past twelve. They've put on a train. It's standing at the platform, at Kasumigaseki, with every door open and all of its lights on; there's not another soul. She's got the whole line, from the one end to the other. It's on a piece of paper, with nine seals.
+It's one minute past twelve. Makima's got to get back to Ikebukuro, where the floor had opened, and there's nobody now to take her through a shadow. So they've put on a train. It's standing at the platform, at Kasumigaseki, with every door open and all of its lights on; there's not another soul. She's got the whole line, from the one end to the other. It's on a piece of paper, with nine seals.
 
 “It won't stop,” says Kobeni. “I rang them. I said, could it go straight through. There's a man at Ochanomizu who's holding up the barrier with his *hands*.” ᴷᵒ
 
@@ -47,7 +47,7 @@ It goes out. It gets to where it's cut, and it falls off the end.
 
 * * *
 
-He thinks about it in order.
+In Hell, Mau thinks about it in order.
 
 He can't use the way that he'd come by. He puts his hand down to his own shadow, to see; and there's a shadow, it's lying there in the clover with its arms out, and it's just a shape. It's painted on. It's been taken off at the root. He's got nobody in there. He'd told them to stop and look after her; he's got a horrid idea that they can't. He'd had such a crowd of people in his coat, since he could remember; there's always one of them shuffling his feet. He's as light as a coat hanger.
 
@@ -93,7 +93,7 @@ And Makima's shut her eyes. It's gone right through her, like a skewer. She'd bo
 
 * * *
 
-It isn't like the lamp going out. It's like being told that there'd never been one.
+In Hell it's gone dark. It isn't like the lamp going out. It's like being told that there'd never been one.
 
 There's no field. He can see his own hands. He's lit. It isn't from anywhere; he's just lit, as you'd be in somebody's dream, and it's black, right up to the edge of him. There's no sound. He can hear his own hair.
 
@@ -109,7 +109,7 @@ This isn't. It's like something that you'd seen out of a train. There's black; t
 
 He'd fought it. He's fairly certain. He couldn't tell you who won.
 
-It's come. It's above him, and a bit to the left. You can tell, by how the dark hangs. It's a cloak, and there's no one in that. There are hands. There's such a number of them, they go back, and back, and they're all held a little way out, with the fingers apart. There's a place right in the middle that he can't look at.
+It's the Darkness Devil, and it's come. It's above him, and a bit to the left. You can tell, by how the dark hangs. It's a cloak, and there's no one in that. There are hands. There's such a number of them, they go back, and back, and they're all held a little way out, with the fingers apart. There's a place right in the middle that he can't look at.
 
 He gets his feet under him. He puts up his left arm, to see if it'd like it.
 
@@ -145,9 +145,9 @@ No one says anything. They go on, through the dark, with it sitting there.
 
 * * *
 
-It isn't doing anything.
+The Darkness Devil isn't doing anything.
 
-He's got all his weight on the front foot. He's had his eyes on those hands for so long that they've started to swim. It's thinking about it. It's got the one up, with two fingers out. It draws something, in the air; and he's moved, he's gone to the left; and it hasn't finished. It's stopped partway. It's as if somebody had begun to write a word, and looked up.
+Mau's got all his weight on the front foot. He's had his eyes on those hands for so long that they've started to swim. It's thinking about it. It's got the one up, with two fingers out. It draws something, in the air; and he's moved, he's gone to the left; and it hasn't finished. It's stopped partway. It's as if somebody had begun to write a word, and looked up.
 
 It leans down.
 
@@ -255,9 +255,9 @@ He puts out his two arms in front of him, and gets hold of the dark.
 
 * * *
 
-It's ten past.
+It's ten past twelve.
 
-It's slowing down. There's a light coming along the wall. *Ikebukuro*, it says. *Ikebukuro. Ikebukuro.* There's nobody on the platform. There's a shoe.
+The train's slowing down. There's a light coming along the wall. *Ikebukuro*, it says. *Ikebukuro. Ikebukuro.* There's nobody on the platform. There's a shoe.
 
 Makima has stood up. She's holding the strap. She's wiped her face, and she's done up what there is left of her hair. Somebody's given her a pin. She's got Arai's coat on, over her shirt. She's so white that you could see the lamp through her.
 

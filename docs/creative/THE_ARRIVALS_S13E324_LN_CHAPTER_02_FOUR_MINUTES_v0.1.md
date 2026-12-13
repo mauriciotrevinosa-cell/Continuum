@@ -13,23 +13,23 @@
 
 It's such a nice day.
 
-She'd forgotten. You come up those steps, and it's all blue, and there's a bit of a breeze. There's a smell of hot pavement. They've got the awnings down along the front of the bank.
+Makima had forgotten. She and the others have got off the train, and come up the station stairs. You come up those steps, and it's all blue, and there's a bit of a breeze. There's a smell of hot pavement. They've got the awnings down along the front of the bank.
 
-There's the shop. It's just as they'd left it. It's got its sheets on, and its lamps, and there's a hole where the window was. You can see right through to the back. It's like a mouth with nobody in. Up on the roof there's a bell, and it goes *ting*; and it goes round again, and *ting*.
+There's the department store. It's just as they'd left it. It's got its sheets on, and its lamps, and there's a hole where the window was. You can see right through to the back. It's like a mouth with nobody in. Up on the roof there's a bell, and it goes *ting*; and it goes round again, and *ting*.
 
-It had been here. It had been exactly here, and it had sat on a small green train with its knees round its ears. She looks at that for as long as it takes to breathe in.
+He'd been here. It was only twenty minutes ago; he'd been sitting up there on a small green train, with his knees round his ears. She looks at that for as long as it takes to breathe in.
 
 *Go on*, says Himeno's heart.
 
 “Oh, my God,” says Arai. ᴬʳᵃⁱ
 
-It's the road.
+He's looking at the road. It's full of people.
 
 They'd only come out to look. It was noon, on a Saturday, and there had been a lot of bangs. They'd come up out of the trains. There was a works hockey team. There was a wedding. There was everybody who'd been in the pictures, with their tickets. They'd stood behind the rope, on tiptoe. There's somebody who'd got her camera up.
 
 They're standing there yet. It's five hundred. It's six. They're in rows. They fill up that road from the one side to the other, as straight as teeth; and they've all turned their heads to the left, and they've all got the same smile. There's a man with an ice cream. It's running down his wrist.
 
-There's a woman going along the front of them. She'd be thirty, at the very outside. She's got one glove on. She's holding the other. She's got purple hair, and a short black frock, and she's strolling, like somebody at a flower show. There are still three or four who hadn't been done. They're on their knees. She puts out a finger, and touches one on the end of his nose.
+There's a woman going along the front of them. It's Santa Claus; it's the real one, who'd been sitting on the bus. She'd be thirty, at the very outside. She's got one glove on. She's holding the other. She's got purple hair, and a short black frock, and she's strolling, like somebody at a flower show. There are still three or four who hadn't been turned into dolls. They're on their knees. She puts out a finger, and touches one on the end of his nose.
 
 He gets up, and dusts himself off.
 
@@ -37,7 +37,7 @@ He gets up, and dusts himself off.
 
 * * *
 
-She's fought by herself for most of her life. It isn't a thing you lose.
+Makima's fought by herself for most of her life. It isn't a thing you lose.
 
 She's got it all still. There's that cold clear place, where it's very simple. She lifts up her hand; she's got two fingers out, and her thumb back. She looks down it.
 
@@ -61,7 +61,7 @@ They go on smiling at her. There's someone in there already.
 
 *Go on.*
 
-She'd have had nine by now. She'd have had them up out of the ground. She'd have had a person, at her back, that she could lean on without turning round to see. She keeps on leaving him room. She's stepped to the left, twice, to let him by. There's a man with a pair of skates got in through it, and he's laid her arm open to the bone; and she'd only looked at it, and thought, *he'll fuss*.
+She's used to having his soldiers. They'd have been up out of the ground by now. She'd have had a person, at her back, that she could lean on without turning round to see. She keeps on leaving him room. She's stepped to the left, twice, to let him by. There's a man with a pair of skates got in through it, and he's laid her arm open to the bone; and she'd only looked at it, and thought, *he'll fuss*.
 
 “Makima-san!” says Kobeni. “Your *sleeve*—” ᴷᵒ
 
@@ -69,9 +69,9 @@ She'd have had nine by now. She'd have had them up out of the ground. She'd have
 
 * * *
 
-There's somebody sitting on the kerb.
+Quanxi's sitting on the kerb.
 
-It's outside the bank. There's a bench, with four people on it, all pressed up together, and they've got their hats on. She's in front of them. She's got blood down her face, and no jacket. She's in her shirtsleeves. She's got one hand round the hilt of a broken sword, stuck upright in the gutter; she's leaning on that as you would on a gate. There's a ring of bits, all round, where some of them had come too close.
+It's outside the bank. Her four are on the bench, all pressed up together, and they've got their hats on. She's in front of them. She's got blood down her face, and no jacket. She's in her shirtsleeves. She's got one hand round the hilt of a broken sword, stuck upright in the gutter; she's leaning on that as you would on a gate. There's a ring of bits, all round, where some of them had come too close.
 
 The clock's over her head. It's got lions. It says twelve minutes past.
 
@@ -97,13 +97,13 @@ It's such a little thing to be given. Makima has to lower her arm. It's started 
 
 “*Where is he?*” ᴰᵉ
 
-It's the boy. She'd not looked at him since the train. He's got down on his knees, and he's looking under them, between all those legs. “He's by the steps. Aki *said*. He said they'd put him by the steps!”
+It's Denji. He's looking for the old man with the plants. Makima had not looked at him since the train. He's got down on his knees, and he's looking under them, between all those legs. “He's by the steps. Aki *said*. He said they'd put him by the steps!”
 
 “Denji! Stay in the *line!*” ᴬᵏⁱ
 
 He isn't listening. He's seen.
 
-It's the other staircase, over on the far side. There's a bit of wall, and some railings. There's a thing there like a statue. It's two of them. They're black, they're ten feet high, they've got plumes. They're leaning inward, with their arms out, and their shields locked; whoever they were, they'd been running, they'd got him in between them, and got down over him, and then it had been cut. There's only a gap. It's about as wide as a hand. There's a leaf sticking out.
+It's the other staircase, over on the far side. There's a bit of wall, and some railings. There's a thing there like a statue. It's two of Mau's soldiers. They're black, they're ten feet high, they've got plumes. They're leaning inward, with their arms out, and their shields locked; they'd been running, with the old man in between them, and they'd got down over him, and then they'd been cut off from Mau, and turned to iron. There's only a gap. It's about as wide as a hand. There's a leaf sticking out.
 
 There's an old man in there. He's sitting on the bottom step. He's got his boots on. He's got his arms round a palm in a tub, and his eyes shut tight, and he's moving his lips.
 
@@ -111,7 +111,7 @@ Nobody's touched him. They can't get in.
 
 “*Gramps!*” ᴰᵉ
 
-She sees the boy's face. He'd got his back to her; it's in the glass of a telephone box. She's had that face turned up to her since February. She'd had it like a dish. She's never once seen it do that.
+Makima sees Denji's face. He'd got his back to her; it's in the glass of a telephone box. She's had that face turned up to her since February, like a dish put out for scraps. She's never once seen it do that.
 
 He's through. He's gone over the tops of them. He's had one of the saws out, and he's got down in front of that gap, on his hands and knees, with the petrol dripping off him. “It's me. It's *me*. I'm not took bad, she was having you on. Are you all right? You *said*, you said you'd stop in—” ᴰᵉ
 
@@ -119,7 +119,7 @@ The eyes have come open. He's like a tortoise. He looks, for some time, at what 
 
 “Is that you?” says the old man.
 
-It goes in. You can see it, it's extraordinary, the whole great ugly jagged thing goes back, it folds down into his neck; and there's just a boy, with blood in his hair, and his nose running.
+The chainsaw goes in. You can see it, it's extraordinary, the whole great ugly jagged thing goes back, it folds down into his neck; and there's just a boy, with blood in his hair, and his nose running.
 
 “Yeah,” says Denji. “It's just for work.” ᴰᵉ
 
@@ -137,13 +137,13 @@ She calls it out. She does call. She'll know that, after. It's only that there's
 
 He's come out sideways. He's got the tub first. He's standing on the pavement, in the sun, with a hand on the boy's shoulder, getting his balance. He's saying something about his knees.
 
-“What a lovely palm,” says the woman.
+“What a lovely palm,” says the woman with the purple hair.
 
 She's just going by. She isn't even looking. She's put up her hand, as you'd put it up to brush off a leaf; and she's patted him on the cheek.
 
 * * *
 
-He doesn't fall down. They don't.
+The old man doesn't fall down. They don't.
 
 He gives a sort of a sigh. He straightens up. It's the first time that anyone's seen him do it. His back's quite flat. He's looking in front of him, with his clear old eyes, at the road, and the bank, and a nice blue sky.
 
@@ -155,7 +155,7 @@ It's his voice. It's got the crack, and the pipe in it.
 
 “You come back every five minutes,” he says, “to see if it's grown.” And he turns round; and he's smiling. He's got it just the same as the others. He's still holding on to that shoulder. He's got a stick of bamboo, out of the tub, with a point on. He puts it in.
 
-It goes right through. It's under the collarbone. The boy looks down at it.
+It goes right through. It's under the collarbone. Denji looks down at it.
 
 He doesn't do anything. He's got hold of the old man by the front of his jacket; he's holding on to him, with both his hands, as if it was him that was falling. “No,” he says. “No. No, hang on. You're all right. You're not, he's not *done*, he said it was thinking. *Gramps*. It's got three leaves. I was going to show you, it's got—” He's pulled out the stick. It goes in again. ᴰᵉ
 
@@ -163,7 +163,7 @@ Himeno's got the gun up. It's wobbling all over. “I can't,” she says. “I c
 
 Makima hasn't moved.
 
-She's got no love for that boy. She's never had. It's the other one she'd wanted, it's what he's got in him, and she's gone right off it. She'd as soon have him as a hatstand. And there he stands, in the middle of a road, holding on to somebody's coat; and there's no one in it. He's gone all the way along, to the end.
+She's got no love for Denji. She's never had. It was Pochita that she'd wanted, the heart that he's got in him, and she's gone right off it. She'd as soon have him as a hatstand. She hasn't got anything for the old man, either. And there he stands, in the middle of a road, holding on to somebody's coat; and there's no one in it. He's gone all the way along, to the end.
 
 It's like coming round a corner, and there's a glass.
 
@@ -177,9 +177,9 @@ There's nothing there. She's seen that boy greedy, and she's seen him frightened
 
 * * *
 
-She's never heard it make that noise.
+She's never heard the chainsaw make that noise.
 
-It isn't a saw. It's a scream, with teeth on. He's gone through her before anybody's seen him start; she's in two, from the hip to the shoulder, with that sleepy look on; and there's three people in the fourth row have fallen down in halves, and she's whole. “Ow,” she says. He's come round. He takes off her arm. He takes off her head. It's somebody else's, it's rolling, there's a hockey stick. “You can do it as often as you like,” says the woman. “I've got hundreds.” He isn't listening. He's not fighting. He's just got to be in there. He's throwing himself at her like a thing in a trap. It's chips of wood, and straw, and it's red, as well. It's his. He's not keeping any of it back. He's burning it up, it's coming off him like a fountain; he's roaring something, over and over, with his mouth full of petrol, and it might be a word. It might be *three*. ᴰᵉ
+It isn't a saw. It's a scream, with teeth on. He's gone through the woman before anybody's seen him start; she's in two, from the hip to the shoulder, with that sleepy look on; and there's three people in the fourth row have fallen down in halves, and she's whole. “Ow,” she says. He's come round. He takes off her arm. He takes off her head. It's somebody else's, it's rolling, there's a hockey stick. “You can do it as often as you like,” says the woman. “I've got hundreds.” He isn't listening. He's not fighting. He's just got to be in there. He's throwing himself at her like a thing in a trap. It's chips of wood, and straw, and it's red, as well. It's his. He's not keeping any of it back. He's burning it up, it's coming off him like a fountain; he's roaring something, over and over, with his mouth full of petrol, and it might be a word. It might be *three*. ᴰᵉ
 
 “He'll bleed to *death!*” says Aki. He's trying to get through. There's a whole hockey team in front of him. “*DENJI!*” ᴬᵏⁱ
 
@@ -187,7 +187,7 @@ They've drawn in. It's all of them, in that road. They've shut up the gaps. They
 
 *Go on. Go on. Go on.*
 
-Somebody's come through, between the skates and the shears. She's slipped in sideways. She's in a new pair of shoes. There's two of her, now; or else there's one who'd been lent the hair. She's looking at Kobeni. She's looking at that bruise on her cheek.
+Somebody's come through, between the skates and the shears. It's the woman again. She's slipped in sideways. There's two of her, now; or else there's one who'd been lent the hair. She's looking at Kobeni. She's looking at that bruise on her cheek.
 
 “Oh, you poor thing,” says the woman. She puts out her hand.
 
@@ -197,11 +197,11 @@ She doesn't. There's Arai, behind her heels.
 
 She shuts her eyes. She sticks out her chin.
 
-It's on skin. It's cool, and soft; it's laid itself along a cheek, just under the eye. There's a pause.
+The hand lands on somebody's skin. It's cool, and soft; it's laid itself along a cheek, just under the eye. There's a pause.
 
 “That's *mine*,” says Makima. ᴹᵏ
 
-She's in front. She'd never have thought that there was room. She's got her back up against a hard yellow paddle-handle, and she's nose to nose with a pair of purple eyes. That hand's on her own face. She can feel it trying. It's like somebody feeling along a wall for the switch. It goes here; it goes there. It wants to know where it is that you give.
+Makima's in front. She'd never have thought that there was room. She's got her back up against a hard yellow paddle-handle, and she's nose to nose with a pair of purple eyes. That hand's on her own face. She can feel it trying. It's like somebody feeling along a wall for the switch. It goes here; it goes there. It wants to know where it is that you give.
 
 “You can't,” says Makima. It's a whisper. She's nearly done. “I'm full. There's only the one person who can do that, and he *asks*.” She's got her own two hands up, round that thin wrist. She's squeezing. She can hear it go. “You took him away,” she says. “He was going to do the *gutter*.” ᴹᵏ
 

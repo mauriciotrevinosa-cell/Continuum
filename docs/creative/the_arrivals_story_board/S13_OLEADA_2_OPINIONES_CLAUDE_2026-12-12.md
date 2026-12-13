@@ -405,4 +405,13 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 - No quiere volver a sufrir como ya sufrió, y además ya siente algo por Mau.
 - Decide quedarse con Aki como amiga, hasta el final de él.
 
-**Escrito (dom 7 sep, #44–#46):** a Aki le queda un año y medio (dos años contados desde el 18 de marzo; hasta marzo de 1999), y solo si no vuelve a usar la espada. Corregido por Mauri: Claude había puesto "hasta la primavera" sin nada que lo sostuviera; lo saben Himeno, Mau y Makima. Himeno le dijo lo de la nuca y que lo quiere; no puede ser su novia; va a estar con él cada domingo, hasta el final. Aki ya sabe que ella siente algo por Mau. Aki "lo va a pensar" lo de pedirle ayuda a Mau. Formas para la escuela nocturna de Denji (abril). Kobeni ya está con ellos; la carta de la familia salió antes de que contestara; Arai ya lo sabe desde el viernes. El hombre de Osaka llamó a Santa: "It's been paid for. They're being delivered on the fifteenth."
+**Escrito (dom 7 sep, #44–#46):** a Aki le queda un año y medio (dos años contados desde el 18 de marzo; hasta marzo de 1999), y solo si no vuelve a activar a Curse. Corregido por Mauri: Claude había puesto "hasta la primavera" sin nada que lo sostuviera; lo saben Himeno, Mau y Makima. Himeno le dijo lo de la nuca y que lo quiere; no puede ser su novia; va a estar con él cada domingo, hasta el final. Aki ya sabe que ella siente algo por Mau. Aki "lo va a pensar" lo de pedirle ayuda a Mau. Formas para la escuela nocturna de Denji (abril). Kobeni ya está con ellos; la carta de la familia salió antes de que contestara; Arai ya lo sabe desde el viernes. El hombre de Osaka llamó a Santa: "It's been paid for. They're being delivered on the fifteenth."
+
+**Aki y Himeno, ajuste de Mauri (2026-12-12), aplicado en #44 y #46:**
+
+> "pero usar la espada y activar la curse es diferente"
+
+> "y que se muestre que aki solo le importa matar al gun devil pero puede querer a himeno y que decida irse con gente que si la pueden cuidar cuando se vaya le da mas paz mental a aki que no la deja sola"
+
+- El Gun Devil sigue siendo lo único para lo que vive; si apareciera hoy, se va y llama a Curse las veces que haga falta. A Himeno la quiere al lado de eso, no en lugar de eso.
+- El renglón 41 de su lista era *Himeno:* y no sabía qué poner. Ahora puso que está bien, porque no se queda sola. Le duele que sea Mau; le dolería más que no fuera nadie. Duerme bien desde el viernes.

@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 44
 **Source episode:** S13E310
-**Continuity state:** Sunday 7 September, day one hundred and ninety-six, from half past ten in the morning to about nine at night. Told from Himeno's side. The men in plain suits have gone from the corners; the one from Kobeni's stairs has left his umbrella on the gate. Himeno goes to Aki's to find out if it's still there, and finds it in the time it takes him to move a plate. Then she finds what's under the plate: school forms, a list, and a doctor's card. She's been saying *two years* since the spring, as if it stood still. It's a year and a half now, and only if he leaves the sword in its stand, and he isn't going to. She's buried five partners, and been dead herself, and she can't do it again as the person it happens to; and there's somebody else in it now, and Aki knows who. They go and sit on their bench. She isn't going to be his girlfriend. She's going to be there. Runs alongside Chapter 45 (Kobeni, the same afternoon).
+**Continuity state:** Sunday 7 September, day one hundred and ninety-six, from half past ten in the morning to about nine at night. Told from Himeno's side. The men in plain suits have gone from the corners; the one from Kobeni's stairs has left his umbrella on the gate. Himeno goes to Aki's to find out if it's still there, and finds it in the time it takes him to move a plate. Then she finds what's under the plate: school forms, a list, and a doctor's card. She's been saying *two years* since the spring, as if it stood still. It's a year and a half now, and only if he never calls the Curse again; the sword costs nothing, it's the three strokes that do. And he'd call it tomorrow, for the Gun Devil. That's still the only thing he's for, and he loves her, next to it. She's buried five partners, and been dead herself, and she can't do it again as the person it happens to; and there's somebody else in it now, and Aki knows who. They go and sit on their bench. The last line on his list is her name, with nothing after it. He couldn't think who'd have her. Now he can, and he's slept. She isn't going to be his girlfriend. She's going to be there. Runs alongside Chapter 45 (Kobeni, the same afternoon).
 
 *When: Sunday, September 7, 1997. The flat, Aki's kitchen, and a bench. At the same hours, Kobeni is asking for something (Chapter 45).*
 
@@ -107,7 +107,7 @@ There are forty-one of them. It's in his good handwriting. She's read as far as 
 
 There's a card at the bottom. It's the size of a playing card, it's the sort that they give you for the next appointment. There's the name of a doctor. She knows him. Everybody in Public Safety knows what he's a doctor of.
 
-It's got last Thursday's date. Somebody has written one line on it, in biro, and then a shorter one. *1 yr. 6 mths. If it isn't drawn again.* They've underlined the *if*.
+It's got last Thursday's date. Somebody has written one line on it, in biro, and then a shorter one. *1 yr. 6 mths. If it isn't called again.* They've underlined the *if*.
 
 “Aki,” says Himeno. “What's this say?” ᴴⁱ
 
@@ -125,15 +125,17 @@ It was two years, in March. That's what was left, when it had finished with him,
 
 “What's careful?” ᴴⁱ
 
-“If it stays on the stand.” ᴬᵏⁱ
+“If I don't call it.” ᴬᵏⁱ
 
-It's over there. She can see it, through the door, next to the television. He's dusted it.
+It's over there. She can see it, through the door, on its stand, next to the television. He's dusted it. It's only a sword. He takes it to work. He'd cut that thing in half with it, at the place with the pinball, and it hadn't cost him anything but the oil. You can do that all day. It's when you mean the other thing: it's three strokes, and there's a voice that counts them for you, and something gets up behind you and holds out its hand. She'd heard it. She'd been lying under a table.
 
-“And are you going to leave it on the stand?” says Himeno. ᴴⁱ
+“And are you going to call it?” says Himeno. ᴴⁱ
 
 He considers it. She could hit him. He gives it exactly the thought that he'd give to whether there's enough milk.
 
-“There are two men on Denji's street,” says Aki. ᴬᵏⁱ
+“Not for just anything,” says Aki. ᴬᵏⁱ
+
+He doesn't say for what. There's never been but the one.
 
 She gets up. She goes over to the sink, and turns the tap on, and stands with her wrists in it. There's a tea towel hanging on the oven. It's got creases down it. She'd said *two years* to Mau, last Sunday, on a bucket. She's been saying it since she got back. It was just what he'd got, like his height. *He's used some*, she'd said, as you would about a tin of biscuits. She'd banged on the desk like a lawyer; and it had never once come home to her that it was *moving*. It's been moving the whole summer. It was moving while she sat on that bucket. And Mau had gone on turning the pot round, and he'd chosen his words. *I can see where it goes, now.* He couldn't say it. He'd told her to ask.
 
@@ -203,15 +205,27 @@ She sits at her end, and he sits at his. She gets out her cigarettes. She gives 
 
 There are children over by the pond, they're trying to sail a shoe. He's watching that.
 
-“I wanted to kill the Gun Devil,” he says. “It's all I ever wanted. I had a plan. And now I've got a boy who can't spell, and that *animal*, and there's the boiler; and I keep on finding that I've gone a whole day. I was doing the shopping, and I thought, *I haven't thought about it since Tuesday.*” You'd think he was owning up to stealing. “I'd like to see the snow,” says Aki. “I know that it's stupid. I've seen it. It's just I'd like to see what they do.” ᴬᵏⁱ
+“The Gun Devil,” says Aki. ᴬᵏⁱ
 
-She can't speak. She nods. She goes on doing it.
+He hadn't had to look for it. It's out before she's got to the end of asking.
 
-“I'd have asked you something else, too,” he says. “I worked it out. A year and a half. I thought, it isn't long, but people do.” He's taken the cigarette out, and he's looking at the end of it. “I'm not going to. I only didn't want you to think that nobody'd thought of it.” ᴬᵏⁱ
+“People think that it must have worn off. They look at the chart for the bath.” He says it quite peaceably. “It hasn't. There's only more standing in front of it. If somebody rang up tonight, and said it was in Chiba, I'd go. I'd leave the rice on. I'd call the other one, and I'd go on calling it, I wouldn't count. I've got a year and a half. That's what it's *for*.” ᴬᵏⁱ
+
+“And who'd hit the boiler?” ᴴⁱ
+
+“That's why there's a list,” says Aki. ᴬᵏⁱ
+
+She's smoking. It ought to hurt. She'd had three years of that, of somebody looking over the top of her head at a thing with guns for hands. And it's a funny thing, but it's nearly a comfort. It's like ringing a number that you haven't rung for ages, and he's in.
+
+“I've tried to make it something else,” he says. “On Tuesday, in the shop. I thought, *I'll go round once, and I won't think about it*. I got as far as the eggs.” He's taken the cigarette out of his mouth, and he's looking at the end of it. “And then there's you,” says Aki. ᴬᵏⁱ
+
+A pigeon walks by.
+
+“It isn't instead. I don't think that anything's ever going to be instead. It's next to it.” He's frowning. He's being as accurate as he can. “I didn't know that you could have two. I found out in March. I'd go to tell you something, and there'd be your chair. I'm not any good at it. You'd only get what was left over, when the other one had had what it wanted. I worked out what that comes to. It isn't enough to ask anybody with. I only didn't want you to think that nobody'd thought of it.” ᴬᵏⁱ
 
 Oh, he's so *straight*. He's like a ruler. He's laid it down there on the bench between them, and taken his hand away.
 
-She could pick it up. That's what's so dreadful, that she could. She'd only have to shift along. She can see the whole of it: there'd be his back, in the mornings, at the stove; she'd be number four on the chart for the bath. She'd have two Christmases. She'd be so happy that she'd hum. And every night she'd be lying there with her hand on him, counting. And then it'd be raining. She'd be standing there in black with his cigarettes.
+She could pick it up. That's what's so dreadful, that she could. She'd only have to shift along. She can see the whole of it: there'd be his back, in the mornings, at the stove; she'd be number four on the chart for the bath. She'd have two Christmases. She'd be so happy that she'd hum. And every night she'd be lying there with her hand on him, counting; and every time that the telephone went, she'd be listening for *Chiba*. He'd kiss her, and he'd be sorry, and he'd go. He'd leave the rice on. And then it'd be raining. She'd be standing there in black with his cigarettes.
 
 She's been there. She's had five goes. She's been on the other end of it, too. She looks for the girl that could do it a sixth time, and there's nobody left in the shop.
 
@@ -253,21 +267,63 @@ They laugh till it hurts. There's a woman with a pram who goes round by the othe
 
 It's gone three. The shoe's sunk.
 
-She's moved up. She's got her feet on the bench, and her back against his arm, and she's blowing smoke at the tree. She's told him about the red shoes. He's told her about number twenty-six. It's *Do not let Power vote*.
+She's moved up. She's got her feet on the bench, and her back against his arm, and she's blowing smoke at the tree. He's told her about number twenty-six. It's *Do not let Power vote*.
 
-“You could ask him, you know,” says Himeno. “Mau. He says that you've only got to say his name.” ᴴⁱ
+“What's the last one?” says Himeno. ᴴⁱ
+
+He doesn't answer. He's looking at the pond. She puts her hand out behind her, palm up, and waggles the fingers; and after a bit there's some paper in it. He's got it on him. He'd brought it with him to the *park*.
+
+She goes down it with her thumb. There's the gas, and there's the name of a good dentist. It's all been thought of. She gets to the bottom.
+
+*41. Himeno:*
+
+There's nothing after it. There's just the two dots. The paper's gone thin there, and furry. He's written something, and rubbed it out. He's done that a good many times.
+
+“I couldn't do that one,” says Aki. ᴬᵏⁱ
+
+She doesn't turn round. She can feel his arm, against her back. It's like leaning on a fence.
+
+“The others are easy. They've got each other, they'd eat. I'd be lying there, and I'd go through it, and I'd get to forty-one.” It's very level. “I was the next one, after your fifth. I had the clean collar. You came in on the Monday, and you were so *funny*. You were funny for about three months. You'd go home to that flat, and there wasn't anybody in it, and I used to see your ashtray. I thought, *I'm going to do that to her.* I don't mind the rest of it. I said what it was for. That was the only part that I minded.” ᴬᵏⁱ
+
+The tree's gone all to pieces. She holds her eyes open as wide as they'll go.
+
+“And then on Friday you went off down the back stairs,” says Aki, “with a hat-box. I'd just signed the form. He had your lamp under his arm. I stood there at that machine, and I thought: *he comes when she shouts.* He does eggs. And *she'd* have the head off anyone who looked at you. She'd do it at the table. And there's Kobeni. They're not going to go and die on you, either, I can't think of what would do it. I thought, *oh*.” He stops. She feels him breathe out; it's long, it goes all the way down to his shoes. “She won't be by herself,” says Aki. ᴬᵏⁱ
+
+It's some time before she can do anything with her mouth.
+
+“You don't mind?” says Himeno. “That it's *him?*” ᴴⁱ
+
+He gives it his full attention. He's never in his life told her a thing because it was nice.
+
+“I mind,” says Aki. “I mind quite a lot.” He thinks. “I'd mind more if it was nobody.” ᴬᵏⁱ
+
+He takes back the paper. He's got a pencil, in his top pocket; he puts the list on his knee, and licks the point. She twists her head round to see. He writes it after the two dots, in his good handwriting. *Is all right.* He looks at that. He's not quite satisfied; and he puts a bracket. *(Has to be told about breakfast.)*
+
+“You're giving me away like the cat,” says Himeno. It's coming out of her nose. ᴴⁱ
+
+“The cat's eleven,” says Aki. ᴬᵏⁱ
+
+She hits him with her hat. She goes on hitting him until it's lost its shape. And then she stays there with it squashed between them, and her forehead on his shoulder, and he puts up his hand, and lays it on the back of her neck. He doesn't know what you do with it after that. He leaves it there.
+
+* * *
+
+“You could ask him, you know,” she says. “Mau. He says that you've only got to say his name.” ᴴⁱ
 
 “I know. He told me.” ᴬᵏⁱ
 
 “Well, then?” ᴴⁱ
 
-“He'd do it,” says Aki. “He'd go and find whoever's got it, and he'd say, *what do you want for this?* And it would want something.” He's turning over the cigarette. “He's got all of you to look after. I've seen what he's like. He wouldn't even haggle.” ᴬᵏⁱ
+“I'd only spend it on the same thing,” says Aki. “And he wouldn't haggle. I've seen what he's like. He'd go and find whoever's got it, and say, *what do you want?*, and he'd give it him.” He's folding up the list, along the old creases. He puts it away in his jacket, on the inside. “I've just got that one filled in. I'm not having him pay for me with something that you'd need.” ᴬᵏⁱ
 
 “That's for *him* to—” ᴴⁱ
 
 “I'll think about it,” says Aki. ᴬᵏⁱ
 
 He won't. Or he might. She tips her head back till she can see him, upside down. There's a bit of chicken on his collar. She leaves it.
+
+“You sleep all right?” she says. ᴴⁱ
+
+“I've slept since Friday,” says Aki. ᴬᵏⁱ
 
 And something goes off at the back of her neck.
 

@@ -629,3 +629,11 @@ Aplicado en los dos capítulos.
 | Mau cae; las fiends, Beru, Rika, Makima | 1 |
 
 Total: 29 a 31. El V90 llegaría a unos 83 a 85 capítulos. Propuesta: cerrar el V90 cuando se llevan a Mau (cerca del #70) y abrir el V91 con los veinte minutos sin él.
+
+## Ronda 27 (Mauri, 2026-12-12)
+
+> (EPUB) "yya no es para ver si te pedia el epub ahorita o no pero creo que deja y te digo donde" / "creo que hasta lo de kishibe estaria bien son approx unos 16 caps mas" → EPUB cuando esté escrita la pregunta a Kishibe, y solo si él lo pide ahí.
+
+> "y mi duda sigues respetando nuestras reglas dia a dia y ya estas metiendo de ves en cuando a kobeni y a himeno en lo intmo como acordado y puede ser que luego hasta ni sea por itnmidad kobeni se queda con ellos y los perros" → no se ha saltado ningún día desde el 23 de agosto. Kobeni: sí el dom 7 y el mar 9; del 10 al 12 no, y desde el 7 no había dormido con ellos. Se corrige desde el 13: duerme en la cama con ellos y los perros sin que pase nada. Seguirlo variando.
+
+**Escrito (sáb 13 sep, #55 y #56).** Pendiente para el domingo 14: Himeno ve a Aki a las once (un refri) y se lo quiere contar; Makima le debe a Mau lo de la fecha de Macau.

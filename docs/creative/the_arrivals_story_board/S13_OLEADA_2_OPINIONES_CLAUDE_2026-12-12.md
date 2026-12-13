@@ -479,3 +479,7 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 **Escrito (lun 8 sep, #47):** primeras maldiciones. La primera, en el hombro de Arai; la ve Himeno. Makima no puede verlas, solo por los ojos de Mau. 34 en la mañana, 51 en la noche; ya no salen de Mau, la gente aprendió. Makima abre una carpeta, *OTHER*. La grande está en la cabina de Asagaya y habla con la voz de Himeno. El viejo del limonero ya tiene a Denji de aprendiz, y la muñeca de los guantes ya lo encontró (hay un soldado en la sombra de su camioneta). La mamá de Kobeni firmó. Arai y Kobeni comen juntos los lunes.
 
 **Pendiente de Mauri:** los cuatro niños. En #31 Makima dice "We'll have them. All four. He won't get one", pero el trato con Hell se paga con tres niños, como en el manga. Hay que decidir si los salvan (y entonces con qué se paga) o si no llegan.
+
+**La casa entera, todos los días (Mauri, 2026-12-12):**
+
+> "oye y una duda en los caps si estas escribeindo el dia a dia y ya que himmeno y kobeni son parte de esa vida no pueden desaparecer y asi osea si mau y makima duermen juntos con el adentro la morning after los sigue y asi osea no se pierde nad ay no se apresura yo se que esto ahra que los dias se vuelvan mas largos"

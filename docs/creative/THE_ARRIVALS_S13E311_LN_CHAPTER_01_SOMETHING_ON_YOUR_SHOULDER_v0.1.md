@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 47
 **Source episode:** S13E311
-**Continuity state:** Monday 8 September, day one hundred and ninety-seven. Four of them get out of one car. At the morning meeting Himeno sees something sitting on Arai's shoulder, about as big as a sparrow, and nobody else does. She tells Mau first, as he'd asked. It's a curse, the first that this world has ever had, and it's made out of the nicest man in the building saying that he's fine. Mau takes it off him and carries it up to Makima under a teacup. There are thirty-four of them in Tokyo by lunch. He brought it here on his shoes, and it isn't coming out of him any more: people have found out how. Kobeni takes Arai his lunch. Denji goes to see the old man with the plants, and so does a lady who bought some gloves. In the north, a letter's delivered. At night Mau finds something written on Makima, where nobody else would. And there's one in a phone box in Asagaya that isn't the size of a sparrow.
+**Continuity state:** Monday 8 September, day one hundred and ninety-seven. Four of them get out of one car. At the morning meeting Himeno sees something sitting on Arai's shoulder, about as big as a sparrow, and nobody else does. She tells Mau first, as he'd asked. It's a curse, the first that this world has ever had, and it's made out of the nicest man in the building saying that he's fine. Mau takes it off him and carries it up to Makima under a teacup. There are thirty-four of them in Tokyo by lunch. He brought it here on his shoes, and it isn't coming out of him any more: people have found out how. Kobeni takes Arai his lunch. Denji goes to see the old man with the plants, and so does a lady who bought some gloves. In the north, a letter's delivered. At home it's the four of them, and cold soba, and Kobeni has hers by the table leg. At night Mau finds something written on Makima, where nobody else would. And there's one in a phone box in Asagaya that isn't the size of a sparrow.
 
 *When: Monday, September 8, 1997. The third floor, a garage, a shrine in the north of the city, a house further north than that, and the flat.*
 
@@ -277,9 +277,93 @@ She hangs them up again when they're done. She does it so that the toes are stra
 
 * * *
 
+They go home in one car, as well.
+
+It's a squash. Makima's in the back, on his knee, since there's no room for her on the seat; and she'd said so before anybody had got in. Himeno's got the window. She's looking at people's shoulders. She does a whole bus queue, at the lights by the moat, with her mouth open, and one eye shut and then the other. Kobeni is in the middle, with a box that's got nothing in it. She's holding it as if it were full.
+
+“He ate five,” says Kobeni. ᴷᵒ
+
+“Every Monday?” says Makima. She's being very light about it. She's inspecting one of her cuffs. ᴹᵏ
+
+“If it's all right.” ᴷᵒ
+
+He feels that go in, and have a walk round. There'd been a thing she'd said herself, on a low table, with her knee jumping. It would be as well to have left out Mondays.
+
+“He can have Mondays,” says Makima. “I want you back by one.” ᴹᵏ
+
+* * *
+
+It's cold soba, because of the heat. He does it with Kobeni. They've found out how to share that counter; she's on the left, and she's got the edge. She puts out her hand for the ginger without looking, and he's put it there. They don't say much. She's humming the song that the rice cooker does. Round about the spring onions she leans over sideways, till her head's against his arm, and stops there for as long as it takes to slice one. Then she goes on.
+
+She's got a chair, at the table. He'd made it on Friday, to go with the others. She carries her bowl over to it, and she looks at that; and she looks at the floor, by the table leg, where there's a patch of cool boards, and Tiramisu.
+
+“Could I?” says Kobeni. ᴷᵒ
+
+“It's your house,” says Makima. ᴹᵏ
+
+So that's where she has it. She's got her back against the leg, and her feet stuck out, and a dog each side. She's so comfortable that it's a pleasure to look at. Every so often, there's a hand comes down, over the edge, with a bit of tempura in it; and it goes up again empty. Nobody remarks on it. Himeno does look, once. She looks at the hand, and at what's left on her own plate. She shifts her chair up a bit.
+
+She gets the next one.
+
+“You've got to say *thank you*,” Kobeni tells her, from underneath. ᴷᵒ
+
+“I was going to bark,” says Himeno. ᴴⁱ
+
+It's Makima who tells her about the letter. She'd meant to wait until after the fruit. She puts down her chopsticks, and lines them up.
+
+“She's signed it,” she says. “It was at five o'clock. She did it standing up.” ᴹᵏ
+
+You can't see Kobeni's face, from up here. You can see the top of her head, with three combs in.
+
+“Did she say anything?” says the head. ᴷᵒ
+
+“No.” It's costing her. She looks across at Mau, and gets no help at all. “She cleaned your shoes,” says Makima. “The old ones, on the nail. She sat down on the step to do it. She put them back so that the toes were straight. I don't know what it *means*.” ᴹᵏ
+
+There's just the fan, for a bit. The old dog gets up, and turns round, and lies down again on somebody's foot.
+
+“She only ever did that when you were going somewhere,” says Kobeni. ᴷᵒ
+
+She doesn't say anything else. She doesn't cry, either; she's sitting there, thinking about it. And then a bowl comes up over the edge of the table, in two hands, to see if there's any more.
+
+* * *
+
+It's Himeno's turn for the bath. She's in there for an hour. When he goes by with the towels she's got the door half open, and she's standing in front of the basin, in his grey shirt, with the collar pulled down. She's got her chin over her shoulder. She's trying to see the back.
+
+“Have I got one?” says Himeno. ᴴⁱ
+
+“No,” says Mau. ᴹ
+
+“Look *properly*. I've been howling since Sunday lunch. I must have made about nine.” She's doing the other side. She isn't altogether joking. “He holds a door, and he gets a thing with hands. What have I got? I've got Aki. I've got *that*, and I've got a list with my name on the bottom.” ᴴⁱ
+
+He puts down the towels on the edge of the tub. He does look. He goes over her quite carefully, the one shoulder, and then the other.
+
+“You said it,” he tells her. “You sat on a bench and said it to his face. There wasn't anything left over.” ᴹ
+
+She lets go of the collar. Her eyes have filled up again; she's furious about it, she flaps at them with a flannel.
+
+“I'm going to be so *well*,” says Himeno. “It's going to be horrible.” ᴴⁱ
+
+* * *
+
+At ten there's a book under Kobeni's arm. She's in the blue shirt. She's hanging about, at the bottom of the green stairs, with one foot on top of the other.
+
+“Is it tonight?” she says. “Or is it not one of the nights?” She's the colour of a brick. She's got it out, though. ᴷᵒ
+
+Makima's on the sofa, with her feet in his lap. She puts her head on one side. He can feel her be asked; she's like someone who's been handed a menu.
+
+“Not tonight,” says Makima. “Tonight's him and me.” ᴹᵏ
+
+“All right,” says Kobeni. ᴷᵒ
+
+That's all it is. It doesn't go in anywhere. He's watching for it, and there isn't a thing; she nods, as you would if you'd asked whether the shop was open. She's got her book. She comes across the rug in her bare feet, and bends down, and Makima does up her top button, and then undoes it. She gets a kiss on the forehead. She goes round to the other end of the sofa, and stands there, and waits, and he gives her one to match.
+
+“It's about a lighthouse,” she says, about the book; and up she goes. ᴷᵒ
+
+* * *
+
 It's thirty degrees in the bedroom, at eleven at night.
 
-There's not a breath. They've got both windows up. The door's shut, and it's only the two of them. Kobeni went up at ten with a book. She'd stopped on the fourth stair; and she'd looked back, and said, “Good night, Makima-san. Good night, *Mau*,” and fled. There's nobody on the sofa. Himeno's out on the fire escape with a beer, explaining to a suit of armour about her door.
+There's not a breath. They've got both windows up. The door's shut, and it's only the two of them. There's a lighthouse going, upstairs. She'd stopped on the fourth step; and she'd looked back, and said, “Good night, Makima-san. Good night, *Mau*,” and fled. There's nobody on the sofa. Himeno's out on the fire escape with a beer, explaining to a suit of armour about her door.
 
 Makima's flat on her back on top of the sheet. She's got her arms out, so that nothing'll touch anything. She's in a pair of knickers and a bad temper.
 

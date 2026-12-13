@@ -445,7 +445,7 @@ They stay down there. She's in his lap, with her chin on his shoulder. The sunfl
 
 “She *knows*,” says Makima. ᴹᵏ
 
-She leans back to see him. It makes him slip out of her, with a soft wet slide, and she says *oh*, and looks down; and they both watch it come after, thick and warm, down the inside of her, on to a large yellow petal. She considers the matter. She puts out one foot for the corner of those shorts, and tucks it round her, like somebody seeing to a child.
+She leans back to see him. It makes him slip out of her, with a soft wet slide, and she says *oh*, and looks down; and they both watch it come after, thick and warm, down the inside of her, on to a large yellow petal. She considers the matter. She puts out one foot for the corner of those shorts, and tucks it round her, like somebody doing up a parcel.
 
 “I'll have to buy her some more,” she says. ᴹᵏ
 

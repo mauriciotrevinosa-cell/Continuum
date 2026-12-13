@@ -483,3 +483,21 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 **La casa entera, todos los días (Mauri, 2026-12-12):**
 
 > "oye y una duda en los caps si estas escribeindo el dia a dia y ya que himmeno y kobeni son parte de esa vida no pueden desaparecer y asi osea si mau y makima duermen juntos con el adentro la morning after los sigue y asi osea no se pierde nad ay no se apresura yo se que esto ahra que los dias se vuelvan mas largos"
+
+## Ronda 21: los niños y la vida en la casa (Mauri, 2026-12-12)
+
+> (los niños) "mira yo diria que si salven al cuarto pero que no sean ellos el gobierno se encargue de eso y lo deportana alemania"
+
+> (la casa) "si y puede ser que kobeni que aun no es el trece puede ser que la premien por su comportamiento y mientras makima acaba unos papeles le pregunta que quiere hacer ahorita con mau y ella hasta diga que no encesita nada makima puede levantar su ceja y puede ser que esta ves no pida coger sino que tal ves solo quiere complacerlo o algo asi o solo quiere estar encima de el puede dar algo"
+
+> "y mau y makima ya lo ahcen como conejos que no se te olvide makima compro un sillon para cuando no aguante entonces que no se pierda eso su posesividad y su infantiles y asi"
+
+> "osea y hasta puede haber una diferencia osea kobeni ya esta en el jeugo solo falta himeno enotnces is hiemno aun no lelga pueden estar haciendolo en la cocina sin temor y kobeni puede estar en la regader o en la sal o entra a la coicna y los ve y no dice nada es como los ocho perros y ella espera a que le diga que puede meterse. y lo mismo con himeno pero si me imagino a himeno metiendo un chiste que otro mau cargando a makima mientras lo ahce y himeno dice que con ella no lo ah hecho asi puede dar momentos y podemos ahcer que makima puede prohibir que el se quede dormido adentro de una que eso es solo de ella y asi osea son ejemplo y tmb tal ves despues de los asesinos que ya ven que es imposible ganarles o cambian de tacticas como acordamos a la carrera por el gun devil en ves de ir con asesinos me gustaria ver como los 8 contando a los fiends convivne hacen actividades y todo si se puede ahorita en lso internacionales aplica un monton"
+
+**Reglas que salen de aquí:**
+- **Los niños:** tres pagan Hell. El cuarto vive, pero no lo salvan Mau y Makima: se lo queda el gobierno japonés y lo deporta a Alemania. La promesa de #31 se rompe.
+- **Mau y Makima, como conejos:** cada día, donde sea (la cocina, el sillón verde de la oficina, que para eso lo compró). Ella, posesiva e infantil.
+- **Sin pena en la casa:** si Kobeni entra y los ve, no dice nada; espera, como los perros, a que le digan que puede. Himeno todavía no está en el juego: suelta un chiste y sigue.
+- **Solo Makima se duerme con él adentro.** Se lo prohíbe a las demás.
+- **Premios chicos para Kobeni antes del 13:** con Makima presente, aunque esté en sus papeles; no siempre es lo mismo; a veces solo quiere estar encima de él o consentirlo.
+- **Después de los asesinos:** los ocho, contando a las fiends, conviviendo y haciendo cosas juntos. Lo mismo, en chico, desde ahora.

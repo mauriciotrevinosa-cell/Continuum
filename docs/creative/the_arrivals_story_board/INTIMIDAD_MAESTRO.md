@@ -2847,3 +2847,28 @@ In the morning, when she wakes, he's still there.
 - **V90 #48 *Who's Tuesday* (mar 9 sep, día):** buscar el nombre escrito ("colder"), en la barra de la cocina; él la carga por la cocina mientras Kobeni espera sentada con los perros; Himeno se queda del otro lado de la puerta y no ve nada (su chiste de que a ella no la ha cargado así se guarda para después del 13); el sillón verde, "for emergencies", los días de la semana. **#49 *The Good Kind* (noche):** el premio de Kobeni, con Makima en sus papeles: estar encima de él leyendo, consentirlo ("He likes it if you hum"), tenerlo adentro sin hacer nada; la regla en el refri: solo Makima se duerme con él adentro; después, Makima y él solos, y así se duermen.
 - **V90 #50 *Not Letting Go* (mié 10 sep):** los nueve pasos, de las 4:50 a medianoche, sin soltarse; once intentos contra Denji mientras tanto; Kobeni se lleva a Himeno para dejarles la casa. **#51:** sin escena; Kobeni le cuenta la propuesta a Himeno en la casa de baños.
 - **Revisión por escena (Mauri, 2026-12-12: "y todas les das lo acordado de descripción?"):** antes de cerrar un capítulo, cada escena larga debe traer (1) la entrada poco a poco, (2) lo que siente él y lo que siente ella, distinto en cada lugar, (3) el después: cuando sale, lo que se escurre, qué hacen. Las de paso pueden ser breves, pero no todas. #50 se corrigió por esto.
+
+### Paleta de descripción: la entrada es una de muchas (Mauri, 2026-12-12)
+
+> (sobre la entrada poco a poco) "y esa es una de muchas mas que puedes hacer"
+
+No usar la entrada lenta como receta en cada escena. Escoger dos o tres de éstas, distintas a las de la escena anterior:
+
+- **La salida.** Cuando él se va saliendo: ella lo siente irse, lo aprieta para que no, el hueco que deja, y cómo la extraña antes de volver.
+- **Quedarse quietos adentro.** Nadie se mueve; se sienten latir, ella aprieta y él contesta.
+- **El camino hacia el orgasmo.** Dónde le empieza a ella, por dónde le sube, qué se le duerme, qué deja de oír; el segundo antes, cuando ya no se puede parar.
+- **El de él.** Dónde lo siente primero, cómo lo aguanta, qué hace ella al notarlo, sentirlo crecer, cada tirón.
+- **El orgasmo largo, el chiquito y el que no avisa.** Que no todos sean iguales: uno que la dobla, uno que nomás se le derrama, uno que la hace reír, uno que la hace llorar.
+- **Lo sensible de después.** Cuando un soplido ya es demasiado y aun así quiere más.
+- **La boca.** El sabor, el peso en la lengua, la respiración, lo que le toca a cada quien; ella probándose en él.
+- **Las manos.** Las de él aprendiéndola sin prisa; las de ella guiándolo, o haciéndolo ella misma y él mirando.
+- **El resto del cuerpo.** Nuca, corvas, muslos, pies, la espalda, el pecho; que una escena entera pueda vivir ahí.
+- **Los sonidos.** Lo mojado, la tela, el mueble, la voz que se le quiebra, lo que no alcanza a decir.
+- **El olor y la temperatura.** Sudor, jabón, lluvia, piel fría contra piel caliente.
+- **Los ojos.** Verse, no poder sostener la mirada, verse en un espejo, que él vea todo y ella lo sepa.
+- **El vínculo.** Lo que siente uno le llega al otro y regresa más grande; no distinguir de quién es.
+- **El ritmo.** Desesperado, flojo, interrumpido, que cambie a la mitad.
+- **Lo que se dicen.** Órdenes, tonterías, lo que se les sale.
+- **Lo que queda.** Marcas, el temblor en las piernas, lo que escurre y hasta dónde, dónde lo vuelve a sentir al día siguiente.
+
+Con Kobeni y con Himeno, cada una tiene su propia manera de sentir: Kobeni se asombra y se queda quieta; Himeno es hambre, risa y prisa.

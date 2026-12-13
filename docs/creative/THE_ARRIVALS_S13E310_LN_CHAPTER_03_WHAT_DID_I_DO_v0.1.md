@@ -203,7 +203,7 @@ They're giving out the prizes, in Italy. There's a lot of champagne.
 
 “I'd promised. And it was his.” He's got his hand flat on the blanket. It's on her ankle, as it turns out. “I said to take the peaches.” ᴹ
 
-“I *forgot* the peaches. I had them on my lap the whole way there, and I came home with a *leek*.” It gets hold of her mouth, and twists it. She hides it in Kobeni's knee. “It's still there,” she says. It's so muffled that it's only him who gets it. “I thought it had gone, and it's just moved house. It's till the spring, Mau. If he's careful. And I can't be his girl. I've not got another one in me. So I said I'd come on Sundays.” ᴴⁱ
+“I *forgot* the peaches. I had them on my lap the whole way there, and I came home with a *leek*.” It gets hold of her mouth, and twists it. She hides it in Kobeni's knee. “It's still there,” she says. It's so muffled that it's only him who gets it. “I thought it had gone, and it's just moved house. It's a year and a half, Mau. That's if he never picks it up again, and he's *going* to. I've been going round saying *two*. And I can't be his girl. I've not got another one in me. So I said I'd come on Sundays.” ᴴⁱ
 
 Makima's put the sound down.
 

@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 44
 **Source episode:** S13E310
-**Continuity state:** Sunday 7 September, day one hundred and ninety-six, from half past ten in the morning to about nine at night. Told from Himeno's side. The men in plain suits have gone from the corners; the one from Kobeni's stairs has left his umbrella on the gate. Himeno goes to Aki's to find out if it's still there, and finds it in the time it takes him to move a plate. Then she finds what's under the plate: school forms, a list, and a doctor's card. He hasn't got two years. He's got till about the cherry blossom, and only if he leaves the sword in its stand, and he isn't going to. She's buried five partners, and been dead herself, and she can't do it again as the person it happens to; and there's somebody else in it now, and Aki knows who. They go and sit on their bench. She isn't going to be his girlfriend. She's going to be there. Runs alongside Chapter 45 (Kobeni, the same afternoon).
+**Continuity state:** Sunday 7 September, day one hundred and ninety-six, from half past ten in the morning to about nine at night. Told from Himeno's side. The men in plain suits have gone from the corners; the one from Kobeni's stairs has left his umbrella on the gate. Himeno goes to Aki's to find out if it's still there, and finds it in the time it takes him to move a plate. Then she finds what's under the plate: school forms, a list, and a doctor's card. She's been saying *two years* since the spring, as if it stood still. It's a year and a half now, and only if he leaves the sword in its stand, and he isn't going to. She's buried five partners, and been dead herself, and she can't do it again as the person it happens to; and there's somebody else in it now, and Aki knows who. They go and sit on their bench. She isn't going to be his girlfriend. She's going to be there. Runs alongside Chapter 45 (Kobeni, the same afternoon).
 
 *When: Sunday, September 7, 1997. The flat, Aki's kitchen, and a bench. At the same hours, Kobeni is asking for something (Chapter 45).*
 
@@ -107,21 +107,21 @@ There are forty-one of them. It's in his good handwriting. She's read as far as 
 
 There's a card at the bottom. It's the size of a playing card, it's the sort that they give you for the next appointment. There's the name of a doctor. She knows him. Everybody in Public Safety knows what he's a doctor of.
 
-It's got last Thursday's date. Somebody has written one line, and then they've had to cross a word out and write it again.
+It's got last Thursday's date. Somebody has written one line on it, in biro, and then a shorter one. *1 yr. 6 mths. If it isn't drawn again.* They've underlined the *if*.
 
 “Aki,” says Himeno. “What's this say?” ᴴⁱ
 
 The pan's ticking, on the stove, as it cools.
 
-“It says *spring*,” says Aki. ᴬᵏⁱ
+“It says a year and a half,” says Aki. ᴬᵏⁱ
 
 * * *
 
 He tells her. He does it as he'd give a report.
 
-It was two years, in March. It was a figure; you could put it on a calendar. But it isn't rent. It doesn't go out in the same amount every month. He'd used the sword in April. He'd used it on and off, all through the rains. He'd had it out four times in August, when it wasn't enough to call the Fox. And it seems that the less you've got the more it takes, like a person getting to the end of a tube.
+It was two years, in March. That's what was left, when it had finished with him, for about ten seconds' work in a street. He hasn't asked it for anything since. And there'd been April, and the rains, and the fireworks; and it's been going out the whole time, a day at a time, the way that anybody's does. He goes in on the first Thursday of the month, and they have a look. It's always right. It's six months less.
 
-“He thinks about the cherry blossom,” says Aki. “If I'm careful.” ᴬᵏⁱ
+“It's the March after next,” says Aki. “If I'm careful.” ᴬᵏⁱ
 
 “What's careful?” ᴴⁱ
 
@@ -135,7 +135,7 @@ He considers it. She could hit him. He gives it exactly the thought that he'd gi
 
 “There are two men on Denji's street,” says Aki. ᴬᵏⁱ
 
-She gets up. She goes over to the sink, and turns the tap on, and stands with her wrists in it. There's a tea towel hanging on the oven. It's got creases down it. She said *two years* to Mau, on a bucket. She'd said, *he thinks that nobody counts*. She'd gone in there and banged on the desk like a lawyer, and all the time she'd had the wrong number. And he'd sat there with his thumbs round a pot, and he'd chosen his words. *I can see where it goes, now.* He couldn't say it. He'd told her to ask.
+She gets up. She goes over to the sink, and turns the tap on, and stands with her wrists in it. There's a tea towel hanging on the oven. It's got creases down it. She'd said *two years* to Mau, last Sunday, on a bucket. She's been saying it since she got back. It was just what he'd got, like his height. *He's used some*, she'd said, as you would about a tin of biscuits. She'd banged on the desk like a lawyer; and it had never once come home to her that it was *moving*. It's been moving the whole summer. It was moving while she sat on that bucket. And Mau had gone on turning the pot round, and he'd chosen his words. *I can see where it goes, now.* He couldn't say it. He'd told her to ask.
 
 *Take him the peaches.*
 
@@ -163,9 +163,9 @@ He's standing behind her. He doesn't know what to do with his hands. He's got ho
 
 She turns round.
 
-“In June. You'd got your hand on the back of your neck. I said that I'd ask you in a year.” He's looking at the towel. He folds it over. “I won't be able to,” he says. “I thought that I ought to let you know.” ᴬᵏⁱ
+“In June. You'd got your hand on the back of your neck. I said that I'd ask you in a year.” He's looking at the towel. He folds it over. “I've still got it down. It's only how it comes out,” he says. “It'd be nine months, after that. I don't know if that's enough, for whatever it is. I thought that I ought to let you know.” ᴬᵏⁱ
 
-And that does it. It isn't the card, or the list. It's that he'd been going to keep it. He'd had it written down somewhere, behind those eyes: *29 June. Ask Himeno.* He was going to be in good time.
+And that does it. It isn't the card, or the list. It's that he's been going to keep it. He's had it written down somewhere, behind those eyes: *29 June. Ask Himeno.* She'd asked him for a year, lying on a rug, as you'd ask somebody for a light. It was half of what there was. And he'd said *okay*.
 
 “Ask me now,” says Himeno. ᴴⁱ
 
@@ -207,11 +207,11 @@ There are children over by the pond, they're trying to sail a shoe. He's watchin
 
 She can't speak. She nods. She goes on doing it.
 
-“I'd have asked you something else, too,” he says. “If it had been two years. I worked it out. I thought, it isn't long, but people do.” He's taken the cigarette out, and he's looking at the end of it. “I'm not going to. I only didn't want you to think that nobody'd thought of it.” ᴬᵏⁱ
+“I'd have asked you something else, too,” he says. “I worked it out. A year and a half. I thought, it isn't long, but people do.” He's taken the cigarette out, and he's looking at the end of it. “I'm not going to. I only didn't want you to think that nobody'd thought of it.” ᴬᵏⁱ
 
 Oh, he's so *straight*. He's like a ruler. He's laid it down there on the bench between them, and taken his hand away.
 
-She could pick it up. That's what's so dreadful, that she could. She'd only have to shift along. She can see the whole of it: there'd be his back, in the mornings, at the stove; she'd be number four on the chart for the bath. She'd have it till the blossom. She'd be so happy that she'd hum. And every night she'd be lying there with her hand on him, counting. And then it'd be raining. She'd be standing there in black with his cigarettes.
+She could pick it up. That's what's so dreadful, that she could. She'd only have to shift along. She can see the whole of it: there'd be his back, in the mornings, at the stove; she'd be number four on the chart for the bath. She'd have two Christmases. She'd be so happy that she'd hum. And every night she'd be lying there with her hand on him, counting. And then it'd be raining. She'd be standing there in black with his cigarettes.
 
 She's been there. She's had five goes. She's been on the other end of it, too. She looks for the girl that could do it a sixth time, and there's nobody left in the shop.
 

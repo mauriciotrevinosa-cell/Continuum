@@ -728,3 +728,4 @@ Una **CT** es una técnica maldita, impresa en el cerebro. La **RCT** toma energ
 - **Los peines de madera** que la mamá de Kobeni le mandó a Makima (abril) eran de la abuela y estaban destinados a Kobeni (V90 #39).
 - **El bar de los cuatro banquitos (Golden Gai):** el 6 de junio, de la pared a la puerta: Aki, Mau, Makima, Himeno. Kobeni no estuvo; se enteró por teléfono. El 6 de septiembre (V90 #43): Himeno, Mau, Makima, Kobeni.
 - **Las cuatro líneas de la espalda de Mau** son de la celda (V90 #8), no de Makima. La cicatriz larga (hombro a cadera) se ve por delante y por detrás: el corte lo atravesó.
+- **Los dos años de Aki corren por calendario** desde el 18 de marzo de 1997 (marzo de 1999). En la página no ha vuelto a usar la espada Curse desde entonces. Solo baja de golpe si la usa, y eso se tiene que ver en un capítulo.

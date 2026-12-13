@@ -67,7 +67,7 @@ Mauri quiere armar juntos el coraje de Denji y su conexión con Reze. Hay que es
 | 29 | La cámara del cumple: quedan 20 fotos (usadas: ella en la cama, ella con los perros, él dormido con la torre, ella con la gorra roja) | abierto | foto de la división en Sumida. El 25 jul Makima le da la cámara a Mau; quiere salir en la foto con todos: que la tome un extraño del tapete de al lado |
 | 30 | Devil de la historia de Saitama que atrapa niños | sembrado | revisita opcional |
 | 31 | Siete fragmentos de Gun que apuntan al oeste | canon | arco del Gun Devil |
-| 32 | Los dos años de Aki (Curse). Desde V90 #44: le queda hasta la primavera si no usa la espada. Lo saben Himeno, Mau y Makima; Denji y Power no | canon | su final; Himeno con él cada domingo |
+| 32 | Los dos años de Aki (Curse). Contados desde el 18 de marzo de 1997: al 7 de septiembre (V90 #44) le queda un año y medio, hasta marzo de 1999, si no vuelve a usar la espada. Lo saben Himeno, Mau y Makima; Denji y Power no | canon | su final; Himeno con él cada domingo |
 | 33 | La admiración de Makima por Chainsaw, y su final: suelta su pasado y se queda con el que ama | sembrado | arco final |
 | 34 | Chiste de "November" de Kobeni y Arai (calcetines) | corriendo | — |
 | 39 | Aki vio a Himeno llevarse la mano a la nuca; el 29 jun le pregunta y ella: "Ask me in a year." Él: "Okay." Se toman de la mano | respondido a medias el 29 jun; **cerrado en V90 #44** (7 sep): él ya no puede esperar el año, ella se lo dice | — |

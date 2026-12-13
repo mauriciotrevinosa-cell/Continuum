@@ -474,4 +474,8 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 - Mau dice "She'll get up." Denji entiende que la va a levantar como sombra.
 - El que hizo el contrato es el viejito (el muñeco). A él lo entrega el Hell Devil.
 
-**Pendiente de Mauri:** si la gente que Santa convirtió tiene regreso o no.
+**Decidido:** la gente que Santa convierte **no tiene regreso** (Mauri: "de lo que yo se no"). **Orden de trabajo:** primero se escribe hasta el regreso; la pelea se platica cuando ya estemos cerca.
+
+**Escrito (lun 8 sep, #47):** primeras maldiciones. La primera, en el hombro de Arai; la ve Himeno. Makima no puede verlas, solo por los ojos de Mau. 34 en la mañana, 51 en la noche; ya no salen de Mau, la gente aprendió. Makima abre una carpeta, *OTHER*. La grande está en la cabina de Asagaya y habla con la voz de Himeno. El viejo del limonero ya tiene a Denji de aprendiz, y la muñeca de los guantes ya lo encontró (hay un soldado en la sombra de su camioneta). La mamá de Kobeni firmó. Arai y Kobeni comen juntos los lunes.
+
+**Pendiente de Mauri:** los cuatro niños. En #31 Makima dice "We'll have them. All four. He won't get one", pero el trato con Hell se paga con tres niños, como en el manga. Hay que decidir si los salvan (y entonces con qué se paga) o si no llegan.

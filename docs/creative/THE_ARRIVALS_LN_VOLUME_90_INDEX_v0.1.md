@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 56
+**Chapter files:** 57
 
 ## Reading order
 
@@ -66,3 +66,4 @@
 | 54 | S13E315 | Seven Places | `THE_ARRIVALS_S13E315_LN_CHAPTER_02_SEVEN_PLACES_v0.1.md` |
 | 55 | S13E316 | Shut | `THE_ARRIVALS_S13E316_LN_CHAPTER_01_SHUT_v0.1.md` |
 | 56 | S13E316 | The First Three | `THE_ARRIVALS_S13E316_LN_CHAPTER_02_THE_FIRST_THREE_v0.1.md` |
+| 57 | S13E317 | Row Thirty-One | `THE_ARRIVALS_S13E317_LN_CHAPTER_01_ROW_THIRTY_ONE_v0.1.md` |

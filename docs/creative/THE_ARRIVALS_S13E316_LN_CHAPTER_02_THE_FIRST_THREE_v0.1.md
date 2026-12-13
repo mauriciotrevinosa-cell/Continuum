@@ -293,9 +293,9 @@ Himeno sees that. She'd thought that it might hurt, when she saw it. She prods i
 
 It's gone half past one. The wind's got round to the west. The lamp's on its side. She's standing up in the middle of it all, with the blanket on, like somebody who's come to close a fair.
 
-“That's your lot,” she says. “I said before, and I said after. It's after. He's mine. I want him in my bed, and I want to see what you've done to him.” She holds out her hand. “Up,” says Makima. ᴹᵏ
+“Look at you,” she says. “You've got a wall in your hair. Bath. And then he's mine. I said before, and I said after, and it's after.” She holds out her hand. “Up,” says Makima. ᴹᵏ
 
-He gets up. He's got plaster in his eyebrows. He's bitten on both sides; he's got a round red mark on his neck like a postage stamp. He picks up his shirt. It's got no buttons at all. He takes a step, and looks round, and he's bent down, and he's got an arm behind Makima's knees; she goes up in the air. She does it as you'd sit down in a chair that you've had for years.
+He gets up. He's got plaster in his eyebrows. He's bitten on both sides; there's a round red mark on his neck like a postage stamp. He picks up his shirt. It's got no buttons at all. He takes a step, and looks round, and he's bent down, and there's an arm behind Makima's knees; she goes up in the air. She does it as you'd sit down in a chair that you've had for years.
 
 Himeno's flat on her back on a lot of broken crockery.
 
@@ -305,9 +305,9 @@ They've stopped in the doorway. There's a bit of conversation. You can't hear it
 
 “I've got two arms,” says Mau. ᴹ
 
-“You've got *one*,” says Makima. “You've got as far as the bath with it. Then I want it back.” ᴹᵏ
+“You've got *one*,” says Makima. “You can have it as far as the bath. Then I want it back.” ᴹᵏ
 
-So she's carried. She's hauled up off the floor, and slung in against that chest, in all that heat, nose to nose with the Control Devil. She's got her bare feet hanging over his elbow. It's twelve paces. She'd not have missed it for a pension. Makima's regarding her, from six inches away, with one eye, over the edge of a blanket.
+So she's carried. She's hauled up off the floor, and slung in against that chest, in all that heat, nose to nose with the Control Devil. Her bare feet are hanging over his elbow. It's twelve paces. She'd not have missed it for a pension. Makima's regarding her, from six inches away, with one eye, over the edge of a blanket.
 
 “You've got a bit of plum,” says Makima. She leans across, and licks it off. ᴹᵏ
 
@@ -315,9 +315,61 @@ Kobeni walks in front, with the lamp.
 
 * * *
 
-It's a big bed. It's had nine dogs in it since the film.
+She'd thought that they'd go in turns.
 
-She'd been going to say good night. She'd got it all ready. She had stopped, outside the bedroom, when he put her down, and there's a card on the handle that says *SHUT*; and Kobeni had gone straight past it, yawning, as you'd go past a thing about the gas. Kobeni had looked back. She'd held up the quilt.
+She's got as far as taking a towel off the rail. She says that she'll wait in the passage; she's used to that, she says, she can have what's left, she likes it when it's a bit cooler. Nobody's listening. Makima's in already. She's sitting bolt upright in the hot water, at the tap end, with her hair on top of her head.
+
+“Everybody,” says Makima. ᴹᵏ
+
+They all have a look at it. It's a nice bath. It's an old one, with feet. It's seen a good deal, since Wednesday; he'd let it out by about a forearm, for the three of them. There's a line of new enamel, where you can see it, if you know.
+
+“It's not *got* an everybody,” says Himeno. ᴴⁱ
+
+“Mau,” says Makima. ᴹᵏ
+
+He's putting Kobeni's combs on the shelf, in order. He turns round. He puts two fingers on the rim.
+
+You'd think there would be a noise. It's only a sort of a *yawn*. The end of the bath goes away from them. It goes by the basin, and the basin shuffles along; it gets to the wall, and the wall thinks about it. And that gives, as well. It just stands back, tiles and all, as you'd stand back to let somebody by with a pram. The window's got wider. There are two more feet come down, underneath, with claws on. It stops. There's a good eight foot of it, steaming, and the soap's sailing up the middle by itself.
+
+“There was a broom cupboard,” says Mau. “I've put it in the hall.” ᴹ
+
+She's a Devil hunter. She's seen a man turned inside out by a hotel. She stands there, with a towel in front of her, and her mouth open, looking at a bath.
+
+“You can just *do* that?” says Himeno. ᴴⁱ
+
+“It's only moving things along,” he says. ᴹ
+
+They get in. It's all knees. She's got hot water up to her neck, and every bite's singing; there's someone's foot in the small of her back, and it must be Kobeni's, since it's cold. Kobeni's washing the plaster out of her hair. Himeno's got hold of Makima's ankle, and she's doing in between the toes. He's at the far end. He's having his back scrubbed by a person who means it. Nobody's saying very much. There's a black nose come over the side, with a white ear; and it's gone off, to tell the rest.
+
+Makima has stopped scrubbing.
+
+She's looking at the wall. It's where the cupboard had been. She's got her head on one side, and the sponge is dripping. She looks at it, and then along at the next one; and you can feel something get up, at the back of Himeno's neck, and put its paws on the windowsill.
+
+“Could you do that with the rest?” says Makima. ᴹᵏ
+
+“With the rest of what?” ᴹ
+
+“The *flat*.” She's pointing, with the sponge. “It's all in the wrong place. I had it for me. I only ever wanted somewhere to put the dogs. There's Kobeni, up on those boards, with a curtain; and she's in a boxroom that you made in the time that it takes to butter toast. They're *temporary*. I don't like the look of it. It's as if they'd come about the meter.” She's getting faster. “There's all that, upstairs, with the clock, and only the one of her in it. You could take out that wall. You could have a bed in there that *went* with something. You could have a proper table. I'd want a door on the kitchen that Denji can't open.” ᴹᵏ
+
+He's twisted right round to see her. He's got soap on one ear. He's looking at her as if she'd come in with snow on her.
+
+“I'd want to draw it first,” says Mau. ᴹ
+
+“Not *now*. When it's finished. When all those people have gone home.” She's gone back to his shoulder blades. She does them twice. “It's only a thought,” says Makima. “How many do you think there ought to be?” ᴹᵏ
+
+“How many what?” ᴹ
+
+“Bedrooms.” She's frowning. She's counting something, on the tiles. “I keep on getting more than I've got people,” she says. ᴹᵏ
+
+* * *
+
+There's the bed, after that. It's *their* bed, it's the one that she's only ever seen the foot of. It's had nine dogs in it since the film.
+
+She'd been going to say good night. She'd got it all ready. She's got her own, down at the end there; there's a shelf in it. She had stopped, on the mat, when he put her down. There's a card on the handle that says *SHUT*; and Kobeni had gone straight past it, yawning, as you'd go past a thing about the gas. Kobeni had looked back. She'd held up the quilt.
+
+“It won't go,” Himeno had said. “There's the four of us. There's *that* one, he's as big as a sofa.” ᴴⁱ
+
+And he'd put his hand on the bedpost.
 
 So there's the wall, and there's Himeno. There's Kobeni, who's gone off already, with her cold feet on her shins. She's got Tiramisu on her head. It's dark. The rain's only coming in handfuls.
 

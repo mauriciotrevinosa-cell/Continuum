@@ -637,3 +637,15 @@ Total: 29 a 31. El V90 llegaría a unos 83 a 85 capítulos. Propuesta: cerrar el
 > "y mi duda sigues respetando nuestras reglas dia a dia y ya estas metiendo de ves en cuando a kobeni y a himeno en lo intmo como acordado y puede ser que luego hasta ni sea por itnmidad kobeni se queda con ellos y los perros" → no se ha saltado ningún día desde el 23 de agosto. Kobeni: sí el dom 7 y el mar 9; del 10 al 12 no, y desde el 7 no había dormido con ellos. Se corrige desde el 13: duerme en la cama con ellos y los perros sin que pase nada. Seguirlo variando.
 
 **Escrito (sáb 13 sep, #55 y #56).** Pendiente para el domingo 14: Himeno ve a Aki a las once (un refri) y se lo quiere contar; Makima le debe a Mau lo de la fecha de Macau.
+
+## Ronda 28 (Mauri, 2026-12-12)
+
+> "cual cama grande pq es el cuarto donde duerme mau y makima y los cuartitos temporales en el tercer piso"
+
+> (los cuatro) "no esta bien es el cierre y demuestra que todo cambio diria el after que se vaya a banar mau y makima diga que todos se vayan y mau tiene que usar construction para que todos quepan y esto le da una idea a makima de tal ves re hacer el depto cuando esto acabe y me interesaria mucho dejarlo como una idea y leugo lelgan las fiends"
+
+> "y el dia sig y asi todos despeirtan en la cama de mau makima y asi y da un chiste aparte en el canon a makima le gusta tomar y fumar entonces puede comenzar a fumar co hiemeno y asi"
+
+Hecho en #55 (ya habían fumado juntas en mayo, corregido), #56 y #57.
+
+**Escrito (dom 14 sep, #57).** Para el lunes 15: el vuelo de Fráncfort llega a las 14:10, fila 31, cuatro asientos y el funcionario. Makima va a la puerta con un papel mejor que el de él. Las cuatro camas ya están hechas arriba. Se sabe desde la ronda 21 que la promesa se rompe: tres pagan Hell y el cuarto se queda con el gobierno japonés. Falta decidir cómo se les van. Propuesta de Claude: los que vienen en el avión son muñecos, y los de verdad llegaron por otro lado ese mismo día, porque Santa ya sabía quién iba a estar en el aeropuerto.

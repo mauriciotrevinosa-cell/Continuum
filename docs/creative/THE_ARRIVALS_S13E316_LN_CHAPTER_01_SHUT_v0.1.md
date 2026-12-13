@@ -155,9 +155,11 @@ It's on the balcony, with the tomatoes. They've been blown about. Himeno's down 
 
 Himeno looks at them. She gives her the packet.
 
-They've never done this. Makima doesn't smoke. She has a try at it, every ten years or so, to see if it's improved. She gets it lit. She coughs until her eyes run.
+They've only done this the once. It was the last Friday in May. Himeno had been alive for three days; she'd held out the packet, at this same rail, and Makima had looked at it for a long time, and taken one. She'd never told anybody that she had liked it. She's thought about it, on and off, since.
 
-“That's disgusting,” she says. ᴹᵏ
+Himeno lights it for her. She does it with her hand round, against the wind. Makima draws it right down, and shuts her eyes, and lets it out through her nose, like a dragon that's had good news.
+
+“That's *disgusting*,” says Makima, with the deepest pleasure. ᴹᵏ
 
 “I know. It's marvellous.” ᴴⁱ
 
@@ -175,7 +177,7 @@ It's made her laugh. It's a croak. It turns into a cough, and goes on for some t
 
 “I'm not Kobeni,” says Himeno, when she can. “She told me how you did it. It was beautiful. I had to go and sit on the side of the bath. But I'd be no good; if you put me on a rug, and told me to turn round, I'd do a *twirl*.” She's not looking at her. The tips of her ears have gone red. “I can't do it nicely. I've been trying to think how you'd say it nicely since Wednesday. Every time I look at him, it's like there's a tram.” ᴴⁱ
 
-“Kobeni came to me,” says Makima. “She'd thought it out. She'd come to see if she could be let in; and I was the one with the door. I had that. I liked it very much.” She has a small pull at the cigarette. She's getting better at it. “I don't think you've come to see me at all,” she says. ᴹᵏ
+“Kobeni came to me,” says Makima. “She'd thought it out. She'd come to see if she could be let in; and I was the one with the door. I had that. I liked it very much.” She taps off the ash. “I don't think you've come to see me at all,” she says. ᴹᵏ
 
 Himeno's gone still.
 
@@ -187,15 +189,19 @@ You can hear the bamboo rattling, all along the fence.
 
 “He's mine,” says Makima. “I'd like that to be quite clear. He's mine before, and he's mine after; and he'll be mine the whole time that you're doing it. You'd be borrowing him. I want him back with everything on.” She's drawing up her feet, under the blanket. “But I've seen you look at him. You look at him as though he was the last bus. You've been doing it since *May*. And you've washed his cups, and you've sat on your hands, and you put that pan through somebody's face. I don't want it nicely. I'd think that there was something wrong.” ᴹᵏ
 
-She has to stop there. It's the smoke.
+She has to stop there. She'll say that it was the smoke.
 
 “I won't come in till I hear something break,” says Makima. ᴹᵏ
 
 Himeno's put her face down on her knees. Her shoulders are going. It isn't easy to see which it is.
 
-“What about the—” She's got a hand up, behind her. She has it flat on the back of her neck, under the hair, where it's kept. “If you're doing that. If I'm, you know. You won't forget, will you? And leave go?” ᴴⁱ
+“What about the—” She's got a hand up, behind her. She has it flat on the back of her neck, under the hair, where it's kept. “If you're doing that. If I'm, you know. You won't forget, will you? And leave go?” It's a whisper. “You said that I'd only got to ask you. Out here. If I ever wanted you to.” ᴴⁱ
 
-“It's only the one thing,” says Makima. She says it very gently. “I tell it to go on. I told it on the twenty-seventh of May. I don't have to *remember*. I do it as I breathe.” She considers the end of her cigarette. “I expect that it'll go rather fast,” she says. “I don't mind if it goes fast.” ᴹᵏ
+“Are you asking?” ᴹᵏ
+
+“God, no,” says Himeno. ᴴⁱ
+
+“Well, then. It's only the one thing,” says Makima. She says it very gently. “I tell it to go on. I told it on the twenty-seventh of May. I don't have to *remember*. I do it as I breathe.” She considers the end of her cigarette. “I expect that it'll go rather fast,” she says. “I don't mind if it goes fast.” ᴹᵏ
 
 “God,” says Himeno, into her skirt. “It'd be *one* way to do it.” ᴴⁱ
 
@@ -203,7 +209,7 @@ Himeno's put her face down on her knees. Her shoulders are going. It isn't easy 
 
 That finishes her. She's howling. She's got to hold on to a tomato.
 
-It's a good while before either of them says anything. It's raining in, a bit, sideways. Makima's nearly got to the filter. She can't think why people do it; and she's quite sorry that it's over.
+It's a good while before either of them says anything. It's raining in, a bit, sideways. Makima's got to the filter. She looks at it. She looks at the packet; and she puts out two fingers again.
 
 “There was something about buttons,” says Makima. ᴹᵏ
 

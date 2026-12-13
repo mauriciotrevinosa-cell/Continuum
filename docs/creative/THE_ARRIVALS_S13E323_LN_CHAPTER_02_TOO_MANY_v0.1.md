@@ -175,7 +175,7 @@ She's crying. It's coming down the link like rain down a pipe.
 
 **I'm not planning to.**
 
-**That's not a *promise!*** It's the one thing that she's got left. He feels her get hold of it. She stands up straight, in all that terror, in a cellar, with a pencil in her hand. She puts on her other voice. It's the real one. He'd had it from her the once, across an office, with her chair on the floor. **You're to stay where you are,** says Makima. **That's an *order*. Mau.** ᴹᵏ
+**That's not a *promise*!** It's the one thing that she's got left. He feels her get hold of it. She stands up straight, in all that terror, in a cellar, with a pencil in her hand. She puts on her other voice. It's the real one. He'd had it from her the once, across an office, with her chair on the floor. **You're to stay where you are,** says Makima. **That's an *order*. Mau.** ᴹᵏ
 
 He's done every one of those. He's fetched, and he's carried. He's got up, and he's lain down; he'd taken away the only thing that had been between him and the world, because she'd said. He's liked it. It's the thing that he's best at. He's never had to look to see if there was another word.
 

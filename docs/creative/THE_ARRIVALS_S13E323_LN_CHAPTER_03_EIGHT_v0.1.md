@@ -143,9 +143,9 @@ It's Beru. He's in the shadow of the door. He must have got that far. He's got h
 
 “Beru?” says Arai. He's touched him. “Ma'am, he's gone hard. He's like *iron*.” ᴬʳᵃⁱ
 
-They'll all be like that. She can see it. It's as clear as day, it's the last thing that she'd had from him. He had shut his hand. There's a man in armour, on one knee, in an empty shop, with a sword held up to no one. There's one in a lorry. There are nine on a roof. There's one standing outside a window, in the dark, on a farm in Germany; he's got a rabbit in his hand, that somebody had passed out to him.
+They'll all be like that. She can see it. It's as clear as day, it's the last thing that she'd had from him. They'd been running. He'd sent them to her; he'd told them to *mind* everybody. There's a man in armour, in an empty shop, with his foot on the sill. There's one in a lorry. There are nine on a roof. There's one standing outside a window, in the dark, on a farm in Germany; he's got a rabbit in his hand, that somebody had passed out to him.
 
-He's left them all. He's switched them off at the wall, so they wouldn't follow.
+It isn't that he'd put them out. He never would. It's only that there's a bit of him in each, and it comes down to them from wherever he is, like water down a pipe. And it's been cut. He'll have thought that she'd got nine hundred men.
 
 He hadn't got anything *on*. He'd gone down there in his shirt.
 
@@ -201,7 +201,7 @@ It scrapes. It goes in, about as far as her teeth.
 
 “And *out*. Good. There. Have you got something to hold on to?” ᴷᵒ
 
-“There's nobody *there*,” says Makima. She's holding on to that shirt. “I went all the way along. They're all, he's turned them all off, there isn't one of them that's got anybody on the end—” ᴹᵏ
+“There's nobody *there*,” says Makima. She's holding on to that shirt. “I went all the way along. They're all, they've been cut, there isn't one of them that's got anybody on the end—” ᴹᵏ
 
 “There'll be one,” says Kobeni. It shakes. She gets it back. “There's always one. You go round, and you try all the doors. I'm ever so good at it.” She's leaned in, till that hard yellow brim's up against her forehead. “He's only late for supper. He *said*. He undid my fingers, he did them one at a time; you don't go and do that, if you're, you'd only *pull*. I'm keeping him some. You've got to do the next one, now. *In*.” ᴷᵒ
 

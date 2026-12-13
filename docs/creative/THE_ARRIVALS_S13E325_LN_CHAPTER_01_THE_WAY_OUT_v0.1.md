@@ -137,7 +137,7 @@ He puts his shoulder in.
 
 And that's when he feels them.
 
-They're where he left them. They're in a lorry, and they're on a roof. There's one on a stair. There's one with his sword held up, in an empty shop, who's never moved. They're as hard as nails, and as black as a grate; and there's the bit of him in each, that's always in there, that he'd thought he'd turned off. He hadn't. You can't. It's like a pilot light. It's turned round. There are nine hundred of them, in the dark, and they've all of them lifted up their heads.
+They're where he left them. They're in a lorry, and they're on a roof. There's one on a stair. There's one with his foot on the sill of an empty shop, who's never got any further. They're as hard as nails, and as black as a grate; and there's the bit of him in each, that's always in there. It had been cut off, and it hadn't gone out. It's like a pilot light. It's smelled the gas. It's turned round. There are nine hundred of them, in the dark, and they've all of them lifted up their heads.
 
 He's always put it out, after. It's only good manners. It's a thing that he does when there's a fight on: it's like running all the taps. He spreads it out under them, and they're half as strong again, and their eyes go; and then it's over, and he'd go round the house, and turn off the lamps. You don't leave them burning for nobody.
 

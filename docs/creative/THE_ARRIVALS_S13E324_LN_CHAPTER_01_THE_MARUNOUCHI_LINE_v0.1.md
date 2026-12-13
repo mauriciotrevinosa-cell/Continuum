@@ -49,7 +49,7 @@ It goes out. It gets to where it's cut, and it falls off the end.
 
 He thinks about it in order.
 
-He can't use the way that he'd come by. He puts his hand down to his own shadow, to see; and there's a shadow, it's lying there in the clover with its arms out, and it's just a shape. It's painted on. He'd told it that it would be. He's got nobody in there. He'd had such a crowd of people in his coat, since he could remember; there's always one of them shuffling his feet. He's as light as a coat hanger.
+He can't use the way that he'd come by. He puts his hand down to his own shadow, to see; and there's a shadow, it's lying there in the clover with its arms out, and it's just a shape. It's painted on. It's been taken off at the root. He's got nobody in there. He'd told them to stop and look after her; he's got a horrid idea that they can't. He'd had such a crowd of people in his coat, since he could remember; there's always one of them shuffling his feet. He's as light as a coat hanger.
 
 So that's shut. It was fair. He'd said so himself.
 

@@ -263,9 +263,7 @@ Beru's lost his little cap. He's got all four of his hands over his face.
 
 “You've got the tomatoes,” says Mau. “She'll want her bath hot. And I said I'd do the gutter.” He's got to tip back his head, to say it. “Mind them for me,” he says. “All of you. That's all I want. I'll be back for my tea.” ᴹ
 
-He shuts his hand.
-
-They go out like a street when there's a power cut. It's the one end, and it runs along to the other.
+Igris looks at him. He gets up. He puts his sword away; and he hits himself on the breastplate, the once, with his fist, so that it rings. They go. They go up out of the light, and back down all the aisles, at the double. There'll be one at every door. There'll be some at that cellar before she's had time to turn round. He's got nine hundred of them. He isn't worried about that.
 
 It's so quiet. There's a bit of fur, coming down. There's a glove.
 
@@ -276,5 +274,9 @@ There's nothing but a kind of noise. It's very small. It might be somebody with 
 **I can still see you,** he tells her. **You've got a pencil in your hair.** ᴹ
 
 It's over his head.
+
+It closes. And it's cut; it's every thread that he's got, all at the one stroke, like a hand going through a web. He feels it go. He'd never thought of that. He'd thought that they would be *there*.
+
+They stop like a street when there's a power cut. It's the one end, and it runs along to the other. There's one on a stair, with his foot up.
 
 On the roof, with nobody on it, there's a small green train. It must have been his foot, on the lever. It's started up. It's going round and round the pond. It gets to the kiosk, and it rings its bell.

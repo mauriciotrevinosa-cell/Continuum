@@ -103,7 +103,7 @@ It's the boy. She'd not looked at him since the train. He's got down on his knee
 
 He isn't listening. He's seen.
 
-It's the other staircase, over on the far side. There's a bit of wall, and some railings. There's a thing there like a statue. It's two of them. They're black, they're ten feet high, they've got plumes. They're leaning inward, with their arms out, and their shields locked; whoever they were, they'd been running, they'd got him in between them, and got down over him, and then somebody had turned them off. There's only a gap. It's about as wide as a hand. There's a leaf sticking out.
+It's the other staircase, over on the far side. There's a bit of wall, and some railings. There's a thing there like a statue. It's two of them. They're black, they're ten feet high, they've got plumes. They're leaning inward, with their arms out, and their shields locked; whoever they were, they'd been running, they'd got him in between them, and got down over him, and then it had been cut. There's only a gap. It's about as wide as a hand. There's a leaf sticking out.
 
 There's an old man in there. He's sitting on the bottom step. He's got his boots on. He's got his arms round a palm in a tub, and his eyes shut tight, and he's moving his lips.
 

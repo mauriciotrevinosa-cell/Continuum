@@ -91,7 +91,7 @@ He hasn't told anyone. He'd said that he was going to see about a tooth. He's go
 
 “He knows that we can,” says Makima. She's sitting on his table. She's got her sandwich. She thinks about it; and she puts up her hand, and holds it there, in front of his eyes, with the fingers a bit apart. “We'll look politely,” she says. ᴹᵏ
 
-It's the hotel with the trains. It's a room with two big beds. The carpet's all crumbs. They've been in it since the first week of August, and it's got so that you'd think it was a nest: there's washing on the lamps; there are about sixty paper cranes. The little one with the stitches has the curtain cord in her hand. She's let him in. She's looking at the bag.
+He's going to see Quanxi. She's the best hunter that there is; she'd been his partner once, and the Chinese have hired her for Saturday. It's the hotel with the trains going by. It's a room with two big beds. The carpet's all crumbs. She and her four fiends have been in it since the first week of August, and it's got so that you'd think it was a nest: there's washing on the lamps; there are about sixty paper cranes. The little one with the stitches has the curtain cord in her hand. She's let him in. She's looking at the bag.
 
 There's one who's got horns, and she's doing a jigsaw. There's one with a dark ponytail, and she's got the back off the television, to see where the people go. And there's another, sitting on the bed, with the one eye like an egg, and pink hair, sticking out in two bunches, with red bands on; and in between those there isn't any lid. It's all just there, in its folds. It looks as if it might be damp. She beams at him. She's got a whole face for it.
 
@@ -99,7 +99,7 @@ There's one who's got horns, and she's doing a jigsaw. There's one with a dark p
 
 “Afternoon,” says Kishibe. ᴷⁱ
 
-She's at the window. She's got her jacket off. She's got her back to him, and her hands in her pockets; there's that pale hair, cut any old how. There's the strap going round. She'd be about his age. She doesn't look it. She's never looked any age.
+Quanxi's at the window. She's got her jacket off. She's got her back to him, and her hands in her pockets; there's that pale hair, cut any old how. There's the strap going round. She'd be about his age. She doesn't look it. She's never looked any age.
 
 “You've got old,” says Quanxi. She's seen him in the glass.
 
@@ -115,7 +115,7 @@ There's a train. They all wait for it.
 
 “I know what they've said.” ᴷⁱ
 
-“I get it at noon. It's in a safe, at the Bank of China. I've had it read to me over the phone.” She's speaking quite flatly. There isn't anything in it at all, unless you'd had a desk next to hers. “It's got a *photograph*. They've put *hair: pink*. There's a place for your thumb. They could walk into a library.”
+“I get their papers at noon. They're in a safe, at the Bank of China. I've had them read to me over the phone.” She's speaking quite flatly. There isn't anything in it at all, unless you'd had a desk next to hers. “They've got a *photograph* each. They've put *hair: pink*. There's a place for your thumb. They could walk into a library.”
 
 “You'd never make it to noon.” ᴷⁱ
 
@@ -181,15 +181,15 @@ He doesn't say a word. He's sharpening a pencil.
 
 * * *
 
-It's a quarter to four. They've come out about a drain.
+It's a quarter to four, and Mau and Makima have come out, to Shinagawa, to see about a drain.
 
 It's got to be somebody. It's the one that goes under the west gate, and it comes up, as it turns out, all the way down at Shinagawa. He could have done it from his chair. But it was blowing so beautifully, and she'd wanted to see if her umbrella would go inside out. It has. She's carrying it like that. She's in her long coat, with her hair all down her back in strings, and her nose red; she has him by the arm, and she's making him jump the puddles.
 
 She stops.
 
-It's across the road. There's a bus shelter. There are five people standing in it, in a line, according to height.
+It's across the road. There's a bus shelter. It's Quanxi, with her four, and they're standing in a line, according to height.
 
-The tall one's got a suit on. She's got a purse in her hand, and she's counting something out, on to four palms. She does it very carefully. She's closing up the fingers on each. They've got hats on, those four. They've been dressed by somebody who'd got one eye, and no idea. There's a bobble. There's a headscarf, done up under a pair of horns. The one with the stitches has such an enormous mackintosh that there are only her shoes.
+She's got a suit on. She's got a purse in her hand, and she's counting something out, on to four palms. She does it very carefully. She's closing up the fingers on each. They've got hats on, those four. They've been dressed by somebody who'd got one eye, and no idea. There's a bobble. There's a headscarf, done up under a pair of horns. The one with the stitches has such an enormous mackintosh that there are only her shoes.
 
 They aren't doing anything. They're just waiting for it to come.
 
@@ -247,9 +247,9 @@ They can hear it all the way down to the bridge.
 
 * * *
 
-It's not till gone six that the boy comes up from Records.
+It's not till gone six, back at the office, that a clerk comes up from Records.
 
-He's got an envelope. She's signing things. Everyone's gone, except for Kobeni, who's asleep on the plan, with a red pencil in her hair. Makima takes it from him without looking; she puts it in her drawer, rather fast, and she shuts that with her knee.
+He's got an envelope. Makima's signing things. Everyone's gone, except for Kobeni, who's asleep on the plan, with a red pencil in her hair. Makima takes it from him without looking; she puts it in her drawer, rather fast, and she shuts that with her knee.
 
 Mau's got his jacket half on.
 
@@ -271,7 +271,7 @@ It's a four.
 
 * * *
 
-“*Ding*,” says somebody, in the dark, on the twenty-second floor.
+“*Ding*,” says somebody, in the dark, on the twenty-second floor of the hotel in Shinagawa.
 
 “Go to sleep,” says Quanxi.
 

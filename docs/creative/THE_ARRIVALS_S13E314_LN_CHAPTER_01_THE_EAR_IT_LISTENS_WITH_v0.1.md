@@ -13,7 +13,7 @@
 
 “It's two hundred,” says Makima. ᴹᵏ
 
-It's the first thing she says. She's got her eyes shut. She's lying on him just as she'd been put, like something that's been washed up on a beach.
+It's five o'clock on Thursday morning, in their bed, and it's the first thing she says. She's got her eyes shut. She's lying on him just as she'd been put, like something that's been washed up on a beach.
 
 “Two hundred what?” says Mau. ᴹ
 
@@ -399,7 +399,7 @@ It's Thursday, so it's duck.
 
 He's made her the new little table, and he's moved it over by the window. There are four places. There are three chairs, and there's a chair with all the cushions off the sofa. The door's shut. There's a nice fresh wind, and the blinds are tapping. She's being fed. She's got him by her, with his arm along the back, and she only has to open her mouth. Kobeni's got her shoes off. Himeno's had two helpings; she's sitting with her elbow on the sill. He's noticed that she isn't looking at his hands. She looked at them once. She'd had a good long honest look, and she'd said, “Pass the plums”; and that was that, as if she'd just been checking on the time.
 
-They've got on to dogs. It's the old one's fault. She'd brought up a sock at breakfast.
+They've got on to dogs. It's because of the old one; she'd been sick at breakfast, and it was a sock. Kobeni's been telling them about a stray that used to follow her to school.
 
 “What was it called?” says Himeno. “The one that sneezed?” ᴴⁱ
 
@@ -437,7 +437,7 @@ He's about to say no.
 
 He's got his mouth open for it. He's got *no* there, all ready; it's what there always is. It's a big white wall. You go up to it, and there's a lot of people gone from in front, you can see the marks where they were standing. He's got used to that. He'll say that he doesn't know, and she'll say *oh*, and somebody will pass him the potatoes.
 
-It isn't there, though. He goes to lean on it, and his hand goes through.
+It isn't there, though. He goes to lean on it, and his hand goes through. He's remembering something. He can only ever remember fights; and this is one that he's never looked at.
 
 It's *noon*. He can smell earth. It's all burnt, underfoot, nothing's growing. There's something coming at him. It's as big as a horse. It's black, and it's the wrong shape, it's smeared all round the edges, like a thing that's been drawn by somebody in tears. It's got too much jaw. And it hits him; it doesn't hit *him*, it gets its teeth in his shadow. He feels that. He feels it right up through the soles of his feet, at a table, in September, with a napkin on his knee.
 
@@ -511,7 +511,7 @@ Every dog along the wall has stood up. They can't see him, either. Tiramisu's go
 
 “It's all right,” Mau's saying. He's got down on one knee. “There isn't anybody. I'm sorry. I ought to have come before. It's only the house.” ᴹ
 
-It looks at him. There's one ear that's black, and it's flat to its skull. And there's the other. It's white. It's come round; it's up, and it's listening.
+The dog looks at him. There's one ear that's black, and it's flat to its skull. And there's the other. It's white. It's come round; it's up, and it's listening.
 
 He tells it. He doesn't put it in any special way, he says it as you'd tell anybody. He says there's a place here, if it would like one. There's a mat. There's an old lady who bites. He says that nobody would be able to see it; only that there was a way they might. It would have to give up the one thing. It's a big thing. It's the teeth. It'd never fight again, not here, not for him, not if there was a knife at his throat. It'd only be a dog.
 
@@ -529,7 +529,7 @@ Then it lies down, and puts its chin on his foot.
 
 * * *
 
-There aren't any lights.
+It's a binding vow, and there aren't any lights when you make one.
 
 He puts his hand on its head. He says it out loud: *He doesn't fight in this world. Everyone in it can see him.* He says that's a promise. It gets very close in the room, for about as long as you can hold your breath, as though something enormous had bent down to look at the small print. And it goes. It's signed.
 
@@ -629,6 +629,6 @@ It isn't anyone's. There isn't a string on it. Nobody's paid it. It's come a ver
 
 *Bub-dub*, it says, to itself, in the dark. It puts down another foot. *Bub-dub.*
 
-He looks to see who that is. He needn't have.
+It's the sound of a heart. He looks to see whose that is. He needn't have.
 
-It's a boy, on a floor, with his foot in somebody's ear.
+It's Denji's. He's asleep on Aki's floor, with his foot in Power's ear.

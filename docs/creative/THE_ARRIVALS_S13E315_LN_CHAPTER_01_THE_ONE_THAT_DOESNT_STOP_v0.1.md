@@ -11,9 +11,9 @@
 
 * * *
 
-Somebody's breathing on his foot.
+Somebody's breathing on Mau's foot.
 
-It's five o'clock, and there's a pink light. He's on his side, with Makima along the front of him, as they'd gone off; he'd only put it in so that she'd know where it was. She still knows. She's had her hand shut round his thumb all night. He's looking past her hair, down the length of the bed. There's a hill under the covers where their legs are. There's a black head lying on top of that, on its chin, with one white ear.
+It's five o'clock on Friday, and there's a pink light. He's in bed, on his side, with Makima along the front of him, as they'd gone off; he'd only put it in so that she'd know where it was. She still knows. She's had her hand shut round his thumb all night. He's looking past her hair, down the length of the bed. There's a hill under the covers where their legs are. There's a black head lying on top of that, on its chin, with one white ear.
 
 The brown eyes are open. They're fixed on the place where the hill's begun to move.
 
@@ -39,7 +39,7 @@ Ear considers it for some time. Then he puts out a paw, as big as a saucer, and 
 
 * * *
 
-It's for six, at breakfast.
+There are six of them at breakfast.
 
 There are four plates. There's an upturned jam-jar lid, at the end by the salt, and that's Ciel's; she has a thimble of tea, and a crumb, and she's reading the back of the paper. Noise has come as far as the pot. He's got his hat on. He'd said good morning to Kobeni, right out, from in front of a plant; he'd gone straight in again, but it had been audible. There's a match-long white flower in an eggcup, in the middle. They've put it where everybody can see.
 
@@ -53,7 +53,7 @@ She folds the paper. She stands up on the lid.
 
 “There's a map,” says Ciel. ᶜ
 
-It's on the back of the gas bill. She's drawn the bay; it's extremely neat. There's the airport, and there's Shibaura, and all the wharves, with their numbers. And out past the mouth of it, where the paper's only blue pencil, she's put down a shirt button.
+It shows the thing that Mau had seen last night, walking along the bottom of the sea. It's on the back of the gas bill. She's drawn the bay; it's extremely neat. There's the airport, and there's Shibaura, and all the wharves, with their numbers. And out past the mouth of it, where the paper's only blue pencil, she's put down a shirt button.
 
 “That's where it was at supper time,” she says. Noise comes out, sideways. He gives the button a push with both hands; it goes a couple of inches. “And that's midnight. And that's *now*.” Another push. He goes back. “It doesn't sleep. It doesn't stop for anything. It walks at about four kilometres an hour, in a straight line. I make it nine o'clock tonight.” ᶜ
 
@@ -113,9 +113,9 @@ They look at her.
 
 * * *
 
-It misses a step at ten past ten.
+Denji's heart misses a step at ten past ten.
 
-He's in the canteen. He's got three puddings, and Power's telling him why they're hers. He's got his spoon in his mouth; and something in his chest goes *bub*; and there's no *dub*.
+He's in the canteen, at work. He's got three puddings, and Power's telling him why they're hers. He's got his spoon in his mouth; and something in his chest goes *bub*; and there's no *dub*.
 
 Denji puts down the spoon.
 
@@ -137,7 +137,7 @@ He doesn't write it in the book. He thinks about it; and then he gets out a pape
 
 “How's it look?” says Kishibe. ᴷⁱ
 
-He's on the green sofa. It's the first time that he's ever sat on it. He'd put his hand down next to him, and then he'd taken it away, and put it on his knee.
+He's come up to Makima's office to hear about the Devil. He's on the green sofa. It's the first time that he's ever sat on it. He'd put his hand down next to him, and then he'd taken it away, and put it on his knee.
 
 “It's about as tall as this building,” says Mau. “It's thin. It's mostly arms.” He's got his own elbows on his new table; it's three inches from hers, since this morning. “It's slow. I don't think it's ever had to hurry. It isn't going to hit him. It's going to get hold of him, and take him in, and go home.” ᴹ
 
@@ -161,7 +161,7 @@ Kishibe's eyes go to Makima. She's reading something. She's got a pencil behind 
 
 * * *
 
-There's a room on the fourteenth floor, on the harbour side.
+In Hong Kong, on the fourteenth floor of a building on the harbour, the man who'd put up the first money for Denji's heart is having his lunch.
 
 He's eating by himself. He's a man of habit. It's fish, and a glass of water; he's got his reading glasses on their chain. There's a photograph propped against the cruet. It's only of a pair of gloves. They're green. They've got flowers on.
 
@@ -217,9 +217,9 @@ He holds it a little harder.
 
 * * *
 
-They close the wharf at six.
+Kishibe closes the wharf at Shibaura at six.
 
-They're home by then. She'd said that they'd have their tea like Christians. The evening's hot, and very still, with a yellow sort of light, and not a leaf moving. Beru's taken in the washing. He's counted the dogs. He's gone down to look at the front door, and come back up, and gone down.
+Mau and the women are home by then. She'd said that they'd have their tea like Christians. The evening's hot, and very still, with a yellow sort of light, and not a leaf moving. Beru's taken in the washing. He's counted the dogs. He's gone down to look at the front door, and come back up, and gone down.
 
 It's curry, again, since there'd been some left. Nobody has very much. Himeno eats standing at the window. She's put on trousers.
 
@@ -239,7 +239,7 @@ Kobeni's washing up. She's handing things to her left without looking. It's Hime
 
 And he does look. He takes his eyes off that great slow thing, coming up the last of the channel with the mud going round its knees; he turns round. It's eight o'clock on a Friday night. There's all of it, with its lamps on. There's a man who's just stopped his car outside a bicycle shop. There are two women on the stairs at Arai's. There's somebody in Kishibe's bar, though Kishibe isn't, who's ordered a drink and hasn't picked it up.
 
-There's one that's looking at his watch. There's another one who's looking at hers.
+They're killers. There's one that's looking at his watch. There's another one who's looking at hers. The man in Hong Kong has hired them, with all the money that he had left; and there's a team of them outside each of the places where Mau has somebody to look after.
 
 They aren't from anywhere. They've none of them met. They've each of them been sent a ticket, and a photograph, and more money than they've ever seen; it's only been since lunch. They'd sooner not have been so rushed.
 
@@ -265,6 +265,6 @@ At Shibaura the sea goes out. It goes out all at once, as if somebody had pulled
 
 *Bub*, it goes, in his chest.
 
-And somebody, up there in the dark, who's as tall as the cranes, and who's hung all over with a million small still things that don't make any noise, puts her head on one side.
+And the Drowning Devil, up there in the dark, who's as tall as the cranes, and who's hung all over with a million small still things that don't make any noise, puts her head on one side.
 
 *Dub*, she says.

@@ -13,7 +13,7 @@
 
 “Where are you?” says Makima. ᴹᵏ
 
-She has him by the collar. There's about four inches between their faces. His eyes are wide open, and they're on her; and he isn't in them. It's like looking in at the windows of a house where they've put on every light, and you can hear people running up and down the stairs.
+They're in the kitchen at home. He's on a chair, and she's sitting on his knee, facing him, and she has him by the collar. There's about four inches between their faces. His eyes are wide open, and they're on her; and he isn't in them. It's like looking in at the windows of a house where they've put on every light, and you can hear people running up and down the stairs.
 
 “The landing,” says Mau. “The laundry. I'm at the bar.” ᴹ
 
@@ -21,17 +21,19 @@ She has him by the collar. There's about four inches between their faces. His ey
 
 “It isn't one at a time.” He swallows. His hands have come up, and got hold of her by the hips, quite hard. “They've all rung the *bell*,” he says. ᴹ
 
+There are seven teams of killers, at seven doors, and they've all started at ten past nine. He's got a soldier at every one; and he's got to look through all of their eyes at once. And there's Denji, at the wharf. That's eight.
+
 * * *
 
-The laundry shuts at seven. There's a flight of steps up the side.
+The first door's Arai's. He lives over a laundry, and there's a flight of steps up the side.
 
-There are two of them, and they're sisters. They've got a wire between them, as fine as a hair. It's what they do; it'll go through a lamp post. The young man's at home. You can see him from the road, with his elbows on a table, reading. They've been told that he isn't anybody. He's only got to be found like that.
+They've sent two killers there, and they're sisters. They've got a wire between them, as fine as a hair. It's what they do; it'll go through a lamp post. Arai's at home. You can see him from the road, with his elbows on a table, reading. They've been told that he isn't anybody. He's only got to be found like that.
 
 The one of them tries the handle.
 
 She leans on it. She puts her shoulder there. She's taken doors off safes. She gets out a thing like a can opener, and that bends; her sister has a go with her foot. There's a thud, and she sits down on the step, holding her knee.
 
-You wouldn't look at that door twice. He'd done it in the spring, when he moved in, since the old one had a draught. It's got five hinges. He'd put a steel plate in the middle, between two layers of oak, and set the bolts into the brick, as he'd read about somebody doing in Osaka. He hadn't told anyone. He'd thought that they might laugh.
+You wouldn't look at that door twice. Arai had done it in the spring, when he moved in, since the old one had a draught. It's got five hinges. He'd put a steel plate in the middle, between two layers of oak, and set the bolts into the brick, as he'd read about somebody doing in Osaka. He hadn't told anyone. He'd thought that they might laugh.
 
 They've been at it for three minutes. One of them's crying with temper.
 
@@ -41,7 +43,7 @@ There's a soldier standing at the bottom of the steps. It had come up out of the
 
 * * *
 
-At Aki's there's nobody home but Power.
+The second door's Aki's, and there's nobody home but Power.
 
 She'd been told that she was in CHARGE. They'd said it was a very important post. She's sitting on the floor, with Meowy, in front of a film about a nun. And there's a man come in at the kitchen window; he's got gloves on, and he's landed without a sound, between the sink and the chart for the bath. There's another one behind him, with his leg over the sill.
 
@@ -59,7 +61,7 @@ They've got a very nice kitchen, at Aki's. It's a pity about the window.
 
 * * *
 
-The sea comes back.
+At the wharf in Shibaura the sea comes back, with the Drowning Devil in it. Denji's there, with Aki on the end of his rope, and Kishibe.
 
 It comes up the side of the wharf like somebody getting up from a chair. There isn't any wave. It's only that it's black, and it was down there, and now it's here; it's up to the lamps. It's got arms in it. They're long, and white, and quite soft, like something that's been a great while in the dark; and they come feeling along the concrete, over the bollards, they pick up a bucket, and hold it to see if it'll say anything, and they put it down.
 
@@ -67,13 +69,13 @@ It comes up the side of the wharf like somebody getting up from a chair. There i
 
 He pulls the cord.
 
-He's good. He's a great deal better than he was in June. He goes off the end of that wharf like a firework, with his head down, and all three of them roaring; he has the first arm off at the elbow, and the next one. It doesn't bleed. It's only water. It falls down; and it gets up again. He goes through her shoulder, and comes out on the other side, and it's shut behind him. He's laughing. He's soaking wet. He lands on a crane, and it bends, and he's off it. There's an old man under the lamps, with his hat on the back of his head, paying out a rope.
+He's good. He's a great deal better than he was in June. He goes off the end of that wharf like a firework, with his head down, and all three of them roaring; he has the first arm off at the elbow, and the next one. It doesn't bleed. It's only water. It falls down; and it gets up again. He goes through her shoulder, and comes out on the other side, and it's shut behind him. He's laughing. He's soaking wet. He lands on a crane, and it bends, and he's off it. Kishibe's under the lamps, with his hat on the back of his head, paying out the rope.
 
 “Don't you get *in* it!” shouts Aki. ᴬᵏⁱ
 
 “I'm not *getting* in—” ᴰᵉ
 
-She doesn't hit him. She's never hit anyone. She puts up one of those hands, as you'd put up your hand for a moth; and it shuts. It's perfectly gentle. He's going full out, he's throwing up spray like a speedboat. He goes slower. He goes *rrrr*, and *rrr*. The teeth are clogging up. He coughs.
+The Devil doesn't hit him. She's never hit anyone. She puts up one of those hands, as you'd put up your hand for a moth; and it shuts. It's perfectly gentle. He's going full out, he's throwing up spray like a speedboat. He goes slower. He goes *rrrr*, and *rrr*. The teeth are clogging up. He coughs.
 
 She's brought him up close, to see. There are no eyes. There's only a long pale bend, where you'd have a cheek. All down the front of her, and round her neck, and along each arm, as far as you could look, there are small dark shut things, in clusters. They don't shine.
 
@@ -83,7 +85,7 @@ The rope goes out, and out. It's got to the end. Aki's got it round his waist.
 
 * * *
 
-“He's under,” says Mau. ᴹ
+“He's under,” says Mau, in the kitchen. ᴹ
 
 There's something running down his lip. He hasn't noticed.
 
@@ -97,13 +99,13 @@ There's a good deal of noise behind her.
 
 * * *
 
-The bar's got a low ceiling. Kishibe drinks there on a Friday. He isn't in, and there's a man on his stool.
+The third door's a bar, with a low ceiling. Kishibe drinks there on a Friday. He isn't in, and there's a man on his stool.
 
 He's put a case down, by his foot. He'd ordered a whisky. He hasn't touched it; he's getting up, he's left some money. He's a quiet, decent-looking man, and he's halfway to the door.
 
 “You've forgotten your bag,” says somebody. ᴮᵉ
 
-There's a tall party at the end, that he hadn't seen, in a hat, and a muffler, and green gloves. He's got the case on his knee. He's had a look inside. He's holding up two of the wires.
+It's Beru. There's a tall party at the end, that the man hadn't seen, in a hat, and a muffler, and green gloves. He's got the case on his knee. He's had a look inside. He's holding up two of the wires.
 
 “I do beg your pardon,” says the tall party. “Would you happen to know if it's the red?” ᴮᵉ
 
@@ -111,9 +113,9 @@ The barman's polishing a glass. He's been there since the war. He reaches over, 
 
 * * *
 
-They're stacking the chairs, at the café on the crossroads.
+The fourth door's the café on the crossroads, where Reze works, and she's stacking the chairs.
 
-There's only the girl. Three men have come in. She says she's ever so sorry, they're just closing. They don't sit. The one of them's pulled down the blind. They've been told that there's a boy who'd come here if you so much as broke her arm.
+There's only her. Three men have come in. She says she's ever so sorry, they're just closing. They don't sit. The one of them's pulled down the blind. They've been told that Denji would come here if you so much as broke her arm.
 
 She looks at the blind. She looks at each of their hands, in order, from the left to the right.
 
@@ -135,7 +137,7 @@ She's out of the door before it's finished swinging. She's still got her apron o
 
 * * *
 
-There are nine of them, in the basement.
+The fifth's the basement at Kasumigaseki, where they've got the nine killers that Beru had caught on Wednesday.
 
 The room's nice, and dry. They've been in there for two days. Somebody's just blown the lock. There's smoke, and four men in masks, with a map, and they're waving. *Come on!* they say. *Quick! Come on!*
 
@@ -159,13 +161,13 @@ The masks turn round, quite slowly.
 
 * * *
 
-There's an old man asleep over a bicycle shop. He's got his boots by the bed.
+The sixth is a room over a bicycle shop, where the old man with the plant stall is asleep. He's got his boots by the bed.
 
 He'll never know. It was one fellow, with a pillow. He'd got as far as the chair. In the morning there'll be a button on the floor, that isn't his, and his boots will have been polished. He'll stand there looking at that for a good long time.
 
 * * *
 
-It's the seventh that's the trouble.
+It's the seventh that's the trouble. It's Mau and Makima's own front door.
 
 They've sent the best of them there. They'd had to. It's five people. Two are coming down off the roof, on lines. There's one who can walk through a wall, if it's brick, and he's doing that; and there's a woman, on the stairs, who's got a Devil in her throat. She sings, and you go to sleep. Beru's got to the second verse. He's sitting on the bottom step, with his chin on his gloves, weeping.
 
@@ -187,7 +189,7 @@ He's in between her and the door. He's got his legs planted. Every hair on him's
 
 The face in the gap stops being sorry.
 
-The door goes. It comes in, flat, with the chain still on it. He's through, he's got something in his hand that's as long as a ruler. And Ear doesn't jump. He can't. He knows it, he'd put his jaws round an arm, and given it his word. There's a knife; and there's the girl who'd held out her hand to him in the wrong place. He hasn't got a thing in the world to stop it with.
+The door goes. It comes in, flat, with the chain still on it. He's through, he's got something in his hand that's as long as a ruler. And Ear doesn't jump. He can't. He knows it, he'd put his jaws round an arm, and given it his word. There's a knife; and there's Kobeni, who'd held out her hand to him in the wrong place. He hasn't got a thing in the world to stop it with.
 
 So he stands there. He just doesn't get out of the way.
 
@@ -195,9 +197,9 @@ The kick's a hard one, with a boot on the end of it. They all hear it, and how h
 
 “*Oh*, you,” says Kobeni. ᴷᵒ
 
-She isn't there. You'd have had to be looking. The knife goes through where she was, and it's a good one, it goes halfway into the wall. She's on his left. She's got tears running down, and her teeth bared. She'd been told to use the edge.
+Kobeni isn't there. You'd have had to be looking. The knife goes through where she was, and it's a good one, it goes halfway into the wall. She's on his left. She's got tears running down, and her teeth bared. She'd been told to use the edge.
 
-It gets him across the bridge of the nose. “He's only *little!*” she's screaming. Crack. “He's not *allowed!*” Crack. “He can't even *bite!*” ᴷᵒ
+The paddle gets the man across the bridge of the nose. “He's only *little!*” she's screaming. Crack. “He's not *allowed!*” Crack. “He can't even *bite!*” ᴷᵒ
 
 There's someone coming out of the wallpaper. It's as if the roses had taken a breath; there's a shoulder, and there's half of a face. He's right at her back.
 
@@ -223,9 +225,9 @@ They're sitting. They're cross-legged on the lino, in among the glass, with thei
 
 * * *
 
-It's quiet, down there.
+It's quiet, at the bottom of the bay.
 
-He'd thought that it'd be dark. It isn't, not once you've stopped kicking. It's a sort of green. He's a long way down, he's lost the rope. He's got his back against something soft. There's an arm round him, and there's another arm round that. She's rocking.
+Denji had thought that it'd be dark. It isn't, not once you've stopped kicking. It's a sort of green. He's a long way down, he's lost the rope. He's got his back against something soft. There's an arm round him, and there's another arm round that. She's rocking.
 
 He's pulled the cord. He's pulled it till his thumb's come out. It goes *glub*.
 
@@ -249,7 +251,7 @@ It's only a thread. It's blue. It goes across him, from the one side to the othe
 
 He stares at it. He's got so little left in his head that there's a good deal of room.
 
-*He's here.*
+*It's* him. *It's that four-eyed bastard. He's here.*
 
 It's not to get him out. It isn't doing a thing. It's only lying there, like somebody's finger in a book. He looks up that long white arm; it's got him round the neck, and it isn't on that. It isn't on his legs, or his mouth. It's just the one place. If she so much as scratched it, down there, it'd have her hand off.
 
@@ -293,7 +295,7 @@ He's going up. He's all legs. He looks back, the once, between his boots. There'
 
 “*Got* him,” says Mau. ᴹ
 
-He means Aki. It's Aki who's got him. He'd gone in, with the rope round him, in his good shoes; he's towing something by the hair. There's an old man on his stomach at the edge of the concrete with his arm down. They've landed it. It's lying on its face. It's being sick.
+They're back in the kitchen. He means Aki. It's Aki who's got Denji out of the water. He'd gone in, with the rope round him, in his good shoes; he's towing something by the hair. There's an old man on his stomach at the edge of the concrete with his arm down. They've landed it. It's lying on its face. It's being sick.
 
 “Was it you?” says Makima. ᴹᵏ
 
@@ -317,17 +319,17 @@ She doesn't say a word about it. There isn't anyone else looking.
 
 * * *
 
-By eleven they've got a sort of order.
+By eleven they've got the flat into a sort of order.
 
 Arai's come, with his tool bag. He's looking at the hole where the door was. He says whoever put that in wanted shooting. Kishibe rings up from the wharf, and he's told; he says *Christ*; and then he doesn't say anything, and there's a match, and he says, “The bar all right?” It's all right. They've found Beru, on the bottom step. He says that he's never been so moved.
 
-It's Makima who sees to the five. She has them in a line. She isn't in a good temper. She only asks the one question, and they all give her the same name, and a floor. She writes it down. She'd written it down already, a month ago; she goes round it again, and she presses so hard that the pencil breaks.
+It's Makima who sees to the five killers. She has them in a line. She isn't in a good temper. She only asks the one question, and they all give her the same name, and a floor. She writes it down. She'd written it down already, a month ago; she goes round it again, and she presses so hard that the pencil breaks.
 
 “Which of you kicked my dog?” says Makima. ᴹᵏ
 
 That's the other question.
 
-He's on the good rug. He's had two ribs gone. Mau's done it; it had taken him rather a long time to find which way was up. He's as right as rain, he's got all four feet on the floor. Nobody will believe that. He's got his head on Kobeni's knee, and somebody's cardigan round him. He's had the rest of the curry. He's had it off a spoon.
+Ear's on the good rug. He's had two ribs gone. Mau's done it; it had taken him rather a long time to find which way was up. He's as right as rain, he's got all four feet on the floor. Nobody will believe that. He's got his head on Kobeni's knee, and somebody's cardigan round him. He's had the rest of the curry. He's had it off a spoon.
 
 “You were so *brave*,” she's telling him. She's told him nineteen times. “You couldn't do *anything*. You're the bravest one there is.” ᴷᵒ
 
@@ -345,7 +347,7 @@ The water's running over her wrists. She's forgotten to turn it off.
 
 In Hong Kong it's only just gone ten.
 
-They're ringing in. It takes about a quarter of an hour. He's got a pad in front of him, with seven lines; and he's drawn a small neat cross by each. He isn't surprised. That's him out of it. His money isn't. What he'd put up in July, for the heart, is up there yet, with everybody else's, on a blackboard in Macau; it stays till somebody's earned it, or till the end of the month, when they'd close the book, and post it all back. Anyone who likes can put to it. They've left the line open for him. He can hear them doing it. There's somebody from Marseilles; there's a lady who'll only give the name of a bank. There are two governments that haven't spoken since the war. Seven had gone in at once, tonight, and it hasn't put them off. They'd only wanted to know how many it would take, and now they know that it's more.
+The man who'd paid for it is having it all reported to him by telephone. It takes about a quarter of an hour. He's got a pad in front of him, with seven lines; and he's drawn a small neat cross by each. He isn't surprised. That's him out of it. His money isn't. What he'd put up in July, for the heart, is up there yet, with everybody else's, on a blackboard in Macau; it stays till somebody's earned it, or till the end of the month, when they'd close the book, and post it all back. Anyone who likes can put to it. They've left the line open for him. He can hear them doing it. There's somebody from Marseilles; there's a lady who'll only give the name of a bank. There are two governments that haven't spoken since the war. Seven had gone in at once, tonight, and it hasn't put them off. They'd only wanted to know how many it would take, and now they know that it's more.
 
 He listens to the chalk. It squeaks, when it's putting on a nought.
 
@@ -373,7 +375,7 @@ It's only a small click. It's a bit of breath. He's been in the business long en
 
 * * *
 
-A long way west of that it's still the afternoon. There's a house there with a table in it.
+A long way west of that it's still the afternoon. There's a house there with a table in it. The people who sit at it are the ones that the bar in Macau belongs to, and every bar like it, all over the world.
 
 It's a very long one, and very plain, and there's nobody at it. They aren't often in the same room. There's a chair at the far end; and the person who has that is in the next room, by the window, having tea.
 
@@ -383,7 +385,7 @@ He reads that. He puts in his milk, and stirs it, and reads it again.
 
 “I shouldn't close it,” he says. “Let them go on. I'd like to see how it ends.”
 
-He isn't telling anyone to do anything. It's just what he thinks. He has a piece of shortbread.
+He means the offer. He isn't telling anyone to do anything. It's just what he thinks. He has a piece of shortbread.
 
 The woman who'd brought up the tray shuts the door after her, without any noise. There's a telephone in the passage. She says it to a gentleman in Zurich, who's got the fourth chair on the left; he'd put on his jacket, before he picked up. He rings the next. There are eleven chairs. They none of them ask why. After that it's a notary in Lisbon, and a priest, and a lady who has a hat shop; and it's got a bit shorter with each, and every one of them's stood up to hear it. By the time that it's been round it's down to a word.
 
@@ -397,11 +399,11 @@ There are forty people in there. They've been shouting since ten o'clock. They l
 
 * * *
 
-It's ten past two.
+It's ten past two in the morning, at the flat.
 
-He goes round. He does it every night. He doesn't need to, he could do it from his bed. But he'd like to have feet, tonight. He'd like to have the boards under them, and to have to open doors.
+Mau goes round to see that everybody's in. He does it every night. He doesn't need to, he could do it from his bed. But he'd like to have feet, tonight. He'd like to have the boards under them, and to have to open doors.
 
-The front one's standing in its frame, with eleven screws in. Arai's asleep against it. There are eight on the mat; and there's a ninth, and it isn't on the mat, it's going along behind him with its nails clicking. He looks in at the living room. He goes up the green stairs, as far as the last but one. She's on her back, with her mouth open, and the rice paddle on her pillow. He comes down.
+The front one's standing in its frame, with eleven screws in. Arai's asleep against it. There are eight on the mat; and there's a ninth, and it isn't on the mat, it's going along behind him with its nails clicking. He looks in at the living room. He goes up the green stairs, as far as the last but one. Kobeni's on her back, with her mouth open, and the rice paddle on her pillow. He comes down.
 
 He goes by the bath. There's a bit of passage, after that. It's dark. There's a yellow door at the end.
 
@@ -447,7 +449,7 @@ Nobody says anything for a good long time.
 
 * * *
 
-She's sitting up in bed, with the lamp on. She's got the link in her lap like a piece of knitting.
+Makima's sitting up in bed, with the lamp on. She's got the link in her lap like a piece of knitting.
 
 “I heard that,” says Makima. ᴹᵏ
 
@@ -519,9 +521,9 @@ She counts a hundred. She counts another. At the foot of the bed something's lif
 
 * * *
 
-There's a bus shelter, at Shibaura. They've got blankets.
+Denji and Reze are in a bus shelter, at Shibaura. They've got blankets.
 
-It's past three. There's a girl in an apron, with her hair all over the place. She'd had a great many things to say to him, when she'd got there, and some had been in Russian. She's run out. She's got his head in her lap. He's eating a bun.
+It's past three. Reze's still in her apron, with her hair all over the place. She'd had a great many things to say to him, when she'd got there, and some had been in Russian. She's run out. She's got his head in her lap. He's eating a bun.
 
 “I saw him,” says Denji. ᴰᵉ
 

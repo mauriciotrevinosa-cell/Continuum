@@ -11,7 +11,7 @@
 
 * * *
 
-He doesn't wake up.
+On Saturday Mau doesn't wake up.
 
 Makima's been waiting for it since five. She's where she had gone to sleep, along the top of him, with her ear down; her knees are either side of his hips, and at some time in the night somebody's put the sheet over the pair of them. He's in her yet. He's gone quite small and soft, like something that's been left in a pocket, and every time that he breathes she feels it there as well. She hadn't meant to keep him. She'd only been counting.
 
@@ -101,7 +101,7 @@ Himeno's face does something very complicated. Then she bends down, and gets a b
 
 She'd thought that she would take him in some tea, and look at him.
 
-She's got as far as the bed. There's a person on the floor.
+She's got as far as the bed. There's a person on the floor. It's Kobeni.
 
 She's on the far side, where you wouldn't see her from the door. She's sitting on the boards in yesterday's shirt, with her back against the mattress, and her knees up. Ear has his chin on one of them. The other eight have come in and arranged themselves; she must have let them in one by one. She has a rice paddle in her lap. She isn't asleep. She's got her head tipped back so that it's only just touching his hand, where it's hanging over the edge.
 
@@ -309,7 +309,7 @@ She laughs so much that he goes under.
 
 * * *
 
-Kishibe's on the mat. He's holding a bottle. He's looking at the door, which is leaning on the wall.
+At half past five Kishibe's on the doormat. He's holding a bottle. He's looking at the door, which is leaning on the wall.
 
 “Come in,” says Makima. ᴹᵏ
 
@@ -327,7 +327,7 @@ Makima takes it. She looks at the label. It isn't easy to surprise her.
 
 She doesn't say what else. He gives her a sideways look, and lets that go by.
 
-“There's another thing.” He's dropped his voice. There's somebody singing, in the kitchen, in a pair of rubber gloves. “I've a man in Macau. He does the glasses. He rang me at noon. He says that they've rubbed out the date.” ᴷⁱ
+“There's another thing.” He's dropped his voice. There's somebody singing, in the kitchen, in a pair of rubber gloves. “I've a man in Macau. He does the glasses. He rang me at noon. He says that they've rubbed out the date. The offer on the boy was going to close on the thirtieth. It isn't, now. It stays open.” ᴷⁱ
 
 It takes her a moment. It's the one thing on that blackboard that she had been looking forward to. She'd had it on the calendar, in pencil: the thirtieth. They'd all have gone home.
 

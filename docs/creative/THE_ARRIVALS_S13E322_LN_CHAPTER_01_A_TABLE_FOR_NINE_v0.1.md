@@ -13,9 +13,9 @@
 
 “I'm not planning to,” says Mau. ᴹ
 
-It's five o'clock. He's opened his eyes, and said it. She's got her chin on his chest. She hasn't asked him anything.
+It's five o'clock on Friday morning, in bed. He's opened his eyes, and said it. Makima's got her chin on his chest. She hasn't asked him anything.
 
-“You were asleep,” says Makima. ᴹᵏ
+“You were asleep,” says Makima. She'd been lying there half the night, going through everything that might take him away from her. ᴹᵏ
 
 “I heard you. You'd got to the six in the station. You did it eleven times.” He's put up a hand to her face. She's got shadows under her eyes like thumbprints. “I'm going to go there tomorrow,” says Mau, “and I'll see what it does. And then I'm going to come home. I said that I'd do the gutter.” ᴹ
 
@@ -31,7 +31,7 @@ There's a bump, over on the left. It's Kobeni. She's fallen off.
 
 * * *
 
-It's all done by noon.
+At work everything's ready by noon.
 
 That's the worst of it. They've been over it, and over it. There's the map, with its four colours. The gas board's been round, with a van; there are notices up, on yellow paper. Mr. Ogata's handed in his keys, and cried. Aki's sharpened his sword. He's sharpened Arai's. They've all said what they're going to do, one at a time, standing along the wall, like something that you learn for a christening. There's nobody got anything to ask.
 
@@ -61,7 +61,7 @@ She's gone pink. She's picked up a pen, and she's got it the wrong way round.
 
 * * *
 
-It seats four. It's a very good one; he'd made it.
+Their table at home seats four. It's a very good one; Mau had made it.
 
 “It won't go,” says Himeno. “There's nine. There's *Power*.” ᴴⁱ
 
@@ -83,7 +83,7 @@ She's in the kitchen door. She's got a dress on, it's the dark blue. She's got a
 
 It's the bell. Makima's dropped the spoon.
 
-It's all of them. They'd met on the stairs. Aki's got a pan, with a cloth round it. He's brought his own ladle. He's looking at a point just over her shoulder, with his ears red. Arai's got a bunch of those chrysanthemums that you have for a grave; he's only now thinking about that. There's a box, that mews. There's Denji, behind, with his hair wet. He's had his collar done up for him.
+It's the whole Division. They'd met on the stairs. Aki's got a pan, with a cloth round it. He's brought his own ladle. He's looking at a point just over her shoulder, with his ears red. Arai's got a bunch of those chrysanthemums that you have for a grave; he's only now thinking about that. There's a box, that mews. There's Denji, behind, with his hair wet. He's had his collar done up for him.
 
 They've come as far as the mat. They're looking in. It's such an ordinary hall. It's got some slippers. Nobody's ever said it, but he can see it on every one of them. They'd thought that there would be a moat.
 
@@ -159,13 +159,13 @@ He's come back. He's in the arch. He's got no beer. He's a man of fifty-odd; he'
 
 * * *
 
-There's a lavatory on the left. It's got a sign. He's gone right by it.
+Denji had asked for the lavatory. It's on the left. It's got a sign. He's gone right by it.
 
-Mau finds him at the top of the green stairs.
+Mau finds him at the top of the green stairs, in the long room with the four beds.
 
 He'd have known where he was with a bag on his head. It's a chainsaw; it ticks. He'd given him ten minutes. It isn't locked. There's nothing up there that you could break. The lamp's lit. It's always lit. The boy's standing with his hands hanging, in the middle of all that floor, and he's looking down.
 
-They've been dusted. There's a card on each. *Hanne*, it says, on the end one. There's *Jakob*. There's *Minna*.
+He's looking at the beds. They've been dusted. There's a card on each. *Hanne*, it says, on the end one. There's *Jakob*. There's *Minna*.
 
 “Whose are these?” says Denji. ᴰᵉ
 
@@ -243,7 +243,7 @@ On the bookcase there's a silver person, with her hands folded. She'd smiled. Th
 
 * * *
 
-They've gone by eleven. They'd said thank you. They had all said it, on the mat, in a row, and gone off down the stairs with a great deal of shushing. Aki had turned round, on the landing. He'd looked as though there was something that he'd had ready. “Good night, Makima-san,” he'd said. “It was a good table.” ᴬᵏⁱ
+The Division have gone by eleven. They'd said thank you. They had all said it, on the mat, in a row, and gone off down the stairs with a great deal of shushing. Aki had turned round, on the landing. He'd looked as though there was something that he'd had ready. “Good night, Makima-san,” he'd said. “It was a good table.” ᴬᵏⁱ
 
 Himeno's done the glasses. Kobeni's put it all in the cupboard, and taken it out and put it back. They've had a bath, the four of them. It's only been a bath. There was a good deal of leaning. Then there was the bed; there'd been an hour, with the lamp low, when nobody'd said whose turn it was. It had been very slow. There'd been hands. It was more like being counted than anything else. He'd had Kobeni's wet cheek on his one side, and she'd told him quite clearly that she wasn't frightened; and Himeno on the other, with her teeth in his arm, and not a joke out of her. They'd gone off holding on to one another, like a pair of gloves.
 
@@ -321,7 +321,7 @@ She's asleep.
 
 * * *
 
-It's five o'clock. There's a car sounds its horn.
+It's five o'clock on Saturday. There's a car sounds its horn.
 
 They've got their coats on. Kobeni's made rice balls; there's one each, in a cloth. Himeno's got her hair tied back. It's hardly day. Makima's doing his tie. It's the first try. She pats it, and she goes past him, and looks in at the living room. She'd meant to see if the gas was off.
 

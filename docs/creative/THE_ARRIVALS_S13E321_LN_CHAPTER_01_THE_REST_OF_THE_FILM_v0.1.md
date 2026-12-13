@@ -13,7 +13,7 @@
 
 “Saturday,” says Makima, very clearly, to the fern. ᴹᵏ
 
-It's ten past nine. She's got the small can, with the rose on. She's going round it a leaf at a time.
+It's ten past nine on Thursday morning, in her office. It's the fern that the lady with the gloves had bought from the old man's stall, and had sent round. Makima's got the small watering can, with the rose on. She's going round it a leaf at a time.
 
 “We'll all be there from *six in the morning*,” she says. “There's only the one door that opens. I do hope that nobody finds out.” She bends down. She moves a frond aside, with her little finger. “It's the *west* gate,” says Makima. ᴹᵏ
 
@@ -35,7 +35,7 @@ He looks at the fern. He looks at her. She's got a smut on her nose, from the ca
 
 * * *
 
-It smells of floor polish, and wool.
+At eleven they go to look at the department store in Ikebukuro, where it's all going to happen on Saturday. It smells of floor polish, and wool.
 
 The manager's called Mr. Ogata. He's been here since he was nineteen. He's got a tape round his neck, and keys; he thinks that they're from the fire brigade. He's put on his funeral tie. They've got the covers on as far up as the third floor. It's all long white shapes, going off into the gloom, with a chair leg sticking out here and there. You'd think that it had snowed indoors.
 
@@ -61,7 +61,7 @@ It comes out at two hundred and eleven.
 
 **Is it a tall one?** says Makima. **She'd got a good figure. I saw it on the list.** ᴹᵏ
 
-It's by the gloves. There's a stand, with a rod coming up, and there's nobody on it. There's a purple wig, hung over the top. She'd brushed it. There's a tray pulled out, in grey suede, with one pair gone; there's a bit of paper tucked in at the edge, and he takes that out. It's a till receipt. It's for four thousand, eight hundred yen. She'd rung it up herself. She'd left the money under the scissors.
+It's the one by the glove counter. There's a stand, with a rod coming up, and there's nobody on it. There's a purple wig, hung over the top. She'd brushed it. There's a tray pulled out, in grey suede, with one pair gone; there's a bit of paper tucked in at the edge, and he takes that out. It's a till receipt. It's for four thousand, eight hundred yen. She'd rung it up herself. She'd left the money under the scissors.
 
 On the counter, dead in the middle, there's a left-hand one. It's an old one. It's got green flowers on.
 
@@ -79,9 +79,9 @@ Makima has come up next to him. She's looking at it for some time, with her lips
 
 * * *
 
-“It's forty palms,” says the old man. “In tubs. She's paid.”
+“It's forty palms,” says the old man with the plant stall. “In tubs. She's paid.”
 
-He's on the bottom step. He's got his boots off. It's four o'clock; it's all gold, and it's quiet, there's only a crow. Denji's on the one above, with a pencil behind his ear, tying up string. He's here most days. He'd missed the last two, with that cold. The cutting's on the step between them, in a smaller pot. It's got three.
+He's at the shrine, on the bottom step. He's got his boots off. It's four o'clock; it's all gold, and it's quiet, there's only a crow. Denji's on the one above, with a pencil behind his ear, tying up string. He's here most days. He'd missed the last two, with that cold. The cutting's on the step between them, in a smaller pot. It's got three.
 
 “Where's it for?” says Denji. ᴰᵉ
 
@@ -123,7 +123,7 @@ He puts in another.
 
 * * *
 
-They've got the one with the blind man, and the umbrella.
+On Thursday evening they're watching a film at home. It's the one with the blind man, and the umbrella.
 
 It's Kobeni's turn to choose. She'd stood in the shop for such a long time that Arai had read the whole of a magazine. It's got a masseur in it, who goes from inn to inn, and he's blind, and wherever he goes there's somebody dead in the bath by the morning. He's got a red umbrella. She'd thought that it looked sad.
 
@@ -227,7 +227,7 @@ There's a lot of snuffling. It's the dogs. They're doing the seaweed.
 
 * * *
 
-They come back in at ten.
+Mau and Makima-san come back in at ten.
 
 They're holding hands. She's got his shirt on. He hasn't got one. They've got that look, as if somebody had taken them out, and shaken them, and hung them in the sun. They stop, at the end of the sofa. There's a blanket with two heads sticking out of it; there's a crisp on Tiramisu. Everyone's as good as gold. They've all got their eyes on the screen.
 
@@ -295,7 +295,7 @@ No one knows. They'd none of them been listening. They go all the way back to th
 
 * * *
 
-She wakes up in the night, and she doesn't know what for.
+Kobeni wakes up in the night, and she doesn't know what for.
 
 It's the bed. It's nine feet. There's somebody's hair in her mouth. They've left the door open, for the dogs; there's a bit of light, from the lamp on the stairs. She'd dusted, today. She'd given the fish its dinner.
 
@@ -303,7 +303,7 @@ She goes through it. Is it the stove? She's got four colours of pencil. She's do
 
 She puts out her foot till it meets somebody.
 
-She can hear Makima-san. She's whispering, on the other side. She isn't talking to him; he's asleep, you can tell by the weight of it. She's got her ear down where she has it, and her hand spread out. She's saying it over, very fast, with no breath in it, as you do when there's a thing that you've got to remember.
+She can hear Makima-san. She's whispering, on the other side. She isn't talking to Mau; he's asleep, you can tell by the weight of it. She's got her ear down where she has it, and her hand spread out. She's saying it over, very fast, with no breath in it, as you do when there's a thing that you've got to remember.
 
 “—and there's the six in the station, and there's three on the roof. There's Beru for the stairs. He's in the window. She'll be in the gloves. If it's the floor, then he'll go through the floor, and he'll have the lot of us out of there before I can, he'll do it without *thinking*. He'd not even look to see if he'd got his own—” It's stopped. It goes back. “There's the six,” says Makima-san. “There's three on the roof.” ᴹᵏ
 

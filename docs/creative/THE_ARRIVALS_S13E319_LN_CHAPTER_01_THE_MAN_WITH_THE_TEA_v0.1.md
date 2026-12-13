@@ -11,9 +11,9 @@
 
 * * *
 
-The fish is looking at him.
+The goldfish is looking at Mau.
 
-It's got a big, calm, orange face. It's right up against the side of the bowl, with its mouth going. Behind that there's a lamp, still on, though it's light; there's rain on three tall windows. Mau's lying on some boards, with his head on a pillow that's about as big as a book. There's an ear in his mouth. It's a rabbit's.
+It's Tuesday morning, and he's slept on the floor of the long room upstairs, next to the smallest of the four beds. The fish has got a big, calm, orange face. It's right up against the side of the bowl, with its mouth going. Behind that there's a lamp, still on, though it's light; there's rain on three tall windows. Mau's lying on some boards, with his head on a pillow that's about as big as a book. There's an ear in his mouth. It's a rabbit's.
 
 “I love you,” says Makima. She's behind him. She's got one arm over, and it's gone stiff. ᴹᵏ
 
@@ -29,21 +29,21 @@ They don't get up. It's a good while since there's been a morning that he didn't
 
 “He's rung,” says Makima. ᴹᵏ
 
-She means the shadow. It's hardly a voice. It's a long, long way off, it's like a spoon being tapped on the other side of a mountain. They lie there, and listen to it. It had landed. There was a man with a moustache at the barrier, in a suit that he'd been married in, and there was a lady who'd brought a *coat*. They'd got a piece of cardboard, and they'd written her name on it, and put two *n*s. She had walked up and down in front of that. She'd told them about the cow. She'd had it explained to her what a clock was for; and she said that she'd got a dog, and its name was Ear, and there was a real one.
+She means the soldier who'd gone to Germany with Hanne. It's hardly a voice. It's a long, long way off, it's like a spoon being tapped on the other side of a mountain. They lie there, and listen to it. The plane had landed. There was a man with a moustache at the barrier, in a suit that he'd been married in, and there was a lady who'd brought a *coat*. They'd got a piece of cardboard, and they'd written her name on it, and put two *n*s. Hanne had walked up and down in front of that. She'd told them about the cow. She'd had it explained to her what a clock was for; and she said that she'd got a dog, and its name was Ear, and there was a real one.
 
 The husband had wept, in the car park. He'd had to let his wife drive.
 
 **It is a small house,** says the soldier. He's never made a speech before. **There is a window. I have stood in front of it. One sees the farm.** He stops for some time. **She does not snore.**
 
-Makima's put her face into Mau's shoulder blades. It's getting wet there.
+There's something running into the rabbit. It's a moment before Mau finds out that it's him. Makima can feel it, all down her front. She doesn't say anything; she isn't sure what it is that you say. She puts her face between his shoulder blades, and holds on to him round the middle, as you'd hold a ladder for somebody.
 
-“That's one,” says Makima. ᴹᵏ
+“That's one,” says Makima. It's a number. It's the best that she can do for him. ᴹᵏ
 
 “That's one,” says Mau. ᴹ
 
 * * *
 
-Nobody's touched the beds.
+Nobody's touched the children's beds.
 
 Kobeni had got up, and had stood in the middle of the floor with a pillowcase. She'd looked at it. She'd looked at those cards, on their bits of string.
 
@@ -71,9 +71,9 @@ It's when they're putting their shoes on that the telephone goes. Makima takes i
 
 * * *
 
-There's a carpet up here. You can't hear your own feet.
+On the ninth floor there's a carpet. You can't hear your own feet.
 
-It's a corner room. It's got the moat on one side, and the rain running down it. There's a picture of a heron. He's behind a desk that's as wide as a bed; he's got a nice clean blotter, and an in-tray, and an out-tray. He's about sixty-five. He's got a cardigan on, under his jacket, that somebody had knitted for him. There's a girl just setting down a cup. It's green. It's got a stalk floating, bolt upright. That's lucky.
+It's where the man at the top of the Ministry has his office. He's the one who'd known about the bus, and had let it through. It's a corner room. It's got the moat on one side, and the rain running down it. There's a picture of a heron. He's behind a desk that's as wide as a bed; he's got a nice clean blotter, and an in-tray, and an out-tray. He's about sixty-five. He's got a cardigan on, under his jacket, that somebody had knitted for him. There's a girl just setting down a cup. It's green. It's got a stalk floating, bolt upright. That's lucky.
 
 Mau has known him for months. He knows that he's bad with stairs. He'd never thought of him as anyone in particular. He'd been a light on at the top of the building.
 
@@ -133,6 +133,8 @@ It's a long time before there's any noise at all. The man's looking at the tray.
 
 “*All* of it?” says Himeno. ᴴⁱ
 
+They're back on the third floor, in Makima's office, with the whole Division. She's got a paper from the man upstairs, and it's an order.
+
 “The whole city. It's from midnight. It's the police, and the trains, and the gas. It's all seven divisions. He's put that there's to be no reference upwards till I say that it's done.” She's laid it on the green sofa, and they're all standing round to look. It's got nine seals. The last one's crooked. “He didn't ask what I wanted it for,” says Makima. “I'd got an answer ready. I was quite disappointed.” ᴹᵏ
 
 “What *do* you want it for?” says Kishibe. ᴷⁱ
@@ -143,7 +145,7 @@ She doesn't say anything straight off. She's gone round to her own side of the d
 
 “You tell me yours first,” says Makima. ᴹᵏ
 
-He takes out his flask. He gives it a shake; and he puts it away again without having any.
+Kishibe takes out his flask. He gives it a shake; and he puts it away again without having any.
 
 “I've had it from four people,” says Kishibe. “There's a barman; there's a Russian who owes me a tooth. There's a fellow who does passports. They don't know each other. They've all said it the same way. It's *together*. It's everyone that's left. There's the lot from Macau, they've got thirty or forty that've never worked with another soul, and they're sharing taxis. There's your governments. That old woman with the plaits, she's been *seen*, she was having soup at Ueno. They've stopped trying to work out what it is that you've got.” He looks at the small table, and away. “They reckon there's only one of it. They saw on Friday that it'd go round seven doors. So they're going to come through the one, all at once, and see how many it takes to get somebody to the back of the shop.” ᴷⁱ
 
@@ -167,9 +169,9 @@ It's a department store. It's the Sunrise, at Ikebukuro, by the west gate; every
 
 “There's one way in off the road,” says Makima, “and there's one through the station. I'm going to have the station closed. I'll have the whole block, from six in the morning, for a gas leak. It's got very big windows, on the ground floor. They do them up at Christmas.” She's running her nail along the front. “I should think that you could see somebody in those from right across the street.” ᴹᵏ
 
-Nobody says *who*.
+She means that they'll want bait. Nobody says *who*.
 
-They don't look at him. It's only that they've all stopped looking anywhere else.
+They don't look at Denji. It's only that they've all stopped looking anywhere else.
 
 He's right down at the end of the wall. He's got his hands in the pouch of that top. He's had a cold, and his nose is red. He's been reading the plan, upside down; his lips were moving.
 
@@ -227,13 +229,13 @@ Makima's sitting with her chin on her hand. She's been watching the one, and the
 
 **What's he want it for?**
 
-He goes and has a look. There's all that scribble. It's quite tidy, these days. He can read every word, if he cares to; it's in capitals. *HE LOOKS AFTER 5 THINGS.* There's a list. There's a line ruled under it, and there's a question mark. It's only been there since last night. He hasn't got any further.
+He goes and has a look. It's the notebook. There's all that scribble. It's quite tidy, these days. He can read every word, if he cares to; it's in capitals. *HE LOOKS AFTER 5 THINGS.* There's a list. There's a line ruled under it, and there's a question mark. It's only been there since last night. He hasn't got any further.
 
 **I don't think he knows yet,** says Mau. ᴹ
 
 * * *
 
-They're home by eight. They've got wet through, the three of them; it goes round him.
+They're home by eight. The three women have got wet through; the rain goes round Mau.
 
 She'd said that he'd be shut at nine, and she meant it. She's hung the card out. There's soup. Himeno has been teaching Kobeni to smoke a pencil. Beru's reading to the dogs. It's the one with the trains in it, where the husband finds out; he does all the voices, and the old one's crying. The wind's getting round the corner of the house, and leaning on it. There's a person's hand in Mau's pocket, and it's been there since the soup; he's not sure whose.
 
@@ -249,7 +251,7 @@ It gets him somewhere soft. He takes hold of her foot. It's got one of his own s
 
 He can feel Makima looking at him. She's on the arm of the sofa, behind, with her knees on either side of his neck. She's had her fingers in his hair for the past ten minutes; she's going round, and round. She's been so quiet since they came down from there.
 
-“You could have let me,” she says. It's low. It's only meant for him, but there's nobody here that she minds. “I'd got him in my hand. You gave him some *string*.” ᴹᵏ
+“You could have let me,” she says. It's low. It's only meant for him, but there's nobody here that she minds. She means the man with the tea. “I'd got him in my hand. You gave him some *string*.” ᴹᵏ
 
 “I know.” ᴹ
 
@@ -275,11 +277,11 @@ She kisses that. She can't get at it. She kisses where it'd be.
 
 * * *
 
-At Ikebukuro it's gone eleven. They've put the lights down.
+At Ikebukuro, in the department store, it's gone eleven, and they've put the lights down.
 
 There are posters in all the doors. *THANK YOU FOR FORTY YEARS. SEE YOU IN NOVEMBER!* The night man's done his round. He's been up as far as Bedding, and he's had a sit-down on one. He goes along the ground floor, with his torch, between the scarves and the gloves; and it goes over them, one after another, in their autumn coats, with their hands held out.
 
-There are a lot of dummies. He'd never really noticed. They must have brought up some old ones, from the store. He says good night to them. He always does. It's a bit of a joke.
+There are a lot of shop dummies. He'd never really noticed. They must have brought up some old ones, from the store. He says good night to them. He always does. It's a bit of a joke.
 
 There's a tall one in the stairwell, as well, that he can't see; it's in armour. It had been put there at ten. It's been told to look for a heart, and it's gone over every floor, twice. There isn't one in the building but his.
 

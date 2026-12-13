@@ -11,15 +11,15 @@
 
 * * *
 
-She's got a speech.
+Himeno's got a speech.
 
-It's a good one. She's been at it since Wednesday. It starts with the pan. It goes on from there, by way of the weather, to a short bit about how she's a grown woman, with her own key, and there's a joke in the middle; and she comes out of that looking very relaxed, and says it. She's done it to the mirror. She's done it to the shelf.
+She's in her room, with the yellow door shut, waiting for Mau, and she's going through it. It's a good one. She's been at it since Wednesday. It starts with the pan. It goes on from there, by way of the weather, to a short bit about how she's a grown woman, with her own key, and there's a joke in the middle; and she comes out of that looking very relaxed, and says it. She's done it to the mirror. She's done it to the shelf.
 
 There's a knock.
 
 “It's open,” says Himeno. It comes out of her like a kettle. ᴴⁱ
 
-He's got a screwdriver. He's in a white shirt, done up to the neck; somebody's combed his hair. He looks as if he'd come about the insurance. He shuts the door behind him, with his back, and it clicks, and he doesn't come any further. There isn't a lot of further. It's a narrow room. There's the bed down one side, and a chair, and there's the window, with the rain going across it. She's got one lamp.
+It's Mau. He's got a screwdriver. He's in a white shirt, done up to the neck; somebody's combed his hair. He looks as if he'd come about the insurance. He shuts the door behind him, with his back, and it clicks, and he doesn't come any further. There isn't a lot of further. It's a narrow room. There's the bed down one side, and a chair, and there's the window, with the rain going across it. She's got one lamp.
 
 “I've come about the shelf,” says Mau. ᴹ
 

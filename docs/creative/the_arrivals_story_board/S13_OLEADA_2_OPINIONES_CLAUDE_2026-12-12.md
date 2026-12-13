@@ -661,3 +661,25 @@ Hecho en #55 (ya habían fumado juntas en mayo, corregido), #56 y #57.
 **Escrito (mar 16 y mié 17 sep, #60 y #61).** Decisiones de Claude que Mauri todavía no ha visto: las tres etiquetas en la charola; la tienda de Ikebukuro para el sábado 20; que Mau y Makima vieran a Quanxi y a las cuatro en el camión antes de la pelea (no hablaron). Para jueves 18 y viernes 19: Santa, Reze, el viejo del limonero, la peli en el sofá (Himeno y Kobeni se encariñan), la última noche.
 
 **Escrito (jue 18 y vie 19 sep, #62 y #63).** Con esto se acaba la semana de antes. Sigue el asalto, sábado 20 (3 capítulos hasta que se llevan a Mau). Antes de escribirlo conviene repasar con Mauri: quién se precipita y hace que Mau tenga que mover a todos, y qué se ve de Quanxi contra Igris.
+
+## Ronda 30: el asalto, y qué viene para darle pelea a Mau (Mauri, 2026-12-13)
+
+> (quién se precipita: Denji se sale de la vitrina por el viejo del limonero) "me gusto"
+
+> (Igris le gana a Quanxi sin matarla) "si pero tendria cuidado es hybrid y que el no tal ves le salga apra sacar info pq makima esta en el lugar donde van a mandar a los que makima quiere"
+
+> (lo que Quanxi le preguntó a Kishibe) "no se que pregunto y me gustaria mantener un poco la escena de makima es listening si queda sino ni modo"
+
+> "oye una duda si traemos lo de sung traeriamos a todo los monarcas los rulers y asi apra meterle mas pelea a mau o no? ahorita que lo pense y las cs podemos crear mas special grades y todo osea podemos nacer lso de los desastres naturales y todo y si que se sieta la equivalencia es de que gojo contra ellos pero si dan presion o que tenias tu en mente"
+
+**Fijado para el sábado 20:**
+- Denji se sale de la vitrina por el viejo; eso obliga a Mau a moverlos a todos.
+- Igris le gana a Quanxi. No la mata por información, no por piedad, y porque es híbrida y regresaría. Makima está en el lugar a donde van a mandar a los que ella escoja.
+
+**Propuestas de Claude (pendientes):**
+- **"She's listening".** Kishibe le habla a Quanxi en voz alta de cualquier cosa y le enseña un papel escrito. Mau lo alcanza a leer. Va antes de la pelea con Igris.
+- **Quanxi y el minuto:** Igris la tiene vencida cuando se abre el Infierno, y queda suelta en los veinte minutos. En el minuto Mau la perdona y la manda a la celda.
+- **Monarcas y Rulers: no en Reality.** Son de la Casa; los Rulers ya están reservados para la oferta de la Copa al regreso. Si aparecen, rompen el muro de la memoria antes de tiempo. Cuando toquen el maná y los dungeons (orden fijado el 7 de diciembre), que haya equivalentes nacidos de este mundo, no las mismas personas.
+- **Maldiciones de grado especial: sí, y pronto.** Un Devil nace del miedo; una maldición nace del duelo y del rencor. La de un desastre no es el miedo al temblor, es lo que se quedó en la gente después (Kobe, enero de 1995). No copiar a Jogo, Hanami y compañía: hacer las propias.
+- **La primera nace de Ikebukuro**, de lo que la gente va a ver y perder ese día. O sea, de Mau.
+- **De dónde sale la presión.** No de ganarle a Mau. Makima no puede ver maldiciones, solo por los ojos de él. Cuando él quede sin CE, ella se queda ciega a ellas y solo Himeno las ve. Ahí, en el reposo, la amenaza es para los suyos.

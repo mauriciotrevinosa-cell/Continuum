@@ -791,3 +791,18 @@ Aplicado en #67 y #69.
 | 44–50 | Deja de reírse |
 | 50–56 | El Purple se comprime y baja sobre los seiscientos, con nieve |
 | 56–60 | La ciudad se levanta; la navaja al brazo; Reze; la última piedra |
+
+## Ronda 37: no se entiende (Mauri, 2026-12-13). Pesa sobre todo el V90
+
+> "oye ando leyendo y como que te mueves muy rapido te brincas y me estoy perdiendo osea de la nada lelga una hoja hablan muy causal y luego hablas de nueve en otra parte y siento que no se puedo estar mal pero me estoy perdiendo constantemente comoe que estas queriendo contar treinta cosas a la ves y cortas y brinca sy no muestras el follow up en uno dices que va ir por un folder luego ya estamos ene l tercer piso y asi y makima muestra mucha compacion con los demas osea lo de los ninos y todo y siento que deja de ser makima y siento que si esto sucedio muy temprnao en los caps estan todos con el mismo problema estan como que comprimidos y esta ahciendo que brinques a trienta lugares y se peirda el hilo como makima consiguio lo del nuemor de hong kong o solo fue par aver que ya sabian paq dije que debiamos agregar que ya saben del underground y si es un club que lit controlan a todos los que entran y asi como no se enteraron que ella no es aparte ahi no usan de que monedas de oro como en john wick osea nos e si nada ams no estoy leyendo bien o no se esta entendiendo"
+> "y lo de hong kong fue un ejemplo facil hay mas de lo que ya lei y en lo que no eh leido"
+
+**Tiene razón; es de Claude.** El estilo cambió en el #28 ("más suelto y chistoso") y desde ahí casi todo está así. Qué falla, revisado en #31, #32 y #33:
+1. La escena empieza sin decir quién, dónde ni de qué hablan ("She put a thousand yen on it"; "It comes in a good envelope"; "There are nine", que son nueve asesinos).
+2. Se dice "he/she/it" sin nombre cuando hay varias personas.
+3. Se planta algo y la siguiente escena ya está en otro lado (va por el folder, y aparece con él en el tercer piso).
+4. Demasiados lugares por capítulo (#31 tenía ocho).
+5. Cosas del mundo que nadie explica: cómo apostó Makima en un club cerrado que cobra con monedas de oro.
+6. Makima compasiva con extraños. Ella solo quiere a Mau, y a Kobeni y Himeno. Por los niños no siente nada: le da coraje la casilla vacía, porque fue la suya, y lo demás lo hace porque Mau lo quiere. Revisar sobre todo #57, #58 y #59.
+
+**Muestra para que la apruebe antes de tocar nada:** [S13_V90_31_FOUR_MUESTRA_CLARIDAD_2026-12-13.md](S13_V90_31_FOUR_MUESTRA_CLARIDAD_2026-12-13.md). Si le gusta, se reescribe del #28 al #71 con esas reglas, y se repasa del #13 al #27. La pelea se espera.

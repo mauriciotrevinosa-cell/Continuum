@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 61
+**Chapter files:** 63
 
 ## Reading order
 
@@ -71,3 +71,5 @@
 | 59 | S13E318 | Purpose | `THE_ARRIVALS_S13E318_LN_CHAPTER_02_PURPOSE_v0.1.md` |
 | 60 | S13E319 | The Man with the Tea | `THE_ARRIVALS_S13E319_LN_CHAPTER_01_THE_MAN_WITH_THE_TEA_v0.1.md` |
 | 61 | S13E320 | Ding | `THE_ARRIVALS_S13E320_LN_CHAPTER_01_DING_v0.1.md` |
+| 62 | S13E321 | The Rest of the Film | `THE_ARRIVALS_S13E321_LN_CHAPTER_01_THE_REST_OF_THE_FILM_v0.1.md` |
+| 63 | S13E322 | A Table for Nine | `THE_ARRIVALS_S13E322_LN_CHAPTER_01_A_TABLE_FOR_NINE_v0.1.md` |

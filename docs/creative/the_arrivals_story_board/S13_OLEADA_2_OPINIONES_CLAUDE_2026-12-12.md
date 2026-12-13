@@ -659,3 +659,5 @@ Hecho en #55 (ya habían fumado juntas en mayo, corregido), #56 y #57.
 **Escrito (lun 15 sep, #58 y #59).** Hilos para la semana: el contrato con Hell ya está pagado y nadie lo ha pedido; la Santa de verdad anda suelta; el gobierno japonés lo permitió; el funcionario alemán quedó hecho muñeco.
 
 **Escrito (mar 16 y mié 17 sep, #60 y #61).** Decisiones de Claude que Mauri todavía no ha visto: las tres etiquetas en la charola; la tienda de Ikebukuro para el sábado 20; que Mau y Makima vieran a Quanxi y a las cuatro en el camión antes de la pelea (no hablaron). Para jueves 18 y viernes 19: Santa, Reze, el viejo del limonero, la peli en el sofá (Himeno y Kobeni se encariñan), la última noche.
+
+**Escrito (jue 18 y vie 19 sep, #62 y #63).** Con esto se acaba la semana de antes. Sigue el asalto, sábado 20 (3 capítulos hasta que se llevan a Mau). Antes de escribirlo conviene repasar con Mauri: quién se precipita y hace que Mau tenga que mover a todos, y qué se ve de Quanxi contra Igris.

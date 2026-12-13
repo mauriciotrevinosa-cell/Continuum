@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 66
+**Chapter files:** 68
 
 ## Reading order
 
@@ -76,3 +76,5 @@
 | 64 | S13E323 | She's Listening | `THE_ARRIVALS_S13E323_LN_CHAPTER_01_SHES_LISTENING_v0.1.md` |
 | 65 | S13E323 | Too Many | `THE_ARRIVALS_S13E323_LN_CHAPTER_02_TOO_MANY_v0.1.md` |
 | 66 | S13E323 | Eight | `THE_ARRIVALS_S13E323_LN_CHAPTER_03_EIGHT_v0.1.md` |
+| 67 | S13E324 | The Marunouchi Line | `THE_ARRIVALS_S13E324_LN_CHAPTER_01_THE_MARUNOUCHI_LINE_v0.1.md` |
+| 68 | S13E324 | Four Minutes | `THE_ARRIVALS_S13E324_LN_CHAPTER_02_FOUR_MINUTES_v0.1.md` |

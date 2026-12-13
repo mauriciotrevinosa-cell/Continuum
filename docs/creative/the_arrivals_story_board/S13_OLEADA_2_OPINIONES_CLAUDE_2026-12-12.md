@@ -691,3 +691,11 @@ Hecho en #55 (ya habían fumado juntas en mayo, corregido), #56 y #57.
 **Fijado:** los Monarcas y los Rulers de la Casa no entran a Reality. Este mundo hace los suyos, nuevos, como su propia defensa contra Mau. Entran cuando toque el maná (orden del 7 de diciembre). Las maldiciones de grado especial quedaron sin objeción; falta platicarlas.
 
 **Escrito (sáb 20 sep, #64–#66).** Sigue: los veinte minutos sin Mau (de las 11:54 a las 12:14), el Infierno y Darkness, el regreso.
+
+## Ronda 32 (Mauri, 2026-12-13)
+
+> "si solo cuando comiences lo de mau en hell y todo y mi duda si se muestra la preocupacion de makima o no? osea sua taque de panico comienza y todo pq pues el amor de su vida y su igual acaba ser amndado al lugar que detesta y sabe lo que hay ahi y tmb las reacciones de kobeni y himeno"
+
+**Hecho:** #66 ampliado (lo que ella sabe de ese lugar, "It was meant to be two", Himeno y Kobeni se quiebran). #67 va alternando el Infierno y el vagón, para que su miedo esté mientras él está allá. #68, la calle.
+
+**Escrito (#67–#68).** Sigue: la salida de Mau en la página, el Hell Devil, los lentes, la pregunta a Kishibe. Ahí toca preguntarle a Mauri por el EPUB.

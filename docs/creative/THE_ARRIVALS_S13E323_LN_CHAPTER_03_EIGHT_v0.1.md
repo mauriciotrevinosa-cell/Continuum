@@ -123,6 +123,20 @@ She can hear her own heart. There's just the one.
 
 * * *
 
+She knows that place.
+
+She could draw it. She's never told him; she'd seen it go by in his head, that grass, and all those flowers, and he'd thought, *somebody ought to cut that*. He thinks that it's a field.
+
+You don't get born there. You come to. There's no weather, and there isn't a night. It's all got its back to you. You go about, and go about, with your hand held out; and everything that you get hold of is frightened of you, or else it's hungry, and she'd thought for a very long time that those were the only two there were. There's nobody down there who's ever asked anyone how they slept. You die, after a bit. You don't remember it. You only remember the last thing that you heard. And she'd got out. She'd had a pair of hands, and a name, and there'd been rain. She'd sworn that she wouldn't so much as think of it again; and she never has, not out loud, not to him. She'd said once that she didn't care for doors.
+
+It's the one place. It's the one place, in all of everywhere, that she'd have given her eyes not to have him see.
+
+She'd had the whole world to go through. She'd looked for such a time. She'd had ministers, and she'd had wolves; she'd had them by the thousand, looking up. And there was a person who'd come in with his hands in his pockets, and put them round a cup, and looked *across*. He's just her height. That's all. There's never been another. He does her shoes up, and he's as big as she is. She'd thought: *oh. It's two. It was meant to be two, the whole time.*
+
+They've put him there. He hasn't even got a coat.
+
+* * *
+
 There's something the matter with the corner.
 
 It's Beru. He's in the shadow of the door. He must have got that far. He's got half of him out, he's got three hands on the wall; he's reaching for her. His mouth's open. He's perfectly black. He's as still as a thing on a church. There's a tear, halfway down. It's stopped there.
@@ -209,9 +223,17 @@ There's a whoop. It's like a drain. She's arched right up off the floor, she's g
 
 “—and the vicar says,” croaks Himeno, “*it wasn't the bloody* parrot.” ᴴⁱ
 
+She's crawling. Aki's trying to hold her down. She's got sick on her chin. She gets there; she gets an arm round the one, and an arm round the other, and she pulls them in on top of her, with a bang of heads. Nobody says anything. She's got her hand on the back of Makima's neck. It's where she'd put it, if it was the other way about.
+
+“He *kissed* me,” says Himeno, into somebody's collar. Her teeth are going. “On the top of the head. Like a bloody *uncle*. He said that you'd be frightened, and I was to be, he said I'd got to be—” She can't get it. It's gone down the wrong way. It's coming out of her in great ugly lumps. “He *knew*,” she says. “He'd got it all worked out. He was going round like a man who's locking up.” ᴴⁱ
+
+“He's keeping his gloves on the radiator,” says Kobeni. Her voice is as small as a pin. She's looking straight in front of her. “He put them there this morning. He said that they'd be warm for when he got in.” She has to stop. Her face is all screwed up, like a paper bag. She's got no hand free to cover it. “He wouldn't have put them there,” says Kobeni, “if he, he *wouldn't*—” ᴷᵒ
+
+And it's that. It's the gloves. She's been so good. She's been as steady as a table; and she goes, all at once, with her mouth wide open, like a child that's lost in a shop. Makima's got hold of her. She doesn't know how she came to. She's got one of them in each arm, and she's holding on so hard that there'll be marks, and she's saying it, into the top of that yellow hat, and that terrible hair. She's saying, “*Go on*. Go on. Go on.” It's for all three of them. ᴹᵏ
+
 * * *
 
-No one laughs. They're all making some sort of a noise.
+Nobody else is looking. They've found other things to look at.
 
 It's three minutes to twelve. There's a clock, on the wall, that she'd had put up.
 

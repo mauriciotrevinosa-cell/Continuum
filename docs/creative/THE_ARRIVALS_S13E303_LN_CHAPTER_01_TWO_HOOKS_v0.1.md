@@ -159,7 +159,7 @@ But she's breathed. She's got her forehead down on her knees, and all her hair's
 
 He puts his hand on the back of her neck. It's only to be company. It's warm from the sun. He feels her go still.
 
-She doesn't look up. She's got her eyes shut; and in there, at the end of that long white road, there's the line of light, under the door. It's no wider than it was. There's the other thing, though. It's that slow, sweet pull, that isn't blue. It goes right through her, and it fetches up in the palm of his hand; and behind the glass, in the kitchen, with a knife in a watermelon, Makima has stopped humming.
+She doesn't look up. She's got her eyes shut. He has a look at that small patch, behind her forehead, since he's there; he looks at it every day. It hasn't changed since Wednesday. There's the other thing, though. It's that slow, sweet pull, that isn't blue. It goes right through her, and it fetches up in the palm of his hand; and behind the glass, in the kitchen, with a knife in a watermelon, Makima has stopped humming.
 
 It's a question. They're all three listening to it.
 

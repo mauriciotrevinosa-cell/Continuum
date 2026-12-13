@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 69
 **Source episode:** S13E325
-**Continuity state:** Saturday 20 September, day two hundred and nine, from ten past twelve to fourteen minutes past. Hell. There's blue at the top, and there's red on the floor, and he's bringing the two of them together with everywhere in between. It goes in beats. It's all got to go through his head, and his head won't have it; it burns, and he mends it, and it burns. He loses things. He loses *Thursday*, and the word for what you boil water in. They come back. There's one that he won't let go of, to see if it would. Something in the dark watches him do it. When it gives, he finds that he's holding the light on for nine hundred people, and he doesn't look for the switch.
+**Continuity state:** Saturday 20 September, day two hundred and nine, from ten past twelve to fourteen minutes past. Hell. There's blue at the top, and there's red on the floor, and he's bringing the two of them together with everywhere in between. It goes in beats. It's all got to go through his head, and his head won't have it; it burns, and he mends it, and it burns. He loses things. He loses *Thursday*, and the word for what you boil water in. They come back. There's one that he won't let go of, to see if it would. Something in the dark watches him do it. When it gives, he finds that he's holding the light on for thousands of people, and he doesn't look for the switch.
 
 *When: Saturday, September 20, 1997, from 12.10 to 12.14, for anybody who was in Ikebukuro. He couldn't have told you.*
 
@@ -137,7 +137,7 @@ He puts his shoulder in.
 
 And that's when he feels his soldiers.
 
-They're where he left them, up in Tokyo. They're in a lorry, and they're on a roof. There's one on a stair. There's one with his foot on the sill of an empty shop, who's never got any further. They're as hard as nails, and as black as a grate; and there's the bit of him in each, that's always in there. It had been cut off, and it hadn't gone out. It's like a pilot light. It's smelled the gas. It's turned round. There are nine hundred of them, in the dark, and they've all of them lifted up their heads.
+They're where he left them, up in Tokyo. They're in a lorry, and they're on a roof. There's one on a stair. There's one with his foot on the sill of an empty shop, who's never got any further. They're as hard as nails, and as black as a grate; and there's the bit of him in each, that's always in there. It had been cut off, and it hadn't gone out. It's like a pilot light. It's smelled the gas. It's turned round. There are thousands of them, in the dark, and they've all of them lifted up their heads.
 
 It's the Monarch's Domain. He's always put it out, after. It's only good manners. It's a thing that he does when there's a fight on: it's like running all the taps. He spreads it out under them, and they're half as strong again, and their eyes go; and then it's over, and he'd go round the house, and turn off the lamps. You don't leave them burning for nobody.
 

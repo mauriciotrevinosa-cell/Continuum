@@ -37,7 +37,7 @@ He puts her through a shadow, and she's gone. There's a soldier standing where s
 
 It's twenty to eight. Kobeni's down in the street, seeing off the last of the neighbours. They've been told that it's a gas leak, and she's got the last of the cats.
 
-It's gone like a dream. There's not a soul, for six streets. There's washing, gone in; there are bicycles in rows. There are yellow notices, flapping. There's a policeman at each of the corners, with his back turned, and a flask. She's at the east gate, at a trestle table, with a whistle. She's got a hard hat on; it's Aki's. It comes down to her eyebrows. She's ticking off a lady with a budgerigar.
+It's gone like a dream. There's not a soul, for six streets. There's washing, gone in; there are bicycles in rows. There are yellow notices, flapping. There's a policeman at each of the corners, with his back turned, and a flask. Those are the ones from Toshima. There isn't anybody in them; there's a soldier under every one, waiting. Kobeni's been told. She's nodded to each of them, as she went by, and said that it was a nice morning. She'd said that she didn't like to hurt their feelings. She's at the east gate, at a trestle table, with a whistle. She's got a hard hat on; it's Aki's. It comes down to her eyebrows. She's ticking off a lady with a budgerigar.
 
 “It's only until tea time,” says Kobeni. “There'll be a lot of soot.” ᴷᵒ
 
@@ -99,7 +99,17 @@ It's a quarter past eleven. Three lots of killers have come in at that door.
 
 There were some men from an embassy. They'd brought a Devil in a horsebox. It's gone back to its stable. There's been a great deal of glass. There's forty-one that he's killed; there are twenty-two on Makima's chairs. She's run out of sugar.
 
-It's going too *well*. He's been thinking it for half an hour. He's had his hand on that cold place, the whole morning, as you might have your hand on a dog. It hasn't stirred. There's Santa Claus's old man, in his good coat, a long way over, on the top of a bus; he's got his white beard, and he's looking at the shops. Mau can have him whenever he likes. Aki's lot have got two men on the stairs of it.
+It's going too *well*. He's been thinking it for half an hour. He's had his hand on that cold place, the whole morning, as you might have your hand on a dog. It hasn't stirred. There's Santa Claus's old man, in his good coat, a long way over, on the top of a bus; he's got his white beard, and he's looking at the shops.
+
+And there's somebody sitting next to him.
+
+Mau's had her since ten past six. She'd come in from Hong Kong, on the first plane. He'd had her the moment that she crossed the coast: it's a woman of about thirty, with a seat by the aisle, and a heart that goes along quite nicely; she's got grey suede gloves on, and purple hair, and it grows out of her head. She'd had the fruit salad. She's got every string that there is wound round the one wrist, like a bracelet. She'd taken a taxi. She's on the top deck of a number 93, now, with her chin on the rail, eating a peach.
+
+**I could do it from here,** he'd said. ᴹ
+
+**I know that you could,** Makima had said. **And then it's been paid for, and there's nobody to say what it's for. It'd be lying about for ever. You'd never know whose floor it was under.** She'd been quite gentle about it. **She's got to send for it. Let her. You're on the roof. And the second that she's said it, you can have her.** ᴹᵏ
+
+So he's waiting. He's had to sit on his hands. He keeps on thinking about a shoelace.
 
 “She's not *ready*,” says Mau, to the train. ᴹ
 
@@ -207,7 +217,7 @@ Igris has got four of his own with him. They're good. They're knights; they'd co
 
 She's at the other end. She's got her back to them. She's putting it away. There's a wind, it's only now getting there, and it lifts all the stockings off the rail; and four helmets go *clang*, and *clang*, along the parquet.
 
-“*Oh*,” says Mau, on the roof. He's sat up. ᴹ
+“*Oh*,” says Mau, on the roof. He's sat up. He's forgotten the bus. ᴹ
 
 They don't stay down. They're getting on to their knees, they're feeling about for their heads. But she hasn't waited. She's got the second one out. She's gone for Igris's neck, there's no more to see of her than a crease in the air.
 
@@ -219,7 +229,7 @@ He's been told: *she's wanted. She's to be able to talk.* He's never liked it wh
 
 She leaves the sword in his hand. She's got another.
 
-He doesn't see all of it, Mau, up there, and there isn't much that he doesn't see. He has to keep going back. They're so *fast*. There's a pillar goes; there's a row of counters opens up like a zip. She's running along the side of the wall. She's throwing him things: there's a till, and there's a whole glass case of umbrellas. She's got no pattern at all. She's fought for such a time that she's worn it all away, there's just what works. He lets her come. He's as still as a church, and he's always turned the right way round. He's got the one blade, and it's as long as she is; he moves that about as much as you'd move a pen. And it's there. It's there, and it's there. It's a noise like a lot of bells being thrown down a stair.
+There's nobody else in Tokyo who could have told you what happened. Mau gets all of it, up there, every inch of it, and he wouldn't have missed it for the world. He's let everything else go by. They're so *fast*. There's a pillar goes; there's a row of counters opens up like a zip. She's running along the side of the wall. She's throwing him things: there's a till, and there's a whole glass case of umbrellas. She's got no pattern at all. She's fought for such a time that she's worn it all away, there's just what works. He lets her come. He's as still as a church, and he's always turned the right way round. He's got the one blade, and it's as long as she is; he moves that about as much as you'd move a pen. And it's there. It's there, and it's there. It's a noise like a lot of bells being thrown down a stair.
 
 She gets him. It's on the ninth. It's a lovely thing; she's let him break her second, on purpose, and she's come in underneath, with the stump, and put it in him right to the hilt. It's gone in at the armpit, where there's a strap. There's black comes out.
 

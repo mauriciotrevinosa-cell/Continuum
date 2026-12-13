@@ -137,6 +137,8 @@ She knows who that is. He's in Kishibe's folder: an old man in Munich with a whi
 
 He doesn't much want to. He opens the link anyway, and she looks through his eyes.
 
+They aren't quite his own eyes. Munich's a great deal further than he can see. But he's had hold of that string for a fortnight, at the Yokohama end, and if he's careful he can look along it, the way you'd look down a pipe; and he gets whatever's in front of the old man's face.
+
 It's morning, in Munich. There's a park. The old man is sitting on a bench in a good coat, and there's another man just sitting down next to him, with a briefcase. He's about fifty. He's from the German government, and he's had his shoes cleaned.
 
 “My minister agrees with the others,” says the man with the briefcase. He's pretending to read a newspaper. “The thing in Tokyo can't be killed. But it could be moved. We'd like it put somewhere that it can't come back from. I'm told that you know of a place.”

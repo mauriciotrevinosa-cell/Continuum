@@ -145,7 +145,7 @@ It's Beru. He's in the shadow of the door. He must have got that far. He's got h
 
 They'll all be like that. She can see it. It's as clear as day, it's the last thing that she'd had from him. They'd been running. He'd sent them to her; he'd told them to *mind* everybody. There's a man in armour, in an empty shop, with his foot on the sill. There's one in a lorry. There are nine on a roof. There's one standing outside a window, in the dark, on a farm in Germany; he's got a rabbit in his hand, that somebody had passed out to him.
 
-It isn't that he'd put them out. He never would. It's only that there's a bit of him in each, and it comes down to them from wherever he is, like water down a pipe. And it's been cut. He'll have thought that she'd got nine hundred men.
+It isn't that he'd put them out. He never would. It's only that there's a bit of him in each, and it comes down to them from wherever he is, like water down a pipe. And it's been cut. He'll have thought that he'd left her an army.
 
 He hadn't got anything *on*. He'd gone down there in his shirt.
 

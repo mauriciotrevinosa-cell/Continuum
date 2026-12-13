@@ -13,7 +13,7 @@
 
 On Wednesday morning there's another letter, and this one isn't from any government.
 
-The man on the night desk had found it on the mat at twenty to seven, inside the front doors of Public Safety. The doors had been locked. He'd swear on his children that nobody had come in. It isn't stamped. It's a heavy cream envelope, sealed with a blob of black wax, and it's addressed in brown ink. *To the Guardian of Special Division 4, by courtesy of its Head.*
+The man on the night desk had found it on the mat at twenty to seven, inside the front doors of Public Safety. The doors had been locked. He'd swear on his children that nobody had come in. (It was the woman who does the floors. Mau had watched her do it, from his kitchen, with an egg in his hand. She'd had it under the cloth in her bucket; she'd laid it on the mat as she went by with the mop, and she hadn't looked at it. She's been cleaning that hall for nine years. He'd told Makima over the toast; and she'd said to leave her be.) It isn't stamped. It's a heavy cream envelope, sealed with a blob of black wax, and it's addressed in brown ink. *To the Guardian of Special Division 4, by courtesy of its Head.*
 
 At twenty to ten Makima has it on her knee. She's sitting in Mau's lap, in his chair, because there's a fern on hers. Somebody in Records has taken to leaving her ferns. She's slit open everything else in the post, and she's kept this for last.
 
@@ -75,15 +75,35 @@ It was a joke, right up to the last sentence. They both look at it. Until this w
 
 “I'd think so.” ᴹ
 
-“And nobody gets to touch them.” She's got the coin. She's walking it over the backs of her fingers. He'd no idea that she could do that. “I wonder who pays the bill,” she says. ᴹᵏ
+“And nobody gets to touch them.” She's got the coin. She's walking it over the backs of her fingers. She's never shown him that she could do that. “I wonder who pays the bill,” she says. ᴹᵏ
 
-She doesn't seal it. There isn't anywhere to send it. She puts it in the empty envelope that the other came in, and goes down, and lays it on the mat at the front door. She stands looking at it with her arms folded; and Mau, who's got every street in Japan to look at, is looking as well.
+She doesn't seal it. There isn't anywhere to send it. She puts it in the empty envelope that the other came in, and goes down, and lays it on the mat at the front door. She stands looking at it with her arms folded, and Mau stands next to her.
 
-Behind them the telephone rings on the front desk. They look round. It's only for a second, and it's a wrong number.
+Behind them the telephone rings on the front desk. She looks round. It's only for a second, and it's a wrong number.
 
-When they turn back there's just the mat. The envelope's gone.
+When she turns back there's just the mat. The envelope's gone.
 
 “Oh, that's *good*,” breathes Makima. ᴹᵏ
+
+Mau hadn't looked round. He wouldn't have needed to; he'd have seen it just as well with his back turned. He's got the whole hall, and the street, and everybody's pockets.
+
+**It's the boy with the lunch boxes,** he says, down the link. **He went straight over it. It's up his left sleeve.** ᴹ
+
+There's a lad just going out at the door, with a stack of lacquer trays on his shoulder. He's whistling. He's about seventeen. He brings the noodles up for Records, every day at eleven. He doesn't so much as glance at them.
+
+**It was the telephone that did it,** says Makima. She's enchanted. **They rang it up, so that we'd turn round. How many people is that?** ᴹᵏ
+
+**Four. There's the woman with the mop, and him. There's a man in the box across the road; he's the wrong number. He's just hung up.** He's following it along. The boy's got on his bicycle. At the second set of lights he stops, next to a taxi, with his arm on the sill; and when he goes on again his sleeve's empty. **Now it's the taxi. She's put it in her glove.** ᴹ
+
+Makima's holding on to his arm. She isn't looking at anything in the hall. She's got her eyes half shut, and she's going along the moat with him, in the traffic.
+
+**Shall I stop her?**
+
+**Don't you dare,** says Makima. **They think that nobody's seen. I want to find out where they live.** ᴹᵏ
+
+It goes to a chemist's in Shimbashi, and it goes to a priest. He has it until four o'clock. By then it's in a diplomatic bag, with a lead seal, on an aeroplane going west; and Mau keeps hold of that for as long as he's able, over Korea, and over China, till it gets to where his eyes stop. It goes off the end of them like a ship going over the horizon.
+
+“It's a long way off, then,” says Makima, when he tells her. She's got the gold coin in her fist. “Well. They've had to change hands six times, to get a letter off our doormat. That's a *very* good hotel.” ᴹᵏ
 
 * * *
 
@@ -113,7 +133,7 @@ It comes out on the right. It's mostly teeth and small change. Aki takes one ste
 
 She's talking to Mau. He's holding a ballpoint pen.
 
-A steel ball had been coming at Arai's ear. He'd turned it. It wasn't anything; it was just a thought, with a bit of a pull on it, to one side. It's a thing he does forty times in a morning. There's no light in it. Nobody in this world has ever seen him do it. There's nothing to see, if you haven't got the place in your head to see it with.
+A steel ball had been coming at Arai's ear. He'd turned it. It wasn't anything; it was just a thought, with a bit of a pull on it, to one side. It's a thing he does forty times in a morning. There's no light in it. Nobody in this world has ever seen him do it. To see it, you've got to have cursed energy of your own. He has. Nobody else here does. People in this world haven't even got the part of the brain that it would need.
 
 “What did it look like?” says Mau. ᴹ
 
@@ -121,17 +141,23 @@ A steel ball had been coming at Arai's ear. He'd turned it. It wasn't anything; 
 
 He takes off his glasses to clean them.
 
-He looks. He goes right in, past the eye. There's nothing the matter with that, he saw it made. Behind it, there's a long white road, going back; and at the end there's a room. There's one in everyone. It's been shut up in all of them since there were people. It's dark in Aki. In Arai there's dust on the handle.
+He looks at her brain.
 
-There's a line of light under Himeno's door.
+He can see all of it. He's always been able to; he's had her in front of him since March, and he could draw it for you. The eye's all right. It's behind that. It's at the front, on the right-hand side, a little way in over the eye socket. There's a patch there no bigger than a grain of rice, and the cells in it have changed. They've joined up in a way that they weren't joined up before. There's the very faintest trickle of something going through it.
 
-It wasn't there yesterday. It's as thin as a hair. He watches it, and it doesn't flicker.
+It's cursed energy. It's hers.
+
+It wasn't there yesterday. It wasn't there this morning.
+
+He looks at the other two, to make sure. There's nothing like it in Aki. There's nothing in Arai. He goes through the street outside, and then he goes through Tokyo, eleven million of them, one after another. There isn't a single person who's got one.
+
+There's only one other brain in the world where he's seen that patch, and it's his own. His has got his techniques written in it. Hers is blank, so far. It's only as though somebody had cleared a space.
 
 “It's the heat,” says Aki. “You've not had any water.” ᴬᵏⁱ
 
 “I'll bet that's it,” says Himeno. She's still looking at Mau. ᴴⁱ
 
-He puts his glasses on. He holds his hand out, flat, for her to see. It's a hand. There's some ink on it.
+He puts his glasses on. He holds his hand out, flat, for her to see. It's a hand. It's got a ballpoint in it.
 
 “Tell me, if it happens again,” he says. “Tell me first.” ᴹ
 
@@ -159,23 +185,25 @@ They turn. She's got her hips against the back of him. She does it very correctl
 
 “It was both. Again.” ᴹᵏ
 
-They do a whole bucket. Somewhere in the middle of it he tells her about Himeno: that she'd seen his Blue, when nobody in this world ever has, and that there's something in her head that's switched itself on. Makima had felt him find it, at four o'clock. She's been waiting for him to bring it up. She's got her cheek flat on his back.
+They do a whole bucket. Somewhere in the middle of it he tells her about Himeno: that she'd seen his Blue, when nobody in this world ever has, and that there's a place in her brain that's begun to make cursed energy. Makima had it already. She'd had it at four o'clock, when he did; she'd put down her pen. She's been waiting for him to say it aloud. She's got her cheek flat on his back.
 
 “Does it hurt her?” ᴹᵏ
 
-“No. It's only that something's on.” ᴹ
+“No. She doesn't know that it's there.” ᴹ
 
 “Because of you?” ᴹᵏ
 
-He watches the ball go. He's thought about it all the way home. There hadn't been any of it here. He's looked, he's gone down through six thousand years of them, and there's fear, they've got that, it gets up and walks about. But it all goes the one way. It's never gone bad and pooled in the corners. Nobody's ever had a room to see it from. And then he'd come, and he leaks, he always has; and he'd sat on a sofa with Himeno asleep against his leg.
+He watches the ball go. He's thought about it all the way home.
 
-“I think so,” says Mau. ᴹ
+There'd never been any cursed energy in this world. He'd brought his own, and he's careful with it; with his eyes, he hardly spills a drop. But there'd been those three days in the cell. He couldn't hold it, then. It had come off him in pulses, as big as the country, one after another, and it had gone through everybody in Japan. They'd only felt it as a sort of a shiver. And there'd been two people who'd had it at full strength, because they wouldn't go home; they'd sat for two days on the floor outside that steel door. He's had a look at Kobeni. There's nothing there. But Himeno had been sitting there with an eye that he'd made himself. It had grown back on his wheel, out of his own energy. It must have been taking it in the whole time, like a plant on a windowsill.
+
+“I think so,” says Mau. “I think that it was the cell.” ᴹ
 
 She's thinking. She isn't frightened. She's got her lips on his shirt, between his shoulders, on the second of the four lines. She always knows where they are.
 
-“Will there be anything for her to look *at*?” says Makima. ᴹᵏ
+“Will there be anything for her to look *at*?” says Makima. “Besides you?” ᴹᵏ
 
-It's a good question. He hadn't got that far. He stands there, with the club in his hands and her hands round them, and looks at Tokyo. It's a clear night, and there are eleven million of them. They're tired, and it's the end of August, and a good half are on trains.
+It's a good question. If it had got into Himeno, then it might have got into other people, a little; not enough to see with. Only enough to leak. And he knows what it turns into, when it leaks. He's fought it. It's nearly the only thing that he does remember. He stands there, with the club in his hands and her hands round them, and looks at Tokyo. It's a clear night, and there are eleven million of them. They're tired, and it's the end of August, and a good half are on trains.
 
 “Not yet,” says Mau. ᴹ
 

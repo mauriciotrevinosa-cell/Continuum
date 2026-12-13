@@ -775,3 +775,11 @@ Una **CT** es una técnica maldita, impresa en el cerebro. La **RCT** toma energ
 - **Dónde termina #71 (12:27):** Mau le pregunta a Kishibe "Do you want to see?". Santa está sentada en la orilla de una maceta, esperando, porque él se lo pidió. Quedan unos cincuenta asesinos, unos seiscientos muñecos, dos helicópteros y Denji hincado con lo que queda del viejo.
 - **Cómo funciona lo de Himeno (Mauri, 2026-12-13):** Makima dio la orden una vez, el 27 de mayo, y la orden sigue sola. No tiene que repetirla ni acordarse: duerme, viaja y trabaja, y el corazón sigue (V90 #51 ya lo mostraba). Solo se para si Makima la suelta a propósito. Un susto, un ataque de pánico o que se distraiga no lo paran. Lo que sí le llega a Himeno por la nuca es lo que Makima siente.
 - **La Santa de verdad es la mujer de pelo morado y guantes de gamuza, de treinta años cuando mucho, la que maneja a Tolka (manga; Mauri, 2026-12-13; V90 #65).** La señora de pelo recogido que Mau encontró en agosto en la silla del piso doce (#9, S13E286) también era un muñeco: ahí nada más estaban amarrados los hilos. El viejito es otro. Corrige el choque entre #9 (de mediana edad) y #65–71 (joven).
+
+## Six Eyes, la CE y Himeno (Mauri, 13 dic 2026)
+
+- **Mau ve quién fue.** Nunca hacer desaparecer algo "mientras voltean". Si algo se le va, es porque estaba metido por completo en otra cosa (el avión, el mar, la pelea de Igris), y se dice cuál.
+- **Alcance:** Japón completo, y hasta Macao y Hong Kong. Munich, Paris y Siberia quedan fuera o en la orilla. Por un hilo de Santa alcanza a ver lo que tiene enfrente el muñeco.
+- **Nadie en este mundo tiene dónde hacer energía maldita.** Los únicos son Mau y, desde el 27 de agosto de 1997, Himeno: un pedazo del cerebro que antes no estaba, donde se le está grabando algo. Describirlo tal cual, sin cuartos ni puertas.
+- **Mau no "gotea" CE.** La CE de este mundo viene de los pulsos de la celda.
+- **Si algo lo toca, tiene que estar dicho que él lo dejó.**

@@ -235,11 +235,11 @@ Kobeni's washing up. She's handing things to her left without looking. It's Hime
 
 “There's nothing wrong with it! It's got a *key!*” ᶜ
 
-“No, I don't mean the plan.” He's frowning. It's like when you're watching somebody's right hand, and you can't think why. “It's only got so quiet. I've been on the sea since this morning. I've hardly looked behind me.” ᴹ
+“No, I don't mean the plan.” He's frowning. It's like when you're watching somebody's right hand, and you can't think why. “It's only got so quiet. I've been on the sea since this morning. I've let all the rest of it go by.” ᴹ
 
-And he does look. He takes his eyes off that great slow thing, coming up the last of the channel with the mud going round its knees; he turns round. It's eight o'clock on a Friday night. There's all of it, with its lamps on. There's a man who's just stopped his car outside a bicycle shop. There are two women on the stairs at Arai's. There's somebody in Kishibe's bar, though Kishibe isn't, who's ordered a drink and hasn't picked it up.
+He lets go of that great slow thing, coming up the last of the channel with the mud going round its knees; and he has a look at what he's been letting go by. It's eight o'clock on a Friday night. There's all of it, with its lamps on. There's a man who's just stopped his car outside a bicycle shop. There are two women on the stairs at Arai's. There's somebody in Kishibe's bar, though Kishibe isn't, who's ordered a drink and hasn't picked it up.
 
-They're killers. There's one that's looking at his watch. There's another one who's looking at hers. The man in Hong Kong has hired them, with all the money that he had left; and there's a team of them outside each of the places where Mau has somebody to look after.
+They're killers. There's one that's looking at his watch. There's another one who's looking at hers. The man in Hong Kong has hired them, with all the money that he had left; and there's a team of them outside each of the places where Mau has somebody to look after. He'd had them all day. He'd had them getting off aeroplanes. They'd been people with suitcases, and he hadn't put one next to another.
 
 They aren't from anywhere. They've none of them met. They've each of them been sent a ticket, and a photograph, and more money than they've ever seen; it's only been since lunch. They'd sooner not have been so rushed.
 

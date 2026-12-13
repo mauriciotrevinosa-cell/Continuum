@@ -161,7 +161,7 @@ It's two metres high, and it's done up in brown paper. Two men have had to leave
 
 “It's a map,” says Makima. She's bright red. She's got rain in her hair. She hasn't got any underwear on, it's in her briefcase. “It might be a map. Never mind it. Is there any of that beef?” ᴹᵏ
 
-He looks at it. It's got a frame. He's about to look a bit further; and she's said that it's a map. So he hangs up his coat.
+It's a mirror. He can see that it's a mirror. He can see himself in it, through the paper, with eight dogs. But she's said that it's a map; so it's a map, and he hangs up his coat.
 
 * * *
 

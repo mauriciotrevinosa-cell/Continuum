@@ -17,7 +17,7 @@ They'd been in a box under the bed, waiting for today, and Mau had known it. He'
 
 She's got trousers on over it, so that nobody will know. Aki comes in with the post at ten past eight, and goes out, and comes back in his coat. It's sixteen degrees in there. She'd asked Mau to see to it, in the car, and hadn't told him what for.
 
-He knows by nine. She sits down at her desk and crosses her legs, and the trouser leg rides up, and between the hem and the shoe there's about a centimetre of charcoal rib. It's the sister of the other one. She's gone and got them in a pair.
+He knows what for. He'd known at ten past seven, when she was putting them on, with the bathroom door shut; he's never been able to do anything about doors. But he hasn't been told. At nine she sits down at her desk and crosses her legs, and the trouser leg rides up, and between the hem and the shoe there's about a centimetre of charcoal rib. It's the sister of the other one. She's gone and got them in a pair.
 
 She sees him see it. She finishes the sentence she's writing.
 
@@ -25,13 +25,13 @@ She sees him see it. She finishes the sentence she's writing.
 
 It's a ridiculous order to give him. He can see the serial number on the lift motor. All the same he takes his eyes and puts them on the centimetre, and leaves them there.
 
-How far does it go? He thinks about it through the morning meeting. They might be socks. They could stop at the knee. She moves a foot, under the desk, and the cloth shifts over whatever it is, and there isn't a line at the knee. There isn't a line where you'd expect one at all. He's holding a report on the drains in Adachi, forty pages of it. He's on page one.
+He knows how far it goes. He could give it to you in centimetres. He thinks about it all through the morning meeting, and it turns out that knowing doesn't help in the least. It's one thing to have seen it. It's another to have somebody tell you that you'll be *shown*. She moves a foot, under the desk, and the cloth shifts over what's underneath, and she watches him go red. He's holding a report on the drains in Adachi, forty pages of it. He's on page one.
 
 On Thursdays the four of them have lunch together up here, but Himeno's at the dentist's, so they've moved it to tomorrow. At half past twelve Makima locks the door and eats an entire mackerel in front of him with her ankles crossed.
 
-“Are you going to tell me?” ᴹ
+“When?” says Mau. ᴹ
 
-“You could guess,” says Makima. ᴹᵏ
+“When I say,” says Makima. ᴹᵏ
 
 He gets down on the carpet, to consider the matter from close to. She lets him take her shoe off. It's very warm inside, after all that. The wool's a little damp at the toes. It's thicker than he remembered; he'd been remembering it all wrong. He puts his thumb under the hem of her trousers and it's rib, rib, rib, as far as he can reach. He lays his cheek on her instep. He turns his head and puts his mouth there. He hears her chopsticks stop.
 
@@ -405,7 +405,7 @@ The parcel's in the hall. It's been leaning on the wall there since yesterday, t
 
 “You said it was a map,” says Mau. ᴹ
 
-She stops, with the string in her hand. She looks round at him. He's really been walking past it for a day and a half not knowing. It's a piece of nonsense, and she'd forgotten she even said it, and he'd kept to it like a vow. He feels it get her, right under the ribs. It seems to make her rather angry.
+She stops, with the string in her hand. She looks round at him. He can see through a mountain. He's been going by a mirror for a day and a half, and calling it a map, because she had. It's a piece of nonsense, and she'd forgotten she even said it, and he'd kept to it like a vow. He feels it get her, right under the ribs. It seems to make her rather angry.
 
 She takes hold of the paper at the top, and tears it down the middle from one end to the other.
 

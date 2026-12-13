@@ -153,7 +153,7 @@ She looks at the block. Then at the clock on the wall. Ten past ten.
 
 She stands up.
 
-She comes round the desk. She doesn't say anything. She stands in front of him where he's got up from his table, and reaches into the top drawer of the filing cabinet beside her, and takes out a small glass bottle he's never seen. Square. Heavy. With a gold stopper.
+She comes round the desk. She doesn't say anything. She stands in front of him where he's got up from his table, and reaches into the top drawer of the filing cabinet beside her, and takes out a small glass bottle. It's been in there since Monday, behind the paper clips. He'd seen it, and he hadn't asked. Square. Heavy. With a gold stopper.
 
 She takes the stopper out. She touches it to the collar of his shirt. The left side. Then the right. Then, very briefly, to the skin of his neck, just under his ear.
 

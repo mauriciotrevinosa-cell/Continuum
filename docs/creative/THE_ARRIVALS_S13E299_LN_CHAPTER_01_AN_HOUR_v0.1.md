@@ -123,7 +123,7 @@ She never turns round.
 
 On the third floor the kettle hasn't boiled yet.
 
-It's beginning to sing. Makima's standing next to it with her hands folded. She looks at the chair; and the soldier's gone, and it's Mau, with rain on his shoulders, and a piece of brown seaweed in his hand.
+It's beginning to sing. Makima's standing next to it with her hands folded. She looks at the chair; and the soldier's gone, and it's Mau. He's as dry as when he left. The rain at Nemuro had gone round him, as it always does. But he's got a piece of brown seaweed in his hand, that he'd let himself pick up, and that's dripping on the carpet.
 
 Nobody but her can see that he's there. He's bent the light round himself, because there are visitors.
 
@@ -175,7 +175,9 @@ At three o'clock Makima locks the office door.
 
 “Seventy-two hours,” she says. “That's what they asked for. I'm going to write and tell them that you weren't available.” She's put the stopwatch on the arm of the green sofa. She's sitting at the end of it. She's got a pad on her knee, and her pen, and she's taking off her shoes. “They thought they could have an hour of you. I've never been so insulted. *I* don't get an hour. I get half past twelve till half past one, and there's always somebody at the handle.” ᴹᵏ
 
-It's her socks. He hadn't seen them. They're yellow.
+It's her socks. They're yellow.
+
+He'd seen them already, of course. He'd seen her put them on, at six, through a bathroom door; he'd seen them go past inside her shoes all morning. It isn't the same thing. Nobody had shown him.
 
 They're the yellow of an egg yolk; and they're as tight as a skin. Round the ankle there's a row of something small, in brown thread. He leans down to see. It's dogs. There are eight of them, nose to tail. The last one's going the other way.
 

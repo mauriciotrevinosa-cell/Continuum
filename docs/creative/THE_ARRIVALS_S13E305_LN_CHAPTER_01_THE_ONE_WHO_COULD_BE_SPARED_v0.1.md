@@ -37,7 +37,7 @@ They come round a bend, and there's a mountain, with a notch in the one side. Ma
 
 The house is up a lane, at the back of the town, where the road gives out. There's a persimmon tree by the gate.
 
-It isn't a bad house. He'd been expecting that it would be. It's only got a great many people's things in it. There are six umbrellas, in a drainpipe. There's a bicycle with a seat that's been put up and put down. There's a school satchel on the step. It's been mended with fishing line; and there's a name on it in ink, and there's another name, under that, scratched out, and there's one under that.
+It isn't a bad house. He's had it in front of him since April, when the rice cakes came; he'd just never stood at the gate. It's only got a great many people's things in it. There are six umbrellas, in a drainpipe. There's a bicycle with a seat that's been put up and put down. There's a school satchel on the step. It's been mended with fishing line; and there's a name on it in ink, and there's another name, under that, scratched out, and there's one under that.
 
 And there's a nail. Kobeni had told them about that.
 
@@ -99,7 +99,7 @@ But Mau feels it go off inside her like a shot in a church. *One who could be sp
 
 * * *
 
-Mau says that he needs the lavatory, since somebody's got to look at the rest of the house.
+Mau says that he needs the lavatory. He doesn't. He's seen the rest of the house already, through the wall; but there's a thing in the back room that he'd like to stand in front of.
 
 It's down a passage. There's a room with seven mattresses rolled up against the wall. It's as neat as a ship. There's a shelf, with a lot of cups on it, and a photograph, and they're all squinting; she's at the end, half out of the frame. She'd have been about fourteen. Somebody's elbow's in front of her.
 
@@ -109,7 +109,7 @@ The last one has a label in ballpoint. It's been written very small.
 
 *Kobeni. News. 15/8.*
 
-He gets down on his heels to look at that. It's been played. It's been played a good many times, he can see where the tape's gone thin. It's only a minute and ten seconds. It's a street, at night, with a bath towel on the road; and there's a policeman, and somebody's back. For about as long as it takes to blink, over on the left, there's a girl on some iron stairs. She's got her face turned away. It's worn right through, just there. Someone's been stopping it.
+He gets down on his heels. This is what he'd wanted to stand in front of. It's been played. It's been played a good many times, he can see where the tape's gone thin. It's only a minute and ten seconds. It's a street, at night, with a bath towel on the road; and there's a policeman, and somebody's back. For about as long as it takes to blink, over on the left, there's a girl on some iron stairs. She's got her face turned away. It's worn right through, just there. Someone's been stopping it.
 
 There's a small boy in the passage behind him. He's eight. He's got no front teeth, and he's holding a jar.
 

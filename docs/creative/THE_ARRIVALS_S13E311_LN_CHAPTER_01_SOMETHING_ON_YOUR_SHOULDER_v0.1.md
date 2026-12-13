@@ -57,17 +57,29 @@ Then she looks at the little table by the window. And Mau has taken his glasses 
 
 “You said to tell you first,” says Himeno. ᴴⁱ
 
-They're on the back stairs, on the turn. She's lit the wrong end of a cigarette. He's one step down from her, so that his face is level with hers. He isn't looking at it. He's looking in at the left eye, and through, and a long way down.
+They're on the back stairs, on the turn. She's lit the wrong end of a cigarette. He's one step down from her, so that his face is level with hers. He's looking at a place in the middle of her forehead, a bit over to the right.
 
-“It's got wider,” says Mau. ᴹ
+“It's got bigger,” says Mau. ᴹ
 
 “*What* has?” ᴴⁱ
 
-He holds up a finger and thumb. There's about an inch between.
+“There's something in your brain,” he says. “I ought to have told you. I saw it in Kiba, that day you saw the blue. It was about as big as a grain of rice.” He puts up a finger, and touches her, very lightly, on the forehead. “It's just in there. It wasn't there the day before, and then it was. It makes something. It's called cursed energy. It's what I use, for nearly everything that I do. It's why nobody can see me do it; you can't see it, if you haven't got any.” ᴹ
 
-“There's a room,” he says. “There's one in everybody. It's behind your eyes, at the end. Yours used to have a line of light under the door. I saw it in Kiba. It's been pushed open, this much.” He doesn't seem to be frightened; he seems to be extremely careful. “Does it hurt?” ᴹ
+“And I've got some.” ᴴⁱ
 
-“I've got a *headache*. I thought it was the crying.” She's got him by the lapel. “Never mind my door. What's that *thing?*” ᴴⁱ
+“You've got some. Yesterday it was still only as big as a rice grain.” He isn't frightened; he's being extremely careful. “It's like a thumbnail, now. And it isn't blank any more. There's something being written on it.” ᴹ
+
+“*Written?* What's it say?” ᴴⁱ
+
+“I can't read it yet. It's only just begun. There are five or six lines, and they don't join up.” He's looking at them. “I've got that, too, in the same place. Mine's finished; it's what tells my hands how to do things. Yours is still going on. I don't know what it's going to be.” ᴹ
+
+She's gone rather white. She puts her own hand up, and feels her forehead, as if there might be a bump.
+
+“Has everybody got that?” ᴴⁱ
+
+“No,” says Mau. “Nobody has. I've looked at all of them. There's me, and there's you. Does it hurt?” ᴹ
+
+“I've got a *headache*. I thought it was the crying.” She's got him by the lapel. “Never mind my head. What's that *thing?*” ᴴⁱ
 
 He takes a moment over it. He's hunting for where he put the word. It isn't a thing that he's had to say aloud for such a while.
 
@@ -75,7 +87,7 @@ He takes a moment over it. He's hunting for where he put the word. It isn't a th
 
 “Aki's got one of those.” ᴴⁱ
 
-“No. That's a Devil that's called that. This isn't a Devil.” He sits down on the stair. She sits as well, since her legs have gone. “You know how a Devil comes. Everybody's frightened of a thing, and it gets up and walks about. It's got a name. It's the thing that you're all pointing at. These don't come from what you're frightened of. They come out of *you*. It's whatever you don't say. You swallow it, and it's got to go somewhere, and it sort of drips. And when there's enough it sits up.” ᴹ
+“No. That's a Devil that's called that. This isn't a Devil.” He sits down on the stair. She sits as well, since her legs have gone. “You know how a Devil comes. Everybody's frightened of a thing, and it gets up and walks about. It's got a name. It's the thing that you're all pointing at. These don't come from what you're frightened of. They're made of cursed energy. You've got a lot of it, so you can see. Other people have got a tiny bit, since August; they can't see it, and they can't use it, and they can't hold on to it, either. It leaks out of them, whenever they're unhappy and they don't say so. And when there's enough of it in one place it turns into one of those.” ᴹ
 
 She looks at her hand. It's shaking. She looks up the stairs, at the bottom of a door.
 
@@ -157,7 +169,7 @@ She's on his knee before he's got his breath.
 
 “It's got *hands!*” says Makima. She's got hold of his ear. “What is it? It's smiling at me. Why can't I see it? I can see everything that there is.” ᴹᵏ
 
-“You haven't got the room. You're not a person.” He feels how that goes in, and he kisses the side of her head. “It's only people who drip.” ᴹ
+“It's cursed energy, and you can't make any. You're a Devil. You've only ever had mine.” He feels how that goes in, and he kisses the side of her head. “It's only people who leak.” ᴹ
 
 He tells her. He does it out loud, for the practice. She listens to it as she does to anything that has to do with fear; she's a professional. She's got a hand out, flat, on top of the cup. It's going round and round in there like a beetle.
 
@@ -169,13 +181,13 @@ She thinks about that for some time.
 
 “Was there ever one before?” ᴹᵏ
 
-“No. I've looked. There's six thousand years of Devils, and there isn't one of these. Nobody'd ever got the door open.” He's got his eyes on the window, and he's gone a good way out of it. “It leaks, where I come from. It gets on people. I think that I brought it in on my shoes.” ᴹ
+“No. I've looked. There's six thousand years of Devils in your files, and there isn't one of these. Nobody here ever made any.” He's got his eyes on the window, and he's gone a good way out of it. “I know them, though. I've fought them. I've got hundreds of those; they've got bigger teeth. I think that this is me. It was the cell. I couldn't hold it, and it went through the whole country, every couple of minutes, for three days.” ᴹ
 
 It's out. He'd thought it'd be heavier. She doesn't let go of his ear.
 
 “Then can't you stop?” says Makima. ᴹᵏ
 
-“I did, as soon as I'd seen it. I had it shut up tight by the end of August. It's not coming out of me. It doesn't need to.” It's very quiet, how he says it. “They've found out how.” ᴹ
+“I did stop. I stopped on the Wednesday, when you got me up off the floor. There hasn't been any out of me since.” It's very quiet, how he says it. “They'd only got to have it go through them. They make their own, now.” ᴹ
 
 It's a Monday morning. He's got the whole of it there, right up to the mountains. There are four million people, in the trains, hanging on by one hand. There's a man at Ueno with his forehead on the glass. There's a nurse who's just come off nights. There's a boy of ten, at the back of a class, who hasn't put his hand up. He goes over them, quite slowly, as you'd go over a dog for ticks.
 
@@ -363,7 +375,7 @@ That's all it is. It doesn't go in anywhere. He's watching for it, and there isn
 
 It's thirty degrees in the bedroom, at eleven at night.
 
-There's not a breath. They've got both windows up. The door's shut, and it's only the two of them. There's a lighthouse going, upstairs. She'd stopped on the fourth step; and she'd looked back, and said, “Good night, Makima-san. Good night, *Mau*,” and fled. There's nobody on the sofa. Himeno's out on the fire escape with a beer, explaining to a suit of armour about her door.
+There's not a breath. They've got both windows up. The door's shut, and it's only the two of them. There's a lighthouse going, upstairs. She'd stopped on the fourth step; and she'd looked back, and said, “Good night, Makima-san. Good night, *Mau*,” and fled. There's nobody on the sofa. Himeno's out on the fire escape with a beer, explaining to a suit of armour about her brain.
 
 Makima's flat on her back on top of the sheet. She's got her arms out, so that nothing'll touch anything. She's in a pair of knickers and a bad temper.
 
@@ -379,6 +391,8 @@ He stops fanning.
 
 “What's what?” ᴹᵏ
 
+He knows what it is. He'd seen her do it. But she's been waiting all day for him to ask.
+
 It's high up. It's on the left, right at the top, in the crease, where it's whitest; you'd have to be exactly where he is. It's in ink. It's in that small square hand. It's a bit smudged with the heat.
 
 *MAU*, it says.
@@ -387,11 +401,11 @@ She's looking at the ceiling. She's gone a very delicate shade of pink.
 
 “I can't think how that got there,” says Makima. ᴹᵏ
 
-“It wasn't there this morning.” ᴹ
+“It wasn't there at breakfast.” ᴹ
 
 “Wasn't it?” ᴹᵏ
 
-He feels about for it. It isn't hard to find. It had been at ten to three, in the third-floor ladies', with the bolt across, and one foot up on the cistern. She'd had the pen with her, for the file. She'd been thinking of a good small voice saying that word, without anything after it; she'd *liked* it. She'd liked it ever so much. And then there'd been this. It wasn't a claw. It hadn't anything to do with Kobeni. It was only that there were four coats, and there were four toothbrushes, and she'd wanted to have one thing that was just in one place.
+It had been at ten to three, in the third-floor ladies', with the bolt across, and one foot up on the cistern. She'd had the pen with her, for the file. She'd been thinking of a good small voice saying that word, without anything after it; she'd *liked* it. She'd liked it ever so much. And then there'd been this. It wasn't a claw. It hadn't anything to do with Kobeni. It was only that there were four coats, and there were four toothbrushes, and she'd wanted to have one thing that was just in one place.
 
 “You don't do that to *me*,” she tells the ceiling. “I've bitten you. I've got you on a chain. It says *return to Makima*. And I haven't got anything, I went all over, I looked in the glass. If somebody found me they wouldn't know where to send me back.” ᴹᵏ
 

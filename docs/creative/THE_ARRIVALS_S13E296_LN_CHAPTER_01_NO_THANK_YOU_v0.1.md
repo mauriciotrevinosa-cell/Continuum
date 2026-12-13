@@ -45,7 +45,7 @@ There's a girl on the Marunouchi line with a paper bag on her knees.
 
 She goes through it like a checklist.
 
-Is somebody dead? Nobody's dead. Is she hurt? No. Is anyone behind her? There's a soldier in her shadow, and he's bored. Is she crying? She's eating a cracker. What's in the bag? There's something flat, with tissue round it, and something long.
+Is somebody dead? Nobody's dead. Is she hurt? No. Is anyone behind her? There's a soldier in her shadow, and he's bored. Is she crying? She's eating a cracker. What's in the bag? He can see what's in it. He says that he'd sooner let Kobeni tell her.
 
 “Then what does she *want*?” says Makima. ᴹᵏ
 

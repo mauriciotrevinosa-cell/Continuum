@@ -123,7 +123,7 @@ He takes hold of it. He does it with his finger and thumb. He undoes it. He does
 
 He puts it back by her side. He gives it a pat.
 
-“You're the one who talks,” says Mau. “I looked for wax.” He thinks about that for a while. It seems to be a long way for it to come. “You can wait there,” he says. “I'm just going to do these first.” ᴹ
+“You're the one who said *not that one*,” says Mau. “She'd got the hiccups.” He thinks about that for a while. It seems to be a long way for it to come. “You can wait there,” he says. “I'm just going to do these first.” ᴹ
 
 The woman's nodded. She's got a most extraordinary look. It isn't fear; she's like somebody who's been all her life in a doll's house, and has seen a person go past the window.
 

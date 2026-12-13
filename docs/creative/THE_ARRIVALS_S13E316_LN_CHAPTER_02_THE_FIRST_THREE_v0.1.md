@@ -133,7 +133,11 @@ She sees it get him. That's what does it: it's his name, she's never left the *a
 
 It's the shelf.
 
-It comes down at the left-hand end. There's the ashtray. There are the three library books, one, two, three, between his shoulders. He's got his arm up over her face before the first one's landed. The eggcup turns over, twice; and he's put out a finger and it's hanging there in the air, with the water in it, just over her nose.
+It comes down at the left-hand end. There's the ashtray. There are the three library books, one, two, three, and they land between his shoulders.
+
+They *land*. It's a moment before it gets to her. Things don't. She's seen a whole window stop short of that man, and hang there. She's seen rain go round him. He's lying on her with a library book on his back, and plaster coming down in his hair, and he's let every bit of it. He hasn't got anything up at all. He'd come in here without it, like someone who's left his coat in the hall.
+
+He's got it over her. There isn't a speck on her. He's got his arm up over her face, as well, in case. The eggcup turns over, twice; and he's put out a finger and it's hanging there in the air, with the water in it, just over her nose.
 
 It's very quiet. A page turns over by itself.
 
@@ -295,7 +299,7 @@ It's gone half past one. The wind's got round to the west. The lamp's on its sid
 
 “Look at you,” she says. “You've got a wall in your hair. Bath. And then he's mine. I said before, and I said after, and it's after.” She holds out her hand. “Up,” says Makima. ᴹᵏ
 
-He gets up. He's got plaster in his eyebrows. He's bitten on both sides; there's a round red mark on his neck like a postage stamp. He picks up his shirt. It's got no buttons at all. He takes a step, and looks round, and he's bent down, and there's an arm behind Makima's knees; she goes up in the air. She does it as you'd sit down in a chair that you've had for years.
+He gets up. He's got plaster in his eyebrows. He's keeping it. He's bitten on both sides; there's a round red mark on his neck like a postage stamp. He picks up his shirt. It's got no buttons at all. He takes a step, and looks round, and he's bent down, and there's an arm behind Makima's knees; she goes up in the air. She does it as you'd sit down in a chair that you've had for years.
 
 Himeno's flat on her back on a lot of broken crockery.
 

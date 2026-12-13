@@ -17,7 +17,9 @@ He'd promised Denji that he'd stop in bed. He'd rung the lady up, and told her t
 
 So he'd put on his good boots. He'd thought that he might as well bring the palm.
 
-Mau gets all that in about the time that it takes for a chair to fall. It's in the way he's standing. It's his face. He's at the kerb, with that great tub hugged against him, peering over the top of it between two leaves, and he's looking up and down the road for a hospital.
+Mau had seen him do it. He'd seen him pick up the telephone; he'd seen him get on the train. It hadn't worried him. He'd had two soldiers in the old man's shadow, and he'd thought, *they can turn him round at the station*. He hadn't told Denji. And then Quanxi had come in and wiped her feet; and for a quarter of an hour he'd watched Igris, like a boy at a window. He'd let the station go by.
+
+The old man's at the kerb now. He's got that great tub hugged against him. He's peering over the top of it between two leaves, and he's looking up and down the road for a hospital.
 
 It's all right. Mau's got two soldiers in the old man's shadow. They're up already. They've come out of the paving stones like a pair of doors; the one's got the old man round the waist, tub and all, and the other's got hold of the lady by her wrist, and there's a string there, and he's cut it. Her arm's come off. There's straw. They're going. It's forty yards, to the station steps. He'd be down there before he'd had time to drop it.
 
@@ -41,15 +43,13 @@ They turn round.
 
 * * *
 
-The policemen are dolls. They weren't, this morning. They'd had pulses. Mau had *looked*. They'd had a wife and a bad back. They'd been people at half past nine. Somebody'd come by with a tray of tea, that's all, from the Ladies' Committee, in a nice pair of grey suede gloves; and she'd patted each of them on the hand.
+That's the ones from Toshima. He's been waiting for that since six.
 
-There's sixty.
+There's sixty. There's a soldier under each, and they come up out of the road, all together, with their swords out; there's a sergeant goes down, and a man with a wife and a bad back. It ought to have been enough. It would have been enough, for people.
 
-There's the lady with the budgerigar. There's a man on a ladder.
+They don't stop for it. They've got nothing to stop. They come on, on their hands, and on what's left; they're coming down every road at once, and they aren't making any sound; and behind them, in between, there's the last of it, there's the ones who'd hung back to see. There's that old woman with the plaits. She's got a thing like a boathook. There's a man in a fur hat. They've got Devils with them, in a van. It's all of it going to the one place. It's like pulling out a plug.
 
-They don't run like people do. They've all got the same legs. They come down every road at once, and they aren't making any sound; and behind them, in between, there's the last of it, there's the ones who'd hung back to see. There's that old woman with the plaits. She's got a thing like a boathook. There's a man in a fur hat. They've got Devils with them, in a van. It's all of it going to the one place. It's like pulling out a plug.
-
-He takes the first row off at the knee. It's a line, it's as thin as a hair, from the bank to the chemist's. They go on coming, on their hands.
+He draws a line across the road, as thin as a hair, from the bank to the chemist's. It takes off the whole of the first row. The second row climbs over.
 
 “Denji!” ᴬᵏⁱ
 
@@ -87,15 +87,9 @@ The dolls have stopped. It's all of them, the policemen, and the man with the va
 
 They're looking at a bus. It's a number 93. It's been parked there since ten.
 
-Santa Claus's old man is on the top, in the front seat. He gets to his feet. He's got a good coat, and a white beard. He's got a face that you'd tell anything to. There's a woman next to him. She's not thirty; you'd have thought that she was his daughter. She's got purple hair. She's got her chin on the rail, and her hands folded, in grey suede. She's looking at the shop with such interest.
+Santa Claus's old man is on the top, in the front seat. He gets to his feet. He's got a good coat, and a white beard. He's got a face that you'd tell anything to. There's the woman next to him. You'd have thought that she was his daughter. She's finished her peach. She's got her chin on the rail, and her hands folded, in grey suede. She's looking at the shop with such interest.
 
-She's got a heart. It's going along quite nicely.
-
-There'd been a lady in Yokohama, on a hard chair, with her hair pinned up. He'd followed the strings to her in August. There had been hundreds, and they all went in at her hands; and he'd stopped there. He'd thought that it was the end, and that she was Santa Claus. It was only where they'd been tied.
-
-She'd been a doll, as well.
-
-It's this one. It's the woman with the purple hair who's Santa Claus; she always has been. He's never once looked at her. He'd looked for wax.
+She gives him a nudge with her elbow.
 
 “Good morning,” says the old man.
 
@@ -110,6 +104,8 @@ So that's what they'd bought. It's a contract with the Hell Devil. It opens the 
 He sits down. He doesn't get up again.
 
 The woman puts her glove over her mouth. She's yawned.
+
+That's it, then. She's said it. Mau turns his hand over, to have her as well; and he never gets to the end of it.
 
 * * *
 
@@ -237,7 +233,7 @@ It's only Denji, then.
 
 He's in the corner, by the glove counter. He's on his knees. He's pulled his head in; it's just his face, with blood on. His arm's coming back. He's looking down, at the light, and all those doors; and he looks up. He's watched the lot of it. He's had his eyes on him since he came through the ceiling. He's got his lips moving.
 
-“That's seven,” says Denji. He means the ones that Mau's saved. ᴰᵉ
+“That's seven,” says Denji. He's counting the ones that Mau's got out, and he's counting himself. ᴰᵉ
 
 “Come on,” says Mau. He's got hold of his hood. It's at his waist. It's *pulling*. ᴹ
 
@@ -271,7 +267,7 @@ Beru's lost his little cap. He's got all four of his hands over his face.
 
 “You've got the tomatoes,” says Mau. “She'll want her bath hot. And I said I'd do the gutter.” He's got to tip back his head, to say it. “Mind them for me,” he says. “All of you. That's all I want. I'll be back for my tea.” ᴹ
 
-Igris looks at him. He gets up. He puts his sword away; and he hits himself on the breastplate, the once, with his fist, so that it rings. They go. They go up out of the light, and back down all the aisles, at the double. There'll be one at every door. There'll be some at that cellar before she's had time to turn round. He's got nine hundred of them. He isn't worried about that.
+Igris looks at him. He gets up. He puts his sword away; and he hits himself on the breastplate, the once, with his fist, so that it rings. They go. They go up out of the light, and back down all the aisles, at the double. There'll be one at every door. There'll be some at that cellar before she's had time to turn round. He's got six and a half thousand of them. He isn't worried about that.
 
 It's so quiet. There's a bit of fur, coming down. There's a glove.
 

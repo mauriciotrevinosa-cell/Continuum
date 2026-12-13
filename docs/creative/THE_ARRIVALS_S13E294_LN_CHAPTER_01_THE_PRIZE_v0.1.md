@@ -239,7 +239,7 @@ He sees them all. Every face. Two Germans. A South African. Three Koreans who ar
 
 They've been there since Tuesday. Mau knew they were there. He's been watching them come in, one at a time, all week, and sit down together in the long room, and share what they know.
 
-He hadn't seen what they were making until this morning.
+They only started to put it together this morning.
 
 There's a map on a table in the middle of the room. A big one. Public Safety. The third floor. The Division's room. The stairs. The car park. The café at the crossroads. Kobeni's building. Himeno's street in Asagaya with a red circle round the phone box.
 

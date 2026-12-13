@@ -87,7 +87,7 @@ The rope goes out, and out. It's got to the end. Aki's got it round his waist.
 
 “He's under,” says Mau, in the kitchen. ᴹ
 
-There's something running down his lip. He hasn't noticed.
+There's something running down his lip. He knows that there is. He hasn't got a hand to spare for it.
 
 “Is it on his chest?” ᴹᵏ
 
@@ -425,7 +425,7 @@ She isn't across the room. She's right up on the other side. She must be sitting
 
 “You were looking for your *hat*.” ᴴⁱ
 
-He doesn't say anything. He'd thought that it was only Makima who'd heard.
+He doesn't say anything. He'd seen her hear it. He'd seen the spoon stop.
 
 “I was drying a spoon,” says Himeno. It's coming out of her very low. “I was going to make some sort of a joke about it. And I looked round, and you'd gone all over the *city*, and there wasn't any of you left; you were just a chair with some blood on it. I thought, *I've got a list as long as your arm of things that I'm going to get round to.* I thought, *I'll do it when I've thought of how to put it.*” She's stopped. It's quite a time before she goes on. “I'm not very good at waiting,” she says. “I've been so *good*, and I'm no good at it.” ᴴⁱ
 

@@ -83,7 +83,7 @@ And something undoes the top button of Mau's shirt.
 
 He goes still.
 
-It's gentle. Unhurried. Two fingers he can't see, at his throat, slipping the button through its hole. Then resting there, in the open collar, against his skin. Warm.
+It's gentle. Unhurried. Two fingers that nobody else in the building could see, at his throat, slipping the button through its hole. Then resting there, in the open collar, against his skin. Warm.
 
 He looks across the room.
 

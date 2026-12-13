@@ -23,7 +23,7 @@ It's Tuesday morning, and he's slept on the floor of the long room upstairs, nex
 
 He doesn't ask of what. He'd heard her, all through the night, a bit at a time, coming up to him like somebody knitting in the next room.
 
-They don't get up. It's a good while since there's been a morning that he didn't want. He's got the whole of it out there, as he always does; and it's only Tuesday. It's just got on with it. There's a typhoon come ashore at Kagoshima, and it's taking the roofs off. There's a man in Yokohama, in a paper hat, hoovering a carpet, on the twelfth floor. He's doing in under the hooks. He's found a button.
+They don't get up. It's a good while since there's been a morning that he didn't want. He's got the whole of it out there, as he always does; and it's only Tuesday. It's just got on with it. There's a typhoon come ashore at Kagoshima, and it's taking the roofs off. There's a man at Narita, in a paper hat, hoovering a carpet. He goes over the same piece three times, in front of the yellow line. He can't make the pile stand up. He's found a button.
 
 *He'll put that in his pocket,* thinks Mau; and he does.
 
@@ -93,7 +93,7 @@ Mau doesn't. He goes over to the window, and stands there with his back to the g
 
 He takes off his spectacles. He's got a small red mark on either side of his nose. He looks tired; he looks like somebody's uncle, who's been left to carve.
 
-“I do *feel* for you,” he says. “You mustn't imagine that it was done lightly. There were six of us in here, until past nine. It isn't the sort of thing that one, I've got grandchildren. But you see what the position was. They were going to do it. If it wasn't in Yokohama, then it would have been in Pusan. All we were being asked was not to make a fuss. And we'd had so many of those, since August; there's been glass. There's the hotel, and that train. It was put to us that if we could only be a *little* bit accommodating, then that'd be the end of it. They'd get whatever it is that they want to get done. It'd be over in a day.” He's turned his cup round, so that the handle's the other way. “And we got the one back,” he says. “I insisted upon that. I was really quite firm.”
+“I do *feel* for you,” he says. “You mustn't imagine that it was done lightly. There were six of us in here, until past nine. It isn't the sort of thing that one, I've got grandchildren. But you see what the position was. They were going to do it. If it wasn't through Narita, then it would have been through Pusan. All we were being asked was not to make a fuss. And we'd had so many of those, since August; there's been glass. There's the hotel, and that train. It was put to us that if we could only be a *little* bit accommodating, then that'd be the end of it. They'd get whatever it is that they want to get done. It'd be over in a day.” He's turned his cup round, so that the handle's the other way. “And we got the one back,” he says. “I insisted upon that. I was really quite firm.”
 
 It's all so *reasonable*. That's what Mau can't get over. He'd thought that there would be something. He's looking, with all that he's got. He'd stood in front of kings. He's been looked at by things that had been alive since before there were any stars; you'd know where you were, with them, they wanted to eat you. He goes right to the back, and into all the corners; and there's a man in there, with a cardigan. He'd like his lunch. He'd like it if people didn't raise their voices.
 
@@ -153,9 +153,15 @@ Kishibe takes out his flask. He gives it a shake; and he puts it away again with
 
 “They're waiting for somebody. They didn't say who. They only say *she's* not ready.” ᴷⁱ
 
-Mau sees that cold place in the carpet. It's about as big as a hearth rug.
+“It's Santa Claus,” says Makima. “The real one. She's a woman; she's got purple hair. A child of six told us that, with her mouth full. All that we've ever had is her dolls.” ᴹᵏ
 
-“They've bought something,” he says. “I don't know what it does. It's paid for, and it's not been delivered. I think that it's got to have us all in one place. The man from Osaka had it: you'd want to pick up the whole house.” He's speaking to the pencils. “I had a look at what was left, on the floor. It isn't from anywhere that I know. It's *under* that.” ᴹ
+“Where is she?” says Aki. ᴬᵏⁱ
+
+“She isn't in Japan,” says Mau. “I've looked at everybody. I'd know, if she was. There isn't anybody with that hair who hasn't got it out of a packet.” ᴹ
+
+He sees that cold place in the carpet. It's about as big as a hearth rug.
+
+“They've bought something,” he says. “That's what the children were for. I don't know what it does. It's paid for, and it's not been delivered. I think that it's got to have us all in one place. The man from Osaka had it: you'd want to pick up the whole house.” He's speaking to the pencils. “I had a look at what was left, on the floor. It isn't from anywhere that I know. It's *under* that.” ᴹ
 
 Kobeni's got hold of Arai's sleeve. She hasn't noticed. Arai has.
 
@@ -167,7 +173,21 @@ It's rather a good idea. They all look at her. She's sitting on the filing cabin
 
 It's a department store. It's the Sunrise, at Ikebukuro, by the west gate; everybody's been there for socks. It's eight floors, and a roof with a small train. It shuts on Friday night, at seven, for six weeks, so they can do the escalators. There'll be dust sheets on it all. There won't be a soul.
 
-“There's one way in off the road,” says Makima, “and there's one through the station. I'm going to have the station closed. I'll have the whole block, from six in the morning, for a gas leak. It's got very big windows, on the ground floor. They do them up at Christmas.” She's running her nail along the front. “I should think that you could see somebody in those from right across the street.” ᴹᵏ
+“There's one way in off the road,” says Makima, “and there's one through the station. I'm going to have the station closed. I'll have the whole block, from six in the morning, for a gas leak. It's got very big windows, on the ground floor. They do them up at Christmas.” She stops to think. “I'll want some policemen, for the corners. I should think about sixty.” ᴹᵏ
+
+“You could have Toshima,” says Mau. ᴹ
+
+He's said it to the pencils. They wait.
+
+“It's the whole of the day shift. There's nobody in them. One of her dolls went round there on Saturday, with a tray of tea; she patted each of them on the hand. I was asleep. Igris told me on the Sunday, with his helmet off. He hadn't liked to wake me.” He's turning one of the pencils over. “They go home at night. They have their supper.” ᴹ
+
+“*Christ*,” says Kishibe. ᴷⁱ
+
+“Does she know that we know?” says Makima. ᴹᵏ
+
+“No.” ᴹ
+
+“Then I'll ask for them by name.” She's written it down already. “I'd been wondering how to do those corners without getting anybody hurt,” says Makima. It's perfectly sensible. She can't think why Arai's looking at her like that. She puts her pen down, and runs her nail along the front of the plan. “I should think that you could see somebody in those from right across the street.” ᴹᵏ
 
 She means that they'll want bait. Nobody says *who*.
 

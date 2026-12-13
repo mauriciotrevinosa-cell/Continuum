@@ -41,15 +41,15 @@ Then her toes move.
 
 * * *
 
-She's written his name on herself again, somewhere else. She won't tell him where. She says that he's got eyes.
+She's written his name on herself again, somewhere else. He knows where. He'd been awake; there was a door in the way, and it was three in the morning, and she'd had to do it in the mirror, bent double, swearing. He couldn't have helped it.
 
-He isn't to use them. That's the rule. He's to look for it like anybody else. She gets out of bed, and stretches, with her arms up over her head and her back to him, so that he'll have a fair chance; and she goes off down the hall, with nothing on, to see about some water.
+She knows that he knows. That isn't the point, says Makima. She didn't do it to be *found*. She did it to be looked for. He's to go about it properly, like anybody else, from the top. She gets out of bed, and stretches, with her arms up over her head and her back to him, so that he'll have a fair chance; and she goes off down the hall, with nothing on, to see about some water.
 
-It isn't on her back. It isn't behind her knees. He's gone after her on all fours as far as the kitchen door, with eight dogs, and he's had a look at each of her heels on the way. She's got up on the counter. She's drinking out of the tap. She's holding her hair to one side with one hand, and there isn't anything on her neck.
+So he looks. It isn't on her back, and he says so. It isn't behind her knees. He's gone after her on all fours as far as the kitchen door, with eight dogs, and he's had a look at each of her heels on the way. She's got up on the counter. She's drinking out of the tap. She's holding her hair to one side with one hand, and there isn't anything on her neck.
 
 “Cold,” says Makima. ᴹᵏ
 
-He stands up. He gets in between her knees. It's a grey, soft, early sort of light, and she's the only warm thing in it. He starts at the top. He does her eyelids, and she shuts them for him. He does behind her ears. He goes down the front of her with his mouth, quite slowly, he lifts up one breast with the back of his hand to see underneath, and kisses what he finds there, since he's passing. It isn't that. He does the other. He gets her arms up. There's a freckle that he'd forgotten.
+He stands up. He gets in between her knees. It's a grey, soft, early sort of light, and she's the only warm thing in it. He starts at the top. He does her eyelids, and she shuts them for him. He does behind her ears. He goes down the front of her with his mouth, quite slowly, he lifts up one breast with the back of his hand to see underneath, and kisses what he finds there, since he's passing. It isn't that. He does the other. He gets her arms up. There's a freckle that he's fond of.
 
 “*Colder*,” says Makima. She's got goose pimples. Her heel's started going up and down on the back of his leg. ᴹᵏ
 
@@ -57,19 +57,19 @@ He stands up. He gets in between her knees. It's a grey, soft, early sort of lig
 
 “You're being *slow*.” ᴹᵏ
 
-He goes down on his knees. He takes each of her feet in his hand. He does in between her toes. He goes up the inside, where it was last night, and it's only a blue smear; he gives that its due. She's leaning back on her hands, with her head against the cupboard. Her breath's going in little pulls. He gets to the top. He has a careful look, from quite close to. She's wet; she's been getting wet since the hall. He puts his tongue there. It isn't written, but you can't be too sure.
+He goes down on his knees. He takes each of her feet in his hand. He does in between her toes. He goes up the inside, where it was last night, and it's only a blue smear; he gives that its due. She's leaning back on her hands, with her head against the cupboard. Her breath's going in little pulls. He gets to the top. He has a careful look, from quite close to. She's wet; she's been getting wet since the hall. He puts his tongue there. It isn't written there. He's not going to let that stop him.
 
 “That's not it,” says Makima. She's stopped being able to keep her voice flat. “It isn't *there*, how would I have—oh. Oh, well. Look again.” ᴹᵏ
 
 He looks again.
 
-He's had his face there such a lot of times. He couldn't tell you why it should be new; she's sleepy this morning, she's all loose, and she tastes of warm bread. She's got her fingers in his hair, and one foot on his shoulder. He takes his time about it. He goes round, and he goes over, and whenever she starts to tighten he goes off and reads something else. She calls him a name. She's very nearly off the edge of the counter. He slides a hand up under her, to hold her; and there's something there. It's only a bit of roughness. It's where you'd sit.
+He's had his face there such a lot of times. He couldn't tell you why it should be new; she's sleepy this morning, she's all loose, and she tastes of warm bread. She's got her fingers in his hair, and one foot on his shoulder. He takes his time about it. He goes round, and he goes over, and whenever she starts to tighten he goes off and reads something else. She calls him a name. She's very nearly off the edge of the counter. He slides a hand up under her, to hold her; and it's right there, under his palm. It's where you'd sit. He's been working round to it for twenty minutes, and it's the first time that he's let himself say it.
 
 He stops.
 
 “You wrote it on your *bottom*,” says Mau. ᴹ
 
-“You used your *hand!*” says Makima. “That's *cheating!*” But she's laughing, she's hanging on to the cupboard door, and she's so near that the laugh goes straight down and catches; he feels it start, against his chin. He's got no more sense than to help. She shouts. It's a good loud one, with a crack in it. It sets the glasses ringing. She's shaking on his mouth with her heel drumming between his shoulders, and the dogs are all singing. ᴹᵏ
+“You weren't *meant* to get there yet!” says Makima. “You'd got all the rest to do! That's *cheating!*” But she's laughing, she's hanging on to the cupboard door, and she's so near that the laugh goes straight down and catches; he feels it start, against his chin. He's got no more sense than to help. She shouts. It's a good loud one, with a crack in it. It sets the glasses ringing. She's shaking on his mouth with her heel drumming between his shoulders, and the dogs are all singing. ᴹᵏ
 
 She slithers down off there as soon as she's got any knees. She turns round, and leans over, with her elbows among the cups. There it is. It's rather crooked; she'd had to do it in the mirror. It goes across both sides. *MAU*, it says, and there's an arrow.
 

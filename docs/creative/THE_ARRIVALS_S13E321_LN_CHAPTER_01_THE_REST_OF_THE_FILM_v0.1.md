@@ -51,17 +51,17 @@ A man walks into a lamp post.
 
 Mau's gone off by himself, between the counters. He's got his hands behind him. He's got Mr. Ogata's inventory, it's in carbon, and it's the third copy. *Dummies, female, full: 131. Ditto, male: 46. Ditto, child: 35.* That's two hundred and twelve.
 
-He'd had a soldier in here for two nights, looking for a heart. He's done with that. He looks at each one. He takes off his glasses, and he gets right up to it, and he goes in at the eye. They're plaster. They're plaster, and wire, and horsehair; they've got dates on the inside of the foot. They're all just what they are. He does Coats; he does Hats. He taps them, on the breastbone, with a knuckle. They go *tock*. It's a horrible job. There are thirty-five that are about so high, up on the fourth, in party frocks, and somebody's put them in a ring.
+He could do it from the door. He could have done it from bed. They're plaster, and wire, and horsehair; they've got dates on the inside of the foot. But after Monday he'd like to have put his hand on them. So he goes round. He does Coats; he does Hats. He taps each one on the breastbone, with a knuckle. They go *tock*. It's a horrible job. There are thirty-five that are about so high, up on the fourth, in party frocks, and somebody's put them in a ring.
 
 It's all right. He does those, too.
 
-It comes out at two hundred and eleven.
+It comes out right. It's two hundred and twelve, and there isn't one of them that's ever been anybody.
 
-**There's one gone,** he says. ᴹ
+**It's the one that isn't on the list that you want,** says Makima. **By the gloves.** ᴹᵏ
 
-**Is it a tall one?** says Makima. **She'd got a good figure. I saw it on the list.** ᴹᵏ
+He knows. There's a stand there, with a rod coming up, and there's nobody on it. She'd been wax; she'd been one of Santa Claus's. She'd come in on the Tuesday, with the autumn coats, and stood there for a night and a day with a price tag on her wrist. He'd had a soldier in the stairwell; it had been told to look for a heart, so it had gone by her twice. Mau had seen her from his own kitchen. He'd told Makima, and Makima had said to leave her be. **She's come to find out if it's true,** she'd said. And last night, at twenty past two, they'd lain in bed, and watched her get down.
 
-It's the one by the glove counter. There's a stand, with a rod coming up, and there's nobody on it. There's a purple wig, hung over the top. She'd brushed it. There's a tray pulled out, in grey suede, with one pair gone; there's a bit of paper tucked in at the edge, and he takes that out. It's a till receipt. It's for four thousand, eight hundred yen. She'd rung it up herself. She'd left the money under the scissors.
+There's a purple wig, hung over the top of the stand. She'd brushed it. There's a tray pulled out, in grey suede, with one pair gone; there's a bit of paper tucked in at the edge, and he takes that out. It's a till receipt. It's for four thousand, eight hundred yen. She'd rung it up herself. She'd left the money under the scissors.
 
 On the counter, dead in the middle, there's a left-hand one. It's an old one. It's got green flowers on.
 
@@ -75,7 +75,7 @@ Makima has come up next to him. She's looking at it for some time, with her lips
 
 “Everything all right, madam?” says Mr. Ogata.
 
-“I'd like all of these moved,” says Makima. She waves a hand, at two hundred and eleven people in their autumn things. “By tonight. I don't mind where. I'd put them somewhere that's got no windows.” ᴹᵏ
+“I'd like all of these moved,” says Makima. She waves a hand, at two hundred and twelve people in their autumn things. “By tonight. I don't mind where. I'd put them somewhere that's got no windows.” ᴹᵏ
 
 * * *
 

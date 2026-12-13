@@ -965,7 +965,7 @@ She says, at five o'clock, that she'd just like to lie on the floor like a norma
 
 “I bet you couldn't *reach* it.” ᴹᵏ
 
-They find out. It wants some working out. He's tall, and she isn't short; and he sits her on his shoulders, only she's got on the wrong way round. She's facing him. She has her knees hooked over behind, and her heels on his back. He gets up off the floor with her like that, very slowly, with one hand on the wall. He can't see a thing. It's dark, and hot, and it's all round his ears.
+They find out. It wants some working out. He's tall, and she isn't short; and he sits her on his shoulders, only she's got on the wrong way round. She's facing him. She has her knees hooked over behind, and her heels on his back. He gets up off the floor with her like that, very slowly, with one hand on the wall. He's got his whole face in her. It's dark, and hot, and it's all round his ears, and he isn't attending to anything else.
 
 “*Left*,” says Makima, from a long way up. “There's a lamp. Mind the, go left. Oh, I can see the top of the filing cabinet! There's a *sandwich!*” ᴹᵏ
 

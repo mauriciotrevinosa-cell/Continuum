@@ -5,27 +5,27 @@
 **Volume:** 90
 **Reading order:** 59
 **Source episode:** S13E318
-**Continuity state:** Monday 15 September, day two hundred and four, from a quarter past three to the small hours of Tuesday. Told from Makima's side. There's one left. She's on a sofa in the lobby, between two men from the Foreign Ministry, and they've got a paper with a Japanese stamp on it, dated Friday. It's been agreed. She's to go home tonight on the five to ten. Makima gets six hours. The fourth is called Hanne. She has supper, and she picks the dog, and she tries all of the beds, to be fair. She asks a question. There's a box on the form, and Makima fills it in. Afterwards she and Mau drive home with the window down, and neither of them has changed their mind about anything; only there's something that she'd put away in the spring, and he asks her how big it would have to be.
+**Continuity state:** Monday 15 September, day two hundred and four, from three in the afternoon to the small hours of Tuesday. Told from Makima's side. There's one left. She's on a sofa, between two men from the Foreign Ministry, and they've got a paper with a Japanese stamp on it, dated Friday. It's been agreed. She's to go home tonight on the five to ten. Makima gets six hours. The fourth is called Hanne. She has supper, and she picks the dog, and she tries all of the beds, to be fair. She asks a question. There's a box on the form, and Makima fills it in. Afterwards she and Mau drive home with the window down, and neither of them has changed their mind about anything; only there's something that she'd put away in the spring, and he asks her how big it would have to be.
 
-*When: Monday, September 15, 1997, and the first hours of Tuesday. A hotel in Yokohama, the flat, and Narita.*
+*When: Monday, September 15, 1997, from three o'clock, and the first hours of Tuesday. Narita, the flat, and Narita again.*
 
 * * *
 
-There's a fountain in the lobby of the hotel, with a stone frog.
+There's a lounge at Narita, behind the arrivals hall, for people who'd sooner not be looked at. It's got a fountain, with a stone frog.
 
 There's a sofa, facing that, and there's a man at each end of it. They've got dark suits on, and they've each got one hand on their knee. In between them, with about a yard of plush on either side, there's a child. She's the fourth one. She's the only one who's left. Her feet don't get to the edge. She has a grey coat on, done up to the neck, with a label through the buttonhole. She's holding a biscuit in both her hands. She's eaten all round the outside, and she's working her way in.
 
-Makima's come in by the revolving door. She'd been at Narita. There's a soldier there now, with her folder, in a photograph booth, with the curtain drawn.
+Makima's shut the door behind her. She's had that German put in a cupboard, with his hat on.
 
-Mau's by the frog. He isn't doing anything. He's only standing there, with his hands down. Makima had seen him on the floor of a cell, with his eyes bleeding, and he hadn't looked like that. He looks like somebody who's been told to wait.
+Mau's by the frog. He's got three coats over his arm. He isn't doing anything. He's only standing there, with his hands down. Makima had seen him on the floor of a cell, with his eyes bleeding, and he hadn't looked like that. He looks like somebody who's been told to wait.
 
 “They won't let me have her,” says Mau. ᴹ
 
-He says it so quietly. It isn't a threat. There are two men on that sofa, with wives; they've got no more idea than the fountain. They're sitting in front of a man who could put out his hand, and there'd be no Yokohama. He's just asked them, politely, if he could take that little girl home. And they'd shown him a piece of paper.
+He says it so quietly. It isn't a threat. There are two men on that sofa, with wives; they've got no more idea than the fountain. They're sitting in front of a man who could put out his hand, and there'd be no Narita. He's just asked them, politely, if he could take that little girl home. And they'd shown him a piece of paper.
 
 Makima holds out her own hand for that.
 
-“Chief Makima,” says the one on the left. He's got up. He's from the third floor of the Foreign Ministry; she's had his knees under her table. He's sweating. “We'd been told that you might take an interest. I'd like to say that it's all in order. She was handed over at a quarter to three. She's in perfect health. There's to be no, it's been thought best that there shouldn't be any sort of an *incident*.”
+“Chief Makima,” says the one on the left. He's got up. He's from the third floor of the Foreign Ministry; she's had his knees under her table. He's sweating. “We'd been told that you might take an interest. I'd like to say that it's all in order. We were to collect her at a quarter to three. She's in perfect health. There's to be no, it's been thought best that there shouldn't be any sort of an *incident*.”
 
 It's in two languages. It's on good thick paper. *One (1) minor, female, surplus to requirements, to be returned to the country of origin.* She reads it all. She doesn't skip. She goes right down to the bottom, to the seals; there's the eagle, and there's the chrysanthemum.
 
@@ -35,17 +35,17 @@ She looks at the date. She reads it a second time.
 
 He doesn't say anything. He's gone the colour of candle wax.
 
-“It's Monday,” says Makima. “She's been in the country for two hours. How did you know, on Friday, that there would be one over?” ᴹᵏ
+“It's Monday,” says Makima. “She's been in the country for twenty minutes. How did you know, on Friday, that there would be one over?” ᴹᵏ
 
 The frog's spitting. It goes up, and comes down.
 
-“There was a conversation,” says the man. He's got his eyes on her shoes. “At a much higher level. It was represented to us that there'd be a party of four coming through. It'd be under a choir. They only wanted us not to look in the bus. It was felt that if we'd, that it'd be preferable to have it happen *quietly*. They did offer us the one. As a courtesy. We'd asked for it, we said that there ought to be some—” He's lost hold of it. He swallows. “We did *get* one,” he says.
+“There was a conversation,” says the man. He's got his eyes on her shoes. “At a much higher level. It was represented to us that there'd be a party of four coming through. There'd be something a little *odd* about three of them. They only wanted us not to stop them at the desk. It was felt that if we'd, that it'd be preferable to have it happen *quietly*. They did offer us the one. As a courtesy. We'd asked for it, we said that there ought to be some—” He's lost hold of it. He swallows. “We did *get* one,” he says.
 
 She's a very good face. She's had it for longer than there's been glass. She stands there, in her pearls, and keeps it exactly where it is.
 
 They'd known. It had been in somebody's tray. She'd sat in her kitchen, in a pair of spectacles, with a passenger list, so pleased with her stamp; and there'd been a man on the top floor of her own Ministry, with his tea, who could have picked up a telephone. He hadn't even been bribed. He'd only thought that it would be less of a bother.
 
-They'd made a fool of her. That's the first thing that she feels, and it's as cold as a key. She'd promised Mau something, and these people had sat in a room, and drunk tea, and let her go on promising it. She'd had to watch him go up to a row of coat hooks.
+They'd made a fool of her. That's the first thing that she feels, and it's as cold as a key. She'd promised Mau something, and these people had sat in a room, and drunk tea, and let her go on promising it. She'd had to watch him tie a shoelace.
 
 She can feel Mau. He hasn't moved. It's only that it's gone so *still* in there. She had known what he was like when he's angry: it's hot, and it's got a noise to it, it's a dog on a chain. She'd sooner have that. This is like looking down a lift shaft.
 
@@ -95,7 +95,7 @@ It's Mau that she's chosen. She hasn't let go of him since the fountain. She's s
 
 He's talking in his usual voice. Nobody would know. Makima's got her shoulder up against him, and she's holding on to the back of his belt.
 
-The others had been told. He'd rung from the hotel. He had only said, “It's one”; and he'd heard Kobeni breathe, at the other end, and put the telephone down very gently, as you would on somebody asleep.
+The others had been told. He'd rung from the airport. He had only said, “It's one”; and he'd heard Kobeni breathe, at the other end, and put the telephone down very gently, as you would on somebody asleep.
 
 The front door's open. They're all in the hall. They've got their slippers on. Himeno had got back with Aki's car. She's had her face in cold water; she's holding a goldfish bowl, in front of her, like a lantern. Kobeni's got her apron on. She's done up all her buttons wrong. They look at what's coming up the stairs; and it's so *small*. There's such a lot of doorway round it.
 
@@ -131,15 +131,15 @@ She has six rice balls. She has the one with the moustache. She has it explained
 
 Himeno has to go and look for the salt.
 
-She isn't shy of anybody. She talks the whole time, with her mouth full. It's all cows. There was a farm, next to the home, you could see it over the wall. There was a sister who was nice, and there was one that wasn't. There'd been Jakob. There'd been Minna, who'd had a cough, and the big one that they'd called Bär. You'd got to hold hands. Bär had let her have the window. They'd sung on the bus; they weren't in the choir really, they'd only moved their mouths, it was a joke. And they'd gone up in a lift, with mirrors. There was a lady, who'd got purple hair, and she was very pretty. She had looked at them all, and she'd said: *not that one*.
+She isn't shy of anybody. She talks the whole time, with her mouth full. It's all cows. There was a farm, next to the home, you could see it over the wall. There was a sister who was nice, and there was one that wasn't. There'd been Jakob. There'd been Minna, who'd had a cough, and the big one that they'd called Bär. You'd got to hold hands. Bär had let her have the window. And a man had come, with a briefcase, and taken them to a hotel, in the town, to have cake. They'd gone up in a lift, with mirrors. There was a lady, who'd got purple hair, and she was very pretty. She had looked at them all, and she'd said: *not that one*. So Hanne had stopped outside, with the cake. The others had gone in to see a train set. It can't have been a very good one. They hadn't wanted to talk about it, after. They hadn't wanted to talk about anything.
 
-Makima's putting that into Japanese for them, a piece at a time, as it comes. She does it in a level sort of voice, as she would at a conference. She'd like to hear more about the lady. She's making a note of the hair.
+Makima's putting that into Japanese for them, a piece at a time, as it comes. She does it in a level sort of voice, as she would at a conference. She'd like to hear more about the lady. She makes a note of the hair. They've only ever had an old man, and a lot of dolls; nobody had told them that there was a real one.
 
 “Why not?” says Himeno. It's got away from her. ᴴⁱ
 
 Makima asks it for her. Hanne shrugs. She's after a grain of rice, with one finger.
 
-She'd had the hiccups, she says.
+She'd had the hiccups, she says. She gets them when there's cake.
 
 * * *
 
@@ -273,9 +273,19 @@ There isn't a thing on the road. Sekine's gone home in a taxi; Mau's driving. Ma
 
 They'd had as many as they could. It was what she'd told him. It had been one.
 
-She knows what he's doing. He's at that row of hooks. He's going to be there for a long time. She doesn't tell him to come away.
+She knows what he's doing. He's on that bit of carpet, with his arms round some coats. He's going to be there for a long time. She doesn't tell him to come away. But she'd promised him something; and she goes and gets it out.
 
-“They were on the second floor,” says Mau. “All those old people. They'd got flowers on. They thought that it was *lovely*.” ᴹ
+“It wasn't us, for waiting,” says Makima. She says it to the roof of the car. She's got every word. “They did it because they want to get rid of you. They killed them. It was him with his pen, and it was her.” ᴹᵏ
+
+He doesn't say anything. He's got his jaw set. She feels him try it, to see if it'll bear his weight.
+
+“Again?” she says. ᴹᵏ
+
+“Again,” says Mau. ᴹ
+
+She says it again.
+
+“They walked right by the band,” says Mau. “There was a lady who said how nicely they were holding hands.” ᴹ
 
 “Yes.” ᴹᵏ
 
@@ -305,7 +315,7 @@ It takes her quite some time to be sure of her voice.
 
 It's red. It's red. It's green.
 
-He doesn't put his foot down. He's looking at her. There's that deep blue, that goes all the way back; and he's so tired, and he's got a smear of jam on his collar.
+He doesn't put his foot down. He's looking at her. There's that deep blue, that goes all the way back; and he's so tired, and he's got a smear of jam on his collar. It's hers. Nothing ever gets on him; and he'd let that.
 
 “I love you,” says Mau. ᴹ
 

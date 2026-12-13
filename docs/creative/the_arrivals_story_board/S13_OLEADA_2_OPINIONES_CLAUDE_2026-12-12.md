@@ -831,3 +831,24 @@ Aplicado en #67 y #69.
 > "tus mejoras a lo intimo si pero se siente que puedes ahcer mas y puedes expandir describir mas no te limites si agregas miles de palabras ams esta bien no hay un amximo ni un minimo"
 
 (Lo que mandó junto sobre los ojos violeta y la mesita ya estaba decidido en las rondas 3 a 6: los ojos cambian al prender el dominio y se quedan así al volver del Infierno; en la mesita repasa el bag, no crea un dominio.)
+
+## Ronda 40 (Mauri, 2026-12-13): poderes rotos en el V90
+
+> "volviste a romper el infinty luego los six eyes cuando mau no ve quien se llevo la carta leugo lo de himeno vienod no hace sentido creo que haces mucho simil y te pierdes en ves de describir que encontro algo que no estaba en el cerebro d ehimeno ahora hay algo grbado o que se esta grabando y dices que todo mundo lo tiene cuando no es verdad"
+
+> "y revisa si no rompiste algo mas de paso del bag y asi que no de sentido"
+
+> "siento que con los mocosos sera creo que lo mejor que ya fueron convertidos y que fue muy tarde por esperar y mau no se enoja con makima sino puede decir they are doing this because they want to remove me so as far as im concerened they killed them not us for waiting"
+
+**Corregido:**
+- **#32:** la lluvia de Nemuro no lo moja; los calcetines amarillos ya los había visto (la gracia es que se los enseñen).
+- **#33:** Mau ve quién deja la carta (la mujer que trapea) y quién se la lleva (el de los lunch boxes), y la sigue hasta que sale de su alcance. Makima la deja ir a propósito: quiere saber dónde viven.
+- **#33, #37, #47, Himeno:** se quitó el cuarto con la puerta y la luz. Es un pedazo del cerebro, al frente a la derecha, que el día anterior no estaba. Produce energía maldita. En el #47 ya se le está escribiendo algo, todavía ilegible. **Solo lo tienen Mau y ella.**
+- **De dónde sale la CE en este mundo:** de los pulsos de la celda (11 a 13 de agosto), no de que Mau "gotee" (con Six Eyes casi no tira nada). Himeno estuvo dos días afuera de esa puerta, con un ojo que le devolvió la rueda. Los demás solo sueltan un poco y no lo controlan; de ahí las maldiciones. Makima no produce: la suya es la de Mau.
+- **#31:** Munich queda fuera del alcance de sus ojos; mira por el hilo, con los ojos del viejo.
+- **#40, #41, #47, #48:** el espejo, las medias y los letreros ya los vio; juega a buscarlos porque ella quiere.
+- **#53, #54:** tenía a los asesinos a la vista desde temprano, pero estaba metido en el mar.
+- **#56:** el librero le cae encima porque él lo deja; Himeno se da cuenta de que no trae nada puesto.
+- **#58, #59 (idea de Mauri):** los del avión son los niños de verdad. Los convirtieron el 4 de septiembre en Munich, mientras esperaban, y ya estaban pagados. Al pisar Japón se van y quedan los abrigos. Mau no se enoja con Makima: "As far as I'm concerned, they killed them. It wasn't us, for waiting." Ella se lo repite en el carro. Hanne viva. Se quitaron el coro, el hotel de Yokohama y los muñecos de reloj.
+- **#60, #62, #64, #65:** Mau sabe que la comisaría de Toshima son muñecos (pasó el sábado 13, mientras dormía) y Makima los pide a propósito. Sabe que la muñeca de cera estaba en la tienda. Ve a la Santa real desde que entra a Japón el sábado 20; no la mata antes porque el contrato ya está pagado y ella tiene que pedirlo. Pierde al viejo de las plantas por ver la pelea de Igris.
+- **#65, #66, #69:** el ejército son miles (6,500), no novecientos.

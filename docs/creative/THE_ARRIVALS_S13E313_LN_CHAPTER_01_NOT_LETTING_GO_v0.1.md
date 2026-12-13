@@ -1211,7 +1211,7 @@ She makes him hold it up, so that she can see.
 
 She doesn't say anything. She takes it away from him. She folds it up as small as it'll go, and puts it in her fist, and puts her fist under her chin.
 
-He looks, for the first time since breakfast, at all the rest of it. It's been a very long day for somebody. There are eleven of them, sitting in a row, in a cell with a light on, and they've each got the same look; they'd been so *careful*. There's a boy asleep on the floor of a flat. He has one foot in somebody's ear. He's had two helpings, he's watered his plant; and nothing whatever has happened to him. He's written that down.
+He looks, for the first time since breakfast, at all the rest of it. It's been a very long day for somebody. There are nine of them, sitting in a row, in a cell with a light on, and the other two have gone home. They've each got the same look; they'd been so *careful*. There's a boy asleep on the floor of a flat. He has one foot in somebody's ear. He's had two helpings, he's watered his plant; and nothing whatever has happened to him. He's written that down.
 
 *wed. nothing,* it says. And he'd thought for a bit. He'd licked the pencil.
 

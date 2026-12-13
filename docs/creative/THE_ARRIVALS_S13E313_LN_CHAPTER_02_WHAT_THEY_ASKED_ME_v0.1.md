@@ -45,7 +45,7 @@ She tips a basin of water over her head. It doesn't help. There isn't a tap in t
 
 Kobeni's turned bright pink. She's got soap all over her hair; she's got it done up in a point. She's trying her very hardest to keep a straight face, and it's getting out at the corners.
 
-“I did think it might be one of those,” she says. “When I heard the second bath.” ᴷᵒ
+“I did think it might be one of those,” she says. “When I heard the third bath.” ᴷᵒ
 
 She bends over to rinse. She's got her neck stretched out, and the water goes down it, and takes off the suds; and Himeno's looking right at it.
 

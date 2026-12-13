@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 68
 **Source episode:** S13E324
-**Continuity state:** Saturday 20 September, day two hundred and nine, from ten past twelve to fourteen minutes past. The west side of Ikebukuro station. Told from Makima's side. The shop's empty, with the lights on, and there's a train going round on the roof. A girl with one glove off has been walking up and down the road since noon. There were some people who'd only come out to look. Makima has what she came with; there's one thread with somebody on the end, and it says the same two words, over and over, and she's keeping time by it. Quanxi's on the kerb; she was paid to walk in at a door. There's an old man on the station steps, in between two soldiers made of iron, with a palm in his arms. Denji gets to him first.
+**Continuity state:** Saturday 20 September, day two hundred and nine, from ten past twelve to fourteen minutes past. The west side of Ikebukuro station. Told from Makima's side. The shop's empty, with the lights on, and there's a train going round on the roof. A woman with one glove off has been walking up and down the road since noon. There were some people who'd only come out to look. Makima has what she came with; there's one thread with somebody on the end, and it says the same two words, over and over, and she's keeping time by it. Quanxi's on the kerb; she was paid to walk in at a door. There's an old man on the station steps, in between two soldiers made of iron, with a palm in his arms. Denji gets to him first.
 
 *When: Saturday, September 20, 1997, from 12.10 to 12.14. The west gate, Ikebukuro.*
 
@@ -29,11 +29,11 @@ They'd only come out to look. It was noon, on a Saturday, and there had been a l
 
 They're standing there yet. It's five hundred. It's six. They're in rows. They fill up that road from the one side to the other, as straight as teeth; and they've all turned their heads to the left, and they've all got the same smile. There's a man with an ice cream. It's running down his wrist.
 
-There's a girl going along the front of them. She's got one glove on. She's holding the other. She's got purple hair, and a short black frock, and she's strolling, like somebody at a flower show. There are still three or four who hadn't been done. They're on their knees. She puts out a finger, and touches one on the end of his nose.
+There's a woman going along the front of them. She'd be thirty, at the very outside. She's got one glove on. She's holding the other. She's got purple hair, and a short black frock, and she's strolling, like somebody at a flower show. There are still three or four who hadn't been done. They're on their knees. She puts out a finger, and touches one on the end of his nose.
 
 He gets up, and dusts himself off.
 
-“There,” says the girl. She's got a light, pleasant, sleepy sort of voice. She looks round. “Hello, Makima,” she says. “I heard you'd had a disappointment.”
+“There,” says the woman. She's got a light, pleasant, sleepy sort of voice. She looks round. “Hello, Makima,” she says. “I heard you'd had a disappointment.”
 
 * * *
 
@@ -137,7 +137,7 @@ She calls it out. She does call. She'll know that, after. It's only that there's
 
 He's come out sideways. He's got the tub first. He's standing on the pavement, in the sun, with a hand on the boy's shoulder, getting his balance. He's saying something about his knees.
 
-“What a lovely palm,” says the girl.
+“What a lovely palm,” says the woman.
 
 She's just going by. She isn't even looking. She's put up her hand, as you'd put it up to brush off a leaf; and she's patted him on the cheek.
 
@@ -169,7 +169,7 @@ It's like coming round a corner, and there's a glass.
 
 *Yes,* thinks Makima. *It's that. It's just like that.*
 
-“He's quite good,” says the girl. She's stopped, to see. She's got her head on one side. “He'll do for the watering. You've got to have somebody who knows about roots.” She holds out her bare hand, with the palm up, and waggles the fingers. “I'd like the heart, please,” she says to Denji. “You can hang on to him, if you want. I don't mind. It's only that I've come such a long way.”
+“He's quite good,” says the woman. She's stopped, to see. She's got her head on one side. “He'll do for the watering. You've got to have somebody who knows about roots.” She holds out her bare hand, with the palm up, and waggles the fingers. “I'd like the heart, please,” she says to Denji. “You can hang on to him, if you want. I don't mind. It's only that I've come such a long way.”
 
 He lifts up his head.
 
@@ -179,7 +179,7 @@ There's nothing there. She's seen that boy greedy, and she's seen him frightened
 
 She's never heard it make that noise.
 
-It isn't a saw. It's a scream, with teeth on. He's gone through her before anybody's seen him start; she's in two, from the hip to the shoulder, with that sleepy look on; and there's three people in the fourth row have fallen down in halves, and she's whole. “Ow,” she says. He's come round. He takes off her arm. He takes off her head. It's somebody else's, it's rolling, there's a hockey stick. “You can do it as often as you like,” says the girl. “I've got hundreds.” He isn't listening. He's not fighting. He's just got to be in there. He's throwing himself at her like a thing in a trap. It's chips of wood, and straw, and it's red, as well. It's his. He's not keeping any of it back. He's burning it up, it's coming off him like a fountain; he's roaring something, over and over, with his mouth full of petrol, and it might be a word. It might be *three*. ᴰᵉ
+It isn't a saw. It's a scream, with teeth on. He's gone through her before anybody's seen him start; she's in two, from the hip to the shoulder, with that sleepy look on; and there's three people in the fourth row have fallen down in halves, and she's whole. “Ow,” she says. He's come round. He takes off her arm. He takes off her head. It's somebody else's, it's rolling, there's a hockey stick. “You can do it as often as you like,” says the woman. “I've got hundreds.” He isn't listening. He's not fighting. He's just got to be in there. He's throwing himself at her like a thing in a trap. It's chips of wood, and straw, and it's red, as well. It's his. He's not keeping any of it back. He's burning it up, it's coming off him like a fountain; he's roaring something, over and over, with his mouth full of petrol, and it might be a word. It might be *three*. ᴰᵉ
 
 “He'll bleed to *death!*” says Aki. He's trying to get through. There's a whole hockey team in front of him. “*DENJI!*” ᴬᵏⁱ
 
@@ -189,7 +189,7 @@ They've drawn in. It's all of them, in that road. They've shut up the gaps. They
 
 Somebody's come through, between the skates and the shears. She's slipped in sideways. She's in a new pair of shoes. There's two of her, now; or else there's one who'd been lent the hair. She's looking at Kobeni. She's looking at that bruise on her cheek.
 
-“Oh, you poor thing,” says the girl. She puts out her hand.
+“Oh, you poor thing,” says the woman. She puts out her hand.
 
 It's quite slow. Kobeni sees it. She could have been in the next street; she's the quickest that there is. She'd only got to take one step.
 
@@ -205,7 +205,7 @@ She's in front. She'd never have thought that there was room. She's got her back
 
 “You can't,” says Makima. It's a whisper. She's nearly done. “I'm full. There's only the one person who can do that, and he *asks*.” She's got her own two hands up, round that thin wrist. She's squeezing. She can hear it go. “You took him away,” she says. “He was going to do the *gutter*.” ᴹᵏ
 
-The girl's looking at her, from four inches off, with the greatest interest.
+The woman's looking at her, from four inches off, with the greatest interest.
 
 “You're crying,” she says. “I didn't know you could.”
 
@@ -227,7 +227,7 @@ There's a puff of something white. It's in front of her face. It comes, and it g
 
 It's her breath.
 
-She thinks that it's smoke. There's another. There's one coming from Himeno's mouth, and it's hanging there. The girl's looking up. She's still got that broken hand on Makima's cheek. There's a sort of a feathering, along her lashes. It's frost.
+She thinks that it's smoke. There's another. There's one coming from Himeno's mouth, and it's hanging there. The woman's looking up. She's still got that broken hand on Makima's cheek. There's a sort of a feathering, along her lashes. It's frost.
 
 It's on the palm. He'd dropped it. It's lying on its side, in the road, with its roots out, and it's going from the tips, with a tiny creak, every leaf of it, as white as bone.
 

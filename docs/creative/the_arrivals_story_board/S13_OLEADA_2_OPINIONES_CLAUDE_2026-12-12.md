@@ -755,3 +755,39 @@ Aplicado en #67 y #69.
 | 46–52 | Denji sobre Santa; cada golpe se le abre a Mau. Deja de reírse. |
 | 52–58 | Los seiscientos. El Purple baja sobre ellos: no deja nada, ni dolor. |
 | 58–60 | La ciudad se levanta, la navaja, Reze, la última piedra. |
+
+## Ronda 36: el minuto, decidido (Mauri, 2026-12-13). Manda sobre la tabla de la ronda 35
+
+> (la sangre) "mas que hizo el vow dentro de la barrera y si osea ya tiene el cerebro roto de hell y ahora que use tres techincas lo rompe aun mas"
+> (el velo) "si para aqui solo que al vail le pone las vows"
+> (los pedazos) "si pq ahora saben que public safety y este monstruo los estan recolectando"
+> (el Purple) "y el purple tmb" (empieza en el minuto de gracia)
+> (Cosmo) "aqui que saque una mini barrera de las de frieren para hablar y aun sigue lo de que el damage a otros y aqui denji pues anda apaleandole a santa"
+> (los seiscientos) "si que las sombras hayan juntado a los 600 en un lugar durante el minuto y ahi dispara el purple lo comprime de ser del size de la ciudad a algo solo apra los 600"
+> (el dragón) "mas que kamish tal ves al de valdezir o veldora pq si es uno de ellos su presencia sola causa un cambio climatico dentro de la barrera osea que salga un dragon y comience un huracan o que comence a nevar estaria duro"
+> (el sol morado como reloj) "si mejor y cuando esten lsitos los 600 lo comprime y se los lanza"
+> (la navaja) "si osea que tal ves le iba a cortar el brazo como la otra ves un call back"
+> (Santa) "si ves el manga santa real la que manipula a tolka es 30 max y de pelo morado"
+
+**Decidido:**
+- **El velo es la barrera y lleva los votos puestos.**
+- **Usa tres técnicas:** el Purple de arriba (Limitless), Shrine y la sangre. Ya traía el cerebro roto del Infierno y esto lo rompe más. No es que se libere un lugar (idea de Claude, descartada): lo hace y lo paga.
+- **Infinity apagado** paga el Purple sin manos ni cánticos. Todo le pega.
+- **El Purple empieza en el minuto de gracia**, del tamaño de la ciudad, y es el reloj. Cuando las sombras ya juntaron a los seiscientos en un solo lugar, lo comprime a algo solo para ellos y se los lanza.
+- **Cosmo:** mini barrera de maná (la de Frieren) para poder hablar diez segundos. Mientras, Denji está golpeando a Santa, y esos golpes le llegan a Mau ahí adentro, a media plática.
+- **El dragón:** uno de los True Dragons, por el clima dentro de la barrera. Recomendación de Claude: el de hielo (modelo Velzard). Nieva en septiembre sobre Ikebukuro, y es la nieve a la que todos querían ir.
+- **La navaja** iba al brazo de Denji, como el 13 de marzo (S13E191): se lo iba a quitar para que se calmara. Se le va el CE y Reze se cruza.
+- **Public Safety y Mau quedan como los que están juntando los pedazos del Gun Devil;** de ahí la carrera.
+
+| Tiempo | Qué pasa |
+|---|---|
+| Antes | Hoyo negro; Kishibe; lo deshace; Ciel y los votos; Makima a la celda |
+| −60 a 0 | Se comen los pedazos; él estira y flota; el velo con los votos; el Purple empieza a crecer; el discurso; un Devil se hinca |
+| 0–8 | Un Dismantle; el edificio |
+| 8–18 | Cuerpo a cuerpo; Makima escoge |
+| 18–26 | Le dan; Piercing Blood; Power "Silence. I'm helping." |
+| 26–34 | Sale el dragón y empieza a nevar; rayos de luz entre la nieve; las sombras van juntando a los seiscientos |
+| 34–44 | Cosmo, dentro de la mini barrera; los golpes de Denji a Santa se le abren a Mau |
+| 44–50 | Deja de reírse |
+| 50–56 | El Purple se comprime y baja sobre los seiscientos, con nieve |
+| 56–60 | La ciudad se levanta; la navaja al brazo; Reze; la última piedra |

@@ -65,7 +65,7 @@ He's got his one finger out. He moves it. It's no more than you'd do to a crumb.
 
 It's a line. It's just the one. And then it's a good many, it goes on being done to him; it's a coat, and it's a button, it's a nice white beard. It's so fine, by the end, that it's only dust. It's blowing off that great burning hand, over the side. There's a bit of string. It comes down last. It lies there on the road, in a curl.
 
-The girl by the chemist's has put her hand up to her mouth. He'd thought that she was laughing. She's bitten it.
+The woman by the chemist's has put her hand up to her mouth. He'd thought that she was laughing. She's bitten it.
 
 *Nine years*, she'd said that it had taken her.
 
@@ -187,7 +187,7 @@ She doesn't say any more. She's put her hand flat, on the place. She's holding i
 
 It's nearly half past.
 
-It's still all there. He'd not forgotten it. There's a road full of people, smiling at a bank. There's the girl, where he'd told her to wait; she's sitting on the edge of a tub. There's forty or fifty with hats on, who've got up off their faces, and are looking at each other. They've come for something. It's all been paid for. There's a man on a roof, with a camera; there's two helicopters. They'll have this on in Macau.
+It's still all there. He'd not forgotten it. There's a road full of people, smiling at a bank. There's the one in the black frock, where he'd told her to wait; she's sitting on the edge of a tub. There's forty or fifty with hats on, who've got up off their faces, and are looking at each other. They've come for something. It's all been paid for. There's a man on a roof, with a camera; there's two helicopters. They'll have this on in Macau.
 
 There's that boy, in the middle of the crossing, on his knees. He's got his face in an old jacket. Nobody's gone to him. They don't know how.
 

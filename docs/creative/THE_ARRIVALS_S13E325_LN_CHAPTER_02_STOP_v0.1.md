@@ -17,7 +17,7 @@ It's the sky that does it. It's over the shop. There's that black line, and it's
 
 *Bub*, it goes. She can feel it in the kerb.
 
-“What *is* it?” says the girl. She's still got two fingers on Makima's face. She's forgotten them. She's got her head tipped right back. “That's shut,” says the girl. “I paid for that. It doesn't *open* from there.”
+“What *is* it?” says the woman. She's still got two fingers on Makima's face. She's forgotten them. She's got her head tipped right back. “That's shut,” says the woman. “I paid for that. It doesn't *open* from there.”
 
 *Dub.*
 
@@ -115,7 +115,7 @@ He's there. He's in front of her.
 
 He's so *cold*. It's like an open door. He's looking down at her. She can see herself, in all that violet, twice, with her hair on end. He's got blood out of both his ears. It's frozen.
 
-He looks at what's on her cheek. It's a hand. There's a girl on the other end of that, in a black frock. She's gone quite still. She's got her lips apart.
+He looks at what's on her cheek. It's a hand. There's a woman on the other end of that, in a black frock. She's gone quite still. She's got her lips apart.
 
 He takes hold of it. He does it with his finger and thumb. He undoes it. He does the one finger, and he does the next; it's how you'd take something off a baby.
 
@@ -125,7 +125,7 @@ He puts it back by her side. He gives it a pat.
 
 “You're the one who talks,” says Mau. “I looked for wax.” He thinks about that for a while. It seems to be a long way for it to come. “You can wait there,” he says. “I'm just going to do these first.” ᴹ
 
-The girl's nodded. She's got a most extraordinary look. It isn't fear; she's like somebody who's been all her life in a doll's house, and has seen a person go past the window.
+The woman's nodded. She's got a most extraordinary look. It isn't fear; she's like somebody who's been all her life in a doll's house, and has seen a person go past the window.
 
 He's turned round. He's got his back to her.
 

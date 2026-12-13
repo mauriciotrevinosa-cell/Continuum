@@ -87,7 +87,7 @@ They've stopped. It's all of them, the policemen, and the man with the van. They
 
 It's the number 93. It's been parked there since ten.
 
-There's an old man on the top, in the front seat. He gets to his feet. He's got a good coat, and a white beard. He's got a face that you'd tell anything to. There's a young woman next to him; you'd have thought that she was his granddaughter. She's got purple hair. She's got her chin on the rail, and her hands folded, in grey suede. She's looking at the shop with such interest.
+There's an old man on the top, in the front seat. He gets to his feet. He's got a good coat, and a white beard. He's got a face that you'd tell anything to. There's a woman next to him. She's not thirty; you'd have thought that she was his daughter. She's got purple hair. She's got her chin on the rail, and her hands folded, in grey suede. She's looking at the shop with such interest.
 
 She's got a heart. It's going along quite nicely.
 
@@ -107,7 +107,7 @@ Mau's already done it. It's crossed the road. It's gone in at the one ear, and o
 
 He sits down. He doesn't get up again.
 
-The girl puts her glove over her mouth. She's yawned.
+The woman puts her glove over her mouth. She's yawned.
 
 * * *
 

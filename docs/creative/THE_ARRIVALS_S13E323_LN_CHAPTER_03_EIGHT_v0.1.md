@@ -263,7 +263,7 @@ She shuts her teeth. It tastes of pencil.
 
 There's somebody come running down the stairs. It's a clerk; it's the one with the cousin. He's got no jacket. He's hanging on to the door.
 
-“It's Ikebukuro,” he says. “It's on the wireless. The shop's *empty*. It's just standing there, with the lights on. And there's people, they were only looking, they'd come out of the station to see; and there's a girl walking down the road with her glove off, and she's touching, she's only *touching* them—”
+“It's Ikebukuro,” he says. “It's on the wireless. The shop's *empty*. It's just standing there, with the lights on. And there's people, they were only looking, they'd come out of the station to see; and there's a woman walking down the road with her glove off, and she's touching, she's only *touching* them—”
 
 He's seen the chairs. He's seen who's on the floor.
 

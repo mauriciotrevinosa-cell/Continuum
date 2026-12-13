@@ -185,11 +185,11 @@ He's going to say something. He's bent down; and he's stopped. He's put his head
 
 He's listening to it. He's got two fingers out. He puts them on the side of her neck. He looks round, for Makima. His eyes have got very large.
 
-“It stopped,” says Mau. ᴹ
+“It's been running,” says Mau. “It's *sore*.” ᴹ
 
-“I dropped her,” says Makima. She'd sooner say it. “I couldn't find it. I was looking for you. It was about two minutes.” It's like swallowing a stone. “Kobeni showed me how it went.” ᴹᵏ
+“That was me,” says Makima. She'd sooner say it. “When you went. I'd got so much of it, and it all went in at the back of her. She was on the floor.” It's like swallowing a stone. “It never stopped. I'd told it in May, and it just got on with it. I could hear it. It was the only one that I could find.” ᴹᵏ
 
-“I'm *fine*,” says Himeno. “I came back. I'm getting quite good at it.” Her lip's shaking so much that she's got to bite it. She's got hold of his ankle. “You great stupid *long*—” she says; “you go and kiss a person on the *head*—” ᴴⁱ
+“I'm *fine*,” says Himeno. “I'm a *metronome*. I'm getting it put on a card.” Her lip's shaking so much that she's got to bite it. She's got hold of his ankle. “You great stupid *long*—” she says; “you go and kiss a person on the *head*—” ᴴⁱ
 
 He's sat down.
 

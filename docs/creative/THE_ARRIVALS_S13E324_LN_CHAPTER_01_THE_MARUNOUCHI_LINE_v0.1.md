@@ -89,7 +89,7 @@ It's so quiet that Makima has to turn round to see if she'd said it.
 
 And Makima's shut her eyes. It's gone right through her, like a skewer. She'd bought those. She had gone into a shop, in Ginza, by herself, in the spring. She'd tried on eleven pairs, with her eyes crossed; she'd wanted ones that would be round.
 
-“*Go on*,” she says. She says it aloud. She does it every time. On the far side of that empty seat there's somebody breathes in. ᴹᵏ
+*Go on*, it says. It's that small weight, on the end of its thread. She breathes when it does. “*Go on*,” says Makima, after it, under her breath. On the far side of that empty seat there's somebody who's got a hand to the back of her neck. ᴹᵏ
 
 * * *
 
@@ -119,19 +119,19 @@ He gets his feet under him. He puts up his left arm, to see if it'd like it.
 
 “It's Tokyo,” says Himeno. “You'd want to change, for Tokyo.” ᴴⁱ
 
-She's grey. She's lying along the seat, with her head against the pole. She's got a hand down her own collar, flat. She's holding on to her heart like a person with a hat in a wind.
+She's grey. She's lying along the seat, with her head against the pole. She's got a hand down her own collar, flat. She's holding on to it like a person with a hat in a wind.
 
-“I'm doing it,” she tells Makima. “I'm being *funny*. Give me a chance. I've been dead twice, this year, and I can't say that it's improving.” Her chin's going. “I was lying there,” says Himeno, “looking at your *shoes*. I couldn't get my breath. And I thought, *it's not her fault. She's only gone and lost him.* I thought, *I know what that is. It's like the stairs going.* I wasn't even cross. I wanted to come over there and put my arm round you, and I couldn't work out which one was my arm.” ᴴⁱ
+“I'm doing it,” she tells Makima. “I'm being *funny*. Give me a chance. I've had your *insides* in my ears for a quarter of an hour. I've had better afternoons with a drill.” Her chin's going. “I was lying there,” says Himeno, “looking at your *shoes*. I couldn't get my breath. And I thought, *well, that's not me. I'm not that frightened of anything.* I thought, *that's her. That's what she's got. She's been going about with that, and nobody'd know.* I wanted to come over there and put my arm round you, and I couldn't work out which one was my arm.” ᴴⁱ
 
-Makima can't answer. It's all that she can do to say the other thing.
+Makima can't answer. It's all that she can do to keep time.
 
-She'd had hold of that heart for a hundred and sixteen days. She's had it in between the gas bill and the dogs. She'd never thought what it *was*. It's about as big as a pear. It had stopped; it had been looking at her, with its eyes open, and trying to tell her the one about the parrot.
+She'd had hold of that heart for a hundred and sixteen days. She's had it in between the gas bill and the dogs. She'd never thought what it *was*. It's about as big as a pear. She'd thought that it was she who was keeping that going.
 
 She reaches out. She goes right across the seat. She doesn't lean on it. She takes Himeno's hand, with the cigarette stains, and she puts it up against her own face, and leaves it there.
 
-“I forgot you,” says Makima. ᴹᵏ
+“It's very loud,” says Makima. “I went all the way along, and there was only you.” ᴹᵏ
 
-“I should think you did,” says Himeno. “I'd have *hit* you, if you hadn't.” ᴴⁱ
+“I've been told that,” says Himeno. “It's usually in a restaurant.” ᴴⁱ
 
 It's Awajicho. It's gone.
 

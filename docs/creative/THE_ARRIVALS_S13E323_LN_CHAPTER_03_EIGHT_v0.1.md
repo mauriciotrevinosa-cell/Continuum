@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 66
 **Source episode:** S13E323
-**Continuity state:** Saturday 20 September, day two hundred and nine, from nine minutes to twelve to noon. The sub-basement at Kasumigaseki. Told from Makima's side, and the same four minutes as Chapter 65, and the six after that. She'd had forty chairs put out. They arrive one at a time, all anyhow, and she counts them. There's a heart that she tells to go on, every second of the day, and for the first time since May she forgets to. Every soldier that he's got stops where he is. Kobeni's still holding the cat.
+**Continuity state:** Saturday 20 September, day two hundred and nine, from nine minutes to twelve to noon. The sub-basement at Kasumigaseki. Told from Makima's side, and the same four minutes as Chapter 65, and the six after that. She'd had forty chairs put out. They arrive one at a time, all anyhow, and she counts them. All of it goes in at the back of Himeno's neck. There's a heart that she'd told to go on, once, in May; it's the only thing on the end of a thread that still answers. Every soldier that he's got stops where he is. Kobeni's still holding the cat.
 
 *When: Saturday, September 20, 1997, from 11.51 to noon. Under the Ministry.*
 
@@ -171,21 +171,21 @@ It's Aki. It's a dreadful voice.
 
 She doesn't want to look. She's busy.
 
-“She's, it's her chest, she's not, *Makima!*” ᴬᵏⁱ
+“She can't, there's nothing *wrong* with her, she can't get her breath, *Makima!*” ᴬᵏⁱ
 
-There's somebody lying on the concrete. She's got one shoe. She's on her side, with her hand clawed up in the front of her shirt. Her eyes are open. They're looking over this way. They aren't blaming anyone. She's got her lips moving; there's no air in it. She's going a bad colour, round the mouth. She's making a joke. She's *trying* to. It's the one with the parrot.
+There's somebody lying on the concrete. She's got one shoe. She's on her side, with one hand clawed up in the front of her shirt, and the other at the back of her neck. Her eyes are open. They're looking over this way. She's going a bad colour, round the mouth. She's making a noise like a saw.
 
-*Go on*, thinks Makima.
+It's the same noise.
 
-It's not there.
+*Oh*, thinks Makima. *It's the window.*
 
-She's always done it. She does it like her own breath. And she's got no breath. She goes for it, and there's just her hand, opening and shutting. She's forgotten how it starts. It's something that you say. She's said it every second since the twenty-seventh of May. She'd said to her, on a balcony, *I don't have to remember*.
+She'd never shut it. She'd never needed to. It's let in a bit of hunger, that's all, it's let in a laugh. And she's got all this, and it's got to go somewhere; it's gone down there like a river down a cellar stair. That's not Himeno's. She'd been kissed on the head. She'd been going to be *funny*. She's got a whole Devil's worth of it on top of her, and she's drowning, in somebody else's water, and she's trying to say that it's all right. You can see her lips. It's the one with the parrot.
 
-“I can't,” says Makima. She's got her hands over her ears. “I can't find it. I haven't got any *air*. Mau does the, he does that, he puts his,” and she's looking round for him, she's looking up, and he's not there. “*Mau*,” says Makima. ᴹᵏ
+“I can't stop it,” says Makima. She's got her hands over her ears. “I can't make it stop. I haven't got any *air*. Mau does the, he does that, he puts his,” and she's looking round for him, she's looking up, and he's not there. “*Mau*,” says Makima. ᴹᵏ
 
 It's the sound that a dog makes, when it's been shut out.
 
-Nobody moves. They've never seen it. It's like seeing a bridge go. Aki's got Himeno's head in his lap, and he's pushing on her ribs, with the flat of his hands, *one*, *two*, and swearing; he's got tears dripping off his chin. Power's put down her hammer.
+Nobody moves. They've never seen it. It's like seeing a bridge go. Aki's got Himeno's head in his lap; he's telling her to breathe, over and over, as if she'd not thought of that. Power's put down her hammer.
 
 And there's a cat, walking along the top of the filing cabinet. Somebody's put down the basket.
 
@@ -199,27 +199,31 @@ She comes across the floor. She's got that hat on. She gets down in front of her
 
 It scrapes. It goes in, about as far as her teeth.
 
-“And *out*. Good. There. Now you tell her.” ᴷᵒ
+“And *out*. Good. There. Have you got something to hold on to?” ᴷᵒ
 
-“He isn't *there*,” says Makima. She's holding on to that shirt. She's about four years old. “Kobeni, there's nobody there. I went all the way along.” ᴹᵏ
+“There's nobody *there*,” says Makima. She's holding on to that shirt. “I went all the way along. They're all, he's turned them all off, there isn't one of them that's got anybody on the end—” ᴹᵏ
 
-“I know. He's late for supper.” It shakes. She gets it back. “He *said*. I'm keeping him some. He undid my fingers. He did them one at a time. You don't go and do that, if you're, you'd only *pull*.” She's leaned in, till that hard yellow brim's up against her forehead. “She's yours,” says Kobeni. “He gave her to you to hold. He gave us *all*. You can be frightened after. I'll do it with you. I'm ever so good at it. But you've got to tell her *now*.” ᴷᵒ
+“There'll be one,” says Kobeni. It shakes. She gets it back. “There's always one. You go round, and you try all the doors. I'm ever so good at it.” She's leaned in, till that hard yellow brim's up against her forehead. “He's only late for supper. He *said*. He undid my fingers, he did them one at a time; you don't go and do that, if you're, you'd only *pull*. I'm keeping him some. You've got to do the next one, now. *In*.” ᴷᵒ
 
-It's dark, in there. She's feeling along a shelf.
+It's dark, in there. She goes along it, with her hand out.
 
-She'd had that voice. She'd had it since before there were any people. She'd said to the sea, *stop*. She'd stood up in front of a man who'd got a whole country behind him, and told him that he was tired. She goes by all those. They're no good. They're great big things, with handles. It's right at the back. It's quite little. It's the one that she'd never had to look for, because he'd been standing there with his hand on it.
+There's such a lot of threads. She'd had it like a loom. They're hanging. She takes hold of them, and they come up in her hand, there's nothing on them. There's the long one. She doesn't touch that. She goes by it with her eyes shut. She's right at the back, where it's only odds and ends, it's the gas bill, and it's the dogs; and there's one that's got a weight on it.
 
-“Go on,” whispers Makima. ᴹᵏ
+It's quite small. It's *tugging*.
 
-It doesn't sound like an order. It's how you'd say it to a horse.
+*Bub-dub*, it goes.
 
-“Go on. Go on, *please*. I've got you. Himeno. *Go on*.” ᴹᵏ
+She'd told it in May. She'd had her hand flat on somebody's ribs, in a cold room, and she'd said two words. That's all she'd ever said to it. She's not given it a thought from one week to the next; she's been asleep, and she's been in France. It doesn't need her to say it again. It's not the kind of a thing that you have to keep on saying. It had been told; and it had put its head down, like a pit pony, and gone on. It's been through a fright that would have stopped a clock. It's going like a hammer, it's scared to death, and it's never so much as missed.
 
-There's nothing.
+*Go on*, it says. *Go on. Go on.*
 
-There's nothing.
+It's what she'd told it. It's only telling her.
 
-There's a whoop. It's like a drain. She's arched right up off the floor, she's got hold of Aki by the hair; she's coughing, and coughing. She's turned her head, and been sick on his shoes. Her lips are coming back.
+Makima opens her mouth. And it goes in. It goes right down, to the very bottom, like a bucket into a well.
+
+“*There* you are,” whispers Kobeni. ᴷᵒ
+
+There's a whoop. It's like a drain. It's from over there; she's arched right up off the floor, and she's got hold of Aki by the hair. She's coughing, and coughing. She's turned her head, and been sick on his shoes. Her lips are coming back.
 
 “—and the vicar says,” croaks Himeno, “*it wasn't the bloody* parrot.” ᴴⁱ
 
@@ -229,7 +233,7 @@ She's crawling. Aki's trying to hold her down. She's got sick on her chin. She g
 
 “He's keeping his gloves on the radiator,” says Kobeni. Her voice is as small as a pin. She's looking straight in front of her. “He put them there this morning. He said that they'd be warm for when he got in.” She has to stop. Her face is all screwed up, like a paper bag. She's got no hand free to cover it. “He wouldn't have put them there,” says Kobeni, “if he, he *wouldn't*—” ᴷᵒ
 
-And it's that. It's the gloves. She's been so good. She's been as steady as a table; and she goes, all at once, with her mouth wide open, like a child that's lost in a shop. Makima's got hold of her. She doesn't know how she came to. She's got one of them in each arm, and she's holding on so hard that there'll be marks, and she's saying it, into the top of that yellow hat, and that terrible hair. She's saying, “*Go on*. Go on. Go on.” It's for all three of them. ᴹᵏ
+And it's that. It's the gloves. She's been so good. She's been as steady as a table; and she goes, all at once, with her mouth wide open, like a child that's lost in a shop. Makima's got hold of her. She doesn't know how she came to. She's got one of them in each arm, and she's holding on so hard that there'll be marks, and she's saying it, into the top of that yellow hat, and that terrible hair. She's saying, “*Go on*. Go on. Go on.” It isn't an order. She's only saying it along with the one that's got it right. ᴹᵏ
 
 * * *
 
@@ -237,7 +241,7 @@ Nobody else is looking. They've found other things to look at.
 
 It's three minutes to twelve. There's a clock, on the wall, that she'd had put up.
 
-Makima's got her breath. It's a poor thing. She's got it like a bird in her hands. She's telling Himeno, *go on*, and she says it every time. She isn't going to let that run by itself again. She's got Kobeni's shirt in her fist, and she's looking over her shoulder.
+Makima's got her breath. It's a poor thing. She's got it like a bird in her hands. She's got hold of that thread, with the small weight on it, and she's breathing when it does. She isn't going to put it down. She's got Kobeni's shirt in her fist, and she's looking over her shoulder.
 
 There's a boy, sitting on the edge of her desk.
 

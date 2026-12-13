@@ -711,3 +711,9 @@ Hecho en #55 (ya habían fumado juntas en mayo, corregido), #56 y #57.
 Aplicado en #67 y #69.
 
 **Escrito (#69–#71).** Llegamos a la pregunta a Kishibe, que es donde Mauri quería el EPUB. Sigue su escena: el hoyo negro, los civiles, Ciel y los votos.
+
+## Ronda 34 (Mauri, 2026-12-13)
+
+> (el corazón de Himeno) "eh no funciona asi creo yo sino makima no podria hacer nada no se aqui si no se / osea queda bien si neta funciona pero si es solo por drama si puede ser un pedo"
+
+**Tenía razón.** En #51 Makima y Mau se durmieron y el corazón siguió. Corregido en #66, #67, #68 y #70: el pánico de Makima inunda a Himeno por la nuca, y el corazón de Himeno, que nunca falla, es lo que saca a Makima.

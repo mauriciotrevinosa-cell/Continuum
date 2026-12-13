@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 68
 **Source episode:** S13E324
-**Continuity state:** Saturday 20 September, day two hundred and nine, from ten past twelve to fourteen minutes past. The west side of Ikebukuro station. Told from Makima's side. The shop's empty, with the lights on, and there's a train going round on the roof. A girl with one glove off has been walking up and down the road since noon. There were some people who'd only come out to look. Makima has what she came with, and she's got a heart to mind, and she says so to it between one breath and the next. Quanxi's on the kerb; she was paid to walk in at a door. There's an old man on the station steps, in between two soldiers made of iron, with a palm in his arms. Denji gets to him first.
+**Continuity state:** Saturday 20 September, day two hundred and nine, from ten past twelve to fourteen minutes past. The west side of Ikebukuro station. Told from Makima's side. The shop's empty, with the lights on, and there's a train going round on the roof. A girl with one glove off has been walking up and down the road since noon. There were some people who'd only come out to look. Makima has what she came with; there's one thread with somebody on the end, and it says the same two words, over and over, and she's keeping time by it. Quanxi's on the kerb; she was paid to walk in at a door. There's an old man on the station steps, in between two soldiers made of iron, with a palm in his arms. Denji gets to him first.
 
 *When: Saturday, September 20, 1997, from 12.10 to 12.14. The west gate, Ikebukuro.*
 
@@ -19,7 +19,7 @@ There's the shop. It's just as they'd left it. It's got its sheets on, and its l
 
 It had been here. It had been exactly here, and it had sat on a small green train with its knees round its ears. She looks at that for as long as it takes to breathe in.
 
-*Go on.*
+*Go on*, says Himeno's heart.
 
 “Oh, my God,” says Arai. ᴬʳᵃⁱ
 
@@ -45,7 +45,7 @@ She's got it all still. There's that cold clear place, where it's very simple. S
 
 It's about eleven of them. They go backwards, through a bus stop. She moves it along. She's got no feeling about it whatever. They aren't people. They'd been people when she was doing up her shoe.
 
-*Go on*, she says.
+*Go on*, it says.
 
 “Bang.” ᴹᵏ
 
@@ -185,7 +185,7 @@ It isn't a saw. It's a scream, with teeth on. He's gone through her before anybo
 
 They've drawn in. It's all of them, in that road. They've shut up the gaps. They've got the lot of them in a ring, about as big as a room, up against the wall of the chemist's. Power's on one knee. She's laughing, she's got no blood left to make anything with. “I shall BITE you,” she's telling them. “I'm going to bite you ALL.” There's Arai. He's down. He's got his hand on his side, and it's running between his fingers; and Kobeni's standing over him. She's got her feet apart. The paddle's broken. It's only the handle. ᴾᵒ
 
-*Go on,* says Makima. *Go on. Go on.*
+*Go on. Go on. Go on.*
 
 Somebody's come through, between the skates and the shears. She's slipped in sideways. She's in a new pair of shoes. There's two of her, now; or else there's one who'd been lent the hair. She's looking at Kobeni. She's looking at that bruise on her cheek.
 
@@ -209,7 +209,7 @@ The girl's looking at her, from four inches off, with the greatest interest.
 
 “You're crying,” she says. “I didn't know you could.”
 
-*Go on*, says Makima.
+*Go on.*
 
 It's like lifting a piano. It's one more. It's only the one. *You don't have to do the next.* She's got a bundle in the front of her shirt; it's gone cold, it's sticking to her. She's leaning on the person behind. There's a forehead, between her shoulder blades. There's a hand come round from the side, with nicotine on it, and got hold of her belt. They're all that's holding her up.
 

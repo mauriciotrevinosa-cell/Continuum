@@ -211,7 +211,7 @@ It's all one movement. He'd worked it out on the way. It's got to be from the ou
 
 That's four.
 
-Himeno won't let go. She's got both fists in him. She's shaking her head, and shaking it. He gets his arm round her. He gives her a kiss, on the top of that terrible hair. “She's going to be frightened,” he says. “You'll have to be funny.” He feels her heart, going like the clappers, against his ribs. *Go on*, it's being told. *Go on.* He lets her go from between his hands. ᴹ
+Himeno won't let go. She's got both fists in him. She's shaking her head, and shaking it. He gets his arm round her. He gives her a kiss, on the top of that terrible hair. “She's going to be frightened,” he says. “You'll have to be funny.” He feels her heart, going like the clappers, against his ribs. *Go on*, it's been told. *Go on.* He lets her go from between his hands. ᴹ
 
 It's up to his knees.
 

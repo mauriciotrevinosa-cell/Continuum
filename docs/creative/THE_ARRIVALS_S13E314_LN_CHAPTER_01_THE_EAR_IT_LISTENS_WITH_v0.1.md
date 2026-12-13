@@ -1,0 +1,326 @@
+# The Arrivals — Light Novel — Volume 90
+## Chapter 52 — The Ear It Listens With
+
+**Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
+**Volume:** 90
+**Reading order:** 52
+**Source episode:** S13E314
+**Continuity state:** Thursday 11 September, day two hundred. Makima can't walk, and won't be mended. He carries her. Himeno has put a line on the refrigerator. Thursday's duck; the four of them, upstairs, with a cushion. They get to talking about dogs: the one that sneezed, the one that slept in the hall for a month, why only Tiramisu has a name. Somebody asks Mau if he ever had one, and he remembers a fight, and that at the end of it there was a dog. He's been in there the whole time. He's never been let out, because nobody here could see him. At home, with the furniture pushed back, Mau makes a vow: Ear will never fight in this world, and everyone in it will be able to see him. Ear agrees. Nine. Somebody had called him that by looking at what was there. Out past the bay something has come up that doesn't care about any of them; it only wants a heart.
+
+*When: Thursday, September 11, 1997. The flat, the car, the third floor, and the flat. It's clear, with a bit of a wind.*
+
+* * *
+
+“It's two hundred,” says Makima. ᴹᵏ
+
+It's the first thing she says. She's got her eyes shut. She's lying on him just as she'd been put, like something that's been washed up on a beach.
+
+“Two hundred what?” says Mau. ᴹ
+
+“*Days*.” She moves her lips as little as she can. “It's since you fell on my floor. I worked it out on Sunday. I was going to do something about it. I'd got a ribbon.” There's a pause. “I can't feel my legs,” says Makima. ᴹᵏ
+
+They're still there. He has a look. There are two, and they go all the way down. He's still in her, as well; he's hardly there, he's as small as a thumb, in all that sore soft heat. She'd never let go. He moves, so as to see her face. She says *ah, ah, ah*, on three different notes.
+
+“I can mend that,” he says. “It'd take me a second.” He's got his palm on the small of her back. It's getting warm. ᴹ
+
+One of her eyes opens. It's got a good many rings in it, and they're all perfectly awake.
+
+“Don't you dare,” says Makima. “That's *mine*. I *made* that.” ᴹᵏ
+
+She's a list of it. She gives it to him, lying there, with her cheek on his tag. Her knees are from the hall. There's one place that's the typewriter. She's got a tram, on her arm, and it's come out beautifully, you can see the rivets. Her stomach aches as if she'd been laughing for a week, and she had. She can't put her thighs together, and she isn't going to try; she'd like it to stop in there for as long as it can. It's like having money in your shoe.
+
+“You're to carry me,” she says. “All day. You *said*.” ᴹᵏ
+
+“All day?” ᴹ
+
+“It's my two hundredth.” ᴹᵏ
+
+So he slides out of her, as slowly as he's ever done anything, with her holding on to his ears. They both look at the ceiling till it's over. He gets up, and he's stiffer than he'd thought. He gets an arm under her knees.
+
+“*Love* you,” says Makima, going through the air. “You've got *APPROVED* on your head.” ᴹᵏ
+
+“I love you. I know.” ᴹ
+
+* * *
+
+Somebody's burning toast. It's Himeno.
+
+She's up before anybody. She's dressed. She's had a bath, and she's got an apron on over her work shirt, and there's a look about her that he can't put a name to: it's as if she'd had her hair cut. She's singing under her breath. She turns round, with the pan, and sees what's coming in at the door.
+
+It's the attaché, in his trousers. He's got the head of Special Division 4 in his arms, in a blanket. There's one long white foot sticking out. There's an arm, and it's got a railway on it.
+
+Himeno looks at them. You'd expect a remark. You can see one going by, behind her eyes, with its hat on.
+
+“Eggs?” says Himeno. ᴴⁱ
+
+“Two,” says Makima. “I'd like them sitting up. I can't.” ᴹᵏ
+
+He puts her on the chair, on a cushion, on another cushion. She lets herself down on it like a duchess getting into a cold sea. Kobeni's come in with the dogs. She's got grass on her socks. She takes one look, and she puts down the leads, and goes off; and she comes back with the pillow from her own bed, and tucks that in behind.
+
+It's on the refrigerator. Makima's facing it. She's got a spoon halfway to her mouth, and she stops, and leans out as far as she's able.
+
+*NOBODY GOES TO SLEEP WITH HIM IN THEM BUT ME*, it says, and that's hers. There's a line under that. It's in pencil. It's so small that you could have taken it for a fly.
+
+**It says** ***noted,*** says Makima. ᴹᵏ
+
+**I saw.**
+
+**She's not scribbled on it. She hasn't drawn a** ***moustache.*** She's gone quite still. She's looking at the back of an apron, and a brown neck with the hair pinned up off it. It's scraping a pan. It's still singing. **What's happened to her? She's all in one piece.** ᴹᵏ
+
+He's thinking about a suit of armour, with a loofah. He'd had an account of it, in the night. It had been brief, as his generally are. *She has found something, my lord,* Igris had said. *It was hers.*
+
+**I think she's got her change,** says Mau.
+
+* * *
+
+He carries her down the stairs. He carries her out to the car.
+
+Sekine's holding the door. He looks at the attaché, and who he's got. He looks straight in front of him.
+
+“By the moat, sir?” says Sekine.
+
+“The short way,” says Makima, with dignity. “It's *Thursday*.” ᴹᵏ
+
+She goes up in the lift on his back. She goes along the corridor like that, with her chin on the top of his head, and her briefcase hanging down in front of him; she says good morning to people. She returns some files. There's a typist who's got engaged. Makima tells her that she's very pleased to hear it. There's a man up a ladder in the doorway of her office, with a trowel. He's looking at the ceiling. He's got his hat pushed back.
+
+“It'll be the damp,” says Makima, over the attaché's hair. ᴹᵏ
+
+* * *
+
+It's Thursday, so it's duck.
+
+He's moved the little table over by the window. There are four places. There are three chairs, and there's a chair with all the cushions off the sofa. The door's shut. There's a nice fresh wind, and the blinds are tapping. She's being fed. She's got him by her, with his arm along the back, and she only has to open her mouth. Kobeni's got her shoes off. Himeno's had two helpings; she's sitting with her elbow on the sill. He's noticed that she isn't looking at his hands. She looked at them once. She'd had a good long honest look, and she'd said, “Pass the plums”; and that was that, as if she'd just been checking on the time.
+
+They've got on to dogs. It's the old one's fault. She'd brought up a sock at breakfast.
+
+“What was it called?” says Himeno. “The one that sneezed?” ᴴⁱ
+
+“It didn't have one,” says Kobeni. “My father said that if you give them a name you've got to feed them.” She's drawing in the sauce, with a chopstick. She's doing an ear. “I used to call it *you*. I'd say, *hello, you.* It knew.” ᴷᵒ
+
+“I had a goldfish,” says Himeno. “It was called Captain. It had *one* eye.” She thinks about that. “I never put that together till now. God.” ᴴⁱ
+
+“Why's it only Tiramisu?” says Kobeni. ᴷᵒ
+
+She's asking Makima. She's got her face turned up.
+
+“Only Tiramisu what?” ᴹᵏ
+
+“That's got a name. There's the old one; and the grey one. We say *the fat one*. I was doing their leads this morning, and I wanted to tell that one with the white foot that she was good. And I didn't have anything to say it *to*.” ᴷᵒ
+
+Makima takes her time. She's got a bit of skin, she's crunching it. He can feel that nobody's asked her before.
+
+“He stole it,” she says. “I'd hardly had him a week. It was in a box, from Ginza, it was for a *minister*. He ate the whole thing, and the ribbon. He was sick on my shoes. I was shouting at him, I was shouting *what* he'd eaten, and he sat down.” She swallows. “It was the first time he'd ever sat. So that was that.” ᴹᵏ
+
+“And the others?” ᴷᵒ
+
+“They came along after. They were just there, one by one. I'd call out, and they'd all come.” She's frowning. She's turning it round to see the back. “I thought about it. I used to lie there with a list. But you'd want to get it *right*. They'd have it for good. I hadn't got anybody to ask, if it was silly.” She's gone slightly pink. “I'm in no hurry,” says Makima. “I'd sooner wait till there were enough people to do it properly.” ᴹᵏ
+
+“How did you get the old one?” says Himeno. ᴴⁱ
+
+So she tells them. It's a very short story. It had been raining; there'd been a lorry park. She'd been looking for a Devil. She'd opened up the back of a refrigerated van, and she'd got that instead. It had bitten her. She'd been so *surprised*. Nobody ever did. She'd stood there in the wet with a dog hanging on her wrist. “She was only frightened,” says Makima. “I knew what it was. I'd just never had it look at me like that, as if I might be going to stop.” ᴹᵏ
+
+She sleeps on their feet, now. She's got four teeth.
+
+“What about you?” says Kobeni. She's licked her chopstick. She's perfectly comfortable, she's got her heels up on the rung of his chair. “Did you ever have one, Mau?” ᴷᵒ
+
+* * *
+
+He's about to say no.
+
+He's got his mouth open for it. He's got *no* there, all ready; it's what there always is. It's a big white wall. You go up to it, and there's a lot of people gone from in front, you can see the marks where they were standing. He's got used to that. He'll say that he doesn't know, and she'll say *oh*, and somebody will pass him the potatoes.
+
+It isn't there, though. He goes to lean on it, and his hand goes through.
+
+It's *noon*. He can smell earth. It's all burnt, underfoot, nothing's growing. There's something coming at him. It's as big as a horse. It's black, and it's the wrong shape, it's smeared all round the edges, like a thing that's been drawn by somebody in tears. It's got too much jaw. And it hits him; it doesn't hit *him*, it gets its teeth in his shadow. He feels that. He feels it right up through the soles of his feet, at a table, in September, with a napkin on his knee.
+
+**Mau?** says Makima. ᴹᵏ
+
+“I had to hold on to him,” says Mau. ᴹ
+
+Nobody's chewing.
+
+“He'd got hold of the other end.” He's looking at his own hand. It's shut. It's shut on nothing, as if there was a rope in it. “I had all sorts of things that I could have hit him with. They wanted me to. They were all shouting. And I'd been told that I mustn't, because he'd only be beaten then. He wouldn't be mine. So I just held on. He pulled, and I didn't pull back. I didn't let go.” He's breathing quite hard. “It was for ages. I'd got blood in my mouth. And he stopped, and he stood there, and he looked at me. He's got one white ear.” ᴹ
+
+It's gone very quiet. The blind taps.
+
+“It was a *fight*,” says Mau. He's beginning to laugh. His eyes have gone all bright. “That's why I've got it. I've got all of those. I never thought to look, I thought that they'd all be people trying to kill me. It was a fight; and then at the end of it there was a *dog*.” ᴹ
+
+“Where is he now?” says Kobeni. She's whispering. ᴷᵒ
+
+He looks down.
+
+It's one o'clock. The sun's coming straight in. There's the leg of the table, and there's his chair; and lying along the carpet there's an ordinary shadow, of a man, with his hand out.
+
+“He's in there,” says Mau. “He's been in there the whole time.” ᴹ
+
+* * *
+
+She doesn't say anything in front of the others. She waits till they've gone down.
+
+She's on the green sofa, with her feet up. She holds out her arms, and he comes and sits on the floor by her, and she puts them round him from behind.
+
+“You never said,” says Makima. ᴹᵏ
+
+“I didn't know that I had him. I'd got it down with the weapons.” He's got his head back, on her knee. He's still got that look, like somebody who's put his hand in an old coat. “There's ten of them. They come out of the shadow, they're all made of the same stuff that I am. There's a bird, there's a toad. They're for fighting with. I've never had one out, since I came. There wasn't any call to; and nobody'd see it. He'd be walking round the flat, and I'd be the only one who knew. I'd be saying, *mind the dog*.” ᴹ
+
+“*I'd* have seen. I'd have looked through you.” ᴹᵏ
+
+“He'd have seen that you weren't looking at *him*,” says Mau. ᴹ
+
+She thinks of that. He feels it go down. She thinks about a thing lying in the dark for two hundred days, with one ear up. She's got eight of them, in a row, on a mat. She's known every one of those from its breathing.
+
+“I had a drawer like that,” says Makima. It's rather muffled. ᴹᵏ
+
+He reaches up, and gets hold of her foot.
+
+“There's a thing that I could do,” he says. “It's a sort of a bargain. It's with nobody; it's with the way things are. You give something up, and it's got to be something that you'd miss. And you get something else. It has to be fair. You can't cheat, it knows.” He's turning it over. “I'd have to ask him, though. It wouldn't be me that was giving it.” ᴹ
+
+* * *
+
+They've pushed back the sofa. They've rolled up the rug.
+
+It's eight o'clock. There's a lamp on. It's the four of them; and there are eight dogs, who've been told that they're to sit, and have. They're all along the wall, like people waiting for a bus. Beru's at the door, with his gloves folded. Ciel and Noise are on the bookcase. Nobody knows where to look.
+
+Makima's on the arm of the sofa, with a cushion. She'd put on her blue dress. She'd said that you only meet people the once.
+
+Mau's standing in the middle, in his socks. He's got the lamp behind him, so that it's lying out long in front, right across the boards. He puts up his two hands. It's only what you'd do for children, on a wall: it's a thumb, and it's two fingers. It's a dog's head. He makes it bark.
+
+“Come on, then,” says Mau. ᴹ
+
+It comes up out of the floor.
+
+“*Jesus* Christ,” says Himeno. She's gone back over the sofa. There are her feet. ᴴⁱ
+
+“What?” says Kobeni. She's holding on to the table. “What is it? Is he there? I can't *see*. Is he nice?” ᴷᵒ
+
+“He's as big as a *van!*” ᴴⁱ
+
+He's not as big as that. He's up to Mau's chest. He's black, with no shine on him at all, he's like a hole that somebody's cut; and he's smudged, he's smoking at the edges, you can't find where he stops. He's got a jaw on him that goes too far back. His eyes aren't quite eyes. He's got his head down, and all his hackles up. He's looking for it. He's only ever been let up when there was something to be killed.
+
+Every dog along the wall has stood up. They can't see him, either. Tiramisu's got his nose going, up and down. He whines.
+
+**Oh,** says Makima. She's shut her eyes. She's got both hands pressed on the front of that dress. **Oh, he's** ***frightened.*** ᴹᵏ
+
+“It's all right,” Mau's saying. He's got down on one knee. “There isn't anybody. I'm sorry. I ought to have come before. It's only the house.” ᴹ
+
+It looks at him. There's one ear that's black, and it's flat to its skull. And there's the other. It's white. It's come round; it's up, and it's listening.
+
+He tells it. He doesn't put it in any special way, he says it as you'd tell anybody. He says there's a place here, if it would like one. There's a mat. There's an old lady who bites. He says that nobody would be able to see it; only that there was a way they might. It would have to give up the one thing. It's a big thing. It's the teeth. It'd never fight again, not here, not for him, not if there was a knife at his throat. It'd only be a dog.
+
+“You can say no,” says Mau. “You can go on as you are. I'll come and see you, either way. I'll do it every day.” ᴹ
+
+There's such a hush. The lamp's buzzing.
+
+It thinks about it. You wouldn't say that it had got a face for it. It turns that long, ruined head, and it looks along the wall. There are eight of them. They're shivering, and they haven't run. It looks at a small person with three combs in, who's staring hard at a place about a yard to the left of it, with her hand held out. It looks at one with her feet in the air. It looks for a good long while at the one in blue.
+
+It opens its mouth. It's full of teeth, right back to the hinge. It comes up to Mau. It gets its jaws round his forearm, as gently as you'd carry an egg; and it lets go.
+
+Then it lies down, and puts its chin on his foot.
+
+“He says all right,” says Mau. He's had to clear his throat. ᴹ
+
+* * *
+
+There aren't any lights.
+
+He puts his hand on its head. He says it out loud: *He doesn't fight in this world. Everyone in it can see him.* He says that's a promise. It gets very close in the room, for about as long as you can hold your breath, as though something enormous had bent down to look at the small print. And it goes. It's signed.
+
+It's the edges that do it. They've been crawling and smoking like a burnt paper; and they stop. They come in. It's like when you've got the glasses wrong, and somebody turns the little wheel. The jaw draws up. It was only ever that long because of what it was for. He's getting smaller, he's down to Mau's hip; he's got fur. You can see which way it lies. He's got a tail that he doesn't appear to have known about. He has two eyes. They're brown.
+
+He's a dog. He's a big, black, rough-haired, worried-looking dog, with feet that are a size too large. He's got one white ear.
+
+“*Oh!*” says Kobeni. ᴷᵒ
+
+She's looking right at him. Her hand's still out. It's been out there the whole time, in the wrong place; and he gets up, and goes over, on those feet, and puts his nose in it.
+
+“Hello, *you*,” says Kobeni. She's burst into tears. ᴷᵒ
+
+After that nobody's sitting. It's eight of them, all at once, it's a kind of avalanche; he goes down underneath it with a yelp. There's a lot of sniffing. There's every end of him to be gone over. He's got his legs in the air. He's looking out at Mau from in between somebody's elbows, upside down, with an expression of complete alarm, and his tail's going like a stick on a fence. Then they all fall back. It's the old one. She comes along on her bad hips, with her head down. She smells his chin. She gives him a nip on the black ear, so that he'll know, and lies down across his front paws.
+
+That seems to be that.
+
+Himeno's come round the end of the sofa. She's on her hands and knees. She's got her eye shut, the left; and she opens it, and shuts the other. She's grinning like an idiot.
+
+“He's the *same*,” she says. “He's the same in both. Oh, look at his *feet*.” ᴴⁱ
+
+And Makima hasn't moved. She's on the arm of the sofa, in her good dress, with her hands in her lap. She's waiting her turn. She's so perfectly still that you could have hung a hat on her. He feels her. It's that hand, that's always open. She'll not call him. She isn't going to so much as pat her knee.
+
+He's got himself up. He has a shake. He looks round, at all that; and then he walks over, with his nails clicking, and sits down in front of her, and looks her in the face. He's never seen anything like it. He can see there's something very big in there. He puts his head on one side. The ear goes up.
+
+“How do you do,” says Makima. It's hardly anything. “I'm in charge.” ᴹᵏ
+
+He sneezes.
+
+Kobeni makes a noise like a whistle. Makima slides down off the arm on to the floor, hips and all. She's got him round the neck. She's got her whole face in his ruff, and the blue dress is going to want cleaning. She stays in there. You can see her back go up and down.
+
+“*Nine*,” says somebody, into the fur. ᴹᵏ
+
+* * *
+
+“What's his name?” says Kobeni. ᴷᵒ
+
+They're all on the floor. They've brought the fruit in. He's had some pear. He's had some of the curtain. He's lying in the middle, with his head on Makima's knee, and he hasn't quite made up his mind where you put your legs.
+
+“Ear,” says Mau. ᴹ
+
+There's a pause.
+
+“*Ear?*” says Himeno. ᴴⁱ
+
+“He's got one,” says Mau. ᴹ
+
+It's out of his mouth, and it stops him. It isn't his. It had been said just so, in a dry little voice, with no trouble taken about it at all. There'd been some sun. There'd been somebody standing, and he'd been on his knees. *It has one,* they'd said. *It's the ear it listens with.* He looks up at whoever it was; and there's only the light. It's a place in the air, that's about as tall as his shoulder.
+
+“I didn't think of it,” he says. “Somebody did it for me. They just looked at what was there, and said it.” ᴹ
+
+“Who?” says Kobeni. ᴷᵒ
+
+“I don't know,” says Mau. ᴹ
+
+It doesn't hurt. He's waiting for it to. It's only like a cup that's been left out on a step, and it's still warm. The dog's looking at him. He's got that one ear up, as straight as a candle. *He* knows, very likely. He isn't saying.
+
+Makima has got hold of his sleeve. She's been there, she'd seen that bit of light. He feels her stand in front of it. She's got the claw in her, and it isn't out. She looks at it for some time, whoever that was, who'd been so plain, and so kind; who'd had him when he was bleeding.
+
+“It's a very *good* name,” says Makima. She says it as if she was shaking hands. ᴹᵏ
+
+* * *
+
+He won't sleep on the mat.
+
+He tries. He gets in at the end of the row, next to the grey one. He goes round three times. He lies down, and gets up. He goes along the passage, *click, click, click*, in the dark, to see what there is: there's a yellow door, and he listens at it. There are some green stairs, and somebody saying *good night, Ear*, down them. He comes to theirs. It's shut. He hears them in there.
+
+They're only lying still. She'd said that she couldn't, and she can't; she's on her side, and he's behind her, with his arm over. She's got him to put it in, just the once, to keep the place. “It isn't anything,” she'd said. “It's only so I'll know where it is.” Neither of them's moving. It's as warm as a nest. They're talking about whether you could get nine on the bed.
+
+There's a sigh at the bottom of the door. It's a long one. It goes all the way along the crack.
+
+“Mau,” says Makima. ᴹᵏ
+
+“Yes.” ᴹ
+
+“He's been in the dark for *two hundred days*.” ᴹᵏ
+
+He gets up and lets him in.
+
+He lies on Mau's feet. He's a great deal heavier than you'd think. He gives them a look, the pair of them, over his paws, to see that it's all right; and the brown eyes go. They shut a bit at a time. He's got the black ear down, flat, like something folded up and put away.
+
+“I love you,” says Makima. She's got herself back where she was. She's holding on to his thumb. “You held on to *me* like that. When I was pulling.” ᴹᵏ
+
+“I love you. You bit harder.” ᴹ
+
+She's pleased about that. She's asleep inside a minute, with a smile on.
+
+It's a fine night. You can see right out. He does his rounds; he does them quite fast, these days, he's got a system. There are ninety. There are nine in the passage. There's a girl behind a yellow door, lying on her back, with her hands under her head and her eyes wide open. She isn't unhappy. She's thinking it out. She's looking at the ceiling as you'd look at the sea, when you'd put your costume on.
+
+On his feet, something's moved.
+
+It isn't much. The dog's sound asleep. He's got his mouth open, and his paws are going. But the white ear has come up. It's turned itself round, towards the window. It's listening.
+
+Mau looks where it's pointing. He goes out over the roofs, and the cranes; he goes across the bay, and past the lights, where it drops off. It's black there. There are three hundred fathoms. There's something on the bottom that wasn't there at supper time, and it's walking.
+
+It isn't anyone's. There isn't a string on it. Nobody's paid it. It's come a very long way, along the floor of the sea; it doesn't know that there's a Division. It's never heard of a man in dark glasses. It's old, and it's starving, and it's caught a sound. It's had it in its head since about the Philippines.
+
+*Bub-dub*, it says, to itself, in the dark. It puts down another foot. *Bub-dub.*
+
+He looks to see who that is. He needn't have.
+
+It's a boy, on a floor, with his foot in somebody's ear.

@@ -535,3 +535,7 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 - Ear no ha salido nunca en Reality. El voto: Ear pierde la pelea y a cambio **todo el mundo lo puede ver**. Reemplaza lo del 5 de diciembre (solo Makima y los perros).
 
 **Escrito (mié 10 sep, #50 y #51):** el día sin soltarse. Himeno ya tiene cuarto propio desde el martes (puerta amarilla, al fondo del pasillo, con llave). Kobeni le contó toda la propuesta. A las tres, Makima y Mau se durmieron cuatro minutos, el vínculo se calló y Himeno siguió queriendo lo mismo: lo que siente por Mau es suyo; lo de Makima solo lo hace más fuerte. Todavía no lo pide; deja su puerta sin llave. Denji apunta: "what does he do when she isnt there".
+
+**#50, lo que Mauri espera (2026-12-12):** "cogen sin parar y sin importarles nada despiertan se banan durante saliendo se tienen que volver a banar y asi kobeni y himeno ya se fueron pq estos no paran lo hacen en la cocina mientras desayunan en el carroo en todos lados todo el tiempo y espero que te inventes mucho" / "no tengas miedo si todo dura eso un chorro dura un chorro no comprimas". Ampliado de 4,900 a más de 10,000 palabras.
+
+**Escrito (jue 11 sep, #52):** día 200; Ear y el voto. Cierre: un Devil viejo, sin dueño, viene caminando por el fondo del mar hacia el corazón de Denji.

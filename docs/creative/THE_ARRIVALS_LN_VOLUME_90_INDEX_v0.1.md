@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 51
+**Chapter files:** 52
 
 ## Reading order
 
@@ -61,3 +61,4 @@
 | 49 | S13E312 | The Good Kind | `THE_ARRIVALS_S13E312_LN_CHAPTER_02_THE_GOOD_KIND_v0.1.md` |
 | 50 | S13E313 | Not Letting Go | `THE_ARRIVALS_S13E313_LN_CHAPTER_01_NOT_LETTING_GO_v0.1.md` |
 | 51 | S13E313 | What They Asked Me | `THE_ARRIVALS_S13E313_LN_CHAPTER_02_WHAT_THEY_ASKED_ME_v0.1.md` |
+| 52 | S13E314 | The Ear It Listens With | `THE_ARRIVALS_S13E314_LN_CHAPTER_01_THE_EAR_IT_LISTENS_WITH_v0.1.md` |

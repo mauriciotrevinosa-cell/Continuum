@@ -447,3 +447,31 @@ Claude la metió sin consultar; Mauri la vio y la dejó. Sus palabras:
 - Lo de Reze: Denji le lanza algo a Mau, Mau le contesta para calmarlo, se acaba el tiempo y el voto le quita el CE a medio gesto; por eso no alcanza a apagar el corte. Reze se cruza.
 - Los cortes de Denji a Santa dentro de la barrera le pegan a Mau: parte de la sangre es de Denji, y él lo ve.
 - El frenesí de Denji necesita motivo: Santa convirtió en muñeco a alguien suyo (¿el viejo del limonero?).
+
+## Ronda 20: se cierra Hell, la barrera y Reze (Mauri, 2026-12-12)
+
+> (los lentes) "mas que no atraviesan es oscuridad pura osea si tomamos que la capa de darkness es el cosmo puede ser que le este mostrando el vacio puro por cientos de yrs luz sin nada un hueco ene l universo y como literalmente no hay nada peude ahi descansar"
+
+> (los de diario) "recuerda que hizo unos de emergencia y no pierden el valor de los que le regalo makima pq esos son los unicos que le dejan descansar por fin y puede darnos que makima himeno y kobeni le consigan unos nuevos para diario"
+
+> (el reloj) "va entonces si"
+
+> (Santa y los muñecos) "si me gusta que doll aproveche que mau no estaba a convertir un chorro de gente y asi entonces denji se puede lanzar desde antes que mau haga algo"
+
+> (Denji a Reze) "y aqui cumple que pochita solo agarra el cuerpo cuando denji pierde el will to live"
+
+> ("she'll get up") "que lo diga y que el lo interprete como mau la va aconvertir en una sombra"
+
+> (el viejito) "si pq si te poens a pensar el sigue siendo algo entonces el que hace el contrato en tun tecnisismo fue el"
+
+> (¿el golpe es de Mau?) "si me gusto mas"
+
+**Decidido:**
+- **Los lentes de Darkness no tapan la vista:** los Six Eyes ven, y lo que ven es el vacío puro, cientos de años luz sin nada. Por eso descansa. Son los mismos que le regaló Makima; valen más, no menos. De diario usa los de emergencia hasta que Makima, Himeno y Kobeni le consigan unos nuevos.
+- Se los pone contra Pochita. El reloj queda: un minuto, cuarenta segundos, Black Flash, castigo; el cerebro roto viene de abrir Hell.
+- **Los veinte minutos sin Mau:** Santa convierte a muchísima gente, también al viejo del limonero. Denji se le va encima antes de que Mau regrese. Ya dentro de la barrera, sus golpes a ella le pegan a Mau.
+- **El golpe a Reze es de Mau**, en respuesta a lo que Denji le avienta; se acaba el tiempo y el voto le quita el CE a medio gesto. Denji pierde las ganas de vivir; ahí Santa grita "help" y Pochita toma el cuerpo.
+- Mau dice "She'll get up." Denji entiende que la va a levantar como sombra.
+- El que hizo el contrato es el viejito (el muñeco). A él lo entrega el Hell Devil.
+
+**Pendiente de Mauri:** si la gente que Santa convirtió tiene regreso o no.

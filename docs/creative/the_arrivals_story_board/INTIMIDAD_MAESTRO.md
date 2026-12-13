@@ -2872,3 +2872,33 @@ No usar la entrada lenta como receta en cada escena. Escoger dos o tres de ésta
 - **Lo que queda.** Marcas, el temblor en las piernas, lo que escurre y hasta dónde, dónde lo vuelve a sentir al día siguiente.
 
 Con Kobeni y con Himeno, cada una tiene su propia manera de sentir: Kobeni se asombra y se queda quieta; Himeno es hambre, risa y prisa.
+
+**V90 #50 *Not Letting Go* queda como referencia (Mauri, 2026-12-12: "regresa a 50 y mejoralo pq lo vas a usar para futuros").** Cada escena tiene una sensación que manda, y ninguna repite la de al lado:
+
+| Escena | Lo que manda |
+|---|---|
+| Despertar | Quietos, él llenándola poco a poco |
+| Regadera | Ella lo frota con todo el cuerpo enjabonado; entre los muslos, sin entrar |
+| Tapete | El de él: el silencio, por dónde le sube, el segundo en que ya no hay vuelta |
+| Canasta | La risa, el ruido |
+| Medias | Cuando sale: lo apretada que está, el jalón, el hueco |
+| Tina | Los pies, cada quien en su lado |
+| Desayuno | Ella aprieta al ritmo de lo que mastica |
+| Carro | El movimiento se lo hace la calle |
+| Elevador | Irse casi hasta afuera y dejarse caer |
+| Archivo | Los muslos juntos; estar a un lado de entrar |
+| Escritorio | Verlo los dos |
+| Máquina | El sonido |
+| Teléfono | El vínculo: uno siente lo del otro y ya no saben de quién es |
+| Hielo | Frío contra caliente |
+| Ventana | El ardor que se vuelve rico; aquí sí, la entrada lenta |
+| La historia del policía | El camino de ella, de los pies a la boca, sin ruido |
+| La camisa | Solo respirar |
+| El techo | Altura, equilibrio |
+| Escaleras | El eco |
+| Espejo | Ella lo ve venirse a él |
+| Sillón | Ella busca su punto sola |
+| Cocina | Helada por fuera, la lámpara por dentro |
+| Cama | El cansancio; nada más estar |
+
+Para los siguientes capítulos: copiar el método, no las escenas.

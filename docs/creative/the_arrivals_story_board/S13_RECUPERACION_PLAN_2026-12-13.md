@@ -29,7 +29,7 @@ Estado: **plan armado con la versión de Mauri del 13 dic 2026. Falta su visto b
 | Sáb 20 (noche) a mar 23 | **Nada.** Después de "'m home" el link se apaga. Ciel y Noise apenas alcanzan a decir que está vivo. Beru lo cura y no puede con la cabeza. Domingo temprano Makima manda a Quanxi a detención; va sin pelear, porque las cuatro están adentro. Ellas no dejan que nadie se le acerque a Mau: ni los perros, ni Kobeni, ni Himeno |
 | Mié 24 a vie 26 | El link regresa por ratitos. Dormido dice palabras en desorden. Makima le confiesa lo del brazo creyendo que no la oye |
 | Sáb 27 | Una semana. Abre los ojos y sangra. ¿Y los lentes? Los trae Cosmo. "Halloween" muchas veces, rápido; todos creen que es ataque. Mau, a medias: está bien, solo cansado |
-| Dom 28 | Makima y las cuatro en la mesa: el contrato |
+| Dom 28 | Makima y las cuatro en la mesa: el contrato. Esa noche olvidan a Quanxi |
 | Lun 29 y mar 30 | Aprende a caminar. La lluvia, la sopa, la cobija. Makima ayuda y mete la pata. La plática de la culpa |
 | Mié 1 oct | El francotirador. Armadura de sombras, escudos de maná, un Zoltraak, y se cae. La casa funciona como sistema |
 | Jue 2 y vie 3 | Lo que sacó Makima. Cena en casa de Aki, con Reze |
@@ -53,14 +53,22 @@ Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ike
 
 ## Propuestas de Claude dentro del plan
 
-- **El borrado.** La regla de antes sigue: no se hace con Control, porque lo que se altera con Control se rompe; se hace con la habilidad de Mau. Él no tiene CE hasta el 4 de octubre. Entonces el trato se firma el domingo 28 y se cumple hasta que él regrese: las cuatro viven una semana en la casa sabiendo lo que van a perder, y alcanzan a despedirse de Quanxi.
-- **Cosmo no se borra.** Sabe todo lo que hay; no se le puede quitar a Quanxi. Nunca lo va a decir, porque solo le sale una palabra. El único que le entiende es Mau.
+- **El borrado (decidido, Mauri, 13 dic 2026): casi de golpe.**
+  > no yo haria el borrado de quanxi casi de golpe
+  - Firman el domingo 28 y esa misma noche se hace. Sin semana de despedida.
+  - Con qué: la **manipulación de memoria e hipnosis** que Mau tiene del lado del Monarca. Es maná, no energía maldita, así que sirve aunque no haya vuelto la CE. No se usa Control, porque lo que se altera con Control se rompe.
+  - Propuesta de Claude: la usa Makima por el link, porque Mau no aguanta la presión. Sigue siendo limitada: funciona porque ellas aceptaron. Sin nombrar Monarcas ni Rulers.
+- **Cosmo también olvida (decidido, Mauri, 13 dic 2026).**
+  > ella sabiendo todo si pero de su universo entonces que usen una habilidad construida por dioses de un set de multiversos donde son demasiado poderosos tal ves sea lo suficiente para cambair ese pedazo de su historia y eso explica tmb pq cosmo esta tan aferrada a mau pq puede ver que el tiene informacion que ella no tiene
+  - Cosmo sabe todo lo de **este** universo. La habilidad viene de fuera, y por eso le puede cambiar ese pedazo.
+  - Por eso no suelta a Mau: es lo único que no está en su biblioteca.
+  - Propuesta de Claude: después del borrado le queda un hueco en el estante, del ancho de un libro. Es la primera vez que no sabe algo. No entiende qué le falta y se agarra más fuerte de él.
+  - Cuidado: en Reality Mau no recuerda de dónde viene casi nada. Cosmo nota que hay algo que no es de aquí; no sabe qué es, y no se explica.
 - **Kishibe** pregunta por Quanxi. Fue su compañera.
 - **Denji** cree que Mau alcanzó a recibir el golpe y que lo de Reze fue el susto. **No culpa a Mau por eso** (Mauri, 13 dic 2026: "no lo culpa pq el puede decir que no le debe de andar lanzando cosas y esta ves tuvieron suerte"): Denji fue el que le aventó la cadena, y Mau le puede decir que no le ande lanzando cosas, que esta vez tuvieron suerte. Lo del viejo de las plantas es aparte. Aki y Power saben la verdad y Power no sabe guardar secretos. La cena es eso.
 - **Reze y Denji suben de nivel sin nada íntimo:** Denji es menor; ni en escena ni insinuado. Lo que cambia: ella deja el boleto de tren en la mesa de Aki y no lo recoge; él la lleva a ver el departamento vacío del viejo; ella le cuenta algo cierto de cuando era niña, sin decirle qué es.
 - Las cuatro, en este tramo, solo cariño.
 
-## Por decidir (Mauri)
+## Por decidir
 
-1. ¿El borrado se cumple hasta que Mau regrese (4 o 5 de octubre)?
-2. ¿Cosmo se queda sabiendo lo de Quanxi?
+Nada pendiente del borrado. Falta que Mauri diga que se empiece a escribir el #82.

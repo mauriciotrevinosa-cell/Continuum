@@ -903,3 +903,13 @@ Aplicado en #67 y #69.
 > "aun dice que cada morning le dice a himeno que siga latiendo su corazon habiamos quedado que la orden era solo una ves que isga latiendo y pq en ves de limpiar nada ams guarda todo en inventory o lo deshace y lo guarda limpio?"
 
 **Hecho:** la orden es de una sola vez en #34, #44, #55 y #56. En el #34 Mau limpia la mesa con el Inventory y vuelve a ensuciar los platos porque Kobeni quería platicar mientras lavan; también se ajustó en #32, #49 y #50. En la pelea: tiempos, geografía, la destrucción que faltaba y lo que Reze sabía de Mau.
+
+## Ronda 44 (Mauri, 2026-12-13): después de la pelea
+
+> (Santa y los del sótano) "los guarda por si los necesita"
+
+> (la recuperación de Mau, sin energía maldita ni Infinity) "yo aqui me enfocaria porque sigue siendo parte del mismo arco y lo demas lo podemos poner un buen tiempo"
+
+**Decidido:** lo siguiente es la recuperación de Mau, a partir de la noche del sábado 20 de septiembre (#82 en adelante), día por día y con su tiempo. Santa y los del sótano se quedan guardados con Makima, sin arco propio por ahora. Los demás hilos (Quanxi y las cuatro, Kishibe, el de la cabecera de la mesa, la carrera por el Gun Devil, el depto) se reparten después, sin prisa.
+
+**Por confirmar:** el cigarro de Himeno (#75), idea de Claude.

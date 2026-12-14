@@ -5,9 +5,9 @@
 **Volume:** 90
 **Reading order:** 83
 **Source episode:** S13E329
-**Continuity state:** Sunday 21 September, day two hundred and ten, from four in the morning to midnight. Told from Makima's side. She goes out on to the landing and has a talk with Quanxi, who already knows how it ends. Kishibe's sent for, to drive. The four wake up, and there's somebody missing. The dogs would like to come in, and it's got to be explained that they aren't bad; and the explaining takes most of the afternoon, which is a mercy. In the evening there's the Austrian Grand Prix, and Mau's driver is in it. It's the first of the three days.
+**Continuity state:** Sunday 21 September, day two hundred and ten, from four in the morning to six in the evening. Told from Makima's side. She goes out on to the landing and has a talk with Quanxi, who already knows how it ends. Kishibe's sent for, to drive. The four wake up, and there's somebody missing. The dogs would like to come in, and it's got to be explained that they aren't bad; and the explaining takes most of the afternoon, which is a mercy.
 
-*When: Sunday, September 21, 1997, from four in the morning to midnight. The landing, and the flat.*
+*When: Sunday, September 21, 1997, from four in the morning to six in the evening. The landing, and the flat.*
 
 * * *
 
@@ -381,9 +381,11 @@ She shows them how you do their ears. You fold it back, over your finger; you lo
 
 “Kobeni said sorry to her for twenty minutes,” says Makima. ᴹᵏ
 
-There's a splash, behind her, and somebody wringing out a cloth. “Lift,” Himeno's saying. “I've got his head. Mind his arm. Have you got it?” “I've got it,” says Kobeni. “There's a tail in the basin.” ᴴⁱ ᴷᵒ
+She's stopped. She'd thought that there was something, behind her. She's half turned her head.
 
-“So that's four,” says Pingtsi. She's counted. She'd be bound to. “There's four who've got somebody. And there's four that haven't?”
+It's only the water. There's somebody wringing out a cloth.
+
+“So that's four,” says Pingtsi, at once. She's counted. She'd be bound to. “There's four who've got somebody. And there's four that haven't?”
 
 “I expect that they're waiting,” says Makima. ᴹᵏ
 
@@ -393,7 +395,7 @@ There's a big grey one. He's as tall as a table. He's had his eye on Long since 
 
 Long growls.
 
-It's a good deal lower than his. You can feel it in the boards. They're both of them showing all that they've got. Pingtsi's got her hands over her eyes. And he sits down, and leans on her. He puts his whole weight into it. She goes over sideways like a hatstand.
+It's a good deal lower than his. You can feel it in the boards. They're both of them showing all that they've got. “*Gently*,” says Makima. Pingtsi's got her hands over her eyes. And he sits down, and leans on her. He puts his whole weight into it. She goes over sideways like a hatstand.
 
 “Heavy,” says Long, from underneath. It's plain that she couldn't be more pleased.
 
@@ -458,101 +460,3 @@ It's come out rather sharp. She's got his hand back. She's looking down at the t
 Nobody says a word about its being Sunday, and the third day being Tuesday. There's a good deal of shuffling. Kobeni says that she thinks there's something on the stove. They can all hear the cane creak; and there's a small click of claws, going after her.
 
 By six o'clock they're all of them down somewhere. There's Long, on the rug, flat on her back, with her mouth open. The grey one's asleep across her stomach. She's got hold of its ear. She's smelling it.
-
-* * *
-
-“Open,” says Himeno. ᴴⁱ
-
-It's supper. It's Aki's stew. They've brought the kitchen chairs in, and they're having it round the bed, off their knees. Long has got hers in a saucepan lid. Makima's only got the one hand; she'd said that she wasn't hungry, and Himeno had sat down in front of her, with a spoon.
-
-“I'm the head of a division,” says Makima. ᴹᵏ
-
-“You're the head of a *something*. You've had nothing since Friday but a rice ball. Open.” ᴴⁱ
-
-She has it. She's got her eyes on Mau, the whole time, as though he might try and get down. It's very good. It makes her furious. She has another.
-
-“You've got to have some as well,” says Makima. “You're a bad colour. You've been having the whole of mine, down there, in your neck. I know that you have.” ᴹᵏ
-
-“It's all right.” ᴴⁱ
-
-“It isn't. I can't make it stop. I've been trying to have it *quietly*,” says Makima. ᴹᵏ
-
-Himeno's put down the spoon. She's thin in the face, and her hair wants washing. She's had two people's worth of Sunday. She leans forward; she gets her forehead on Makima's, over the top of the dish, and she leaves it there.
-
-“You have it however you like,” says Himeno. “I'd only wonder what you were up to.” ᴴⁱ
-
-And then it's five to nine, and Makima says, “What day is it?” ᴹᵏ
-
-It's Sunday. They tell her so.
-
-“It's the *twenty-first?* It's Austria!” She's half up. She's got her hair on end. “It's on! It starts at nine! He had it on the calendar, he's at the front; where's the, will somebody get the television!” ᴹᵏ
-
-It's the motor racing. Mau and Makima have it every other Sunday, on the white sofa, with the rice going cold. They've got a driver each. His is Villeneuve, in the blue and white one. Hers is Schumacher, and she's got the cap.
-
-It's an enormous set. Beru carries it in by himself, and puts it on the chest of drawers. They have the sound right down, and there's a blue light, all over the ceiling. It's a green valley, with cows on. There's a lot of little cars. Four fiends have come up on their knees along the bottom of the bed, with their elbows on it, between the dogs. They've got no idea what it is. They can see that it matters.
-
-“That one's his,” says Makima. She's lying down again. She's got her mouth by his ear; and Ciel's turned that off, it's just an ear. She tells it, all the same. “The blue and white. He's got away badly. There's three gone by him. Don't fuss, there's seventy-one laps. I'm ninth. I'm eighth! You'd be sick if you could see me.” ᴹᵏ
-
-She'd started it so as to have something to say. It's only a habit. She'd always have to tell him, when he was doing the rice.
-
-“He's second,” says Makima. “There's a silver one that's blown up. There's a boy in front, he's Italian, nobody's ever heard of him; he's ever so far away. What's he doing? He's going in for his tyres.” ᴹᵏ
-
-“He's in *front!*” says Kobeni. ᴷᵒ
-
-“He's in front,” says Makima. ᴹᵏ
-
-She isn't doing it for show now. She's forgotten to. It's the fortieth lap, and the fiftieth; there's that great green hill, with the one small car going round it, and somebody behind, who gets a bit bigger, and drops away. She's got all her fingers through his. Pingtsi's stopped counting out loud. She's doing it on her knee. They've made Schumacher go in and sit still for ten seconds; he'd overtaken somebody where he oughtn't to. He'll be sixth. She hasn't even sworn.
-
-“It's the last one,” says Makima. She's whispering. “He's got three seconds. He's on the hill. He's coming down. There's just the one corner. Oh, go *on*, he's over, he's, *Mau!* He's *won!* You've won! You're only one point behind me, you absolute—” ᴹᵏ
-
-They're all bouncing. They've got their hands over their mouths; they're doing it without any noise. Himeno has got Beru round the neck. A fat dog's barking, and Long's holding its mouth shut.
-
-“*Halloween!*” says Cosmo.
-
-Mau's lying there. He's got the old dog on his feet, and the young one by his elbow. There's the blue light, going over his face, and over those two round bits of dark. His chest goes out.
-
-It stops, to have a rest. It's always so *long*.
-
-It goes in.
-
-They've all of them gone quiet. On the screen there's a young man, up on a box. He's got his hair dyed yellow. He's spraying people.
-
-“I'll tell him in the morning,” says Makima. ᴹᵏ
-
-She turns her face to the wall. It isn't crying. It's just that somebody's got to look at the wall. You can count it: it's one, it's two, it's three. She turns round again.
-
-“What is it?” she says. ᴹᵏ
-
-Pingtsi's got her fingers under his jaw. She hasn't said anything. She's got her other hand up; she's laughing.
-
-“Thirty-seven,” says Pingtsi.
-
-* * *
-
-Ciel's late.
-
-She'd said that she'd come out again at night. She'd never said when. Himeno had sent the four up to bed at eleven. There are four beds up there, at the top of the green stairs, in a row, with a quilt each, made out of a curtain. Mau had done them last Sunday. They'd been for some children, who hadn't needed them after all.
-
-They'd gone up. They'd looked. They'd come down again, in a line, with the quilts. They're all over the bedroom floor.
-
-It's ten to twelve. Makima's lying on her side. She's got her eyes on the windowsill.
-
-She isn't to call. She'd been told that. If it was late, she was to count his heart; and she's got that. She can hear it. It's like somebody going upstairs, with something heavy, who's got to stop on each of them.
-
-There are two dolls. The one's got a hat.
-
-*It's only that she's busy,* thinks Makima. *She's got hold of the other end.*
-
-It's five to. Somebody's creaking about in the passage. There's that great cold weight against the side of the house. It's Rika; Himeno's the only one who can see her. She says that she's got her arms right round it, now, with her cheek against the roof.
-
-It's two minutes.
-
-“He's,” says Ciel. ᶜ
-
-She's lying down. She's on her front, on the painted wood, with her arms out. She hasn't lifted up her head.
-
-“He's alive,” says Ciel. “I'm so sorry. I fell over.” ᶜ
-
-The clock in the hall clears its throat. It does all twelve of them. Makima listens to it go.
-
-That's one.

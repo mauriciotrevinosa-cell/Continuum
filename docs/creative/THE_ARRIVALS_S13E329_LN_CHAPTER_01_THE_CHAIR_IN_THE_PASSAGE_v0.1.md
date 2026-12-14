@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 82
 **Source episode:** S13E329
-**Continuity state:** Saturday 20 September, day two hundred and nine, from six in the evening to four on Sunday morning. Told from Makima's side. Every time that she cries he gets up to see to it, and it's hurting him; so she has the link shut. Quanxi's four won't let anyone near him, and they've got to be told who lives here. A doctor comes back, and can't find a drill that will do it. There's a rule made about crying, and a chair put out for it.
+**Continuity state:** Saturday 20 September, day two hundred and nine, from six in the evening to four on Sunday morning. Told from Makima's side. He can hear her crying, and he sits up to see to it, and he bleeds; so she has the link shut. Quanxi's four won't let anyone near him, and they've got to be told who lives here. A doctor comes back, and can't find a drill that will do it. There's a rule made about crying, and a chair put out for it.
 
 *When: Saturday, September 20, 1997, from six in the evening to four on Sunday morning. The flat.*
 
@@ -25,69 +25,39 @@ She's crying so hard that she can't get her breath. And he stops.
 
 He's turned round. He's coming up again.
 
-“He can hear me,” says Makima. She's got her eyes shut, and she's holding up one finger, for quiet. Her whole face has lit. “*Ssh*. He heard that. He's coming! Mau? I'm here. I'm up here. That's it. Come *on*—” ᴹᵏ
+“He can hear me,” says Makima. She's got her face in his neck, and her eyes shut, and she's holding up one finger, for quiet. “*Ssh*. He heard that. He's coming! Mau? I'm here. I'm up here. That's it. Come *on*—” ᴹᵏ
 
-That's as far as she gets, because the door comes open, and somebody picks up Kobeni.
+And his hand shuts on hers.
 
-* * *
+It's really his. It isn't only in her head. She can feel every finger. There's a shoulder moving, underneath her; he's got his elbow back, he's pushing. He's trying to sit up. There's a breath, right by her ear, and there's a bit of a voice on the end of it. It's as dry as paper.
 
-It's Long.
+“...'s the...” says Mau. ᴹ
 
-She's the one with the horns. There are four of them, they're fiends, they belong to Quanxi; they'd been sat down in the passage at half past four, along the wall, underneath their own hats, and told to wait. They've been as good as gold. But they'd been listening. And there had been three people in here with him, all making that noise.
+“*Yes*,” says Makima. She's laughing. She's got tears running into her mouth. “Yes! That's right! What's the matter? You tell me! Come on, you're nearly—” ᴹᵏ
 
-Long's got Kobeni by the back of the cardigan. She lifts her off the bed with the one arm, like somebody taking a cat off a table. She's nearly six feet tall, and she's so thin that you wouldn't think she could do it. She puts her down outside on the boards. She comes back, and has a look at Himeno. She chooses the belt.
+“Makima-san,” says Kobeni. “Makima-san, *don't*.” ᴷᵒ
 
-“Oi,” says Himeno. “*Oi!* What d'you think you're, put me *down*—” ᴴⁱ
+She opens her eyes.
 
-She's put down. She's next to Kobeni. They're both sitting on the floor of the passage, with their legs out in front of them, looking in.
+He's up on his elbow. He's as white as the pillow. He's got his face turned to where she is, with those two black lenses, and he's smiling; he's only got the one side of it working. He's trying to say something, and it's coming out of his nose.
 
-And Long comes back for the third.
+It's a thin dark line, to begin with. It gets to his lip. It's the other side, then. It's running out of his ear, and down inside his collar. It comes from under the glasses, on the left, and then on the right, as if somebody was pouring it. It's going all over the clean shirt. He doesn't know. He's put up his thumb, and he's feeling about in the air, a good six inches from her cheek.
 
-Makima hasn't moved. She's got her ear on his chest. She's only opened her eyes. She's had a long day; there's all that blood dried on her, and her hair's stuck to her cheek. She's very tired of being looked at by people who'd like to know if she minds.
-
-Long's hand has stopped in the air.
-
-It's extremely quiet. The windows are humming. You can see the girl thinking it over; it's a thing that she does with her whole forehead. There's a bit of smoke coming out from between her teeth. She looks at the finger that Makima's still holding up; and whatever it's for, it seems to be for her as well. She sits down, all at once, on the rug.
-
-“That one's staying,” says somebody in the door, very fast. “I think that one's *his*. Long! You can't go picking people up, it isn't our house! I'm so sorry. She isn't being rude! She'd counted how many there were touching him, and it came to too many. It's a lot of hands, isn't it, if he isn't well? It's ever so many germs. Did you know that there are more of them on your hand than there are people in China?”
-
-That's Pingtsi. She's got a white bow, and a great black tail of hair that comes up off the back of her head by itself; it's got an eye at the end of it, and a set of teeth. She's the one who does the talking. She's holding on to the door frame, and she's beaming, and her hands are shaking.
-
-“She was making him *supper*,” says Himeno. ᴴⁱ
-
-“Oh!” says Pingtsi. “Is that what it was?”
-
-“They live here,” says Makima. She doesn't raise her head. She hasn't got any patience in her at all, and she can hear herself looking for some. He'd sat down on the pavement, for this lot. He'd only had ten seconds that he could spare. “That's Kobeni, and that's Himeno. They're as much his as I am. They're to come in and out just as they like, and nobody's to pick them up.” ᴹᵏ
-
-Long looks at the two in the passage. She isn't convinced.
-
-“They *cried* on him,” says Long.
-
-It's the most that Makima's heard her say.
-
-“I know,” says Kobeni. She's got up. She's tugging down her cardigan. “I'm sorry. I'll stop in a minute. I only wanted to bring him the soup.” ᴷᵒ
-
-So Long has a look at that as well. She reaches over, and picks up the bowl from the bedside table. It's the blue one. It's his; Kobeni had chosen it. Long smells it. She drinks it, straight off, ball of rice and all.
-
-And she eats the bowl.
-
-It goes *crunch*. She's got teeth like a saw. She does it in three bites, with the pattern on, looking straight at them. She's plainly seeing to it that it can't do him any harm.
-
-No one can find a thing to say.
-
-“Plates aren't *food!*” says Pingtsi. “We've been over this! Lady Quanxi's told you and told you—”
-
-“That was his,” says Kobeni. ᴷᵒ
-
-She doesn't say it crossly. She's only surprised; it's as if a drawer had been pulled out, and there'd been nothing at the back of it. Her mouth's gone square. And Long stops chewing. She's looking at that face. She's got her cheeks full. It's taken her a moment, but it's got there; you can see it arrive.
-
-She feels about in her mouth, with a finger. She brings out a bit of blue china, about as big as a stamp. She wipes it on her sweater, and she holds it out.
-
-Kobeni takes it. She's got it in her palm.
-
-“Thank you,” says Kobeni. She sniffs. “There's some more in the pan. You can have it out of a *cup*.” ᴷᵒ
+“...'s the matter?” says Mau. ᴹ
 
 * * *
+
+The door comes open, and somebody picks up Kobeni.
+
+It's Long. She's the one with the horns. There are four of them, they're fiends, they belong to Quanxi; they'd been sat down in the passage at half past four, along the wall, underneath their own hats, and told to wait. They'd been as good as gold. But they've got noses. They'd smelled it.
+
+Long's got Kobeni by the back of the cardigan. She lifts her off the bed with the one arm, like somebody taking a cat off a table. She's nearly six feet tall, and she's so thin that you wouldn't think she could do it. She puts her down outside, on the boards. She comes back for Himeno. She has her by the belt.
+
+“*Get off!* He's *bleeding*, you great, let me,” Himeno's shouting. “I've got to hold his *head!*” ᴴⁱ
+
+She's put down next to Kobeni. And Long comes back for the third.
+
+Makima hasn't moved. She's got her two hands on him. She's holding it in. You can't, it's coming out of his *eyes*; it's hot, it's running down her wrists. “Stop it,” she's saying. “It's all right, stop it, lie *down*—” And every time that her voice goes up, he tries to get up after it. ᴹᵏ
 
 “Would you please stop *calling* him,” says somebody. ᶜ
 
@@ -95,33 +65,25 @@ It's come from the window.
 
 There are two dolls that live on the sill. They're about as big as a salt cellar. They're only for going about in, for when Ciel and Noise want to come and have breakfast; the rest of the time they're in Mau's head, where they've each got a room. The one in the hat is lying on his side. He hasn't been home since twenty to one. But the silver one's sitting up. She generally hasn't a hair out of place. It's all down on one side, and there's plaster on it. She's got one shoe.
 
-“It's *talking!*” says Pingtsi. She's put her finger and thumb up to her eye, in a ring. She's looking through it. “It hasn't got any contracts! It hasn't got *anything!* What is it?”
-
-“I'm extremely tired,” says Ciel. ᶜ
-
-Makima's sat up. She's still got hold of his hand.
-
-“He's nearly here,” she says. “I can feel him. He's only got to—” ᴹᵏ
+“He's nearly here,” says Makima. “He *spoke*. He's only got to—” ᴹᵏ
 
 “I know where he is,” says Ciel. “I've just been past him.” ᶜ
 
-It's a small clear voice, and it's got no edge on it whatever. She gets down off the sill, by the curtain. She comes across the quilt. It takes her some time; it's deep, for someone of her size. Nobody helps her. They can see that she wouldn't like it. She stops when she's got to his elbow, and puts her hand on it, to get her breath.
+It's a small clear voice, and it's got no edge on it whatever. She gets down off the sill, by the curtain. She comes across the quilt, round the wet. It takes her some time; it's deep, for someone of her size. She stops when she's got to his elbow, and puts her hand on it, to get her breath.
 
-“He's been told to lie still,” says Ciel. “I told him, and so did Noise. He was very good about it. I've got about as much that's working, in there, as you'd want for a small chapel. There are two hearts, and there's his breathing. I've been round the house, and turned off all the rest. I've done his hands. I've done his ears. He oughtn't to be able to hear a thing.” She's brushing at the plaster on her skirt. She can't get it off. “It isn't his ears that he hears you with,” she says. ᶜ
+“He's been told to lie still,” says Ciel. “I told him, and so did Noise. He was very good about it. I've got about as much that's working, in there, as you'd want for a small chapel. There are two hearts, and there's his breathing. I've been round the house, and turned off all the rest. I've done his arms. I've done his ears. He oughtn't to be able to hear a thing.” She's looking up, at that smile. “It isn't his ears that he hears you with,” she says. ᶜ
 
 Makima doesn't say anything.
 
-“You were crying,” says Ciel, “and he got up. There aren't any stairs. He came up on his hands, with the place on fire, and put his thumb on your cheek. He told you that he was home. Then he went down again. And you cried, because he'd gone; and he's turned round.” She's got to stop. “There was a wall that I'd been rather counting on. It went when he leaned on it. I don't say that so that you'll feel dreadful. I'd only like you to see it. He'll do it every time that you're unhappy. He'll go on doing it until there isn't a floor.” ᶜ
+“You were crying,” says Ciel, “and he got up. There aren't any stairs. He came up on his hands, with the place on fire, and put his thumb on your cheek. He told you that he was home. Then he went down again. And you cried, because he'd gone; and he turned round.” She's got to stop. “There's only so much room in a head. When he sits up, it bursts. That's what that is. He'll do it every time that you're unhappy. He doesn't know that he's doing it. I can't hold him. He'll go on until there isn't any left.” ᶜ
 
-There's a dog scratching itself, in the passage.
+He's swaying. He's got his mouth open. There's red on his teeth. He's so pleased; he's got as far as her ear, and he's patting it.
 
-It had been the one good thing. She'd been going to have that. She'd thought, *he heard me, he came all that way to do my eye*; she'd been holding on to it with both hands. And she's been sitting here with her finger up, calling him, like a person calling a child across a road.
-
-She can hear him now. He's on his hands and knees. He's found another step.
+She'd thought, *he heard me, he came all that way to do my eye*. It had been the one good thing. And she's been lying here with her finger up, calling him, like a person calling a child across a road.
 
 “Can you shut it?” says Makima. ᴹᵏ
 
-Nobody else in the room's got any idea what they're talking about. But Himeno has put her hand up to the back of her neck.
+Nobody else in the room's got any idea what they're talking about. But Himeno, out in the passage, has put her hand up to the back of her neck.
 
 “The link,” says Makima. “It goes both ways. Can it be shut, so that he wouldn't get me?” ᴹᵏ
 
@@ -131,7 +93,7 @@ Nobody else in the room's got any idea what they're talking about. But Himeno ha
 
 She'd been twenty minutes like that. She'd found out how far down it goes.
 
-She gets the back of her wrist, and she wipes her face. She does it hard, as you'd clean a window. She does the one side, and then the other. She blows her nose on the sheet.
+She gets the back of her wrist, and she wipes her face. She does it hard, as you'd clean a window, and it only leaves it redder.
 
 “How long for?” ᴹᵏ
 
@@ -141,13 +103,13 @@ She gets the back of her wrist, and she wipes her face. She does it hard, as you
 
 “Yes,” says Ciel. ᶜ
 
-“Give me one minute. He's got to go down first. He won't go if he thinks that there's something the matter.” ᴹᵏ
+“Give me one minute. He's got to lie down first. He won't go if he thinks that there's something the matter.” ᴹᵏ
 
-She lies down again. She puts her head next to his, on the pillow. She's the Control Devil, and she's told lies to four prime ministers, and she's never yet got one past him: he'd have his eyebrows up before she'd finished. But there's only such a small bit of him. She thinks about her face. She does it from the inside, a piece at a time, until there isn't a thing in there that he could trip over.
+She puts her hand flat on his chest. It's going like a bird's. She's the Control Devil, and she's told lies to four prime ministers, and she's never yet got one past him: he'd have his eyebrows up before she'd finished. But there's only such a small bit of him. She thinks about her face. She does it from the inside, a piece at a time, until there isn't a thing in there that he could trip over.
 
 **Mau?** she says. ᴹᵏ
 
-It stops. It's listening. It's so glad.
+He holds still. He's listening. He's so glad.
 
 **It was only the onions,** says Makima. **Kobeni's doing a soup. I'm quite all right. What are you doing up?** ᴹᵏ
 
@@ -157,23 +119,29 @@ There's a long wait. It's got to come such a way.
 
 **They were very strong.**
 
-**...oh.** You can feel it think it over. It's got hold of the banister. It sways. **...thought you were...** ᴹ
+**...oh.** You can feel him think it over. He sways. **...thought you were...** ᴹ
 
-**I know. You're a great fool. I'm in bed, I'm warm, I've got everybody here. There's nothing that wants doing.** There isn't a shake in it anywhere. She ought to have a medal. **You can go back and lie down. I'll wake you when it's ready. I love you.** ᴹᵏ
+**I know. You're a great fool. I'm in bed, I'm warm, I've got everybody here. There's nothing that wants doing.** There isn't a shake in it anywhere. There's something dripping off her elbow. **You can lie down. I'll wake you when it's ready. I love you.** ᴹᵏ
 
 **...love you,** says Mau. **...don't let it get...** ᴹ
 
-He can't find the end of it. It doesn't seem to worry him. He's turned round. He's going down, on his seat, one at a time; and it's easier, going down. He's nearly asleep already. He gets to the bottom. He lies down where he'd been put.
+He can't find the end of it. It doesn't seem to worry him. She's pushing, ever so lightly, with the flat of her hand, and he lets her. He goes back. It's an inch at a time. She's got her other arm behind his neck. His head goes down into the pillow, and all the breath comes out of him; and the thumb slides off her ear, and down her sleeve, and opens.
 
-Makima's still smiling. She's got it on like a hat.
+She's still smiling. She's got it on like a hat.
 
-“Now,” she says. ᴹᵏ
+“Now,” says Makima. ᴹᵏ
 
 It doesn't flicker first. It goes as a lamp goes, when somebody's turned it down on purpose, with a finger and thumb.
 
 And there's nobody in there but her.
 
-She doesn't make a sound. Kobeni sees her face, and starts to get up, and Himeno's got hold of her cardigan. It's some time before anybody moves. One of the dogs has begun to whine.
+* * *
+
+It's slowing down. It's stopped coming from his eyes. It comes from his nose, for a bit, a drop, and a drop.
+
+Nobody's made a sound. Long's standing in the middle of the rug, with her hands hanging. She'd been going to pick up the third; and she's looked at that face, and she's sat down on the floor. The one with the stitches has come past her. She's got hold of a cloth. She's doing his neck, and the inside of his ear, with a corner of it twisted to a point. And there's Kobeni, climbing back on the bed on her hands and knees; she's got the towel. She looks at what there is. She gets as far as his chin. She puts it down, and she has to hold on to the bedpost.
+
+“I *sat* on him,” says Kobeni. “I was sitting on his *arm*. I was crying on him as well. I never,” and Himeno's got her. She's got her by the back of the head. She's pushed her face into her own shoulder, hard, so that it won't get out. Himeno's looking over the top of her at the wall. She's biting the inside of her cheek. She's got two people's worth coming in, and she isn't letting on about either. ᴷᵒ
 
 “What's the matter with his head?” says Makima. She's looking at the wardrobe. It's a perfectly ordinary voice. “Tell me so that I understand it.” ᴹᵏ
 
@@ -196,6 +164,42 @@ Then there was the other thing. He'd promised that he'd go without. He'd borrowe
 She's halfway to the window. She turns round.
 
 “He's asleep,” she says to Makima. “He's got his hand under his cheek. I thought that you'd like to know.” She waits a moment. “I should also like it to be understood that I did say *two*,” says Ciel. ᶜ
+
+* * *
+
+“I'm so sorry,” says somebody in the door, very fast. “She isn't being rude! She smelled that he was bleeding, and she counted how many there were on top of him, and it came to too many. Long! You can't go picking people up, it isn't our house! It's a lot of hands, isn't it, if he isn't well? It's ever so many germs. Did you know that there are more of them on your hand than there are people in China?”
+
+That's Pingtsi. She's got a white bow, and a great black tail of hair that comes up off the back of her head by itself; it's got an eye at the end of it, and a set of teeth. She's the one who does the talking. She's holding on to the door frame, and she's beaming, and her hands are shaking.
+
+“They live here,” says Makima. She's washing her arms, in the basin that Himeno's holding for her. She hasn't got any patience in her at all, and she can hear herself looking for some. He'd sat down on the pavement, for this lot. He'd only had ten seconds that he could spare. “That's Kobeni, and that's Himeno. They're as much his as I am. They're to come in and out just as they like, and nobody's to pick them up.” ᴹᵏ
+
+Long looks at the two of them. She isn't convinced.
+
+“They *cried* on him,” says Long.
+
+It's the most that Makima's heard her say.
+
+“I know,” says Kobeni. “So did she. We aren't going to any more.” She wipes her nose. She's looking for something to do, and she finds it, on the bedside table. “I'd only come in to bring him the soup.” ᴷᵒ
+
+So Long has a look at that as well. She reaches over, and picks up the bowl from the bedside table. It's the blue one. It's his; Kobeni had chosen it. Long smells it. She drinks it, straight off, ball of rice and all.
+
+And she eats the bowl.
+
+It goes *crunch*. She's got teeth like a saw. She does it in three bites, with the pattern on, looking straight at them. She's plainly seeing to it that it can't do him any harm.
+
+No one can find a thing to say.
+
+“Plates aren't *food!*” says Pingtsi. “We've been over this! Lady Quanxi's told you and told you—”
+
+“That was his,” says Kobeni. ᴷᵒ
+
+She doesn't say it crossly. She's only surprised; it's as if a drawer had been pulled out, and there'd been nothing at the back of it. Her mouth's gone square. And Long stops chewing. She's looking at that face. She's got her cheeks full. It's taken her a moment, but it's got there; you can see it arrive.
+
+She feels about in her mouth, with a finger. She brings out a bit of blue china, about as big as a stamp. She wipes it on her sweater, and she holds it out.
+
+Kobeni takes it. She's got it in her palm.
+
+“Thank you,” says Kobeni. She sniffs. “There's some more in the pan. You can have it out of a *cup*.” ᴷᵒ
 
 * * *
 

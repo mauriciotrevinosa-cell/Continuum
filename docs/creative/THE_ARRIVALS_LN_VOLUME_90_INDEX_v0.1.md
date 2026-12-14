@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 90
+**Chapter files:** 93
 
 ## Reading order
 
@@ -100,3 +100,6 @@
 | 88 | S13E330 | A Tuesday | `THE_ARRIVALS_S13E330_LN_CHAPTER_03_A_TUESDAY_v0.1.md` |
 | 89 | S13E331 | Platform Four | `THE_ARRIVALS_S13E331_LN_CHAPTER_01_PLATFORM_FOUR_v0.1.md` |
 | 90 | S13E331 | The Third Day | `THE_ARRIVALS_S13E331_LN_CHAPTER_02_THE_THIRD_DAY_v0.1.md` |
+| 91 | S13E332 | Eggs | `THE_ARRIVALS_S13E332_LN_CHAPTER_01_EGGS_v0.1.md` |
+| 92 | S13E333 | Who | `THE_ARRIVALS_S13E333_LN_CHAPTER_01_WHO_v0.1.md` |
+| 93 | S13E334 | The One Note | `THE_ARRIVALS_S13E334_LN_CHAPTER_01_THE_ONE_NOTE_v0.1.md` |

@@ -922,7 +922,7 @@ Aplicado en #67 y #69.
 
 **Versión final del #75:** Mau suelta toda su CE y el aura es tan grande que llega al sótano, a seis millas; Himeno la ve ahí, alrededor de ella, con el ojo que ya tenía. No ve nada a distancia. **Regla:** nada de poderes nuevos en Himeno ni en los dormidos hasta que Mauri decida el awakening, y nunca un "Mau no lo sabe" con los Six Eyes abiertos (solo cuenta con los lentes de Darkness puestos).
 
-### Recuperación: propuesta de Claude (pendiente; Mauri da la suya)
+### Recuperación: propuesta de Claude (SUSTITUIDA por la versión de Mauri: ver `S13_RECUPERACION_PLAN_2026-12-13.md`)
 
 Ya decidido antes: gente que lo quiere matar mientras descansa, armadura de sombras y escudos de maná, los suyos lo defienden (Ronda 26); Makima queda ciega a las maldiciones y solo Himeno las ve (Ronda 30); lentes nuevos de diario de parte de las tres (Ronda 20); la junta es el lunes 6 de octubre.
 

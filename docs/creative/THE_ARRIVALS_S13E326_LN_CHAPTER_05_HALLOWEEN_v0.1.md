@@ -25,7 +25,7 @@ She hasn't got any swords left. She's standing up, because she's had to. She's g
 
 They're all looking up.
 
-“Is that *rain?*” says Tsugihagi.
+“Is that *rain?*” says Pingtsi. Tsugihagi doesn't say anything. She never does. She holds out her sleeve to it.
 
 It's September, and it's twenty-four degrees. *It's frozen water, six-sided,* Cosmo could tell her, *because of the angle that the one thing holds on to the other two; there have never been two alike, and there won't ever be.* There's one come down on the end of Tsugihagi's nose.
 
@@ -63,7 +63,7 @@ He turns round. He's got both hands up, and the light's running down them like w
 
 * * *
 
-Long's stood up. She's got fire in her mouth. She's only little.
+Long's stood up. She's got fire in her mouth. She's the tallest of them, and she's all elbows; she's never in her life had more than the one idea at a time.
 
 “*Sit*,” says Quanxi.
 
@@ -121,7 +121,7 @@ Long's shut her mouth. There's a bit of smoke comes out of her nose. They've all
 
 “I'm not going to hurt you,” says Mau. He's talking to all four. He's got to stop, and look for things; he's gone a funny colour. “You knocked. You've got your hats on, and everything. That's how it, that's all you have to do. There's a lady. She's got red hair, she'll be along in a minute, she'll look as if she's going to bite. She won't. She knows about you. She got some forms; she's got four of them in her drawer, she thinks that I haven't—” It's his ribs. He's bent over. He's got his hand down flat on the road. ᴹ
 
-“Who's doing it?” says Tsugihagi. She's got hold of Cosmo's arm. “There's nobody *there!*”
+“Who's *doing* it?” says Pingtsi. She's got her finger and thumb in a ring, and she's looking through. “There's nobody *there!*” Tsugihagi's got hold of Cosmo's arm.
 
 *It's the boy,* thinks Cosmo. *He's across the road, by the chemist's. He's hitting somebody else.*
 

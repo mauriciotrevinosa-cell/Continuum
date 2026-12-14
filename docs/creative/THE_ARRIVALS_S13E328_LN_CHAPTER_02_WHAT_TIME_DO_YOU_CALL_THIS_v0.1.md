@@ -39,9 +39,9 @@ He's by the bench.
 
 He isn't alone.
 
-Makima stops. She'd been going to run. She's got as far as the hydrant, in somebody else's shoes; and there's a small thing in front of her, with horns coming out through a headscarf. It's got its feet apart. It's got its mouth open, and there's a fire in there, as white as a forge. It's shaking all over.
+Makima stops. She'd been going to run. She's got as far as the hydrant, in somebody else's shoes; and there's somebody in front of her, half a head taller than she is, with horns coming out through a headscarf. She's got her feet apart. She's got her mouth open, and there's a fire in there, as white as a forge. She's shaking all over.
 
-“You're not to *touch* him!” says Long.
+“*No!*” says Long. “No *touch!*”
 
 They've got him on the pavement. They've taken off their coats. He's lying on a mackintosh, with his face up, and those awful glasses on, like two holes; he's as white as the road. The one with the pink hair has his head on her lap. She's holding it still. She's got one hand spread out over the top of it, as though there was something that might get out. There's one with a ponytail, kneeling, with two fingers on his neck, and her lips are going; she's *counting*. And there's the one who's all stitches.
 
@@ -49,7 +49,9 @@ She's got a needle.
 
 She's bent double over his left shoulder, with her tongue out. It's black thread. She's got his arm. She's got it on the right way round. She's gone over the bone, and she's been round the big pipe, twice, with such tiny stitches, and she's working her way along the top; she's done a good deal of this. You can see where. It goes up her own neck, and across her cheek, and down both of her sleeves.
 
-“Nearly,” Tsugihagi's saying. “Nearly, nearly. Don't let him *jump*.”
+She doesn't make a sound. She holds up one finger, without looking round.
+
+“She means nearly,” says the one with the ponytail, very fast. “Nearly, nearly. She says, don't let him *jump*. Fifty-one.”
 
 They'd been ten yards off. They'd been told to keep their feet up. They must have been there before he'd finished falling.
 

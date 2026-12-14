@@ -1,0 +1,66 @@
+# Recuperación de Mau: plan (V90 #82 en adelante)
+
+Estado: **plan armado con la versión de Mauri del 13 dic 2026. Falta su visto bueno antes de escribir.** Sustituye la propuesta de Claude de la Ronda 44.
+
+## Lo que pidió Mauri (textual)
+
+> me gusta osea que batalle para caminar pq el cerebro lo tiene hinchado y todos e le rompio por la consecuencia de romper el bindingvow y si me gusta que el se fuerce a andar bein makima es ta ayudando y a la ves metiendo la pata y las otras ayudando tmb y me gusta que se sienta makima y el resto pero no se pierdan las dinamicas
+
+> santa lo dejaria guardado guardaria div 5 hasta la pelea de denji lo de ponerse la armadura me gusta y que el protega con lo que pueda pero aun lo tendria madreado osea apenas puede caminar y ya esta podiendo soportar un poco los ojos ve un sniper y lanza un zoltrak pero la presion es mucho y asi y aqui podemos ver como todos ayudan un cosmo emputada pitgsi y las otras dos himeno y kobeni ayudando a mover a mau y makima sacando info un verdadero sistema mientras mau esta batallando
+
+> (la maldición de Ikebukuro) yo me aguantaria un poco que tal ves en el slice of life se vea pcoo a pcoo y mau detectandolo y asi
+
+> (la lluvia del final) nmms me gustaria mas que nazca la idea de reconstruir el flat y el de arriba
+
+> (Denji) si que se vea el resto del mundo peor asi que capitulos cortos que una cena de todos del flat de aki despues y reze ahi. [...] llevar su relacion a otro nivel y que aun no le cuente y tal ves denji no sabe que es reze sino despues cree que mau alcanzo aun a recibir el golpe y fue el susto
+
+> okay primero lo de quanxi diria que se resuelve ahorita y lo d elos fiends y haria que este dormido por una semana pero tres de esos full inconciente ni el link ciel y noise dicen que esta vivo y lo monitorean beru lo anda healing pero si le costo y que se sienta osea que el castigo y todo y el error de usar tres ct al mismo tiempo si se sienta
+
+> luego me moveria a que intente abrir los ojos y comience a sangrar y todo y pregunten que donde estan los lentes y cosmo los tiene pq makima ya mando a detencion a quanxi pero como las fiends lo protegieron las tiene cerca pq quiere entender pq lo protegieron y aqui meteria que cosmo lo ve y comienza a decir halloween varias veces rapidamente todos creen que es un ataque y mau medio le contesta que el esta bien solo cansado y ahi es donde makima es la que hace el conrtato y todo con las fiends solo le piden que quieren recordar que mau las protegio y estan dispuestas a dejar ir a quanxi pq su destino ya esta sellado
+
+> y me gustaria que aqui ya decidamos bien como se van a comportar y sus personalidades bien [...] yo las mantendria sobreprotectoras de mau y makima les tenga que explicar que los perros no son malos ni las tres y mantener sus personalidades del manga pero que se note que las 4 desde que mau las protegio y todo le agarraron un carino y aqui puede entrar lo que muestra que cosmo se le pega demasiado a mau casi ni lo quiere soltar y solo dice halloween de ves en cuando y sosteniendo una mano de mau y makima ni se mueve de mau las demas ayudan y asi y tmb se quedan un buen rato
+
+> osea me gusta ams que aqui se note la dinamica de la casa cuando mau ande lastimado pero tmb demuestre que son capaces cuando mau necesite ayuda
+
+## Calendario propuesto
+
+| Días | Qué pasa |
+|---|---|
+| Sáb 20 (noche) a mar 23 | **Nada.** Después de "'m home" el link se apaga. Ciel y Noise apenas alcanzan a decir que está vivo. Beru lo cura y no puede con la cabeza. Domingo temprano Makima manda a Quanxi a detención; va sin pelear, porque las cuatro están adentro. Ellas no dejan que nadie se le acerque a Mau: ni los perros, ni Kobeni, ni Himeno |
+| Mié 24 a vie 26 | El link regresa por ratitos. Dormido dice palabras en desorden. Makima le confiesa lo del brazo creyendo que no la oye |
+| Sáb 27 | Una semana. Abre los ojos y sangra. ¿Y los lentes? Los trae Cosmo. "Halloween" muchas veces, rápido; todos creen que es ataque. Mau, a medias: está bien, solo cansado |
+| Dom 28 | Makima y las cuatro en la mesa: el contrato |
+| Lun 29 y mar 30 | Aprende a caminar. La lluvia, la sopa, la cobija. Makima ayuda y mete la pata. La plática de la culpa |
+| Mié 1 oct | El francotirador. Armadura de sombras, escudos de maná, un Zoltraak, y se cae. La casa funciona como sistema |
+| Jue 2 y vie 3 | Lo que sacó Makima. Cena en casa de Aki, con Reze |
+| Sáb 4 y dom 5 | Vuelve la CE y vuelve Ear. Lentes nuevos de las tres. Nadie cabe: nace la idea de rehacer el flat y el de arriba (semilla del #55) |
+| Lun 6 | La junta. Es día 6: Mau le pide ser su novia en el bar |
+
+Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ikebukuro no sale todavía: se va sembrando en el slice of life y la detecta Mau.
+
+## Las cuatro, según el manga (caps. 54, 58, 60–62, 64, 70; leído en el Vault)
+
+| | En el manga | En la casa (propuesta) |
+|---|---|---|
+| **Cosmo** | Alegre, extrovertida; señala todo y se jala a las demás. Medio cerebro de fuera, un ojo colgando con moño, pupilas de corazón, blusa corta y shorts. Aplasta muñecos a pisotones. Adentro de su mente es otra: una bibliotecaria tranquila y cortés, que dice no tener emociones tan fuertes como para protestarle a la naturaleza | No suelta la mano de Mau. Cambia de "así es la naturaleza" a enojarse por alguien. Solo Mau le entiende; si él está dormido, nadie |
+| **Pingtsi** | Habla sin parar y con mucha cortesía ("Lady Quanxi"), pide permiso para presumir datos (pescado), se ríe de los demás. Cola de caballo enorme con forma de bicho que muerde, moño. Hace un aro con los dedos y ve los contratos de cada quien. Junta al grupo y regaña ("plates aren't edible"). Es la primera que se quiebra cuando algo le da miedo de verdad | La que habla por las cuatro y traduce a Tsugihagi. Le lee a Makima los contratos de los que capturan |
+| **Long** | Alta y flaca, cuernos, pelo negro sobre un ojo, dientes de pico, suéter, esposas. Casi no habla. Muerde platos. Pelea de frente y escupe fuego; grita por Quanxi | Guardia de la puerta. Gruñe antes de preguntar. Se come los platos de Kobeni. Compite con los perros por el lugar y acaba dormida con ellos |
+| **Tsugihagi** | Costuras en la cara y el cuerpo, ojos negros, suéter enorme. En los capítulos revisados no dice una palabra ni se ve qué poder tiene | Callada. Cose: el brazo de Mau, los botones de todos. Se entiende con Kobeni haciendo cosas. Coser es idea nuestra, no del manga |
+
+**Corregido el 13 dic 2026:** Long no es chiquita (#76, #81) y Tsugihagi no habla (#76, #81; sus líneas pasaron a Pingtsi).
+
+**Quanxi:** detención, y de ahí lobotomizada a la División Especial 5 (con Santa), guardada hasta la pelea de Denji.
+
+## Propuestas de Claude dentro del plan
+
+- **El borrado.** La regla de antes sigue: no se hace con Control, porque lo que se altera con Control se rompe; se hace con la habilidad de Mau. Él no tiene CE hasta el 4 de octubre. Entonces el trato se firma el domingo 28 y se cumple hasta que él regrese: las cuatro viven una semana en la casa sabiendo lo que van a perder, y alcanzan a despedirse de Quanxi.
+- **Cosmo no se borra.** Sabe todo lo que hay; no se le puede quitar a Quanxi. Nunca lo va a decir, porque solo le sale una palabra. El único que le entiende es Mau.
+- **Kishibe** pregunta por Quanxi. Fue su compañera.
+- **Denji** cree que Mau alcanzó a ponerse en medio y que lo de Reze fue el susto. Tiene que odiarlo y deberle. Aki y Power saben la verdad y Power no sabe guardar secretos. La cena es eso.
+- **Reze y Denji suben de nivel sin nada íntimo:** Denji es menor; ni en escena ni insinuado. Lo que cambia: ella deja el boleto de tren en la mesa de Aki y no lo recoge; él la lleva a ver el departamento vacío del viejo; ella le cuenta algo cierto de cuando era niña, sin decirle qué es.
+- Las cuatro, en este tramo, solo cariño.
+
+## Por decidir (Mauri)
+
+1. ¿El borrado se cumple hasta que Mau regrese (4 o 5 de octubre)?
+2. ¿Cosmo se queda sabiendo lo de Quanxi?

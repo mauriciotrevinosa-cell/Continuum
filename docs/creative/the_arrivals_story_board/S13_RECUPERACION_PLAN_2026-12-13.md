@@ -90,7 +90,8 @@ Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ike
 - **No se debilita.** Cura todo lo que se le rompe a Mau, las veces que haga falta. Lo único que no puede quitar es la causa (la multa y la sobrecarga), porque no hay herida que agarrar. En el baño, Himeno y Kobeni lo voltean porque Beru necesita las dos manos libres, y paran para que él lo sane (#84). Le compuso el dedo a Himeno; ella le pidió que dejara el moretón.
 - **Las sombras duran hasta que se rompen.** Descartada la idea de que Beru se apaga o de que la legión le pasa maná.
 - **Los reportes sí lastiman a Mau.** Bellion dio la orden de silencio el sábado en la noche (#82). Desde entonces reportan por escrito, en una caja de zapatos de Kobeni.
-- **El drama de los domingos a las ocho** (#85): de samuráis, los tres hijos y las flechas. De ahí le viene el modo de hablar.
+- **La tele de Beru** (#85; Mauri: "telenovela mexicana y dramas de reyes y el tomando notas jajajaja"): los domingos a las siete, *Esperanza*, telenovela mexicana en casete que le presta la señora de la lavandería (Mau le hacía las voces; él ya aprendió español); a las ocho, el de los señores de la guerra, de donde saca el modo de hablar. Toma apuntes en un cuaderno con un gatito: así aprendió a vivir en una casa. Falta saber quién era el del fondo de la iglesia.
+- **Nadie se despega de Mau, ni los perros** (Mauri: "que todos no se despeguend e mau ni los perros"). Regla tres: si es por la tele, no cuenta como llorar.
 
 ## Por decidir
 

@@ -77,6 +77,13 @@ Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ike
 - **Reze y Denji suben de nivel sin nada íntimo:** Denji es menor; ni en escena ni insinuado. Lo que cambia: ella deja el boleto de tren en la mesa de Aki y no lo recoge; él la lleva a ver el departamento vacío del viejo; ella le cuenta algo cierto de cuando era niña, sin decirle qué es.
 - Las cuatro, en este tramo, solo cariño.
 
+## Beru en la recuperación (Mauri, 13 dic 2026: "y beru en todo esto?")
+
+- **Hecho:** lo cura desde las 12:45 del sábado. La cabeza no la puede arreglar; su luz evita que se hinche más. Solo la puede soltar dos minutos; a los tres empieza a hincharse. Por eso en el baño (#84) no lo carga él, aunque tenga cuatro brazos. Tampoco puede cerrar los ojos, porque no tiene párpados.
+- **Propuesta de Claude (pendiente de Mauri):**
+  - **Lunes 22:** se está apagando. Las sombras se rellenan con el maná de Mau, pero jalarlo pasa por él y lo lastima, así que Beru dejó de jalar desde el sábado y no se lo dijo a nadie. Está gastando lo que él es. Lo descubre Makima.
+  - **Martes 23, el tercer día:** se le acaba en el peor momento. Igris le pone la mano en el hombro, y atrás de Igris otro, y otro: toda la legión en fila por la escalera y la calle, pasándole lo suyo.
+
 ## Por decidir
 
 Nada pendiente del borrado. **Escrito:** #82 (sáb 20, noche), #83, #84 y #85 (dom 21). Pedido de Mauri para todo el tramo: "que se muestre todo osea como sufren kobeni y himeno tmb como ayudan a mau a banarse y siente que lo meuven y le duele y se tienen que detener ciel y noise ayudando a explciar". Sigue: lun 22 y mar 23, el tercer día. Ideas de Claude en esos dos, por ver si le gustan a Mauri: el link se cierra porque Makima lo pide (Mauri: "que makima lo pida que lo cierre"); la silla para llorar; no hay taladro que le entre; Makima manda a Kishibe a manejar; Quanxi deja dicho cómo cuidar a cada una.

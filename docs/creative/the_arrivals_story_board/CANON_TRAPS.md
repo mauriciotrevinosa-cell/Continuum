@@ -785,6 +785,7 @@ Una **CT** es una técnica maldita, impresa en el cerebro. La **RCT** toma energ
 - **Mau frío (Mauri, 13 dic 2026).** Desde la celda le importan Makima, Kobeni y Himeno con todo; la División, bastante; los demás, nada. Con los suyos es igual de cariñoso que siempre. Dejó que Santa comprara el contrato con los niños para poder verlo. **La regla de la puerta (#63):** ya no sale a buscar a nadie, pero al que llega y toca sí le abre, y entonces lo quiere de verdad (Kobeni, Himeno; después, las cuatro fiends). No es cruel ni lo disfruta: no siente nada, y él mismo se extraña. A Makima le cuadra, y algo le inquieta.
 - **Golf:** es buenísimo y finge ser malo; le gusta no pensar, y así deja libres los ojos. Ya metió un hoyo en uno cuando Makima se lo pidió.
 - **Santa real:** la mujer de pelo morado del piso doce en Yokohama, con Tolka. Ver `S13_QUIEN_ESTA_DONDE_V90.md`. Esto reemplaza lo que decía que esa mujer era un muñeco.
+- **A Makima no se le ve la CE de Mau por el link, salvo mientras usa una CT de él** (Mauri, 13 dic 2026). Lo que Himeno vio en el #75 es el aura de Mau: él la trae contenida (una línea azul delgada) y, cuando la suelta toda, llega a millas, como Yuta en JJK. La ve cualquiera que pueda ver CE.
 - **Si algo lo toca, tiene que estar dicho que él lo dejó.**
 
 ## Cosas de casa y la pelea (Mauri, 13 dic 2026)

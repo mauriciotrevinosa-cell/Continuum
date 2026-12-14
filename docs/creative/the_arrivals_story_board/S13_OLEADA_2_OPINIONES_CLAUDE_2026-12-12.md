@@ -916,7 +916,11 @@ Aplicado en #67 y #69.
 
 > (Santa y los del sótano) "son alguien mas en el arsenal de ambos"
 
-**Hecho:** quitado del #75 el cigarro flotando y también que Himeno viera a seis millas a través del muro, porque eso ya era otro awakening. Ahora ve la CE de Mau saliendo de Makima, con el ojo que ya tenía. **Regla:** nada de poderes nuevos en Himeno ni en los dormidos hasta que Mauri decida el awakening, y nunca un "Mau no lo sabe" con los Six Eyes abiertos (solo cuenta con los lentes de Darkness puestos).
+**Hecho:** quitado del #75 el cigarro flotando y también que Himeno viera a seis millas a través del muro, porque eso ya era otro awakening. La primera corrección (verle la CE de Mau a Makima por el link) tampoco servía.
+
+> "si makima no uso una ct de mau no lo veria queda mejor que pueda ver el aura de mau de cuando deja salir todo como lo hizo yuta en jjk"
+
+**Versión final del #75:** Mau suelta toda su CE y el aura es tan grande que llega al sótano, a seis millas; Himeno la ve ahí, alrededor de ella, con el ojo que ya tenía. No ve nada a distancia. **Regla:** nada de poderes nuevos en Himeno ni en los dormidos hasta que Mauri decida el awakening, y nunca un "Mau no lo sabe" con los Six Eyes abiertos (solo cuenta con los lentes de Darkness puestos).
 
 ### Recuperación: propuesta de Claude (pendiente; Mauri da la suya)
 

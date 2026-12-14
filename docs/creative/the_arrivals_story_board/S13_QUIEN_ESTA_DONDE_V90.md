@@ -74,3 +74,21 @@ Son dos cambios distintos. **CE:** un punto en la corteza frontal, como un grano
 | 14 sep (#57) | 630 | 190 | Ninguno despierto |
 | 16 sep (#60) | | | Himeno pregunta si podría despertar a uno. Mau cree que sí. **Semilla: awakening forzado.** Makima le dibuja una caja vacía |
 | 19 sep (#63) | | | Una muchacha en Koenji se prende lo que dura un cerillo, dormida; se voltean las cucharas. Primera señal |
+
+## Después de la pelea (sábado 20 sep, 6 pm; #72–#81)
+
+| Quién | Cómo queda |
+|---|---|
+| **Mau** | En su cama, inconsciente. Sin CE, sin Infinity, sin RCT por "some days", con doble multa por usar la CE de Rika (rompió el voto). Brazo izquierdo cosido por Tsugihagi. Trae puestos los lentes de Darkness. Le quedan maná, sombras y fuerza |
+| **Santa** | Bajo el Control de Makima, en el sótano, quinta fila. Ya no le quedan muñecos |
+| **Tolka** | En el sótano, con ella |
+| **La señora de las trenzas** | En el sótano; entró sola |
+| **Los 600 y el viejo de las plantas** | Borrados por el Purple. Denji no sabe que Mau buscó al viejo y ya no estaba |
+| **Los cuatro fiends** | Cuidaron a Mau; sus gorros están en la casa. Makima ya tiene sus formas |
+| **Quanxi** | Las defendió sin espadas. Mau no prometió nada por ella |
+| **Denji** | Perdió contra Mau como Pochita; se lo lleva Reze |
+| **Reze** | Todos saben que es la Bomba (Moscú, junio). No tomó su tren del martes. No quiere a Mau cerca de Denji |
+| **Kishibe** | Le apuntó a Mau caído y no disparó. Se lo dijo a Makima |
+| **Ear** | Sin CE de Mau, no está. Solo quedó la correa |
+| **El del té con leche** | Retiró el contrato y quiere conocerlos |
+| **Himeno** | Vio el CE a seis millas con su ojo y levantó un cigarro sin tocarlo (~45 s). **Todavía no se lo dice a Mau** |

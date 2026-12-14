@@ -885,3 +885,15 @@ Aplicado en #67 y #69.
 **Hecho:** #33 (la celda sin vaciarse), #47 (se lo dice a Himeno como algo que sigue pasando; ronda de noche, 409 y 112, teoría de Ciel), #57 y #60 (seguimiento y semilla del awakening forzado), #63 (la muchacha de Koenji; Mau le contesta a Denji con la regla de la puerta: "I wouldn't have come looking. But if you'd come and knocked, I'd have let you in."). Cuentas en `S13_QUIEN_ESTA_DONDE_V90.md`.
 
 **Pendiente:** ver a uno activarse de verdad, y el awakening que Mau fuerza, más adelante.
+
+## Ronda 43 (Mauri, 2026-12-13): la pelea
+
+> "Escribe la pelea"
+
+> "no estaria mal un cap corto de los povs de todo de las fiends himeno kobeni y de denji y reze dando un cap de cada uno al climax o donde set open con mau y asi"
+
+**Hecho:** #72 a #81. Cada quien cuenta sus propios segundos del mismo minuto: Mau 0–26, Kobeni 0–44, Himeno 0–50, Cosmo 26–44, Denji 0–56, Reze 0–59, Mau 44–60, Pochita 40 s, y el después.
+
+**Ideas de Claude, por confirmar con Mauri:** el cigarro de Himeno; Power deteniéndole la sangre a Mau; Tsugihagi cosiéndole el brazo; Kishibe apuntándole; Kobeni sentando a los prisioneros; "I promise".
+
+**Pendiente:** relectura completa del #74 al #81, corregir líneas viejas de CANON_TRAPS (niños de reloj, "nine hundred", #63) y el EPUB v40.

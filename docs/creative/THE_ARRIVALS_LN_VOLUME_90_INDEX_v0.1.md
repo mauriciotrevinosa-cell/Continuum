@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 85
+**Chapter files:** 88
 
 ## Reading order
 
@@ -95,3 +95,6 @@
 | 83 | S13E329 | The Top Step | `THE_ARRIVALS_S13E329_LN_CHAPTER_02_THE_TOP_STEP_v0.1.md` |
 | 84 | S13E329 | Forty Minutes | `THE_ARRIVALS_S13E329_LN_CHAPTER_03_FORTY_MINUTES_v0.1.md` |
 | 85 | S13E329 | Seventy-One Laps | `THE_ARRIVALS_S13E329_LN_CHAPTER_04_SEVENTY_ONE_LAPS_v0.1.md` |
+| 86 | S13E330 | Not Till Ten | `THE_ARRIVALS_S13E330_LN_CHAPTER_01_NOT_TILL_TEN_v0.1.md` |
+| 87 | S13E330 | Nobody Exploded | `THE_ARRIVALS_S13E330_LN_CHAPTER_02_NOBODY_EXPLODED_v0.1.md` |
+| 88 | S13E330 | A Tuesday | `THE_ARRIVALS_S13E330_LN_CHAPTER_03_A_TUESDAY_v0.1.md` |

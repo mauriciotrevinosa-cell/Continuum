@@ -87,7 +87,7 @@ Son dos cambios distintos. **CE:** un punto en la corteza frontal, como un grano
 | **Los cuatro fiends** | Cuidaron a Mau; sus gorros están en la casa. Makima ya tiene sus formas |
 | **Quanxi** | Las defendió sin espadas. Mau no prometió nada por ella |
 | **Denji** | Perdió contra Mau como Pochita; se lo lleva Reze |
-| **Reze** | Todos saben que es la Bomba (Moscú, julio). No tomó su tren del martes. No quiere a Mau cerca de Denji |
+| **Reze** | Todos saben que es la Bomba (Moscú, julio). Su tren sale el **martes 23 de septiembre**; el lunes 22 deja el boleto en la mesa de Aki y ya no lo recoge (#87). No quiere a Mau cerca de Denji |
 | **Kishibe** | Le apuntó a Mau caído y no disparó. Se lo dijo a Makima |
 | **Ear** | Sin CE de Mau, no está. Solo quedó la correa |
 | **El del té con leche** | Retiró el contrato y quiere conocerlos |
@@ -99,9 +99,10 @@ Son dos cambios distintos. **CE:** un punto en la corteza frontal, como un grano
 |---|---|---|---|
 | Sáb 20, noche (#82) | Ciel le apagó los oídos y las manos. Cada vez que Makima lloraba, él se sentaba, trataba de hablar y sangraba por nariz, oídos y ojos, así que **Makima pidió que lo cerraran**, le mintió para que se volviera a acostar ("it was only the onions") y ordenó que no se lo devolvieran aunque lo pidiera. Cerebro hinchado; el tercer día (martes) es el peor. No hay taladro que le entre | 44 → 42 | Regla: en la recámara no se llora; hay una silla en el pasillo. Long se comió el tazón azul. Tsugihagi había guardado nieve. Cosmo tiene la mano izquierda (la cosida); Makima, la derecha |
 | Dom 21 (#83–#85) | Igual. Ganó Villeneuve en Austria, a un punto de Schumacher | 40 → 37 | Quanxi se va con Kishibe, sabiendo a qué; Long cree que fue por pastel. Makima trae su bolsita roja (monedas de diez) y las instrucciones de las cuatro. Los perros ya entran; **faltan sus nombres, esperan a Mau**. De quién es cada uno: la vieja, de Mau; Tiramisu, de Makima; el café que tose, de Himeno; la flaca de la oreja, de Kobeni; el gris grande, de Long; el que ladra, de Pingtsi; la negra chiquita, de Tsugihagi; el joven, de Cosmo |
+| Lun 22 (#86–#88) | Le lavaron las piernas (Makima). Soñaba que la cargaba por una escalera; ella le sintió los pies fríos. Ciel no salió a medianoche | 36 → 32 | Himeno va a la oficina por Makima. Kishibe trae los cuatro pasteles que Quanxi compró antes de entregarse. Beru y Kamish cuentan quién es Mau |
 
+- **Quanxi** ya está en la División 5 desde el domingo a las 11 am; **Makima todavía no le borra nada**, porque no puede dejar a Mau. Las cuatro creen que anda en un trabajo lejos.
 - **El dolor sí lo siente** (#84): Ciel no pudo apagarlo, solo que lo diga. Al moverlo le aprieta la mano a quien lo tenga; a Himeno le quebró el dedo anular derecho; Beru se lo compuso al terminar y ella pidió quedarse con el moretón de la mano de Mau. **A Mau le va a doler cuando se entere** (Mauri). Cabeza arriba, cuello derecho, moverlo solo cuando saca el aire. Le lavaron la espalda y Beru se la dejó sana; las piernas no. La legión está en silencio por orden de Bellion y reporta por escrito. Makima lo sabe desde la cena del domingo.
 - **La CE vuelve el sábado 4 de octubre** (siete días, doble por la multa). Ciel sale en la muñeca una vez en la mañana y una en la noche.
 - **Denji** despertó el domingo a las 6. Culpa a Mau de todo. Cree que el corte no llegó a Reze y que ella se desmayó del susto; lo dijo ella y Aki se lo confirmó.
 - **Hilo:** Pingtsi se ríe cuando tiene miedo. Si pregunta si puede morirse, se le dice que no, sin preguntar.
-- **Quanxi** (División Especial 5): todavía no está hecha; salió el domingo a las 5 de la mañana.

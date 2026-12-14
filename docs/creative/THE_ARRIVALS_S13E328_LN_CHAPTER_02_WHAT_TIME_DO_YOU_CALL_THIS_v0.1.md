@@ -177,7 +177,7 @@ And then Reze lifts up her head. She doesn't look at Makima. She's looking past 
 
 It would be perfectly simple. It'd want one word. Makima looks at her: she's got no shoes, and a burnt apron, and she's got her arms round that awful boy as though the whole road was going to try and take him away.
 
-She'd had a train on Tuesday. She's had that ticket for nine days. She hadn't been on it.
+She's got a train on Tuesday. She's had the ticket for nine days. She doesn't look like somebody who's going to be on it.
 
 “You'd better take him home, then,” says Makima. “He'll want something hot.” ᴹᵏ
 

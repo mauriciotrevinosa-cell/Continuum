@@ -255,6 +255,6 @@ He's smiling. He can't help it. It's not the same at all; and it is, a bit.
 
 “Himeno asked me a question today,” says Makima, “and I couldn't answer it.” She puts her head down again. She sounds as though she'd been given something. “I love you. Wind the clock.” ᴹᵏ
 
-It's hardly past midnight. She does it anyway, there and then, in case she should forget: he feels it go out of her, a small plain word, across the river, to a flat with a mended hinge. Somebody in there breathes in.
+She's nearly asleep, and she's very pleased with herself. Some of it gets away from her. He feels it slop over, and go off across the river, to a flat with a mended hinge; and somebody in there turns over, and smiles at the wall.
 
 “I love you,” says Mau. ᴹ

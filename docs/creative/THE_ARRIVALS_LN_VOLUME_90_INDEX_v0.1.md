@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 88
+**Chapter files:** 90
 
 ## Reading order
 
@@ -98,3 +98,5 @@
 | 86 | S13E330 | Not Till Ten | `THE_ARRIVALS_S13E330_LN_CHAPTER_01_NOT_TILL_TEN_v0.1.md` |
 | 87 | S13E330 | Nobody Exploded | `THE_ARRIVALS_S13E330_LN_CHAPTER_02_NOBODY_EXPLODED_v0.1.md` |
 | 88 | S13E330 | A Tuesday | `THE_ARRIVALS_S13E330_LN_CHAPTER_03_A_TUESDAY_v0.1.md` |
+| 89 | S13E331 | Platform Four | `THE_ARRIVALS_S13E331_LN_CHAPTER_01_PLATFORM_FOUR_v0.1.md` |
+| 90 | S13E331 | The Third Day | `THE_ARRIVALS_S13E331_LN_CHAPTER_02_THE_THIRD_DAY_v0.1.md` |

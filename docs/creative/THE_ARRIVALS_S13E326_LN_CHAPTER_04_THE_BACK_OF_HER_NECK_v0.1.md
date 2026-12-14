@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 75
 **Source episode:** S13E326
-**Continuity state:** Saturday 20 September, day two hundred and nine. The same minute, told by Himeno, in the cellar. Makima's got him through her eyes, and Himeno's got Makima through the back of her neck. It comes in by the bucket. There's something going on at the front of her head, as well; and she opens the left eye, and finds out that there's a wall in the way, and that it doesn't matter.
+**Continuity state:** Saturday 20 September, day two hundred and nine. The same minute, told by Himeno, in the cellar. Makima's got him through her eyes, and Himeno's got Makima through the back of her neck. It comes in by the bucket. And then she opens her left eye, the one that can see cursed energy, and looks at Makima; and what Makima's wearing is his.
 
 *When: Saturday, September 20, 1997, 12.35. The minute, from nought to fifty. The cellar under the Ministry.*
 
@@ -31,31 +31,23 @@ And then they start hitting him; and it's all still there, that joy, it never st
 
 It goes on for nine seconds. She counts, with her teeth in her sleeve. There's a place in her shoulder, and a place in her foot. She hasn't got a mark on her. She hears Kobeni ask if he's smiling; and she could kiss her, she could kiss that whole daft head of hers. Makima laughs. It gets easier to breathe.
 
-It's just after that that her eye goes.
+It's just after that that she looks round at Makima, to see how she's doing; and she's got her left eye shut, because it's running, and she rubs it, and opens it.
 
-It's the left one. It's been watering since they got down here. She's had a headache over that side since breakfast, a thumb's width in, behind the bone, and she's been putting it down to dying twice. She'd asked him, up in the road, what it said. *It's going quite fast.* It is. She can *feel* it. It's like when you've got your arm in plaster, and somebody's writing on that with a biro.
+She very nearly goes off her chair.
 
-She rubs it. She opens it.
+It's the eye that he'd given her back. It sees things. It sees those small wet grey ones that sit on people's shoulders; it had seen that blue on the end of his finger, in Kiba. She's got used to it. You shut the one, and it's only a room, and you shut the other, and there's the rest. And she's had it on Makima before, over breakfast. Makima hasn't got any cursed energy. She's never made a drop. What she has is his; it comes to her down that link, the same as everything else does, and she wears it. It's a thin blue line round the edge of her, as a rule. It's like the gas turned down.
 
-There's a wall in front of her. It's stone, it's three feet thick. It's got a pipe going down it.
+It isn't turned down.
 
-There's a light on the other side.
+It's *pouring* off her. It's blue, and there's black in the blue, and it's going straight up out of the top of her head, and along her arms, and it's hit the ceiling and it's spreading out. The lamp's in the middle of it. Kobeni goes right through it with a blanket, and doesn't so much as blink. There's a woman sitting on a folding chair behind a desk, with her eyes shut, laughing; and she's got the whole of him coming out of her like a chimney on fire.
 
-She shuts that eye, and there's the pipe. She opens it, and shuts the right. She's got very good at this. She'd learnt it on a wet grey thing about as big as a sparrow. *Oh,* thinks Himeno. *Oh, no, hang on.*
+“Oh, my God,” says Himeno. ᴴⁱ
 
-It's a long way off. It's north, and a bit to the left; that'd be six miles. It's the whole of that end of the sky. It's blue, and there's black in the blue; and it's going *up*. She'd seen a bit of it in Kiba, on the end of his finger, and she'd thought that it was like a hole in the air. That had been him turning a marble to one side. This is like being a fish, and somebody's shown you the sea.
+“He's *bowing*,” says Makima. ᴹᵏ
 
-It's got *him* in it. He's a speck. He's right at the bottom. She'd know how he stands.
+It moves. She works it out, after a second or two. It's keeping time. There'll be a great shout, down the back of her neck; and it leaps, it goes up as bright as a welder's torch. He's hit somebody. It ducks, and it flattens itself all along the one side. Somebody's hit him. She can't see one thing that he's doing. She doesn't need to. She could follow it as you'd follow a match on the wireless, by the crowd.
 
-“I can see him,” says Himeno. ᴴⁱ
-
-Nobody's heard. There's a bump, and Kobeni's going round the desk with a blanket. Makima's got her head flung back; she's whispering about a dragon.
-
-“Makima,” says Himeno. “I can *see* him. I'm not getting it off you. I've got it off my own bat.” ᴴⁱ
-
-It's so quiet, in there. That's what's strange. It comes in at her neck like a brass band; and through the eye there isn't a sound. There's the blue going up, for ever, with writing running round it, and snow coming down through it, so slowly. There's a big violet thing, over the top of everything, like a sun that's too near. It's got a hum. She feels it in her fillings.
-
-She thinks about a man with a tea towel. She thinks, *he changed my fuse. He put that up his jumper, every morning, and came and changed my fuse.*
+She thinks about a man with a tea towel. She thinks, *he changed my fuse. He had that up his jumper, the whole time; and he came round and changed my fuse.*
 
 She's crying, of course. She'd like it known that it's only the one eye.
 
@@ -69,48 +61,44 @@ It's stopped. It's all stopped, that champagne, all at once, like somebody putti
 
 It isn't like the others. She's got quite a nose for it, by now. Those had been strangers. They'd been scared out of their skins, and they'd hit whatever was there. This comes slowly. Somebody's drawing back his arm for each one. It's got weight on it; and it *means* it; it goes in, and it gets a twist.
 
-There's another. It's across the mouth.
+There's another. It's across the mouth. All the blue on that side of Makima goes flat, like grass when you've trodden on it. It's slow getting up.
 
 “It isn't *at* him,” says Makima. She's got her eyes shut so tight that her whole face is screwed up. “It's that woman. He's hitting that woman. He's got her down by the chemist's, he's, and it's all going on to *him*—” ᴹᵏ
 
 “Who is?” ᴴⁱ
 
-Makima doesn't say it. She doesn't have to. Himeno's looking.
+Makima turns her head. She doesn't open her eyes. She's got no expression at all.
 
-She's got the speck. There's a smaller one, forty yards off, and it's got a bit of blue thread on its chest, where he's always had it. It's bent over something. It's going up and down.
+“Denji,” she says. ᴹᵏ
 
-“Oh, *Denji*,” says Himeno. “Oh, you silly little sod. *Stop* it.” ᴴⁱ
+It takes a moment to go in. And then Himeno's on her feet, with one shoe on, shouting at a wall.
 
-She's shouting. It's at a wall. Everybody in the place has turned round to look. It doesn't stop. It goes up, and it comes down; and over there, in the middle of all that blue, the speck that she'd know anywhere puts out its hand, to steady itself on something.
+“Oh, you silly little *sod!*” she's shouting. “*Stop* it! It's *him!* It's him that you're hitting, you stupid, *stop!*” ᴴⁱ
 
-He's stopped laughing.
+Everybody in the place has turned round to look. It doesn't stop. It's six miles off. It comes in at the back of her neck, and it's the ribs; she's bent over the desk with her arm round herself. It's the stomach. It goes in at the one hip, and it grinds. She's got hold of Makima, and Makima's got hold of her; neither of them's got a mark.
 
-She hadn't known that she could hear it. She'd thought it was quiet. It's only now that it's gone that she knows it had been there.
+“Does he know?” says Kobeni. She's standing there, with a bucket. “Denji-kun. Does he know that it's him?” ᴷᵒ
+
+“Yes,” says Makima. ᴹᵏ
+
+Nobody says anything, after that.
+
+He isn't laughing any more. It had been under all the rest of it, since the beginning; she'd thought that it was only her ears ringing. It's when it's gone that she knows what it was.
+
+She looks, with the left eye. It's still coming, that blue. It's still going up, and there isn't any end to it, there never will be. But it's got a shake in it. It goes thin, and comes back; it goes thin. It's like a lamp, when there's plenty of oil, and somebody's letting the wick burn.
 
 “He's getting *tired*,” says Himeno. ᴴⁱ
 
 There's nobody to tell her that she's wrong.
 
-It's the writing. It's going faster. It's hot, right in the front of her head, there's a line going round, and round, and up, like somebody signing a cheque. She puts her hand out for something to hold. There's the packet. She'd got it out, to have something to do with her fingers. There's one that's been sitting in the corner of her mouth since twelve o'clock, and she's never lit it.
+She puts out her hand for something to hold. There's the packet. There's one that's been in the corner of her mouth since twelve o'clock, and she's never lit it; she takes it out, and it's bitten in half. She lays it down on the blotter. She's thinking that he'll find her another. He always does. He'll have it out of nowhere, with the match already going, before she's finished patting her pockets.
 
-She takes it out, to breathe. She puts it down on the desk.
+*You're not to miss the end,* she'd told him. She'd only been trying not to cry.
 
-It isn't on the desk.
+The blue goes dark.
 
-It's about four inches over it. It's lying in the air, quite level, a bit to one side of the lamp; and it's tipped up at the end, as it would be if somebody was holding it for her. They'd be doing it between two fingers. They'd have done it a hundred times.
+It's round the edges first. It's violet. It comes up from under, as if somebody'd let a drop of ink fall into a glass; it's all up Makima's arms, and her neck, and it isn't going up any more. It's drawing *in*. It's coming down off the ceiling. Himeno feels it, in the fillings of her teeth. Makima's sitting as stiff as a rod, with her lips drawn back, like a person who's holding on to one end of something that's much too heavy; and he's got the other.
 
-Himeno doesn't breathe.
+“He's *folding* it,” says Makima. ᴹᵏ
 
-She had somebody who used to do that. It had been a long pale arm, and it had come out of nothing. It used to hold her fag when she'd got both hands full. It went down a Snake's throat, in March.
-
-There isn't any arm. She looks with the left one. There's just a bit of a smudge, as blue as a gas ring, about as big as a hand. It's coming off *her*.
-
-“Himeno-senpai?” says Kobeni. ᴷᵒ
-
-It drops. It rolls across the blotter, and off the edge. It's only a cigarette.
-
-There isn't time. That's what she'll say, after, when he's cross that she hadn't told him. She's going to tell him. She's going to wake him *up* for it. But there's a colour come through the wall. It's on the stones, it's on thirty people's faces, and they're all looking round to see where it's from. It's violet. It had been as wide as the sky. She sees it, with the one eye, six miles off, over the top of him; and it's got smaller.
-
-It's getting smaller, and smaller, as if somebody had taken a great handful of it, and shut their hand.
-
-“Makima,” says Himeno. “What's he going to do with *that?*” ᴴⁱ
+“Folding what?” says Himeno. “Makima. What's he going to do with it?” ᴴⁱ

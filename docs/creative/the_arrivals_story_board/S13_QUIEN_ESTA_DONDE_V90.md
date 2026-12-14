@@ -80,7 +80,7 @@ Son dos cambios distintos. **CE:** un punto en la corteza frontal, como un grano
 | Quién | Cómo queda |
 |---|---|
 | **Mau** | En su cama, inconsciente. Sin CE, sin Infinity, sin RCT por "some days", con doble multa por usar la CE de Rika (rompió el voto). Brazo izquierdo cosido por Tsugihagi. Trae puestos los lentes de Darkness. Le quedan maná, sombras y fuerza |
-| **Santa** | Bajo el Control de Makima, en el sótano, quinta fila. Ya no le quedan muñecos |
+| **Santa** | Bajo el Control de Makima, en el sótano, quinta fila. Ya no le quedan muñecos. **Parte del arsenal de Mau y Makima** (Mauri, 13 dic 2026), igual que Tolka y los demás del sótano |
 | **Tolka** | En el sótano, con ella |
 | **La señora de las trenzas** | En el sótano; entró sola |
 | **Los 600 y el viejo de las plantas** | Borrados por el Purple. Denji no sabe que Mau buscó al viejo y ya no estaba |
@@ -91,4 +91,4 @@ Son dos cambios distintos. **CE:** un punto en la corteza frontal, como un grano
 | **Kishibe** | Le apuntó a Mau caído y no disparó. Se lo dijo a Makima |
 | **Ear** | Sin CE de Mau, no está. Solo quedó la correa |
 | **El del té con leche** | Retiró el contrato y quiere conocerlos |
-| **Himeno** | Vio el CE a seis millas con su ojo y levantó un cigarro sin tocarlo (~45 s). **Todavía no se lo dice a Mau** |
+| **Himeno** | Sin awakening. Sigue dormida, con la escritura yendo rápido (Mau se lo dijo a las 12:30). En el sótano vio, con el ojo izquierdo, la CE de Mau saliendo de Makima por el link; es el mismo ojo de siempre |

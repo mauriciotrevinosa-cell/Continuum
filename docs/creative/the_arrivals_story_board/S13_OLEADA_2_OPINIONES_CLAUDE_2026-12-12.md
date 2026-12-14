@@ -894,7 +894,7 @@ Aplicado en #67 y #69.
 
 **Hecho:** #72 a #81. Cada quien cuenta sus propios segundos del mismo minuto: Mau 0–26, Kobeni 0–44, Himeno 0–50, Cosmo 26–44, Denji 0–56, Reze 0–59, Mau 44–60, Pochita 40 s, y el después.
 
-**Ideas de Claude, por confirmar con Mauri:** el cigarro de Himeno; Power deteniéndole la sangre a Mau; Tsugihagi cosiéndole el brazo; Kishibe apuntándole; Kobeni sentando a los prisioneros; "I promise".
+**Ideas de Claude, por confirmar con Mauri:** Power deteniéndole la sangre a Mau; Tsugihagi cosiéndole el brazo; Kishibe apuntándole; Kobeni sentando a los prisioneros; "I promise".
 
 **Pendiente:** el EPUB v40, cuando lo pida.
 
@@ -912,4 +912,16 @@ Aplicado en #67 y #69.
 
 **Decidido:** lo siguiente es la recuperación de Mau, a partir de la noche del sábado 20 de septiembre (#82 en adelante), día por día y con su tiempo. Santa y los del sótano se quedan guardados con Makima, sin arco propio por ahora. Los demás hilos (Quanxi y las cuatro, Kishibe, el de la cabecera de la mesa, la carrera por el Gun Devil, el depto) se reparten después, sin prisa.
 
-**Por confirmar:** el cigarro de Himeno (#75), idea de Claude.
+> (el cigarro de Himeno) "el problema es que si lo hace ya hay un awakening entonces rompes esto la neta" / (que Mau no lo supiera) "vuelves a romper las reglas si esta mau"
+
+> (Santa y los del sótano) "son alguien mas en el arsenal de ambos"
+
+**Hecho:** quitado del #75 el cigarro flotando y también que Himeno viera a seis millas a través del muro, porque eso ya era otro awakening. Ahora ve la CE de Mau saliendo de Makima, con el ojo que ya tenía. **Regla:** nada de poderes nuevos en Himeno ni en los dormidos hasta que Mauri decida el awakening, y nunca un "Mau no lo sabe" con los Six Eyes abiertos (solo cuenta con los lentes de Darkness puestos).
+
+### Recuperación: propuesta de Claude (pendiente; Mauri da la suya)
+
+Ya decidido antes: gente que lo quiere matar mientras descansa, armadura de sombras y escudos de maná, los suyos lo defienden (Ronda 26); Makima queda ciega a las maldiciones y solo Himeno las ve (Ronda 30); lentes nuevos de diario de parte de las tres (Ronda 20); la junta es el lunes 6 de octubre.
+
+- **Duración:** iban a ser siete días; por la multa son catorce. La CE vuelve el sábado 4 de octubre.
+- **Motor:** con los lentes de Darkness puestos Mau no ve nada. Sin ellos ve todo, pero sin RCT se le quema el cerebro. Makima le presta sus ojos por el link.
+- **Tramos:** (1) sáb 20 a lun 22, no despierta; (2) lun 22 a jue 25, despierta, todo lo toca, lo cuidan, la culpa de Makima; (3) vie 26 a mar 30, vienen por él y la casa lo defiende, con Santa como primer uso del arsenal; (4) mié 1 a vie 3, una maldición nacida de Ikebukuro que solo Himeno ve, sin awakening; (5) sáb 4 a lun 6, vuelve la CE, los lentes nuevos, la junta.

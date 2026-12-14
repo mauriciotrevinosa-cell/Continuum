@@ -93,6 +93,12 @@ Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ike
 - **La tele de Beru** (#85; Mauri: "telenovela mexicana y dramas de reyes y el tomando notas jajajaja"): los domingos a las siete, *Esperanza*, telenovela mexicana en casete que le presta la señora de la lavandería (Mau le hacía las voces; él ya aprendió español); a las ocho, el de los señores de la guerra, de donde saca el modo de hablar. Toma apuntes en un cuaderno con un gatito: así aprendió a vivir en una casa. Falta saber quién era el del fondo de la iglesia.
 - **Nadie se despega de Mau, ni los perros** (Mauri: "que todos no se despeguend e mau ni los perros"). Regla tres: si es por la tele, no cuenta como llorar.
 
+## Martes 23, el tercer día (pendiente del visto bueno de Mauri)
+
+- **Descartado:** que Makima "baje" por el link. Mauri: "te tomaste muy literal el link jajajjaja". El link no es un lugar: pasa lo que sienten y piensan. Las escaleras de Ciel y Noise son solo su forma de explicarlo.
+- **Reze no se va** (confirmado). El boleto en la mesa de Aki es eso; el tren del martes a las 9:10 sale sin ella.
+- **Propuesta nueva de Claude:** en el peor momento abren el link un instante. Lo que lo lastimaba era sentir el miedo de Makima; esta vez ella está tranquila de verdad, por lo que contó Beru el lunes, y eso es lo que le llega. No le habla ni lo llama. Mau no se levanta: se queda quieto, y el pulso empieza a subir.
+
 ## Por decidir
 
 Nada pendiente del borrado. **Escrito:** #82 (sáb 20, noche), #83, #84 y #85 (dom 21), #86, #87 y #88 (lun 22). En el #88 va la idea de Mauri: "puede que beru comience a contar historias de mau y el y mau no esta para defenderse y minimizarlo [...] que para el esto es un martes que el tiempo que el ah estado aqui ah sido paraiso" (basado en S5E49 y S5E55; Beru no recuerda a nadie más ahí, solo un hueco). Pedido de Mauri para todo el tramo: "que se muestre todo osea como sufren kobeni y himeno tmb como ayudan a mau a banarse y siente que lo meuven y le duele y se tienen que detener ciel y noise ayudando a explciar". Sigue: mar 23, el tercer día. El tren de Reze sale ese martes a las 9:10 y ella dejó el boleto. Ideas de Claude en esos dos, por ver si le gustan a Mauri: el link se cierra porque Makima lo pide (Mauri: "que makima lo pida que lo cierre"); la silla para llorar; no hay taladro que le entre; Makima manda a Kishibe a manejar; Quanxi deja dicho cómo cuidar a cada una.

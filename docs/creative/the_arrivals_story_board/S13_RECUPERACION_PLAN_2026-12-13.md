@@ -56,7 +56,7 @@ Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ike
 - **El borrado.** La regla de antes sigue: no se hace con Control, porque lo que se altera con Control se rompe; se hace con la habilidad de Mau. Él no tiene CE hasta el 4 de octubre. Entonces el trato se firma el domingo 28 y se cumple hasta que él regrese: las cuatro viven una semana en la casa sabiendo lo que van a perder, y alcanzan a despedirse de Quanxi.
 - **Cosmo no se borra.** Sabe todo lo que hay; no se le puede quitar a Quanxi. Nunca lo va a decir, porque solo le sale una palabra. El único que le entiende es Mau.
 - **Kishibe** pregunta por Quanxi. Fue su compañera.
-- **Denji** cree que Mau alcanzó a ponerse en medio y que lo de Reze fue el susto. Tiene que odiarlo y deberle. Aki y Power saben la verdad y Power no sabe guardar secretos. La cena es eso.
+- **Denji** cree que Mau alcanzó a recibir el golpe y que lo de Reze fue el susto. **No culpa a Mau por eso** (Mauri, 13 dic 2026: "no lo culpa pq el puede decir que no le debe de andar lanzando cosas y esta ves tuvieron suerte"): Denji fue el que le aventó la cadena, y Mau le puede decir que no le ande lanzando cosas, que esta vez tuvieron suerte. Lo del viejo de las plantas es aparte. Aki y Power saben la verdad y Power no sabe guardar secretos. La cena es eso.
 - **Reze y Denji suben de nivel sin nada íntimo:** Denji es menor; ni en escena ni insinuado. Lo que cambia: ella deja el boleto de tren en la mesa de Aki y no lo recoge; él la lleva a ver el departamento vacío del viejo; ella le cuenta algo cierto de cuando era niña, sin decirle qué es.
 - Las cuatro, en este tramo, solo cariño.
 

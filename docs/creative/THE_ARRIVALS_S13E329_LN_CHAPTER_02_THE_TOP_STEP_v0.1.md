@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 83
 **Source episode:** S13E329
-**Continuity state:** Sunday 21 September, day two hundred and ten, from four in the morning to midnight. Told from Makima's side. She goes out on to the landing and has a talk with Quanxi, who already knows how it ends. Kishibe's sent for, to drive. The four wake up, and there's somebody missing. The dogs would like to come in, and it's got to be explained that they aren't bad. In the evening there's the Austrian Grand Prix, and Mau's driver is in it. It's the first of the three days.
+**Continuity state:** Sunday 21 September, day two hundred and ten, from four in the morning to midnight. Told from Makima's side. She goes out on to the landing and has a talk with Quanxi, who already knows how it ends. Kishibe's sent for, to drive. The four wake up, and there's somebody missing. The dogs would like to come in, and it's got to be explained that they aren't bad; and the explaining takes most of the afternoon, which is a mercy. In the evening there's the Austrian Grand Prix, and Mau's driver is in it. It's the first of the three days.
 
 *When: Sunday, September 21, 1997, from four in the morning to midnight. The landing, and the flat.*
 
@@ -207,7 +207,7 @@ It's eight o'clock on Sunday morning. She's come out on the windowsill, in the d
 
 “How many?” says Makima. ᴹᵏ
 
-“He's thirty-nine,” says Pingtsi. She isn't beaming. She's got marks on her cheek from the calendar.
+“He's forty,” says Pingtsi. She isn't beaming. She's got marks on her cheek from the calendar.
 
 “I know what he is,” says Ciel. “I've got hold of the other end.” She's swaying. “It's *hot*. There's a good deal of smoke. We've lost the back stairs. But it's only where I'd thought that it would be. I think that we'll do.” She's turned her head, to listen to something. “Noise says that it's *heavy*,” says Ciel; and there's nobody there. There's just a doll, sitting on a windowsill, with its hair coming down. ᶜ
 
@@ -235,7 +235,7 @@ Makima's got a very good memory. It's a great nuisance.
 
 “You've stopped,” she says. “What's he on now? You were doing it so well. You can tell me about the flounder.” ᴹᵏ
 
-“Oh!” says Pingtsi. She's got two fingers back under his jaw. They're shaking; and they steady. “Thirty-nine. Well, it starts off with one on *each* side, like anybody—”
+“Oh!” says Pingtsi. She's got two fingers back under his jaw. They're shaking; and they steady. “Forty. Well, it starts off with one on *each* side, like anybody—”
 
 Over on the far edge of the bed, Cosmo hasn't asked. She's looking at Makima. It's a round clear eye, with all the time in the world in it. It isn't angry. It's read the book.
 
@@ -303,9 +303,9 @@ Aki looks at her for some time.
 
 * * *
 
-It's the middle of the afternoon when they have the trouble about the dogs.
+It's two o'clock in the afternoon when they have the trouble about the dogs.
 
-Makima's dogs sleep on Mau. It's understood. There'll be three on his legs, and two across the bottom, and the old one has his feet. Makima had got her out of the back of a refrigerated van, and been bitten for it; she's never had a good word for anyone since, except him. They've all been in that passage for a night and a day. They'd been told. But nobody'd told them *why*, and they've talked it over, and the old one has got up, and shaken herself. She's walked up to the bedroom door.
+There are eight of them. They're Makima's, and they sleep on Mau. It's understood. They've all been in that passage for a night and a day. They'd been told to stay; but nobody'd told them *why*, and they've talked it over. The oldest has got up, and shaken herself. Makima had got her out of the back of a refrigerated van, and been bitten for it, and she's never had a good word for anyone since, except him. She's walked up to the bedroom door.
 
 “No,” says Long.
 
@@ -319,9 +319,9 @@ She's sat up. She's got her arms stretched across from one side to the other. Th
 
 “They aren't bad,” says Makima. ᴹᵏ
 
-She's having to do this lying down, with her chin on his shoulder. She's explained the Gun Devil to a cabinet. She goes about it in the same way.
+She's doing this lying down, with her chin on Mau's shoulder. She's explained the Gun Devil to a cabinet. She goes about it in the same way.
 
-“That's a dog,” she says. “I've got eight. They're not going to eat him. They bite when somebody comes in through the window; and it's very useful. Nobody's come in at the window today. The one in front's old. She's got a bad hip. That fat one, on the end, is called Tiramisu. He ate a thing that belonged to a minister, and it was the best lunch that I ever had.” She sees that it isn't going well. “They're like you,” says Makima. “They lived in a cage, and somebody came and got them. They'd do anything for him. They only want to know if he's warm.” ᴹᵏ
+“That's a dog,” she says. “They're not going to eat him. They bite when somebody comes in through the window; and it's very useful. Nobody's come in at the window today.” She sees that it isn't going well. “They're like you,” says Makima. “They lived in a cage, and somebody came and got them. They'd do anything for him. They only want to know if he's warm.” ᴹᵏ
 
 Long's forehead's working.
 
@@ -335,29 +335,129 @@ You wouldn't have said that it'd do it. Long looks round, over her shoulder. She
 
 She takes down the one arm.
 
-They go in under it in single file. She does it thoroughly. She's got each of them by the scruff, as it goes by, and she has a look in its mouth; she smells its breath. She passes it. There's one that wags, and gets her in the eye. And the old dog doesn't stop to be looked at. She goes past them all like a duchess going through customs. She gets her front half up, and waits; and it's Long who puts a hand under her, and lifts up the rest.
+The old dog goes in under it like a duchess going through customs. She gets her front half up on the bed, and waits; and it's Long who puts a hand under her, and lifts up the rest. She turns round three times. She comes down on Mau's feet, *flump*, with all her weight, and lets out a breath that she's been holding since Saturday lunch.
 
-She turns round three times. She comes down on his feet, *flump*, with all her weight. She lets out a breath that she's been holding since Saturday lunch.
+And the other seven try to come in all at once.
 
-“What's that one called?” says Long.
+* * *
+
+“*Not* like that,” says Makima. ᴹᵏ
+
+It's bedlam. There's one on the bed, and one under it. There's one that's got Pingtsi up on the windowsill, with her skirt held in round her knees. Tiramisu's the fat one; he's found a saucepan lid. Long's got two by the scruff, and she's looking them in the mouth. A third's going round and round Tsugihagi, at a run.
+
+“They can tell that you're frightened. You've got to stand still, and let them have your hand. It's the *back* of it. You don't go over the top of their heads, how would you like it? Will somebody please—” She's half up. She's got one arm out. She'd need to be about four feet longer. ᴹᵏ
+
+“Give it here,” says Himeno. ᴴⁱ
+
+“What?” ᴹᵏ
+
+“His hand.” She's got the basin with her, and a towel over her shoulder. Kobeni's behind her, with the clean shirt. “We've got to do his back, anyhow. You'd only get wet. Go on. They're going to have that lamp over.” ᴴⁱ
+
+It does go over.
+
+Makima looks at Mau. She looks at the lamp. She passes across his hand, like somebody who's just leaving it there while she finds her purse; and she gets down on the rug.
+
+She's good at this. You'd forget. There's a whole building that thinks that she must keep them for a purpose. She sits down with her legs folded, in the middle of the floor, in yesterday's shirt, and she says, “*Down*”; and she doesn't put anything into it, it's only how you say it. There's a noise like a lot of furniture being dropped. There are eight of them lying round her in a ring, and there are four fiends standing up.
+
+“You as well,” says Makima. ᴹᵏ
+
+They sit.
+
+“Now, then,” she says. “They eat at seven, and at six. It isn't at any other time, whatever they tell you. That one will tell you that he hasn't been fed. He has. His name's Tiramisu; he ate one that belonged to a minister, and it was the best lunch that I ever had.” Tiramisu's come along on his stomach. He's put his chin on her knee. He generally does. He's got a place there. “You don't give them chocolate, and you don't give them onions. It'd kill them. I want you to say it.” ᴹᵏ
+
+“No chocolate, no onions!” says Pingtsi, from the windowsill.
+
+“*Plates?*” says Long.
+
+“No. That's only you.” ᴹᵏ
+
+She shows them how you do their ears. You fold it back, over your finger; you look, and you have a sniff. If it smells like a loaf, then it's all right. She does their feet. There's hair that grows in between their toes, and it gets wet, and you've got to dry it one at a time. She does the place at the top of their legs where it mats. She's got a brush with wires on. You go with it, and never against; and it comes off in handfuls, there's enough on the rug in five minutes to make another dog. Tsugihagi's picking it up. She's rolling it between her palms, and looking at it. She puts some in her sleeve.
+
+“Do they know who you are?” says Pingtsi. She's down. She's only got the one foot on the floor.
+
+“They know who everybody is. They've all got somebody.” Makima's got a paw upside down in her lap. She doesn't look up. “I used to think that they were all mine. It's only Tiramisu. I'm the one who opens the tins. The old one's Mau's; she'd made up her mind to it by the second night. She can't get up the stairs, and she cries if he goes. That brown one belongs to Himeno. He goes out with her on the balcony. He sits by the bucket and breathes it in, and he's got a cough. And if you can't find the thin one, with the ear, she's underneath the kitchen table, on Kobeni's feet. She'd been kicked, that one. She didn't come out for anybody for a year. And Kobeni dropped a pan.” ᴹᵏ
+
+“And she *liked* it?” says Pingtsi.
+
+“Kobeni said sorry to her for twenty minutes,” says Makima. ᴹᵏ
+
+There's a splash, behind her, and somebody wringing out a cloth. “Lift,” Himeno's saying. “I've got his head. Mind his arm. Have you got it?” “I've got it,” says Kobeni. “There's a tail in the basin.” ᴴⁱ ᴷᵒ
+
+“So that's four,” says Pingtsi. She's counted. She'd be bound to. “There's four who've got somebody. And there's four that haven't?”
+
+“I expect that they're waiting,” says Makima. ᴹᵏ
+
+She hadn't thought about it, until she'd said it.
+
+There's a big grey one. He's as tall as a table. He's had his eye on Long since yesterday night; it had gone on right down the passage, with his chin on his paws. He gets up. He walks over, without any hurry. He stands there, with his nose an inch from hers. He growls.
+
+Long growls.
+
+It's a good deal lower than his. You can feel it in the boards. They're both of them showing all that they've got. Pingtsi's got her hands over her eyes. And he sits down, and leans on her. He puts his whole weight into it. She goes over sideways like a hatstand.
+
+“Heavy,” says Long, from underneath. It's plain that she couldn't be more pleased.
+
+After that there's no holding them. There's one that barks. He barks at the wind, and the post, and at nothing, it's why he'd been sent back three times; he trots up to Pingtsi, and he tells her all about it, and she says, “*No!* Did he?”; and that's the pair of them set up for the winter. There's a small black one, that nobody ever notices. You'd tread on her. She's been standing next to Tsugihagi for quite some time. She hasn't asked for anything. Tsugihagi puts down her sleeve, with the hair in, and she gets inside it.
+
+And the last of them's only young. He's all feet. He's gone round the far side of the bed by himself, and got his paws up. Cosmo's there, with Mau's other hand. He has a look at her. He's got his head on one side. He's never seen anybody who'd got it all on the *outside* before. His tongue comes out.
+
+“Not there,” says Makima. ᴹᵏ
+
+He thinks better of it. He gets up, with a scramble, and lies down behind her knees.
+
+“*Halloween*,” says Cosmo, to the ceiling. She's holding very still, so as not to disturb him.
+
+* * *
+
+“And that's the liver,” says Makima. “You cut it up small, and you have it in your pocket. You say *here*. You only say it the once. If you go on saying it they think that it's a song.” ᴹᵏ
+
+She's got her sleeves rolled up. She's got hair all over her. Long has been walked up and down the passage, four times, on a lead, so as to find out what it's like; Tiramisu had the other end. Pingtsi's writing it down, in pictures. It's been such a nice quiet time. The sun's got round as far as the wardrobe.
+
+It's on the hook. It's his shirt, the clean one. There's somebody's taken it off the hanger.
+
+Makima's stopped, with the liver in her hand.
+
+She hadn't been thinking about him.
+
+She turns round so fast that she hurts her neck. He's there. He's on his side, with a pillow at his back. He's been washed. He's got his hair combed, and it's the wrong way. Himeno's got his hand, with all her fingers. Kobeni's doing up his cuff. They've got the window open, and it smells of soap.
+
+“He's just the same,” says Himeno. She's said it quickly. She'll have had it in her neck. “He's thirty-eight. He's been as good as gold. You've been forty minutes.” ᴴⁱ
+
+“*Forty*—” ᴹᵏ
+
+“It was lovely,” says Himeno. She isn't looking at her. She's looking at his hand. She's got a very red nose. “I haven't had a pain in my chest since two o'clock. I'd forgotten what it was like. You go on and tell them about the liver.” ᴴⁱ
+
+Makima doesn't know where to put her face. It's dreadful; she'd only gone to pick up a lamp. He'd got nobody. He'd been lying there with nobody but two people, and eight dogs, and Beru.
+
+*And nothing went wrong,* she thinks. She has to look at it from several sides.
+
+“You've parted him on the left,” says Makima. ᴹᵏ
+
+“Have I?” says Kobeni. “I'm sorry! I thought it looked smart.” ᴷᵒ
+
+“He looks like a bank clerk.” She's got up off the rug. She comes over, and she puts it right, with her fingers; it takes her rather a long time. And she bends down, and gets her nose in behind his ear. It smells like a loaf. “It's all right,” says Makima. “He's all right.” ᴹᵏ
+
+There's a pull at her skirt. It's Long. She's got the liver.
+
+“What's that one called?” says Long. She's pointing at Mau's feet.
 
 Makima opens her mouth.
 
-“She hasn't got one,” says Makima. “There's only Tiramisu that has. I hadn't anybody to ask.” ᴹᵏ
+“She hasn't got one,” she says. “There's only Tiramisu that has. I hadn't anybody to ask.” ᴹᵏ
 
 It's most peculiar, to have four people look at you like that. It's as though she'd said that she'd never fed them.
 
-“Not *any* of them?” says Pingtsi. She's come out from behind the curtain. “But how do they know who's being talked to?” She's clasped her hands. She's gone quite pale with the size of it. “Oh, we could *do* it! We could do them all! I know a hundred and sixty sorts of fish!”
+“Not *any* of them?” says Pingtsi. “But how do they know who's being talked to?” She's clasped her hands. She's gone quite pale with the size of it. “Oh, we could *do* it! We could do them all! I know a hundred and sixty sorts of fish!”
 
 “No,” says Makima. ᴹᵏ
 
-It's come out rather sharp. She's looking down at the top of his head. There's a bit of snow left in the pillowcase.
+It's come out rather sharp. She's got his hand back. She's looking down at the top of his head. There's a bit of snow left in the pillowcase.
 
 “He'll want to be there for that,” says Makima. “It'll keep.” ᴹᵏ
 
-Nobody says a word about its being Sunday, and the third day being Tuesday. There's a good deal of shuffling. Kobeni says that she thinks there's something on the stove. They can all hear the cane creak.
+Nobody says a word about its being Sunday, and the third day being Tuesday. There's a good deal of shuffling. Kobeni says that she thinks there's something on the stove. They can all hear the cane creak; and there's a small click of claws, going after her.
 
-By six o'clock there's a dog on every bit of him that hasn't got a hole in. And there's Long, on the rug, flat on her back, with her mouth open. There's a large one asleep across her stomach. She's got hold of its ear.
+By six o'clock they're all of them down somewhere. There's Long, on the rug, flat on her back, with her mouth open. The grey one's asleep across her stomach. She's got hold of its ear. She's smelling it.
 
 * * *
 
@@ -409,7 +509,7 @@ They're all bouncing. They've got their hands over their mouths; they're doing i
 
 “*Halloween!*” says Cosmo.
 
-Mau's lying there. He's got a dog on each arm. There's the blue light, going over his face, and over those two round bits of dark. His chest goes out.
+Mau's lying there. He's got the old dog on his feet, and the young one by his elbow. There's the blue light, going over his face, and over those two round bits of dark. His chest goes out.
 
 It stops, to have a rest. It's always so *long*.
 

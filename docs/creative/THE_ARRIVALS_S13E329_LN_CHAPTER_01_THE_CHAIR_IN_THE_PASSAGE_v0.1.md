@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 82
 **Source episode:** S13E329
-**Continuity state:** Saturday 20 September, day two hundred and nine, from six in the evening to four on Sunday morning. Told from Makima's side. The link goes out, and it turns out that somebody did it on purpose. Quanxi's four won't let anyone near him, and they've got to be told who lives here. A doctor comes back, and can't find a drill that will do it. There's a rule made about crying, and a chair put out for it.
+**Continuity state:** Saturday 20 September, day two hundred and nine, from six in the evening to four on Sunday morning. Told from Makima's side. Every time that she cries he gets up to see to it, and it's hurting him; so she has the link shut. Quanxi's four won't let anyone near him, and they've got to be told who lives here. A doctor comes back, and can't find a drill that will do it. There's a rule made about crying, and a chair put out for it.
 
 *When: Saturday, September 20, 1997, from six in the evening to four on Sunday morning. The flat.*
 
@@ -19,17 +19,13 @@ Makima's lying next to him on the big bed, with her face an inch away from his, 
 
 There's a thing between the two of them, that goes from his head to hers. It's how she's had him all afternoon. He'd been on the far end of it like a lamp across a valley; and he'd just got himself right up to the window, to tell her that he was home.
 
-It goes out.
+He's gone back down. She can hear him go. It's very faint. It's like somebody on a staircase, in the dark, who's doing it sitting, one step at a time.
 
-It doesn't flicker first. It goes as a lamp goes when somebody's turned it down on purpose, with a finger and thumb. And there's nobody in there but her.
+She's crying so hard that she can't get her breath. And he stops.
 
-She knows what this is. She'd had it this morning, for twenty minutes, on a concrete floor. She'd found out how far down it goes. So she doesn't scream. She hasn't got time to. She puts her ear on his chest, hard enough to hurt, and holds up one finger, for quiet.
+He's turned round. He's coming up again.
 
-There's the cold one, a long way down. It turns over.
-
-There's the warm one. It goes. She counts, *one, two*; and it goes.
-
-“He's there,” says Makima. “His heart's there. I can't hear *him*. He was talking to me. He was just this minute talking to me—” ᴹᵏ
+“He can hear me,” says Makima. She's got her eyes shut, and she's holding up one finger, for quiet. Her whole face has lit. “*Ssh*. He heard that. He's coming! Mau? I'm here. I'm up here. That's it. Come *on*—” ᴹᵏ
 
 That's as far as she gets, because the door comes open, and somebody picks up Kobeni.
 
@@ -47,11 +43,11 @@ She's put down. She's next to Kobeni. They're both sitting on the floor of the p
 
 And Long comes back for the third.
 
-Makima hasn't moved. She's got her ear where it was. She's only turned her eyes up. She's had a long day; there's all that blood dried on her, and her hair's stuck to her cheek. She's very tired of being looked at by people who'd like to know if she minds.
+Makima hasn't moved. She's got her ear on his chest. She's only opened her eyes. She's had a long day; there's all that blood dried on her, and her hair's stuck to her cheek. She's very tired of being looked at by people who'd like to know if she minds.
 
 Long's hand has stopped in the air.
 
-It's extremely quiet. The windows are humming. You can see the girl thinking it over; it's a thing that she does with her whole forehead. There's a bit of smoke coming out from between her teeth. She looks at the finger that Makima's still holding up. She sits down, all at once, on the rug.
+It's extremely quiet. The windows are humming. You can see the girl thinking it over; it's a thing that she does with her whole forehead. There's a bit of smoke coming out from between her teeth. She looks at the finger that Makima's still holding up; and whatever it's for, it seems to be for her as well. She sits down, all at once, on the rug.
 
 “That one's staying,” says somebody in the door, very fast. “I think that one's *his*. Long! You can't go picking people up, it isn't our house! I'm so sorry. She isn't being rude! She'd counted how many there were touching him, and it came to too many. It's a lot of hands, isn't it, if he isn't well? It's ever so many germs. Did you know that there are more of them on your hand than there are people in China?”
 
@@ -93,7 +89,7 @@ Kobeni takes it. She's got it in her palm.
 
 * * *
 
-“That was me,” says somebody. “I did that. I put you out.” ᶜ
+“Would you please stop *calling* him,” says somebody. ᶜ
 
 It's come from the window.
 
@@ -103,31 +99,83 @@ There are two dolls that live on the sill. They're about as big as a salt cellar
 
 “I'm extremely tired,” says Ciel. ᶜ
 
-Makima's sat up. She's still got hold of his hand. She'd thought that it was the fine. She'd thought that it was his head going. It hadn't crossed her mind that there might be somebody to be angry with.
+Makima's sat up. She's still got hold of his hand.
 
-“Put it back,” she says. ᴹᵏ
+“He's nearly here,” she says. “I can feel him. He's only got to—” ᴹᵏ
 
-“No,” says Ciel. ᶜ
+“I know where he is,” says Ciel. “I've just been past him.” ᶜ
 
 It's a small clear voice, and it's got no edge on it whatever. She gets down off the sill, by the curtain. She comes across the quilt. It takes her some time; it's deep, for someone of her size. Nobody helps her. They can see that she wouldn't like it. She stops when she's got to his elbow, and puts her hand on it, to get her breath.
 
-“I've got about as much that's working as you'd want for a small chapel,” says Ciel. “I've had to choose. There are two hearts. There's his breathing. That makes three; and it's all that I can keep up. So I've been round the house, and turned off everything else. I've done his hands. I've done his ears. He can't hear us. He isn't dreaming. He isn't anywhere. And I've turned off *you*.” ᶜ
+“He's been told to lie still,” says Ciel. “I told him, and so did Noise. He was very good about it. I've got about as much that's working, in there, as you'd want for a small chapel. There are two hearts, and there's his breathing. I've been round the house, and turned off all the rest. I've done his hands. I've done his ears. He oughtn't to be able to hear a thing.” She's brushing at the plaster on her skirt. She can't get it off. “It isn't his ears that he hears you with,” she says. ᶜ
 
-“You'd no right to—” ᴹᵏ
+Makima doesn't say anything.
 
-“You were crying,” says Ciel, “and he got up.” ᶜ
+“You were crying,” says Ciel, “and he got up. There aren't any stairs. He came up on his hands, with the place on fire, and put his thumb on your cheek. He told you that he was home. Then he went down again. And you cried, because he'd gone; and he's turned round.” She's got to stop. “There was a wall that I'd been rather counting on. It went when he leaned on it. I don't say that so that you'll feel dreadful. I'd only like you to see it. He'll do it every time that you're unhappy. He'll go on doing it until there isn't a floor.” ᶜ
 
-Makima's mouth's open. There isn't anything coming out.
+There's a dog scratching itself, in the passage.
 
-“He got up just now. He'd been told to lie still. There aren't any stairs; he came up on his hands, in the dark, with the place on fire, because he'd heard you; and he put his thumb on your cheek, and told you that it was all right. He said that he was home.” She's brushing at the plaster on her skirt. She can't get it off. “There was a wall that I'd been rather counting on. It went when he leaned on it. I don't say that so that you'll feel dreadful. I only want you to see it. Every time that you're unhappy, he's going to get up. He'd do it until there weren't any floor. So I've shut the door between you, and I've got the key; and I'm not going to open it because you ask me. I'm sorry. I'm really very sorry. It was you, or it was his breathing.” ᶜ
+It had been the one good thing. She'd been going to have that. She'd thought, *he heard me, he came all that way to do my eye*; she'd been holding on to it with both hands. And she's been sitting here with her finger up, calling him, like a person calling a child across a road.
 
-There's a dog scratching itself in the passage.
+She can hear him now. He's on his hands and knees. He's found another step.
 
-It had been the one good thing. She'd been going to have that. She'd thought, *he heard me, he came all that way to do my eye*; she'd been holding on to it with both hands.
+“Can you shut it?” says Makima. ᴹᵏ
 
-She gets the back of her wrist, and she wipes her face. She does it hard, as you'd clean a window. She does the one side, and then the other.
+Nobody else in the room's got any idea what they're talking about. But Himeno has put her hand up to the back of her neck.
 
-“What's the matter with him?” says Makima. “Tell me so that I understand it.” ᴹᵏ
+“The link,” says Makima. “It goes both ways. Can it be shut, so that he wouldn't get me?” ᴹᵏ
+
+“Yes,” says Ciel. “I've been thinking about it since one o'clock. I could have done it. I hadn't the face to.” She's got her chin up, and it isn't steady. “It wouldn't be only him. There isn't a way of doing the one side. You'd not have him, either. You'd have nothing at all. You'd be as you were this morning, in that cellar.” ᶜ
+
+“I know what I'd be,” says Makima. ᴹᵏ
+
+She'd been twenty minutes like that. She'd found out how far down it goes.
+
+She gets the back of her wrist, and she wipes her face. She does it hard, as you'd clean a window. She does the one side, and then the other. She blows her nose on the sheet.
+
+“How long for?” ᴹᵏ
+
+“Till he can get up without its hurting him. It'll be some days.” ᶜ
+
+“I'm going to ask you for it back,” says Makima. “I shouldn't think that I'll last until midnight. I'll be extremely unpleasant. I'll say that I've changed my mind, and I'll say that it's an order. You're not to take any notice. This is the order.” ᴹᵏ
+
+“Yes,” says Ciel. ᶜ
+
+“Give me one minute. He's got to go down first. He won't go if he thinks that there's something the matter.” ᴹᵏ
+
+She lies down again. She puts her head next to his, on the pillow. She's the Control Devil, and she's told lies to four prime ministers, and she's never yet got one past him: he'd have his eyebrows up before she'd finished. But there's only such a small bit of him. She thinks about her face. She does it from the inside, a piece at a time, until there isn't a thing in there that he could trip over.
+
+**Mau?** she says. ᴹᵏ
+
+It stops. It's listening. It's so glad.
+
+**It was only the onions,** says Makima. **Kobeni's doing a soup. I'm quite all right. What are you doing up?** ᴹᵏ
+
+There's a long wait. It's got to come such a way.
+
+**...onions,** it says. ᴹ
+
+**They were very strong.**
+
+**...oh.** You can feel it think it over. It's got hold of the banister. It sways. **...thought you were...** ᴹ
+
+**I know. You're a great fool. I'm in bed, I'm warm, I've got everybody here. There's nothing that wants doing.** There isn't a shake in it anywhere. She ought to have a medal. **You can go back and lie down. I'll wake you when it's ready. I love you.** ᴹᵏ
+
+**...love you,** says Mau. **...don't let it get...** ᴹ
+
+He can't find the end of it. It doesn't seem to worry him. He's turned round. He's going down, on his seat, one at a time; and it's easier, going down. He's nearly asleep already. He gets to the bottom. He lies down where he'd been put.
+
+Makima's still smiling. She's got it on like a hat.
+
+“Now,” she says. ᴹᵏ
+
+It doesn't flicker first. It goes as a lamp goes, when somebody's turned it down on purpose, with a finger and thumb.
+
+And there's nobody in there but her.
+
+She doesn't make a sound. Kobeni sees her face, and starts to get up, and Himeno's got hold of her cardigan. It's some time before anybody moves. One of the dogs has begun to whine.
+
+“What's the matter with his head?” says Makima. She's looking at the wardrobe. It's a perfectly ordinary voice. “Tell me so that I understand it.” ᴹᵏ
 
 So Ciel tells her. She sits down on his wrist to do it.
 
@@ -143,11 +191,11 @@ Then there was the other thing. He'd promised that he'd go without. He'd borrowe
 
 “A fortnight,” says Makima. ᴹᵏ
 
-“The fourth of October. It's a Saturday,” says Ciel. “He won't be like this for the whole of it. The swelling ought to go down by itself. People's do. It'll get worse first, that's all.” She's getting to her feet. She's got to use his thumb. “I've got to go back. I've left Noise by himself. I'll come out in the morning, and I'll come at night, and I'll tell you that he's alive. If I should happen to be late, then count his heart. You're not to call me.” ᶜ
+“The fourth of October. It's a Saturday,” says Ciel. “He won't be like this for the whole of it. The swelling ought to go down by itself. People's do. It'll get worse first, that's all.” She's getting to her feet. She's got to use his thumb. “I've got to go back. I've left Noise by himself. I'll come out in the morning, and I'll come at night, and I'll tell you that he's alive. If I should happen to be late, then count his heart.” ᶜ
 
-She's halfway to the window. She turns round. She's got her chin up. It's wobbling.
+She's halfway to the window. She turns round.
 
-“I should like it to be understood that I did say *two*,” says Ciel. ᶜ
+“He's asleep,” she says to Makima. “He's got his hand under his cheek. I thought that you'd like to know.” She waits a moment. “I should also like it to be understood that I did say *two*,” says Ciel. ᶜ
 
 * * *
 
@@ -157,7 +205,7 @@ It's twenty past seven. They've moved it all to the kitchen table, since there's
 
 Himeno's got the back of a calendar. Kobeni has the red pencil. It's got a bit of handkerchief tied round it, where it had snapped.
 
-“Rule one,” says Himeno. “Nobody's to cry in the bedroom. He can't hear; but he's *him*, and I wouldn't put it past him. Is that right?” ᴴⁱ
+“Rule one,” says Himeno. “Nobody's to cry in the bedroom. I know that it's shut. But he's *him*, and I wouldn't put it past him. Is that right?” ᴴⁱ
 
 **Yes,** Makima had been going to say; and she says it to nobody. It's like putting your foot down for a stair.
 
@@ -285,9 +333,21 @@ It's worse than if there had been. She'd have known where she was with a knife. 
 
 There used to be a noise. She'd hated it. It was like paper tearing, a small bit at a time, behind his two hearts, and she'd lain here at six o'clock with her nails dug in, waiting for the next. She'd give anything for it. She's got her ear pressed up against his head, on the snow; and it's just a head. There's a sort of a hush, as you get with a shell.
 
-“He *would* have it be me that cried,” she tells the ceiling. “He couldn't have got up for the gas man.” ᴹᵏ
+She'd said midnight. It's ten past eleven.
 
-She isn't sure who she's being funny for.
+She's been looking at the windowsill for some time. There's a doll on it, with its hair coming down.
+
+“I'd like it back now, please,” says Makima. ᴹᵏ
+
+It's got its hands folded.
+
+She'd said that she'd be unpleasant, and she is. She does it very quietly, on account of the rule. She says that she hadn't been herself. She says that he'd want it, that he'd be frightened down there, and there'd be nobody; she only needs it for a minute, she'd not say a word, she'd just like to *look*. She says that it's an order. She uses the voice. She says some things about people who live in other people's heads and don't pay any rent. She's never in all these months said please so many times in a row.
+
+The doll looks at her. It's got a smut on its nose.
+
+“Good,” says Makima, after a while. She's shaking. “That's right. You weren't to.” ᴹᵏ
+
+She gets the corner of the quilt, and reaches over; and she wipes off the smut.
 
 You can hear the house. It's very full, and it's trying so hard to be quiet that it creaks. The telephone's only been stopped with a cushion. It goes *brrp*, and Himeno gets it, every time, before the second.
 
@@ -335,7 +395,21 @@ She's been lying there for ten hours. Her knees won't go straight. She steps ove
 
 She's on her way back. She's got her hand on the wall.
 
-There are the coats. There's the chair. The tissues are nearly gone. There are the four hooks, with the four hats, over the top of everybody's things; there's the bobble. And there's the front door. It's got its third set of hinges on, from the week before. There's a line of light underneath, from the landing.
+There are the coats. There are the four hooks, with the four hats, over the top of everybody's things; there's the bobble. And there's the chair.
+
+They've all been. She's heard them, the whole night, one after another. There was Himeno, and Kobeni, twice; there was one that sniffed, and it had turned out to be Beru. The tissues are nearly gone. She's the only one that hasn't. She'd made them put it out, and she'd thought of it as being for staff.
+
+She looks at it. She looks back, down the passage.
+
+She sits. It creaks. She puts her two hands over her mouth, and bends right down, till she's got her forehead on her knees.
+
+It takes about four minutes. She listens, all the way through it. She can't help that.
+
+Nobody gets up.
+
+It's what she'd wanted. She'd have given a good deal for just the one stair to creak. She uses the last of the tissues, and folds up the box, and stands it by the wall, for Kobeni; and it's when she's got her breath that she sees the front door.
+
+It's got its third set of hinges on, from the week before. There's a line of light underneath, from the landing.
 
 There's something across the middle of it. It's about as wide as a person.
 
@@ -345,6 +419,6 @@ It hasn't moved, all night. It's sitting on the top step, with its back to them.
 
 Nobody had asked her. Makima stands there, in her stockings. She's listening to somebody breathe, on the other side of two inches of wood.
 
-She's been unhappy for such a time. It's like finding that there's some money in your coat. She smooths down her hair, as far as it'll go. She does up her top button, and there's blood on it.
+She smooths down her hair, as far as it'll go. She does up her top button, and there's blood on it.
 
 *Now, then,* thinks Makima. *There's you.*

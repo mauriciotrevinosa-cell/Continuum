@@ -79,4 +79,4 @@ Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ike
 
 ## Por decidir
 
-Nada pendiente del borrado. **Escrito:** #82 (sáb 20, noche) y #83 (dom 21). Sigue: lun 22 y mar 23, el tercer día. Ideas de Claude en esos dos, por ver si le gustan a Mauri: Ciel apagó el link a propósito; la silla para llorar; no hay taladro que le entre; Makima manda a Kishibe a manejar; Quanxi deja dicho cómo cuidar a cada una.
+Nada pendiente del borrado. **Escrito:** #82 (sáb 20, noche) y #83 (dom 21). Sigue: lun 22 y mar 23, el tercer día. Ideas de Claude en esos dos, por ver si le gustan a Mauri: el link se cierra porque Makima lo pide (Mauri: "que makima lo pida que lo cierre"); la silla para llorar; no hay taladro que le entre; Makima manda a Kishibe a manejar; Quanxi deja dicho cómo cuidar a cada una.

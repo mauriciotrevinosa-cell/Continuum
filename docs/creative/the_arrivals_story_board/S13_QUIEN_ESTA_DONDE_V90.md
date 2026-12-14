@@ -92,3 +92,15 @@ Son dos cambios distintos. **CE:** un punto en la corteza frontal, como un grano
 | **Ear** | Sin CE de Mau, no está. Solo quedó la correa |
 | **El del té con leche** | Retiró el contrato y quiere conocerlos |
 | **Himeno** | Sin awakening. Sigue dormida, con la escritura yendo rápido (Mau se lo dijo a las 12:30). En el sótano vio, con el ojo izquierdo de siempre, el aura de Mau: la soltó toda en Ikebukuro y llegó hasta Kasumigaseki (como Yuta en JJK) |
+
+## Recuperación (#82 en adelante)
+
+| Fecha | Mau | Pulso | La casa |
+|---|---|---|---|
+| Sáb 20, noche (#82) | Ciel apagó el link, sus oídos y sus manos a propósito: cada vez que Makima lloraba, él se levantaba. Cerebro hinchado; el tercer día (martes) es el peor. No hay taladro que le entre | 44 → 42 | Regla: en la recámara no se llora; hay una silla en el pasillo. Long se comió el tazón azul. Tsugihagi había guardado nieve. Cosmo tiene la mano izquierda (la cosida); Makima, la derecha |
+| Dom 21 (#83) | Igual. Ganó Villeneuve en Austria, a un punto de Schumacher | 39 → 37 | Quanxi se va con Kishibe, sabiendo a qué; Long cree que fue por pastel. Makima trae su bolsita roja (monedas de diez) y las instrucciones de las cuatro. Los perros ya entran; **faltan sus nombres, esperan a Mau** |
+
+- **La CE vuelve el sábado 4 de octubre** (siete días, doble por la multa). Ciel sale en la muñeca una vez en la mañana y una en la noche.
+- **Denji** despertó el domingo a las 6. Culpa a Mau de todo. Cree que el corte no llegó a Reze y que ella se desmayó del susto; lo dijo ella y Aki se lo confirmó.
+- **Hilo:** Pingtsi se ríe cuando tiene miedo. Si pregunta si puede morirse, se le dice que no, sin preguntar.
+- **Quanxi** (División Especial 5): todavía no está hecha; salió el domingo a las 5 de la mañana.

@@ -4,7 +4,7 @@
 **Volume:** 90
 **Season:** 13
 **Coverage:** S13E280–; from Thursday, August 7, 1997 (day 165 in Japan)
-**Chapter files:** 71
+**Chapter files:** 83
 
 ## Reading order
 
@@ -91,3 +91,5 @@
 | 79 | S13E327 | The Last Brick | `THE_ARRIVALS_S13E327_LN_CHAPTER_03_THE_LAST_BRICK_v0.1.md` |
 | 80 | S13E328 | Fast | `THE_ARRIVALS_S13E328_LN_CHAPTER_01_FAST_v0.1.md` |
 | 81 | S13E328 | What Time Do You Call This | `THE_ARRIVALS_S13E328_LN_CHAPTER_02_WHAT_TIME_DO_YOU_CALL_THIS_v0.1.md` |
+| 82 | S13E329 | The Chair in the Passage | `THE_ARRIVALS_S13E329_LN_CHAPTER_01_THE_CHAIR_IN_THE_PASSAGE_v0.1.md` |
+| 83 | S13E329 | The Top Step | `THE_ARRIVALS_S13E329_LN_CHAPTER_02_THE_TOP_STEP_v0.1.md` |

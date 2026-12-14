@@ -57,18 +57,26 @@ Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ike
   > no yo haria el borrado de quanxi casi de golpe
   - Firman el domingo 28 y esa misma noche se hace. Sin semana de despedida.
   - Con qué: la **manipulación de memoria e hipnosis** que Mau tiene del lado del Monarca. Es maná, no energía maldita, así que sirve aunque no haya vuelto la CE. No se usa Control, porque lo que se altera con Control se rompe.
-  - Propuesta de Claude: la usa Makima por el link, porque Mau no aguanta la presión. Sigue siendo limitada: funciona porque ellas aceptaron. Sin nombrar Monarcas ni Rulers.
+  - **Lo hace Makima sola, con Mau dormido.** Ella toma la decisión; a él no se le pregunta (Mauri: "mau puede estar durmiendo y ella toma la decision y les ofrece que les vana dar el amor que quanxi les dio y mas solo cmo un contrato el sacrificio es quanxi [...] son fiends pueden querer pero cuando un top global te ofrece todo lo que quieres y mas les puede doler pero si lo hacen pq saben que sera cuidada").
+  - El contrato: amor, casa y todo lo que Quanxi quería para ellas, y más. El sacrificio es Quanxi, que será cuidada. Les duele y aceptan. Piden acordarse de que Mau las protegió.
+  - Sigue siendo limitada: funciona porque ellas aceptaron. Sin nombrar Monarcas ni Rulers.
 - **Cosmo también olvida (decidido, Mauri, 13 dic 2026).**
   > ella sabiendo todo si pero de su universo entonces que usen una habilidad construida por dioses de un set de multiversos donde son demasiado poderosos tal ves sea lo suficiente para cambair ese pedazo de su historia y eso explica tmb pq cosmo esta tan aferrada a mau pq puede ver que el tiene informacion que ella no tiene
   - Cosmo sabe todo lo de **este** universo. La habilidad viene de fuera, y por eso le puede cambiar ese pedazo.
-  - Por eso no suelta a Mau: es lo único que no está en su biblioteca.
-  - Propuesta de Claude: después del borrado le queda un hueco en el estante, del ancho de un libro. Es la primera vez que no sabe algo. No entiende qué le falta y se agarra más fuerte de él.
+  - Por eso no suelta a Mau: él, y todo lo que él trae, es lo único que no está en su biblioteca.
+  - **No puede absorberlo** por convivir ni por tocarlo. Solo sabe lo que él le cuente o le enseñe.
+  - Propuesta de Claude: después del borrado le queda un hueco en el estante, del ancho de un libro. Es la primera vez que no sabe algo. No entiende qué le falta y se agarra más fuerte de él. (Aprobado: "si me gusta mucho".)
+  - **La biblioteca de Mau (Mauri).** Más adelante Mau le dice que ella decidió sacrificar algo para tener una vida con él y con los demás, y le enseña una representación parecida a la de ella: una biblioteca de miles y miles de años, con huecos, páginas rotas y cosas tachadas. Eso la calma. "¿Qué tal si ese hueco es para el futuro con nosotros?" Propuesta de Claude: el domingo 5 de octubre, después de una semana de cargar el hueco. Lo tachado es lo que Reality le quitó; él no sabe qué decía.
   - Cuidado: en Reality Mau no recuerda de dónde viene casi nada. Cosmo nota que hay algo que no es de aquí; no sabe qué es, y no se explica.
 - **Kishibe** pregunta por Quanxi. Fue su compañera.
-- **Denji** cree que Mau alcanzó a recibir el golpe y que lo de Reze fue el susto. **No culpa a Mau por eso** (Mauri, 13 dic 2026: "no lo culpa pq el puede decir que no le debe de andar lanzando cosas y esta ves tuvieron suerte"): Denji fue el que le aventó la cadena, y Mau le puede decir que no le ande lanzando cosas, que esta vez tuvieron suerte. Lo del viejo de las plantas es aparte. Aki y Power saben la verdad y Power no sabe guardar secretos. La cena es eso.
+- **Denji culpa a Mau y solo a Mau (corregido, Mauri, 13 dic 2026).**
+  > no en ningun momento denji dice que le debe el culpa a mau y solo mau y mau ni se diculpe solo le dice que no lo vuelva hacer y denji quiere decir y que pero mau ya le partio la amdre a pochita
+  - Cree que Mau alcanzó a recibir el golpe y que lo de Reze fue el susto, y aun así lo culpa. **Nunca dice que le debe nada.**
+  - Mau no se disculpa. Le dice que no lo vuelva a hacer. Denji quiere contestar "¿o qué?", y no puede, porque Mau ya le ganó a Pochita.
+  - **Aki sí sabe** que Reze es la Bomba y que el corte sí la partió: él le jaló el pin en el #81 tapándole el oído a Denji. También lo oyeron Power, Kobeni, Himeno, Kishibe, las cuatro y Quanxi. El único que no sabe es Denji.
 - **Reze y Denji suben de nivel sin nada íntimo:** Denji es menor; ni en escena ni insinuado. Lo que cambia: ella deja el boleto de tren en la mesa de Aki y no lo recoge; él la lleva a ver el departamento vacío del viejo; ella le cuenta algo cierto de cuando era niña, sin decirle qué es.
 - Las cuatro, en este tramo, solo cariño.
 
 ## Por decidir
 
-Nada pendiente del borrado. Falta que Mauri diga que se empiece a escribir el #82.
+Nada pendiente del borrado. **Escrito:** #82 (sáb 20, noche) y #83 (dom 21). Sigue: lun 22 y mar 23, el tercer día. Ideas de Claude en esos dos, por ver si le gustan a Mauri: Ciel apagó el link a propósito; la silla para llorar; no hay taladro que le entre; Makima manda a Kishibe a manejar; Quanxi deja dicho cómo cuidar a cada una.

@@ -309,7 +309,7 @@ She writes the letter again, at four. It's one line. She signs it with a flouris
 
 That night the news gets to the bar in Macau.
 
-Mau's at home, in the kitchen, washing up, and he watches it arrive. It's the elderly man from the canteen who brings it. He's come straight from the airport. He puts his stopwatch down on the bar, and tells them what happened, and they pass the watch from hand to hand. It still says forty-one seconds. On the blackboard behind the bar it still says *OUT OF TOKYO*, with the price next to it. Nobody knows what to do about that.
+Mau's at home, in the kitchen. He's put the supper things away in his Inventory, dirty, and had them back clean, and he's standing there with a stack of plates against his chest; and he watches it arrive. It's the elderly man from the canteen who brings it. He's come straight from the airport. He puts his stopwatch down on the bar, and tells them what happened, and they pass the watch from hand to hand. It still says forty-one seconds. On the blackboard behind the bar it still says *OUT OF TOKYO*, with the price next to it. Nobody knows what to do about that.
 
 It's the woman with the grey braids who gets it last. It had been her idea, on Sunday, to get him to go home. She looks at the dial for a good while with her one eye.
 

@@ -357,7 +357,7 @@ They stay there. She finishes the egg. He's going soft, by slow degrees, and she
 
 “That's very *good*,” she says. ᴹᵏ
 
-They wash up, because Kobeni had cooked. It's only right. She's washing. She has her sleeves rolled, and her arms in the suds, up to the elbow. He's got the cloth. He's drying; and he drops a spoon. He goes down for it.
+They wash up. He could have it all away into the Inventory, and back again, clean, while she was looking for the gloves; he'd put out his hand to, and she'd slapped it. “Kobeni cooked,” says Makima. “It's only right.” She's got that look. It isn't about the plates. She's washing. ᴹᵏ She has her sleeves rolled, and her arms in the suds, up to the elbow. He's got the cloth. He's drying; and he drops a spoon. He goes down for it.
 
 He doesn't come up.
 

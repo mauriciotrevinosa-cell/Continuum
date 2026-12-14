@@ -896,4 +896,10 @@ Aplicado en #67 y #69.
 
 **Ideas de Claude, por confirmar con Mauri:** el cigarro de Himeno; Power deteniéndole la sangre a Mau; Tsugihagi cosiéndole el brazo; Kishibe apuntándole; Kobeni sentando a los prisioneros; "I promise".
 
-**Pendiente:** relectura completa del #74 al #81, corregir líneas viejas de CANON_TRAPS (niños de reloj, "nine hundred", #63) y el EPUB v40.
+**Pendiente:** el EPUB v40, cuando lo pida.
+
+> "no era mas de que un cap de todos desde su punto de vista pero si son chicos estan bien"
+
+> "aun dice que cada morning le dice a himeno que siga latiendo su corazon habiamos quedado que la orden era solo una ves que isga latiendo y pq en ves de limpiar nada ams guarda todo en inventory o lo deshace y lo guarda limpio?"
+
+**Hecho:** la orden es de una sola vez en #34, #44, #55 y #56. En el #34 Mau limpia la mesa con el Inventory y vuelve a ensuciar los platos porque Kobeni quería platicar mientras lavan; también se ajustó en #32, #49 y #50. En la pelea: tiempos, geografía, la destrucción que faltaba y lo que Reze sabía de Mau.

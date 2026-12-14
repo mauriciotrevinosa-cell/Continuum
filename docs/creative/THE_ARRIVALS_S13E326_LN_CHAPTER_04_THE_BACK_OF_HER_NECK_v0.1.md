@@ -61,7 +61,7 @@ She's crying, of course. She'd like it known that it's only the one eye.
 
 * * *
 
-It's forty-three seconds when Makima's hand goes up to her cheek.
+It's thirty-six seconds when Makima's hand goes up to her cheek.
 
 It's stopped. It's all stopped, that champagne, all at once, like somebody putting their foot on the hose. Himeno's got her own hand up before she's thought. It's the left side. It's just under the bone.
 

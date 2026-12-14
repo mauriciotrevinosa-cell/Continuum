@@ -201,7 +201,7 @@ Himeno's put her face down on her knees. Her shoulders are going. It isn't easy 
 
 “God, no,” says Himeno. ᴴⁱ
 
-“Well, then. It's only the one thing,” says Makima. She says it very gently. “I tell it to go on. I told it on the twenty-seventh of May. I don't have to *remember*. I do it as I breathe.” She considers the end of her cigarette. “I expect that it'll go rather fast,” she says. “I don't mind if it goes fast.” ᴹᵏ
+“Well, then. It's only the one thing,” says Makima. She says it very gently. “I told it to go on. That was on the twenty-seventh of May, and I've never had to say it again. I don't have to *remember*. You could drop me down the stairs, and it'd go on.” She considers the end of her cigarette. “I expect that it'll go rather fast,” she says. “I don't mind if it goes fast.” ᴹᵏ
 
 “God,” says Himeno, into her skirt. “It'd be *one* way to do it.” ᴴⁱ
 

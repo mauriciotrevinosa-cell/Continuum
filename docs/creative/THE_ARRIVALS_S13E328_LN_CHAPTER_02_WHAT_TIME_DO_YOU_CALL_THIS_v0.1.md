@@ -105,7 +105,7 @@ Long shuts her mouth.
 
 He's so *cold*.
 
-She's got hold of his other hand. She's got her ear down, she doesn't care who sees. There are two of them. There's the cold one, and it's going along, as it always does, like a thing at the bottom of the sea. There's the warm one. It goes, and it stops to think. It goes.
+She's got hold of his other hand. She's got her ear down on his chest, she doesn't care who sees. There are two hearts in there. There's the cold one, and it's going along, as it always does, like a thing at the bottom of the sea. There's the warm one. It goes, and it stops to think. It goes.
 
 “It's forty-one,” says Pingtsi. “It was fifty-three. He's got about two pints in him, and she's holding on to the rest. I don't know how she's doing it.”
 
@@ -121,11 +121,11 @@ Makima can't see her. She's never been able to, by herself. It's only that there
 
 “Good,” says Makima. “Tell her that it's very good of her.” ᴹᵏ
 
-It's shutting. Each time that one's done, Power lets go of a finger. It's hole after hole, like windows when it comes on to rain. It isn't the same as when *he* did it. It pulls; it's going to leave a mark. But it's stopped running. There's the thigh. There's the chest. It's a long time since that gutter was white.
+It's shutting. It's hole after hole, like windows when it comes on to rain. It isn't the same as when *he* did it. It pulls; it's going to leave a mark. But it's stopped running. There's the thigh. There's the chest. It's a long time since that gutter was white.
 
-He wants some more put in him. It's all outside.
+He wants some more put in him. Power's fetched back all that she could reach; the rest has gone down the drains, or it's under four inches of snow.
 
-He never would. He'd said, once, that he didn't like to ask. She doesn't look round, to see who's watching. She's got a good sharp tooth on the left. She does her own wrist with it, as you'd bite off a thread; and she gets her arm under his neck, next to the pink girl's knee, and puts it against his lips.
+Hers would do it. It mends people. He's always known that it would, and he'd never take any; he'd said, once, that he didn't like to ask. She doesn't look round, to see who's watching. She's got a good sharp tooth on the left. She does her own wrist with it, as you'd bite off a thread; and she gets her arm under his neck, next to the pink girl's knee, and puts it against his lips.
 
 “Come on,” says Makima. She's whispering, now. She's got her mouth on his hair. It's as stiff as straw. “You'd have it if it was soup. I *know* that you're in there. Open your mouth.” ᴹᵏ
 
@@ -151,7 +151,7 @@ It's Aki who answers. He's in the middle of the crossing, on one knee. He's put 
 
 “She's in *half*,” says Aki. He hasn't got any voice. ᴬᵏⁱ
 
-“I can see that. She's a Bomb.” They've all turned to look. It's extremely tiresome. She'd have thought that somebody'd have noticed. “She's a hybrid. She's the same as he is. They sent her from Moscow in June. She's got a pin in her neck, on the left; Mau was trying to *tell* him.” She's got her wrist held up, against that cold mouth. “Will somebody pull it, please? I've only got the two hands.” ᴹᵏ
+“I can see that. She's a Bomb.” They've all turned to look. It's extremely tiresome. She'd have thought that somebody'd have noticed. “She's a hybrid. She's the same as he is. They sent her from Moscow in the summer. She's got a pin in her neck, on the left; Mau was trying to *tell* him.” She's got her wrist held up, against that cold mouth. “Will somebody pull it, please? I've only got the two hands.” ᴹᵏ
 
 No one says a word. Aki's got his hand out. It's shaking. He moves aside her collar, as you'd move it on somebody asleep. There's a small steel ring.
 
@@ -239,7 +239,7 @@ Nobody asks who.
 
 It's six o'clock.
 
-They've got him home. There were a hundred men in armour, up the stairs, one behind the other, passing him along like something made of glass. There's a proper doctor been, and gone off very pale. There'll be some more tomorrow; there's something that'll have to be opened, he'd said, if they could find anyone who dared. There's a great cold weight, leaning up against the house, that makes the windows hum. There are eight dogs lying in the passage. There ought to be nine; but Ear's his, he's made out of the same thing as the rest of it, and there's only a lead there, on the floor. The old one's got her chin on it. There are four hats on the hooks. Somebody'd counted them, and she'd had to go and stand in the bathroom.
+They've got him home. There were a hundred men in armour, up the stairs, one behind the other, passing him along like something made of glass. There's a proper doctor been, and gone off very pale. There'll be some more tomorrow; there's something that'll have to be opened, he'd said, if they could find anyone who dared. There's a great cold weight, leaning up against the house, that makes the windows hum. There are eight dogs lying in the passage. There ought to be nine; but Ear's his, he's made out of the same thing as the rest of it, and there's only a lead there, on the floor. The old one's got her chin on it. There are four hats on the hooks. Somebody'd counted them, and she'd had to go and stand in the bathroom. Power's on the white sofa, with her arms still held out in front of her, asleep. There's a woman on the landing, on the top step, in her shirtsleeves, with her back against the door. Nobody'd asked Quanxi to sit there. Nobody's told her to go.
 
 He's in the big bed. He's on his own side.
 

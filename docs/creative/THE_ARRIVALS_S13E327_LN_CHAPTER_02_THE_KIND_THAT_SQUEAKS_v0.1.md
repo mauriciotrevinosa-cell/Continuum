@@ -23,7 +23,7 @@ She lies there, on somebody's bicycle, and looks at it. There's writing going by
 
 *Well,* thinks Reze. *That's that, then.*
 
-She's got one good dress, and two passports. She's got a train on Tuesday. They'd sent her a ticket. She'd had it in the bag for nine days, and she'd taken the bag, and put it on the other side of the bed, where she shouldn't have to look at it; and she'd been watering a lemon tree. She's a professional. She'd been told to get the heart, and not to get fond. She's never once, since she was six years old, gone through a door without knowing how she was going to come out of it.
+She's got one good dress, and two passports. She's got a train on Tuesday. They'd sent her a ticket. It had come nine days ago. She'd opened the cupboard, and put it in with the bag, right at the back behind the futon; and she'd shut the door on it, and gone and watered the lemon tree. She's a professional. She'd been told to get the heart, and not to get fond. She's never once, since she was six years old, gone through a door without knowing how she was going to come out of it.
 
 She gets up, and starts to run.
 
@@ -57,7 +57,7 @@ She goes by a taxi. There's that girl with the horns on top of it, with her arms
 
 She sees *him*. She means the other one.
 
-You couldn't not. He's a long way off, with his back to her. He's red. There's hardly any of him that isn't. She'd always known that there was something in those glasses. He used to come in, and sit in the corner, and have the toast; he'd look at her as you'd look at a parcel that was ticking, and say *thank you*. He'd known what she was from the first day. He'd never said. She'd thought about that. She'd thought, *he's waiting to see what I'll do*. He'd put a soldier in her till.
+You couldn't not. He's a long way off, with his back to her. He's red. There's hardly any of him that isn't. She's only met him a few times. There'd been a kerb in Shinjuku, in July, and there'd been an evening by the river, on a mat, with fireworks. It had been like sitting down under a cliff in the dark. He'd looked at her as you'd look at a parcel that was ticking; and he'd been perfectly nice. He'd known what she was from the first minute. He'd never said. She'd thought, *he's waiting to see what I'll do*. And last Friday week three men had come into her café, after closing, and pulled down the blind. She'd seen to them by herself. But one of his soldiers had been in the shadow of the till, with its sword half out. He'd had it there for a week. It had been there for *her*.
 
 She'd thought that he might be all right.
 

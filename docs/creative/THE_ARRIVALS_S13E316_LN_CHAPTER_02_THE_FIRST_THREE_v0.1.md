@@ -391,7 +391,7 @@ There's a rustle. There's a long, long breath, let out by two people. The bed gi
 
 They don't do anything else. She listens. They've just stopped there, like that, joined up, with their legs in a knot. His breathing goes down, and down. He's had a whole day's sleep; and he's gone off like a stone in a pond.
 
-She's lying on her back, with her hands under her head. She's sore in places that she hadn't known she'd been issued with. There's a smell of plum, and plaster, and dog. She's got a heart going, *go on, go on*, quite slowly. She's had to ask for that. Somebody does it for her every second that there is, with the other hand, while she's kissing somebody good night.
+She's lying on her back, with her hands under her head. She's sore in places that she hadn't known she'd been issued with. There's a smell of plum, and plaster, and dog. She's got a heart going, *go on, go on*, quite slowly. It only had to be told the once. The person who'd said it is lying a yard away, kissing somebody good night, and she isn't giving it a thought.
 
 It's Sunday. She's seeing Aki at eleven. They're going to look at a fridge.
 

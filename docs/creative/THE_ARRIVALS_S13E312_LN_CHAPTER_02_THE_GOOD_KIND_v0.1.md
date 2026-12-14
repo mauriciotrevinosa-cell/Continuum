@@ -169,7 +169,7 @@ Makima's got papers to do.
 
 It's gone nine. The living-room door's shut; she'd got up and seen to that herself. Himeno's been told that she can have the bath until eleven. Makima's on the white sofa, with her feet tucked up, and a board on her knee. There's that new file, and there's a map; there's a thing from the Ministry that they've sent her for the third time. She's got her hair up with a pencil. She's put on a pair of spectacles. They're his. They've only got plain glass in, and they make her look like somebody who'd have you shot.
 
-Mau's down on the rug, leaning against the sofa by her leg. He's brushing the old dog. And Kobeni has finished the dishes. She's hung up the cloth; and she's come as far as the edge of the rug, with her lighthouse under her arm.
+Mau's down on the rug, leaning against the sofa by her leg. He's brushing the old dog. And Kobeni has finished the dishes. He'd have had them in and out of the Inventory, clean, before she'd found the soap; but she likes doing them, so they leave her some. She's hung up the cloth; and she's come as far as the edge of the rug, with her lighthouse under her arm.
 
 “You've been very good,” says Makima. ᴹᵏ
 

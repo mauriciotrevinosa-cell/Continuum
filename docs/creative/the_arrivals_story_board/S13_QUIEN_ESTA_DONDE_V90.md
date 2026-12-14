@@ -87,7 +87,7 @@ Son dos cambios distintos. **CE:** un punto en la corteza frontal, como un grano
 | **Los cuatro fiends** | Cuidaron a Mau; sus gorros están en la casa. Makima ya tiene sus formas |
 | **Quanxi** | Las defendió sin espadas. Mau no prometió nada por ella |
 | **Denji** | Perdió contra Mau como Pochita; se lo lleva Reze |
-| **Reze** | Todos saben que es la Bomba (Moscú, junio). No tomó su tren del martes. No quiere a Mau cerca de Denji |
+| **Reze** | Todos saben que es la Bomba (Moscú, julio). No tomó su tren del martes. No quiere a Mau cerca de Denji |
 | **Kishibe** | Le apuntó a Mau caído y no disparó. Se lo dijo a Makima |
 | **Ear** | Sin CE de Mau, no está. Solo quedó la correa |
 | **El del té con leche** | Retiró el contrato y quiere conocerlos |

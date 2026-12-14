@@ -179,7 +179,7 @@ He puts the towel down. He stands up straight.
 
 “What's on the back of your neck?” says Aki. ᴬᵏⁱ
 
-“It's her,” says Himeno. “It's Makima. She's got hold of my heart, and she tells it to go on. She does it every morning. She's never told it anything else, I asked her. If she let go I'd be on the floor.” She wipes her nose on her wrist. “I get some of hers, as well. It slops. When she's happy I get hungry. I've got to like it, if you want to know. So I'm not really on my own two feet. I'm on hers. There you are. That's the thing. I thought that you'd never look at me again.” ᴴⁱ
+“It's her,” says Himeno. “It's Makima. She's got hold of my heart. She told it to go on, the once, in May, and it's been going ever since. She's never told it anything else, I asked her. If she let go I'd be on the floor.” She wipes her nose on her wrist. “I get some of hers, as well. It slops. When she's happy I get hungry. I've got to like it, if you want to know. So I'm not really on my own two feet. I'm on hers. There you are. That's the thing. I thought that you'd never look at me again.” ᴴⁱ
 
 Aki thinks about it. She's watching his face, and it's a long time since she's been so frightened. It doesn't shut.
 

@@ -127,7 +127,7 @@ She holds it out. Himeno-senpai's lifted her head. Arai-san has come over, with 
 
 There's another bump. There's some more. It's getting to be quite a lot. She's got it in her combs. She sees the old woman put out her tongue.
 
-It's forty. It's forty-two.
+It's thirty-four. It's thirty-five.
 
 She's thinking that she'll never forget this. She's thinking that she'll tell him, at six, with the soup; *it came down here as well.* She's got her head tipped right back, and she's smiling.
 

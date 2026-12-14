@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 34
 **Source episode:** S13E300
-**Continuity state:** Thursday 28 August, day one hundred and eighty-six, from noon to bedtime. Kobeni and Himeno eat upstairs. Told mostly from Kobeni's side. She has had a letter that morning from her mother: her brother's second-year fees, and couldn't she send more, now that she's been on the news. She's put it in her pocket. Upstairs there's duck, and four chairs, of which they use three. Makima feeds her the best bit off her own fingers and calls her a good girl, and Kobeni opens her mouth before she's thought. Arai took hold of her hand at the fireworks, and it was nice, and the whole time she was working out how she'd tell it to Mau. She hears herself say so to Himeno, at the sinks. Himeno asks Makima straight out what it is that she's telling her to do. "Your heart. I tell it to go on. That's all I've ever said to it." The rest, some of it, may be Makima's. Neither of them knows which. At bedtime Mau tells Makima about the letter. She's already read it, off the back of a pigeon. They've both seen what Kobeni has started to do, and they don't say anything about it to anyone.
+**Continuity state:** Thursday 28 August, day one hundred and eighty-six, from noon to bedtime. Kobeni and Himeno eat upstairs. Told mostly from Kobeni's side. She has had a letter that morning from her mother: her brother's second-year fees, and couldn't she send more, now that she's been on the news. She's put it in her pocket. Upstairs there's duck, and four chairs, of which they use three. Makima feeds her the best bit off her own fingers and calls her a good girl, and Kobeni opens her mouth before she's thought. Arai took hold of her hand at the fireworks, and it was nice, and the whole time she was working out how she'd tell it to Mau. She hears herself say so to Himeno, at the sinks. Himeno asks Makima straight out what it is that she's telling her to do. "Your heart. I told it to go on." She'd said it once, on the 27th of May, and has never had to say it again. The rest, some of it, may be Makima's. Neither of them knows which. At bedtime Mau tells Makima about the letter. She's already read it, off the back of a pigeon. They've both seen what Kobeni has started to do, and they don't say anything about it to anyone.
 
 *When: Thursday, August 28, 1997. The third floor, upstairs, with the door locked; the washroom at the end of the corridor; the flat.*
 
@@ -147,7 +147,21 @@ She hops down, and gets a paper towel. She does Kobeni's hands for her, one and 
 
 Pudding's an apricot thing. The others have left them some.
 
-At twenty past one Kobeni gets up to clear the plates, and Mau gets up as well. There's a sink in the cupboard, since this morning. He washes. She dries. She's telling him about the old man, all over again, from the beginning, with the bits that she'd forgotten; and you can hear that there's plenty of it, and that she's going to make it last.
+At twenty past one Kobeni gets up to clear the plates. She's got as far as rolling up her sleeves, and the table's bare.
+
+It's all gone: the duck dish, and the pans, and the four bowls, and the spoon that was in Makima's hand. It's that place of Mau's. He calls it the Inventory. It isn't anywhere; he puts a thing in, and it stops being here, and he has it back when he wants it. He can put in the plate, and not put in the grease.
+
+“There,” says Mau. They've come back. They're in a pile in front of him, with the light going round the rims, as clean as the day that they were bought. ᴹ
+
+“Oh,” says Kobeni. “Thank you.” She rolls one of the sleeves down again. “It's only that I was going to tell you about the old man,” she says. “I'd got some more. I was going to do it with the washing-up.” ᴷᵒ
+
+He looks at her. He looks at the pile.
+
+There's a sink in the cupboard, since this morning. There's a clatter from in there; and Himeno leans back, so that she can see round the door. It's the whole lot, up to the taps. It's filthy. He's put back every bit of it, down to the plum stone.
+
+“I missed some,” says Mau. ᴹ
+
+So he washes, and Kobeni dries. She's telling it all over again, from the beginning, with the bits that she'd forgotten; and you can hear that there's plenty of it, and that she's going to make it last.
 
 That leaves Makima and Himeno by themselves, on the green sofa.
 
@@ -163,11 +177,15 @@ Makima's eyes come round to her.
 
 There's the squeak of a cloth, going round a plate. *And then there was a GAP*, says Kobeni.
 
-“Your heart,” says Makima. “I tell it to go on.” ᴹᵏ
+“Your heart,” says Makima. “I told it to go on.” ᴹᵏ
 
 “And?” ᴴⁱ
 
-“That's all. I've never said anything else to it. I say it in the morning when I wake up, and then I don't have to think about it till the next day. It's like winding a clock.” She says it quite simply. She might have been talking about the dogs' breakfast. “It's a very good one. It hardly needs telling.” ᴹᵏ
+“That's all. I've never said anything else to it. I said that once, on the twenty-seventh of May, with my hand on your ribs; and I haven't said it since.” She says it quite simply. She might have been talking about the dogs' breakfast. ᴹᵏ
+
+“*Once?*” says Himeno. “What about when you're asleep?” ᴴⁱ
+
+“It doesn't need me to be awake. It's been told. I'd have to go and fetch it, and tell it to stop.” Makima thinks about that. “It's a very good one,” she says. “It's never asked me what for.” ᴹᵏ
 
 Himeno finds that she's got her palm on it. It's going. It's going rather hard.
 
@@ -185,7 +203,7 @@ They both look out of the window for a moment.
 
 “I think so. I was very pleased with you.” ᴹᵏ
 
-“So when I look at him,” says Himeno. She's gone and said it. She keeps her eyes on the dog. It's got a chip out of its ear. “At him. Sometimes. When he's doing something, washing a *plate*. Is that you as well?” ᴴⁱ
+“So when I look at him,” says Himeno. She's gone and said it. She keeps her eyes on the dog. It's got a chip out of its ear. “At him. Sometimes. When he's doing something. When he's washing a plate that he's made *dirty* again, so that she can get to the end of her story. Is that you as well?” ᴴⁱ
 
 It's a long time before there's an answer. She makes herself look up.
 

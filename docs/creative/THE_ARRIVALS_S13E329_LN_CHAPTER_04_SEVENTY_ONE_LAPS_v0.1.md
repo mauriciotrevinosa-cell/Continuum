@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 85
 **Source episode:** S13E329
-**Continuity state:** Sunday 21 September, day two hundred and ten, from six in the evening to midnight. Told from Makima's side. There's supper, and a finger with a chopstick tied to it. There's the Austrian Grand Prix, and Mau's driver is in it. Ciel's late. It's the end of the first of the three days.
+**Continuity state:** Sunday 21 September, day two hundred and ten, from six in the evening to midnight. Told from Makima's side. There's supper, and a bruise. There's a drama at eight o'clock on a Sunday that Beru has never missed. There's the Austrian Grand Prix, and Mau's driver is in it. Ciel's late. It's the end of the first of the three days.
 
 *When: Sunday, September 21, 1997, from six in the evening to midnight. The bedroom.*
 
@@ -21,23 +21,25 @@ It's supper. It's Aki's stew. They've brought the kitchen chairs in, and they're
 
 She has it. She's got her eyes on Mau, the whole time, as though he might try and get down. It's very good. It makes her furious. She has another.
 
-There's something the matter with the spoon. It's shaking. It's coming at her from the wrong side.
+It's when Himeno reaches over with the third that her sleeve rides up.
 
-“You're doing that with your left,” says Makima. ᴹᵏ
-
-“I fancied a change.” ᴴⁱ
-
-Makima looks for the other one. It's under the dish. Himeno's got it tucked away in her lap, with a napkin over. It's a thing that you might easily do with a napkin.
-
-“Show me,” says Makima. ᴹᵏ
+“What's that?” says Makima. ᴹᵏ
 
 “It's nothing. I got it in the wardrobe.” ᴴⁱ
 
 “Himeno.” ᴹᵏ
 
-She brings it out. It's the last two fingers, strapped up, with a chopstick. They've gone as fat as sausages, and they're all the colours of a thunderstorm. Makima doesn't touch it. She's looking at how it goes. There's a bruise, right round the back of the hand, and there's one on the heel of it: there are four on the one side, and there's one on the other, and that's a big one.
+She puts down the spoon. She pushes up her cuff. It's all the colours of a thunderstorm, and it goes right round. Makima doesn't touch it. She's looking at how it's lying. There are four on the one side, and there's one on the other, and that's a big one.
 
 She knows whose that is. She could have picked it out from a hundred. She's got her own hand in it.
+
+“Beru would have had that off in no time,” says Makima slowly. ᴹᵏ
+
+“I was not *let*, my lady,” says Beru, from the pillow. “I did the bone.” ᴮᵉ
+
+Himeno shuts her eyes.
+
+“The *bone*,” says Makima. ᴹᵏ
 
 It's gone very quiet round the bed. Kobeni's looking into her bowl.
 
@@ -45,7 +47,7 @@ It's gone very quiet round the bed. Kobeni's looking into her bowl.
 
 Himeno tries. You can see her try. She'd got something all ready, and it's got as far as her teeth. And then she shakes her head.
 
-“It hurts him,” says Himeno. “When you move him. Ciel's only stopped him saying. We had to do his back, it was going bad. We'd got to stop three times, and he,” and she's got hold of the edge of the dish. “We didn't do his legs,” she says. “I'm sorry. I thought that he'd had enough.” ᴴⁱ
+“It hurts him,” says Himeno. “When you move him. Ciel's only stopped him saying. We had to do his back, it was going bad. We'd got to stop three times, so that Beru could mend him, and he,” and she's got hold of the edge of the dish. “It's all right now. It's as good as new,” she says. “We didn't do his legs. I'm sorry. I thought that he'd had enough.” ᴴⁱ
 
 Makima's looking at the rug. There's a brush on it, with wires. She'd been just there. It's about six feet. She'd been telling somebody that you go with it, and never against.
 
@@ -55,9 +57,9 @@ It ought to make her angry. She has a look, to see if it has. There's a lot in t
 
 “It was nice,” says Himeno. Her chin's gone. “It was the only nice thing in there. I was holding on to it.” ᴴⁱ
 
-Makima takes the spoon away from her.
+Makima picks up the spoon.
 
-She puts it in the dish. She gets a piece of the meat, a good one, and some of the gravy. She's only got the one hand, and she isn't used to doing it for other people; some of it goes on the quilt. She holds it up.
+She gets a piece of the meat, a good one, and some of the gravy. She's only got the one hand, and she isn't used to doing it for other people; some of it goes on the quilt. She holds it up.
 
 “Open,” says Makima. ᴹᵏ
 
@@ -67,15 +69,81 @@ Himeno looks at it. She's gone cross-eyed. She opens.
 
 * * *
 
-It's five to nine that night, and Makima's lying with her head next to Mau's, when she says, “What day is it?” ᴹᵏ
+There's a cough. It's a small dry click of a cough, and it comes from the rug.
+
+It's ten to eight. They've cleared the dishes. Kobeni's on the floor, with a shoebox; it's the soldiers' reports, they've been coming in under the front door since breakfast, on bits of paper. There are some four thousand. Nearly all of them say *cat*.
+
+“My lady,” says Beru. He's kneeling by the pillow, where he always is. He's got one hand on Mau's forehead, with the light on. He isn't looking at anybody. “It is of no importance whatever. I would not for the world. I only happened to notice that it is *Sunday*.” ᴮᵉ
+
+“So it is,” says Makima. ᴹᵏ
+
+“It is at eight o'clock,” says Beru. His antennae have crept forward. “It is upon the national channel. It is merely that last week the lord's third son had been given a letter. And it was *not from his brother*.” ᴮᵉ
+
+They're all of them looking at him.
+
+It takes about a second. Then he's down. He's flat on the rug, with his forehead on the boards, and his wings shaking; only the one arm's still up, behind him, holding the light where it ought to be. “*Have mercy!*” cries Beru, into the floor. “I am a worm! My king lies wounded, and I have thought of my *programme!* Take my head, my lady! I shall hold it still!” ᴮᵉ
+
+“Is that the one with the samurai?” says Himeno. ᴴⁱ
+
+There's a pause.
+
+“It is set in the sixteenth century,” says Beru, muffled. “It has fifty episodes. It is a work of *scholarship*.” ᴮᵉ
+
+Makima's looking at him. He's the most frightful thing that she's ever had in a kitchen. He'd taken two people to bits, in August, for following Himeno home. He's been on his knees since a quarter to one yesterday, without a word, and he's put Mau back together, she doesn't know, four hundred times. And he talks like that. She'd always wondered. She'd thought that it was how they were brought up.
+
+“He'd have it on for you,” she says. “He'd do the voices. Somebody get the television.” ᴹᵏ
+
+It's an enormous set. Beru carries it in himself. He does it on one shoulder, backwards, at a run, with his other arm stretched out towards the bed; he's gone for nine seconds. They put it on the chest of drawers, with the sound right down. He's back on his knees before it's warm.
+
+There's a drum. There's a castle, in the rain.
+
+He explains it to them. He does it in a whisper, out of the side of his jaws, with his hand on Mau's head, and it hasn't so much as flickered. That's the old lord. He's dying. He's been dying since the fourteenth of August. That one, with the moustache, isn't to be trusted. The lady in white had been promised to the second son, and she'd been sent to the enemy as a hostage, and she's *fallen in love* there; and nobody knows but the maid.
+
+“She hasn't got any contracts,” says Pingtsi. She's got her finger and thumb up. “That one has! The moustache! Oh, no, it's a fly.”
+
+Long doesn't care for the moustache. She's growling at it. All four of them have come up along the bottom of the bed, on their elbows, with the dogs in between. Tsugihagi's got the hem of the curtain in her mouth. And Cosmo has had one look at the castle, and gone pop-eyed, and drawn in an enormous breath.
+
+“Halloween!” says Cosmo. “*Halloween*, Hallo—”
+
+“Do you know how it comes out?” says Kobeni. ᴷᵒ
+
+“*Do not tell me!*” says Beru. He's got his free hand clapped over the side of his head. ᴮᵉ
+
+It's no good. She's told him. It's all there, it's forty years of it. It's just that nobody's got the least idea what she said. She looks round at them, quite radiant; she seems to think that she's been a great help.
+
+There's a bit at the end, with the old lord. He's sitting up in bed. He's got his three sons there. He gives one of them an arrow, and he tells him to break it, and he does; it goes *snap*. It's nothing. He takes three, and he holds them together. He gives him those.
+
+It's a very well-known story. Everybody's had it at school.
+
+Kobeni's got Himeno's sleeve. She isn't looking at her. Himeno's got her chin on the top of Kobeni's head; and Makima's got her cheek down on Mau's chest. She's only the one hand free. She's put it out, a bit behind her, as if she'd been meaning to straighten the quilt. Somebody's got hold of it. She doesn't turn round to see which.
+
+The son's trying. He's gone quite red. They won't break.
+
+There's a frightful noise. It's like a sack of spanners.
+
+“I am not weeping upon *him*, my lady!” says Beru. He can't shut his eyes, and he's no handkerchief. It's all running down his mandibles. “It is for the *house of Mori!*” ᴮᵉ
+
+“*Chair*,” says Himeno. But she's gone, too. They've all gone. It's as much as they can do to get through the door. You can hear them, in the passage, trying to be quiet about it: there are six of them, in a queue, with their shoulders going, and there's only the one box of tissues. ᴴⁱ
+
+Beru hasn't got up. He's got his other hand on Mau's head.
+
+“I should miss my turn,” says Beru. ᴮᵉ
+
+Makima looks at him, over Mau. She's got a very red nose herself. She reaches down for the corner of the sheet; and she does his mandibles for him, the one and then the other.
+
+“You can tell him about the letter,” says Makima. “When he's awake. He'll want to know who it was from.” ᴹᵏ
+
+* * *
+
+It's five to nine, and the rest of them have come back with clean faces, when Makima says, “What day did we say it was?” ᴹᵏ
 
 It's Sunday. They tell her so.
 
-“It's the *twenty-first?* It's Austria!” She's up on her elbow. She's got her hair on end. “It's on! It starts at nine! He had it on the calendar, he's at the front; where's the, will somebody get the television!” ᴹᵏ
+“Then it's *Austria!*” She's up on her elbow. She's got her hair on end. “It's on! It starts at nine! He had it on the calendar, he's at the front; will somebody turn that *over!*” ᴹᵏ
 
 It's the motor racing. Mau and Makima have it every other Sunday, on the white sofa, with the rice going cold. They've got a driver each. His is Villeneuve, in the blue and white one. Hers is Schumacher, and she's got the cap.
 
-It's an enormous set. Beru carries it in by himself, and puts it on the chest of drawers. They have the sound right down, and there's a blue light, all over the ceiling. It's a green valley, with cows on. There's a lot of little cars. Four fiends have come up on their knees along the bottom of the bed, with their elbows on it, between the dogs. They've got no idea what it is. They can see that it matters.
+So there's a blue light, all over the ceiling. It's a green valley, with cows on. There's a lot of little cars. The four have got their elbows back on the bed. They'd like to know where the samurai have gone. But they can see that it matters.
 
 “That one's his,” says Makima. She's lying down again. She's got her mouth by his ear; and Ciel's turned that off, it's just an ear. She tells it, all the same. “The blue and white. He's got away badly. There's three gone by him. Don't fuss, there's seventy-one laps. I'm ninth. I'm eighth! You'd be sick if you could see me.” ᴹᵏ
 
@@ -91,7 +159,7 @@ She isn't doing it for show now. She's forgotten to. It's the fortieth lap, and 
 
 “It's the last one,” says Makima. She's whispering. “He's got three seconds. He's on the hill. He's coming down. There's just the one corner. Oh, go *on*, he's over, he's, *Mau!* He's *won!* You've won! You're only one point behind me, you absolute—” ᴹᵏ
 
-They're all bouncing. They've got their hands over their mouths; they're doing it without any noise. Himeno has got Beru round the neck, with her bad hand stuck out behind. A fat dog's barking, and Long's holding its mouth shut.
+They're all bouncing. They've got their hands over their mouths; they're doing it without any noise. Himeno has got Beru round the neck, and he's letting her, with his arm held out as steady as a lamp. A fat dog's barking, and Long's holding its mouth shut.
 
 “*Halloween!*” says Cosmo.
 

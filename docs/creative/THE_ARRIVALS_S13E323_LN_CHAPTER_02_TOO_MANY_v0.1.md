@@ -263,7 +263,7 @@ They've come in from all over. They're on the escalator, and down the aisles. Th
 
 “No,” says Mau. “I don't know what it does to you. I don't know if you'd be there, after.” ᴹ
 
-Beru's lost his little cap. He's got all four of his hands over his face.
+Beru's lost his little cap. He's got both his hands over his face.
 
 “You've got the tomatoes,” says Mau. “She'll want her bath hot. And I said I'd do the gutter.” He's got to tip back his head, to say it. “Mind them for me,” he says. “All of you. That's all I want. I'll be back for my tea.” ᴹ
 

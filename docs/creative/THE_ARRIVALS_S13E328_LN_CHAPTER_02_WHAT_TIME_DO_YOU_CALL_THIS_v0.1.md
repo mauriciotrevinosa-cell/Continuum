@@ -19,7 +19,7 @@ Makima's standing in the cellar with her chair lying behind her. She's got her h
 
 “Beru,” says Makima. ᴹᵏ
 
-He's there. He's up out of the floor before she's got to the end of it. He hasn't got his cap. He doesn't bow, and he doesn't say anything about a crush. He holds out two of his hands.
+He's there. He's up out of the floor before she's got to the end of it. He hasn't got his cap. He doesn't bow, and he doesn't say anything about a crush. He holds out both his hands.
 
 “I'm coming,” says Kobeni. “I'm coming *too*—” ᴷᵒ
 
@@ -113,7 +113,7 @@ She's got hold of his other hand. She's got her ear down on his chest, she doesn
 
 “There's a hole here,” says Kobeni. She's on the other side. She's got her cardigan off, and she's leaning on him with both her hands, as she'd leaned on Arai. “There's one *here*. There's such a lot. Who's got something clean?” ᴷᵒ
 
-“I beg your pardon, miss,” says Beru. He's kneeling. He's got all four of his arms out over the top of him, and there's a light come on in his palms. It's green. It isn't cursed anything; it's only mana. He'd eaten a healer, once, he'd told her about that; he'd been so ashamed. “If I could trouble you to move your thumb. I can shut the big ones. I can't—” His jaw clicks. “I'm not *able* to do his head, my lady. There isn't any *wound*.” ᴮᵉ
+“I beg your pardon, miss,” says Beru. He's kneeling. He's got both his arms out over the top of him, and there's a light come on in his palms. It's green. It isn't cursed anything; it's only mana. He'd eaten a healer, once, he'd told her about that; he'd been so ashamed. “If I could trouble you to move your thumb. I can shut the big ones. I can't—” His jaw clicks. “I'm not *able* to do his head, my lady. There isn't any *wound*.” ᴮᵉ
 
 There's somebody else there.
 

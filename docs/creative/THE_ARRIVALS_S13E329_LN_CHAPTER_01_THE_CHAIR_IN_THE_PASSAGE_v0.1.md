@@ -153,6 +153,46 @@ Then there was the other thing. He'd promised that he'd go without. He'd borrowe
 
 “It's swelled up,” says Ciel. “Anything does, if you burn it. And it's in a box. A skull hasn't got any give. That's what's the matter with him: there isn't room in there. Noise is holding up a beam.” ᶜ
 
+“And then there's the soldiers,” says Ciel. ᶜ
+
+“What about them?” ᴹᵏ
+
+“They're being so *good*,” says Ciel. She's shut her eyes. “They tell him things. It's how they're made. There are six thousand six hundred of them, they're on every roof from here to Chiba, and each time that one of them sees something he says so. *The stair is clear, my liege. There is a cat on the wall, my liege.* He generally never notices. It's like rain. But they know that he's ill, so they're all being extra careful. They're doing it twice as often. It comes in just above the left ear. It's like having somebody tap you on a burn.” ᶜ
+
+Nobody'd thought of that. Beru's head has come round.
+
+“I have *told* them,” says Beru. He's breathing hard through his jaws. “I told them at one o'clock. I said, *be silent, you clods, you are a lot of fishwives, can you not see that he sleeps?* They said that they would be. And then they reported it.” ᴮᵉ
+
+“They won't do it for you,” says Ciel. “They'd do it for the Marshal.” ᶜ
+
+Makima had been given the Marshal. It was in July, for a fireworks display. She hadn't had an occasion to use him since. She looks at the rug.
+
+“Bellion,” says Makima. ᴹᵏ
+
+He's got to come up bent over. There isn't the height. He's all black plate, with a great crest like a pair of horns, and it goes along the ceiling, and knocks the lampshade. He gets down on one knee; and he's still looking down on her. He's the Grand Marshal of the whole lot of them. He hasn't ever been heard to raise his voice.
+
+He looks at what's on the bed. He looks for some time.
+
+“You're to tell them to stop telling him,” says Makima. “All of them. They're hurting him.” ᴹᵏ
+
+It isn't a thing that you'd want to say to him twice. He's gone as still as a church. He'd been doing it himself. There'd been one at ten past six, about the drains.
+
+He puts down his fist, on the boards. He does it quite softly.
+
+There isn't any noise. It's only that something *leaves off*. You hadn't known that it was there; it's like when the refrigerator stops. It goes outwards, from under the floor, and down the street. A dog sits up. There's every roof as far as the sea with somebody on it, in the dark, and they've all of them just shut their mouths.
+
+“Oh,” says Ciel. She's put her hand up to her ear. “Oh, that's *lovely*.” ᶜ
+
+They all see it. There's been a line, between Mau's eyebrows, the whole afternoon. You'd have thought that it was how he was made. It goes.
+
+“But what if they *do* see something?” says Kobeni. “Who do they tell?” ᴷᵒ
+
+Bellion turns his head. It's plain that nobody has ever put it to him. He thinks about it, on one knee, with the lampshade on his horn.
+
+“They could write it down,” says Kobeni. “I could get them a box.” ᴷᵒ
+
+* * *
+
 “How long until he can mend it?” says Himeno. She's in the doorway, on her knees. She hasn't come any further than that; she's got an eye on Long. ᴴⁱ
 
 “It was going to be seven days. It's double.” ᶜ
@@ -359,13 +399,13 @@ You can hear the house. It's very full, and it's trying so hard to be quiet that
 
 She puts it down. There's a creak of cane. It's a minute or two before she blows her nose.
 
-There's Kobeni, with the mop. There's a murmur, and it's the one with the bow, explaining to her how it is that a flounder's got both its eyes on the same side. There's Beru. He's come back to his place on the rug. He holds his hands out over Mau's head; and that green light comes on, and it's thinner than it was. He's been doing it since a quarter to one. He does it until he shakes. Then he goes and stands in the kitchen, with his forehead against the cold tap, and comes in, and does it again.
+There's Kobeni, with the mop. There's a murmur, and it's the one with the bow, explaining to her how it is that a flounder's got both its eyes on the same side. There's Beru. He's come back to his place on the rug. He holds his hands out over Mau's head; and that green light comes on. It's as steady as it was at a quarter to one. Whenever anything bursts, in there, he shuts it. It bursts again, and he shuts it again. It's like watching a man bale a boat. He's had that hole to do forty times, and he's never once sat back on his heels.
 
 “You said that you couldn't do his head,” says Makima. ᴹᵏ
 
-“I can't, my lady.” He doesn't look round. “I can do what's next to it. I thought, if there was any part of him that needn't hurt—” His jaw goes *click*. “I should like to be doing it, if you don't mind,” says Beru. ᴮᵉ
+“I cannot take away what ails it, my lady. There is no wound to take hold of.” He's got a very old-fashioned way of putting things. He gets it off the television. He doesn't look round. “But I may shut what it breaks. It will break it again, and I shall shut it again. I can do so until Christmas.” His antennae have gone flat back. “It is welcome to *try* me,” says Beru. ᴮᵉ
 
-She doesn't mind.
+She feels better than she has for some hours.
 
 Every two hours she bites her wrist, and gives him some. It's four swallows. You've got to wait for each. Long lifts up her head to watch. The first time, she'd got up on her elbows, with her lip back; and Makima had looked across at her, with blood all down her arm, and said, “It's *mine*. I'm putting it in.” And Long had thought about it, and held out her own.
 

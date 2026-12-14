@@ -77,12 +77,20 @@ Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ike
 - **Reze y Denji suben de nivel sin nada íntimo:** Denji es menor; ni en escena ni insinuado. Lo que cambia: ella deja el boleto de tren en la mesa de Aki y no lo recoge; él la lleva a ver el departamento vacío del viejo; ella le cuenta algo cierto de cuando era niña, sin decirle qué es.
 - Las cuatro, en este tramo, solo cariño.
 
-## Beru en la recuperación (Mauri, 13 dic 2026: "y beru en todo esto?")
+## Beru en la recuperación (Mauri, 13 dic 2026)
 
-- **Hecho:** lo cura desde las 12:45 del sábado. La cabeza no la puede arreglar; su luz evita que se hinche más. Solo la puede soltar dos minutos; a los tres empieza a hincharse. Por eso en el baño (#84) no lo carga él, aunque tenga cuatro brazos. Tampoco puede cerrar los ojos, porque no tiene párpados.
-- **Propuesta de Claude (pendiente de Mauri):**
-  - **Lunes 22:** se está apagando. Las sombras se rellenan con el maná de Mau, pero jalarlo pasa por él y lo lastima, así que Beru dejó de jalar desde el sábado y no se lo dijo a nadie. Está gastando lo que él es. Lo descubre Makima.
-  - **Martes 23, el tercer día:** se le acaba en el peor momento. Igris le pone la mano en el hombro, y atrás de Igris otro, y otro: toda la legión en fila por la escalera y la calle, pasándole lo suyo.
+> beru no tiene cuatro brazos
+
+> no andas nerfeando a mi man y lo escibiste mal mejor se paran para dejar que beru lo sane
+
+> beru es beru y que luego ande viendo una telenovela jajajaja
+
+> no queda una ves hasta que se rompan eso rompe canon pero tal ves los informes y eso si le pueden lastimar y bellion tiene que dar la orden de mantenerse callados
+
+- **No se debilita.** Cura todo lo que se le rompe a Mau, las veces que haga falta. Lo único que no puede quitar es la causa (la multa y la sobrecarga), porque no hay herida que agarrar. En el baño, Himeno y Kobeni lo voltean porque Beru necesita las dos manos libres, y paran para que él lo sane (#84). Le compuso el dedo a Himeno; ella le pidió que dejara el moretón.
+- **Las sombras duran hasta que se rompen.** Descartada la idea de que Beru se apaga o de que la legión le pasa maná.
+- **Los reportes sí lastiman a Mau.** Bellion dio la orden de silencio el sábado en la noche (#82). Desde entonces reportan por escrito, en una caja de zapatos de Kobeni.
+- **El drama de los domingos a las ocho** (#85): de samuráis, los tres hijos y las flechas. De ahí le viene el modo de hablar.
 
 ## Por decidir
 

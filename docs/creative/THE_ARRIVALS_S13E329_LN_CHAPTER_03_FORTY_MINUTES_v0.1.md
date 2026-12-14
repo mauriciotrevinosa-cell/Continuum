@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 84
 **Source episode:** S13E329
-**Continuity state:** Sunday 21 September, day two hundred and ten, from two in the afternoon to about four. It's the same forty minutes that Makima spends on the rug with the dogs, and it's told by Himeno, who's six feet behind her with a basin. She and Kobeni have got to wash his back. The doctor had said that he wasn't in any pain. Ciel and Noise come out to tell them how it's done, and they have to stop three times, and nobody's to make a noise.
+**Continuity state:** Sunday 21 September, day two hundred and ten, from two in the afternoon to about four. It's the same forty minutes that Makima spends on the rug with the dogs, and it's told by Himeno, who's six feet behind her with a basin. She and Kobeni have got to turn him over, so that Beru can get at his back. The doctor had said that he wasn't in any pain. Ciel and Noise come out to tell them how it's done. They have to stop three times, for Beru to mend what it's broken, and nobody's to make a noise.
 
 *When: Sunday, September 21, 1997, from two in the afternoon to about four. The bedroom, and the balcony.*
 
@@ -13,7 +13,7 @@
 
 Himeno had planned it with Kobeni at breakfast, over the toast, with the tap running so that nobody'd hear.
 
-Mau's got to be washed. He'd bled all over himself at six o'clock last night, when he sat up, and they'd only been able to do the front. There's the rest underneath him. It's dried. It's stuck him to the sheet. He's running with sweat, he's been lying in it for twenty hours, and Beru says that his back's beginning to go. Somebody's got to turn him over. And Makima's not to be there for it. They'd both thought so. It's Makima who's holding his hand; she'd have it all, and there'd be nothing that she could do about it.
+Mau's got to be washed. He'd bled all over himself at six o'clock last night, when he sat up, and they'd only been able to do the front. There's the rest underneath him. It's dried. It's stuck him to the sheet. He's running with sweat, he's been lying in it for twenty hours, and Beru says that his back's beginning to go. He can mend that. It wouldn't take him a minute. But he's got to be able to see it; and somebody's got to turn Mau over. And Makima's not to be there for it. They'd both thought so. It's Makima who's holding his hand; she'd have it all, and there'd be nothing that she could do about it.
 
 They hadn't known how they'd ever get her off the bed. And at two o'clock on Sunday afternoon eight dogs came in and knocked the lamp over.
 
@@ -27,11 +27,15 @@ So there she is. She's on the rug. She's got her legs crossed and her back to th
 
 “I've got the sheet,” says Kobeni. “You do it with a sheet.” ᴷᵒ
 
-It ought to be Beru. Anybody'd say so. He's a king among ants, he's seven feet tall, and he's got four arms; he could have had Mau up off that bed like a baby. He's kneeling at the head of it. He's been there since they brought him home. He's got all four hands held out over the top of Mau's head, with the claws turned back, so as not to touch; and there's that green light, going down through the snow.
+Beru's at the head of the bed. He's been there since they brought Mau home. He's seven feet tall, he's a king among ants, he could have had Mau up off that mattress with one hand like a tray of glasses; and they'd asked him. It was the first thing that they'd thought of.
 
-“I can leave it for two minutes, miss,” he'd told them, at breakfast. He'd been standing with his forehead on the cold tap. “I've timed it. I go out, and I come back. But at three it starts to swell. I can keep it where it is, or I can lift him. I haven't got it in me to do the both.” His jaw had clicked. “I've got the arms,” said Beru. “I'd never thought that it would be *that* that I was short of.” ᴮᵉ
+“I have but the two hands, my lady,” Beru had said. He'd held them up, to show her. He's got claws on them as long as carving knives; he'd had them turned back, so as not to scratch. “If he is in my arms, then who is seeing to him? He will bleed. It is *certain* that he will bleed. I must have them free.” His antennae were trembling. “You turn him, and I shall mend him,” said Beru. “If it is too much for him you will stop; and I shall mend him again. We shall go as slowly as he likes.” ᴮᵉ
 
-So he's to stay where he is, whatever happens. They've made him promise. The soldiers had offered, there are a hundred of them on the stairs; but they've got iron gloves on.
+So that's how it's to be. And he's thought of something else. He's kneeling there, with that steady green light in his palms, and he looks across at Makima's back; and he opens his wings.
+
+He's got four. You forget, he keeps them folded. They come up without a sound, like smoke going up a chimney, with a glow in it; and round, and down, on both sides of the bed, until they've got a small dim room all to themselves, with the three of them in it, and Mau.
+
+“For his modesty,” whispers Beru. He's a very bad liar. ᴮᵉ
 
 * * *
 
@@ -65,7 +69,7 @@ There's a red drop on the pillow. There's another.
 
 She's looking at Makima's back.
 
-It's gone still. Makima's got the dog's paw in her lap, and she's stopped in the middle of a word. Her head's lifting. She's heard something. She isn't sure what. She's going to turn round; and Himeno can't move, she's got him half over, with his whole weight on a bedsheet, and there's blood running down into his ear.
+It's gone still. Makima's got the dog's paw in her lap, and she's stopped in the middle of a word. Her head's lifting. She's heard something. She isn't sure what. You can just see her, through the wing, like somebody behind a bathroom window. She's going to turn round; and Himeno can't move, she's got him half over, with his whole weight on a bedsheet, and there's blood running down into his ear.
 
 And there's a growl.
 
@@ -99,7 +103,7 @@ Himeno's hardly ever heard him speak. He's shy; he'd generally sooner be behind 
 
 “Up,” says Noise. He isn't talking to her. “His chin. That's it. Now another pillow, behind. It goes in by the big pipes, and it's got to come out by the little ones, and they're at the side. If you bend him there then it's like standing on a hose. *There.* Let go of the sheet. Do it slowly.” ᴺ
 
-They let him down. They do it by inches. His head's up, and his chin's straight. Kobeni has the towel to his nose. Her lips are moving, and it's *one, two, three*, she's counting.
+They let him down. They do it by inches. His head's up, and his chin's straight. “*Now* let me,” says Beru; and he's got one hand under the back of his skull, and the other over his face, and the light comes up so strong that you can see all the bones in it. It goes in behind his nose. It goes round behind his eyes. “There you are,” he's muttering. “I have you, you *villain*. And you. And you.” Kobeni's holding the towel. Her lips are moving, and it's *one, two, three*, she's counting. ᴮᵉ
 
 He breathes. It goes in with a sort of a hitch.
 
@@ -107,7 +111,13 @@ Nobody says anything. “*And you never lift them by the front legs,*” Makima'
 
 The cord goes out of his neck. It drips, for a bit longer. It stops.
 
-Nobody's looked at Beru. He's where they'd left him. He'd promised. His arms are out, and they're as stiff as a rack, and the light's burning so hard that you can see the bones in his hands. He hasn't made a sound. He's only got his head turned as far to the one side as it'll go. It isn't any good; an ant's got eyes all the way round, and he hasn't any lids. He's had to see the whole of it.
+“It is shut,” says Beru. ᴮᵉ
+
+He doesn't move his hands. But his head has gone round to the side, and he's looking at Himeno's. He's got eyes that'd see behind a door. He'd have heard that *tick* before she did. He's started to reach.
+
+She shakes her head at him. *Him first.*
+
+He clicks. He's got a good deal to say about it, and he isn't allowed to.
 
 Himeno takes the towel out of her mouth.
 
@@ -131,7 +141,9 @@ Kobeni's gone white. She's got her hand on his forehead, on the snow.
 
 They'd have left it there. Anybody would.
 
-But you can see his back. It's the first time that they have. There's a place at the bottom of it, over the bone, as big as a saucer, that's gone a dark shiny red; there's another starting on his shoulder. If it breaks then it'll never shut. He'd mend it in his sleep, any other week. He'd not have had it.
+But they'd seen his back. There's a place at the bottom of it, over the bone, as big as a saucer, that's gone a dark shiny red; there's another starting on his shoulder. If that breaks, with nothing in him to mend it, then it'll go right down.
+
+“I must have him over, my lady,” says Beru. He's hating it. “I can do nothing through a mattress. It is the width of my hand. I need only to the count of ten.” ᴮᵉ
 
 “We've got to do it,” says Kobeni. She's crying. It's simply running down, she hasn't got a hand for it; she's got his head in both of hers. She looks round at Himeno, quite desperate. “I can't go to the chair! If I let go he'll *bend!*” ᴷᵒ
 
@@ -143,25 +155,25 @@ Kobeni nods. She wipes her face on her own shoulder, the one side and then the o
 
 So they're told.
 
-It's Noise who does it. He gets up on Mau's collarbone, where they can both see him. He's put his arms up again; and he brings them in with his hands, like the man with the bats, at an airport. It's to be one shoulder, and not the whole of him. It's only to be as he's breathing out, when there's the most room. If Kobeni gets to fifty, then they stop, wherever they've got to. And Ciel's lain down, with her ear on his breastbone and her eyes shut; she's going to listen.
+It's Noise who does it. He gets up on Mau's collarbone, where they can both see him. He's put his arms up again; and he brings them in with his hands, like the man with the bats, at an airport. It's to be one shoulder, and not the whole of him. It's only to be as he's breathing out, when there's the most room. If Kobeni gets to fifty, then they stop, wherever they've got to, and they let Beru have him until he's down again. And Ciel's lain down, with her ear on his breastbone and her eyes shut; she's going to listen.
 
 “Now,” says Ciel. ᶜ
 
-They tip him up. It's about as far as you'd tip a pram. Himeno gets the sponge in underneath. She does it with her left hand. She's never done anything with her left hand; it's like washing somebody by post. It's warm water, with a drop of lavender in it. That's Kobeni. It comes away brown.
+They tip him up. It's about as far as you'd tip a pram. Himeno gets the sponge in underneath. She does it with her left hand. She's never done anything with her left hand; it's like washing somebody by post. It's warm water, with a drop of lavender in it. That's Kobeni. It comes away brown. And Beru's got his arm in, past the pair of them, right up to the shoulder; there's a green glow, down there in the sheets. “Four,” he's saying. “Five. Hold him, I pray you. Six—” ᴮᵉ
 
 “Stop,” says Ciel. ᶜ
 
-They stop. They hold him there. His hand's shut on hers; and it's shut on *that* one, and everything goes a sort of a bright grey, with sparks in. She breathes through her nose. She looks at what's in front of her.
+They stop. There's the red, at his nose, and the towel; there's Beru's other hand, over his eyes. They hold him there. His hand's shut on hers; and it's shut on *that* one, and everything goes a sort of a bright grey, with sparks in. She breathes through her nose. She looks at what's in front of her.
 
 It's such a *lot* of back. There are those four long lines that she knows; she's had her fingers down them. There's the old straight one, and the bite. And they're all over the top of it, between, like coins that somebody's dropped: they're yesterday's. They're where Beru had shut him. They're pink, and puckered, and they've each got a small tight frown. She starts counting them, so as to have something to do. There's a row that goes right across, as straight as if it had been ruled. She gets to thirty-one.
 
-“Sixty-one, miss,” says Beru, very low. He's been watching her lips. “I did the count as I went. There's one that I was too late for, under the arm. It's going to show.” ᴮᵉ
+“Sixty-one,” says Beru, very low. He's been watching her lips. “I kept the tally as I went. There was one that I came to late, under the arm. It will show.” ᴮᵉ
 
 “They're beautiful,” says Himeno. “You're a lovely needlewoman.” ᴴⁱ
 
-He looks down at him. “He was *laughing*,” says Beru. He can't make it out. “I was in the shadow of the bank. I'd been told to see to the windows. I could hear him laughing, my king, and I was so *proud*.” ᴮᵉ
+If an ant could go pink, he'd have done it. “He was *magnificent*,” breathes Beru. “Did you hear of it, my lady? He had an axe in his back, and he said *ow*, and he *laughed*. I was upon the bank. I was so proud that I bit off a drainpipe.” ᴮᵉ
 
-“He's letting go,” says Kobeni. “Forty-six. Forty-four.” ᴷᵒ
+“He's letting go,” says Kobeni. “Forty-six. It's forty-four. It's working.” ᴷᵒ
 
 “Now,” says Ciel. ᶜ
 
@@ -177,7 +189,11 @@ She holds on to it. She hasn't got much else. *Go on,* she thinks. *Tell them ab
 
 They have his back done by twenty-five past two. It's had three goes.
 
-It's clean. They've got a dry sheet under him; that was Kobeni, she'd rolled it up like a carpet, and unrolled it behind him as they went. He's got a pillow along his spine, so that he isn't on the bad place. They've done his neck, and his arms.
+“*Ten*,” says Beru. ᴮᵉ
+
+It's gone. There's only clean white skin there, over the bone, as if there'd never been anything. He does the shoulder while he's at it. He sits back; and he holds up one claw, for each of them, very solemnly, and it takes Himeno a moment to see that she's meant to shake it.
+
+And it's clean. They've got a dry sheet under him; that was Kobeni, she'd rolled it up like a carpet, and unrolled it behind him as they went. He's got a pillow along his spine, so that he's off it. They've done his neck, and his arms.
 
 “We've only got his legs,” whispers Kobeni. ᴷᵒ
 
@@ -189,13 +205,17 @@ It isn't his hand, this time. It's all of him. It's very fine and fast, like som
 
 “*Down!*” says Noise. He's got both his arms crossed over his head. “That's all! That's all, put him down, he hasn't got any *more!*” ᴺ
 
-They put him down. They pile the quilt on him. Kobeni's lying across the lot, with her arms round it, holding him together. The light's gone out. It's come on again. Beru's swaying on his knees; he's got the two bottom hands round Mau's head, now, claws and all, as you'd hold an egg in an earthquake, and the top two are still going. Himeno's got her face down next to his, and she's saying, “All right, all right, we've stopped. We've *stopped*, darling, look, it's over,” and she's hearing herself, and it's in her real voice. She's forgotten to whisper. ᴴⁱ ᴷᵒ
+They put him down. They pile the quilt on him. Kobeni's lying across the lot, with her arms round it, holding him together. Beru's got Mau's whole head in his two hands, claws and all, as you'd hold an egg in an earthquake. The light's pouring out between his fingers. It's burst in five places, and he's after every one of them. “No, you don't,” he's hissing. “No. *No*. Come back here. I have not *finished* with you.” ᴮᵉ
+
+Himeno's got her face down next to Mau's, and she's saying, “All right, all right, we've stopped. We've *stopped*, darling, look, it's over,” and she's hearing herself, and it's in her real voice. She's forgotten to whisper. ᴴⁱ ᴷᵒ
 
 She looks up, in an awful fright.
 
 The thing that barks has just met Pingtsi. It's telling her all about it. You couldn't have heard a fire engine.
 
-It takes him six minutes to leave off. They count every one.
+It takes Beru six minutes to bring him down. They count every one. And he puts Mau's head back on the pillow, as you'd put down a full glass; and he feels all round it, to be sure; and he nods.
+
+“He sleeps,” says Beru. “I would not wake him again today.” ᴮᵉ
 
 “We haven't done his *legs*,” says Kobeni, at last. She's quite hoarse. ᴷᵒ
 
@@ -223,13 +243,31 @@ There's his thumb. It's got as far as the side of that finger, the one that's po
 
 Ciel doesn't know. You'd hardly ever get her to admit it. She puts out her own hand, and rests it on his knuckle; it's about as big as a grain of rice.
 
-“I should leave Makima to find out about the finger by herself,” she says. “She will, you know.” ᶜ
+“*Now*, if you please,” says Beru. He's put out his hand, with the palm up. He's been extremely patient. “My lady has had that since six minutes past two.” ᴮᵉ
+
+So she gives it to him. She'd thought that it would hurt. It's just warm; it's like putting it in somebody's pocket. There's one small *tock*, and it's straight. She bends it. All that great hot thumping has gone off down a drain. There's a bruise, right round the back of her hand, where the fingers had been. It's coming up black. She's got the whole of him there; you could have told which was the thumb.
+
+“That will be gone directly,” says Beru. ᴮᵉ
+
+“No,” says Himeno. “Leave that one.” ᴴⁱ
+
+“My lady, it is *unsightly*.” ᴮᵉ
+
+“I know.” She's looking at it. She's turned her wrist over, to see where it meets. “It's only that it's the first thing he's got hold of since yesterday,” says Himeno. ᴴⁱ
+
+Beru doesn't say anything. He's got no eyelids, poor thing. He has to turn right round and look at the wall.
+
+“He will be very sorry for it,” he says, after a while. “When he hears.” ᴮᵉ
+
+“Yes,” says Himeno. “He'll be impossible.” She pulls down her sleeve. ᴴⁱ
 
 * * *
 
 They do his shirt. They've left one arm out of it, the stitched one, and done it up underneath. Kobeni combs his hair. She's got tears dripping off her chin on to the comb; she does him a parting. She says that her brother had always felt better with a parting.
 
 They open the window. Himeno has kicked the towels under the bed. There were five, and you wouldn't want to see them. She's had a look in the glass on the wardrobe. Her nose is like a lamp.
+
+Beru takes in his wings. It's like having the lights put up.
 
 She can feel it come. It's behind her. It's such a lovely slow warm quiet thing; and it stops dead, like somebody who's put their foot out for a stair.
 
@@ -249,17 +287,7 @@ She could have said. She thinks about it afterwards. She could have had somebody
 
 It's ten past three. She's on the balcony, on the upturned bucket, among the tomatoes. It's still a beautiful day.
 
-Beru had found her in the kitchen. He'd been looking for a cold place to put his head. He'd seen her hand; and he'd put out two of his own, without a word, with that green light coming on. It had guttered like a candle. He'd got a minute and a half left of his two.
-
-“Keep it for him,” she'd said. ᴴⁱ
-
-“Miss, it's only a small—” ᴮᵉ
-
-“Then you can't have the bit that it'd take, can you?” ᴴⁱ
-
-So he's done it with a chopstick. He's a lovely neat strapper. He's put it up against the next one, and bound the two together, with a strip off an apron. It's got an H on the end.
-
-She's got her cigarettes. She's got one in her mouth; and she's got the matches, and that's as far as she can go. She tries it with the box between her knees. She tries holding it under her chin. She's dropped four. The brown dog's come out after her, and he's sitting against her leg. He's watching each of them go down with great interest, between the bars.
+There's nothing the matter with her hand. It's perfectly all right. She's got one in her mouth, and she's got the matches, and she can't do it; it's shaking so much that she keeps on missing the box. She's dropped four. The brown dog's come out after her, and he's sitting against her leg. He's watching each of them go down with great interest, between the bars.
 
 She tips up her forehead.
 
@@ -279,8 +307,8 @@ Kobeni sits on the step. They've got one quilt, and it's from upstairs, and they
 
 “He'd have thought that there were people on it.” ᴷᵒ
 
-Himeno puts her arm round her. She's got to do it with the good one, and it means changing sides. There isn't a rule, out here. They've got the dogs. It's quite a long while before either of them needs to say anything.
+Himeno puts her arm round her. There isn't a rule, out here. They've got the dogs. It's quite a long while before either of them needs to say anything.
 
 “We did his *back*, though,” says Himeno. ᴴⁱ
 
-“We did,” says Kobeni. She sniffs. She thinks it over; and she sits up a bit straighter, underneath that arm, like somebody who's been told that she's passed. “We did all of his back. We can do his legs tomorrow. I'll ask Noise-san about knees.” ᴷᵒ
+“We did,” says Kobeni. She sniffs. She thinks it over; and she sits up a bit straighter, underneath that arm, like somebody who's been told that she's passed. “We did all of his back. And Beru-san *mended* it. We can do his legs tomorrow. I'll ask Noise-san about knees.” ᴷᵒ

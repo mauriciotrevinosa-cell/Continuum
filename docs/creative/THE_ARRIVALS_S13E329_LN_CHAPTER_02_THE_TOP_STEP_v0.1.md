@@ -383,7 +383,7 @@ She shows them how you do their ears. You fold it back, over your finger; you lo
 
 She's stopped. She'd thought that there was something, behind her. She's half turned her head.
 
-It's only the water. There's somebody wringing out a cloth.
+It's only Beru. He's put out his wings, all four, right round the end of the bed, like the curtains that they have in a hospital. They're like smoke with a light behind. There's somebody wringing out a cloth.
 
 “So that's four,” says Pingtsi, at once. She's counted. She'd be bound to. “There's four who've got somebody. And there's four that haven't?”
 
@@ -421,7 +421,7 @@ Makima's stopped, with the liver in her hand.
 
 She hadn't been thinking about him.
 
-She turns round so fast that she hurts her neck. He's there. He's on his side, with a pillow at his back. He's been washed. He's got his hair combed, and it's the wrong way. Himeno's got his hand, with all her fingers. Kobeni's doing up his cuff. They've got the window open, and it smells of soap.
+She turns round so fast that she hurts her neck. He's there. He's on his side, with a pillow at his back. The wings have gone in. He's been washed. He's got his hair combed, and it's the wrong way. Himeno's got his hand, with all her fingers. Kobeni's doing up his cuff. They've got the window open, and it smells of soap.
 
 “He's just the same,” says Himeno. She's said it quickly. She'll have had it in her neck. “He's thirty-eight. He's been as good as gold. You've been forty minutes.” ᴴⁱ
 

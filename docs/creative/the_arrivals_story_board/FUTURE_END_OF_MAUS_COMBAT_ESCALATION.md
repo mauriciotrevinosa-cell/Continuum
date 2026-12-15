@@ -152,3 +152,32 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - Ciel y Noise también llegan sin recuerdos, porque los repartieron igual que él. Las sombras sí recuerdan, como después del overwrite (S6E89).
 
 **Por confirmar:** quiénes son "los tres" (Claude leyó Mau, Ori y Fern).
+
+### Sexta ronda (mismo día; abierta)
+
+**Mauri:**
+
+> esto es si nos movemos con lo que propuse hoy
+
+(Sobre la regla de no más resets.)
+
+> si lo que haria es esto que mau maki yuta y asi aparezcan despues que ella regrese pero si metemos a mau que viva la vida con ellos tiene su amistad con gojo y shoko y el resto y esto peude mantener igual el mundo y cuando es concebida yuka mau no la recuerda durante ese tiempo y cuando lo avientan al futuro el recuerda yuta lo recuerda asi y solo nace un nuevo cmabio de quien era la persoan que se fue de la vida de nuestar fam y hasta maki y yuta pueden creer lo mismo y cuanod regresen despues de la muerte ahora todo hace sentido
+
+> ni de pedo es mamona si pero ama a frieren y nunca lo admite pero le aterra que un dia frieren no va a estar lo que yo haria es que sea un one off y le cueste algo a mau o que de plano casi lo mate entonces no es algo viable pero esto le da un final a frieren que aun va a perder gente pero unos hicieron lo imposible por llegar y quedarse ye sto combina lo de frieren y lo de continnum
+
+> si o que tengan uno que otro recuerdo de que nosie recuerda en no aventar todo al cuerpo pq se acuerda que casi meure una ves y asi
+
+> si pero lo haria con cuidado pq mau sacrifico su memoria y todo entonces puede ser que unas sombras se queden con mau osea beru lantern los 6 dragones y asi se pueden quedar con mau y el resto se reparten y que su memoria tal ves sea similar como a frieren ellos pueden recordar peleas historias epro no peuden recordar el otro amor o como se dio ya si
+
+**Dirección que sale de aquí (Mauri):**
+- **Modulo.** Mau vive años en la época de Gojo y Shoko sin envejecer y sin recordar a Yuka. Cuando ella es concebida, desaparece y sale en el futuro; ahí la recuerda. Para Yuta y Maki era la persona que un día se fue de la familia; cuando regresan después de su muerte, todo cobra sentido.
+- **Fern acepta.** Alargar la vida se hace una sola vez y casi mata a Mau. Frieren va a seguir perdiendo gente, pero unos hicieron lo imposible por quedarse.
+- **Ciel y Noise** conservan recuerdos sueltos. Noise se acuerda de no aventarle todo al cuerpo.
+- **Sombras.** Beru, Lantern y los seis dragones (Lantern es uno de ellos) se quedan con este Mau; las demás se reparten. Recuerdan peleas e historias, igual que Frieren, pero no el otro amor.
+
+**Propuesta de Claude (por discutir):**
+- Las dos llegadas son la misma escena: él se borra de la época de Gojo y cae en el piso de Yuka. Mau nunca la ve de niña.
+- Excepción para Frieren: ella sí recuerda lo del V63 (vio el anillo, le dijo "Go to your life, Mau") y decide no decirlo. Es lo que hizo Himmel: saber y callar.
+- Si Fern se queda y Stark no, esa es la pérdida que hace pesar la decisión. Falta que Mauri decida.
+
+**Por confirmar:** la diferencia de edad entre Tsurugi y Yuka. Si él es mayor, conoció a Mau de niño.

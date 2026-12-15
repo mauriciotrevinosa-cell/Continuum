@@ -815,5 +815,5 @@ Una **CT** es una técnica maldita, impresa en el cerebro. La **RCT** toma energ
 
 ## Regla de Mauri: no más resets (15 dic 2026)
 
-- Aplica al final de dos historias (abierto, ver FUTURE_END_OF_MAUS_COMBAT_ESCALATION.md). El reset del final es el último: "te pediria que no me dejes resetear mas". Después solo valen los sistemas propios de *Frieren*.
+- **Solo si nos vamos con el final propuesto el 15 dic** (Mauri: "esto es si nos movemos con lo que propuse hoy"). Aplica al final de dos historias (abierto, ver FUTURE_END_OF_MAUS_COMBAT_ESCALATION.md). El reset del final es el último: "te pediria que no me dejes resetear mas". Después solo valen los sistemas propios de *Frieren*.
 - Si aparece otro reset, línea nueva o borrado de memoria después de ese, recordárselo a Mauri antes de desarrollarlo. Lo ya planeado de Reality no cambia.

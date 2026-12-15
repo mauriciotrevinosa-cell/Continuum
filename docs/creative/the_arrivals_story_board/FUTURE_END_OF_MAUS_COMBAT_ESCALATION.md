@@ -70,3 +70,37 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - Mau llega después de la muerte de Himmel. Himmel regresó a su época, vivió su vida completa recordando la casa y no le dijo nada a Frieren. Las estatuas que dejó para que ella no estuviera sola ganan otro sentido. Cotejar con el manga antes de escribir.
 - Ori: si ya existe cuando Mau pierde la memoria, él y Frieren ya fueron pareja y no hay slow burn. Claude prefiere que Mau llegue solo, que el slow burn ocurra y que Ori nazca tarde, recordando.
 - Pendiente: cotejar en Tensura cómo funcionan las versiones múltiples de Rimuru; cotejar Modulo para las edades y quién vive.
+
+### Tercera ronda (mismo día; abierta)
+
+**Mauri:**
+
+> hasta el mometo que no se cumple o algo que el mundo cambio osea yuka puede ser despues de la pelea y en su vida el contrato con makima nunca sucdedio y el cuerpod e mau ya aguanta todo o se queda con solo unas partes una herramientas de el
+
+> si cualquier cosa se crean spin offs para seguir al vidas en cada lugar y son mini dando les su final por ejemplo mau fuerza a todos los gobiernos se hace una guerra el gana y el mundo vuelve  apermitir a los sorcers estar libres y mau con yuta mai maki y asi unen el clan gojo y el zenin y mau envejece aqui y el final es ellos descansando despues de una vida juntos de exploracion descubrir y de familia.
+> en el de makima como lo dejamos en raliry y son immortles y nucna se aburren
+> en tensura mau es un slime como rimuru junto a sus aventuras
+> otros tal ves no reciben un mau por ejemplo los apothecary diaries que mao mao agradece el tiempo ahi peor esta donde ella quiere estar
+> en bocchi puede ser que se vuelve su amanger y es mejor amigo de las 4 y anda con una de las grnades y aqui haria el mini cambio rem y ram no regresana  re zero haria que hiemno y su hermano y sus amigas de su historia sean canon en el de bocchi no afectaria en anda ninguna hisotria y rem y ram se vuelven humanos o pierde su poder y viven ahi con ellos
+> la s7 brujas tal ves se vana l mundo de frieren con dio y elmesia o al de tensura y ahi va subaru y emilia con puck me gusta mas al de  tensura y elmesia es diosa y asi
+> ashborn meure en paz como en solo leveling
+> jin woo y ellos regresan a su mundo pero la guerra nunca existe
+> ya si
+
+> [Himmel regresa recordando la casa y calla] y queda perfecto cuando frieren viajo al pasado
+
+> como que no sale fen y stark seguirimaos la hisotria de frieren beyonds a journey end solo con mau y cuando se rompa (hasta podriamso nerfear a mau o que tenga que poco a poco ir consiguiendo sus habilidades de vuelta y el mundo se adapte a el
+
+> yo tendria cuidado pq si el metmeos a una chamaca toda una vida seria tortura me gustaria ams que ella receurde cosas lantern que ella le puso el nombre y asi y tal ves podria ser de la edad de fern y se vuelven hermanas entocnes como frieren recuerda a mau y lo vivido ese amor ya esta solo ahora la que es himmel es ella y tiene que msotraselo a mau y cuando llegue el dia de visitar a heindal son tres los que llegan y ori puede ser uno o dos yrs mas chica que fern y amntenmos la perosnalidad de fern pero ori sigue siendo la caotica y todo y fern se deja lelvar por ori y asi crecen
+
+**Dirección que sale de aquí (Mauri):** Ori ya existe y llega con ellos a ver a Heiter, uno o dos años menor que Fern; crecen como hermanas. Ori recuerda cosas sueltas, no una vida entera. Frieren recuerda a Mau y lo quiere; ahora ella está en el lugar de Himmel. Mau recupera habilidades poco a poco. Se sigue la historia de *Frieren*, con Fern y Stark.
+
+**Propuesta de Claude (por discutir):**
+- Retira su objeción sobre Ori: el slow burn es de Mau, que no recuerda; Frieren espera.
+- La Frieren que recuerda es la de la línea original, la de V63 #25–26: "Was it false?", "Then there's something I still get to find out", "Go to your life, Mau". Ahí Mau prometió "I won't forget". Como esta vez DIO no le subió nada, por fin se sabe que su amor era suyo.
+- El fragmento de Modulo conserva unas cuantas herramientas y envejece. La guerra la ganan como clan, no Mau solo contra todos los gobiernos.
+- Que no todos queden perfectos: Maomao sin Mau es el modelo, y al menos una promesa debería quedar sin cumplir.
+- Los mini finales van entre la primera historia y la segunda; Frieren va al último.
+- Límites de Claude: no escribe el romance con Yuka, ni pareja con ninguna de las cuatro de Kessoku (menores). Una adulta de su mundo (Kikuri, por ejemplo) sí.
+
+**Por confirmar:** "hiemno y su hermano y sus amigas" se leyó como Umaru, Taihei y sus amigas (Himouto). A dónde van Satella y las brujas con Subaru y Emilia: Mauri prefiere Tensura. Cotejar en el manga el viaje de Frieren al pasado, la visita a Heiter y la edad de Fern. Cómo envejece Ori.

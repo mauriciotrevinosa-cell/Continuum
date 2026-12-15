@@ -173,3 +173,14 @@ Canon de base: Satella ya es cercana a Mau. Su "I love you" se lo paró porque s
   - El espejo: si se lo borra, que Ori crezca con un hueco del tamaño de una persona, igual al que Mau trae de la casa en Reality. Le pasa el mismo hueco que carga él.
   - Riesgo: es la decisión que más puede hacer que los lectores que aman a Ori dejen de perdonar a Mau.
 
+
+## Qué pasa al regresar (plática del 15 dic 2026; abierto, nada decidido)
+- **Reality no se toca (Mauri).** "no vamos a tocar el plan que ya teniamos de relaity me referia mas cuando regresemos [...] reality me gusta que este rretorcido y es lo opuesto de lo que llevamos y en si ya lelvamos un buen ritmo y cada ves se ve donde es el final de esta historia". Sigue en pie todo lo acordado, incluido lo de Quanxi y las cuatro.
+- **La preocupación de Mauri.** Quiere darles un verdadero final a Yuka y a Makima y no sabe cómo queda Makima al regresar. Siente que cada vez que algo se complica deja el hilo jalándose, y que otro salto al inicio (Mau con su memoria, Ciel, Noise) sería caer en un bucle.
+- *Propuesta de Claude (por discutir):*
+  - Ningún reinicio después de Reality. La Copa existe como tentación: Makima puede usarla y decide no hacerlo. Ese es su cierre como Control Devil.
+  - El secreto sí, pero con fecha de caducidad. Mau lo esconde un tramo, Satella nota la pared y al final él lo cuenta.
+  - Mau extraña a una Makima que vive en el cuarto de al lado y no recuerda. Es el espejo de lo que vivió con Frieren y Ori en V36.
+  - No decide por ella: le pregunta si quiere saber. Yuka también habla y decide por su cuenta.
+  - Al final, la casa escoge (regresar, quedarse o seguirlo), como ya estaba anotado arriba.
+  - Claude no escribe ni recomienda a Yuka como pareja; esa parte la decide Mauri.

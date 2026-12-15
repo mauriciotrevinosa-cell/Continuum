@@ -157,7 +157,13 @@ There were three thousand people behind those ropes. They'd all seen what he was
 
 He would. He could see a man in Niigata who'd lost his dog. They all look at him. He's got two round bits of night on his face, and a smear of something on his chin. He's got three socks on.
 
-“Not till he's better,” says Makima. “It'll keep. It's only little.” She's got hold of Himeno's hand, with the bruise on. It's going yellow. She turns it over, and she puts her mouth on the place, quite hard, as if it was something that she was posting. “You're not to go by there on your own again,” says Makima. ᴹᵏ
+“Not till he's better,” says Makima. “It's only little.” ᴹᵏ
+
+“It won't stop little,” says Himeno. “They don't get any smaller. He said so. They only go the other way.” ᴴⁱ
+
+Nobody cares for that. You can see each of them thinking about it. There were all those people, with their watches, going round.
+
+Makima's got hold of Himeno's hand, with the bruise on. It's going yellow. She turns it over, and she puts her mouth on the place, quite hard, as if it was something that she was posting. “You're not to go by there on your own again,” says Makima. ᴹᵏ
 
 “Is that an order?” ᴴⁱ
 

@@ -133,7 +133,7 @@ They've got eight cars in there, and a drain. Nobody comes. After a time Arai wi
 
 “She told me on Friday,” he says. “She was so nice about it. She'd worked out what to say, you could tell, she'd got it in order. I thought, *somebody's been good to her.* I'd wanted it to be me.” He's turning over the gauge. “But I'd wanted it to be *somebody*. I want you to know that. I wanted that first.” ᴬʳᵃⁱ
 
-“I know you did,” says Mau. He can feel it in his fist. It's getting smaller. It's still saying its piece. ᴹ
+“I know you did,” says Mau. He's got his fist on his knee. It's still in there, with its ten fingers, saying its piece. Arai's said it all out loud, now; and it hasn't made the least bit of difference to it. ᴹ
 
 There are some shoes, on the stairs. They go *tick*. They stop on the last one.
 
@@ -156,6 +156,10 @@ Mau has got up. They don't notice. He's on the second flight by the time that he
 “Yes,” says Kobeni. ᴷᵒ
 
 “That's all right, then,” says Arai. It's quite a different *all right*. It's got its coat off. ᴬʳᵃⁱ
+
+Mau's stopped, on the stairs. He opens his hand, about an inch. He looks.
+
+*It's fine,* it tells him. It's as big as a sparrow. It's exactly as big as it was.
 
 * * *
 
@@ -211,9 +215,19 @@ She slides down off his knee. She stands at the edge of the desk, with her arms 
 
 “Only Himeno. In the whole world.” She opens a drawer. She gets out a new folder, a clean one, and a pen. She thinks for a bit, with her tongue in her cheek. She writes on the front of it, in that small square hand. It says *OTHER*. “Well,” says Makima, “somebody had better start a file.” ᴹᵏ
 
-He turns the cup over. It's tiny, now. It's about like a bean. It's sitting there in the middle of the blotter with its knees up. It looks at the pair of them, with no eyes, and its smile's got very tired.
+“But he's *better*,” says Makima. She's bending down again. She's got one eye shut, as though that might help. “He's down there with a rice ball, I can hear him. He's laughing. Why hasn't it gone?” ᴹᵏ
 
-*It's fine*, it says. You can hardly hear it.
+“It isn't his any more,” says Mau. “It came out of him, and it got up. After that it's just itself. He could be happy for the rest of his life, and it'd still be sitting there.” He's turning the cup, a little, with his finger. “They don't go back. They never get any smaller. They only go the other way; if there were a lot of people going about saying that they're fine, and they weren't, then it'd have that. It'd have all of it. It wouldn't matter who they were.” ᴹ
+
+She thinks about that. She looks out of the window. There are four million people, hanging on by one hand.
+
+“How big?” says Makima. ᴹᵏ
+
+“I've seen one that did a town,” says Mau. ᴹ
+
+He turns the cup over. It's sitting there, in the middle of the blotter, with its knees up. It's about as big as a sparrow. It looks at the pair of them, with no eyes, and smiles as hard as it can go.
+
+*It's fine*, it says. *It's fine. It's really fine.*
 
 “I know,” says Mau. “You can stop.” ᴹ
 

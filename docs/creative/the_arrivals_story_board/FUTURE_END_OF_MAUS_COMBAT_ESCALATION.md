@@ -181,3 +181,24 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - Si Fern se queda y Stark no, esa es la pérdida que hace pesar la decisión. Falta que Mauri decida.
 
 **Por confirmar:** la diferencia de edad entre Tsurugi y Yuka. Si él es mayor, conoció a Mau de niño.
+
+### Séptima ronda (mismo día; abierta)
+
+**Mauri:**
+
+> si osea en ves de tener un ejercito tal ves el ejercito se fue a tensura otros con makima y asi y la diferencia es que tal ves en el mundo de frieren mau ya no puede levantar a nuevos solo puede reconstruirlos con su mana asi le damos un nerf y tmb hacemos su bag mas chico pero manteniendo ciertas cosas
+
+> no porque eso fue por el fall devil nucna regresa en si al pasado solo lo hizo ir a su mayor regret entonces nunca supimos is fue algo inventado y yo me inclino por eso
+
+> si s me fue stark el unico pedod e esto es que si tienen hijos nuevos o algo se moririan o pq se hizo el cmabio ellos tambien durarian mas tiempo?
+
+**Dirección que sale de aquí (Mauri):**
+- En el mundo de Frieren, Mau no levanta sombras nuevas; solo reconstruye las que tiene, con su maná. El ejército se reparte entre Tensura, Makima y los demás. Su bag es más chico.
+- Frieren no recuerda lo del V63. Mauri se inclina por que el Falling Devil lo inventó a partir de su mayor arrepentimiento. Se descarta la excepción que propuso Claude.
+- Stark entra en el único intento.
+
+**Dato para no contradecirnos:** Mau volvió de ahí con un papel físico de la otra Ori (S10E31 CH02). La Ori actual lo abrió y se lo quedó (S11E73 CH01). Se puede dejar ambiguo: el papel existe y nadie sabe explicarlo. No se cambian capítulos.
+
+**Propuesta de Claude (por discutir):**
+- El cambio no es vida eterna: les detiene el reloj unos cien años, hasta la promesa del árbol, y luego vuelve a andar. No se hereda. Fern y Stark tienen a sus hijos cuando el tiempo ya corre, así que los hijos los sobreviven de forma natural. Frieren los conoce cien años y aun así un día los despide.
+- Ori dibuja de memoria muscular el mismo dibujo de ese papel (Kaisel y la casa vista desde el lado equivocado del árbol) sin saber de dónde le sale.

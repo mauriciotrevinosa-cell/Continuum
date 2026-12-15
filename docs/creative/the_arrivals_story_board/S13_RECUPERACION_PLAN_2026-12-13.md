@@ -103,6 +103,11 @@ Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ike
 
 Es una **cursed womb**. Cumple tres formas de crecer a la vez: miles de personas con lo mismo y calladas, un lugar al que nadie quiere entrar, y lo que soltó Mau ahí. En el #91 todavía no tiene cara y está hecha bolita. Se ve crecer poco a poco en el slice of life; **falta decidir qué la hace salir** (en JJK, un golpe emocional).
 
+**Cuidado con el canon (Mauri: "asegurate de no romper canon ni nada por querer meterlo"):**
+- En JJK (cap. 5 y 6) a la cursed womb del reformatorio **la vio gente sin energía maldita**. Si la de Ikebukuro llega a ese nivel, no se puede escribir que solo Himeno la ve; eso vale nada más mientras es chica. Hay que decidirlo antes de que salga.
+- No meterla a fuerza en un día que no la pide. Una mención corta o nada.
+- Himeno solo la ve: no gana poderes ni la exorciza sola sin algo con energía de Mau.
+
 ## Por decidir
 
 Nada pendiente del borrado. **Escrito:** #82 (sáb 20, noche), #83, #84 y #85 (dom 21), #86, #87 y #88 (lun 22). En el #88 va la idea de Mauri: "puede que beru comience a contar historias de mau y el y mau no esta para defenderse y minimizarlo [...] que para el esto es un martes que el tiempo que el ah estado aqui ah sido paraiso" (basado en S5E49 y S5E55; Beru no recuerda a nadie más ahí, solo un hueco). Pedido de Mauri para todo el tramo: "que se muestre todo osea como sufren kobeni y himeno tmb como ayudan a mau a banarse y siente que lo meuven y le duele y se tienen que detener ciel y noise ayudando a explciar". Escrito también #89 y #90 (mar 23). Escrito #91 (mié 24), #92 (jue 25) y #93 (vie 26). Sigue: sáb 27, abre los ojos. En el #93 Mau contesta "'m here" dormido; la plática de la culpa, ya despierto, sigue pendiente para lun 29 o mar 30. Ideas de Claude en esos dos, por ver si le gustan a Mauri: el link se cierra porque Makima lo pide (Mauri: "que makima lo pida que lo cierre"); la silla para llorar; no hay taladro que le entre; Makima manda a Kishibe a manejar; Quanxi deja dicho cómo cuidar a cada una.

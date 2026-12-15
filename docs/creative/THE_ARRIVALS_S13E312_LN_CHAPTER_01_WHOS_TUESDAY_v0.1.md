@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 48
 **Source episode:** S13E312
-**Continuity state:** Tuesday 9 September, day one hundred and ninety-eight, from five in the morning to five in the afternoon. The morning after the fan. It's cooler; Makima has let go of him in the night and is very cross about it. He looks for his name, and finds it, in the kitchen. Kobeni comes down for the rice, sees that they're busy, and sits by the table leg with the dogs until she's told. Himeno wants her cigarettes, and stays on the other side of the door. Breakfast for four. He tells them what's in the phone box, and whose voice it's got. Himeno wants to go and see it, and Makima says that they'll all go, at six. In the office Makima discovers that Arai has Mondays and Himeno has this evening, and wants to know who's got Tuesday. The green sofa is for emergencies; it says so on the form.
+**Continuity state:** Tuesday 9 September, day one hundred and ninety-eight, from five in the morning to five in the afternoon. The morning after the fan. It's cooler; Makima has let go of him in the night and is very cross about it. He looks for his name, and finds it, in the kitchen. Kobeni comes down for the rice, sees that they're busy, and sits by the table leg with the dogs until she's told. Himeno wants her cigarettes, and stays on the other side of the door. Breakfast for four. He tells them what's in the phone box, and whose voice it's got. Mau's going to see to it, and Himeno wants to be there when it goes; and Makima says that they'll all go, at six. In the office Makima discovers that Arai has Mondays and Himeno has this evening, and wants to know who's got Tuesday. The green sofa is for emergencies; it says so on the form.
 
 *When: Tuesday, September 9, 1997. The bedroom, the kitchen, the car, and the third floor. It rained a little before dawn.*
 
@@ -191,7 +191,7 @@ They all stop. It's a funny thing to see it go round a table. Makima has had it 
 
 He sees it go into her. She's got the cup halfway. She puts it down, rather carefully, as you'd put down something that might go off.
 
-“It isn't like Arai's. Nobody's made it by themselves,” he says. “There are four hundred people in that street, and they've all been going round by the other side. It's three weeks. They go home, and nobody mentions it; and it's all been going in there, the whole lot, like rain down a drain. It's quite big. It'd eat anybody who went in. It can't get out, yet; it hasn't found that there's a door.” He'd sooner not do the next bit. “It had to start from something. I think that it got hold of what was left on the line. It's got your voice.” ᴹ
+“It isn't like Arai's. Nobody's made it by themselves,” he says. “There are four hundred people in that street, and they've all been going round by the other side. It's three weeks. They go home, and nobody mentions it; and it's all been going in there, the whole lot, like rain down a drain. It's quite big. It'd eat anybody who went in. They stop where they started, as a rule, until they've got big enough to want something.” He'd sooner not do the next bit. “It had to start from something. I think that it got hold of what was left on the line. It's got your voice.” ᴹ
 
 “*My* voice,” says Himeno. ᴴⁱ
 
@@ -201,11 +201,13 @@ It's so quiet. Kobeni has got hold of Himeno's sleeve, in two fingers. She's jus
 
 “Did you do something to it?” says Himeno. ᴴⁱ
 
-“I've put somebody across the road. Nobody can get in there. I could go and do it now. It'd take about as long as it takes to say so.” He turns his cup round. “I thought that I'd better ask. It's yours.” ᴹ
+“I've put somebody across the road. Nobody can get in there. I'm going to go and do it today. It'll take about as long as it takes to say so.” He turns his cup round. “I could have done it last night. I thought that you ought to know that it was there, first. It's got your *voice*.” ᴹ
 
 Himeno looks out of the window. She's rubbing the left eye with the heel of her hand. There's a joke there; he sees it go by; she lets it.
 
-“I walk the long way too,” she says. “I've been doing it since they took the tent down. I go by the *school*. I told myself it was for the exercise.” She breathes in, and it catches. “I'd like to see it. I don't want to. I'd like to have done it. Would you come with me?” ᴴⁱ
+“I walk the long way too,” she says. “I've been doing it since they took the tent down. I go by the *school*. I told myself it was for the exercise.” She breathes in, and it catches. “I'd like to be there. I don't want to see it. I'd like to see it *gone*. Could I come with you?” ᴴⁱ
+
+“You can come and stand by me,” says Mau. “You're not to go near it.” ᴹ
 
 “We'll all go,” says Makima. ᴹᵏ
 

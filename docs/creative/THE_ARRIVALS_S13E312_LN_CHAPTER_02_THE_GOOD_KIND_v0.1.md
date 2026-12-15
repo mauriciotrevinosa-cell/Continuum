@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 49
 **Source episode:** S13E312
-**Continuity state:** Tuesday 9 September, day one hundred and ninety-eight, from six in the evening to past one. The four of them go to Asagaya. Two of them can see what's in the phone box and two can't; Makima borrows Mau's eyes, and Kobeni holds her hand. He's put something in Himeno's ten-yen coin. She goes in by herself. It isn't any good talking to it; it only gets bigger. So she pays for the call, and hangs up on it. After that she buys the chocolate. At home Kobeni's been so good that Makima, who's got papers to finish, asks what she'd like to do with Mau. She says that she doesn't need anything. Then she thinks of something. There's a rule, afterwards, and it goes up on the refrigerator: nobody goes to sleep like that but Makima. She goes to sleep like that.
+**Continuity state:** Tuesday 9 September, day one hundred and ninety-eight, from six in the evening to past one. The four of them go to Asagaya, to see a curse off. Himeno isn't to go near it, and Mau does it from over the road. It's only that it's got her voice, and she's heard it. She can't get her breath, after that, unless she's got her ear on him, and unless he doesn't move. So he doesn't. There's some chocolate. Later on Kobeni's been so good that Makima, who's got papers to finish, asks what she'd like to do with Mau. She says that she doesn't need anything. Then she thinks of something. There's a rule, afterwards, and it goes up on the refrigerator: nobody goes to sleep like that but Makima. She goes to sleep like that.
 
 *When: Tuesday, September 9, 1997. Himeno's street in Asagaya, and the flat. It's a fine evening.*
 
@@ -15,165 +15,187 @@ It's the same light as it was that night.
 
 It's a quarter past six, and the four of them have come from work to Himeno's street. The sun's just going down behind the bathhouse, and the whole street's turned that grey sort of gold. There's somebody's supper on. It's a nice street. You'd want to live there. There's a woman with a pushchair, coming along by the wall; and she gets as far as the corner, and crosses over. She doesn't look as though she'd noticed that she had.
 
-They've stopped outside the tobacconist's. They're in a row: there's Makima in her black suit, and Kobeni with her three combs in, and Mau in his dark glasses. And there's Himeno. She's got the hat on. She's wearing her summer dress, with a cardigan, and she's got her purse. She hadn't said why she wanted to go home and change first.
+They've stopped outside the tobacconist's. They're in a row: there's Makima in her black suit, and Kobeni with her three combs in, and Mau in his dark glasses. And there's Himeno. She's got the hat on. She's wearing her summer dress, with a cardigan, and she's got her purse. She's had hold of Mau's sleeve since they got out of the car.
 
 They're all looking at the phone box, over the road.
 
 “I can't see anything,” says Kobeni. “It's just a telephone.” ᴷᵒ
 
-“I can't, either,” says Makima. “It's a swindle.” She's got Mau by the arm. She shuts her eyes, to see better. He feels her come in, and look out; and she stops breathing. ᴹᵏ
+“I can't, either,” says Makima. “It's a swindle.” She's got his other arm. She shuts her eyes, to see better. He feels her come in, and look out; and her eyebrows go up. “Oh,” says Makima, with interest. “It's *much* bigger than Arai's.” ᴹᵏ
 
 It's bigger than it was last night.
 
-It's filled the whole box. It's grey, and wet, and it's got too many elbows. It's pressed up against the panes on all four sides, so that there are bits of it gone flat and white, like a cheek on a window. Down one side there's a lot of small hands. They're holding handkerchiefs, and shopping bags, they've got each other by the fingers. They're all turned to face the wall. It's got the neck bent over along the top. It hasn't got anything on the end of it. The receiver's floating there, right in the middle, where you'd have a face.
+It's filled the whole box. It's grey, and wet, and it's got too many elbows. It's pressed up against the panes on all four sides, so that there are bits of it gone flat and white, like a cheek on a window. Down one side there's a lot of small hands. They're holding handkerchiefs, and shopping bags. It's got the neck bent over along the top. It hasn't got anything on the end of it but a hole. There are teeth in there. It's smelled that there's somebody on the pavement; and all of the hands have turned round.
 
-“*Is he there?*” it says. ᴴⁱ
+“Stop here,” says Mau to Himeno. ᴹ
 
-“Oh, that's *me*,” says Himeno. She's gone the colour of candle wax. “That's exactly how I said it. I sound about *twelve*.” ᴴⁱ
+He isn't going to make a thing of it. He's not taken his hand out of his pocket. He's only got to think where he wants the edges.
 
-Makima's hand has tightened. She remembers. She'd been at the other end of that telephone.
-
-“What's it saying?” whispers Kobeni. She can't see, and she can't hear; she's only got the three of their faces to go by. It's the worst seat in the house. She's holding on to Makima's other hand, with both of hers. ᴷᵒ
-
-“It's asking if Mau's at home,” says Makima. ᴹᵏ
-
-* * *
-
-“Have you got your coin?” says Mau. ᴹ
-
-She hadn't told anybody about that. She looks at him; and then she opens up her hand. It's stuck there, it's left a ring on her palm.
-
-He takes it. It's only a brown ten-yen piece. It's got a temple on the one side, with steps. He shuts it up in his fist, and holds it there for as long as it would take you to warm an egg. She's watching between his fingers with the left eye. There's a light in there. It's blue. It's so blue that it makes a noise.
-
-“It's only made out of what it's made out of,” says Mau. “You can't hit one with a chair. You've got to have some of the same.” He turns her hand over. He puts the coin in the middle of it. It's cold now, and it's heavier than it ought to be, it tugs a bit, like a dog that's seen somebody. “It'll know what to do. You've just got to put it in the slot.” ᴹ
-
-“And then what?” ᴴⁱ
-
-“Then you hang up.” ᴹ
-
-She lets out a breath. It's nearly a laugh.
-
-“That was the part I couldn't do,” says Himeno. “I was all right with the talking.” ᴴⁱ
-
-“It isn't you, in there,” says Mau. He doesn't generally go on about things. He's got hold of her wrist. “It's got your voice, and it'll say anything. It doesn't know what it's saying. It's like when a parrot's got hold of a word. You can't be nice to it. You can't cheer it up; it isn't sad. It's only *hungry*. If you're frightened then it'll have that as well. It'll have all it can get.” He looks at the box. “It's going to try to eat you.” ᴹ
-
-“Can it?” ᴴⁱ
-
-“No.” There's an inch of nothing, all round her, as thin as a breath. He's had it on her since they left the office. “It can have a go at that. It'll feel as if it could. I just wanted you to know, before you said that you would.” ᴹ
-
-She doesn't go. She stands there, with her toes at the edge of the kerb. She looks at the hat that Makima's holding; she hadn't noticed that she'd taken it off. Something very tall has stood up, along the pavement, at her heels. It's got its hand on its sword.
-
-“Will you be there?” she says. It isn't to the shadow. ᴴⁱ
-
-“I'm there already,” says Mau. He isn't being clever. “I was then.” ᴹ
-
-* * *
-
-It's thirty-one steps to the phone box.
-
-Himeno counts them. It smells of soap; it's the grating. She can feel it, from about halfway: it isn't cold, it's *low*. It's like when you go down into the sea, and it gets to your stomach. It's got all of them in there, it's got the man from the corner with the bad leg, and the two sisters. They'd all heard. They'd turned the television up. She'd seen Mrs. Ueda's curtain go.
-
-She'd never held it against them. She'd have turned up hers.
-
-She puts her hand on the door. That's where the woman had put hers, that night, with a needle in it. She'd had a nice clean cuff, and she'd smiled. And then Beru had stood up behind her. Himeno had shut her eyes.
-
-She's got them open now, the two of them. She pulls.
-
-It's all soft. It gives. It squeaks, all up the glass, and she gets herself in sideways, with her purse held up against her chest, and the door swings to behind her. It's right up against her. It's all down the one side of her like a wet coat. The little hands have turned round.
-
-The receiver's about a foot from her nose.
-
-“*There's two people on the corner of my street,*” it says. It's all in a rush; she's trying to be quiet. “*I know what you said. I know that it's the weekend.*” ᴴⁱ
-
-“All right,” says Himeno. “All right, I'm here.” She'd had it all worked out. She'd been at it since lunch, behind a file. She'd thought that if there was only somebody who'd *answered*. “It's me. You can stop now. I got home.” ᴴⁱ
+And it opens, over the road.
 
 “*There's two people on the corner of my street,*” it says. ᴴⁱ
 
-“I know there are. They've gone. There was a—” ᴴⁱ
+It's quite loud. It's in a rush. It's somebody who's trying to be quiet.
 
-“*I know that it's the weekend.*” ᴴⁱ
+“*I only came out for cigarettes,*” it says. “*She's coming over. What do I do? Mau, what do I*—” ᴴⁱ
 
-It isn't listening. It hasn't got anything to do it with. It's just her own voice, going round; and the hands have found her. They don't pat. They've got her by the sleeve, and the hair, and they're pulling. There's an inch that they can't get through, and they're going at it like fingers at a tin. She can't smell the soap any more. The neck's coming down. It bends, and bends, and it opens, right at the end, where it stops; it's all red in there, and it goes a long way back, and it's got *teeth*. It comes down over the top of her head like a sack.
+He crooks one finger.
 
-It shuts. It's dark.
+There isn't a sound. It's got three lines on it, as fine as a hair; they go from the one corner of the box to the other, and they don't so much as mark the glass. It stays as it was, for about as long as you'd blink. And then it's in four pieces. They slide. It's got its mouth open yet. It goes *boof*, like somebody beating a rug; and there's only smoke. It's black, and it's thick, and it goes round and round in there with nowhere to go to. It finds the gap at the top of the door. It comes out in a string, and it goes up over the roof of the bathhouse, and the wind has it.
 
-“*She's coming over,*” it says, in a tiny voice, from all round her. “*What do I do?*” ᴴⁱ
+The receiver's come off. It's swinging, on its wire.
 
-And she's back there. She's got her hand on this same glass. There's a nice clean cuff, and a needle. She can't find her breath. She'd had that in her mouth for three weeks, she'd be cleaning her teeth, *what do I do, what do I do*; and she feels the thing *swallow*. It likes that. It's getting bigger. There's a crack gone up the door, with a noise like a pistol; there's the panes creaking. There's another one gone. It's having it out of her like somebody drinking through a straw.
+“There,” says Mau. ᴹ
 
-There's a thump, on the roof. That'll be Igris. She's only got to shout.
+“Is that *it?*” says Makima. She's opened her eyes. She sounds a bit let down. “I'd brought the folder.” ᴹᵏ
 
-*It isn't sad,* he'd said. *It's only hungry.*
+There's a boy, with a satchel. He's come along by the bathhouse wall, kicking a can; he's got to the corner where they cross. He looks over the road, and he looks in front of him. He keeps straight on. He goes right by it. He gives the door a bit of a bang with his hand, as he passes, just for the noise.
 
-There's a bit of a light. It's coming up between her fingers. It's blue. It shows her the inside of its mouth; and it shows her the glass, on the other side of that, gone as black as a looking glass. There's a woman in it. She's got her hair all over the place. She's got a cardigan on, and her purse held up in front of her. She looks about twelve.
+“It's gone,” says Kobeni. She hadn't seen a thing. She's seen the boy. “Himeno-senpai, it's *gone!* He went right past!” ᴷᵒ
 
-*Oh,* thinks Himeno. *It's you that wanted telling.*
+Himeno doesn't say anything.
 
-“You did it all right,” she says. She isn't talking to it. She's looking straight past its teeth. “You went and found a telephone. You had the right *money*. It wasn't your fault that she came over.” ᴴⁱ
-
-“*What do I do?*” it says. “*What do I do? What do I do? What do I—*” ᴴⁱ
-
-“He'd sent somebody before you'd even found your purse.” It's running down her face. She's nearly got her breath. “He was looking the whole time. He's *always* bloody looking. You can stop going round by the school.” ᴴⁱ
-
-It doesn't care for it. There isn't anything in that to eat. It shakes her, it's got her by the whole head, it's worrying her like a rag; and she's got one arm, and she's got it out, in front of her, along the cold steel, feeling. There's the hook. There's the slot. The coin's pulling so hard that it stings.
-
-“And as for *you*,” says Himeno. ᴴⁱ
-
-She shoves it in with her thumb.
-
-It doesn't clink. It goes *ting*; it's like a glass being struck, it's very pure, and it goes on. There's a blue thread, behind that steel plate, going down, and down, much further than there's any telephone to go. And every one of those voices stops, in the middle of a word. All of the hands have let go. It's trying to get its mouth off her. It's got its back against the glass, it's scrabbling; it wants to get *out*. It can't find the door.
-
-It screams. It isn't her voice at all. It never had been. It's like a drain.
-
-She takes hold of the receiver. It's only plastic. She puts it back on the hook. She doesn't do it carefully. She does it as you'd do it to somebody who'd rung up in the middle of the night, and breathed.
-
-“*Wrong number*,” says Himeno. ᴴⁱ
-
-It comes to bits. It goes all at once, from the hands up, every elbow of it; it's just smoke. It's as thick as a chimney, for about as long as you'd hold your breath. It finds the gap at the top of the door, and it goes out there, and up over the bathhouse. There's nothing left on her at all. Her cardigan's dry.
-
-It's a telephone box. It smells of soap. There's some glass on the floor.
+Mau had felt it, before he'd put his finger down. It's that hand on his sleeve. It had gone as stiff as wire.
 
 * * *
 
-From across the road, it's not a lot to look at.
+She'd thought that she'd be all right if it was gone.
 
-There was a woman in a telephone box. All the lights in the street had gone up, and then down again; two of the panes went, and somebody's dog barked. And now she's standing there with her forehead on the glass.
+She'd worked it out, all afternoon, behind a file. She'd stand there, and he'd do it, and she'd say something funny. She'd had it ready. It was about the bill.
 
-It had been different, if you'd got his eyes. Makima's nails have gone right through his sleeve. “It's got her *head*,” she'd said. “It's getting bigger! It's having it *off* her, I can feel it go, Mau, get her out!” And he'd had his hand up. He'd had it up the whole time, with two fingers a bit apart. He'd been as white as a sheet. “She's all right,” he'd said. “Wait. She's got her arm free. *Wait*—” ᴹᵏ ᴹ
+It had said *Mau*. She'd not told anybody that. What she'd been saying into the telephone was *Makima-san*, over and over. The other had only been in her head, underneath, with that clean white cuff on the far side of the glass. It had said it in her own voice. It had sounded about twelve.
 
-“It's gone,” says Makima. She's got her eyes open. She hasn't let go of anybody. Her face is wet. She hasn't noticed. “She told it that it had got the wrong *number*.” ᴹᵏ
+“I'm fine,” says Himeno. It's got no breath on it. “It's very, I'm just. I can't—” ᴴⁱ
 
-Kobeni doesn't ask. She's been watching the pavement. There's a boy, with a satchel. He's come along by the bathhouse wall, kicking a can; he's got to the corner where they cross. He looks over the road, and he looks in front of him. He keeps straight on. He goes right by it. He gives the door a bit of a bang with his hand, as he passes, just for the noise.
+Her hat's come off. She's got her hand up at her chest, and she's pulling at the front of her dress, as though there was something in there that had shut. She's looking at the door of that box. It's only a telephone box. Her mouth's open, and it's going in, it keeps on going in, in little sips; and it isn't coming out.
 
-Himeno comes out. She's holding on to the frame.
+“Himeno,” says Mau. ᴹ
 
-She's got a bit of glass in her hair. She's shaking from head to foot.
+He's got her. She'd begun to go down, and he's gone down with her. He's sitting on the kerb, outside a tobacconist's, with his feet in the gutter; he's got her in his lap, all anyhow, like something that he'd caught. He takes hold of her hand. It's shut tight. There's something in it. He puts it flat on his chest, under his coat, and he puts his own on top.
 
-“*Well?*” she shouts, across the whole street. “Did you *see?* I hung *up* on it!” ᴴⁱ
+“There's nothing the matter,” he tells her. “You've gone and breathed in too many times. You've only got to let some go. Do it when I do. It's just that. I'll go first.” ᴹ
 
-And Mau's grinning. He's got both of his hands up over his head, as you would for somebody who'd come in first. Kobeni goes over the road like a shot off a shovel; she gets her round the middle, with her head down, and they nearly go in at the greengrocer's.
+He lets out a breath. He does it slowly, and right down. She can feel it go, under her hand. She can't do it. She shakes her head. She's got her eyes on him, and they're enormous.
 
-Makima crosses after the others. She waits till the lights are with her. She's carrying a hat. She stands in front of Himeno, and looks her over, from the top down, for damage. She puts the hat on her, and pulls it straight.
+“That's all right,” says Mau. “I've got plenty. I'll do another.” ᴹ
 
-“You're in the file,” says Makima. “You're the only name on the *front*.” ᴹᵏ
+He does another. He does another. There's a woman with a pushchair, who's had to go round them. Kobeni has knelt down on the pavement, and got hold of Himeno's foot, in its sandal; she doesn't say anything, she just holds on to it. And Makima's standing over the three of them, in her black suit, with her back to the street. She's put up her umbrella. It isn't raining. It's only that nobody can see in.
 
-There's an old woman on a doorstep. It's Mrs. Ueda. She's got a watering can.
+It's about the ninth. It goes out of her with a whoop. It comes in again, on a great hook of a sob; and then she's crying. She's got two fistfuls of his shirt, and her face in his neck, and it's coming up from her *shoes*.
 
-“Himeno-chan,” says the old woman. She's having a good deal of difficulty. “We ought to have come out. We heard you. I've been meaning to say.”
+“I know,” says Mau. “I've got you. I know.” ᴹ
 
-“I know,” says Himeno. “It's all right. I'd have stopped in, too.” She wipes her nose along her cardigan. “Is that shop open? The one with the chocolate?” ᴴⁱ
+“I said your *name*,” says Himeno. “I was in there, and I, it was *Makima* that I'd rung up. And I was asking you what to *do*—” ᴴⁱ
+
+“I heard you,” says Mau. ᴹ
+
+She stops. She's got the hiccups.
+
+“You didn't say it out loud. I was looking at you, though. I'd been looking since you got to the corner. I'd sent Beru before she'd put her foot off the kerb.” He's got his cheek on the top of her head. He isn't being comforting. He's just telling her what there was. “You thought that you'd got it wrong. I was there, and you didn't. You saw them, and you went where there was a light on, and you shut the door. You rang somebody up. You had the right *money*. I've known a lot of people who'd have run. There wasn't one thing that you should have done and you hadn't.” ᴹ
+
+“I shut my eyes,” says Himeno. ᴴⁱ
+
+“I'd have liked you to. It was horrible.” ᴹ
+
+It gets a noise out of her. It's a good third of it a laugh.
+
+There's somebody on a doorstep. It's an old woman, with a watering can. It's Mrs. Ueda. She's been standing there for some time; it's been running out over her shoes.
+
+“Himeno-chan,” says the old woman. She's having a good deal of difficulty. “We ought to have come out. That night. We heard you. I've been meaning to say.”
+
+Himeno can't. She's tried to, and her breath's gone again. She puts out a hand, round the edge of the umbrella, without looking; and Mrs. Ueda comes down off the step, and takes it, in both her wet ones.
 
 * * *
 
-It's the chocolate that she'd gone out for that night. It's the good kind. It's got a gold paper, and there's a picture of a mountain. She's got four bars. She's bought a beer.
+They don't go home in the car. He takes her. He does it just as they are. There's the kerb; and then it's the white sofa, with the lamp on, and he hasn't so much as shifted his arm.
 
-They have them at home, after the curry. It's on the floor in the living room, with the windows up, and the dogs shut out in the passage for their health. She's made each of them take a piece, and wait. She says that you don't chew.
+He'd thought that she'd be better for a lie down. He goes to put her on the cushions.
+
+She can't breathe.
+
+It's quite sudden. He's only leaned forward. She's got her ear on him, on the left, where the warm one is; and it had come away by about an inch. Her chest goes like a stuck drawer. She looks at him in a perfect terror.
+
+He sits back. She gets her ear where it was. It's a minute, and it's two; and it lets go.
+
+“I'm sorry,” says Himeno. She's so ashamed. It's all in jerks. “It's so *stupid*. It's just when you, I can't hear it, and then I can't—” ᴴⁱ
+
+“Then I won't move,” says Mau. ᴹ
+
+He says it as you'd say that you'd have the fish.
+
+So that's what he does. He's on the white sofa, at the end, with one foot on the floor. She's lying down the whole length of him, with her knees drawn up, and her fists under her chin, and she's got her ear on his heart. He doesn't move. There's a place that itches, behind his knee, and he thinks about something else. When he swallows he tells her that he's going to.
+
+The others come in at half past seven. Makima's got the hat. Nobody has to have it explained. Kobeni gets a rug, and puts it over the both of them; and she sits down on the floor, with her back against the sofa, and takes hold of that foot again. Beru does the curry. He puts Mau's where he can reach it. He can't; it'd mean using the arm.
+
+“Open,” says Makima. ᴹᵏ
+
+She feeds him. She does it from the arm of the sofa, with a spoon, and her knees against his shoulder. She's got her own ideas about whose that is, lying there. He can feel it put up its head. It has a good look. It sees somebody's thin hand, gone white at the knuckles, in a fistful of his shirt.
+
+She'd been on the other end of that telephone.
+
+She doesn't say so. She has the next spoonful herself. And she shuts her eyes, for a minute; and he can feel what she's up to. She's thinking about *nougat*. She's doing it on purpose. She's going all round the edge of it, quite slowly; she's thinking about the sun, on a step by the river, and her feet in somebody's lap. It slops over, when she isn't careful. She isn't being careful. She's got it tipped right up, and she's pouring it down the back of Himeno's neck.
+
+There's a long breath. It goes right down to the rug.
+
+“Was that you?” says Himeno, with her eyes shut. ᴴⁱ
+
+“I can't think what you mean,” says Makima. ᴹᵏ
+
+* * *
+
+It's Makima who sees it.
+
+It's gone nine. She's had her papers fetched in. She's down at the far end of the sofa, with her feet tucked up, and a board on her knee; and it's so quiet that she's got halfway down a page before it comes to her what it is.
+
+There are two of them.
+
+Himeno's asleep. She's got her mouth open. She's been gone for about an hour. She's breathing like anybody. And Mau had said that he'd wait, to be sure; he'd said that he didn't like to move her. He's got his head back on the cushion. He's got one hand spread out across her back, between the shoulder blades. His glasses have slid down. His mouth's come open as well.
+
+He doesn't do that. He lies there at night with his eyes on the ceiling, till she's gone off, and he's awake at five. She'd never once had him drop off on a *sofa*, with his shoes on.
+
+He's keeping time. It goes out when hers does. He'd been doing it for her for so long that he'd gone along with it.
+
+Makima gets up. She doesn't make any noise. She takes off his glasses, and folds them. She bends down, with her hair held back in one hand, and looks at the pair of them, from quite close, as you'd look at something in a shop that you hadn't come in for.
+
+“Is he all right?” whispers Kobeni, from the floor. ᴷᵒ
+
+“He's *asleep*,” says Makima. She can't get over it. “He's gone to sleep with his shoes on. Help me do his feet.” ᴹᵏ
+
+They've each got a lace, when there's a small sound. It's a *tink*. It's Himeno's hand. It's been shut since Asagaya, and it's come open. There's something rolled out of it, on to the boards. It goes round, and round, and it falls over.
+
+It's ten yen. It's left a ring, right in the middle of her palm.
+
+Makima picks it up. She looks at the temple, and the steps. She thinks about it. She puts it in Mau's shirt pocket, underneath that thin hand, and does up the button.
+
+* * *
+
+“I'm *starving*,” says Himeno. ᴴⁱ
+
+It's ten o'clock. She's sitting up. She's got his button printed on her cheek, and her hair like a hedge. She'd woken up with her ear on him; and she'd lain there. And she'd lifted it off, about an inch, to find out. She'd waited. She'd lifted it a bit more.
+
+It goes in. It comes out. She's doing it by herself.
+
+Mau's awake. He's stretching his arm. It's gone quite dead, he's having to do it with the other one. He's looking rather sheepish; they've told him about his shoes.
+
+“There's curry,” says Kobeni. She's up off the floor already. “I kept it hot!” ᴷᵒ
+
+“There's this, first,” says Mau. ᴹ
+
+He's got a paper bag. He'd gone round there himself, at four o'clock, between two telephone calls. It's from the shop on the corner of Himeno's street, the one with the bell. He puts it in her lap.
+
+She looks in. She's a good long time about it.
+
+It's the good kind. It's got a gold paper, and there's a picture of a mountain. There are four bars.
+
+“You never got there,” says Mau. “You'd only got as far as the corner.” ᴹ
+
+Nobody could say that she cries. She's dry as a bone, she's got none left. Her chin goes. She gives them each a bar; and she gets down on the rug, with her back against his shins, and makes everybody take a piece, and wait. She says that you don't chew.
 
 Kobeni's got hers in her cheek. She's shut her eyes.
 
 “It's *so* good,” she says. ᴷᵒ
 
-“I thought about that for a whole minute, with that bitch's hand on the door,” says Himeno. She's lying flat on the rug, with her hat on her stomach, and the beer standing on that. “I thought, *I'm never going to have it now*. I was really put out.” She's got very loose. She's like something that's been unpacked. “I'm going to sleep for a week. I'm going to have a bath, first, and I'm going to use up all the hot. And then I'm going to go in my *room*, and lock the door, and unlock it.” ᴴⁱ
+“I thought about that for a whole minute, with that bitch's hand on the door,” says Himeno. It's hoarse, and it's hers. “I thought, *I'm never going to have it now*. I was really put out.” She's got very loose. She's like something that's been unpacked. “I'm going to have a bath. I'm going to use up all the hot. And then I'm going to go in my *room*, and lock the door, and unlock it.” ᴴⁱ
 
 She gets herself up. She goes round them, on her hands and knees. Kobeni has a kiss on the top of the head. Makima's got one on the cheek, smack, with chocolate in it; she puts up her fingers to the place, and looks at them. And Himeno's got to Mau.
 
@@ -181,9 +203,11 @@ She'd meant it to be the same. You can see that. She's got her hand on his shoul
 
 Nobody moves. Makima has got a piece halfway to her lips.
 
-“Ten yen,” says Himeno. It's husky. “I'll owe it you.” ᴴⁱ
+There's a small hard thing, in his shirt pocket, under her thumb. She feels it. She knows just what it is.
 
-She kisses the scar next to his eye. She does it quite hard. She's up, and she's gone, with her beer, and you can hear every tap in the place go on at once.
+“You keep that,” says Himeno. It's husky. “It's for the call. I got through.” ᴴⁱ
+
+She kisses the scar next to his eye. She does it quite hard. She's up, and she's gone, with a bowl of curry, and you can hear every tap in the place go on at once.
 
 **That one was hers,** says Makima, after a while. ᴹᵏ
 
@@ -193,9 +217,9 @@ She kisses the scar next to his eye. She does it quite hard. She's up, and she's
 
 * * *
 
-Makima's got papers to do.
+Makima's still got her papers to do.
 
-It's gone nine. The living-room door's shut; she'd got up and seen to that herself. Himeno's been told that she can have the bath until eleven. Makima's on the white sofa, with her feet tucked up, and a board on her knee. There's that new file, and there's a map; there's a thing from the Ministry that they've sent her for the third time. She's got her hair up with a pencil. She's put on a pair of spectacles. They're his. They've only got plain glass in, and they make her look like somebody who'd have you shot.
+It's half past ten. The living-room door's shut; she'd got up and seen to that herself. Himeno's been told that she can have the bath until midnight. Makima's on the white sofa, with her feet tucked up, and a board on her knee. There's that new file, and there's a map; there's a thing from the Ministry that they've sent her for the third time. She's got her hair up with a pencil. She's put on a pair of spectacles. They're his. They've only got plain glass in, and they make her look like somebody who'd have you shot.
 
 Mau's down on the rug, leaning against the sofa by her leg. He's brushing the old dog. And Kobeni has finished the dishes. He'd have had them in and out of the Inventory, clean, before she'd found the soap; but she likes doing them, so they leave her some. She's hung up the cloth; and she's come as far as the edge of the rug, with her lighthouse under her arm.
 
@@ -205,7 +229,7 @@ She hasn't looked up from the map. Kobeni's ears have.
 
 “Have I?” ᴷᵒ
 
-“You held my hand for forty minutes, and you couldn't see a thing. You never asked if it was over. You were very good this morning, too; you sat with the others. I noticed that.” She crosses out something. “I'll be about an hour with this. What would you like to do with Mau?” ᴹᵏ
+“You held on to her foot for three hours. You couldn't see a thing, over there, and you never asked if it was over. You were very good this morning, too; you sat with the others. I noticed that.” She crosses out something. “I'll be about an hour with this. What would you like to do with Mau?” ᴹᵏ
 
 She's said it exactly as you'd offer a person the paper.
 
@@ -251,7 +275,7 @@ She moves a little. It's to make sure.
 
 “Yes,” says Mau. “I'm sorry. You're reading.” ᴹ
 
-“I don't mind.” Her ears are like two stoves. She's gone on looking at the same line. “It's nice. I like it there.” She sits for a bit, and she's liking it. He can feel her thinking. She puts her thumb in the book. “You're always doing things for people,” she says. “You did the coin. You did that egg. I said I didn't need anything, and I don't. I'd like to do something for *you*.” ᴷᵒ
+“I don't mind.” Her ears are like two stoves. She's gone on looking at the same line. “It's nice. I like it there.” She sits for a bit, and she's liking it. He can feel her thinking. She puts her thumb in the book. “You're always doing things for people,” she says. “You didn't *move*. You did that egg. I said I didn't need anything, and I don't. I'd like to do something for *you*.” ᴷᵒ
 
 “You needn't.” ᴹ
 

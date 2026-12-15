@@ -1,5 +1,7 @@
 # Cierre de la escalada de las peleas de Mau
 
+> **Final acordado el 15 de diciembre de 2026.** Mauri: "creo que si y no nos movemos de aqui". La dirección vigente es la de la sección "Final alterno: dos historias" y sus rondas, más abajo. Donde choque con el plan del 14 de noviembre (Mau revive y se queda en la casa), vale la nueva. Los detalles siguen abiertos.
+
 **Acuerdo de planificación del 14 de noviembre de 2026.** Al cierre de S13 este arco queda a varias temporadas de distancia. Los acontecimientos de abajo son planes para la historia futura.
 
 ## Lo que tiene que ocurrir antes
@@ -277,3 +279,18 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - El libro que dejan es *The Arrivals*. Lo armaron entre todos durante miles de años: lo que Beru cuenta, lo que Frieren recuerda, lo que Ori dibuja. Tiene huecos donde nadie recuerda.
 - Última imagen: alguien lo encuentra, ve el dibujo de ellos y lee la primera línea, que es la primera línea de la serie: "Fern moved before Frieren could stop her." (S1E1 CH01). No es un reset: es alguien que empieza a leer.
 - Hay dos libros: el grimorio que Mau le lleva a Frieren y el que se queda. El de Frieren trae un hechizo chiquito e inútil, de los que a ella le gustan.
+
+### Duodécima ronda (mismo día): se acepta la dirección
+
+**Mauri:**
+
+> la unica cosa es que como recuerdan todo o pq es loq ue recuerda nuestra frieren pq ella lo ultimo que recordo de esa vida es mau tirado despues d euna guerra
+> madres ya se me hizo el nudo pero aun facil nos falta un rato para llegar ahi pero creo que si y no nos movemos de aqui pero entonces reality y el despues ya es entrar al final del mundo de continnum
+
+**Decidido (Mauri):** nos vamos con este final. Reality y lo que sigue son la entrada al final del mundo de Continuum. Lo último que Frieren recuerda de esa vida es a Mau tirado después de una guerra.
+
+**Propuesta de Claude (por discutir):**
+- El libro lo escribe la función de Mau, no su memoria. Él es la herramienta que observa: lo que vio quedó registrado aunque ya no lo pueda recordar. En el último viaje lo pasa todo al libro y no lo lee. Reemplaza la idea de que el libro tenga huecos.
+- La primera línea ("Fern moved before Frieren could stop her") es de antes de que Mau llegara y sí es un recuerdo de Frieren.
+- Orden del tramo final: Reality; el regreso y la verdad; la Copa y las tres líneas; el mundo se rompe y los Culling Games; despedidas; mini finales; Frieren.
+- Revisar qué arcos estacionados (Monarcas y otros) caben antes del quiebre. Sin comprimir.

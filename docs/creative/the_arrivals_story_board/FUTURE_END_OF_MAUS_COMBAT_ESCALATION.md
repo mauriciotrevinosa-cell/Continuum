@@ -202,3 +202,21 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 **Propuesta de Claude (por discutir):**
 - El cambio no es vida eterna: les detiene el reloj unos cien años, hasta la promesa del árbol, y luego vuelve a andar. No se hereda. Fern y Stark tienen a sus hijos cuando el tiempo ya corre, así que los hijos los sobreviven de forma natural. Frieren los conoce cien años y aun así un día los despide.
 - Ori dibuja de memoria muscular el mismo dibujo de ese papel (Kaisel y la casa vista desde el lado equivocado del árbol) sin saber de dónde le sale.
+
+### Octava ronda (mismo día; abierta)
+
+**Mauri:**
+
+> o que mau sin darse cuenta lo hizo con construction
+
+> no se em gusta pero yo tenia ams pensado usar la ruta elfo osea lso cambiariamos bilogicamente
+
+**Dirección que sale de aquí (Mauri):** el papel del V63 lo hizo Mau con Construction sin darse cuenta. Para quedarse con Frieren se usa la ruta elfo: un cambio biológico. Sustituye la propuesta de Claude de detenerles el reloj.
+
+**Propuesta de Claude (por discutir):**
+- El papel es la semilla de los fragmentos: la primera vez que Mau construyó algo a partir de un recuerdo sin saber que lo hacía.
+- La ruta elfo ya existe: S3 V15, diecinueve minutos, el cuerpo no la aguantó y Ciel la cerró. En el último escenario del Trial sí estaba completa. Aquí la termina, una sola vez, y casi lo mata.
+- Si el cambio es biológico, los hijos de Fern y Stark nacen elfos. Con eso nadie entierra a sus hijos. En el manga los elfos se están acabando; Frieren deja de ser de las últimas.
+- El precio: los nuevos elfos van a ver irse a todos los demás, y Frieren les enseña a vivir con eso.
+
+**Por confirmar:** cotejar en el manga lo que Frieren dice de la extinción de los elfos. Si Ori ya es elfa. La idea del descanso elegido (LONG_MARRIAGE_ELF_ROUTE_AND_OPTIONAL_REST) sigue como posibilidad.

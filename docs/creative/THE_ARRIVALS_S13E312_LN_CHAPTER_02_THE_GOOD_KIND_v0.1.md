@@ -109,6 +109,8 @@ It doesn't clink. It goes *ting*; it's like a glass being struck, it's very pure
 
 She takes hold of the receiver. It's only plastic. It's warm, as if someone had been holding it for a long time. She puts it back on the hook. She does it carefully, with both hands. And there's that small, ordinary click.
 
+It lets go of the glass. It goes all at once, from the hands up, every elbow of it; it's just smoke. It's as thick as a chimney, for about as long as you'd hold your breath. It finds the gap at the top of the door, and it goes out there, and up over the bathhouse. There's nothing left on her at all. Her cardigan's dry.
+
 * * *
 
 From across the road, it's not a lot to look at.

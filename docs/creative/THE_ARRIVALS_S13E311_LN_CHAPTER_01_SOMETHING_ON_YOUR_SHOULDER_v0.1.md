@@ -233,6 +233,20 @@ He turns the cup over. It's sitting there, in the middle of the blotter, with it
 
 He puts out one fingertip. There's a speck of blue on the end. It's not any more than you'd use to put out a candle.
 
+It doesn't make a mess. It comes undone. It starts at the fingers; they go soft at the ends, and they're smoke. It's the arms, then, and it's the knees. It's only a bit of dark smoke, about as much as you'd get from a match, going up off the blotter in a string; and that smile's the last of it. There isn't a mark on the paper.
+
+Makima's still got her eyes shut. She's looking through his.
+
+“Where's it gone?” she says. ᴹᵏ
+
+“It hasn't gone anywhere. That's all there was.” ᴹ
+
+“But I'd *want* it for something.” She's got her pen. She's looking at the place. “When you kill one of us there's a body. You've got to send for a van. And it goes down to Hell, and it'll be back; you can put it in the diary.” ᴹᵏ
+
+“These haven't got a Hell,” says Mau. “It was only ever what he didn't say. There might be another one. It'd be new. It wouldn't know you.” ᴹ
+
+She thinks about that. She's got a folder, and there's not a thing to go in it. She turns to the first page, and she rules a line; and she writes down the date, and *one (1)*, and *smoke*.
+
 * * *
 
 “That one isn't dead,” says the old man. “It's thinking.”

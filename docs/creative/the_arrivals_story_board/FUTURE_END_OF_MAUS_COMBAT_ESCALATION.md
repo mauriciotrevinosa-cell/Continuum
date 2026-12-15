@@ -294,3 +294,17 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - La primera línea ("Fern moved before Frieren could stop her") es de antes de que Mau llegara y sí es un recuerdo de Frieren.
 - Orden del tramo final: Reality; el regreso y la verdad; la Copa y las tres líneas; el mundo se rompe y los Culling Games; despedidas; mini finales; Frieren.
 - Revisar qué arcos estacionados (Monarcas y otros) caben antes del quiebre. Sin comprimir.
+
+### Decimotercera ronda (mismo día): la Copa
+
+**Mauri:**
+
+> solo nos falta un reste mas de la copa para que esto funcione
+
+**Decidido (Mauri):** la Copa sí se usa. Con ella quedan tres líneas: la original, la actual y la de la Copa. La idea base está en S13_REALITY_EL_MUNDO_DESPIERTA_IDEAS_2026-12-07.md ("El giro de la copa"): la usa Makima y regresa a justo antes de que Mau empiece con Yuka.
+
+**Propuesta de Claude (por discutir):**
+- La Copa va después de que Mau cuente la verdad, no en lugar de esa plática.
+- La línea de la Copa es corta y desde el primer día se nota rota. No se vuelve a vivir todo por tercera vez.
+- Al romperse, las tres líneas se enciman: en la casa empiezan a aparecer cosas y gente de las otras dos. Así la Yuka de la segunda línea vuelve a existir, con su anillo y el embarazo, y cada promesa se puede cumplir con la persona a la que se le hizo.
+- Makima entiende que ella dio el último golpe. No lo hizo por maldad: quería que él pudiera escoger.

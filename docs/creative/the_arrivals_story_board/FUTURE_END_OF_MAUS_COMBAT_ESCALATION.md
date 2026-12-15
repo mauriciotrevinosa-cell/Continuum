@@ -245,3 +245,16 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - Mau se queda con Frieren. Ori llega, se despide y decide por su cuenta; Claude la haría regresar sola y seguir.
 
 **Por confirmar:** Aureole, en el manga. Si Ori se queda o regresa.
+
+### Décima ronda (mismo día; abierta)
+
+**Mauri:**
+
+> no que vayan por frieren me refiero frieren murio naturalmente fern y stark tmb miles de miles de yrs despues y ellos seguian vivos esperando morir y es ellso decidiendo descansar despues de una vida larguisima es el cierre perfecto
+
+**Dirección que sale de aquí (Mauri):** Frieren, Fern y Stark mueren de viejos, miles de años después. Mau y Ori siguen vivos mucho más y al final los dos deciden descansar con ellos. Ori no regresa (se descarta la propuesta de Claude). Mauri lo llama "el cierre perfecto".
+
+**Propuesta de Claude (por discutir):**
+- El tono es de haber terminado, no de rendirse: no les queda nada pendiente y tienen a quién llegar.
+- Noise lleva todo ese tiempo diciendo "Home" sin saber por qué. Al llegar lo dice y ya sabe.
+- Ori deja su cuaderno bajo el árbol de tinta. Mucho después lo encuentra alguien que busca grimorios. La última imagen es el dibujo de la casa, vista desde el lado equivocado del árbol.

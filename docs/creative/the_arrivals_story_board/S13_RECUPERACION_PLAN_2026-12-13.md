@@ -105,6 +105,8 @@ Es una **cursed womb**. Cumple tres formas de crecer a la vez: miles de personas
 
 **Cuidado con el canon (Mauri: "asegurate de no romper canon ni nada por querer meterlo"):**
 - En JJK (cap. 5 y 6) a la cursed womb del reformatorio **la vio gente sin energía maldita**. Si la de Ikebukuro llega a ese nivel, no se puede escribir que solo Himeno la ve; eso vale nada más mientras es chica. Hay que decidirlo antes de que salga.
+- **Por qué crece ahí:** todo el país piensa en ese crucero cuando piensa en ese día, así que la energía se junta ahí (igual que Tokio en *Modulo*).
+- **Si se vuelve inteligente**, matarla no la borra: recuerda. Decidir antes si llega a eso.
 - No meterla a fuerza en un día que no la pide. Una mención corta o nada.
 - Himeno solo la ve: no gana poderes ni la exorciza sola sin algo con energía de Mau.
 

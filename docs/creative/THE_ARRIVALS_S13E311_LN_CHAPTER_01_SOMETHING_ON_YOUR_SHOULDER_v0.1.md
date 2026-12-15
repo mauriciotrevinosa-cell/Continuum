@@ -241,9 +241,13 @@ Makima's still got her eyes shut. She's looking through his.
 
 “It hasn't gone anywhere. That's all there was.” ᴹ
 
-“But I'd *want* it for something.” She's got her pen. She's looking at the place. “When you kill one of us there's a body. You've got to send for a van. And it goes down to Hell, and it'll be back; you can put it in the diary.” ᴹᵏ
+“But I'd *want* it for something.” She's got her pen. She's looking at the place. “When you kill one of us there's a body. You've got to send for a van. And it goes down to Hell; and as long as people are still frightened of the thing, it'll be back. It's got a new face on, and it doesn't know you from Adam. But it's the same fear. You can put it in the diary.” ᴹᵏ
 
-“These haven't got a Hell,” says Mau. “It was only ever what he didn't say. There might be another one. It'd be new. It wouldn't know you.” ᴹ
+“These haven't got a Hell,” says Mau. “It was only ever what he didn't say. If enough people go on not saying it then there'll be another. It'd be a new one.” He's looking at the place on the blotter. “That's the little ones. If you let them go on until they're clever, if they can talk to you, and *want* things, then it isn't the same. I've met some. You can put them out, and there's nothing left to bury; and they're still about, somewhere. They remember who did it. They'll wait.” ᴹ
+
+“How long for?” ᴹᵏ
+
+“They're very patient,” says Mau. ᴹ
 
 She thinks about that. She's got a folder, and there's not a thing to go in it. She turns to the first page, and she rules a line; and she writes down the date, and *one (1)*, and *smoke*.
 

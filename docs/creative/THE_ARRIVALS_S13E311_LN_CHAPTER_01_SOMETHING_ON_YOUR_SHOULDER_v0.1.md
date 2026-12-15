@@ -217,13 +217,13 @@ She slides down off his knee. She stands at the edge of the desk, with her arms 
 
 “But he's *better*,” says Makima. She's bending down again. She's got one eye shut, as though that might help. “He's down there with a rice ball, I can hear him. He's laughing. Why hasn't it gone?” ᴹᵏ
 
-“It isn't his any more,” says Mau. “It came out of him, and it got up. After that it's just itself. He could be happy for the rest of his life, and it'd still be sitting there.” He's turning the cup, a little, with his finger. “They don't go back. They never get any smaller. They only go the other way; if there were a lot of people going about saying that they're fine, and they weren't, then it'd have that. It'd have all of it. It wouldn't matter who they were.” ᴹ
+“It isn't his any more,” says Mau. “It came out of him, and it got up. After that it's just itself. He could be happy for the rest of his life, and it'd still be sitting there.” He's turning the cup, a little, with his finger. “They don't go back. They never get any smaller. They only go the other way. If there were a lot of people going about saying that they're fine, and they weren't, then it'd have that. It wouldn't matter who they were. Or it'll get in somewhere that's full of it already; it'd be a school, or a hospital. It sits there, and it soaks.” He's stopped turning the cup. “Or they eat,” says Mau. “They eat anything that's been cursed. They eat people.” ᴹ
 
 She thinks about that. She looks out of the window. There are four million people, hanging on by one hand.
 
 “How big?” says Makima. ᴹᵏ
 
-“I've seen one that did a town,” says Mau. ᴹ
+“I've seen one that did a town,” says Mau. “You've got to watch for the ones that look like an egg. They aren't finished. They just lie there, and you think that it's nothing; and then something upsets them, and they *hatch*.” ᴹ
 
 He turns the cup over. It's sitting there, in the middle of the blotter, with its knees up. It's about as big as a sparrow. It looks at the pair of them, with no eyes, and smiles as hard as it can go.
 

@@ -131,3 +131,24 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - La tinta dentro de Mau ya le deshizo el brazo (S8E77, Bag). Que sangre tinta debe costar o ser raro, no una fuente diaria.
 
 **Por confirmar:** que Ori no tiene maná (no se encontró anotado en el tablero) y cómo vive Mau cien años.
+
+### Quinta ronda (mismo día)
+
+**REGLA DE MAURI: no hay más resets.**
+
+> si pero podemos vivir mucho de ello e incluso mas pero si hacemos esto te pediria una regla cbrna te pediria que no me dejes resetear mas osea podemos usar los sistemas de frieren existentes pero el mundo de dio murio cuando mau murio y el salvo a todo a cambio de su vida y nadie esperara que mau lelgara con ellos y es algo que sucede da un momento feo que yuka este embarazada y creyendo que mau este muerto y se va  dormir y despierta pq se escuha un golpe en el psio y es mau o que mau lelgue en jjk y ande ahi no envejeciendo y luego cuando yuka nace mau desaparece el mundo lo avienta los yrs que sea al futuro y de ahi sale asi no nos metemos en grooming ni en nada
+
+> lo del mana no se o que no pueda cosnguir mucho que se vuelve inviable o que si pueda pero noe s buena o precisa pq nos e queda quita y es buena con los dibujos pq puede tener el muscle memory de dibujar demasiado que es una verga la ori en dibujar y fern se tarda mucho para que sea viable y es la mas rapida con mana como dice frieren  y lo de la vida mau tendra aqui a ciel y a noise entocnes puede buscar como extender la vida de los tres para no abandonar a frieren y que ella tenga el tiempo del mundo apra ocncerlos bien
+
+- El reset del final es el último. El mundo de DIO murió con Mau. Después solo valen los sistemas propios de *Frieren* (por ejemplo, su viaje al pasado).
+- Si Mauri propone otro reset o borrado de memoria después de ese, Claude se lo recuerda antes de desarrollarlo.
+- Mau dio su vida para salvarlos y nadie espera que llegue con ellos. La llegada de cada Mau es una sorpresa.
+- Ori tiene maná pero es imprecisa porque no se queda quieta; dibuja rapidísimo por memoria muscular. Fern tarda demasiado dibujando y es la más rápida con maná.
+- Mau tiene a Ciel y a Noise y busca cómo alargar la vida de los tres para no dejar sola a Frieren.
+
+**Propuesta de Claude (por discutir):**
+- Llegada a Modulo: la del golpe en el piso, con Yuka adulta que ya vivió en la casa. La otra (Mau en JJK antes de que ella nazca) abre la pregunta que Mauri quiere evitar.
+- Alargar la vida se ofrece, no se impone: Fern y Stark escogen. Mau busca años sin saber si le va a alcanzar.
+- Ciel y Noise también llegan sin recuerdos, porque los repartieron igual que él. Las sombras sí recuerdan, como después del overwrite (S6E89).
+
+**Por confirmar:** quiénes son "los tres" (Claude leyó Mau, Ori y Fern).

@@ -812,3 +812,8 @@ Una **CT** es una técnica maldita, impresa en el cerebro. La **RCT** toma energ
 - **Tiempos del minuto:** 26 nieve; 36 primer golpe de Denji; 44 Mau deja a las fiends; 50 a 53 el Purple se cierra; 60 último ladrillo. Luego cuarenta segundos contra Pochita.
 - **Las cuatro fiends, verificado en el manga (13 dic 2026).** Long es alta y casi no habla; Tsugihagi no habla; Pingtsi es la parlanchina y ve contratos con un aro de dedos; Cosmo solo dice "Halloween" y por dentro es una bibliotecaria tranquila. Ficha en `S13_RECUPERACION_PLAN_2026-12-13.md`.
 - **Geografía:** la banca de las fiends está afuera del banco. Santa está enfrente, en una maceta afuera de la farmacia.
+
+## Regla de Mauri: no más resets (15 dic 2026)
+
+- Aplica al final de dos historias (abierto, ver FUTURE_END_OF_MAUS_COMBAT_ESCALATION.md). El reset del final es el último: "te pediria que no me dejes resetear mas". Después solo valen los sistemas propios de *Frieren*.
+- Si aparece otro reset, línea nueva o borrado de memoria después de ese, recordárselo a Mauri antes de desarrollarlo. Lo ya planeado de Reality no cambia.

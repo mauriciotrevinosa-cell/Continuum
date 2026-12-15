@@ -549,3 +549,8 @@ Corrección de Mauri (mismo día); manda sobre lo anterior:
 
 - **Idea de Mauri:** al terminar, una versión recortada para sus amigos, sin relleno ni escenas íntimas. La completa se queda para ellos dos.
 - **Propuesta de Claude (por discutir):** la completa no se toca; la de compartir va aparte. Se quitan repeticiones e intimidad, se conservan los días tranquilos que hacen que las despedidas pesen, y lo que una escena íntima decida se pasa a otra escena. Revisar también detalles personales de Mauri. Probar primero con la primera temporada.
+- **Segunda ronda (Mauri, mismo día):**
+  > si o por ejemplo quitariamos el capitulo 50 de la version y nos brincariamos dias en ves de un dia a dia ya si
+  > si pero en ves de que sean super largos acortar y asi
+  > y cualquier cosa podemos cambiar el nombre del mc y alguna que otra cosa para el de compartir
+- **Queda así:** la edición de compartir salta días, acorta los días tranquilos y puede cambiar el nombre del protagonista y otros detalles. Nada de esto aplica a la completa.

@@ -554,3 +554,4 @@ Corrección de Mauri (mismo día); manda sobre lo anterior:
   > si pero en ves de que sean super largos acortar y asi
   > y cualquier cosa podemos cambiar el nombre del mc y alguna que otra cosa para el de compartir
 - **Queda así:** la edición de compartir salta días, acorta los días tranquilos y puede cambiar el nombre del protagonista y otros detalles. Nada de esto aplica a la completa.
+- **El nombre (Mauri, mismo día):** "me iria con algo en aleman y que se lo invente frieren". Opciones de Claude: Heim (hogar; se paga con el "Home" de Noise), Grau (gris; rima con Mau), Halt (alto, y también apoyo), Bleib (quédate). Sin decidir.

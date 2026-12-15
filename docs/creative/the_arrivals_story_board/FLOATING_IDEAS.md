@@ -542,3 +542,10 @@ Corrección de Mauri (mismo día); manda sobre lo anterior:
 - Intencional: que Mau se apoye en Makima no es el patrón a evitar, es la consecuencia. Lo que Yuka temía ("you'd rather have her") lo hizo realidad ella misma al empujarlo al extremo; si hubiera escuchado a Maki, Mai y Yuta al principio, nada habría pasado.
 - La pregunta del anillo es un miedo de Mau; puede salir en la guerra con Yoru.
 - Propuesta de Claude (sin aprobar, falta confirmar el canon de Yoru): Yoru convierte cosas en armas y el arma es más fuerte entre más culpa siente la persona hacia esa cosa. La culpa de Yuka por la alianza la volvería un blanco perfecto para Yoru, y eso forzaría a sacar el tema en plena guerra.
+
+## Edición para compartir (Mauri, 15 de diciembre de 2026; para cuando acabe la historia)
+
+> oye y diria algo por ejemplo esto larguisimo me encanta pero si lo comparto con mis amigos y asi tal ves recortariamos mucho del relleno las escenas intimas y asi para que sea una buena histroia y queda lo que es nuestro y asi que opinas cuando acabemos la historia?
+
+- **Idea de Mauri:** al terminar, una versión recortada para sus amigos, sin relleno ni escenas íntimas. La completa se queda para ellos dos.
+- **Propuesta de Claude (por discutir):** la completa no se toca; la de compartir va aparte. Se quitan repeticiones e intimidad, se conservan los días tranquilos que hacen que las despedidas pesen, y lo que una escena íntima decida se pasa a otra escena. Revisar también detalles personales de Mauri. Probar primero con la primera temporada.

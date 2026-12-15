@@ -32,3 +32,19 @@ Al volver, Mau perdió las reservas que entregó y gran parte de lo que construy
 Aquí termina la escalada de las peleas de Mau. La historia de la casa, su matrimonio con Yuka y la posibilidad de verlo criar a su hijo siguen adelante. Los conflictos posteriores pueden ponerlo en aprietos por astucia, decisiones y consecuencias. La vida después de reconstruirse forma parte de la historia.
 
 Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de las resurrecciones, la mecánica exacta del regreso y qué recursos conservan Mau y Noise al despertar. También quedan abiertas las palabras de las cartas y cuándo, si acaso, se abren.
+
+## Final alterno: dos historias (idea de Mauri, 15 de diciembre de 2026; abierta, no reemplaza todavía lo de arriba)
+
+> osea pq mi idea que se me ah venido es dos historias que mau meura como acordamos y en ves de que reviva su ultimo acto fue regresar a todos a sus mundos de origen pq el mundo se iba a morir sin el pq el es el embodiment de creacion del mundo lo habiamos hablado hace el pago y al morir el mundo de dio se resetea pero cuando mau regrese lo mantendria con todas las habilidades 0 memoria del pasado que lelvo a su muerte y reinciiar con frieren y dio regresa a ser la diosa y el cmabio que haria seria encoger casi todo pq dio aprendio de su error y ya se que me quejo de fujimoto pero esto nos da un reinicio por ultima ves y lo mantendria muy simple y como nunca hubo trial esta ves yuka nunca llega y ella vivie su vida en modulo como sin nada y mantenemos el cast chico ori mau stark fern en el mundo de frieren pero con todos los enemigos de mau dando para mas aventuras esto nos da un cierre bittersweet a mucho de lo que construimos pero le da la oportunidad de gente regresar y nos despedimos de personajes y tal ves vemos con los que estaban muertos o es aprender a soltar todo y dejar de forzarlo y como frieren no tendra sus emociones muy apuradas podemos tener un slow burn para cerrar esta historia
+
+**Propuesta de Claude (por discutir):**
+- Solo Mau olvida. Los que regresan a su mundo se acuerdan. Es lo contrario de V36: ahí él recordaba y Ori no; aquí Ori sabe quién es y él no.
+- Es el último reinicio y no se deshace: Mau nunca recupera los recuerdos.
+- La primera historia tiene su propia última página. La segunda es una serie aparte, chica.
+- Cada quien se despide y decide; Mau no los manda sin preguntar.
+
+**Choques por resolver:**
+- El plan de arriba tiene a Yuka embarazada y cartas para su hijo. Con este final, eso cambia o no ocurre.
+- A dónde regresan los que en su mundo ya estaban muertos (Himmel, entre otros).
+- Qué pasa con Makima, que está ligada al cuerpo de Mau, y con Noise y Ciel.
+- Si los demás olvidan o recuerdan. Mauri escribió que Yuka vive su vida "como sin nada".

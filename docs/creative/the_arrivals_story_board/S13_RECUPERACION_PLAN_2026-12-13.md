@@ -99,9 +99,9 @@ Capítulos cortos entre medio con Aki, Denji, Power y Reze. La maldición de Ike
 - **Reze no se va** (confirmado). El boleto en la mesa de Aki es eso; el tren del martes a las 9:10 sale sin ella.
 - **Propuesta nueva de Claude:** en el peor momento abren el link un instante. Lo que lo lastimaba era sentir el miedo de Makima; esta vez ella está tranquila de verdad, por lo que contó Beru el lunes, y eso es lo que le llega. No le habla ni lo llama. Mau no se levanta: se queda quieto, y el pulso empieza a subir.
 
-## La maldición de Ikebukuro (propuesta de Claude, pendiente de Mauri)
+## La maldición de Ikebukuro (decidido, Mauri, 15 dic 2026: "Sí, me late")
 
-Que sea una **cursed womb**. Cumple tres formas de crecer a la vez: miles de personas con lo mismo y calladas, un lugar al que nadie quiere entrar, y lo que soltó Mau ahí. En el #91 todavía no tiene cara y está hecha bolita. Se ve crecer poco a poco en el slice of life; falta decidir qué la hace salir.
+Es una **cursed womb**. Cumple tres formas de crecer a la vez: miles de personas con lo mismo y calladas, un lugar al que nadie quiere entrar, y lo que soltó Mau ahí. En el #91 todavía no tiene cara y está hecha bolita. Se ve crecer poco a poco en el slice of life; **falta decidir qué la hace salir** (en JJK, un golpe emocional).
 
 ## Por decidir
 

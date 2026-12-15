@@ -220,3 +220,28 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - El precio: los nuevos elfos van a ver irse a todos los demás, y Frieren les enseña a vivir con eso.
 
 **Por confirmar:** cotejar en el manga lo que Frieren dice de la extinción de los elfos. Si Ori ya es elfa. La idea del descanso elegido (LONG_MARRIAGE_ELF_ROUTE_AND_OPTIONAL_REST) sigue como posibilidad.
+
+### Novena ronda (mismo día; abierta)
+
+**Mauri:**
+
+> y que se rompa tal ves lo intenta volver ahcer y ciel y noise le explican que el costo es enorme esta segunda ves que ya no lo va a poder sobrevivir
+
+> iba a decir y mau pero el que sufrio ya no lo recuerda esas memorias estan en tensura
+
+> puede nacer mitad y mitad como resulta que mau es un dios por ser una herramienta es mitad diosa y mitad elfa entocnes puede vivir lo mismo sino es que mas y mau tmb y podriamos hacer ya en un futuro muy lejano mau con ori yendo al norte a ver a frieren stark y a fern y ellos decidiendo unirse a ellso despues d euna vida
+
+**Dirección que sale de aquí (Mauri):**
+- Mau intenta la ruta elfo otra vez y se rompe cuando Ciel y Noise le explican que no la sobreviviría.
+- Las memorias del Mau que más sufrió están en Tensura, con el Mau slime.
+- Mau es un dios, por ser una de las herramientas de DIO. Ori es mitad diosa y mitad elfa. Los dos viven lo mismo que Frieren o más.
+- Futuro muy lejano: Mau y Ori viajan al norte a ver a Frieren, Stark y Fern, y deciden unirse a ellos después de una vida entera.
+
+**Propuesta de Claude (por discutir):**
+- Claude leyó "al norte" como Aureole, donde descansan las almas. Es el viaje de Frieren para ver a Himmel, ahora hecho por Mau para ver a Frieren. Cierra la serie.
+- Si Mau ya vive tanto, la ruta elfo es solo para Fern y Stark. En la S3 la intentó para no dejar a Frieren; aquí la usa para que ellos no la dejen. Mau no sabe que es un dios: se da cuenta porque no envejece.
+- El segundo intento es por alguien concreto que conocieron después.
+- Rimuru fue el único que supo cuánto tiempo pudo haber vivido Mau en el Trial; tiene sentido que ese Mau se quede con él.
+- Mau se queda con Frieren. Ori llega, se despide y decide por su cuenta; Claude la haría regresar sola y seguir.
+
+**Por confirmar:** Aureole, en el manga. Si Ori se queda o regresa.

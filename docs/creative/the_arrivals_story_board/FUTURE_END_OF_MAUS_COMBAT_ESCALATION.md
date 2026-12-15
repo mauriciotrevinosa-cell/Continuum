@@ -104,3 +104,30 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - Límites de Claude: no escribe el romance con Yuka, ni pareja con ninguna de las cuatro de Kessoku (menores). Una adulta de su mundo (Kikuri, por ejemplo) sí.
 
 **Por confirmar:** "hiemno y su hermano y sus amigas" se leyó como Umaru, Taihei y sus amigas (Himouto). A dónde van Satella y las brujas con Subaru y Emilia: Mauri prefiere Tensura. Cotejar en el manga el viaje de Frieren al pasado, la visita a Heiter y la edad de Fern. Cómo envejece Ori.
+
+### Cuarta ronda (mismo día; abierta)
+
+**Mauri:**
+
+> y aria una sola cosa y seria un mega call back mau puede sangrar tinta con la de withc hat y ori no tiene mana entonces ella aprende a usar magia de witch hat y fern la otra y les da una dinamica cbrona
+
+> no que no olvide todo sino este mau solo recuerda la segunda linea del tiempo
+
+> es que si le dejamos los six eyes y shrien aun es una power house luego tiene a yuta maki y mai
+
+> o hermano mayor para amntenrelo
+
+> nono yo pensaba como pai san o algo asi como dices pq kita anda encima de bocchi y a la ves de rio y asi
+
+> si seguimos el manga fern conoce a frieren cuando tiene unos 9 yrs entonces que ori llegue con 7 u ocho queda bien les da la dinamica de hemana mayor y menor
+
+> asi cumple todas las que hizo y el mau completo o el que no es una aprte o una creacion de una memoria es el que se queda con frieren
+
+**Dirección que sale de aquí (Mauri):** Mau cumple todas sus promesas. El Mau completo es el que se queda con Frieren; los demás son partes o creaciones hechas de una memoria. El de Modulo recuerda la segunda línea y conserva Six Eyes y Shrine, con Yuta, Maki y Mai. Ori llega de 7 u 8 años, con Fern de 9. Ori no tiene maná y aprende la magia de Witch Hat; Fern, la de Frieren. En Bocchi, Mau es hermano mayor de las cuatro; su pareja es una adulta, PA-san por ejemplo. Umaru y Taihei quedan en ese mundo (confirmado).
+
+**Propuesta de Claude (por discutir):**
+- La promesa que le toca al Mau completo es la del árbol de tinta: "In a hundred years… When it's big enough to sit under… I'm going to find a way to be there too. With you. I promise." (S3E36 CH14; repetida en S3E46 CH07). El árbol creció antes de tiempo, pero los cien años juntos nunca pasaron. Es la única promesa que no cabe en un fragmento. La Frieren de la primera línea la recuerda.
+- Ese árbol da la tinta de Witch Hat (S3E31 CH04), así que une a Ori, a Frieren y a Mau. La primera tinta de Ori sale de la sangre de Mau una vez; luego siembran un árbol. Última escena posible: cien años después, los dos sentados debajo.
+- La tinta dentro de Mau ya le deshizo el brazo (S8E77, Bag). Que sangre tinta debe costar o ser raro, no una fuente diaria.
+
+**Por confirmar:** que Ori no tiene maná (no se encontró anotado en el tablero) y cómo vive Mau cien años.

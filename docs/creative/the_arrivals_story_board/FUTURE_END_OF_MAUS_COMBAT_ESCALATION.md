@@ -48,3 +48,25 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - A dónde regresan los que en su mundo ya estaban muertos (Himmel, entre otros).
 - Qué pasa con Makima, que está ligada al cuerpo de Mau, y con Noise y Ciel.
 - Si los demás olvidan o recuerdan. Mauri escribió que Yuka vive su vida "como sin nada".
+
+### Segunda ronda (mismo día; abierta)
+
+**Mauri:**
+
+> yo haria un ultimo reset y esto sea que rompa al mundo hay tres lineas que borraron a la otra y el mundo se esta borrando y aqui entra lo de los culling games y asi pq el mundo se esta rompiendo pero cada version de mau cumplio su promesa al regresarlos a su mundo
+
+> si osea que frieren y ori le tengan que mostrar como usarlas y asi
+
+> yo creo que si o que si siga pero andan en modulo
+
+(Esto último, sobre el embarazo de Yuka. Sobre a dónde va Himmel: "muy buena pregunat no se".)
+
+> o mira propongo algo en tensura rimuru cuando lega su version mas cabrona puede tener varias versiones de el aqui propongo que mau se fragmente de una manera osea que uan parte mau sea lanzada con ellos y por eso no recuerda el mau que yuka recuerda y el que es es antes del contrato con makima ya esta casada y todo y las versiones jovenes de sus abuelos de su tia y asi llegan a ese punto con ellos gojo y shoko pueden regresar despues de su muerte donde estaba shoko antes de regresar ya si y por eso nuestro mau no recuerda nada y cada version con una promesa que le hizo  a alguien cumpliendola mau hace que reality se vuelva el canon del mundo de chainsaw y ellos vivien como si nada ahi y el mundo de dio hace un reset a manos de mau al morir que lo regresa al inicio de la historia con una diferencia sin memoria en el mundo de frieren y puede ser que lo metemos despues de la caida del demon king y se vuelve una companante de frieren en algun punto o puede ser despues de la muerte de himmel o despues de fern y ori tmb podemos ahcer el cambio que nazca de ellos dos y luego ori podria recordar esta ves y ahora es mau al que tienen que contarle y les cree pq tiene los poderes las sombras y todo y el nunca podra recordar todo ni ori ni frieren pq pueden ser las memorias antes de que mau perdiera la memoria en la guerra y asi y que les sorprenda cosas y diria que mau le haga cas a frieren y siguen los pasos de su maestra de nunca aparecer en la hisotria entonces mantenemos el mood de frieren
+
+**Propuesta de Claude (por discutir):**
+- Los reinicios pasan a ser la causa del final: cada línea borrada dejó una grieta. Con esto la Copa puede usarse y ser el reset que rompe todo (lectura de Claude; falta que Mauri confirme cuáles son las tres líneas).
+- Ningún fragmento es copia: cada uno es Mau hasta el momento de su promesa y se lleva esos recuerdos. Por eso el nuestro queda vacío. No se encuentran nunca ni se vuelven a juntar.
+- Cada fragmento vive una vida normal; los poderes grandes y las sombras se quedan con el nuestro.
+- Mau llega después de la muerte de Himmel. Himmel regresó a su época, vivió su vida completa recordando la casa y no le dijo nada a Frieren. Las estatuas que dejó para que ella no estuviera sola ganan otro sentido. Cotejar con el manga antes de escribir.
+- Ori: si ya existe cuando Mau pierde la memoria, él y Frieren ya fueron pareja y no hay slow burn. Claude prefiere que Mau llegue solo, que el slow burn ocurra y que Ori nazca tarde, recordando.
+- Pendiente: cotejar en Tensura cómo funcionan las versiones múltiples de Rimuru; cotejar Modulo para las edades y quién vive.

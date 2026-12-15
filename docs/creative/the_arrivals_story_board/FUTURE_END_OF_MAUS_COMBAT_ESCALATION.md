@@ -258,3 +258,22 @@ Quedan abiertos el autor del último juego, sus reglas precisas, el alcance de l
 - El tono es de haber terminado, no de rendirse: no les queda nada pendiente y tienen a quién llegar.
 - Noise lleva todo ese tiempo diciendo "Home" sin saber por qué. Al llegar lo dice y ya sabe.
 - Ori deja su cuaderno bajo el árbol de tinta. Mucho después lo encuentra alguien que busca grimorios. La última imagen es el dibujo de la casa, vista desde el lado equivocado del árbol.
+
+### Undécima ronda (mismo día; abierta)
+
+**Mauri:**
+
+> seria mas que ellos pues esperaban morir naturalmente por ahi al mismo tiempo que frieren y puede ser que se queden esperando explorando subiendo de ves en cuando a verla y a los otros cuidando al lineaje de fern y stark y puede ser que un dia que digan pues nunca nos vamos a morir o que y hagan un ultimo viaje ellos dos y mau usando su magia y habilidades apra que nunca se peirda la hisotria de ellso de frieren y asi y llegan y puede ser que mau le tenga unfgrimore para frieren y ellos al cruzar es aceptar y descansar con los que aman y asi no que quieran morir sino todo loq ue aman ya no esta y para recuperarlo tienen que ir a descansar y podemos ver a himmel heintar y todos ahi flamme y asi y una chosita o algo con un lugar para descansar
+
+> o un dibujo de ellos y que sea una guia para conocer la hisotira de ellos y de la historia que nunca sucedio y a la ves si
+
+**Dirección que sale de aquí (Mauri):**
+- Mau y Ori creían que morirían más o menos junto con Frieren. Siguen explorando, suben de vez en cuando a verla a ella y a los otros, y cuidan el linaje de Fern y Stark.
+- Un día se dan cuenta de que no se van a morir y hacen un último viaje los dos. Mau usa su magia para que la historia de todos no se pierda, y lleva un grimorio para Frieren.
+- Cruzar es aceptar y descansar con los que aman. Ahí están Himmel, Heiter, Flamme y los demás, y una chocita.
+- Lo que dejan atrás es un libro con un dibujo de ellos: una guía para conocer su historia y la historia que nunca sucedió y a la vez sí.
+
+**Propuesta de Claude (por discutir):**
+- El libro que dejan es *The Arrivals*. Lo armaron entre todos durante miles de años: lo que Beru cuenta, lo que Frieren recuerda, lo que Ori dibuja. Tiene huecos donde nadie recuerda.
+- Última imagen: alguien lo encuentra, ve el dibujo de ellos y lee la primera línea, que es la primera línea de la serie: "Fern moved before Frieren could stop her." (S1E1 CH01). No es un reset: es alguien que empieza a leer.
+- Hay dos libros: el grimorio que Mau le lleva a Frieren y el que se queda. El de Frieren trae un hechizo chiquito e inútil, de los que a ella le gustan.

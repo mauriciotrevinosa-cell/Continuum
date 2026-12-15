@@ -191,7 +191,7 @@ They all stop. It's a funny thing to see it go round a table. Makima has had it 
 
 He sees it go into her. She's got the cup halfway. She puts it down, rather carefully, as you'd put down something that might go off.
 
-“It isn't like Arai's. Nobody's made it by themselves,” he says. “There are four hundred people in that street, and they've all been going round by the other side. It's three weeks. They go home, and nobody mentions it; and it's all been going in there, the whole lot, like rain down a drain. It's quite big. It can't get out. It doesn't know that there's a door.” He'd sooner not do the next bit. “It had to start from something. I think that it got hold of what was left on the line. It's got your voice.” ᴹ
+“It isn't like Arai's. Nobody's made it by themselves,” he says. “There are four hundred people in that street, and they've all been going round by the other side. It's three weeks. They go home, and nobody mentions it; and it's all been going in there, the whole lot, like rain down a drain. It's quite big. It'd eat anybody who went in. It can't get out, yet; it hasn't found that there's a door.” He'd sooner not do the next bit. “It had to start from something. I think that it got hold of what was left on the line. It's got your voice.” ᴹ
 
 “*My* voice,” says Himeno. ᴴⁱ
 

@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 49
 **Source episode:** S13E312
-**Continuity state:** Tuesday 9 September, day one hundred and ninety-eight, from six in the evening to past one. The four of them go to Asagaya. Two of them can see what's in the phone box and two can't; Makima borrows Mau's eyes, and Kobeni holds her hand. He's put something in Himeno's ten-yen coin. She goes in by herself, listens to all of it, and tells it what she'd needed to hear, and pays for the call. After that she buys the chocolate. At home Kobeni's been so good that Makima, who's got papers to finish, asks what she'd like to do with Mau. She says that she doesn't need anything. Then she thinks of something. There's a rule, afterwards, and it goes up on the refrigerator: nobody goes to sleep like that but Makima. She goes to sleep like that.
+**Continuity state:** Tuesday 9 September, day one hundred and ninety-eight, from six in the evening to past one. The four of them go to Asagaya. Two of them can see what's in the phone box and two can't; Makima borrows Mau's eyes, and Kobeni holds her hand. He's put something in Himeno's ten-yen coin. She goes in by herself. It isn't any good talking to it; it only gets bigger. So she pays for the call, and hangs up on it. After that she buys the chocolate. At home Kobeni's been so good that Makima, who's got papers to finish, asks what she'd like to do with Mau. She says that she doesn't need anything. Then she thinks of something. There's a rule, afterwards, and it goes up on the refrigerator: nobody goes to sleep like that but Makima. She goes to sleep like that.
 
 *When: Tuesday, September 9, 1997. Himeno's street in Asagaya, and the flat. It's a fine evening.*
 
@@ -45,7 +45,7 @@ She hadn't told anybody about that. She looks at him; and then she opens up her 
 
 He takes it. It's only a brown ten-yen piece. It's got a temple on the one side, with steps. He shuts it up in his fist, and holds it there for as long as it would take you to warm an egg. She's watching between his fingers with the left eye. There's a light in there. It's blue. It's so blue that it makes a noise.
 
-“It's only made out of what it's made out of,” says Mau. “That's all you can do with them. You can't hit one with a chair. You've got to have some of the same.” He turns her hand over. He puts the coin in the middle of it. It's cold now, and it's heavier than it ought to be, it tugs a bit, like a dog that's seen somebody. “It'll know what to do. You've just got to put it in the slot.” ᴹ
+“It's only made out of what it's made out of,” says Mau. “You can't hit one with a chair. You've got to have some of the same.” He turns her hand over. He puts the coin in the middle of it. It's cold now, and it's heavier than it ought to be, it tugs a bit, like a dog that's seen somebody. “It'll know what to do. You've just got to put it in the slot.” ᴹ
 
 “And then what?” ᴴⁱ
 
@@ -55,11 +55,17 @@ She lets out a breath. It's nearly a laugh.
 
 “That was the part I couldn't do,” says Himeno. “I was all right with the talking.” ᴴⁱ
 
+“It isn't you, in there,” says Mau. He doesn't generally go on about things. He's got hold of her wrist. “It's got your voice, and it'll say anything. It doesn't know what it's saying. It's like when a parrot's got hold of a word. You can't be nice to it. You can't cheer it up; it isn't sad. It's only *hungry*. If you're frightened then it'll have that as well. It'll have all it can get.” He looks at the box. “It's going to try to eat you.” ᴹ
+
+“Can it?” ᴴⁱ
+
+“No.” There's an inch of nothing, all round her, as thin as a breath. He's had it on her since they left the office. “It can have a go at that. It'll feel as if it could. I just wanted you to know, before you said that you would.” ᴹ
+
 She doesn't go. She stands there, with her toes at the edge of the kerb. She looks at the hat that Makima's holding; she hadn't noticed that she'd taken it off. Something very tall has stood up, along the pavement, at her heels. It's got its hand on its sword.
 
 “Will you be there?” she says. It isn't to the shadow. ᴴⁱ
 
-“I'm there already,” says Mau. He isn't being clever. There's an inch of nothing, all round her, as thin as a breath. She can have it on for as long as she likes. “I was then.” ᴹ
+“I'm there already,” says Mau. He isn't being clever. “I was then.” ᴹ
 
 * * *
 
@@ -73,57 +79,77 @@ She puts her hand on the door. That's where the woman had put hers, that night, 
 
 She's got them open now, the two of them. She pulls.
 
-It makes room. It doesn't want to. It squeaks, all up the glass, and she gets herself in sideways, with her purse held up against her chest, and the door swings to behind her. It's right up against her. It's all down the one side of her like a wet coat. The little hands have turned round. They pat at her. They're trying to find out if she's got any shopping.
+It's all soft. It gives. It squeaks, all up the glass, and she gets herself in sideways, with her purse held up against her chest, and the door swings to behind her. It's right up against her. It's all down the one side of her like a wet coat. The little hands have turned round.
 
 The receiver's about a foot from her nose.
 
 “*There's two people on the corner of my street,*” it says. It's all in a rush; she's trying to be quiet. “*I know what you said. I know that it's the weekend.*” ᴴⁱ
 
-“That's all right,” says Himeno. ᴴⁱ
+“All right,” says Himeno. “All right, I'm here.” She'd had it all worked out. She'd been at it since lunch, behind a file. She'd thought that if there was only somebody who'd *answered*. “It's me. You can stop now. I got home.” ᴴⁱ
 
-It stops.
+“*There's two people on the corner of my street,*” it says. ᴴⁱ
 
-Nobody's ever answered. It's been in here for twenty-four nights, with a line open, and it's said the whole thing from one end to the other, over and over; and it's waited, each time, just where you'd wait. It doesn't know what comes next.
+“I know there are. They've gone. There was a—” ᴴⁱ
 
-“*I only came out for cigarettes,*” it says. ᴴⁱ
+“*I know that it's the weekend.*” ᴴⁱ
 
-“I know you did.” She's got her back against the glass. She can feel her own heart. It's going like anything. Somebody wound it up for her, this morning. “It wasn't your fault. You did it all right. You went and found a telephone. You had the right money.” ᴴⁱ
+It isn't listening. It hasn't got anything to do it with. It's just her own voice, going round; and the hands have found her. They don't pat. They've got her by the sleeve, and the hair, and they're pulling. There's an inch that they can't get through, and they're going at it like fingers at a tin. She can't smell the soap any more. The neck's coming down. It bends, and bends, and it opens, right at the end, where it stops; it's all red in there, and it goes a long way back, and it's got *teeth*. It comes down over the top of her head like a sack.
 
-The neck's coming down. It bends, and bends. It's got the end of it an inch from her hair, it's all red, and open, and it's breathing. She can hear Igris take a step. She puts out her hand behind her, flat, on the glass, where he'll see it. *Wait.*
+It shuts. It's dark.
 
-“*She's coming over,*” it says, in a tiny voice. “*What do I do?*” ᴴⁱ
+“*She's coming over,*” it says, in a tiny voice, from all round her. “*What do I do?*” ᴴⁱ
 
-Oh, she remembers that. It's got into her very bones. She'd had that in her mouth for three weeks. She'd be cleaning her teeth.
+And she's back there. She's got her hand on this same glass. There's a nice clean cuff, and a needle. She can't find her breath. She'd had that in her mouth for three weeks, she'd be cleaning her teeth, *what do I do, what do I do*; and she feels the thing *swallow*. It likes that. It's getting bigger. There's a crack gone up the door, with a noise like a pistol; there's the panes creaking. There's another one gone. It's having it out of her like somebody drinking through a straw.
 
-“Nothing,” says Himeno. It's running down her face. She's smiling at it. “You don't have to do anything, you poor old thing. You can stop there. He was looking the whole time. He's *always* bloody looking. He'd sent somebody before you'd even found your purse.” ᴴⁱ
+There's a thump, on the roof. That'll be Igris. She's only got to shout.
 
-She's got the coin. It's pulling so hard that it stings. She finds the slot by feel.
+*It isn't sad,* he'd said. *It's only hungry.*
 
-“There was a person who came,” she tells it. “He held out his hand. It's all right to take it. I know that it's a funny colour.” She sniffs. “I got the chocolate, in the end. It was a *leek*. I'll get it tonight.” ᴴⁱ
+There's a bit of a light. It's coming up between her fingers. It's blue. It shows her the inside of its mouth; and it shows her the glass, on the other side of that, gone as black as a looking glass. There's a woman in it. She's got her hair all over the place. She's got a cardigan on, and her purse held up in front of her. She looks about twelve.
 
-She lets it go.
+*Oh,* thinks Himeno. *It's you that wanted telling.*
 
-It doesn't clink. It goes *ting*; it's like a glass being struck, it's very pure, and it goes on. She sees it drop. There's a blue thread, behind that steel plate, going down, and down, much further than there's any telephone to go. Every one of those hands has opened. It's gone so bright in there that she can see the bones in her own.
+“You did it all right,” she says. She isn't talking to it. She's looking straight past its teeth. “You went and found a telephone. You had the right *money*. It wasn't your fault that she came over.” ᴴⁱ
 
-“*Oh,*” it says. It sounds so surprised. “*He's there.*” ᴴⁱ
+“*What do I do?*” it says. “*What do I do? What do I do? What do I—*” ᴴⁱ
 
-She takes hold of the receiver. It's only plastic. It's warm, as if someone had been holding it for a long time. She puts it back on the hook. She does it carefully, with both hands. And there's that small, ordinary click.
+“He'd sent somebody before you'd even found your purse.” It's running down her face. She's nearly got her breath. “He was looking the whole time. He's *always* bloody looking. You can stop going round by the school.” ᴴⁱ
 
-It lets go of the glass. It goes all at once, from the hands up, every elbow of it; it's just smoke. It's as thick as a chimney, for about as long as you'd hold your breath. It finds the gap at the top of the door, and it goes out there, and up over the bathhouse. There's nothing left on her at all. Her cardigan's dry.
+It doesn't care for it. There isn't anything in that to eat. It shakes her, it's got her by the whole head, it's worrying her like a rag; and she's got one arm, and she's got it out, in front of her, along the cold steel, feeling. There's the hook. There's the slot. The coin's pulling so hard that it stings.
+
+“And as for *you*,” says Himeno. ᴴⁱ
+
+She shoves it in with her thumb.
+
+It doesn't clink. It goes *ting*; it's like a glass being struck, it's very pure, and it goes on. There's a blue thread, behind that steel plate, going down, and down, much further than there's any telephone to go. And every one of those voices stops, in the middle of a word. All of the hands have let go. It's trying to get its mouth off her. It's got its back against the glass, it's scrabbling; it wants to get *out*. It can't find the door.
+
+It screams. It isn't her voice at all. It never had been. It's like a drain.
+
+She takes hold of the receiver. It's only plastic. She puts it back on the hook. She doesn't do it carefully. She does it as you'd do it to somebody who'd rung up in the middle of the night, and breathed.
+
+“*Wrong number*,” says Himeno. ᴴⁱ
+
+It comes to bits. It goes all at once, from the hands up, every elbow of it; it's just smoke. It's as thick as a chimney, for about as long as you'd hold your breath. It finds the gap at the top of the door, and it goes out there, and up over the bathhouse. There's nothing left on her at all. Her cardigan's dry.
+
+It's a telephone box. It smells of soap. There's some glass on the floor.
 
 * * *
 
 From across the road, it's not a lot to look at.
 
-There was a woman in a telephone box. She'd talked for a bit. All the lights in the street had gone up, and then down again, and somebody's dog barked. And now she's standing there with her forehead on the glass.
+There was a woman in a telephone box. All the lights in the street had gone up, and then down again; two of the panes went, and somebody's dog barked. And now she's standing there with her forehead on the glass.
 
-“It's gone,” says Makima. She's got her eyes open. She hasn't let go of anybody. She's had that from inside, a whole half of it, up through her own hand that'd been on that heart since the morning. Her face is wet. She hasn't noticed. “She told it that it'd had the right *money*.” ᴹᵏ
+It had been different, if you'd got his eyes. Makima's nails have gone right through his sleeve. “It's got her *head*,” she'd said. “It's getting bigger! It's having it *off* her, I can feel it go, Mau, get her out!” And he'd had his hand up. He'd had it up the whole time, with two fingers a bit apart. He'd been as white as a sheet. “She's all right,” he'd said. “Wait. She's got her arm free. *Wait*—” ᴹᵏ ᴹ
+
+“It's gone,” says Makima. She's got her eyes open. She hasn't let go of anybody. Her face is wet. She hasn't noticed. “She told it that it had got the wrong *number*.” ᴹᵏ
 
 Kobeni doesn't ask. She's been watching the pavement. There's a boy, with a satchel. He's come along by the bathhouse wall, kicking a can; he's got to the corner where they cross. He looks over the road, and he looks in front of him. He keeps straight on. He goes right by it. He gives the door a bit of a bang with his hand, as he passes, just for the noise.
 
 Himeno comes out. She's holding on to the frame.
 
-“*Well?*” she shouts, across the whole street. “Did you *see?* I hung up on it!” ᴴⁱ
+She's got a bit of glass in her hair. She's shaking from head to foot.
+
+“*Well?*” she shouts, across the whole street. “Did you *see?* I hung *up* on it!” ᴴⁱ
 
 And Mau's grinning. He's got both of his hands up over his head, as you would for somebody who'd come in first. Kobeni goes over the road like a shot off a shovel; she gets her round the middle, with her head down, and they nearly go in at the greengrocer's.
 

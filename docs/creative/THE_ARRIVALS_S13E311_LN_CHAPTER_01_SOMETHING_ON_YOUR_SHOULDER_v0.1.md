@@ -229,9 +229,9 @@ He turns the cup over. It's sitting there, in the middle of the blotter, with it
 
 *It's fine*, it says. *It's fine. It's really fine.*
 
-“I know,” says Mau. “You can stop.” ᴹ
+It'd go on saying it all night. It'd say it to a wall.
 
-He puts out one fingertip. There's a speck of blue on the end. It's not any more than you'd use to put out a candle.
+Mau puts out one fingertip. There's a speck of blue on the end. It's not any more than you'd use to put out a candle.
 
 It doesn't make a mess. It comes undone. It starts at the fingers; they go soft at the ends, and they're smoke. It's the arms, then, and it's the knees. It's only a bit of dark smoke, about as much as you'd get from a match, going up off the blotter in a string; and that smile's the last of it. There isn't a mark on the paper.
 

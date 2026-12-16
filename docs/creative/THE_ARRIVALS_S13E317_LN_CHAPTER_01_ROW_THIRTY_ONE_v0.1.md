@@ -379,21 +379,31 @@ It's ten. It's Kishibe's. They'd said that they would have the one, to go down w
 
 “It *looked* at me.” ᴴⁱ
 
-“It's very nice,” says Makima. She has a sip. She rolls it round. She might be having barley water. “It tastes as though somebody'd set fire to a piano. I can't say that it *does* anything. I went out with you all in March. You had to be poured into a taxi.” She looks in the glass. She sounds a bit wistful. “I used to think, *is it broken?* I'd see them all get so fond of each other. I thought that I must have been given a bad one.” ᴹᵏ
+“It's very nice,” says Makima. She has a sip. She rolls it round. She might be having barley water. “It tastes as though somebody'd set fire to a piano. It doesn't do anything to *me*. It goes to Mau.” ᴹᵏ
 
-Himeno considers this. It takes her right down to the bottom. She puts out a hand, and she pats her on the thigh, three times, very slowly.
+“What does?” ᴴⁱ
 
-“You're fond *sober*,” says Himeno. “That's much worse. You've got no *excuse*.” ᴴⁱ
+“All of it. I drink it, and he gets drunk.” She says it as you'd say that the gas was included. “It was the same in March, when I went out with you all. I got up in the morning, and did my buttons; and he couldn't lift his head off the pillow. I had to make him soup.” She holds her glass out to Himeno, to be filled. “I get the taste,” says Makima. “He pays for it.” ᴹᵏ
+
+Himeno considers this. It takes her right down to the bottom.
+
+“Then you've not got a drop in you,” she says. “And you've sat out here with me for an *hour*. You let me tell you about my *aunt*.” ᴴⁱ
+
+“I liked the aunt,” says Makima. ᴹᵏ
+
+Himeno puts out a hand, and she pats her on the thigh, three times, very slowly.
+
+“You're fond of me *sober*,” says Himeno. “That's much worse. You've got no *excuse*.” ᴴⁱ
 
 And she puts her cheek down, where her hand was, and she's gone.
 
-Mau's in the door, with a blanket. Makima's sitting quite still. She's got her cigarette held out, away to the side, so that it won't drop on anybody. There's a string of smoke going straight up. There isn't any wind at all.
+Mau's in the door, with a blanket. He's got hold of the frame with his other hand. He hasn't touched a glass all night; he's had six of hers, and he's being very careful with the step. Makima's sitting quite still. She's got her cigarette held out, away to the side, so that it won't drop on anybody. There's a string of smoke going straight up. There isn't any wind at all.
 
 **She's dribbling on me,** says Makima. He can feel her not moving. ᴹᵏ
 
-**Shall I take her?**
+**Shall I take her?** says Mau. ᴹ
 
-**No,** says Makima. **In a minute.** ᴹᵏ
+**You'd drop her,** says Makima. **In a minute.** ᴹᵏ
 
 * * *
 
@@ -401,7 +411,7 @@ It's nearly twelve.
 
 They're all in. It's nine feet, and it's still not enough. Kobeni had gone up, to see that the lamp was on; and she'd come down again. She'd said that it looked so funny, with nobody in them. She's got Mau's hand; she'd wanted to see if it was the same one. She's on the end, with her combs out. She's holding on to Himeno's sleeve. Nobody's touched anyone. Nobody had wanted to. They'd only all got in, one after another, and moved up close.
 
-Makima's awake. She's lying on him. She's got hold of his other hand.
+Makima's awake. She's lying on him. She's got hold of his other hand. He's stopped going round; it never lasts long, with him, now that he's mended.
 
 “You gave Himeno a fright,” she says. She says it into his neck. ᴹᵏ
 

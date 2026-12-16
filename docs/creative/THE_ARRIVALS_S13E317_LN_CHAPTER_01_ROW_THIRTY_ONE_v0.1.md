@@ -411,9 +411,11 @@ It's nearly twelve.
 
 They're all in. It's nine feet, and it's still not enough. Kobeni had gone up, to see that the lamp was on; and she'd come down again. She'd said that it looked so funny, with nobody in them. She's got Mau's hand; she'd wanted to see if it was the same one. She's on the end, with her combs out. She's holding on to Himeno's sleeve. Nobody's touched anyone. Nobody had wanted to. They'd only all got in, one after another, and moved up close.
 
-Makima's awake. She's lying on him. She's got hold of his other hand. He's stopped going round; it never lasts long, with him, now that he's mended.
+Himeno had been asleep before he'd put her down. Kobeni had meant to stay awake; she's gone, too, with her mouth open, and her fingers have come undone from his. There's only the two of them left.
 
-“You gave Himeno a fright,” she says. She says it into his neck. ᴹᵏ
+Makima's lying on him. She's got hold of his other hand. He's stopped going round; it never lasts long, with him, now that he's mended.
+
+“You gave Himeno a fright,” she says. She's whispering it, into his neck, so as not to wake anybody. ᴹᵏ
 
 “I know. I didn't mean to. I didn't know that it would.” ᴹ
 
@@ -441,7 +443,7 @@ He goes along it. He's counting. There's twenty-nine, and thirty.
 
 “It's on time,” says Mau. ᴹ
 
-There's a clock, in the hall. It's a cheap one, and it always clears its throat first. It does it now. They lie there, all four of them, and the dogs, and listen to it go.
+There's a clock, in the hall. It's a cheap one, and it always clears its throat first. It does it now. Nobody stirs. The two of them lie there, in among all that breathing, and listen to it go.
 
 In the dark, at the top of the house, there's a lamp on. There are four toothbrushes in a jar. There's a goldfish, going round.
 

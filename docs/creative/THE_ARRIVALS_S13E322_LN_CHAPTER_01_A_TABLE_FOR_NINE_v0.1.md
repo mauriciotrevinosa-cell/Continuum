@@ -15,7 +15,7 @@
 
 It's five o'clock on Friday morning, in bed. He's opened his eyes, and said it. Makima's got her chin on his chest. She hasn't asked him anything.
 
-“You were asleep,” says Makima. She'd been lying there half the night, going through everything that might take him away from her. ᴹᵏ
+“You were asleep,” says Makima. She's keeping her voice down. The other two are still off, one on each side; Himeno's got a pillow over her head. She'd been lying there half the night, going through everything that might take him away from her. ᴹᵏ
 
 “I heard you. You'd got to the six in the station. You did it eleven times.” He's put up a hand to her face. She's got shadows under her eyes like thumbprints. “I'm going to go there tomorrow,” says Mau, “and I'll see what it does. And then I'm going to come home. I said that I'd do the gutter.” ᴹ
 
@@ -27,7 +27,7 @@ It's five o'clock on Friday morning, in bed. He's opened his eyes, and said it. 
 
 There's nothing that he can say to that. She's got it in writing.
 
-There's a bump, over on the left. It's Kobeni. She's fallen off.
+There's a bump, over on the left. It's Kobeni. She's fallen off, and she hasn't woken up.
 
 * * *
 

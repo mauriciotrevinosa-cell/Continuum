@@ -13,7 +13,7 @@
 
 “You're open,” says Makima. ᴹᵏ
 
-It's pitch dark. It's ten to five. She's sitting on him. She's got him by the ears.
+It's pitch dark. It's ten to five. There's nobody else in the bed; she'd told the other two last night, quite nicely, that they'd be sleeping in their own. She's sitting on him. She's got him by the ears.
 
 “Am I?” says Mau. He's only half there. He can hear a gutter. ᴹ
 

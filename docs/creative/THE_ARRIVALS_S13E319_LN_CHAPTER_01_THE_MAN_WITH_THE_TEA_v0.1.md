@@ -13,7 +13,7 @@
 
 “I love you,” says Makima. ᴹᵏ
 
-It's five o'clock on Tuesday morning, and they're in bed. She's on top of him, with her ear down. She's got a crease across her cheek from his chain.
+It's five o'clock on Tuesday morning, and they're in bed. They've got it to themselves; Himeno and Kobeni had gone to sleep up in the long room last night, in the children's beds, and nobody'd had the heart to move them. She's on top of him, with her ear down. She's got a crease across her cheek from his chain.
 
 “I love you. You didn't go to sleep.” ᴹ
 

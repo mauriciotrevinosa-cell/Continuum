@@ -13,7 +13,7 @@
 
 “I love you,” says Makima. ᴹᵏ
 
-It's five o'clock. She's been lying there with her eyes open, waiting till it was all right to say it.
+It's five o'clock. She's been lying there with her eyes open, waiting till it was all right to say it. She's whispering. Kobeni and Himeno are in there with them, on the other side of him, and they've got another half an hour.
 
 “I love you,” says Mau. ᴹ
 

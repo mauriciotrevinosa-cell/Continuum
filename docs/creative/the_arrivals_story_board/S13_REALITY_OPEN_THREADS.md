@@ -181,3 +181,5 @@ Mauri quiere armar juntos el coraje de Denji y su conexión con Reze. Hay que es
 | — | Tama: matrimonio falso, el Devil del extraño | V89 #39–#43 |
 | — | Primer Sky de Makima (accidental, el florero) | V89 #44 |
 | — | "How's it going with the redhead?" | V89 #45 |
+
+> **V90 #50 es un one-off (Mauri, 15 dic 2026):** "okay ese si es un one off fue demasiado". Se queda como está, pero no se repite un capítulo de intimidad de todo el día. De aquí en adelante, a lo mucho un momento desarrollado y se sigue con el día.

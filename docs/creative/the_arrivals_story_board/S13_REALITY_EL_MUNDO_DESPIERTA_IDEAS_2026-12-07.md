@@ -220,3 +220,16 @@ Los ocho: Mau, Makima, Kobeni, Himeno, Cosmo, Pingtsi, Long y Tsugihagi.
 
 - **Las seis como extensión de Makima:** siente por ellas. Mientras Mau está con otra, por el link le dice a Makima que la ama.
 - **Escena del pan:** Mau va por pan, alguien lo mira de más, y las siete, cada una en lo suyo, ya están listas para la guerra.
+
+**Más de Mauri (2026-12-16, segunda tanda):**
+
+> osea si te refieres a comportamiento yo diria que esta bien mientras sea esporatico [...] algo que se peleaba mucho es sus estudios entonces como makima tal ves no han tenido algo y pues no saben como comportarse [...] pq pues siguen aprendiendo mas y mas
+
+> mau tal ves si sabe que son diferentes pero las ve como unas extensiones de makima y esto puede estar un poco retorcido [...] mau este con kobeni y dice que la ama en parte si es verdad pq la quiere y todo pero mau ya la ve como una extension de makima mas que un indviduo y makima puede saber eso y el puede fascinar
+
+> si si hace sentido pq mau tiene el shop y construction osea el sale por el amor al juego no pq lo necesite
+
+- **Las cuatro no saben cómo comportarse porque nadie les enseñó,** igual que Makima. Se les puede salir algo torpe o infantil de vez en cuando, y cada vez menos. Claude lo mantiene fuera de las escenas íntimas.
+- **Lo retorcido:** Mau sabe que son personas distintas, pero ya las ve como extensión de Makima. Cuando le dice "te amo" a Kobeni es verdad, y también va dirigido a Makima. Ella lo sabe y le fascina.
+- **Propuesta de Claude (sin aprobar):** que no se quede quieto. Kobeni lo sabe y no le molesta; Himeno lo sabe y sí le pesa, aunque haga un chiste. Y un día a Mau le sale algo que es nada más para una de ellas, y Makima lo nota antes que él.
+- **El pan:** Mau no lo necesita (Shop y Construction). Sale porque le gusta ir.

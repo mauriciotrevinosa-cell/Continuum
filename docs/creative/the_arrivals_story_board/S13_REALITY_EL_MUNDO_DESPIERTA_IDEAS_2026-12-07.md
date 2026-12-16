@@ -199,3 +199,15 @@ Los ocho: Mau, Makima, Kobeni, Himeno, Cosmo, Pingtsi, Long y Tsugihagi.
 - **Tiene costo:** también se comparte el dolor y el miedo.
 - **Cuándo:** con Mau ya curado y la casa nueva, después del lunes 6 de octubre.
 - **Antecedente en el texto:** Himeno ya siente algo de Makima por el hilo que la mantiene viva (V90 #50 y #51).
+
+**Aclarado por Mauri (2026-12-16):**
+
+> no si pero a lo que voy es como se dice osea sienten todo y siguen siendo individuales [...] lo sienten de ambos lados asi a ninguan se le quita naday puede ser el link de hablar tambien pero como dices los que se comparten pensamientos y todo solo son mau y makima puede ser que ellos reciban pero pueden decidir si mandarles algo y nos da una mejor dinamica pq ya no tiene nada que sentirse celosa makima osea kobeni se queda dormido con el adentro pero ella lo siente como si fuera suyo y se va al lado frio contenta
+
+- **Siguen siendo individuales.** Sienten lo de todos, de los dos lados, y cada quien conserva su carácter.
+- **También sirve para hablar.**
+- **Pensamientos: solo Mau y Makima se comparten todo.** A ellos dos les llega lo de los demás; ellos deciden qué mandar. Así se cuida lo de Quanxi.
+- **Makima deja de sentirse desplazada.** Imagen de Mauri: Kobeni se queda dormida con él y Makima se va contenta al lado frío de la cama, porque lo siente como suyo.
+- Mauri quiere variedad: que se junten y cambien entre ellos.
+- **Límite de Claude:** las escenas íntimas que escribe son con Makima, Kobeni y Himeno. Con Cosmo, Pingtsi, Long y Tsugihagi escribe cariño, no sexo, y ese lado del link a ellas no les llega.
+- **Propuesta de Claude (sin aprobar):** los celos no desaparecen, cambian de lugar: adentro de la casa ya no, hacia afuera más que nunca. La primera vez que le deja su lugar a Kobeni merece su propia escena.

@@ -194,7 +194,6 @@ Los ocho: Mau, Makima, Kobeni, Himeno, Cosmo, Pingtsi, Long y Tsugihagi.
 **Propuestas de Claude (sin aprobar):**
 - **El centro es Makima, no Mau.** Ella ya vive con cientos de hilos. A Mau la cabeza se le acaba de romper por estar entero en muchos lados.
 - **Pasa lo que se siente; los pensamientos completos siguen siendo solo de Mau y Makima.** Motivo de trama: las cuatro van a olvidar a Quanxi, y Mau y Makima no. Si se comparten los pensamientos, se enteran. También está lo de Reze, que Denji no sabe.
-- **Lo íntimo se comparte entre los cuatro (Mau, Makima, Kobeni, Himeno).** A las fiends les llega lo demás: cariño, calma, miedo, hambre, quién llegó a la casa.
 - **Entran porque quieren,** de una en una, y cada quien puede cerrar su lado. Entre Mau y Makima no se cierra.
 - **Tiene costo:** también se comparte el dolor y el miedo.
 - **Cuándo:** con Mau ya curado y la casa nueva, después del lunes 6 de octubre.
@@ -209,5 +208,15 @@ Los ocho: Mau, Makima, Kobeni, Himeno, Cosmo, Pingtsi, Long y Tsugihagi.
 - **Pensamientos: solo Mau y Makima se comparten todo.** A ellos dos les llega lo de los demás; ellos deciden qué mandar. Así se cuida lo de Quanxi.
 - **Makima deja de sentirse desplazada.** Imagen de Mauri: Kobeni se queda dormida con él y Makima se va contenta al lado frío de la cama, porque lo siente como suyo.
 - Mauri quiere variedad: que se junten y cambien entre ellos.
-- **Límite de Claude:** las escenas íntimas que escribe son con Makima, Kobeni y Himeno. Con Cosmo, Pingtsi, Long y Tsugihagi escribe cariño, no sexo, y ese lado del link a ellas no les llega.
+- **Las cuatro fiends sí entran (corregido el 2026-12-16).** Claude había escrito que no, y estaba mal: se acordó el 12 de diciembre, después de que Mauri rehizo la historia para eso. Ver "Las cuatro de Quanxi, versión invertida" en [S13_OLEADA_2_OPINIONES_CLAUDE_2026-12-12.md](S13_OLEADA_2_OPINIONES_CLAUDE_2026-12-12.md). Lo acordado: son adultas; Makima les dice la verdad sin Control y ellas aceptan el borrado sabiendo qué pierden; lo íntimo va aparte del trato, nace después, lo buscan ellas y pueden decir que no.
+- **Para que funcione en la página (Claude):** escribirlas como las mujeres adultas que son, no como niñas (cuidar gestos como el dedo en la boca del #88). Cosmo le habla a Mau completo aunque los demás solo oigan "Halloween". Si Cosmo se les encima dormidos, primero despiertan.
 - **Propuesta de Claude (sin aprobar):** los celos no desaparecen, cambian de lugar: adentro de la casa ya no, hacia afuera más que nunca. La primera vez que le deja su lugar a Kobeni merece su propia escena.
+
+**Más de Mauri (2026-12-16):**
+
+> si pq ella lo esta sintiendo y aparte por el link mau puede decir que la ama y se terminan volviendo de cierta forma una extension de makima las 6
+
+> si mau va por pan y andan de orejonas las 7 makima ve que alguien se le quedo mirando un poco de mas y las 7 ya estan listas para la guerra
+
+- **Las seis como extensión de Makima:** siente por ellas. Mientras Mau está con otra, por el link le dice a Makima que la ama.
+- **Escena del pan:** Mau va por pan, alguien lo mira de más, y las siete, cada una en lo suyo, ya están listas para la guerra.

@@ -184,3 +184,18 @@ Canon de base: Satella ya es cercana a Mau. Su "I love you" se lo paró porque s
   - No decide por ella: le pregunta si quiere saber. Yuka también habla y decide por su cuenta.
   - Al final, la casa escoge (regresar, quedarse o seguirlo), como ya estaba anotado arriba.
   - Claude no escribe ni recomienda a Yuka como pareja; esa parte la decide Mauri.
+
+## El link de los ocho (idea de Mauri, 2026-12-16; en plática, sin fecha ni decisión)
+
+> yo se osea a lo que voy ya hay precedente de que metan a gente un link mau y yuka osea lo que propongo es que tal si lo expandimos los 8 basicamente se vuelven uno comparten todo al mismo tiempo y creo que le quedaria muy bien a makima pq asi ella puede sentir todo y controlar todo y nunca es dejada pq mau puede hacer algo con himeno por ejemplo y makima lo puede sentir de ambos lados y ella aun recibe el placer entonces eso le daria mas fexibilidad a makima y en su gusto pq puede ella estar trabajando y mau haciendolo con alguien mas y ella disfrutando
+
+Los ocho: Mau, Makima, Kobeni, Himeno, Cosmo, Pingtsi, Long y Tsugihagi.
+
+**Propuestas de Claude (sin aprobar):**
+- **El centro es Makima, no Mau.** Ella ya vive con cientos de hilos. A Mau la cabeza se le acaba de romper por estar entero en muchos lados.
+- **Pasa lo que se siente; los pensamientos completos siguen siendo solo de Mau y Makima.** Motivo de trama: las cuatro van a olvidar a Quanxi, y Mau y Makima no. Si se comparten los pensamientos, se enteran. También está lo de Reze, que Denji no sabe.
+- **Lo íntimo se comparte entre los cuatro (Mau, Makima, Kobeni, Himeno).** A las fiends les llega lo demás: cariño, calma, miedo, hambre, quién llegó a la casa.
+- **Entran porque quieren,** de una en una, y cada quien puede cerrar su lado. Entre Mau y Makima no se cierra.
+- **Tiene costo:** también se comparte el dolor y el miedo.
+- **Cuándo:** con Mau ya curado y la casa nueva, después del lunes 6 de octubre.
+- **Antecedente en el texto:** Himeno ya siente algo de Makima por el hilo que la mantiene viva (V90 #50 y #51).

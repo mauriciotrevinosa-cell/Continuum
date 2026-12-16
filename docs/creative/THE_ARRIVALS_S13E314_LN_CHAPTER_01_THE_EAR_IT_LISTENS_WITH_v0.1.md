@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 52
 **Source episode:** S13E314
-**Continuity state:** Thursday 11 September, day two hundred. Makima can't walk, and won't be mended; and it turns out that Mau can't either. so she folds a piece of sky, and carries him in to breakfast on it. It's the first time that she's made it go anywhere, or that she's carried him. The dolls on the windowsill turn out to be called Ciel and Noise, and to live in Mau; Kobeni had thought so since the fireworks. Ciel does the introductions. Noise had it all written out, and loses his voice, and makes them a flower each. Then she has a complaint to make, and a question to avoid. After that he carries her. Himeno has put a line on the refrigerator. Thursday's duck; the four of them, upstairs, with a cushion. They get to talking about dogs: the one that sneezed, the one that slept in the hall for a month, why only Tiramisu has a name. Somebody asks Mau if he ever had one, and he remembers a fight, and that at the end of it there was a dog. He's been in there the whole time. He's never been let out, because nobody here could see him. At home, with the furniture pushed back, Mau makes a vow: Ear will never fight in this world, and everyone in it will be able to see him. Ear agrees. Nine. Mau knows the name and doesn't know where he got it. Out past the bay something has come up that doesn't care about any of them; it only wants a heart.
+**Continuity state:** Thursday 11 September, day two hundred. Makima can't walk, and won't be mended; and it turns out that Mau can't either, so she folds a piece of sky, and carries him in to breakfast on it. It's the first time that she's made it go anywhere, or that she's carried him. The dolls on the windowsill turn out to be called Ciel and Noise, and to live in Mau; Kobeni had thought so since the fireworks. Ciel does the introductions. Noise had it all written out, and loses his voice, and makes them a flower each. Then she has a complaint to make, and a question to avoid. After that he carries her. Himeno has put a line on the refrigerator. Thursday's duck; the four of them, upstairs, with a cushion. They get to talking about dogs: the one that sneezed, the one that slept in the hall for a month, why only Tiramisu has a name. Somebody asks Mau if he ever had one, and he remembers a fight, and that at the end of it there was a dog. He's been in there the whole time. He's never been let out, because nobody here could see him. At home, with the furniture pushed back, Mau makes a vow, and pays for it with one of his ten: Ear will never fight in this world, and everyone in it will be able to see him. Nine. Mau knows the name and doesn't know where he got it. Out past the bay something has come up that doesn't care about any of them; it only wants a heart.
 
 *When: Thursday, September 11, 1997. The flat, the car, the third floor, and the flat. It's clear, with a bit of a wind.*
 
@@ -491,7 +491,17 @@ She thinks of that. He feels it go down. She thinks about a thing lying in the d
 
 He reaches up, and gets hold of her foot.
 
-“There's a thing that I could do,” he says. “It's a sort of a bargain. It's with nobody; it's with the way things are. You give something up, and it's got to be something that you'd miss. And you get something else. It has to be fair. You can't cheat, it knows.” He's turning it over. “I'd have to ask him, though. It wouldn't be me that was giving it.” ᴹ
+“There's a thing that I could do,” he says. “It's a sort of a bargain. It's with nobody; it's with the way things are. You give something up, and it's got to be something that you'd miss. And you get something else. It has to be fair. You can't cheat, it knows.” He's turning it over. “I've got ten. I could give up the one. He'd never fight for me again, not in this world, not if there was a knife at my throat. And they could all see him.” ᴹ
+
+“Would you miss him?” ᴹᵏ
+
+“He's the first one that I'd put up.” ᴹ
+
+“Will he mind?” ᴹᵏ
+
+“He's mine,” says Mau. “I put my hands up, and he comes. He doesn't get a vote.” ᴹ
+
+“No,” says Makima. She thinks that's quite right. “Nor do mine.” ᴹᵏ
 
 * * *
 
@@ -517,25 +527,21 @@ He's not as big as that. He's up to Mau's chest. He's black, with no shine on hi
 
 Every dog along the wall has stood up. They can't see him, either. Tiramisu's got his nose going, up and down. He whines.
 
-**Oh,** says Makima. She's shut her eyes. She's got both hands pressed on the front of that dress. **Oh, he's** ***frightened.*** ᴹᵏ
+**Oh,** says Makima. She's shut her eyes. She's got both hands pressed on the front of that dress. **Oh, he thinks that he's at** ***work.*** ᴹᵏ
 
-“It's all right,” Mau's saying. He's got down on one knee. “There isn't anybody. I'm sorry. I ought to have come before. It's only the house.” ᴹ
+“Down,” says Mau. He doesn't raise his voice. ᴹ
 
-The dog looks at him. There's one ear that's black, and it's flat to its skull. And there's the other. It's white. It's come round; it's up, and it's listening.
+It's down before he's shut his mouth. It's flat to the boards, the whole length of it, with its chin between its paws. It hasn't so much as looked at anybody else. There's one ear that's black, and it's folded to its skull. And there's the other. It's white. It's come round to him; it's up, and it's listening.
 
-He tells it. He doesn't put it in any special way, he says it as you'd tell anybody. He says there's a place here, if it would like one. There's a mat. There's an old lady who bites. He says that nobody would be able to see it; only that there was a way they might. It would have to give up the one thing. It's a big thing. It's the teeth. It'd never fight again, not here, not for him, not if there was a knife at his throat. It'd only be a dog.
+“Doesn't he want to know what for?” says Himeno. She's got her chin on the back of the sofa. ᴴⁱ
 
-“You can say no,” says Mau. “You can go on as you are. I'll come and see you, either way. I'll do it every day.” ᴹ
+“He's never asked me yet,” says Mau. ᴹ
 
-There's such a hush. The lamp's buzzing.
+There's such a hush. The lamp's buzzing. Kobeni's staring hard at a place about a yard to the left of it, with her hand held out.
 
-It thinks about it. You wouldn't say that it had got a face for it. It turns that long, ruined head, and it looks along the wall. There are eight of them. They're shivering, and they haven't run. It looks at a small person with three combs in, who's staring hard at a place about a yard to the left of it, with her hand held out. It looks at one with her feet in the air. It looks for a good long while at the one in blue.
+He has a good look at it. He ought to; it's what he's paying with. It's got all that jaw. He'd only have to point. It'd go through that wall, and the one behind it, and it'd bring him back whatever he'd pointed at. And there'll be a day, very likely, when he wants just that, and he'll put up his two hands, and nothing's going to come.
 
-It opens its mouth. It's full of teeth, right back to the hinge. It comes up to Mau. It gets its jaws round his forearm, as gently as you'd carry an egg; and it lets go.
-
-Then it lies down, and puts its chin on his foot.
-
-“He says all right,” says Mau. He's had to clear his throat. ᴹ
+That's the price. It seems about right.
 
 * * *
 

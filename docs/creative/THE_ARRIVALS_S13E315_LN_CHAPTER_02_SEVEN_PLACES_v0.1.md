@@ -189,7 +189,7 @@ He's in between her and the door. He's got his legs planted. Every hair on him's
 
 The face in the gap stops being sorry.
 
-The door goes. It comes in, flat, with the chain still on it. He's through, he's got something in his hand that's as long as a ruler. And Ear doesn't jump. He can't. He knows it, he'd put his jaws round an arm, and given it his word. There's a knife; and there's Kobeni, who'd held out her hand to him in the wrong place. He hasn't got a thing in the world to stop it with.
+The door goes. It comes in, flat, with the chain still on it. He's through, he's got something in his hand that's as long as a ruler. And Ear doesn't jump. He can't. It's been signed; Mau had put a hand on his head, and said it out loud, and that was that. There's a knife; and there's Kobeni, who'd held out her hand to him in the wrong place. He hasn't got a thing in the world to stop it with.
 
 So he stands there. He just doesn't get out of the way.
 

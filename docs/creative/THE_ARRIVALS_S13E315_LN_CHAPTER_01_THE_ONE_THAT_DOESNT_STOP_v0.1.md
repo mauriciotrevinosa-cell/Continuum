@@ -257,7 +257,7 @@ Makima has got up off her chair. She doesn't say anything. She comes and sits do
 
 Kobeni turns off the tap. She dries her hands. She goes over to the drawer by the stove, quite calmly, and looks through it; and she takes out a rice paddle. It's cherry wood. It's got a proper edge.
 
-On the mat, with his back to all of them, with his face to the door, there's a dog who's given up his teeth. He's standing up. He's got one ear flat, and one ear raised.
+On the mat, with his back to all of them, with his face to the door, there's a dog who isn't allowed to bite. He's standing up. He's got one ear flat, and one ear raised.
 
 It's ten past nine.
 

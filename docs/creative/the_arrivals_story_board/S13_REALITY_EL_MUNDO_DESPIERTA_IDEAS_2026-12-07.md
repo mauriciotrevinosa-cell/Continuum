@@ -233,3 +233,13 @@ Los ocho: Mau, Makima, Kobeni, Himeno, Cosmo, Pingtsi, Long y Tsugihagi.
 - **Lo retorcido:** Mau sabe que son personas distintas, pero ya las ve como extensión de Makima. Cuando le dice "te amo" a Kobeni es verdad, y también va dirigido a Makima. Ella lo sabe y le fascina.
 - **Propuesta de Claude (sin aprobar):** que no se quede quieto. Kobeni lo sabe y no le molesta; Himeno lo sabe y sí le pesa, aunque haga un chiste. Y un día a Mau le sale algo que es nada más para una de ellas, y Makima lo nota antes que él.
 - **El pan:** Mau no lo necesita (Shop y Construction). Sale porque le gusta ir.
+
+**Más de Mauri (2026-12-16, tercera tanda):**
+
+> las cuatro tienen que ir a clase long se sujeta a makima pitsgui y otra con kobeni y no la sueltan y cosmo aferradisima a mau diciendo halloween varias veces y mau entendiendo todo que esto es un pancho pq creen que las van a abandonar o que deciden ir a comprar algo y pueden hacer un pancho o negociar
+
+> el i love you puede ir a las dos pq como el las ve parte de makima ya las ama por eso y ahi cambiamos mucho del inciio osea porque ahora son parte de la patrona y me gusta qeu se note osea aun son individuos como dices pero como ya sienten todo y asi pues ya son parte de ella entonces puede verlos asi y no quedari mal
+
+- **Primer día de clases.** Long agarrada de Makima, Pingtsi y Tsugihagi de Kobeni, Cosmo de Mau. Pancho o negociación: creen que las van a abandonar.
+- **El "I love you" va para las dos.** Mau las ama porque son parte de Makima, y siguen siendo ellas. Tiene que notarse el cambio desde el principio de Reality.
+- **Propuestas de Claude (sin aprobar):** que sea una secundaria nocturna para adultos (夜間中学; verificar cómo eran en Tokio en 1997). El miedo al abandono les viene de Quanxi, y no saben de dónde sale; solo Mau y Makima lo saben.

@@ -15,13 +15,13 @@ On Sunday Mau's eyes go *click*, at five, as they always do, and there it all is
 
 There's the sea. There's a man in Chiba taking in a sign. It's all been washed, and hung up, and the sky's that thin clear blue that you get when something big's gone by in the night and not stopped. Mau lies there, and looks at it. It doesn't weigh anything. He'd forgotten that it could be like this. It's as if he'd been wearing somebody else's glasses since August, and they'd given him back his own.
 
-He tries to sit up. He can't find where he starts.
+He tries to sit up. He can't find where he starts. They'd all four gone to sleep in a row: there'd been Makima, and him, and Kobeni, and Himeno by the wall. It isn't a row now. They've been moving about all night.
 
-He goes about it in order. He's on his back. There's Makima; she's where she was when he went to sleep, round him like ivy, with her cheek on the cold side, and a leg thrown over. She's still got him. She's got him in as far as he'll go, in her sleep, and every so often she gives a small possessive squeeze, as you'd feel in your pocket for your keys. He knows that leg. But there's an arm, across his neck, with a plaster on the elbow, and that isn't hers. There's something on his shins that's hot and weighs as much as a calf. There are feet in his armpit. They're very cold. He follows them up; they go into the quilt, and there's a long hump, with a dog on it, and at the far end, hanging clean off the bed, with her hair sweeping the floor, and her mouth wide open, there's Kobeni.
+He goes about it in order. He's on his back. There's Makima; she's where she was when he went to sleep, round him like ivy, with her cheek on the cold side, and a leg thrown over. She's still got him. She's got him in as far as he'll go, in her sleep, and every so often she gives a small possessive squeeze, as you'd feel in your pocket for your keys. He knows that leg. But there's an arm, across his neck, with a plaster on the elbow, and that isn't hers; it's Himeno's. She's come right over the top of Kobeni, and she's asleep on his collarbone. There's something hot and heavy on his shins, and it's the old dog. There are feet in his armpit. They're very cold. He follows them up; they go into the quilt, and there's a long hump, with a dog on it, and at the far end, hanging clean off the bed, with her hair sweeping the floor, and her mouth wide open, there's Kobeni.
 
 The bed's nine feet across. He'd meant it to be eight.
 
-He's got nowhere to go. There's nobody wants him. He counts: there's one, two, three; there are nine, and one's on the pillow with its back to him. They're all breathing. It's all out of step. It sounds like a harbour.
+He's got nowhere to go. There's nobody wants him. He counts: there are three of them, and him; there are eight dogs, and one's on the pillow with its back to him. They're all breathing. It's all out of step. It sounds like a harbour.
 
 *It's all in here,* thinks Mau. *I needn't go anywhere to look.*
 

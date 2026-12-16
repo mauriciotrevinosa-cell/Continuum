@@ -367,17 +367,23 @@ He's twisted right round to see her. He's got soap on one ear. He's looking at h
 
 * * *
 
-There's the bed, after that. It's *their* bed, it's the one that she's only ever seen the foot of. It's had eight dogs in it since the film.
+Himeno's on her way to her own room. She's got it all ready, she's going to say good night; she's got a bed of her own, down at the end there, with plaster on it.
 
-She'd been going to say good night. She'd got it all ready. She's got her own, down at the end there; there's a shelf in it. She had stopped, on the mat, when he put her down. There's a card on the handle that says *SHUT*; and Kobeni had gone straight past it, yawning, as you'd go past a thing about the gas. Kobeni had looked back. She'd held up the quilt.
+She has to go by theirs. It's Mau and Makima's door, with the card on the handle that says *SHUT*. It's open. He's in bed already, and so's Makima. Kobeni's gone straight in after them, yawning, as if she'd always slept there. She's got in on the near side of him; and she's looking back, and holding up the quilt.
 
-“It won't go,” Himeno had said. “There's the four of us. There's eight of *them*.” ᴴⁱ
+“Come on,” says Kobeni. “You'll get cold.” ᴷᵒ
 
-And he'd put his hand on the bedpost.
+“There isn't room,” says Himeno. She's stopped on the mat. “There's the four of us. There's all of *them*.” It's had eight dogs in it since the film. ᴴⁱ
 
-So there's the wall, and there's Himeno. There's Kobeni, who's gone off already, with her cold feet on her shins. She's got Tiramisu on her head. It's dark. The rain's only coming in handfuls.
+Mau puts his hand on the bedpost. The bed gets wider. It does it without waking a single dog.
 
-She can hear them, over on the other side.
+“Now there is,” says Makima. “Shut the door behind you.” ᴹᵏ
+
+So she doesn't go to her own room. She gets in.
+
+She's at the edge, next to the wall. Kobeni's beside her, and has gone off already, with her cold feet on her shins, and Tiramisu on her head. Mau's on the other side of Kobeni, and then there's Makima. That's all four. The lamp's out. The rain's only coming in handfuls.
+
+Himeno's the only one who isn't busy or asleep. She can hear the two of them, over the top of Kobeni.
 
 It isn't loud. She'd had a whole day of that, on Wednesday, coming in at the back like coal down a chute. It's nothing like that. She's going over him. She's doing just as she'd said, an inch at a time; it's her mouth, you can hear it stop, and go on. “That's one,” says Makima. She's hardly breathing it. “She's got sharp little teeth, hasn't she? That one's Kobeni. That's mine. That's mine, I did that on Tuesday.” There's a kiss to every one. She's putting her own on top. And he's saying it. He's just saying the same three words, over and over, each time she gets to a new place, like someone telling beads. ᴹᵏ
 
@@ -397,10 +403,10 @@ It's Sunday. She's seeing Aki at eleven. They're going to look at a fridge.
 
 She thinks, *I'll tell him.* She thinks that he'll get his notebook out.
 
-There's something heavy come down across her ankles. It's done a circle first. It lies there, and it sighs, the whole way along. She puts down her foot, and finds one ear. It's the good one.
+There's something heavy come down across her ankles. It's done a circle first. It lies there, and it sighs, the whole way along. It's the old one. She puts down her foot, and finds an ear.
 
 “There was this widow,” says Himeno, to the dark, very softly, “and she'd got a parrot.” ᴴⁱ
 
 The ear turns round.
 
-She remembers now. She tells it to him. It isn't even very funny.
+She remembers now. She tells it to the dog. It isn't even very funny; and somewhere about the vicar she's asleep, as well, and that's all four of them.

@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 62
 **Source episode:** S13E321
-**Continuity state:** Thursday 18 September, day two hundred and seven, from eight in the morning to one at night. Makima waters a fern. It's had an ear in it since last Monday, and she's been telling it things. She and Mau go round the shop at Ikebukuro with the manager and a list of two hundred and twelve dummies, and somebody's left them a glove. In the afternoon an old man has an order for forty palms. After supper Makima takes Mau down the passage and shuts the door, and that leaves two people and nine dogs on the white sofa with a film; the second half of the chapter is Kobeni's. There's a murder in it. They never do find out who.
+**Continuity state:** Thursday 18 September, day two hundred and seven, from eight in the morning to one at night. Makima waters a fern. It's had an ear in it since last Monday, and she's been telling it things. She and Mau go round the shop at Ikebukuro with the manager and a list of two hundred and twelve dummies, and somebody's left them a glove. In the afternoon an old man has an order for forty palms. After supper Makima takes Mau down the passage and shuts the door, and that leaves two people and eight dogs on the white sofa with a film; the second half of the chapter is Kobeni's. There's a murder in it. They never do find out who.
 
 *When: Thursday, September 18, 1997. The third floor, a department store, a flight of sixty-one steps, and the white sofa. It's turned out fine.*
 
@@ -163,7 +163,7 @@ She's crossed her legs. She crosses them the other way. There's not a sound from
 
 “It's not slopping. It's the bloody *Flood*.” She's got it out through her teeth. “She's, I don't know what he's doing, I don't want to know what he's, he's got to have his, *oh*, you *cow*, that's not *fair*—” and she has grabbed a cushion, and bitten it. ᴴⁱ
 
-Ear's looked round. He looks at the screen again. He's a dog who minds his business.
+Tiramisu's looked round. He looks at the screen again. He's a dog who minds his business.
 
 Kobeni isn't sure what you do. She thinks. If it was a tap, then you'd want a bucket. She shifts up. She puts her arm through Himeno's arm, under the blanket, and gets hold of her hand, and it shuts on hers as if she'd fallen off a boat. It's burning. She can feel the pulse in it. It's going along at such a lick; and it'll be the same as Makima-san's, at the other end, and that'll be because of him. It's like those tins that you have, with a string.
 

@@ -85,7 +85,7 @@ They wait. It's quite a small bump. It's shaking. There's an awful hooting noise
 
 “I've got no *clothes*,” says the sheet. ᴴⁱ
 
-“There's one of your stockings on Ear,” says Mau. ᴹ
+“There's one of your stockings on Tiramisu,” says Mau. ᴹ
 
 * * *
 
@@ -203,7 +203,7 @@ He doesn't say anything at first. He's closing the doors, along the row, where p
 
 It's gone one, and Mau and Makima have got the flat to themselves.
 
-It's most peculiar. Kobeni's got the dogs by the river. All nine; it's only Ear who needs a lead, and that's so people won't be frightened. Arai had been putting the last screw in the front door, and had happened to have a ball on him. Beru's gone, to see that nobody picks the flowers.
+It's most peculiar. Kobeni's got the dogs by the river, all eight. Mau's put Ear away; there's no call for anybody to mind the door, when he's at home and awake. He'd pointed at the floor; and there'd been a dog there, and then there wasn't. Arai had been putting the last screw in the front door, and had happened to have a ball on him. Beru's gone, to see that nobody picks the flowers.
 
 They're in the living room, with the furniture pushed back. The balcony's open. There's a long piece of sun come in, and lain down on the good rug. She'd said that she wanted to *look* at the place, with a pencil; and she'd looked, for about a minute and a half.
 
@@ -357,7 +357,7 @@ It takes them till nine.
 
 It's up at the top of the green stairs, in the long room; there's all that space. He makes her the beds. He asks her how long. Kobeni takes down her curtain, and cuts it in four. They're in a row, under the windows, with the heads all the one way. There's a bit of card on each, for a name. Himeno goes out, and comes home with four toothbrushes, and an enormous goldfish. She'd lost her head. Kobeni's done rice balls, quite small, with faces; and there's one that's got a moustache. Noise has been up there for hours. He's made them each an animal. He'd wanted to know what would be suitable, and no one could tell him, so there's a bear, and a rabbit; there's a sort of a horse. He'd stood in front of the last of them, with his hat off, for a long time. It's a dog. It's got one white ear.
 
-Ear's had a look at that. He'd sniffed it all the way round. He's lain down there, across the ends of all four.
+Mau's had the real one out again. “Up there,” he'd said. “You'll stop with her, when she comes.” So he's up there, lying across the ends of all four.
 
 Makima doesn't help. Nobody's expected her to. She goes up by herself, when it's done, to see what's become of the ironing board. She looks at four small beds, with a lamp, and it doesn't do anything to her; she thinks that it's a good deal of trouble to go to, for somebody whom nobody's met. She thinks that the curtain was a waste.
 

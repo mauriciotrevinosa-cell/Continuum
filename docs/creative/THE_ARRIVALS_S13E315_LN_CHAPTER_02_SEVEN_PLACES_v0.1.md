@@ -183,15 +183,17 @@ There's a noise that she's never heard before. It's low. It's coming up through 
 
 He's in between her and the door. He's got his legs planted. Every hair on him's on end, and he's the size of a calf. He's looking at that nice square face through four inches of gap; and the white ear's flat out sideways, as stiff as a board.
 
-*That isn't his heart,* the ear says. *I sat on his hat. I know him. That's somebody else's.*
+He'd been told. If it was somebody that they didn't know, he was to say so.
 
-“He *likes* Sekine-san,” says Kobeni. ᴷᵒ
+*That isn't his heart,* the ear says. *I had his this morning. That's somebody else's.*
+
+“He lets Sekine-san *by*,” says Kobeni. ᴷᵒ
 
 The face in the gap stops being sorry.
 
-The door goes. It comes in, flat, with the chain still on it. He's through, he's got something in his hand that's as long as a ruler. And Ear doesn't jump. He can't. It's been signed; Mau had put a hand on his head, and said it out loud, and that was that. There's a knife; and there's Kobeni, who'd held out her hand to him in the wrong place. He hasn't got a thing in the world to stop it with.
+The door goes. It comes in, flat, with the chain still on it. He's through, he's got something in his hand that's as long as a ruler. And Ear doesn't jump. He can't. It's been signed; Mau had put a hand on his head, and said it out loud, and that was that. There's a knife; and there's Kobeni, behind him. He hasn't got a thing in the world to stop it with.
 
-So he stands there. He just doesn't get out of the way.
+But he's been told to mind the door. So he minds it. He just doesn't get out of the way.
 
 The kick's a hard one, with a boot on the end of it. They all hear it, and how hollow it sounds. He goes right down the passage on his side, with his claws scrabbling, and fetches up against the green stairs. He gets up. He's on three legs. He comes back. He gets in front of her again, and he's whining, now, he's shaking all over; and he plants his feet.
 
@@ -333,7 +335,7 @@ Ear's on the good rug. He's had two ribs gone. Mau's done it; it had taken him r
 
 “You were so *brave*,” she's telling him. She's told him nineteen times. “You couldn't do *anything*. You're the bravest one there is.” ᴷᵒ
 
-He doesn't know what it's about. He'd stood in a doorway. There's a person crying on his ear; it's the good one. He lets her.
+He doesn't know what it's about. He'd been told to mind a door. There's a person crying on his ear; it's the good one. He lets her.
 
 Himeno's washing a pan. She's got it under the tap. She keeps on stopping, and turning it to the light. There's a dent in it, and it's got a nose.
 
@@ -403,7 +405,7 @@ It's ten past two in the morning, at the flat.
 
 Mau goes round to see that everybody's in. He does it every night. He doesn't need to, he could do it from his bed. But he'd like to have feet, tonight. He'd like to have the boards under them, and to have to open doors.
 
-The front one's standing in its frame, with eleven screws in. Arai's asleep against it. There are eight on the mat; and there's a ninth, and it isn't on the mat, it's going along behind him with its nails clicking. He looks in at the living room. He goes up the green stairs, as far as the last but one. Kobeni's on her back, with her mouth open, and the rice paddle on her pillow. He comes down.
+The front one's standing in its frame, with eleven screws in. Arai's asleep against it. There are nine on the mat. There's one of those with its eyes open. “That'll do,” says Mau. “Lie down”; and it lies down. He looks in at the living room. He goes up the green stairs, as far as the last but one. Kobeni's on her back, with her mouth open, and the rice paddle on her pillow. He comes down.
 
 He goes by the bath. There's a bit of passage, after that. It's dark. There's a yellow door at the end.
 
@@ -429,7 +431,7 @@ He doesn't say anything. He'd seen her hear it. He'd seen the spoon stop.
 
 “I was drying a spoon,” says Himeno. It's coming out of her very low. “I was going to make some sort of a joke about it. And I looked round, and you'd gone all over the *city*, and there wasn't any of you left; you were just a chair with some blood on it. I thought, *I've got a list as long as your arm of things that I'm going to get round to.* I thought, *I'll do it when I've thought of how to put it.*” She's stopped. It's quite a time before she goes on. “I'm not very good at waiting,” she says. “I've been so *good*, and I'm no good at it.” ᴴⁱ
 
-There's a moth, going round the bulb, by the bath. Ear's sat down.
+There's a moth, going round the bulb, by the bath.
 
 “It isn't locked,” says Himeno. ᴴⁱ
 
@@ -515,7 +517,7 @@ She isn't. She's lying on top of him, in the dark, with him in her; she's got he
 
 It had been two handkerchiefs, and a tea towel.
 
-She counts a hundred. She counts another. At the foot of the bed something's lifted its head; she can see the one white ear, up against the window. It's turned towards them. It isn't asleep, either.
+She counts a hundred. She counts another. She isn't the only one. She can always tell, with a dog. Their door's shut; and right down at the other end of the passage, on the mat, something's lifted its head, and there's one white ear come round towards them.
 
 “*You* heard it, as well,” says Makima, in a whisper. ᴹᵏ
 

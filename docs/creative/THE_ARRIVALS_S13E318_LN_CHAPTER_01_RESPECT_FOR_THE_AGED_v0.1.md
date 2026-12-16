@@ -21,7 +21,7 @@ That's all. She gets up off him. She goes and runs the bath.
 
 It's the day that the plane comes in, and nobody's late. They do it as you would the morning of an examination. Kobeni's washing rice. She's done it twice. Himeno's ironed her own shirt, and burned it, and Beru's come and taken it out of her hand. There's toast; there's a good deal of it left. Every so often one or other of them will go up the green stairs, as if she'd forgotten something, and come down again.
 
-Ear's up there. He won't come for his breakfast. He's lying across the ends of the beds, with his chin on the last one. He'd had a look at each of them, in the hall, in their coats. He'd put his head down again. *I'll wait here,* the black ear says. *Somebody ought to be in.*
+Ear's up there. He's lying across the ends of the beds, with his chin on his paws, where Mau had put him last night. Kobeni had taken him up some breakfast. He'd looked at it, and he'd looked at the stairs. There's nobody come yet; so he's stopping where he is.
 
 Makima's doing Mau's tie. She's on the third try. She's got her good suit on, and a pearl in each ear; she might be going to be photographed for a stamp.
 

@@ -5,37 +5,23 @@
 **Volume:** 90
 **Reading order:** 53
 **Source episode:** S13E315
-**Continuity state:** Friday 12 September, day two hundred and one, from five in the morning to ten past nine at night. Ten on the bed, if you count the dog twice. Breakfast is for six. Something old is walking in along the floor of the sea: the Drowning Devil, that nobody has hired, that doesn't care about the Division or the attaché or money. It has taken hearts since there was water, and every one of them has stopped; it's heard one that doesn't. Ciel has a map and a button. Makima won't have Mau go out to meet it. Denji's chest keeps missing a step. In Hong Kong a man with reading glasses hears that for one night the thing in Tokyo is going to be looking at the sea, and spends what he's got left. Himeno helps with the plates. At ten past nine it comes up out of the water at Shibaura; and at the same minute, in seven places, somebody knocks.
+**Continuity state:** Friday 12 September, day two hundred and one, from five in the morning to ten past nine at night. Breakfast is for six. Something old is walking in along the floor of the sea: the Drowning Devil, that nobody has hired, that doesn't care about the Division or the attaché or money. It has taken hearts since there was water, and every one of them has stopped; it's heard one that doesn't. Ciel has a map and a button. Makima won't have Mau go out to meet it. Denji's chest keeps missing a step. In Hong Kong a man with reading glasses hears that for one night the thing in Tokyo is going to be looking at the sea, and spends what he's got left. Himeno helps with the plates. At ten past nine it comes up out of the water at Shibaura; and at the same minute, in seven places, somebody knocks.
 
 *When: Friday, September 12, 1997. The flat, the third floor, the flat again, and the bottom of Tokyo Bay. The night of it is Chapter 54.*
 
 * * *
 
-Somebody's breathing on Mau's foot.
+It's five o'clock on Friday, and there's a pink light. Mau's in bed, on his side, with Makima along the front of him, as they'd gone off; he'd only put it in so that she'd know where it was. She still knows. She's had her hand shut round his thumb all night.
 
-It's five o'clock on Friday, and there's a pink light. He's in bed, on his side, with Makima along the front of him, as they'd gone off; he'd only put it in so that she'd know where it was. She still knows. She's had her hand shut round his thumb all night. He's looking past her hair, down the length of the bed. There's a hill under the covers where their legs are. There's a black head lying on top of that, on its chin, with one white ear.
+She has her face in the pillow, and her behind tucked up tight against him, and she'd started it herself, a minute ago, before she was properly awake. It was only a stretch. She'd felt him there, from the inside, like the first stair; and she'd stretched again.
 
-The brown eyes are open. They're fixed on the place where the hill's begun to move.
-
-“He's *looking* at us,” says Makima. ᴹᵏ
-
-She's whispering. She has her face in the pillow, and her behind tucked up tight against him, and she'd started it herself, a minute ago, before she was properly awake. It was only a stretch. She'd felt him there, from the inside, like the first stair; and she'd stretched again.
-
-“He's keeping watch,” says Mau. ᴹ
-
-“I can't do it if he's going to be *interested*.” ᴹᵏ
-
-Ear puts his head on one side. The hill had stopped, and he'd been following it.
+“I'm not doing anything,” says Makima. ᴹᵏ
 
 She holds out for about as long as you could hold a hot plate. Her legs have come back. She can feel them, she's delighted with them; they're stiff, and they've got the whole of Wednesday in them yet, in all the places where you'd turn down a page. There's a soreness that's gone mellow. He hasn't done a thing. He's lying there as warm as a loaf, with his nose behind her ear, filling up in her by degrees without any idea of hurrying; and that's what does it, it's how *easy* it is. She's never in her life had a thing that she could just leave in overnight.
 
 “Don't move the blanket,” says Makima. ᴹᵏ
 
-They don't move the blanket. They hardly move. She's got the knack of it, from all that breakfast; she does it with nothing but the inside of her, a long slow gathering and letting go, like someone working a pair of bellows in the dark, and he lies still for her and lets himself be drawn. He gets his hand round in front. He finds her, all soft and sleepy, and he only rests two fingers there, one to each side, so that each time that she tightens she brings it up against him by herself. It's so quiet. There's a bird started. He can hear, very faintly, the sound that they're making, and it's no louder than a person tasting something. He tells her that he loves her; he says it on the back of her neck, with his lips, and not his voice, and she gets it there. The link's wide open. There isn't any telling, in that pink light, under that weight of dog, which of them's sleepy, and which of them's the one that's being held. It rises like milk in a pan. She goes up with it, and he goes up with her, it's the same milk; it trembles along the rim, and neither of them does anything to stop it. It goes over the side. She sighs, and curls up her toes. He gives it all to her in slow warm beats, one after another, and she counts, for no reason, with her thumb on his thumb.
-
-The hill gives a sort of a shiver, and lies down.
-
-Ear considers it for some time. Then he puts out a paw, as big as a saucer, and lays it on top, so that it'll stay.
+They don't move the blanket. They hardly move. She's got the knack of it, from all that breakfast; she does it with nothing but the inside of her, a long slow gathering and letting go, like someone working a pair of bellows in the dark, and he lies still for her and lets himself be drawn. He gets his hand round in front. He finds her, all soft and sleepy, and he only rests two fingers there, one to each side, so that each time that she tightens she brings it up against him by herself. It's so quiet. There's a bird started. He can hear, very faintly, the sound that they're making, and it's no louder than a person tasting something. He tells her that he loves her; he says it on the back of her neck, with his lips, and not his voice, and she gets it there. The link's wide open. There isn't any telling, in that pink light, which of them's sleepy, and which of them's the one that's being held. It rises like milk in a pan. She goes up with it, and he goes up with her, it's the same milk; it trembles along the rim, and neither of them does anything to stop it. It goes over the side. She sighs, and curls up her toes. He gives it all to her in slow warm beats, one after another, and she counts, for no reason, with her thumb on his thumb.
 
 * * *
 
@@ -71,7 +57,7 @@ She doesn't say it as she says most names. Her voice has dropped.
 
 “It's *old*. It was there before there were boats. It's Drowning.” She scrapes the knife clean, on the edge of her toast, and lays it down. “They don't go out for it. It's in none of the books. You can't hunt it; you'd have to go where it lives. It's never come up. It's never wanted anything that wasn't already on the way down.” ᴹᵏ
 
-Nobody's eating. Ear has come and leaned on somebody's leg.
+Nobody's eating. The toast's going cold.
 
 “It's hearts,” says Mau. He's listening; he has his head bent. “It's got them all in there. They're on it like mussels. It holds on to somebody, when they're going down, and it puts its ear there. It likes the noise. That's all. I don't think it means any harm. And then it stops; it always stops. It's been every time, since there was a sea. It's got millions, and they're every one of them quiet.” ᴹ
 
@@ -110,6 +96,18 @@ They look at her.
 “He told me. In Matsushima. He thinks that you just walk.” She's gone pink, but she isn't taking it back. “I only thought that somebody should say it.” ᴷᵒ
 
 “I'll tell Aki,” says Himeno. She's got her hat. She puts out a hand, and pulls Kobeni up by the wrist. “He'll know where there's a rope.” ᴴⁱ
+
+Sekine's come up for the bags. He's got as far as the mat, and stopped; there's a great black dog sitting on it, with one white ear up, listening to him.
+
+“That's Sekine-san,” says Mau. “He's all right. You're to let him by.” ᴹ
+
+Ear lets him by.
+
+“Can't he come with us?” says Kobeni. ᴷᵒ
+
+“He stops in, or I put him away,” says Mau. He's looking for his shoes. “He's not a pet, Kobeni. He's a thing that I've got.” He says it to the dog, after that, and he doesn't make a song about it. “Mind the door. If it's somebody that we don't know, then say so.” ᴹ
+
+The ear goes up. That's all that there is to it. They go down to the car; and when the door's shut he's still there, in the middle of the mat, with his back to the other eight.
 
 * * *
 
@@ -185,9 +183,7 @@ He sits down to the telephone; and he spends all that he's got left.
 
 * * *
 
-They have a late lunch, upstairs, with the door shut. It's only the two of them, and the dog.
-
-He won't be left. He'd got into the car. He'd sat on Sekine's hat. He's lying across the threshold like a rug, with his chin on his paws, and everyone who's wanted to bring in a file has had to step over him, and say *hello, boy*; there've been four typists who hadn't got a file.
+They have a late lunch, upstairs, with the door shut. It's only the two of them.
 
 Makima's eating her rice on the floor, with her back against Mau's chest, between his knees. She's got it all in a bowl. She stops chewing, every so often.
 
@@ -257,7 +253,7 @@ Makima has got up off her chair. She doesn't say anything. She comes and sits do
 
 Kobeni turns off the tap. She dries her hands. She goes over to the drawer by the stove, quite calmly, and looks through it; and she takes out a rice paddle. It's cherry wood. It's got a proper edge.
 
-On the mat, with his back to all of them, with his face to the door, there's a dog who isn't allowed to bite. He's standing up. He's got one ear flat, and one ear raised.
+On the mat, with his back to all of them, with his face to the door, there's a dog who isn't allowed to bite. He's been there since the morning. He's standing up. He's got one ear flat, and one ear raised.
 
 It's ten past nine.
 

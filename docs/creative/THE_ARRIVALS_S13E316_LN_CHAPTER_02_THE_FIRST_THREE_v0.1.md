@@ -343,7 +343,7 @@ She's a Devil hunter. She's seen a man turned inside out by a hotel. She stands 
 
 “It's only moving things along,” he says. ᴹ
 
-They get in. It's all knees. She's got hot water up to her neck, and every bite's singing; there's someone's foot in the small of her back, and it must be Kobeni's, since it's cold. Kobeni's washing the plaster out of her hair. Himeno's got hold of Makima's ankle, and she's doing in between the toes. He's at the far end. He's having his back scrubbed by a person who means it. Nobody's saying very much. There's a black nose come over the side, with a white ear; and it's gone off, to tell the rest.
+They get in. It's all knees. She's got hot water up to her neck, and every bite's singing; there's someone's foot in the small of her back, and it must be Kobeni's, since it's cold. Kobeni's washing the plaster out of her hair. Himeno's got hold of Makima's ankle, and she's doing in between the toes. He's at the far end. He's having his back scrubbed by a person who means it. Nobody's saying very much. There's a grey nose come over the side; and it's gone off, to tell the rest.
 
 Makima has stopped scrubbing.
 
@@ -367,11 +367,11 @@ He's twisted right round to see her. He's got soap on one ear. He's looking at h
 
 * * *
 
-There's the bed, after that. It's *their* bed, it's the one that she's only ever seen the foot of. It's had nine dogs in it since the film.
+There's the bed, after that. It's *their* bed, it's the one that she's only ever seen the foot of. It's had eight dogs in it since the film.
 
 She'd been going to say good night. She'd got it all ready. She's got her own, down at the end there; there's a shelf in it. She had stopped, on the mat, when he put her down. There's a card on the handle that says *SHUT*; and Kobeni had gone straight past it, yawning, as you'd go past a thing about the gas. Kobeni had looked back. She'd held up the quilt.
 
-“It won't go,” Himeno had said. “There's the four of us. There's *that* one, he's as big as a sofa.” ᴴⁱ
+“It won't go,” Himeno had said. “There's the four of us. There's eight of *them*.” ᴴⁱ
 
 And he'd put his hand on the bedpost.
 

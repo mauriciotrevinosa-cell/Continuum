@@ -103,7 +103,7 @@ She'd thought that she would take him in some tea, and look at him.
 
 She's got as far as the bed. There's a person on the floor. It's Kobeni.
 
-She's on the far side, where you wouldn't see her from the door. She's sitting on the boards in yesterday's shirt, with her back against the mattress, and her knees up. Ear has his chin on one of them. The other eight have come in and arranged themselves; she must have let them in one by one. She has a rice paddle in her lap. She isn't asleep. She's got her head tipped back so that it's only just touching his hand, where it's hanging over the edge.
+She's on the far side, where you wouldn't see her from the door. She's sitting on the boards in yesterday's shirt, with her back against the mattress, and her knees up. The old one has her chin on one of them. The other seven have come in and arranged themselves; she must have let them in one by one. She has a rice paddle in her lap. She isn't asleep. She's got her head tipped back so that it's only just touching his hand, where it's hanging over the edge.
 
 She sees the bare feet, and her eyes come up.
 
@@ -127,7 +127,7 @@ Kobeni gets in. She does it as she'd get into a bath that might be hot. She's go
 
 “I don't mind,” whispers Kobeni. ᴷᵒ
 
-And it's all very well; but nobody had asked the dogs. The old one's got up already. She's got her teeth in the quilt, and she's pulling herself up by it. Then there's the grey one. There's Tiramisu, on the pillows, where he's known for months that he ought to be. There's a moment when it's all legs. Ear waits until they've finished. He looks at what's left; he climbs on very carefully, a foot at a time, and lies down across everybody's shins, and the bed says something in its throat.
+And it's all very well; but nobody had asked the dogs. The old one's got up already. She's got her teeth in the quilt, and she's pulling herself up by it. Then there's the grey one. There's Tiramisu, on the pillows, where he's known for months that he ought to be. There's a moment when it's all legs. That's eight. It finishes up with the old one lying across everybody's shins, and the bed says something in its throat. The ninth hasn't come. Ear's out on his mat, with his face to the door. He's been told to mind it, and the only person who could tell him anything else is asleep.
 
 Makima gets in at the other side. She has to move a tail.
 
@@ -351,7 +351,7 @@ Kishibe nods. He's got one hand on the banister. He looks round; he's grinning, 
 
 There's rice gruel, with an egg in it, and ginger. Kobeni made it. She'd put a plum on the top, dead in the centre, and looked at it, and moved it.
 
-Makima feeds him. He's got two good arms. He's in the corner of the white sofa, in a blanket, with his hair sticking up; and she's on his knee, and has the bowl, and blows on each spoonful; she has every other one herself, to see if it's hot. Ear's on his feet. Kobeni's down by the table leg, with hers. She's had such a sleep that she's got the pattern of his ribs on her ear. Ciel's reading out the messages. There's one from Power. It says that she has ONE (1) GLOVE, and wishes to know if there's a reward.
+Makima feeds him. He's got two good arms. He's in the corner of the white sofa, in a blanket, with his hair sticking up; and she's on his knee, and has the bowl, and blows on each spoonful; she has every other one herself, to see if it's hot. The old one's on his feet. Kobeni's down by the table leg, with hers. She's had such a sleep that she's got the pattern of his ribs on her ear. Ciel's reading out the messages. There's one from Power. It says that she has ONE (1) GLOVE, and wishes to know if there's a reward.
 
 And there's Himeno, on the arm of the chair, right over on the other side of the room. She's eaten three grains. She's had a bath. She's had two. Her hair's all brushed, and the camellia's in it; she's wearing a big grey jersey that she might have put on to do the drains. She's told one joke since they sat down. It had a widow in it. She'd forgotten how it came out.
 

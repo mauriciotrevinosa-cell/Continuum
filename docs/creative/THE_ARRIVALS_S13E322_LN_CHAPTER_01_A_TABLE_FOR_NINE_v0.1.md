@@ -97,7 +97,7 @@ You can see her face light right up.
 
 “There are NINE,” says Power. ᴾᵒ
 
-She's gone flat against the coats. They've all come to see who it is. They're in a half-ring, with their tongues out. She's got Meowy on her head, like a hat.
+She's gone flat against the coats. Eight of them have come to see who it is. They're in a half-ring, with their tongues out. The ninth's still on his mat. He's been told that it's company. She's got Meowy on her head, like a hat.
 
 “They're quite friendly,” says Mau. ᴹ
 

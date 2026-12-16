@@ -89,7 +89,7 @@ Son dos cambios distintos. **CE:** un punto en la corteza frontal, como un grano
 | **Denji** | Perdió contra Mau como Pochita; se lo lleva Reze |
 | **Reze** | Todos saben que es la Bomba (Moscú, julio). Su tren sale el **martes 23 de septiembre**; el lunes 22 deja el boleto en la mesa de Aki y ya no lo recoge (#87). No quiere a Mau cerca de Denji |
 | **Kishibe** | Le apuntó a Mau caído y no disparó. Se lo dijo a Makima |
-| **Ear** | Sin CE de Mau, no está. Solo quedó la correa |
+| **Ear** | Sin CE de Mau, no está. Solo quedó su tapete, junto a la puerta |
 | **El del té con leche** | Retiró el contrato y quiere conocerlos |
 | **Himeno** | Sin awakening. Sigue dormida, con la escritura yendo rápido (Mau se lo dijo a las 12:30). En el sótano vio, con el ojo izquierdo de siempre, el aura de Mau: la soltó toda en Ikebukuro y llegó hasta Kasumigaseki (como Yuta en JJK) |
 

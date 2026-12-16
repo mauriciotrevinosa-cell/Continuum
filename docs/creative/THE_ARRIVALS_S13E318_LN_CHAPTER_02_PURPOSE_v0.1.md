@@ -157,7 +157,9 @@ He's sitting on the boards, against the wall, because Makima's sitting there. Th
 
 There are the animals. They're on the pillows. She'd had each one up to her face. There'd been the bear; she'd held on to that for a good while. She had put it back, on the second bed, and pulled up the blanket. The rabbit's got a cough, she says. She's done the horse. She's got to the end, and there's a black one, that's got one white ear. She looks at that. She looks at what's lying on the floor, across the foot of it, as big as a calf.
 
-Ear lifts up his head. He's been waiting since breakfast. He gets to his feet, and he comes round. He puts his long nose down against her stomach, and lets out a breath, and leaves it there.
+“Go on, then,” says Mau. ᴹ
+
+Ear lifts up his head. He's been there since last night. He gets to his feet, and he comes round. He puts his long nose down against her stomach, and lets out a breath, and leaves it there.
 
 “*Der ist echt*,” says Hanne. She's whispering.
 
@@ -321,7 +323,9 @@ There's a light on, under the roof.
 
 Nobody had put it out. Himeno's up there. She's in the first bed, with her knees up to her chin, and her arms hanging out of both sides. She's got the bear. Mau carries Kobeni up the green stairs, and puts her in the second. She fits it quite well. He takes her shoes off. He gets the blanket up round her ears; he does it so carefully that she never stirs. The dogs are all along the wall.
 
-There's one that's been slept in. It's got a dent. Ear's on that. He's got his nose in it.
+There's one that's been slept in. It's got a dent. Ear's at the foot of it. He'd been told to stop with her, and nobody's told him that she's gone.
+
+“That'll do,” says Mau, very low. “Good dog.” He points at the floor; and there's only the boards, and the blanket with the dent in it. ᴹ
 
 Makima's stopped, at the ends of the beds. She's looking at the cards.
 

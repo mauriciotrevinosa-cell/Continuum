@@ -555,7 +555,7 @@ He's a dog. He's a big, black, rough-haired, worried-looking dog, with feet that
 
 “*Oh!*” says Kobeni. ᴷᵒ
 
-She's looking right at him. Her hand's still out. It's been out there the whole time, in the wrong place; and he gets up, and goes over, on those feet, and puts his nose in it.
+She's looking right at him. Her hand's still out. It's been out there the whole time, in the wrong place. “Go on,” says Mau; and he gets up, and goes over, on those feet, and puts his nose in it.
 
 “Hello, *you*,” says Kobeni. She's burst into tears. ᴷᵒ
 
@@ -569,7 +569,7 @@ Himeno's come round the end of the sofa. She's on her hands and knees. She's got
 
 And Makima hasn't moved. She's on the arm of the sofa, in her good dress, with her hands in her lap. She's waiting her turn. She's so perfectly still that you could have hung a hat on her. He feels her. It's that hand, that's always open. She'll not call him. She isn't going to so much as pat her knee.
 
-He's got himself up. He has a shake. He looks round, at all that; and then he walks over, with his nails clicking, and sits down in front of her, and looks her in the face. He's never seen anything like it. He can see there's something very big in there. He puts his head on one side. The ear goes up.
+The dog's got himself up. He has a shake. He looks round for Mau, to see what's next; and Mau tips his head, about an inch, at the one in blue. He walks over, with his nails clicking, and sits down in front of her, and looks her in the face. He's never seen anything like it. He can see there's something very big in there. He puts his head on one side. The ear goes up.
 
 “How do you do,” says Makima. It's hardly anything. “I'm in charge.” ᴹᵏ
 
@@ -609,35 +609,41 @@ Makima has got hold of his sleeve. She'd been there, in the thick of it. She'd f
 
 * * *
 
-He won't sleep on the mat.
+He's told to go on the mat.
 
-He tries. He gets in at the end of the row, next to the grey one. He goes round three times. He lies down, and gets up. He goes along the passage, *click, click, click*, in the dark, to see what there is: there's a yellow door, and he listens at it. There are some green stairs, and somebody saying *good night, Ear*, down them. He comes to theirs. It's shut. He hears them in there.
+“There,” says Mau; and that's where he goes. It's at the end of the row, next to the grey one. He doesn't go round three times, as the others do. He puts himself down, with his paws together and his face to the front door, and he'll be like that in the morning. Somebody says *good night, Ear*, down the green stairs. The white ear goes round, to see who it was. Nothing else does.
 
-They're only lying still. She'd said that she couldn't, and she can't; she's on her side, and he's behind her, with his arm over. She's got him to put it in, just the once, to keep the place. “It isn't anything,” she'd said. “It's only so I'll know where it is.” Neither of them's moving. It's as warm as a nest. They're talking about whether you could get nine on the bed.
+Mau shuts the bedroom door.
 
-There's a sigh at the bottom of the door. It's a long one. It goes all the way along the crack.
+They're only lying still. She'd said that she couldn't, and she can't; she's on her side, and he's behind her, with his arm over. She's got him to put it in, just the once, to keep the place. “It isn't anything,” she'd said. “It's only so I'll know where it is.” Neither of them's moving. It's as warm as a nest.
 
-“Mau,” says Makima. ᴹᵏ
+“You could put him back,” says Makima. “Couldn't you? Whenever you liked.” ᴹᵏ
 
-“Yes.” ᴹ
+“He'd go straight into the floor.” ᴹ
 
 “He's been in the dark for *two hundred days*.” ᴹᵏ
 
-He gets up and lets him in.
+“Then he can stop out,” says Mau. “He's got a mat. He can mind the house. If we don't need him, I'll put him away. He isn't coming on the bed, and he's not going to be trotting round after us all day. He's not that sort of dog.” ᴹ
 
-He lies on Mau's feet. He's a great deal heavier than you'd think. He gives them a look, the pair of them, over his paws, to see that it's all right; and the brown eyes go. They shut a bit at a time. He's got the black ear down, flat, like something folded up and put away.
+She thinks about it. He can feel her liking it. It had been as big as a van, and all jaw; and it's lying out there in the passage because he'd pointed at a bit of matting.
 
-“I love you,” says Makima. She's got herself back where she was. She's holding on to his thumb. “You held on to *me* like that. When I was pulling.” ᴹᵏ
+“He just *does* it,” says Makima. She's whispering. “You only said *there*.” ᴹᵏ
+
+“He's mine,” says Mau. ᴹ
+
+It goes right down to her feet, that word. She's got hold of his thumb.
+
+“I love you,” says Makima. “You held on to *me*, as well. When I was pulling.” ᴹᵏ
 
 “I love you. You bit harder.” ᴹ
 
 She's pleased about that. She's asleep inside a minute, with a smile on.
 
-It's a fine night. You can see right out. He does his rounds; he does them quite fast, these days, he's got a system. There are ninety. There are nine in the passage. There's a girl behind a yellow door, lying on her back, with her hands under her head and her eyes wide open. She isn't unhappy. She's thinking it out. She's looking at the ceiling as you'd look at the sea, when you'd put your costume on.
+It's a fine night. You can see right out. He does his rounds; he does them quite fast, these days, he's got a system. There are ninety. There are nine dogs in the passage. There's a girl behind a yellow door, lying on her back, with her hands under her head and her eyes wide open. She isn't unhappy. She's thinking it out. She's looking at the ceiling as you'd look at the sea, when you'd put your costume on.
 
-On his feet, something's moved.
+Out in the passage, something's moved.
 
-It isn't much. The dog's sound asleep. He's got his mouth open, and his paws are going. But the white ear has come up. It's turned itself round, towards the window. It's listening.
+It isn't much. Ear's just where he was put. He's got his chin on his paws. But the white ear has come up. It's turned itself round, towards the window. It's listening.
 
 Mau looks where it's pointing. He goes out over the roofs, and the cranes; he goes across the bay, and past the lights, where it drops off. It's black there. There are three hundred fathoms. There's something on the bottom that wasn't there at supper time, and it's walking.
 

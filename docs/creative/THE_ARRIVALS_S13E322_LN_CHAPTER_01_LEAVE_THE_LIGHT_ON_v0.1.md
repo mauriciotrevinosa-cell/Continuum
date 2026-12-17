@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 63
 **Source episode:** S13E322
-**Continuity state:** Friday 19 September, day two hundred and eight, from five in the morning to five the next morning. Everything's been done by noon. Makima sends the Division home. Denji stays behind at the window and asks Mau a question about a shed, and says he'll be in the window tomorrow, to see what Mau does when there's too many. At two Makima puts Mau to bed and tells him to stop looking; Kobeni and Himeno get in, and for the first time since February he sleeps properly, for four hours, while the three of them watch. Supper for four, with a candle in a bottle. Then the four of them in the one bed. When the other two are asleep, Makima turns the lamp out, and goes over Mau with her eyes shut, so she'll know him if she ever has to do it in the dark.
+**Continuity state:** Friday 19 September, day two hundred and eight, from five in the morning to five the next morning. Everything's been done by noon. Makima sends the Division home. Denji stays behind at the window and asks Mau a question about a shed, and says he'll be in the window tomorrow, to see what Mau does when there's too many. At two Makima puts Mau to bed and tells him to stop looking. Kobeni and Himeno get in. The three of them are going to watch him in shifts; they're all asleep inside the hour. Supper for four, with a candle in a bottle. Then the four of them in the one bed. When the other two are asleep, Makima turns the lamp out, and goes over Mau with her eyes shut, so she'll know him if she ever has to do it in the dark.
 
 *When: Friday, September 19, 1997, and the first hours of Saturday. The third floor, and the flat. It's the night before.*
 
@@ -93,39 +93,31 @@ Kobeni comes in at the half hour. She's got her slippers in her hand, so as not 
 
 Himeno doesn't knock. She's been on the balcony; she smells of the one cigarette. She gets in on the other side, all elbows, and says “*Budge*,” and he doesn't, and she fits.
 
-And he goes.
+He's asleep before Himeno's done fitting.
 
-He's never done it like that. He's always got the city on, at the back, the way you'd leave a wireless going in the kitchen. He lets it go quiet. He doesn't turn it off; it goes on going by, all of it, every lamp, and he doesn't follow any of it. There's only what's in the room. There's a weight on his chest, and two warm sides, and the sun moving over the quilt at the rate it does. He's asleep in about a minute. He sleeps like a stone at the bottom of a well.
+“We'll watch him,” says Himeno. She's propped up on one elbow, very serious. “In shifts. I'll take the first.” ᴴⁱ
 
-They don't. They lie there and watch him do it.
+“I'll take the second,” says Kobeni. ᴷᵒ
 
-“Is he really?” says Himeno. She's whispering. She's propped up on one elbow, to see. ᴴⁱ
+“I'm taking all of them,” says Makima. ᴹᵏ
 
-“Yes,” says Makima. She'd know. It's gone down the link like somebody letting out a long breath, and it's still going. “He's never once done that. Not since February.” ᴹᵏ
+So they watch him. They watch his chest go up and down. They watch the strip of sun get to the edge of the quilt and climb the wall. Himeno tells them that he dribbles, and Makima says that she knows, and Kobeni says that it's sweet. It's warm under there, and the blinds are down, and he's breathing so slowly.
 
-His mouth's come open. Kobeni's looking at it as if it was the sea.
+Kobeni goes first. She's still got her eyes open, and then she hasn't.
 
-Nobody says anything about tomorrow. It's in the room all the same. It's like a parcel that somebody's left on a chair. Every so often one of them looks at it.
+Himeno lasts till the sun's on the wardrobe. She's in the middle of saying something about Power. She doesn't finish it.
 
-“I've done the buses,” says Kobeni, after a while. She's saying it to his arm. “I could do them in my sleep. I think that I *have*.” ᴷᵒ
-
-“I've got Power,” says Himeno. “God help me.” ᴴⁱ
-
-“I've got chairs,” says Makima. ᴹᵏ
-
-They look at her.
-
-“Forty,” she says. “In a cellar. I'm going to sit there, with a list, and pick.” She's got her cheek on his chest; she's moving with it, up, and down. “I'm going to be underground, six miles away, all morning, and I'm going to be able to feel every single thing that happens to him.” ᴹᵏ
-
-Himeno puts out her hand, across him, and finds Makima's. It's the first time that she's ever done that without being asked. Makima looks at it. She lets it stay.
-
-He sleeps for four hours. They don't leave once.
+Makima's the last. She's on guard. She'd like it known. She's lying on him with her chin on his breastbone, and her eyes on his face, and she's going to stop like that until it's dark; and the next thing that she knows, there's a crease on her cheek from his shirt button, and it's six o'clock.
 
 * * *
 
 He wakes up at six, all at once, like a boy on his birthday.
 
-He's starving. He's got three women on him, and he's starving, and the sun's gone round to the wall; and somebody's been asleep on his arm and left a pattern on it. He can't remember ever having felt so *good*. He says so. Makima looks at him as if he'd brought her something on a plate.
+He's starving. He's got three women on him, fast asleep, and the sun's gone round to the wall; somebody's been on his arm and left a pattern on it. He looks at the three of them. They were going to watch him in shifts.
+
+“Who had the first?” says Mau. ᴹ
+
+Makima opens one eye. “Nobody,” she says, with great dignity. “It went very well.” ᴹᵏ
 
 They have supper in the kitchen, at their own table. It's the right size. It's for four. Mau had made it. Kobeni's done the curry. It's the Friday curry. There's too much of it. Himeno's put a candle in a bottle, and nobody says anything about that, either.
 

@@ -1,11 +1,11 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 92 — Who
+## Chapter 93 — Who
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 92
+**Reading order:** 93
 **Source episode:** S13E333
-**Continuity state:** Thursday 25 September, day two hundred and fourteen, from nine in the morning to ten at night. Told from Makima's side. They wash him again, and this time it's different. She's been indoors for five days, and Himeno puts her out. She takes the dogs round the block, and Quanxi's four come too, and there's a policeman.
+**Continuity state:** Thursday 25 September, day two hundred and fourteen, from nine in the morning to ten at night. Told from Makima's side. They wash him again, and this time it's different. She's been indoors for five days, and Himeno puts her out. She takes the dogs round the block, and the four come too, and there's a policeman.
 
 *When: Thursday, September 25, 1997, from nine in the morning to ten at night. The flat, and the street.*
 

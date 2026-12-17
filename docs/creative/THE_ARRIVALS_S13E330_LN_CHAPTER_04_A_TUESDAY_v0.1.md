@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 88 — A Tuesday
+## Chapter 89 — A Tuesday
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 88
+**Reading order:** 89
 **Source episode:** S13E330
 **Continuity state:** Monday 22 September, day two hundred and eleven, from ten at night to midnight. Told from Makima's side. Nobody can sleep. Himeno asks Beru a question, and Beru tells them some stories about Mau; and Mau's not awake to say that it was nothing. Somebody else in the room has a story, too, and he's been keeping quiet, because he's very large. It's the end of the second of the three days.
 

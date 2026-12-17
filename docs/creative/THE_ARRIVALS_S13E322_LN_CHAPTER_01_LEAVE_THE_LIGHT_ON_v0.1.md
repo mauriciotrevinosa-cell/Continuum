@@ -103,9 +103,11 @@ He's asleep before Himeno's done fitting.
 
 So they watch him. They watch his chest go up and down. They watch the strip of sun get to the edge of the quilt and climb the wall. Himeno tells them that he dribbles, and Makima says that she knows, and Kobeni says that it's sweet. It's warm under there, and the blinds are down, and he's breathing so slowly.
 
-Kobeni goes first. She's still got her eyes open, and then she hasn't.
+Himeno's got hold of his hand. She'd only picked it up to see how heavy it was, when he's out like that. She hasn't put it down.
 
-Himeno lasts till the sun's on the wardrobe. She's in the middle of saying something about Power. She doesn't finish it.
+Kobeni goes first. She's been inching up the pillow; she's got her face right in against his, cheek to cheek, so as to hear him breathe. She's still got her eyes open, and then she hasn't.
+
+Himeno lasts till the sun's on the wardrobe. She's in the middle of saying something about Power. She's been getting further on to him all the while, a knee at a time; by the end she's lying across the half of him that Makima hasn't got, with his hand still in hers. She doesn't finish the bit about Power.
 
 Makima's the last. She's on guard. She'd like it known. She's lying on him with her chin on his breastbone, and her eyes on his face, and she's going to stop like that until it's dark; and the next thing that she knows, there's a crease on her cheek from his shirt button, and it's six o'clock.
 

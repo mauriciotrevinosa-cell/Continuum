@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 89 — Platform Four
+## Chapter 90 — Platform Four
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 89
+**Reading order:** 90
 **Source episode:** S13E331
 **Continuity state:** Tuesday 23 September, day two hundred and twelve, from seven to a quarter past nine in the morning. It's the autumn equinox, and a public holiday; people go and tidy up their graves. Told by Reze. Denji's got to water the old man's plants. Her train goes at ten past nine.
 

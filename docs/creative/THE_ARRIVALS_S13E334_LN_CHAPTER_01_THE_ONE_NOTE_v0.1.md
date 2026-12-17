@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 93 — The One Note
+## Chapter 94 — The One Note
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 93
+**Reading order:** 94
 **Source episode:** S13E334
 **Continuity state:** Friday 26 September, day two hundred and fifteen, from breakfast to the small hours of Saturday. Told from Makima's side. It's raining. There's a sheet of paper by the wardrobe, and she isn't on it. When everybody's gone to sleep she tells Mau what it was that she'd been frightened of, when he lost his arm. Pingtsi's been counting something else.
 

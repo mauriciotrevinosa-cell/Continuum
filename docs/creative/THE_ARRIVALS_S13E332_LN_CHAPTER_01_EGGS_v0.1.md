@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 91 — Eggs
+## Chapter 92 — Eggs
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 91
+**Reading order:** 92
 **Source episode:** S13E332
 **Continuity state:** Wednesday 24 September, day two hundred and thirteen, from seven in the morning to eleven at night. Told from Makima's side. He's past the worst, and he's asleep; and he's begun to say things. It's one word at a time, and it isn't any use to anybody. Somebody keeps a score. Himeno comes home by way of Ikebukuro, and she's seen something on a lion.
 

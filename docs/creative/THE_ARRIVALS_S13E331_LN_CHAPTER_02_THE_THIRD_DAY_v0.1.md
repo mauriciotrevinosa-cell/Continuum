@@ -1,9 +1,9 @@
 # The Arrivals — Light Novel — Volume 90
-## Chapter 90 — The Third Day
+## Chapter 91 — The Third Day
 
 **Status:** LN PRODUCTION DRAFT — S13 v0.1 (Claude)
 **Volume:** 90
-**Reading order:** 90
+**Reading order:** 91
 **Source episode:** S13E331
 **Continuity state:** Tuesday 23 September, day two hundred and twelve, from five in the morning to midnight. Told from Makima's side. Ciel hasn't come out. The professor comes back, and there's something in the house that could open a skull after all. Everybody has a job. In the evening Ciel gets to them at last, and tells them why it isn't going down.
 
@@ -83,7 +83,7 @@ She nods. She goes back in, along the wall. It's eleven steps. And that only lea
 
 It's Kobeni who sees. She's got a tray. She puts it down on the chair by the coats, and gets down on the floor in front of him. She looks up, inside his helmet, where it's dark.
 
-“It's only if we've got to,” says Kobeni. She's got hold of two of his iron fingers. She can't get her hand round any more. “You won't go too far. You never do. You'd got it right up against Quanxi-san's neck, on Saturday, and you didn't even *mark* her.” ᴷᵒ
+“It's only if we've got to,” says Kobeni. She's got hold of two of his iron fingers. She can't get her hand round any more. “You won't go too far. You never do. You'd got it right up against that lady's neck, on Saturday, and you didn't even *mark* her.” ᴷᵒ
 
 * * *
 

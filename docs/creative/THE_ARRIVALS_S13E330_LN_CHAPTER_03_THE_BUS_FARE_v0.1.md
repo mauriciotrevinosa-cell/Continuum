@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 88
 **Source episode:** S13E330
-**Continuity state:** Monday 22 September, day two hundred and eleven, from seven to ten at night. Told from Makima's side. Mau's still asleep. Makima had promised the four that she'd tell them properly, and she does: she puts them at the kitchen table, without the Control, and tells them where Quanxi is and what she's going to do to her. She puts down what she's got to offer, and the red purse that Quanxi left for the bus. They can go. Nobody would stop them. What she asks is that they let her take Quanxi out of their heads, so that it can never be pulled loose; and in return Quanxi will be kept, and kept well, and never thrown away. Cosmo has read it already. Pingtsi takes the longest. They ask for one thing back. Afterwards they don't know why they're in the kitchen; and they go straight to the bedroom, and they won't let anybody near him.
+**Continuity state:** Monday 22 September, day two hundred and eleven, from seven to ten at night. Told from Makima's side. Mau's still asleep. Makima puts the four at the kitchen table and tells them, without the Control, because it's safer that way: what's done with the Control can come up through the floor, and what's agreed to can't. Quanxi's in a cellar, and she's going to be emptied out. Makima lays out what she's got, and what she wants for it. They can go. If they stop, Quanxi goes out of their heads tonight, and is kept, not thrown away. Cosmo has read it already. Pingtsi takes the longest. They ask for one thing back. Afterwards they don't know why they're in the kitchen; and they go straight to the bedroom, and they won't let anybody near him.
 
 *When: Monday, September 22, 1997, from seven to ten at night. The kitchen at the flat, and the bedroom. It's raining.*
 
@@ -19,9 +19,9 @@ Down the passage the bedroom door's open, so that they'll be able to hear him if
 
 She stands at the end of the table, by the stove. She's got a folder.
 
-She'd said that she'd do it properly. She'd said it yesterday morning, with Pingtsi laughing behind her hand, and she's been sorry about it ever since. She doesn't do things properly. She does them quickly, and people find out afterwards. It's so much kinder for everybody, and it's so much less trouble. And she's stood here for a whole minute with the folder, and she's not opened it, because there's a man asleep in the next room who'd be in the doorway, if he could, with a pencil, not saying anything, as loud as he could.
+She'd generally do this with the Control. You say *come along*, and they come, and they find out afterwards; it's less trouble for everybody. She isn't going to, tonight, and it isn't for their sakes. She's seen what happens. Angel had been fixed with the Control, all tidy; and one day there'd been a feeling underneath that was bigger than she was, and it had come up through the floor. These four have got one that size. She'd seen it on the pavement on Saturday.
 
-She doesn't use the Control. She hasn't so much as thought of it. That's the thing that's most odd. She notices herself not doing it, as you'd notice yourself walking round a puddle.
+What's agreed to doesn't come up. There's nothing underneath, pulling. So she's going to have them agree.
 
 “Lady Quanxi isn't coming back,” says Makima. ᴹᵏ
 
@@ -29,25 +29,17 @@ She doesn't use the Control. She hasn't so much as thought of it. That's the thi
 
 She tells it straight through, the way that she'd tell a committee.
 
-She doesn't make it soft. She hasn't got any of that, and they'd know if she tried; they've been looked at by people all their lives who've tried. She tells them that Quanxi's alive, and in a cellar, under a building that isn't on any map, in a division that isn't on the chart. She tells them that she's going to go down there, when Mau's well, and go into Quanxi's head, and take out everything that's in it. Quanxi will be a very good knife. She'll be kept clean, and warm, and fed, and nobody will hurt her. And she won't know anybody. If she passed the four of them in a corridor, she'd walk round them.
-
-“She knew,” says Makima. “I told her on the stairs, at four o'clock on Sunday. She sat there and let me. She could have gone. She could have been in Yokohama by six.” ᴹᵏ
-
-“Why didn't she?” says Pingtsi.
-
-“You were in here,” says Makima. ᴹᵏ
+She doesn't make it soft. She hasn't got any of that, and they'd know if she tried; they've been looked at by people all their lives who've tried. She tells them that Quanxi's alive, and in a cellar, under a building that isn't on any map, in a division that isn't on the chart. She tells them that she's going to go down there, when Mau's well, and go into Quanxi's head, and take out everything that's in it. Quanxi will be a very good knife. Makima's got a use for one. And she won't know anybody. If she passed the four of them in a corridor, she'd walk round them.
 
 Long's stood up.
 
 It's all at once. The chair goes over. She's got her head down, and her lips back, and there's a noise coming out of her that isn't words; it's a long low sound like a kettle, and there's smoke at the corners of her mouth. She's looking at Makima. She's got her hands open. The dogs have come to the kitchen door, all of them, and they've stopped there, with their ears flat.
 
-And then it stops. The noise stops.
+Makima looks at her. That's all; she hasn't got to do anything else. She's looked at things a great deal larger than Long, and they've sat down.
 
-*If she's shouting, it's nothing. If she's stopped, then she's frightened, and you want to get hold of her by the horn.*
+“If you burn my kitchen,” says Makima, “you'll wake him.” ᴹᵏ
 
-Makima puts out her hand, and gets hold of her by the horn. She doesn't pull. She only holds it, as you'd hold the end of a banister in the dark. Long stands there with her chest going. Her eyes have come round, very slowly, from Makima's face to Makima's wrist; and stayed there.
-
-“Sit down,” says Makima. It isn't an order. It's only what you'd say. ᴹᵏ
+Long's eyes go to the passage. The smoke goes back in.
 
 Long sits down. Tsugihagi picks up the chair for her, first.
 
@@ -57,19 +49,21 @@ She opens the folder.
 
 There are four of everything. She deals them out, round the table, like cards. There's a birth certificate, with a stamp; there's a name on it, and it's whatever they'd like. She'd left that bit blank. There's a residence card. There's a key on a string. There's a paper from a school in Sumida that has classes at night, for people who've had to work in the day, and never learned their letters; it's got a time on it, and a room number. She'd rung up herself. The headmaster had thought that it was a joke, until she'd said who it was.
 
-“That's yours,” says Makima. “That's all yours whatever you do. You can have it now. You can take it out of the door tonight, and go wherever you like, and I'll never look for you. I won't use anything on you. Nobody would stop you.” She takes something out of her pocket, and puts it in the middle, by the salt. It's a cheap red purse, a child's one, with a clasp. “She left you the bus fare,” says Makima. ᴹᵏ
+“That's yours,” says Makima. “You can take it out of that door tonight, and go wherever you like. I shan't stop you. I shan't come looking. I've got no use for anybody who'd rather be somewhere else.” She takes something out of her pocket, and puts it in the middle, by the salt. It's a cheap red purse, a child's one, with a clasp. It had been handed to her on the stairs, and she's got no more use for it than for a bus. “That's the bus fare,” says Makima. ᴹᵏ
 
 Nobody touches it.
 
 “Or you can stop,” she says. ᴹᵏ
 
-She tells them what it is, if they stop. She doesn't make that soft, either. There's a bed each, upstairs, in the long room; they're made up already. There's this. There's being let in. There's breakfast at seven. There are the dogs, who are not bad, it's been explained; there's Kobeni, who'll do their backs, and read them what it says on the bottle. There's Himeno, who'll teach them all to smoke a pencil. And there's him. She can't stop that. He does it to everything that knocks.
+She tells them what it is, if they stop. She doesn't make that soft, either. There's a bed each, upstairs, in the long room; they're made up already. There's breakfast at seven. There are the dogs, who are not bad, it's been explained. And there's him. She can't stop that. He does it to everything that knocks; and he came back for these four on Saturday, so she'd sooner have them where she can see them than out in the street with what they know.
 
 “And then there's the other thing,” says Makima. ᴹᵏ
 
 She says it very plainly. If they stop, she'll take Quanxi out of them as well. Tonight. Out of all four. They won't remember her: not her face, nor her name, nor the cage, nor the four hundred people. There'll be nothing there for anyone to find. Nobody will ever be able to come to this door with a photograph of a woman in a suit, and say, *do you know her?*, and see one of them look round.
 
-“I could do it the other way,” says Makima. “I could do it with the Control. It wouldn't take a minute. But I've seen what happens. If you've done it like that, and there's somebody underneath who loves somebody hard enough, then one day it comes up through the floor. It'd come up. I know it would; I've seen your faces.” She's got her hands flat on the folder. “So I'm asking. If you say yes, then there's nothing underneath that's fighting it. It'll hold. And then she's safe. I'll never have a reason to throw her away. She'll be the best thing in that cellar for as long as she lives, and I'll see that she's kept like it.” ᴹᵏ
+“I could do it the other way,” says Makima. “I'd rather not. It doesn't last.” She's got her hands flat on the folder. “So I'm asking. If you say yes, it holds; and then I've no reason ever to be tired of her. She'll be kept, as long as she's useful, and she's going to be very useful. If you say no, I've got a cellar full of things, and I don't keep the ones that give trouble.” ᴹᵏ
+
+She says it as you'd read out a price.
 
 That's all of it. There's nothing else in it. She'd thought about whether to say so, and she says so.
 
@@ -105,15 +99,9 @@ She's sitting very upright, with her hands folded, and her bow on top. She's smi
 
 She laughs. It's a little laugh. It goes on for rather too long.
 
-*When she's laughing, with her hand up, like that, then it's the other thing.*
-
 “I'm ever so sorry,” says Pingtsi. “I'm being very slow. It's only, she'd always *say*. She'd say, Pingtsi, you think too much. She'd have said yes by now. She'd have said, *this is a good deal*, she was always saying that, she'd have had the papers in her pocket before you'd finished.” The laugh's come back. She puts her hand over it. “Am I allowed to be sad first?”
 
-*If she ever asks you if she's allowed to die, you say no.*
-
-It isn't that. It's next door to it. Makima can see where it lives.
-
-“Yes,” says Makima. “Tonight. All of tonight, if you like.” ᴹᵏ
+“You can be sad until half past nine,” says Makima. “After that it won't matter.” ᴹᵏ
 
 Pingtsi gets up. She says *excuse me*. She goes out of the kitchen, and down the passage, with her hands folded, as straight as a candle; and she stands in the bedroom doorway, and looks in.
 
@@ -183,7 +171,7 @@ Pingtsi's got two fingers under his jaw.
 
 Makima stands in the doorway with her hand in her pocket, holding a purse.
 
-She isn't sorry for people. She'd thought that she'd be glad, when it was done; it's so much tidier. She is glad. She'd do it again tomorrow. It's only that there's a cellar, under a building that isn't on any map, with a woman sitting in it on a bench, who'll know about the buses for another week, until somebody's well enough to be left. And there are four people in her bed who've just been told the most frightening thing in the world, and said yes, and don't remember that they were frightened.
+She's pleased. It's held; she can feel it hold, four times over, like a lock going home. There's nothing underneath any of them now that could ever come up. He's going to wake up, and find four more people on his bed who think he hung the moon, and he's going to be *so* pleased; and she'll have done that. She'd have liked him to see her do it.
 
 She goes and gets in. There isn't room. She makes some.
 

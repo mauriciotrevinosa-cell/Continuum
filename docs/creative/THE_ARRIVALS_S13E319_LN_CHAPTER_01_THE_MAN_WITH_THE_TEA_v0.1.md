@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 60
 **Source episode:** S13E319
-**Continuity state:** Tuesday 16 September, day two hundred and five, from five in the morning to eleven at night. There's a typhoon in Kyushu. A soldier reports from Germany, and Mau goes up to tell Kobeni. Nobody takes down the beds. Makima's sent for, about what she wrote in the box; Mau puts three labels in a man's in-tray, and they come down again with the whole city, signed. They're all coming together, Kishibe says, so Makima would like to choose where: there's a department store in Ikebukuro that shuts for a refit on Saturday. Denji's asked if he'd mind being looked at through a window. He has two questions, and Mau answers both of them. At five Mau goes to Yokohama, and knocks. It's the first time that he and Santa Claus have spoken. He tells her whom she isn't to touch. It's eight people.
+**Continuity state:** Tuesday 16 September, day two hundred and five, from five in the morning to eleven at night. There's a typhoon in Kyushu. Mau looks in on Germany through the soldier he'd sent with the child, and goes up to tell Kobeni. Nobody takes down the beds. Makima's sent for, about what she wrote in the box; Mau puts three labels in a man's in-tray, and they come down again with the whole city, signed. They're all coming together, Kishibe says, so Makima would like to choose where: there's a department store in Ikebukuro that shuts for a refit on Saturday. Denji's asked if he'd mind being looked at through a window. He has two questions, and Mau answers both of them. At five Mau goes to Yokohama, and knocks. It's the first time that he and Santa Claus have spoken. He tells her whom she isn't to touch. It's eight people.
 
 *When: Tuesday, September 16, 1997. The long room, the ninth floor and the third, and the flat. It's raining, sideways.*
 
@@ -25,11 +25,11 @@ It's raining. He's got the whole of it out there, as he always does; and it's on
 
 “He's rung,” says Makima. ᴹᵏ
 
-She means the soldier who'd gone to Germany. It's hardly a voice. It's a long, long way off, it's like a spoon being tapped on the other side of a mountain. They lie there, and listen to it. The plane had landed. There was a man with a moustache at the barrier, in a suit that he'd been married in, and there was a lady who'd brought a *coat*. They'd got a piece of cardboard, and they'd written her name on it, and put two *n*s. Hanne had walked up and down in front of that. She'd told them about the cow. She'd had it explained to her what a clock was for; and she said that she'd got a dog, and its name was Ear, and there was a real one.
+She means the soldier who'd gone to Germany. He hasn't said anything; Mau's soldiers don't. But he's a piece of Mau's own shadow, and Mau can look out of him, as you'd look out of a window at the end of a very long passage. So he does, and she has it off him as he goes. The plane had landed. There was a man with a moustache at the barrier, in a suit that he'd been married in, and there was a lady who'd brought a *coat*. They'd got a piece of cardboard, and they'd written her name on it, and put two *n*s. Hanne had walked up and down in front of that. She'd told them about the cow. She'd had it explained to her what a clock was for; and she said that she'd got a dog, and its name was Ear, and there was a real one.
 
 The husband had wept, in the car park. He'd had to let his wife drive.
 
-**It is a small house,** says the soldier. He's never made a speech before. **There is a window. I have stood in front of it. One sees the farm.** He stops for some time. **She does not snore.**
+It's a small house. There's a window, and the soldier's been standing in front of it all night, in the dark, in the corner, where nobody would look. You can see the farm. There's a child asleep, in a bed under the window. She doesn't snore.
 
 “Kobeni will want that,” says Mau. He's sitting up. ᴹ
 

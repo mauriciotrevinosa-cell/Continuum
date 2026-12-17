@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 63
 **Source episode:** S13E322
-**Continuity state:** Friday 19 September, day two hundred and eight, from five in the morning to five the next morning. Everything's been done by noon. Makima asks the whole Division home to supper; she's never asked anybody. Mau makes the table longer. Power meets the dogs. Kishibe reads the refrigerator. Denji goes upstairs, looking for the lavatory, and finds four beds, and he and Mau have a conversation. Arai has a camera with a timer. When they've all gone, and the other two are asleep, Makima turns the lamp out, and goes over Mau with her eyes shut, so she'll know him if she ever has to do it in the dark.
+**Continuity state:** Friday 19 September, day two hundred and eight, from five in the morning to five the next morning. Everything's been done by noon. Makima asks the whole Division home to supper, all of them at once, at a table. Mau makes the table longer. Power meets the dogs. Kishibe reads the refrigerator. Denji goes upstairs, looking for the lavatory, and finds four beds, and he and Mau have a conversation. Arai has a camera with a timer. When they've all gone, and the other two are asleep, Makima turns the lamp out, and goes over Mau with her eyes shut, so she'll know him if she ever has to do it in the dark.
 
 *When: Friday, September 19, 1997, and the first hours of Saturday. The third floor, and the flat. It's the night before.*
 
@@ -85,7 +85,7 @@ It's the bell. Makima's dropped the spoon.
 
 It's the whole Division. They'd met on the stairs. Aki's got a pan, with a cloth round it. He's brought his own ladle. He's looking at a point just over her shoulder, with his ears red. Arai's got a bunch of those chrysanthemums that you have for a grave; he's only now thinking about that. There's a box, that mews. There's Denji, behind, with his hair wet. He's had his collar done up for him.
 
-They've come as far as the mat. They're looking in. It's such an ordinary hall. It's got some slippers. Nobody's ever said it, but he can see it on every one of them. They'd thought that there would be a moat.
+They've come as far as the mat. They're looking in. It's such an ordinary hall. It's got some slippers. They've all been here before, one at a time, about something. They've never been asked to sit down. They don't know what to do with their hands.
 
 “Come in,” says Makima. She says it very loudly. “You shouldn't have.” ᴹᵏ
 

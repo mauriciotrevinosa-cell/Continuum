@@ -199,7 +199,7 @@ She's sitting in the gutter, in front of the chemist's, with her knees drawn up.
 
 She can't. He's looking at her.
 
-He's got no shoes on. He's walking up the gutter, holding on to the wall. He's got a katana. He doesn't know where that came from. It's out of the shadow, somebody must have put it in his hand. He isn't angry. He can't recall what it was that she'd done. It was something about a label. But it's on the list.
+He's got no shoes on. He's walking up the gutter, holding on to the wall. He's got a katana. He doesn't know where that came from. It's out of the shadow, somebody must have put it in his hand. He isn't angry. He can't recall what it was that she'd done. It's on the list.
 
 “I did say,” says Mau. ᴹ
 

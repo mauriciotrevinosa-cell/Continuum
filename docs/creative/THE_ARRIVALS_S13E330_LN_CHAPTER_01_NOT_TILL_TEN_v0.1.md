@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 86
 **Source episode:** S13E330
-**Continuity state:** Monday 22 September, day two hundred and eleven, from half past seven in the morning to six at night. Told from Makima's side. Himeno goes to the office, since somebody's got to. Makima does Mau's legs, and it turns out that she isn't a very good nurse. In the afternoon Kishibe comes to the door with a cardboard box. It's the second of the three days.
+**Continuity state:** Monday 22 September, day two hundred and eleven, from half past seven in the morning to six at night. Told from Makima's side. Himeno goes to the office, since somebody's got to. Makima does Mau's legs, and it turns out that she isn't a very good nurse. In the afternoon Kishibe comes to the door to say that it's done, and doesn't get in. It's the second of the three days.
 
 *When: Monday, September 22, 1997, from half past seven in the morning to six at night. The flat.*
 
@@ -153,86 +153,16 @@ It takes him some time.
 
 “Yes,” says Makima. ᴹᵏ
 
-“She's good on the telephone, that girl. She'd the Minister on one line and Nagoya on the other, and she told them both that she was *disappointed*.” He's turning the hat round. “I took her where you'd said. I signed the book. She went in, and they shut the door.” He's got to stop. “She said *mind your head*. It's got a low lintel,” says Kishibe. “That's all that she said. *Mind your head.*” ᴷⁱ
+“I took her where you'd said,” he says. “I signed the book. She went in, and they shut the door.” He's turning the hat round. He's had two days to think of something else to say, and he hasn't. ᴷⁱ
 
-“What time was this?” says Makima. ᴹᵏ
+“Good,” says Makima. ᴹᵏ
 
-She's only asking to have something to put. But he doesn't answer. He's gone rather red.
+She doesn't ask him in. He'd had a pistol up on Saturday, with Mau at the end of it; she hasn't forgotten, and she isn't going to.
 
-“It'd be about eleven,” he says. ᴷⁱ
+“You can go, Kishibe,” says Makima. “Mind the step.” ᴹᵏ
 
-It's twenty-five minutes, in a car, at that time of the morning. She'd sent them off at five.
+He goes. She does up the chain behind him. It's taken four minutes, and she's cross that it took four.
 
-“You'd got six hours,” says Makima. ᴹᵏ
+She goes in. There are the dogs. Pingtsi's up by the pillow, with her two fingers on his neck. She's lost count; she's got her other hand pressed up against her teeth.
 
-“Yes.” ᴷⁱ
-
-“Where did you go?” ᴹᵏ
-
-He doesn't say. He looks like a man who's been asked by a policeman to turn out his pockets. And he bends down. He's had something by him, on the landing, on the top step, where she'd sat. He'd not liked to bring it in. He picks it up by the string.
-
-It's a cardboard box. It's white, and it's got a gold rim. It's been done up at the top in a bow.
-
-“They don't open till ten, on a Sunday,” says Kishibe. ᴷⁱ
-
-There isn't a sound in the passage.
-
-“She says to me, *pull up here*. It wasn't a quarter past five. It's that place by the station. There wasn't a light on. I said, *it's shut*; and she said that she could see it was.” He's talking to the box. “So we sat in the car. She'd that rice, that your girl gave her. She gave me the plum. I don't know that we said above ten words. There was a fellow came by with a dog. She did tell me that I'd want to see somebody about my cough. And it got to ten, and she went in. She'd the right money. She'd got it ready, in her hand, since about six.” He wipes his nose, on the back of his wrist. “I ought to have brought it yesterday. I'd got as far as the corner,” says Kishibe. “I hadn't the face.” ᴷⁱ
-
-Long's come forward. She's got her nose working. She's forgotten about his hat, and whether he'd got a gun; she's looking at that bow.
-
-“Cake?” says Long.
-
-“That's right, love.” ᴷⁱ
-
-“With the *cherry?*”
-
-“Have a look,” says Kishibe. ᴷⁱ
-
-The others have come. They've come up behind her, without anybody calling them. There's Pingtsi, with a pencil through her hair, and Tsugihagi. It wants somebody to undo the string. It's Tsugihagi who does that. She doesn't cut it. She picks at it, with her nails, and draws it out, and winds it round her fingers; and she puts it in her sleeve.
-
-Long lifts up the lid.
-
-They're rather squashed, on the one side. They've had a night on somebody's draining board. They've each got a cherry.
-
-“One,” says Long. “Two.” She's using her finger. “Three. *Four*.” She looks up. It's all over her face. She'd *said* four. She'd held them up. “She remembered!” says Long.
-
-“She'd never forget,” says Pingtsi. “She never does! But there's only four. Where's hers? Is it downstairs?”
-
-Kishibe opens his mouth. He's a hard man. He's been in this for thirty years; he's had a pistol up, and he'd have done it. And he can't do this. He's looking at Makima, over their heads, as a person looks who's gone through the ice.
-
-She isn't sorry for people. She'd thought that it'd stay done, when she'd shut the door.
-
-“She had hers in the car,” says Makima. ᴹᵏ
-
-“*Oh!*” says Pingtsi. She's got her fingers up to her lips. She gives a little laugh; and it goes on for rather too long. “Well, of *course*. She'd have been hungry.”
-
-There's somebody at the bedroom door. It's Cosmo. She's let go of his hand. She's never done that, since Saturday. She comes down the passage, with her shoes off, on the sides of her feet; and she puts herself in front of Kishibe. She looks at him, with the one eye, for a good while. She takes hold of his tie, and she straightens it.
-
-“Halloween,” says Cosmo.
-
-“I expect so,” says Kishibe. He can hardly be heard. “I expect you're right.” ᴷⁱ
-
-She gives him hers. She's broken it across, and she's put the bigger half in his hand; it's the half with the cherry. She goes back, and gets up on the bed. She takes hold of Mau's fingers, just where she'd left off.
-
-* * *
-
-He has it on the stairs, with his hat beside him. Makima's shut the door on him. She can hear him, though, chewing. He's got no teeth to speak of on the left.
-
-She ought to go back in. She's been out of there for six minutes. She's standing in the passage, by that chair, with her arms folded, looking at the hooks. There are the four hats; there's the bobble.
-
-It's no business of hers. She'd said to a woman, *I'm going to take you out of it.* She hasn't done that yet. She's got to go down there for it, and she can't leave him. So it'll be there. It'll be sitting on a bench, in the fifth division, behind a door with a low lintel; and it'll have all that in its head. It'll know about the buses. It'll be wondering if there had been enough cream.
-
-It had sat in a car for five hours, so as to buy somebody a cake.
-
-Makima would have done that. That's what's so annoying.
-
-“Makima-san?” Kobeni's put her head round. “He's all right. He's just the same. Only Pingtsi-san won't tell me the number.” ᴷᵒ
-
-“Won't she?” says Makima. ᴹᵏ
-
-She goes in. There are the dogs. There's cream on the quilt. Pingtsi's up by the pillow, with her two fingers on his neck, and her piece of cake on her knee; she hasn't touched it. She's got her other hand pressed up against her teeth. Her shoulders are shaking.
-
-*If she ever asks you if she's allowed to die, you say no.*
-
-“Thirty-five,” says Makima. She'd done it herself, off the vein in his wrist. She sits down on the bed. She reaches over, and she gets hold of that great ridiculous tail of hair, quite near the root, where it comes up out of the bow; and she gives it a tug, as you'd pull a blind. “I can count as well,” she says. “You aren't doing it all by yourself. Eat that up. It's got a *cherry*.” ᴹᵏ
+“Thirty-five,” says Makima. She'd done it herself, off the vein in his wrist. “You're slow. Move.” She sits down where Pingtsi was, and takes the wrist herself. Pingtsi moves at once. She always does what she's told. ᴹᵏ

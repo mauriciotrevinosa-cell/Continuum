@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 88
 **Source episode:** S13E330
-**Continuity state:** Monday 22 September, day two hundred and eleven, from seven to ten at night. Told from Makima's side. Mau's still asleep. Makima puts the four at the kitchen table and tells them, without the Control: she knows her own power, and what it pins down by the throat can still move underneath, and she wants this to stay put. Quanxi's in the fifth division, and she's going to be emptied out and kept; she's far too good to waste. The four can have papers, names, a school at night, a bed each and the house, or they can take the bus fare and go. If they stop, Quanxi goes out of their heads tonight. They're fiends. It's a very good offer, and they take it. Makima leaves them one thing, because it's his: that on Saturday he came back for them. Afterwards they know exactly why they're here, and they go straight to the bedroom, and they won't let anybody near him.
+**Continuity state:** Monday 22 September, day two hundred and eleven, from seven to ten at night. Told from Makima's side. Mau's still asleep. Makima puts the four at the kitchen table and tells them, without the Control: she knows her own power, and what it pins down by the throat can still move underneath, and she wants this to stay put. Quanxi's in the fifth division, and she's going to be emptied out and kept; she's far too good to waste. The four can have papers, names, a school at night, a bed each and the house, or they can take the bus fare and go. If they stop, Quanxi goes out of their heads tonight. They're fiends. It's a very good offer, and they take it. Makima leaves them what's his: that on Saturday he came back for them, and that they were the ones who kept watch when he didn't get up. Afterwards they know exactly why they're here, and they go straight to the bedroom, and they won't let anybody near him.
 
 *When: Monday, September 22, 1997, from seven to ten at night. The kitchen at the flat, and the bedroom. It's raining.*
 
@@ -89,7 +89,7 @@ That's four.
 
 They look at her.
 
-“That he came back for you. You'll keep that.” It isn't a kindness. She's thought about it. It's his; it's the best thing he did all day, and she isn't going to go into anybody's head and tidy it away. And it's what's going to keep the four of them on that bed, and not out in the street. She's very practical. “You'll know why you're here,” says Makima. “That's the part that stays.” ᴹᵏ
+“That he came back for you. And after, when he went down and didn't get up, that it was you four on the bed, and you wouldn't let anybody near him. You'll keep that.” It isn't a kindness. She's thought about it. It's his; it's the best thing he did all day, and she isn't going to go into anybody's head and tidy it away. And it's what's going to keep the four of them on that bed, and not out in the street. She's very practical. “You'll know why you're here,” says Makima. “That's the part that stays.” ᴹᵏ
 
 * * *
 
@@ -115,7 +115,7 @@ It's twenty to ten.
 
 “Oh, it's all *done*,” says Pingtsi. She's looking at her papers. She's patting them square, as you'd do at a desk. “We've got *names*. I haven't put mine in yet. I'm going to think of a really good one.”
 
-They know where they are. They know whose house it is. There's a big man in a bed down the passage who'd come back across the road for them on Saturday, when he'd got all his own put safe; and they'd been on the pavement, and they'd been nobody's, and he'd come back. That's why they're here. It's all they need to know about it, and they've got it, clear as a bell.
+They know where they are. They know whose house it is. There's a big man in a bed down the passage who'd come back across the road for them on Saturday, when he'd got all his own put safe; and they'd been on the pavement, and they'd been nobody's, and he'd come back. And when he'd gone down, and not got up, they'd been the ones on the bed. They'd sat up with him; they'd counted his pulse; they hadn't let the dogs in, nor Kobeni, nor anybody. That's why they're here. It's all they need to know about it, and they've got it, clear as a bell.
 
 Pingtsi sees the purse. It's lying by the salt.
 

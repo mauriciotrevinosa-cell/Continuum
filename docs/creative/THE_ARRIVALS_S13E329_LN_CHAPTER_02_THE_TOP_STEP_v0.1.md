@@ -5,7 +5,7 @@
 **Volume:** 90
 **Reading order:** 83
 **Source episode:** S13E329
-**Continuity state:** Sunday 21 September, day two hundred and ten, from four in the morning to six in the evening. Told from Makima's side. She goes out on to the landing and has a talk with Quanxi, who already knows how it ends. Kishibe's sent for, to drive. The four wake up, and there's somebody missing. The dogs would like to come in, and it's got to be explained that they aren't bad; and the explaining takes most of the afternoon, which is a mercy.
+**Continuity state:** Sunday 21 September, day two hundred and ten, from four in the morning to six in the evening. Told from Makima's side. She goes out on to the landing and tells Quanxi where she's going. Kishibe's sent for, to drive. The four wake up, and there's somebody missing. The dogs would like to come in, and it's got to be explained that they aren't bad; and the explaining takes most of the afternoon, which is a mercy.
 
 *When: Sunday, September 21, 1997, from four in the morning to six in the evening. The landing, and the flat.*
 
@@ -13,191 +13,53 @@
 
 Makima opens the front door, and comes out on to the landing, and pulls it to behind her.
 
-It's four o'clock on Sunday morning. There's a bulb, in a wire cage. There are the stairs, going down in the dark; and there's Quanxi, sitting on the top one, with her elbows on her knees. She's in her shirt. It's got yesterday on it. She hasn't got any swords. She's the First Devil Hunter, she'd come to Tokyo to take Denji's heart out, and she's spent the night on a doorstep, keeping people away from the man who'd stopped her.
+It's four o'clock on Sunday morning. There's a bulb, in a wire cage. There are the stairs, going down in the dark; and there's Quanxi, sitting on the top one, with her elbows on her knees. She's in yesterday's shirt. She hasn't got any swords. She's been out there all night, on a doormat, because the four of hers are inside, and they wouldn't come out.
 
-She doesn't turn round.
+Makima doesn't sit on stairs. She stands at the top of them, with the door pulled to behind her.
 
-“How is he?” says Quanxi.
+“There were three,” says Quanxi. She doesn't turn round. “A man with a camera. Two with guns, about one o'clock. They've gone home.”
 
-“He's forty-two,” says Makima. ᴹᵏ
+“Why did those four look after him?” says Makima. ᴹᵏ
 
-Quanxi nods. It isn't good, and she knows it. She moves up, to leave some room.
+It's what she's come out for. She likes to know how a thing works.
 
-Makima doesn't sit on stairs. She stands there. But her knees have been bent the one way since the afternoon, and they've started to tremble; and there's only the two of them to see. She gathers her skirt in, and sits. It's cold. It goes straight through. There's a dead moth. They might be waiting for a bus.
+“I'd told them to sit,” says Quanxi. “He stopped for us. He'd have had the time, if he hadn't.” That's all she gives her.
 
-“There were three,” says Quanxi. “There was a man with a camera. There were two with guns, about one o'clock. They weren't very good.” She thinks. “They've gone home.”
+It'll do. Makima's seen the rest, and she's had nine hours on a bed to think about it.
 
-“Have they?” ᴹᵏ
+“I've got a division that isn't on the chart,” says Makima. “It's the fifth. You're going into it. You'll be the best thing in there by a long way, and I'll keep you as I keep a good knife. And I'm going to go into your head, when I've got the time, and take you out of it.” ᴹᵏ
 
-“Two have.”
+She isn't asking. There's nothing to ask.
 
-There's a tap dripping, on somebody's landing. Makima's looking at her, sideways. She's never really had the leisure. It's a handsome sort of face. It's got the patch over the one eye, and the other's half shut; it looks as though it had made up its mind about most things a good while ago, and hadn't seen any reason to go back over it. She'll be about fifty. You'd say thirty-five.
-
-“Why did they look after him?” says Makima. ᴹᵏ
-
-It's what she's come out for. She's got half the Underworld in a cellar, and there's none of them could have told her.
-
-“I hadn't told them to,” says Quanxi.
-
-“I know you hadn't.” ᴹᵏ
-
-“I'd told them to sit.” She's rubbing her thumb along the side of her finger. There's a hard place there, from the hilt. “They always do what I say. It's not that they're frightened. It's that there's never been anybody else who said anything. He fell down, and I looked round; and the bench was empty. I thought that somebody'd got them.”
-
-It takes her some time to go on. She isn't used to it. She gets each bit out, and puts it down, before she goes back for the next.
-
-“I've had them nine years,” says Quanxi. “I've walked into I don't know how many rooms, with the four of them behind me. People look. They look at the horns. They'll say to me, *can it understand?* I've had generals say that. I've had it from doctors. And he'd got something as big as a *city* on his head. There were people letting off guns at his back. He sat down on the pavement, and he asked her what she had to say. Then he waited for her to say it.”
-
-She's looking down the stairs.
-
-“He lost his arm, for being slow,” says Quanxi. “I was counting. He'd have had the time, if he hadn't stopped for us.”
-
-Makima had been counting as well.
-
-“That's why,” says Quanxi.
-
-* * *
-
-“He told you that he couldn't promise about you,” says Makima. ᴹᵏ
-
-“Yes.”
-
-“He wouldn't lie to you. He's hopeless at it. He knew that it wasn't his to say.” She's picking a thread out of her cuff. “It's mine.” ᴹᵏ
-
-“I know whose it is,” says Quanxi.
-
-There's a pipe knocking. And Makima could leave it there; she'd generally leave it there. You say *come along*, and they do, and they find out afterwards. But she's so tired. And he'd never let her do it like that. He'd be in the doorway with a pencil, not saying anything, as loud as he could.
-
-“I've got a division that isn't on the chart,” says Makima. “It's the fifth. I don't put it in the reports. It's for things that I'm going to need, and that I can't have wandering off. There's a young man in it who turns into a sword. You'd be the best in there by a long way. You'd be kept clean, and warm. Nobody'd hurt you. I'd look after you as I'd look after a good knife. And I'm going to go into your head, and take you out of it.” ᴹᵏ
-
-She's said it as plainly as she knows how.
-
-“You won't be unhappy,” says Makima. “There won't be anyone to be. If you saw those four in the street, then you'd walk round them.” ᴹᵏ
-
-Quanxi doesn't say anything. She's got her big clean hands hanging down between her knees. It'd take her, what? There's a neck, about a foot and a half from her elbow. She's quicker than anybody alive. It mightn't work. But you'd try. Anyone would, who'd got any sense.
-
-“You could have gone,” says Makima. “I wouldn't have stopped you. I'd got my hands full. You could have gone down those stairs at six o'clock, and been in Yokohama.” ᴹᵏ
-
-“They're in there,” says Quanxi.
-
-And that's really all. She doesn't say it as if it was sad. She'd been asked why she was on the step, and it's where the door is.
-
-“He said that he could do those,” she says. “I heard him. *I can only do these*, he said. I've been trying to get that out of somebody since they were in a cage. I've killed four hundred people for it. I'd have killed him.” She turns her head. It's the first time. It's a grey eye, rather bloodshot. It goes over Makima's hair, and all that black down the front of her; it stops at her wrist, where there's a row of small neat bites. “Will they be all right with you?”
-
-She'd have liked to say *of course*. It's what one does say.
-
-“I don't know,” says Makima. “I'm not nice. I'd had them down to go in a skip.” She's frowning at the moth. “They've eaten a bowl. One of them's got hold of his hand, and won't give it back. I could have made her, and I didn't, and I've been cross about it for nine hours. They can have whatever they like. They can have a bed each. They'll have the papers; I've had the forms since Wednesday, and mine are better than yours, I've got a much better printer. And he'll love them. I can't stop him. He does it to everything that knocks.” ᴹᵏ
-
-Quanxi's thinking that over. She seems to find that it'll do.
-
-She feels in the pocket of her trousers. It's a purse. It's a cheap red one, with a clasp, for a child. She weighs it. She holds it out; and Makima takes it, since it's there. It's all ten-yen pieces.
+Quanxi doesn't argue. She's quicker than anybody alive, and she's been sitting on that step since the afternoon, a foot and a half from the only door; she could have done something about it any time she liked, and she hasn't. She's added it up. She feels in the pocket of her trousers, and holds something out. It's a purse, a cheap red one, with a clasp, for a child.
 
 “It's for the bus,” says Quanxi.
 
-* * *
+Makima takes it, since it's there.
 
-It takes her a quarter of an hour to tell it. She does it looking straight in front of her, with a finger for each, as you'd tell someone how to work a boiler.
+There's a car. It's stopped outside, with a cough. There's a door; there are some feet on the stairs. They're in no hurry. There's a smell of wet mackintosh, and of drink, though it isn't as strong as you'd think.
 
-Tsugihagi can't have her bath by herself. The stitches pull. You've got to do her back for her, and you read her what it says on the bottle, and she'll want it again. She isn't slow. She hears everything. She'll never ask you for a thing; so you've got to look at where she's standing.
+It's Kishibe. Makima had rung him before she came out; it was only the one sentence. He's shaved, and made a bad job of it. He's got to the turn, with his hand on the rail, and he sees the pair of them up there under the bulb.
 
-Long's never to have china. It ought to be tin. If she's shouting, it's nothing. If she's stopped, then she's frightened, and you want to get hold of her by the horn.
-
-When Pingtsi's talking she's happy. And when she's *laughing*, with her hand up, like that, then it's the other thing. She can smell what's coming before any of them. If she ever asks you if she's allowed to die, you say no. You've got to say it at once. Don't go and ask her why.
-
-Makima's got a very good memory. She's always had. She isn't doing anything with it. She's only letting it go in.
-
-“And the pink one?” she says. ᴹᵏ
-
-Quanxi's got that finger still up. It's her fourth. She looks at it.
-
-“Give her the window,” says Quanxi.
-
-There's a car. It's stopped outside, with a cough. There's a door; there are some feet on the stairs. They're in no hurry. They've come up a good many stairs like these. There's a smell of wet mackintosh, and of drink, though it isn't as strong as you'd think.
-
-It's Kishibe. Makima had rung him, before she came out; it was only the one sentence. He's shaved. He's made a bad job of it. He's got to the turn, with his hand on the rail, and he sees the pair of them, sitting up there under the bulb, side by side.
-
-He stops.
-
-You wouldn't have needed to tell him. He's looking at Quanxi's shoes. She's done them up.
+He stops. He's looking at Quanxi's shoes. She's done them up.
 
 “You're driving,” says Makima. ᴹᵏ
 
-He doesn't say a word. He's got no colour at all. He and Quanxi had a desk each, once, pushed together. There had been eleven lots of flowers. It's only on Wednesday that he'd offered her a boat with bananas on.
-
-He looks at Makima. He'd had a pistol, yesterday; he'd had it pointing at Mau's head. He'd told her himself. He'd thought that she'd do something about it. He'd sat by the phone.
+He doesn't say a word. He's got no colour at all. He and Quanxi had a desk each, once, pushed together. He looks at Makima. He'd had a pistol, yesterday; he'd had it pointing at Mau's head. He'd told her himself. He'd sat by the phone, and waited for her to do something about it.
 
 “I might have known,” says Kishibe. “You do pick your moments.” ᴷⁱ
 
 “It's what you're *for*,” says Makima. ᴹᵏ
 
-It's his own. He'd given it to her at about a quarter to one, in the middle of a road. He shuts his eyes; it's gone in just where she'd meant it to. She'd been going to enjoy that a good deal more.
+It's his own. He'd given it to her at about a quarter to one, in the middle of a road. He shuts his eyes; it's gone in just where she'd meant it to.
 
-“Kishibe,” says Quanxi. She's got up. She's a head taller than he is, from there. “You've cut yourself.”
+Quanxi gets up. She goes down past him. He goes after her. You can hear two people's feet, quite slow; there's the car door, and a long wait, and that's Kishibe, trying to get the key to go in.
 
-“I know I have.” ᴷⁱ
+Makima goes in. She shuts the door, and turns the key, and does up the chain.
 
-“You always go against the grain.” She's come down the two steps. She looks at his chin. She's got a handkerchief, it's a clean one, it's got a corner that somebody has embroidered, very badly, with a fish. She doesn't give it him. She does it herself, with her thumb behind. “There,” says Quanxi.
+“Where's she gone?” says Kobeni. She's in the passage, in her socks, with something in a cloth. She'd heard the stairs. ᴷᵒ
 
-She's got one foot on the next step down, before she turns round.
-
-She doesn't ask. She's looking at Makima; and then she's looking at the door.
-
-Makima isn't sorry for people. It's a thing that other people do. She'd be a fool to allow it; there are four of them in there, and if there was any shouting it'd go through the bedroom like a tram. It's out of the question.
-
-She gets up. She holds on to the rail. She pushes the door open, about a foot, and stands to one side of it.
-
-“You can look,” says Makima. “You're not to go in.” ᴹᵏ
-
-* * *
-
-You can see right down the passage.
-
-There's a small lamp on, at the end. There are the dogs. There's the bedroom, with its door wide open; there's the foot of the big bed, and somebody's long still shape with its feet making a tent. There's Himeno, sitting up next to it, very straight, holding a hand with all her fingers. There's a bit of pink hair on the far side of the pillow. Cosmo's eye's open. She's looking right at them. She's looking as she'd look at the last page of something that she's read.
-
-There's Pingtsi. She's on her stomach on the rug, with a pencil. She's fallen asleep in the middle of a four. There's Tsugihagi's sweater, against the wall.
-
-Long's across the door. She's got her eyes shut. Her nose moves.
-
-They open.
-
-She's up on one elbow. She doesn't make a noise. She's looking down all that passage, over the backs of eight dogs. There isn't a thing in her face but gladness.
-
-“Go back to sleep,” says Quanxi. It's hardly louder than breathing.
-
-“Where you going?” says Long.
-
-On the stairs, Kishibe's got the back of his hand up to his mouth.
-
-“I'm going out to get some cake,” says Quanxi.
-
-Long thinks. You can see it, even from here. She does it with her whole forehead.
-
-“The one with the cherry,” says Long.
-
-“Yes.”
-
-“*Four*,” says Long. She's holding them up, to be sure. Her thumb's in the way, and she tucks it in.
-
-“I know how many,” says Quanxi.
-
-Long puts down her head. She's gone before it gets there. Quanxi stays for about as long as you'd need to count four people. And she steps back. She hasn't touched the door. She's got her hands behind her.
-
-Somebody's come out of the kitchen, in her socks.
-
-It's Kobeni. She's been up since two, with the rice. She'd heard the stairs. She's got something in a cloth, tied up with a knot on the top, and she comes down the passage with it, stepping over tails. She doesn't know where anyone's going. She's only seen that there's somebody with her shoes on, who's been out there all night, and hasn't had anything.
-
-“There's two with salmon,” whispers Kobeni. “That one's plum. I'm sorry that it's only what we'd got.” She holds it out, round the edge of the door. She makes a small bow. “Thank you for minding the stairs.” ᴷᵒ
-
-Quanxi looks at it. She looks at the top of that bent head, with three combs in.
-
-She takes it in both her hands.
-
-They go down. There's nobody says anything. You can hear two people's feet, quite slow; they've got into step, by the second landing, without having meant to. There's the car door. There's a long wait, and that's Kishibe, trying to get the key to go in.
-
-Makima's still standing there. She's got a purse.
-
-“Where's she gone?” says Kobeni. ᴷᵒ
-
-“She's working for me now,” says Makima. It's perfectly true. She shuts the door. She turns the key, and she does up the chain, and she stays like that, with her hand on it. “Give me my hand back,” she says to the passage. “I've been *ages*.” ᴹᵏ
+“She's working for me now,” says Makima. It's perfectly true. “Give me my hand back,” she says to the passage. “I've been *ages*.” ᴹᵏ
 
 * * *
 
@@ -221,19 +83,15 @@ She's asked it of the room. She's got her head on one side; she's smiling, as sh
 
 Himeno's looking at Makima. So's Kobeni.
 
-“Cake,” says Long.
+“Out,” says Long.
 
-“*Oh!*” says Pingtsi. “Is she? She never said! Is it the place by the station? Because they don't open until ten on a Sunday, I looked at the card. She'll have to wait. She hates waiting. Did she take a coat?”
+“*Oh!*” says Pingtsi. “Is she? She never said! Did she take a coat?”
 
-“She was up all night,” says Makima, after a moment. “She'll be working for me. It's a long way off. I'm going to tell you about it. But I want to do it properly, and I can't today.” She's got both her hands round his. “I'll ask you to wait until I can.” ᴹᵏ
+“She'll be working for me,” says Makima. “It's a long way off. I'll tell you about it when I've got the time. Not today.” She's got both her hands round his. “Wait.” ᴹᵏ
 
 They're good at that. They've been told to all their lives. Pingtsi says, “Of *course*”; and she's got the ends of her fingers up against her mouth, and she gives a little laugh.
 
-*And when she's laughing, then it's the other thing.*
-
-Makima's got a very good memory. It's a great nuisance.
-
-“You've stopped,” she says. “What's he on now? You were doing it so well. You can tell me about the flounder.” ᴹᵏ
+“You've stopped,” says Makima. “What's he on now?” ᴹᵏ
 
 “Oh!” says Pingtsi. She's got two fingers back under his jaw. They're shaking; and they steady. “Forty. Well, it starts off with one on *each* side, like anybody—”
 

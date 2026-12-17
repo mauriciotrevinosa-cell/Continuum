@@ -137,6 +137,8 @@ Makima stands in the doorway with her hand in her pocket, holding a purse.
 
 She's pleased. It's held; she can feel it hold, four times over, like a lock going home. There's nothing underneath any of them now that could ever stand up. He's going to wake, and find four more on his bed who think he hung the moon, and he's going to be *so* pleased; and she'll have done that. She'd have liked him to watch her do it.
 
-She goes and gets in. There isn't room. She makes some.
+There are eight on the mat, and one by the door, and now there are four more on the bed. She'd started with one, in the spring of a different year, out of the back of a van. She's never had to stop.
+
+She goes and gets in. There isn't room. She makes some. She puts her hand on Long's head, on the way past, between the horns, and Long pushes up into it.
 
 It's ten o'clock.

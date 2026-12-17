@@ -165,4 +165,4 @@ He goes. She does up the chain behind him. It's taken four minutes, and she's cr
 
 She goes in. There are the dogs. Pingtsi's up by the pillow, with her two fingers on his neck. She's lost count; she's got her other hand pressed up against her teeth.
 
-“Thirty-five,” says Makima. She'd done it herself, off the vein in his wrist. “You're slow. Move.” She sits down where Pingtsi was, and takes the wrist herself. Pingtsi moves at once. She always does what she's told. ᴹᵏ
+“Thirty-five,” says Makima. She'd done it herself, off the vein in his wrist. She puts her hand on top of Pingtsi's head, on all that hair, the way she'd do it to the grey one when it's been sitting by the door too long. “Good girl,” says Makima. “That'll do. My turn.” She sits down where Pingtsi was, and takes the wrist herself; and Pingtsi curls up against her hip, as near as she can get, and stays there. ᴹᵏ

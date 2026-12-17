@@ -135,7 +135,7 @@ She's in a cellar, six miles away. She's got no soldiers, and she can't come; sh
 
 It comes down the link like the sea coming in at a window.
 
-It's a kitchen. It's that long table. There are nine chairs, and they're all pushed in, and there's a person standing there with a plate in her hand. She's got red hair. She's laid for somebody. She's looking at the place, and she can't think who. There's a coat on the hook. She doesn't know whose that is. She takes it down, and it's too big for anyone, and she puts her nose in it; and there isn't anything there, there's *never been*, she'd just been by herself, she'd always been by herself, and she can't work out why her face is wet—
+It's a kitchen. It's a long table, longer than theirs. There are eight chairs, and they're all pushed in, and there's a person standing there with a plate in her hand. She's got red hair. She's laid for somebody. She's looking at the place, and she can't think who. There's a coat on the hook. She doesn't know whose that is. She takes it down, and it's too big for anyone, and she puts her nose in it; and there isn't anything there, there's *never been*, she'd just been by herself, she'd always been by herself, and she can't work out why her face is wet—
 
 He's turned round. It's only his head. It's towards Kasumigaseki. He'd have done it if he was dead.
 

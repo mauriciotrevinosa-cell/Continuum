@@ -29,7 +29,7 @@ Estado: **plan armado con la versión de Mauri del 13 dic 2026. Falta su visto b
 | Sáb 20 (noche) a mar 23 | **Nada.** Después de "'m home" el link se apaga. Ciel y Noise apenas alcanzan a decir que está vivo. Beru lo cura y no puede con la cabeza. Domingo temprano Makima manda a Quanxi a detención; va sin pelear, porque las cuatro están adentro. Ellas no dejan que nadie se le acerque a Mau: ni los perros, ni Kobeni, ni Himeno |
 | Mié 24 a vie 26 | El link regresa por ratitos. Dormido dice palabras en desorden. Makima le confiesa lo del brazo creyendo que no la oye |
 | Sáb 27 | Una semana. Abre los ojos y sangra. ¿Y los lentes? Los trae Cosmo. "Halloween" muchas veces, rápido; todos creen que es ataque. Mau, a medias: está bien, solo cansado |
-| Dom 28 | Makima y las cuatro en la mesa: el contrato. Esa noche olvidan a Quanxi |
+| ~~Dom 28~~ | **Movido al lunes 22** (Mauri, 2026-12-17: "ya habiamos dicho que mientras mau dormia makima hacia el contrato"). Escrito en V90 #88 *The Bus Fare*: Makima y las cuatro en la mesa de la cocina, sin Control; el monedero rojo de Quanxi; Cosmo lo regresa; Pingtsi pide estar triste primero y que les dejen recordar que Mau regresó por ellas; Makima usa la manipulación de memoria de Mau por el link, con él dormido. Después no se despegan de él y quieren que despierte para contarle todo. Quanxi sigue sin borrar en la División 5 hasta que Mau esté bien |
 | Lun 29 y mar 30 | Aprende a caminar. La lluvia, la sopa, la cobija. Makima ayuda y mete la pata. La plática de la culpa |
 | Mié 1 oct | El francotirador. Armadura de sombras, escudos de maná, un Zoltraak, y se cae. La casa funciona como sistema |
 | Jue 2 y vie 3 | Lo que sacó Makima. Cena en casa de Aki, con Reze |

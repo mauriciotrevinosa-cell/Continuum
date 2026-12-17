@@ -93,23 +93,21 @@ Makima's never had a machine that worked so well. She'd had a division; she'd ha
 
 It's a holiday. The Ministry's shut. But there's a man with a rifle on the roof of the bathhouse, at a quarter to nine, and by ten to there's a slip come under the front door. *MAN. GUN. ASLEEP NOW.* Himeno's got it. She's at the telephone; she's on to somebody at the Prefecture, in Makima's voice, and she writes *thank you* on the back, and posts it out again. Long has got the stairs, with the grey dog. Nobody's come up those since Sunday who didn't go down quicker.
 
-Tsugihagi's got the linen. She does it at the sink, and she does it on the line, and whenever somebody puts out a hand there's a dry towel in it. Kobeni's got the stove. It's the day for rice cakes, with red beans; you make them for your dead. She'd stood in front of the beans for some time, at eight o'clock. Then she'd put on enough for twelve. She says that they're for people who are *in*. Aki's here by eleven, with soup, as he'd said; he takes one look, and hangs up his jacket, and does the floor. Arai's come, with a mat for the stairs, so that the knights shouldn't clank. He doesn't ask if he can go in. He stands in the passage, and looks at that foot. He puts the mat down, and then he sits on the chair.
+Tsugihagi's got the linen. She does it at the sink, and she does it on the line, and whenever somebody puts out a hand there's a dry towel in it. Kobeni's got the stove. It's the day for rice cakes, with red beans; you make them for your dead. She'd stood in front of the beans for some time, at eight o'clock. Then she'd put on enough for twelve. She says that they're for people who are *in*. Aki's here by eleven, with soup, as he'd said; he takes one look, and hangs up his jacket, and does the floor. Arai's come, with a mat for the stairs, so that the knights shouldn't clank. Long meets him on the landing, and looks at the mat for a long while, and lets him by. He doesn't ask if he can go in. He stands in the passage, and looks at that foot. He puts the mat down, and then he sits on the chair.
 
 And Cosmo hasn't let go.
 
-She's got his left hand. She's had it for three days. She hasn't said her word since last night; and she isn't asleep, her eye's open. It's going from side to side, as if she was reading.
+She's got his left hand. She's had it for three days. She hasn't said her word since last night; and she isn't asleep, her eye's open. It's going from side to side, as if she was reading. She's going along the shelves. There's a place, somewhere, about the width of a book, and she keeps on coming back to it.
 
 There's only Pingtsi who can't do it. She's got her two fingers on his neck. It's two o'clock in the afternoon.
 
-“Lady Makima,” says Pingtsi. It's very polite. It's hardly there. “I wondered if I might have permission—”
+“Lady Makima,” says Pingtsi. It's very polite. It's hardly there. “I wondered if I might have permission to pinch him. Only a little one. On the ear. To see if he'd—”
 
 “No,” says Makima. ᴹᵏ
 
-She's said it at once. She'd been told to. She'd had it ready since Sunday.
+“He'd want to know about the school.”
 
-“You don't know what I was going to say.”
-
-“I do. You can't. I need you for the counting.” She doesn't ask why. She puts out her free hand, and takes hold of Pingtsi's other one. It's like holding a bird. “Is it coming?” says Makima. ᴹᵏ
+“He can know about it when he's awake. You're to count.” She puts out her free hand, and puts it on Pingtsi's head, and leaves it there; Pingtsi goes quite still under it, like a dog that's been told *stay*. “Is it coming?” says Makima. ᴹᵏ
 
 “It's on its way,” says Pingtsi. Her teeth are knocking together. “I can always tell. It's going to be *tonight*.”
 

@@ -67,8 +67,6 @@ It's the other three. They've got their hats on. Pingtsi's got hers over her bow
 
 “You can't carry them all,” says Long. She's holding out her hand, for a lead.
 
-Makima had been told that there was a way of doing this. It's a *window*, isn't it, and a purse. She's got the purse. It's in her coat. She hadn't put it there. She feels it, against her hip.
-
 She thinks about who's in the street. It's the middle of the morning. There's a fellow with a bit of string. There are people, with prams. They've got horns, and they've got stitches. One of them's got a thing on the back of her head that *bites*. It'd be a great deal simpler if she said no.
 
 “That's the grey one's,” says Makima. “You don't wind it round your wrist. You go on the side where the traffic is.” ᴹᵏ
@@ -102,10 +100,6 @@ He's gone as white as his gloves. He's got his hand on his whistle. He comes acr
 It isn't a great matter. He's only frightened. He'd be twenty-two.
 
 But they've all gone quiet. She can see it. It's a thing that they know how to do. It's Pingtsi first. It goes out of her like a lamp. She's put her hand down; she's got her eyes on the road; and that tail has folded itself up small, behind, as if somebody'd smacked it. Tsugihagi's turned her face into her collar. And Long has stepped over. She's done it without even thinking. She's got in front of the other two. She's only got a dog's lead in her hand. She's lifting up her chin, and she isn't going to do anything. She's just used to being what they look at.
-
-There's a step missing. Makima feels it. There ought to have been somebody on the other side of Long. She'd have been a head taller, with one eye, and a sword. She'd have had that arm off. *I'd be there,* she'd said. *And there'll be a day when I'm not.*
-
-She'd said it to Kishibe. Makima had been watching, through her fingers, with a sandwich.
 
 She isn't a nice person. She's got no interest in this at all. It's a quarter past eleven, and she's got a man at home. It'd be one word. She could have him eat that whistle.
 
@@ -147,9 +141,7 @@ They've got all the way over, and up the other side, before anybody says a thing
 
 There's something got hold of the back of her coat. It's only a bit of the belt. She looks round; and it's Tsugihagi. She isn't pulling. She's just got it in her fist, as you'd hold on to a strap. She isn't looking at Makima at all, she's looking at a cat.
 
-*She'll never ask you for a thing,* somebody had told her. *So you've got to look at where she's standing.*
-
-It's a bother. It's making her coat go crooked. Makima lets it.
+It's a bother. It's making her coat go crooked. Makima lets it. She puts her free hand down on the top of that stitched head, as she'd do to the grey one at a crossing, and they go on up the hill like that.
 
 * * *
 

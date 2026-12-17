@@ -37,7 +37,7 @@ She's smiling. She's got a lovely smile on. It's a bit fixed, at the one side.
 
 * * *
 
-It had all come true. The swelling's going down, as Ciel had told them that it would. She'd come out on the windowsill at half past seven, and she'd had something on her head; it was white, and it was like a chick's. “It's growing,” she'd said, with dignity. She wouldn't have anybody touch it. Noise is with her. He's still got the one lens. Kobeni's made him a hat, out of the paper from a rice cake, and he's put it on, and gone behind the curtain to look at himself in the glass.
+It had all come true. The swelling's going down, as Ciel had told them that it would. She'd come out on the windowsill at half past seven, and she'd had something on her head; it was white, and it was like a chick's. “It's growing,” she'd said, with dignity. She wouldn't have anybody touch it. Noise is with her. He's still got the one lens. Tsugihagi's on the rug underneath the sill, with a thimble, making Ciel a bonnet to go over the new hair; she'd had a look at it and gone for her sewing without a word. Kobeni's made Noise a hat, out of the paper from a rice cake, and he's put it on, and gone behind the curtain to look at himself in the glass.
 
 They'd cleared out the worst of it, says Ciel. There's a good deal to be put back. He isn't in a pantry any more. He's in bed. “He's just in an ordinary bed, with the door to. He turns over,” she'd said. “He hasn't turned over since *Friday*.” And she'd had to go behind the curtain as well. ᶜ
 
@@ -71,7 +71,7 @@ Makima watches that. She's got her chin on his shoulder.
 
 It's Pingtsi who's got the idea of a score.
 
-There's nothing left to count, that's the trouble. It's fifty-two, and it's fifty-three; it isn't doing anything. She's lost without it. So she's got a clean sheet off the back of the calendar, and she's ruled it into columns; and by the time that it's one o'clock there's a fair amount on it. She's hung it up by the wardrobe. She's done drawings, for Long.
+There's nothing left to count, that's the trouble. It's fifty-two, and it's fifty-three; it isn't doing anything. She's lost without it. So she's got a clean sheet off the back of the calendar, and she's ruled it into columns; and by the time that it's one o'clock there's a fair amount on it. She's hung it up by the wardrobe. She's done drawings, for Long, who can't read yet and stands in front of it with her arms folded, getting the eggs by heart.
 
 *EXCUSE ME*, it says. That's got five. *EGGS*, three. *MIND THE STEP*, two. *KOBENI*, two. *SOCKS*, one. *TIRAMISU*, one; he'd opened an eye for it, and gone and got his bowl. *HIMENO*. That's got two, and they're both underlined; he'd said it the second time with a sort of a laugh in it, and she'd been at the office, and nobody had known whether it would be kind to ring her up. They had. There'd been a silence, at the other end. She'd said, “Do him again.” There's *IT'S IN THE BLUE ONE*. There's *NO THANK YOU I'VE JUST HAD ONE.*
 
@@ -123,6 +123,40 @@ It's got four, that one. He says it to everybody.
 
 * * *
 
+At five there's the school.
+
+It's the first night. It says so on the paper, in Makima's best printer: *half past five, room four, bring a pencil*. They'd been told on Monday that it would be every night. They'd been so pleased. And it's a quarter past five, and there are four fiends on the bed, and not one of them has got off it.
+
+“I'm not going,” says Long. She's got her arms round Mau's shins.
+
+Cosmo hasn't even looked up. Tsugihagi's put her sewing down, and she's sitting on it.
+
+“He might say something,” says Pingtsi. She's very polite about it. She's got her two fingers on his neck, and her pencil behind her ear, ready. “He might say a *new* one. And there'd be nobody to put it down.”
+
+Makima's at her bread board. She doesn't look up.
+
+“Up,” says Makima. ᴹᵏ
+
+They get up. It's not the Control. She doesn't use that on them. It's only the voice that you use on the grey one, when he's at the door with his lead in his mouth and he's been told twice. Long gets off last, a foot at a time, like the old dog off a sofa.
+
+“He'll want to hear about it,” says Makima. “All of it. What the room's like. Who sits where. Whether the teacher's got a moustache. You're to come back and tell him.” She looks at Pingtsi. “And I'll do the counting. I can count.” ᴹᵏ
+
+Pingtsi's face goes through about four things. She ends up on the last one. You can see her filing it, with the rest of what he's going to be told.
+
+Kobeni takes them. They go down the stairs in a row, with their papers, and their new pencils, looking back. Long looks back from every landing. Makima can hear her.
+
+They're home at twenty to eight. They come up those stairs like the fire brigade. They're on the bed before the door's shut.
+
+“There's a *man* with a *moustache!*” says Pingtsi, into Mau's ear. “And there's a lady who's seventy, and she's learning to write her name, and she can do the first half already, and there's a man who mends shoes, and Long's got a desk by the *window*—”
+
+“...'sall right,” says Mau. ᴹ
+
+Pingtsi sits back on her heels. She looks round at all of them, flushed to the ears. She gets out the score.
+
+She puts it under *IT'S ALL RIGHT*. She puts *SAID TO US* after it, very small.
+
+* * *
+
 Himeno doesn't come straight home.
 
 It's gone eight before they hear her on the stairs. She's got her shoes in her hand, and Makima's black jacket over her arm. She comes down the passage, and she goes right past her supper. She gets up on the bed, in her stockings, on her hands and knees. She puts her forehead against Mau's, and shuts her eyes.
@@ -143,7 +177,7 @@ She tells them. She's got round on to her back, with her feet in Kobeni's lap. I
 
 “So I went over it,” says Himeno. “Somebody ought to. I went right across the middle.” She's looking at the crack in the ceiling. “There's one of those lions that's got no ear. He'll have forgotten. And there's something sitting on it.” ᴴⁱ
 
-Nobody says anything. There are seven people in the room, and eight dogs, and there's only one who could have seen it. She's never liked that.
+Nobody says anything. There's a roomful of people, and eight dogs, and there's only one who could have seen it. She's never liked that.
 
 “What sort of a something?” says Kobeni. ᴷᵒ
 

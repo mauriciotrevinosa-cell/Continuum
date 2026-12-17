@@ -13,7 +13,7 @@
 
 “Has he been as bad as this before?” says Himeno. ᴴⁱ
 
-It's ten o'clock on Monday night. They're all on the big bed, with Mau in the middle, just as they were last night; there's a lamp on, with a scarf over it. Nobody's even trying to go to sleep. Himeno had got in from the office at seven, with her shoes in her hand. She'd had to be told about the legs. She'd known already. She'd been on the line to the Cabinet Office at the time; she'd said “*ow*”, and they'd given her the budget.
+It's ten o'clock on Monday night. They're all on the big bed, with Mau in the middle, just as they were last night; there's a lamp on, with a scarf over it. Nobody's even trying to go to sleep. The four are on it as well; they'd come in at ten to ten, and they haven't been off it since. Cosmo's got his left hand. Long's come in off the doorway after all, and she's lying across the bottom, with her chin on Kobeni's knee. Tsugihagi's sewing a button back on his shirt with the shirt still on him; she'd seen it was loose. Pingtsi's got two fingers under his jaw, and her lips are going. She's keeping the number for him. She's going to tell it him the minute he opens his eyes. Himeno had got in from the office at seven, with her shoes in her hand. She'd had to be told about the legs. She'd known already. She'd been on the line to the Cabinet Office at the time; she'd said “*ow*”, and they'd given her the budget.
 
 She's asked Beru. It's only to have something to say. He's kneeling by the pillow, with his chin on the mattress, and his hand on Mau's forehead, with the light on.
 
@@ -153,7 +153,7 @@ Nobody moves.
 
 “*I looked about me,*” says the dragon. “*There was no house. There was only the stone. I said so. But he had gone to sleep. He was lying in a good deal of blood, and he was very cold; and he had one hand out, upon the floor, to where I was. I think that he had only wanted there to be one. So I lay down, and put myself round him. I kept watch over that.*” ᴷ
 
-There's a tap, somewhere. There's eight dogs breathing, and a fiend with her thumb in her mouth. There's somebody's sock on the lampshade. There's that calendar, with the rules on; and a tin, and the cups, and a horrible great television.
+There's a tap, somewhere. There's eight dogs breathing, and a fiend with her chin on somebody's knee. There's somebody's sock on the lampshade. There's that calendar, with the rules on; and a tin, and the cups, and a horrible great television.
 
 You could feel it go over them, from underneath, as you'd feel a ship go by.
 
@@ -224,3 +224,7 @@ There are two dolls on the windowsill. Neither of them has moved. Makima had tol
 There's a hand comes creeping over, in the dark. It gets hold of her sleeve. It's cold, and it's shaking; and it's got the ends of its fingers up against a mouth, so that it's all rather muffled.
 
 “Thirty-two,” says Pingtsi. “I'm ever so sorry. I make it thirty-two.”
+
+Makima puts out her hand in the dark, and finds the top of that head, where the bow is, and leaves it there.
+
+“Good girl,” says Makima. “Keep counting.” ᴹᵏ

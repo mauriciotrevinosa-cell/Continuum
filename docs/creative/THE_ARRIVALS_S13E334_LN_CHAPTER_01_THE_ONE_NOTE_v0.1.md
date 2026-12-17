@@ -35,6 +35,8 @@ It's been a good day. Everybody says so.
 
 It's sixty-one, it's as steady as a clock. He's had soup. He'd had it off a spoon, at noon, and it was Kobeni who'd thought of it; she'd only touched it to his lip, and his mouth had come open, like a bird's. He'd swallowed it. He'd said, “ooh, ginger.” They'd had to pass her round. Ciel has sat on the sill, all the morning, with a needle and cotton, doing her frock. She's got about an inch of hair. It's just the front stairs now, she says. It's only a matter of banisters.
 
+At half past five the four go to school. They only have to be told once, this time; Pingtsi's got her pencil behind her ear by five past. They're back at twenty to eight, soaked, with a page each to show him. Long has done her name. It's all the one letter, very large, and it's gone right off the edge. She holds it up in front of his glasses, close, until Makima tells her that he's seen it; and then she lies down across the bottom of the bed with it on her chest.
+
 It rains and rains. The dogs won't go out. The window's all running, and it makes the light go up and down on the wall. Himeno's come home at four, and she's hung her stockings on the lamp. She'd had a man in, about the Gun Devil. He was from Nagoya. He'd been ever so polite, and he'd counted the locks.
 
 There was a slip, at five. *STRING MAN. FRIEND. BOX. IN THE DRY.* They've taken a room. It's over a shop that sells brushes; it's got a window on this side. *FRIEND LIES DOWN ON TABLE. LOOKS AT US. GETS UP. LIES DOWN.*
